@@ -4,6 +4,18 @@ Iris raconte **les événements inattendus qui révèlent notre dépendance à l
 
 Ce document est la référence de la rédaction. GitHub s'en sert aussi, chaque jour, pour préparer des propositions d'articles : le modèle qui rédige les brouillons reçoit cette charte en consigne.
 
+## La stratégie éditoriale : trois familles
+
+| Famille | Objectif | Public | Rubriques |
+|---|---|---|---|
+| **IRIS raconte** | Informer et captiver | Grand public | À la une, Tous connectés, Le Détour (et le mercato de l'IA) |
+| **IRIS observe** | Mesurer et vérifier | Curieux, professionnels | L'Observatoire |
+| **IRIS anticipe** | Comprendre les risques à venir | Décideurs, abonnés Premium | Ma Météo, Alertes, Indicateurs, Rapports |
+
+Les formules suivent les familles : **Standard** (gratuit) lit IRIS raconte ; **Observateur** ouvre L'Observatoire et l'Iris Club ; **Premium** ajoute IRIS anticipe. (L'Observatoire s'appelait IRIS Plus jusqu'au 28 novembre 2026.)
+
+Sur le site, les onglets sont rangés dans ces trois familles. Un nouveau contenu commence par cette question : il raconte, il observe ou il anticipe ?
+
 ## 0. Rien n'est publié automatiquement
 
 GitHub propose des brouillons dans `redaction/propositions/`. La rédaction choisit ce qui part en ligne, ce qui est retravaillé et ce qui est écarté.
@@ -59,7 +71,7 @@ Iris cherche en priorité les sujets où l'évidence se retourne : ceux où « p
 
 **Le panier d'idées.** Les idées de sujets sont notées dans `redaction/panier.yaml` (rubrique `sujets` : la question, l'angle, la preuve à trouver, des mots pour les reconnaître). Quand l'actualité s'en approche, le brouillon du jour le signale (« rejoint l'idée : … ») et le rappel de midi prévient la rédaction. Une idée n'est jamais rédigée automatiquement. En priorité, celles que seule la sonde peut prouver : ce sont nos exclusivités.
 
-**Où.** D'abord dans Iris Plus (« Et si… ? »), qui est fait pour ça. Une version courte peut aller dans Tous connectés ou À la une quand l'actualité s'y prête.
+**Où.** D'abord dans L'Observatoire (« Et si… ? »), qui est fait pour ça. Une version courte peut aller dans Tous connectés ou À la une quand l'actualité s'y prête.
 
 **La notification.** Une question, jamais une réponse ni un avis : « Plus souverain, un modèle chinois chez soi ? », pas « Les modèles chinois sont plus souverains ».
 
@@ -212,9 +224,9 @@ Chaque brouillon est vérifié avant d'arriver en relecture. Les écarts sont si
 - points « à vérifier » laissés par le rédacteur : publication refusée sauf « forcer » ;
 - **ligne éditoriale** : les articles de faits divers, de justice et de politique sont retirés de la liste avant le choix du sujet ; le rédacteur doit nommer la technologie en jeu et citer la phrase de l'article qui la montre ; un mot technologique du texte absent des articles lus est signalé. Une alerte « Ligne éditoriale » bloque la publication sauf « forcer ».
 
-## 6. Et si… ? : réfléchir aux limites de la technologie (Iris Plus)
+## 6. Et si… ? : réfléchir aux limites de la technologie (L'Observatoire)
 
-**Pour qui** : les abonnés d'Iris Plus, qui veulent prendre du recul.
+**Pour qui** : les abonnés Observateur et Premium, qui veulent prendre du recul.
 
 **Rythme** : un sujet par mois, préparé le premier lundi. Les sujets sont dans `config/et-si.yaml` ; GitHub choisit celui qui colle le mieux à l'actualité (une panne mesurée par la sonde, ou des articles récents). Un sujet n'est jamais reproposé.
 
