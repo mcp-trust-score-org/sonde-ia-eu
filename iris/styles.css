@@ -912,7 +912,7 @@ body.ess-ouvert { overflow: hidden; }
 .ess-suiv { flex: 1; border: 0; background: var(--yellow); color: var(--bg); }
 
 /* Le mercato de l'IA : encadré à côté de l'À la une ; les plus lus passent dessous */
-#view-une .with-aside { grid-template-columns: minmax(0, 1fr) 320px; }
+#view-une .with-aside { grid-template-columns: minmax(0, 1fr); }   /* le mercato est passé dans la barre du haut */
 .aside-col { position: sticky; top: 90px; display: grid; gap: 16px; align-self: start; }
 .most-read-bas { position: static; margin-top: 22px; }
 .most-read-bas .mr-list { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 26px; }
@@ -1153,13 +1153,68 @@ body.ess-ouvert { overflow: hidden; }
   .toast { bottom: calc(86px + env(safe-area-inset-bottom)); }
 }
 
-/* Le point mercato du vendredi, en haut de l'accueil */
-.point-bandeau { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; width: 100%; margin: 0 0 18px; padding: 14px 18px; border: 0; border-radius: 14px; background: var(--yellow); color: var(--bg); font: 15px/1.35 var(--f-body); text-align: left; cursor: pointer; }
-.point-bandeau[hidden] { display: none; }
-.point-bandeau-label { font-family: var(--f-display); font-weight: 800; font-size: 18px; text-transform: uppercase; }
-.point-bandeau-texte { flex: 1 1 260px; }
-.point-bandeau-action { font-weight: 700; white-space: nowrap; }
-.point-bandeau:hover { background: var(--cream); }
+/* La barre du mercato, en haut de l'accueil (main.js, rendreBarre) : papier beige, main sur l'échiquier.
+   Pour la passer en jaune : --mxb-fond: var(--yellow) et --mxb-trait: #fff. */
+.mxb { margin: 0 0 20px; --mxb-fond: var(--paper); --mxb-trait: var(--yellow); }
+.mxb[hidden] { display: none; }
+.mxb-cadre { display: flex; align-items: center; gap: 26px; width: 100%; min-height: 168px; padding: 0 26px 0 0; box-sizing: border-box; overflow: hidden;
+  border: 0; border-radius: 20px; background: var(--mxb-fond); color: #0A0A0A; font-family: var(--f-body); text-align: left; }
+button.mxb-cadre { cursor: pointer; }
+button.mxb-cadre:hover { box-shadow: 0 0 0 3px var(--yellow); }
+/* Du punch : la main et son soleil jaune en couleur, fondus dans le papier ; une trame de points ; des éclats */
+.mxb-cadre { position: relative; isolation: isolate; }
+.mxb-cadre.mxb-vendredi { background: var(--yellow); }
+/* En semaine, la lumière jaune du soleil derrière la main déborde sur le papier beige */
+.mxb-cadre.mxb-direct { background: radial-gradient(ellipse 420px 260px at 120px 50%, #F6D65A 0%, #F1E3A8 45%, var(--paper) 75%); }
+.mxb-cadre::after { content: ""; position: absolute; inset: 0 0 0 30%; z-index: -1; pointer-events: none;
+  background: radial-gradient(rgba(10,10,10,var(--mxb-points, .24)) 1.5px, transparent 2px) 0 0 / 7px 7px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%); mask-image: linear-gradient(90deg, transparent, #000 30%); }
+.mxb-vendredi { --mxb-points: .16; }   /* la trame de points : seulement sur le jaune du vendredi */
+.mxb-direct::after { display: none; }
+.mxb-image { align-self: stretch; flex: 0 0 215px; margin-right: -30px; background: url("assets/photos/mercato.jpg") 22% 45% / cover no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, #000 62%, transparent); mask-image: linear-gradient(90deg, #000 62%, transparent); }
+.mxb-titre { position: relative; }
+.mxb-eclats { position: absolute; right: -46px; top: 4px; width: 40px; height: 36px; fill: none; stroke: #0A0A0A; stroke-width: 4.5; stroke-linecap: round; }
+.mxb-titre { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; flex-shrink: 0; transform: rotate(-3deg); }
+.mxb-etiquette { display: inline-flex; align-items: center; gap: 8px; background: #0A0A0A; color: var(--yellow); font-family: var(--f-display); font-style: italic; font-weight: 800; font-size: 18px; text-transform: uppercase; letter-spacing: .04em; padding: 2px 10px; }
+.mxb-etiquette i { width: 9px; height: 9px; border-radius: 50%; background: var(--red); }
+.mxb-grand { font-family: var(--f-display); font-style: italic; font-weight: 900; font-size: 50px; line-height: .88; text-transform: uppercase; }
+.mxb-trait { width: 2px; height: 104px; background: #0A0A0A; flex-shrink: 0; margin-left: 30px; }
+.mxb-milieu { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.mxb-petit { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+.mxb-vendredi .mxb-petit { display: block; text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 18px; }
+.mxb-vendredi .mxb-petit b { font-family: var(--f-display); font-weight: 800; font-size: 22px; }
+/* Le vendredi et le samedi, la barre passe au jaune : un rendez-vous, comme un match */
+.mxb-vendredi { --mxb-fond: var(--yellow); --mxb-trait: #fff; }
+.mxb-nouveau { background: var(--red); color: #fff; padding: 2px 8px; border-radius: 4px; }
+.mxb-mouvement { display: block; font-family: var(--f-display); font-weight: 800; font-size: 26px; line-height: 1.3; text-transform: uppercase; }
+.mxb-mouvement small { font-family: var(--f-body); font-weight: 600; font-size: 17px; text-transform: none; white-space: nowrap; }
+.mxb-mouvement mark { display: inline-block; background: #0A0A0A; color: var(--yellow); padding: 0 8px; line-height: 1.2; }
+.mxb-mouvement .mx-tampon { display: inline-block; font-size: 15px; padding: 0 6px; margin-left: 8px; vertical-align: middle; }
+.mxb-question { font-family: var(--f-display); font-style: italic; font-weight: 900; font-size: 36px; line-height: 1; padding-bottom: 12px; background: linear-gradient(var(--mxb-trait), var(--mxb-trait)) left bottom / 230px 7px no-repeat; }
+.mxb-vendredi .mxb-question { background-image: linear-gradient(#fff, #fff); }
+.mxb-actions { display: flex; flex-direction: column; align-items: center; gap: 6px; flex-shrink: 0; }
+.mxb-bouton { display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 26px; border: 0; border-radius: 99px; background: #0A0A0A; color: var(--yellow);
+  font-family: var(--f-display); font-weight: 800; font-size: 22px; white-space: nowrap; cursor: pointer; }
+.mxb-vendredi .mxb-bouton { font-size: 30px; padding: 0 36px; min-height: 60px; }
+.mxb-bouton svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.mxb-bouton:hover, button.mxb-cadre:hover .mxb-bouton { background: var(--yellow); color: #0A0A0A; }
+.mxb-lien { min-height: 36px; border: 0; background: transparent; color: #0A0A0A; font: 700 15px var(--f-body); text-decoration: underline; cursor: pointer; }
+@media (max-width: 1000px) {
+  .mxb-cadre { flex-wrap: wrap; gap: 12px 14px; padding: 0 16px 16px 0; }
+  .mxb-image { flex: 0 0 150px; align-self: auto; height: 118px; margin-right: -24px; }
+  .mxb-eclats { right: -30px; width: 28px; height: 26px; }
+  .mxb-cadre::after { inset: 40% 0 0 0; }
+  .mxb-cadre.mxb-direct { background: radial-gradient(ellipse 300px 200px at 70px 55px, #F6D65A 0%, #F1E3A8 45%, var(--paper) 75%); }
+  .mxb-grand { font-size: 38px; }
+  .mxb-etiquette { font-size: 14px; }
+  .mxb-trait { display: none; }
+  .mxb-milieu, .mxb-actions { flex-basis: 100%; padding-left: 16px; box-sizing: border-box; }
+  .mxb-mouvement { font-size: 22px; }
+  .mxb-question { font-size: 27px; }
+  .mxb-bouton, .mxb-vendredi .mxb-bouton { width: 100%; justify-content: center; min-height: 52px; font-size: 21px; padding: 0 16px; }
+  .mxb-vendredi .mxb-bouton { font-size: 26px; }
+}
 
 /* Comment on travaille, Aide & contact */
 .page-texte { max-width: 820px; padding-bottom: 48px; }

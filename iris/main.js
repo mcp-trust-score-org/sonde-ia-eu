@@ -28,7 +28,7 @@ const ARTICLES = {
     },
   },
   ovh: {
-    tag: "À la une", tagClass: "flag-red", img: "assets/photos/ia.jpg", time: "4 min", demo: false,
+    tag: "Intelligence artificielle", tagClass: "flag-red", img: "assets/photos/ia.jpg", time: "4 min", demo: false,
     title: "Un matin comme les autres.<br/>Une IA <mark>14 fois</mark> plus lente.",
     chapo: "Ce vendredi, le modèle d'IA qu'OVHcloud loue aux entreprises s'est mis à hésiter longuement avant chaque réponse. Pas d'écran noir, pas d'alerte : juste une attente. C'est souvent comme ça que commence une panne d'IA.",
     fait: ["Tôt le matin, OVHcloud signale un incident sur son service d'intelligence artificielle, celui qui fait tourner des modèles pour des milliers d'entreprises françaises.", "Un message discret, sur une page de statut que presque personne ne consulte."],
@@ -871,11 +871,14 @@ function carte(a, lien) {
       <div class="pc-body"><span class="pc-tag">${propre(a.tag)}</span><h3>${propre(a.title).replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</h3><span class="pc-link">${lien}</span><span class="pc-time">${a.date ? etiquetteJour(a.date) + " · " : ""}${a.time} de lecture</span></div>
     </a>`;
 }
+// Le grand titre d'À la une porte toujours le visage d'Iris ; l'article retrouve l'image de sa catégorie
+// quand il redevient une carte (et sur sa propre page).
+const VISAGE_UNE = "assets/une-statue.jpg";
 function une(a, grandPublic) {
   const m = a.mini || {};
   const dernier = grandPublic ? (m.dependance || (a.lien || []).slice(-1)[0]) : m.dependance;
   return `<article class="une-hero${grandPublic ? " vies-hero" : ""}">
-    <div class="une-hero-img" style="background-image:url('${a.img}')"></div>
+    <div class="une-hero-img" style="background-image:url('${grandPublic ? a.img : VISAGE_UNE}')"></div>
     <div class="une-hero-text">
       ${grandPublic ? `<span class="flag flag-cream">${propre(a.tag)}</span>` : `<span class="flag flag-red">À la une</span>`}
       <h1 class="display">${propre(a.title)}</h1>
@@ -897,12 +900,14 @@ function choisirTete(liste) {
 }
 // L'ancien grand titre (écrit dans la page) devient une carte quand un article publié prend sa place.
 function carteDepuisGrandTitre(h, lienTexte = "Et vous ? →") {
-  const img = (h.querySelector(".une-hero-img").style.backgroundImage.match(/url\(["']?([^"')]+)/) || [])[1] || "";
   const lien = h.querySelector("a.read");
+  // L'article d'origine donne sa catégorie et son image ; sinon on garde celles du grand titre.
+  const art = ARTICLES[(lien.getAttribute("href") || "").replace(/^#article-/, "")] || {};
+  const img = art.img || (h.querySelector(".une-hero-img").style.backgroundImage.match(/url\(["']?([^"')]+)/) || [])[1] || "";
   const temps = (lien.textContent.match(/\(([^)]+)\)/) || [])[1] || "4 min";
   return `<a class="photo-card" href="${lien.getAttribute("href")}">
       <div class="pc-img pc-photo" style="background-image:url('${img}')"></div>
-      <div class="pc-body"><span class="pc-tag">${h.querySelector(".flag").textContent}</span><h3>${h.querySelector("h1").innerHTML.replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</h3><span class="pc-link">${lienTexte}</span><span class="pc-time">${temps} de lecture</span></div>
+      <div class="pc-body"><span class="pc-tag">${art.tag ? propre(art.tag) : h.querySelector(".flag").textContent}</span><h3>${h.querySelector("h1").innerHTML.replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</h3><span class="pc-link">${lienTexte}</span><span class="pc-time">${temps} de lecture</span></div>
     </a>`;
 }
 var PUB = null;   // les articles publiés, pour « L'essentiel du jour »
@@ -1485,6 +1490,52 @@ function rendreMercato(d, complet = false) {
         ${deLaSemaine(d).length ? `<button type="button" class="mx-point" data-ouvrir-point>Le point de la semaine · votez</button>` : ""}`}
     </div>`;
 }
+/* ---------- La barre du mercato, en haut de l'accueil ----------
+   Du dimanche au jeudi (beige) : « en direct », le dernier mouvement (badge « Nouveau » pendant 48 h) ;
+   toute la barre ouvre le tableau complet. Vendredi et samedi (jaune), s'il y a eu des mouvements dans la
+   semaine : le point du vendredi, le bilan (« 3 mouvements sur 6 vont vers des modèles chinois ») et le vote. */
+const dateMouvement = (x) => String((x.source || {}).date || x.date || "").slice(0, 10);
+function dernierMouvement(t) {
+  return [...t].sort((a, b) => dateMouvement(b).localeCompare(dateMouvement(a)))[0];
+}
+function constatTexte(t) {
+  const noms = { chine: "chinois", usa: "américains", europe: "européens" };
+  const parOrigine = {};
+  t.forEach((x) => { parOrigine[x.pour_origine] = (parOrigine[x.pour_origine] || 0) + 1; });
+  const [orig, nb] = Object.entries(parOrigine).sort((a, b) => b[1] - a[1])[0] || [];
+  return nb > 1 && noms[orig] ? `<b>${nb} mouvements sur ${t.length}</b> vont vers des modèles ${noms[orig]}.` : "";
+}
+const FLECHE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>';
+function rendreBarre(d, jour = new Date()) {
+  const t = (d && d.transferts) || [];
+  if (!t.length) return "";
+  const image = '<span class="mxb-image" aria-hidden="true"></span>';
+  const eclats = '<svg class="mxb-eclats" viewBox="0 0 40 36" aria-hidden="true"><path d="M6 22L16 6M18 26L34 14M20 34h14"/></svg>';
+  if ([5, 6].includes(jour.getDay()) && deLaSemaine(d, jour).length) {
+    return `<div class="mxb-cadre mxb-vendredi">${image}
+      <span class="mxb-titre"><span class="mxb-etiquette">Le point</span><span class="mxb-grand">Mercato<br/>du vendredi</span>${eclats}</span>
+      <span class="mxb-trait" aria-hidden="true"></span>
+      <span class="mxb-milieu">${constatTexte(t) ? `<span class="mxb-petit">Le bilan : ${constatTexte(t)}</span>` : '<span class="mxb-petit">Les coups de la semaine.</span>'}<span class="mxb-question">Vous auriez fait le même choix ?</span></span>
+      <span class="mxb-actions"><button type="button" class="mxb-bouton" data-ouvrir-point>Votez ${FLECHE}</button>
+        <button type="button" class="mxb-lien" data-ouvrir-mercato>Voir le tableau complet</button></span>
+    </div>`;
+  }
+  const x = dernierMouvement(t);
+  const age = (jour - new Date(dateMouvement(x) + "T12:00")) / 864e5;
+  const tampon = x.annonce === "entreprise" ? '<span class="mx-tampon mx-officiel">Officiel</span>'
+    : x.annonce === "presse" ? '<span class="mx-tampon mx-presse">Presse</span>' : "";
+  const verbe = (x.quitte || []).length ? `passe${x.en_partie ? " en partie" : ""} à` : "signe avec";
+  return `<button type="button" class="mxb-cadre mxb-direct" data-ouvrir-mercato>${image}
+      <span class="mxb-titre"><span class="mxb-etiquette"><i aria-hidden="true"></i>En direct</span><span class="mxb-grand">Le mercato<br/>de l'IA</span>${eclats}</span>
+      <span class="mxb-trait" aria-hidden="true"></span>
+      <span class="mxb-milieu">
+        <span class="mxb-petit">${age >= 0 && age <= 2 ? '<span class="mxb-nouveau">Nouveau</span>' : ""}Dernier mouvement</span>
+        <span class="mxb-mouvement"><b>${htmlSur(x.entreprise)}</b> <small>${verbe}</small> <mark>${htmlSur(x.pour).replace(/-/g, "\u2011")}</mark> ${tampon}</span>
+      </span>
+      <span class="mxb-actions"><span class="mxb-bouton">Voir le tableau complet ${FLECHE}</span></span>
+    </button>`;
+}
+
 /* ---------- Le point mercato du vendredi et le vote des lecteurs ----------
    « Vous auriez fait le même choix ? » : Oui / Non, un vote par appareil (on peut changer d'avis).
    Les résultats (en pour cent, sans nombre de votes ni dates) sont réservés à l'Iris Club (Observateur, Premium)
@@ -1603,11 +1654,9 @@ function rendrePoint(d, resultats) {
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && ((ecran && !ecran.hidden) || (ecranPoint && !ecranPoint.hidden))) fermer(); });
   frais("mercato.json").then((r) => (r.ok ? r.json() : null)).then((d) => {
-    const h = rendreMercato(d);
+    const h = rendreBarre(d);
     if (!h) return;
     donnees = d; el.innerHTML = h; el.hidden = false;
-    const bandeau = document.querySelector("[data-point-bandeau]");
-    if (bandeau && [5, 6].includes(new Date().getDay()) && deLaSemaine(d).length) bandeau.hidden = false;
     // Depuis une notification du mercato : /?mercato=1#une ouvre le tableau complet.
     const q = new URLSearchParams(location.search);
     if (q.get("point") === "1") ouvrirPoint();          // la notification du vendredi
@@ -1756,4 +1805,4 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
   rendre();
 })();
 
-if (typeof module !== "undefined") module.exports = { rendreMercato, rendrePoint, idMercato, deLaSemaine };
+if (typeof module !== "undefined") module.exports = { rendreMercato, rendrePoint, rendreBarre, idMercato, deLaSemaine };

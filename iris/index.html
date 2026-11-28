@@ -23,7 +23,7 @@
   <link rel="alternate" type="application/rss+xml" title="Iris · les nouveaux articles" href="flux.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="preload" href="assets/fonts/roboto-slab-900.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -154,11 +154,9 @@
 <section class="view" id="view-une" data-view="une">
   <div class="caption une-caption"><span class="cap-label">À la une</span><p>Les événements inattendus qui révèlent notre dépendance à la technologie.</p><button type="button" class="btn-essentiel" data-ouvrir-essentiel><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>L'essentiel en 2 min</button>
   </div>
-  <button type="button" class="point-bandeau" data-ouvrir-point data-point-bandeau hidden>
-    <span class="point-bandeau-label">Le point mercato du vendredi</span>
-    <span class="point-bandeau-texte">Les coups de la semaine. <b>Vous auriez fait le même choix ?</b></span>
-    <span class="point-bandeau-action">Votez →</span>
-  </button>
+  <!-- Le mercato de l'IA : une barre (main.js, rendreBarre). Du dimanche au jeudi, le dernier mouvement ;
+       le vendredi et le samedi (s'il y a eu des mouvements dans la semaine), le point et le vote. -->
+  <section class="mxb" data-mercato aria-label="Le mercato de l'IA" hidden></section>
   <div class="with-aside">
     <div class="main-col">
 
@@ -188,9 +186,6 @@
     </a>
   </div>
 
-    </div>
-    <div class="aside-col">
-      <section class="mercato" data-mercato aria-label="Le mercato de l'IA" hidden></section>
     </div>
   </div>
   <aside class="most-read most-read-bas" data-most-read="pro" aria-label="Les articles les plus lus"></aside>
