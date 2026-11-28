@@ -28,6 +28,6 @@ def test_envoi(tmp_path):
     client = httpx.Client(transport=httpx.MockTransport(
         lambda r: recus.append((str(r.url), r.headers["authorization"], json.loads(r.content))) or httpx.Response(200)))
     faits = notifier_nouveautes(avant, apres, {"NOTIF_SECRET": "s", "SITE_URL": "https://iris.example"}, client)
-    assert faits == ["Iris Plus · Et si… ?"]
+    assert faits == ["L'Observatoire · Et si… ?"]
     assert recus[0][0] == "https://iris.example/api/notifier" and recus[0][1] == "Bearer s" and recus[0][2]["sujet"] == "plus"
     assert notifier_nouveautes(avant, apres, {}, client) == []               # sans secret : rien
