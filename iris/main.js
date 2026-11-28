@@ -1515,7 +1515,7 @@ function rendreBarre(d, jour = new Date()) {
     return `<div class="mxb-cadre mxb-vendredi">${image}
       <span class="mxb-titre"><span class="mxb-etiquette">Le point</span><span class="mxb-grand">Mercato<br/>du vendredi</span>${eclats}</span>
       <span class="mxb-trait" aria-hidden="true"></span>
-      <span class="mxb-milieu">${constatTexte(t) ? `<span class="mxb-petit">Le bilan : ${constatTexte(t)}</span>` : '<span class="mxb-petit">Les coups de la semaine.</span>'}<span class="mxb-question">Vous auriez fait le même choix ?</span></span>
+      <span class="mxb-milieu">${constatTexte(t) ? `<span class="mxb-bilan"><span class="mxb-bilan-tag">Bilan</span><span>${constatTexte(t).replace(/<\/?b>/g, "")}</span></span>` : '<span class="mxb-petit">Les coups de la semaine.</span>'}<span class="mxb-question">Vous auriez fait le même choix ?</span></span>
       <span class="mxb-actions"><button type="button" class="mxb-bouton" data-ouvrir-point>Votez ${FLECHE}</button>
         <button type="button" class="mxb-lien" data-ouvrir-mercato>Voir le tableau complet</button></span>
     </div>`;
