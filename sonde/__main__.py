@@ -187,7 +187,7 @@ def main(argv: list[str] | None = None) -> int:
     m.add_argument("--echantillon", type=int, default=None, help="nombre de tâches par exécution")
     m.add_argument("--fournisseurs", nargs="*", default=None)
 
-    pn = sous.add_parser("plus-notifier", help="prévenir les abonnés IRIS Plus des nouveautés de iris/plus.json")
+    pn = sous.add_parser("plus-notifier", help="prévenir les abonnés de L'Observatoire des nouveautés de iris/plus.json")
     pn.add_argument("--avant", required=True, help="la version précédente de iris/plus.json")
     r = sous.add_parser("rapport", help="produire le classement")
     r.add_argument("--donnees", type=Path, default=RACINE / "data")
@@ -311,7 +311,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.commande == "plus-notifier":
         from .plus import notifier_nouveautes
         envoyes = notifier_nouveautes(Path(args.avant), RACINE / "iris" / "plus.json")
-        print(f"  IRIS Plus : {len(envoyes)} notification(s) envoyée(s). " + " · ".join(envoyes))
+        print(f"  L'Observatoire : {len(envoyes)} notification(s) envoyée(s). " + " · ".join(envoyes))
         return 0
 
     if args.commande == "marches":

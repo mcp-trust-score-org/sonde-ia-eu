@@ -1,4 +1,4 @@
-"""La série « Et si… ? » d'Iris Plus : un brouillon par mois, et la revérification des anciens.
+"""La série « Et si… ? » de L'Observatoire : un brouillon par mois, et la revérification des anciens.
 
 Appelé par `python -m sonde rediger` (voir redaction.py) :
   - le premier lundi du mois, un sujet est choisi dans config/et-si.yaml selon l'actualité,
@@ -168,7 +168,7 @@ def nouveau(redacteur, client, conf_serie: dict, etat: dict, tend: dict, alertes
     if redacteur and redacteur.actif:
         try:
             art = redacteur.ecrire(
-                f"Nous sommes le {date_en_toutes_lettres(jour)}. Rubrique : Et si… ? (Iris Plus), un sujet par mois "
+                f"Nous sommes le {date_en_toutes_lettres(jour)}. Rubrique : Et si… ? (L'Observatoire), un sujet par mois "
                 "pour réfléchir aux limites de la technologie. Écris l'article en 5 parties, à partir de la fiche "
                 "seulement : 1) Et si… : pars d'un fait réel de la fiche (une panne mesurée par la sonde ou un article "
                 "d'actualité) ; 2) Ce qui existe déjà : les faits des sources lues ; 3) Là où ça coince : les limites "
@@ -225,7 +225,7 @@ def reverifier(redacteur, client, conf_serie: dict, etat: dict, tend: dict, jour
     if redacteur and redacteur.actif:
         try:
             rep = redacteur.ecrire(
-                f"Nous sommes le {date_en_toutes_lettres(jour)}. Rubrique : Et si… ? (Iris Plus), revérification. "
+                f"Nous sommes le {date_en_toutes_lettres(jour)}. Rubrique : Et si… ? (L'Observatoire), revérification. "
                 f"L'article « {s.get('question')} » a été préparé le {s.get('propose_le')}. Compare ses faits "
                 "(« article_d_origine ») avec les sources relues aujourd'hui et l'actualité récente de la fiche. "
                 "Ne garde que des changements prouvés par la fiche, sans avis. Réponds : {\"change\": true ou false, "
