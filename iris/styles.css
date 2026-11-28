@@ -514,12 +514,14 @@ body:not([data-plan="standard"]) [data-acces="sans-plus"] { display: none !impor
 .impact-teaser { border-top-color: var(--yellow); }
 .teaser-txt { color: #CFCFCF; font-size: 16px; line-height: 1.5; max-width: 60ch; }
 @media (max-width: 900px) { .plan-switch button { padding: 4px 8px; font-size: 11px; } }
-@media (max-width: 1520px) {
-  .nav { gap: 22px; }
+/* L'en-tête compte 9 onglets et 4 boutons : sous 2240 px il se resserre, sous 1900 px les onglets passent dessous
+   (sinon le bouton du profil sortait de l'écran). */
+@media (max-width: 2240px) {
+  .nav { gap: 22px; padding: 0 24px; }
   .tabs { gap: 20px; }
   .ask-btn span { display: none; }
 }
-@media (max-width: 1340px) {
+@media (max-width: 1900px) {
   .nav { flex-wrap: wrap; height: auto; padding-top: 10px; gap: 0 16px; }
   .tabs { order: 3; width: 100%; overflow-x: auto; height: 46px; scrollbar-width: none; }
   .tabs::-webkit-scrollbar { display: none; }
