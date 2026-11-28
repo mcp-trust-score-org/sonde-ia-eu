@@ -486,3 +486,38 @@ def test_pistes_qui_font_reflechir():
     sujets = [{"question": "Un cloud européen sur des puces américaines, souverain sur quoi ?", "_motif": _re.compile(r"nvidia|puces?", _re.I)}]
     p = pistes_reflexion(tend, m, set(), sujets=sujets)
     assert p[0]["url"] == "https://ex.fr/puces" and p[0]["sujet"].startswith("Un cloud européen")
+
+
+def test_calendrier_de_tous_connectes(tmp_path):
+    from datetime import date
+    from pathlib import Path
+    from sonde.redaction import lire_calendrier, rendez_vous, fiche_rendez_vous, lire_panier, fiche_tous_connectes
+    cal = lire_calendrier(Path(__file__).resolve().parents[1])
+    assert len(cal) >= 10 and all(r["fin"] >= r["debut"] for r in cal)          # le vrai fichier se lit
+    (tmp_path / "redaction").mkdir()
+    (tmp_path / "redaction" / "calendrier.yaml").write_text(
+        "rendez_vous:\n"
+        "  - {id: soldes, nom: Soldes, debut: 2027-01-06, fin: 2027-02-02, veille: 10, mots: soldes}\n"
+        "  - {id: casse, nom: Cassé, debut: pas-une-date}\n", encoding="utf-8")
+    (tmp_path / "redaction" / "panier.yaml").write_text(
+        "liens:\n  - {url: 'https://fevad.com/etude', pour: tous_connectes, rendez_vous: soldes, note: Étude Fevad}\n"
+        "  - {url: 'https://ex.fr/detour'}\n", encoding="utf-8")
+    cal = lire_calendrier(tmp_path)
+    assert [r["id"] for r in cal] == ["soldes"]                                  # une ligne fausse est ignorée
+    assert rendez_vous(cal, date(2026, 12, 20)) == []                            # trop tôt
+    assert rendez_vous(cal, date(2026, 12, 28))[0]["phase"] == "avant"           # dans la veille
+    assert rendez_vous(cal, date(2026, 12, 20), horizon=21)[0]["dans_jours"] == 17
+    assert rendez_vous(cal, date(2027, 1, 10))[0]["phase"] == "pendant"
+    assert rendez_vous(cal, date(2027, 2, 3)) == []                              # fini
+    etudes = lire_panier(tmp_path, "tous_connectes")
+    assert [e["url"] for e in etudes] == ["https://fevad.com/etude"]
+    assert [e["url"] for e in lire_panier(tmp_path)] == ["https://ex.fr/detour"]  # le Détour ne prend pas les études
+    presse = [{"titre": "Soldes : les applis font la loi", "media": "M", "url": "https://m.fr/soldes"},
+              {"titre": "Un autre sujet", "media": "M", "url": "https://m.fr/autre"}]
+    rdv = fiche_rendez_vous(rendez_vous(cal, date(2027, 1, 7)), presse, etudes)
+    assert rdv[0]["titres_de_presse"][0]["url"] == "https://m.fr/soldes" and len(rdv[0]["titres_de_presse"]) == 1
+    assert rdv[0]["etudes_du_panier"][0]["url"] == "https://fevad.com/etude"
+    fiche = fiche_tous_connectes({"presse": presse}, set(), rdv=rdv)
+    assert fiche["rendez_vous_du_calendrier"][0]["rendez_vous"] == "Soldes"
+    import json
+    json.dumps(fiche)                                                            # pas de date brute dans la fiche
