@@ -39,7 +39,7 @@ async function envoyer(corps, { type = null, journal = true } = {}) {
     }
   }));
   if (journal && sujet !== "redaction") {
-    const ligne = { quand: new Date().toISOString(), type: type || { alertes: "Alerte", plus: "Iris Plus" }[sujet] || "Article",
+    const ligne = { quand: new Date().toISOString(), type: type || { alertes: "Alerte", plus: "L'Observatoire" }[sujet] || "Article",
       titre: String(corps.titre || "").slice(0, 160), texte: String(corps.texte || "").slice(0, 240), sujet, recus: envoyes };
     try {
       await stockage.commande("LPUSH", "iris:envois", JSON.stringify(ligne));

@@ -29,26 +29,20 @@
 </head>
 <body>
 
-<!-- ================= NAV ================= -->
+<!-- ================= EN-TÊTE ================= -->
 <header class="nav">
-  <a href="#une" class="brand" aria-label="Iris, à la une">
+  <a href="#une" class="brand brand-entete" aria-label="Iris, à la une">
     <span class="brand-word">IRIS</span><span class="brand-dot" aria-hidden="true"></span>
   </a>
-  <nav class="tabs" aria-label="Rubriques">
-    <a href="#une" data-view="une">À la une</a>
-    <a href="#plus" data-view="plus" class="tab-plus">IRIS Plus</a>
-    <a href="#vies" data-view="vies">Tous connectés</a>
-    <a href="#detour" data-view="detour">Le Détour</a>
-    <a href="#meteo" data-view="meteo">Ma Météo<span class="prem" title="Réservé à la version Premium">Premium</span></a>
-    <a href="#alertes" data-view="alertes">Alertes <span class="badge" id="alertes-badge" hidden></span><span class="prem" title="Réservé à la version Premium">Premium</span></a>
-    <a href="#indicateurs" data-view="indicateurs">Indicateurs<span class="prem" title="Réservé à la version Premium">Premium</span></a>
-    <a href="#rapports" data-view="rapports">Rapports<span class="prem" title="Réservé à la version Premium">Premium</span></a>
-  </nav>
+  <p class="signature"><b>Le média qui voit venir</b><span class="edition" data-edition></span></p>
   <div class="nav-right">
-    <div class="plan-switch" role="group" aria-label="Type de compte (démo)">
-      <button type="button" data-set-plan="standard">Standard</button>
-      <button type="button" data-set-plan="plus">Iris Plus</button>
-      <button type="button" data-set-plan="premium">Premium</button>
+    <div class="offre">
+      <button type="button" class="offre-bouton" data-offre aria-expanded="false" aria-controls="offre-menu">Mon offre : <b data-offre-nom>Standard</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="plan-switch offre-menu" id="offre-menu" role="group" aria-label="Mon offre (démo)" hidden>
+        <button type="button" data-set-plan="standard">Standard</button>
+        <button type="button" data-set-plan="plus">Observateur</button>
+        <button type="button" data-set-plan="premium">Premium</button>
+      </div>
     </div>
     <div class="alerte-wrap">
       <button class="cloche" type="button" data-cloche aria-expanded="false" aria-controls="panneau-alerte" title="Être prévenu des nouveaux articles">
@@ -65,7 +59,7 @@
           <p class="pa-ios" data-push-ios hidden>Sur iPhone : touchez Partager → « Sur l'écran d'accueil », puis ouvrez Iris depuis l'icône et revenez ici.</p>
           <label class="pa-option" data-acces="plus" data-push-option hidden>
             <input type="checkbox" data-push-sujet="plus" />
-            <span><b>Aussi IRIS Plus</b> <i class="prem prem-plus">Plus</i><br/>La météo de la semaine, chaque dimanche, et chaque nouveau « Et si… ? ».</span>
+            <span><b>Aussi L'Observatoire</b> <i class="prem prem-plus">Observateur</i><br/>La météo de la semaine, chaque dimanche, et chaque nouveau « Et si… ? ».</span>
           </label>
           <label class="pa-option" data-plan="premium" data-push-option hidden>
             <input type="checkbox" data-push-sujet="alertes" />
@@ -112,12 +106,59 @@
   </div>
 </header>
 
+<!-- ================= MENU : LES TROIS FAMILLES =================
+     Ordinateur : colonne fixe à gauche. Téléphone : la rangée des rubriques de la famille ouverte (sous l'en-tête)
+     et la barre du bas (.barre-bas). Raconte : informer, grand public. Observe : mesurer, curieux et pros.
+     Anticipe : les risques à venir, décideurs (Premium). -->
+<aside class="menu-familles" aria-label="Rubriques">
+  <a href="#une" class="brand brand-menu" aria-label="Iris, à la une">
+    <span class="brand-word">IRIS</span><span class="brand-dot" aria-hidden="true"></span>
+  </a>
+  <nav class="tabs" aria-label="Rubriques">
+    <div class="famille" data-famille="raconte" role="group" aria-labelledby="fam-raconte">
+      <p class="famille-nom" id="fam-raconte">IRIS raconte</p>
+      <a href="#une" data-view="une">À la une</a>
+      <a href="#vies" data-view="vies">Tous connectés</a>
+      <a href="#detour" data-view="detour">Le Détour</a>
+    </div>
+    <div class="famille" data-famille="observe" role="group" aria-labelledby="fam-observe">
+      <p class="famille-nom" id="fam-observe">IRIS observe</p>
+      <a href="#plus" data-view="plus" class="tab-plus">L'Observatoire</a>
+    </div>
+    <div class="famille famille-premium" data-famille="anticipe" role="group" aria-labelledby="fam-anticipe">
+      <p class="famille-nom" id="fam-anticipe">IRIS anticipe <i class="prem">Premium</i></p>
+      <a href="#meteo" data-view="meteo">Ma Météo</a>
+      <a href="#alertes" data-view="alertes">Alertes <span class="badge" id="alertes-badge" hidden></span></a>
+      <a href="#indicateurs" data-view="indicateurs">Indicateurs</a>
+      <a href="#rapports" data-view="rapports">Rapports</a>
+    </div>
+    <div class="famille famille-compte" data-famille="compte" role="group" aria-label="Mon compte et aide">
+      <a href="#profil" data-view="profil">Mon compte</a>
+      <a href="#methode" data-view="methode">Comment on travaille</a>
+      <a href="#aide" data-view="aide">Aide &amp; contact</a>
+    </div>
+  </nav>
+</aside>
+
+
+<nav class="barre-bas" aria-label="Les trois familles">
+  <a href="#une" data-barre="raconte"><small>IRIS</small>Raconte</a>
+  <a href="#plus" data-barre="observe"><small>IRIS</small>Observe</a>
+  <a href="#meteo" data-barre="anticipe"><small>IRIS</small>Anticipe</a>
+  <a href="#profil" data-barre="compte"><small>Mon</small>Compte</a>
+</nav>
+
 <main>
 
 <!-- ================= 01 — À LA UNE ================= -->
 <section class="view" id="view-une" data-view="une">
   <div class="caption une-caption"><span class="cap-label">À la une</span><p>Les événements inattendus qui révèlent notre dépendance à la technologie.</p><button type="button" class="btn-essentiel" data-ouvrir-essentiel><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>L'essentiel en 2 min</button>
   </div>
+  <button type="button" class="point-bandeau" data-ouvrir-point data-point-bandeau hidden>
+    <span class="point-bandeau-label">Le point mercato du vendredi</span>
+    <span class="point-bandeau-texte">Les coups de la semaine. <b>Vous auriez fait le même choix ?</b></span>
+    <span class="point-bandeau-action">Votez →</span>
+  </button>
   <div class="with-aside">
     <div class="main-col">
 
@@ -153,6 +194,12 @@
     </div>
   </div>
   <aside class="most-read most-read-bas" data-most-read="pro" aria-label="Les articles les plus lus"></aside>
+  <!-- LE RÉCAP PAR E-MAIL : coller le formulaire Brevo dans le <div data-recap-formulaire> ci-dessous.
+       Le bloc reste caché tant qu'il est vide. -->
+  <section class="recap" data-recap hidden>
+    <div><b>Le récap d'Iris par e-mail</b><p>L'essentiel de la semaine, chaque lundi. Désinscription en un clic.</p></div>
+    <div data-recap-formulaire></div>
+  </section>
 </section>
 
 <!-- ================= DANS NOS VIES (grand public) ================= -->
@@ -334,12 +381,12 @@
   <p class="rule">Liens externes : les articles s'ouvrent sur le site de leur éditeur. Iris ne reprend ni leurs textes ni leurs images.</p>
 </section>
 
-<!-- ================= IRIS PLUS ================= -->
+<!-- ================= L'OBSERVATOIRE (rubrique de la famille IRIS observe ; ouverte par l'abonnement Observateur) ================= -->
 <section class="view" id="view-plus" data-view="plus">
   <div class="plus-bandeau">
-    <div class="plus-logo" aria-label="IRIS Plus"><span class="brand-word">IRIS</span><span class="plus-box">Plus</span></div>
+    <div class="plus-logo" aria-label="L'Observatoire d'IRIS"><span class="brand-word">IRIS</span><span class="plus-box">Observatoire</span></div>
     <div class="plus-intro">
-      <p class="plus-tagline">Prendre un temps d'avance sur la technologie.</p>
+      <p class="plus-tagline">Mesurer, vérifier, comprendre dans la durée.</p>
       <p class="plus-sous">Deux rendez-vous pour comprendre et explorer ce que la tech change, dès aujourd'hui et demain.</p>
     </div>
     <ul class="plus-rdv">
@@ -356,16 +403,16 @@
     </aside>
   </div>
 
-  <p class="rule">Iris Plus · inclus dans Premium. Mesures de la sonde Iris et sources publiques citées : rien n'est publié sans preuve, et aucun avis n'est donné.</p>
+  <p class="rule">L'Observatoire · avec l'abonnement Observateur, inclus dans Premium. Mesures de la sonde Iris et sources publiques citées : rien n'est publié sans preuve, et aucun avis n'est donné.</p>
 </section>
 
-<!-- Iris Plus : lecture d'un « Et si… ? » ou de la météo complète -->
+<!-- L'Observatoire : lecture d'un « Et si… ? » ou de la météo complète -->
 <section class="view" id="view-pluslecture" data-view="pluslecture">
   <div id="plus-lecture"></div>
   <section class="plus-teaser" data-acces="sans-plus">
     <h3 class="display-sm">La suite est réservée aux abonnés.</h3>
-    <p>Chaque dimanche, la météo de la semaine complète. Chaque mois, un « Et si… ? » pour réfléchir aux limites de la technologie. Iris Plus est inclus dans Premium.</p>
-    <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="plus">Passer à Iris Plus</button></div>
+    <p>Chaque dimanche, la météo de la semaine complète. Chaque mois, un « Et si… ? » pour réfléchir aux limites de la technologie. Avec l'abonnement Observateur, inclus dans Premium.</p>
+    <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Observateur</button></div>
   </section>
 </section>
 
@@ -385,6 +432,40 @@
   </div>
   <div class="report-list" id="rapports-liste"><p class="muted">Chargement des rapports…</p></div>
   <p class="rule">Les dossiers aident à documenter la surveillance d'un prestataire (DORA, NIS2). Ils ne remplacent ni une évaluation des risques, ni un audit, ni un avis juridique.</p>
+</section>
+
+<!-- ================= COMMENT ON TRAVAILLE (tiré de redaction/CHARTE.md) ================= -->
+<section class="view" id="view-methode" data-view="methode">
+  <div class="caption"><span class="cap-label">Comment on travaille</span><p>Les règles qu'Iris s'impose, pour que vous puissiez nous faire confiance.</p></div>
+  <div class="page-texte">
+    <h2 class="display-sm">Nos règles</h2>
+    <div class="regles">
+      <section><h3>Rien sans preuve</h3><p>On n'invente jamais un fait, un chiffre, une citation, une date ou une source. Chaque article cite ses sources avec un lien direct. Une information virale est vérifiée avant d'être reprise.</p></section>
+      <section><h3>Indépendants des fournisseurs</h3><p>Iris n'est jamais financé par les fournisseurs qu'il mesure. Aucun d'eux ne relit, ne commande ni ne paie un article.</p></section>
+      <section><h3>Ce que mesure la sonde</h3><p>Notre sonde interroge régulièrement les services d'IA, de l'extérieur, comme un client. Quand elle n'a rien mesuré, on l'écrit. Ses mesures sont indicatives : elles n'engagent pas les fournisseurs et ne remplacent pas leurs propres relevés.</p></section>
+      <section><h3>Les études et les sondages</h3><p>Les cabinets de conseil vendent souvent de l'IA. On cite leurs études à quatre conditions : on nomme qui parle, on donne la méthode, on ne présente jamais un sondage ou une prévision comme un fait, et on recoupe avec une source publique quand c'est possible.</p></section>
+      <section><h3>Le mercato de l'IA</h3><p>Seulement des annonces publiques et sourcées, jamais de rumeur. « Officiel » : annoncé par l'entreprise. « Presse » : rapporté par un média, que l'on nomme.</p></section>
+      <section><h3>La fiction est toujours signalée</h3><p>Les « Et si… ? » imaginent des scénarios pour réfléchir aux limites de la technologie. Ils sont toujours présentés comme de la fiction.</p></section>
+      <section><h3>Ce dont on ne parle pas</h3><p>Pas de politique, pas de faits divers, pas de conseils en Bourse. On n'expose jamais un particulier : ni nom, ni visage, ni compte personnel.</p></section>
+      <section><h3>Une IA aide, la rédaction décide</h3><p>Des brouillons sont préparés avec l'aide d'une intelligence artificielle. Rien n'est publié sans avoir été relu et choisi par la rédaction.</p></section>
+    </div>
+    <p class="rule">Ces règles viennent de notre charte éditoriale, que la rédaction applique chaque jour.</p>
+  </div>
+</section>
+
+<!-- ================= AIDE & CONTACT ================= -->
+<section class="view" id="view-aide" data-view="aide">
+  <div class="caption"><span class="cap-label">Aide &amp; contact</span><p>Les réponses aux questions les plus fréquentes.</p></div>
+  <div class="page-texte">
+    <div class="faq">
+      <details><summary>Comment recevoir les notifications ?</summary><p>Touchez la cloche en haut de la page, puis « Activer les notifications ». Sur iPhone, ajoutez d'abord Iris à l'écran d'accueil (bouton Partager, puis « Sur l'écran d'accueil ») et ouvrez Iris depuis son icône.</p></details>
+      <details><summary>C'est quoi, l'Iris Club ?</summary><p>Avec l'abonnement Observateur ou Premium, vous suivez vos fournisseurs d'IA (Mistral AI, OVHcloud, Scaleway…). Dès qu'une entreprise les rejoint ou les quitte, Iris vous prévient. Vous voyez aussi les résultats des votes du point mercato.</p></details>
+      <details><summary>Quelle différence entre Observateur et Premium ?</summary><p>Observateur ouvre L'Observatoire : la météo de la semaine, les « Et si… ? », et l'Iris Club. Premium ajoute la famille « IRIS anticipe » : Ma Météo heure par heure, les alertes, les indicateurs et les rapports.</p></details>
+      <details><summary>Que sait Iris de moi ?</summary><p>Presque rien. Vos réglages (formule, fournisseurs suivis, temps de lecture) restent dans votre navigateur. Pour les notifications, nous gardons seulement l'adresse technique de votre appareil, les sujets et les fournisseurs choisis. Pour les votes, un identifiant tiré au hasard, sans lien avec vous.</p></details>
+      <details><summary>D'où viennent les mesures ?</summary><p>De notre sonde, qui interroge les services d'IA de l'extérieur. Voir <a href="#methode">Comment on travaille</a>.</p></details>
+    </div>
+    <p class="contact" data-contact hidden>Une question, une erreur à signaler ? Écrivez-nous : <a data-contact-lien href="#"></a></p>
+  </div>
 </section>
 
 </main>
