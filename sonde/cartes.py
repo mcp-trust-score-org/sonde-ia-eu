@@ -133,8 +133,8 @@ def dessiner(x: dict, image_entete: Path) -> Image.Image:
     else:
         etiquette = "SIGNE AVEC"
     d.text((MARGE, y + 10), etiquette, font=f_eti, fill=ROUGE)
-    # Sur la carte, la destination en court : « Claude (Anthropic, États-Unis) » → « Claude (Anthropic) »
-    pour = re.sub(r"\(([^,()]+),[^()]*\)", r"(\1)", str(x.get("pour", "")))
+    # La destination en entier, pays compris : « GLM-5.3 (Z.ai, Chine) ». Le pays fait souvent le sujet.
+    pour = str(x.get("pour", ""))
     px = MARGE + d.textlength(etiquette, font=f_eti) + 24
     f_pour = _ajuster(d, pour, "BarlowCondensed-Bold.ttf", 54, L - MARGE - px - 36, 36)
     pw = d.textlength(pour, font=f_pour)
