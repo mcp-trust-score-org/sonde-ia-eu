@@ -650,7 +650,8 @@ def _parle_de(sujet: str, titre: str) -> bool:
     return False
 
 
-def fiche_tous_connectes(tend: dict, deja: set, n: int = 25, en_ligne: list[str] | None = None) -> dict:
+def fiche_tous_connectes(tend: dict, deja: set, n: int = 25, en_ligne: list[str] | None = None,
+                         rdv: list[dict] | None = None) -> dict:
     """Ce qui occupe les gens, avec les titres de presse qui en parlent (seules sources de faits).
     Les sujets déjà en ligne dans la rubrique sont écartés : pas deux fois GTA VI sur la même page."""
     presse = tend.get("presse") or []
@@ -669,6 +670,8 @@ def fiche_tous_connectes(tend: dict, deja: set, n: int = 25, en_ligne: list[str]
         fiche["ecartes_hors_ligne"] = len(presse) - len(gardes)
     if en_ligne:
         fiche["deja_en_ligne"] = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)).strip() for t in en_ligne]
+    if rdv:
+        fiche["rendez_vous_du_calendrier"] = rdv
     return fiche
 
 
@@ -692,9 +695,10 @@ def media_de(url: str) -> str:
     return hote or "lien"
 
 
-def lire_panier(racine) -> list[dict]:
+def lire_panier(racine, pour: str = "detour") -> list[dict]:
     """Les trouvailles collées à la main dans redaction/panier.yaml (« pour: detour » par défaut).
-    Les « idées » (pour: idee) ne sont pas proposées automatiquement : elles restent un pense-bête."""
+    Les « idées » (pour: idee) ne sont pas proposées automatiquement : elles restent un pense-bête.
+    « pour: tous_connectes » : une étude gardée pour un rendez-vous du calendrier (champ rendez_vous)."""
     try:
         import yaml
         brut = yaml.safe_load((racine / "redaction" / "panier.yaml").read_text(encoding="utf-8")) or {}
@@ -703,11 +707,61 @@ def lire_panier(racine) -> list[dict]:
     sortie = []
     for x in brut.get("liens") or []:
         x = {"url": x} if isinstance(x, str) else dict(x or {})
-        if not str(x.get("url", "")).startswith("http") or (x.get("pour") or "detour") != "detour":
+        if not str(x.get("url", "")).startswith("http") or (x.get("pour") or "detour") != pour:
             continue
         sortie.append({"url": x["url"].strip(), "media": x.get("media") or media_de(x["url"]),
                        "titre": x.get("titre"), "note": x.get("note"), "langue": x.get("langue", "français"),
-                       "date": None, "panier": True})
+                       "date": None, "panier": True, **({"rendez_vous": x["rendez_vous"]} if x.get("rendez_vous") else {})})
+    return sortie
+
+
+def lire_calendrier(racine) -> list[dict]:
+    """Les rendez-vous de redaction/calendrier.yaml (dates en AAAA-MM-JJ, mots en expression régulière)."""
+    from datetime import date as _date
+    try:
+        import yaml
+        brut = yaml.safe_load((racine / "redaction" / "calendrier.yaml").read_text(encoding="utf-8")) or {}
+    except (OSError, ValueError, ImportError):
+        return []
+    sortie = []
+    for x in brut.get("rendez_vous") or []:
+        try:
+            debut = x["debut"] if isinstance(x["debut"], _date) else _date.fromisoformat(str(x["debut"]))
+            fin = x.get("fin") or debut
+            fin = fin if isinstance(fin, _date) else _date.fromisoformat(str(fin))
+            motif = re.compile(x["mots"], re.I) if x.get("mots") else None
+        except (KeyError, ValueError, TypeError, re.error):
+            continue
+        sortie.append({**x, "debut": debut, "fin": fin, "veille": int(x.get("veille", 14)), "_motif": motif})
+    return sortie
+
+
+def rendez_vous(calendrier: list[dict], jour, horizon: int | None = None) -> list[dict]:
+    """Les rendez-vous en cours ou qui approchent (dans leur période de veille, ou dans « horizon » jours).
+    Chacun avec sa phase : « avant » (dans N jours) ou « pendant »."""
+    jour = jour.date() if hasattr(jour, "date") and callable(jour.date) else jour
+    sortie = []
+    for r in calendrier:
+        avance = r["veille"] if horizon is None else max(horizon, r["veille"])
+        if (r["debut"] - jour).days <= avance and jour <= r["fin"]:
+            phase = "pendant" if r["debut"] <= jour else "avant"
+            sortie.append({**r, "phase": phase, "dans_jours": max((r["debut"] - jour).days, 0)})
+    return sorted(sortie, key=lambda r: r["debut"])
+
+
+def fiche_rendez_vous(actifs: list[dict], presse: list[dict], etudes: list[dict]) -> list[dict]:
+    """Pour la fiche du rédacteur : chaque rendez-vous, les titres de presse qui en parlent, les études du panier."""
+    sortie = []
+    for r in actifs:
+        lies = [p for p in presse if r["_motif"] and r["_motif"].search(p.get("titre") or "") and not hors_ligne(p["url"])][:4]
+        siennes = [e for e in etudes if e.get("rendez_vous") == r["id"]]
+        sortie.append({"rendez_vous": r["nom"], "phase": r["phase"],
+                       **({"dans_jours": r["dans_jours"]} if r["phase"] == "avant" else {}),
+                       "dates": f"du {r['debut'].isoformat()} au {r['fin'].isoformat()}" + (" (à confirmer)" if r.get("a_confirmer") else ""),
+                       "angle": r.get("angle"), "ou_chercher": r.get("etudes"),
+                       "titres_de_presse": [{"titre": p["titre"], "media": p["media"], "url": p["url"]} for p in lies],
+                       "etudes_du_panier": [{"titre": e.get("titre") or e.get("note"), "media": e["media"], "url": e["url"],
+                                             "note": e.get("note")} for e in siennes]})
     return sortie
 
 
@@ -746,9 +800,10 @@ def _brouillon(redacteur, consigne, fiche, rubrique, format_, extra_format="", c
     return {}, "fiche", ["Pas de rédacteur disponible : fiche à rédiger à la main."]
 
 
-def _tous_connectes(redacteur, client, tend, deja, tc, jour, images, lecture, en_ligne=None) -> dict:
+def _tous_connectes(redacteur, client, tend, deja, tc, jour, images, lecture, en_ligne=None, rdv=None) -> dict:
     en_ligne = en_ligne or []
-    fiche = fiche_tous_connectes(tend, deja.get("tous_connectes", set()), en_ligne=[x["titre"] for x in en_ligne])
+    fiche = fiche_tous_connectes(tend, deja.get("tous_connectes", set()), en_ligne=[x["titre"] for x in en_ligne],
+                                 rdv=[r for r in rdv or [] if r["phase"] == "pendant" or r.get("dans_jours", 99) <= 3])
     aujourd_hui = date_en_toutes_lettres(jour)
     if not fiche["tendances_wikipedia"] and not fiche["presse_grand_public"]:
         return {"rubrique": "tous_connectes", "auteur": "fiche", "article": {}, "fiche": fiche,
@@ -766,7 +821,10 @@ def _tous_connectes(redacteur, client, tend, deja, tc, jour, images, lecture, en
             "Il faut au moins un article de presse de la fiche qui en parle, et la technologie doit être DANS ces "
             "articles (une appli, un compte, un réseau, une panne, un écran…) : si tu dois la supposer, le sujet ne "
             "passe pas le test. Écarte les affaires judiciaires ou politiques qui visent une personne nommée. "
-            "Ne choisis jamais un sujet de la liste « deja_en_ligne » : il est déjà sur la page. Applique les trois questions "
+            "Ne choisis jamais un sujet de la liste « deja_en_ligne » : il est déjà sur la page. "
+            "Si la fiche contient « rendez_vous_du_calendrier » (un moment où tout le monde se sert de la technologie "
+            "en même temps : achats de Noël, soldes, Parcoursup…), préfère-le, mais SEULEMENT si un titre de presse "
+            "ou une étude du panier de ce rendez-vous en parle : la date seule n'est pas une preuve. Applique les trois questions "
             "de la charte (section 3) et ses exclusions : faits divers criminels, affaires judiciaires ou politiques visant "
             "une personne nommée, technologie en simple décor. Mieux vaut aucun sujet qu'un sujet hors ligne. "
             "Réponds : {\"sujet\": \"…\", \"technologie\": \"ce qui lâche, sature, change les règles ou surprend\", "
@@ -782,6 +840,8 @@ def _tous_connectes(redacteur, client, tend, deja, tc, jour, images, lecture, en
     connus = {x["url"]: x for x in fiche["presse_grand_public"]}
     for t in fiche["tendances_wikipedia"]:
         connus.update({x["url"]: x for x in t["titres_de_presse"]})
+    for r in fiche.get("rendez_vous_du_calendrier") or []:
+        connus.update({x["url"]: x for x in r["titres_de_presse"] + r["etudes_du_panier"]})
     urls = [u for u in choix.get("urls") or [] if u in connus]   # jamais un lien inventé
     # 2) Lire les articles
     lus = _lire_sources(client, [connus[u] for u in urls], lecture) if lecture.get("actif", True) else \
@@ -1032,9 +1092,14 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
 
         # ---- Tous connectés : 1) choisir le sujet, 2) lire les articles, 3) écrire
         tc = rythme.get("tous_connectes") or {}
+        actifs = rendez_vous(lire_calendrier(racine), jour, horizon=21)
+        etudes = lire_panier(racine, "tous_connectes")
+        rdv = fiche_rendez_vous(actifs, tend.get("presse") or [], etudes)
+        etat["rendez_vous"] = rdv
         if jour.weekday() in tc.get("jours", [0, 2, 4, 5]):
             propositions.append(_tous_connectes(redacteur, client, tend, deja, tc, jour, images, lecture,
-                                                titres_en_ligne(racine, "tous_connectes")))
+                                                titres_en_ligne(racine, "tous_connectes"),
+                                                [r for r in rdv if r["phase"] == "pendant" or r.get("dans_jours", 99) <= 3]))
 
         # ---- Le Détour
         dt = rythme.get("detour") or {}
@@ -1070,7 +1135,8 @@ def enregistrer(etat: dict, statut: str) -> dict:
     sortie = {"date": etat["jour"].date().isoformat(), "genere_le": etat["maintenant"].isoformat(timespec="seconds"),
               "statut": statut, "propositions": etat["propositions"], "reserve_une": etat["reserve_une"],
               "sources_tendances": etat["tend"].get("sources"), "journal_redacteur": etat["redacteur"].journal,
-              "pistes_reflexion": etat.get("pistes") or [], "marches_publics": etat.get("marches") or []}
+              "pistes_reflexion": etat.get("pistes") or [], "marches_publics": etat.get("marches") or [],
+              "rendez_vous": etat.get("rendez_vous") or []}
     if etat.get("erreur"):
         sortie["erreur"] = etat["erreur"]
     dossier = etat["racine"] / "redaction" / "propositions"
@@ -1148,6 +1214,21 @@ def en_markdown(s: dict) -> str:
               for j in s["journal_redacteur"]] + [""]
     if s.get("erreur"):
         l += ["## Erreur", "", "```", s["erreur"], "```", ""]
+    if s.get("rendez_vous"):
+        l += ["## Le calendrier de Tous connectés", "",
+              "_Les rendez-vous où tout le monde se sert de la technologie en même temps (`redaction/calendrier.yaml`). "
+              "Une étude trouvée : collez-la dans `redaction/panier.yaml` avec `pour: tous_connectes` et `rendez_vous: <id>`. "
+              "Le rédacteur ne le choisit que si la presse ou une étude en parle._", ""]
+        for r in s["rendez_vous"]:
+            quand = "**en cours**" if r["phase"] == "pendant" else f"dans {r['dans_jours']} jour{'s' if r['dans_jours'] > 1 else ''}"
+            l.append(f"- **{r['rendez_vous']}** · {quand} · {r['dates']}")
+            l.append(f"  Angle : {r.get('angle') or '…'}")
+            if r.get("etudes_du_panier"):
+                l += [f"  Étude du panier : [{e['titre'] or e['media']}]({e['url']})" for e in r["etudes_du_panier"]]
+            else:
+                l.append("  ⚠ Aucune étude dans le panier" + (f" : chercher {r['ou_chercher']}" if r.get("ou_chercher") else "."))
+            l += [f"  Presse : [{p['titre']}]({p['url']}) ({p['media']})" for p in r["titres_de_presse"][:2]]
+        l.append("")
     if s.get("pistes_reflexion"):
         l += ["## Sujets qui font réfléchir (pistes pour Iris Plus ou un « Et si… ? »)", "",
               "_Repérés automatiquement : des articles qui touchent à plusieurs débats sur nos dépendances. "
