@@ -108,7 +108,7 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
       <span>Talk to IRIS' data</span><i class="prem-dot" title="Premium">★</i>
     </button>
-    <span class="avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 18.2c1.4-2 3.3-3 5.5-3s4.1 1 5.5 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+    <a href="#profil" class="avatar" aria-label="Mon profil" title="Mon profil"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 18.2c1.4-2 3.3-3 5.5-3s4.1 1 5.5 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
   </div>
 </header>
 
@@ -206,6 +206,13 @@
 <!-- ================= ARTICLE (rempli par main.js) ================= -->
 <section class="view" id="view-article" data-view="article">
   <div id="article"></div>
+</section>
+
+<!-- ================= MON PROFIL (rempli par main.js) =================
+     Version démo : ni compte ni paiement pour l'instant. La formule, l'Iris Club et les notifications marchent
+     pour de vrai sur l'appareil (ils passent par la cloche) ; le nom et l'e-mail restent dans le navigateur. -->
+<section class="view" id="view-profil" data-view="profil">
+  <div class="profil" id="profil"></div>
 </section>
 
 <!-- ================= 02 — MA MÉTÉO ================= -->

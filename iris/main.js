@@ -396,7 +396,7 @@ try { savedPlan = localStorage.getItem("iris-plan") || "standard"; } catch (e) {
 setPlan(savedPlan);
 
 /* ---------- Navigation par onglets (hash) ---------- */
-const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "meteo", "alertes", "indicateurs", "detour", "rapports"];
+const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "meteo", "alertes", "indicateurs", "detour", "rapports", "profil"];
 // Compte une lecture d'article pour le tableau de pilotage (une fois par article et par visite, sans rien
 // savoir du lecteur). Rien n'est compté pour les pages de pilotage ou les rubriques.
 function compterLecture(hash) {
@@ -1572,4 +1572,146 @@ function rendrePoint(d, resultats) {
     else if (q.get("mercato") === "1") ouvrir();
   }).catch(() => {});
 })();
+
+/* ---------- Mon profil (#profil) ----------
+   La page de l'abonné : sa formule, son Iris Club, ses notifications, son compte. Version démo : il n'y a pas
+   encore de compte ni de paiement. Les réglages passent par la cloche (mêmes boutons, même enregistrement),
+   le nom et l'e-mail restent dans ce navigateur. Quand on s'abonne depuis un bouton « Passer à… », on arrive ici. */
+const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+(function profil() {
+  const el = document.getElementById("profil");
+  if (!el) return;
+  const lire = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") ?? d; } catch (e) { return d; } };
+  const ecrire = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* navigation privée */ } };
+  const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const NOMS = Object.fromEntries([...document.querySelectorAll("[data-club]")].map((c) => [c.dataset.club, c.closest("label").textContent.trim()]));
+  const INCLUS = [
+    ["L'Iris Club : suivre mes fournisseurs", "plus"],
+    ["Les résultats du vote du point mercato", "plus"],
+    ["La météo de la semaine, chaque dimanche", "plus"],
+    ["Chaque « Et si… ? » du mois", "plus"],
+    ["Ma Météo : mes fournisseurs heure par heure", "premium"],
+    ["Ce que la sonde a mesuré, dans chaque article", "premium"],
+  ];
+  let mercato = null, confirmer = false, message = "";
+  frais("mercato.json").then((r) => (r.ok ? r.json() : null)).then((d) => { mercato = d; rendre(); }).catch(() => {});
+
+  function dernierMouvement(suivis) {
+    const liste = (mercato && mercato.transferts) || [];
+    const noms = suivis.map((s) => (NOMS[s] || s).toLowerCase().replace(/ ai$/, ""));
+    return liste.find((m) => {
+      const t = `${m.pour || ""} ${(m.quitte || []).join(" ")}`.toLowerCase();
+      return noms.some((n) => t.includes(n));
+    });
+  }
+
+  function rendre() {
+    const plan = document.body.dataset.plan || "standard";
+    const abonne = plan !== "standard";
+    const premium = plan === "premium";
+    const cloche = document.querySelector("[data-cloche]");
+    const notifs = !!(cloche && cloche.classList.contains("on"));
+    const sujets = lire("iris-sujets", ["articles"]);
+    const suivis = lire("iris-fournisseurs", []);
+    const moi = lire("iris-profil", {});
+    const initiales = (moi.nom || "").split(/\s+/).filter(Boolean).slice(0, 2).map((m) => m[0].toUpperCase()).join("") || "?";
+    let bienvenue = false;
+    try { bienvenue = sessionStorage.getItem("iris-bienvenue") === "1"; } catch (e) { /* rien */ }
+    const formule = (id, nom, sous) => `<button type="button" class="pf-formule${plan === id ? " on" : ""}" data-pf-plan="${id}" aria-pressed="${plan === id}">
+        <b>${nom}</b><span>${plan === id ? "✓ Ma formule" : sous}</span></button>`;
+    const interrupteur = (attr, valeur, titre, detail, actif, cache) => cache ? "" : `<button type="button" class="pf-ligne" role="switch" aria-checked="${actif}" ${attr}="${valeur}">
+        <span><b>${titre}</b><small>${detail}</small></span><i class="pf-switch" aria-hidden="true"></i></button>`;
+    const mvt = abonne && suivis.length ? dernierMouvement(suivis) : null;
+
+    el.innerHTML = `
+      ${bienvenue && abonne ? `<div class="pf-bienvenue" role="status"><p><b>Bienvenue dans l'Iris Club.</b> Votre abonnement est actif. Choisissez vos fournisseurs : Iris vous prévient dès qu'il se passe quelque chose chez eux.</p>
+        <button type="button" data-pf-fermer aria-label="Fermer le message">✕</button></div>` : ""}
+      <div class="pf-tete">
+        <div class="pf-initiales" aria-hidden="true">${esc(initiales)}</div>
+        <div>
+          <span class="pf-badge">${abonne ? `Iris Club · ${premium ? "Premium" : "Iris Plus"}` : "Lecteur Standard"}</span>
+          <h1 class="pf-nom">${esc(moi.nom || "Mon profil")}</h1>
+          <p class="pf-depuis">${abonne && moi.depuis ? `Membre depuis ${esc(moi.depuis)}` : "Version de démonstration : le compte et le paiement arrivent bientôt."}</p>
+        </div>
+      </div>
+
+      <h2 class="pf-h2">Ma formule</h2>
+      <div class="pf-formules">${formule("plus", "Iris Plus", "La lecture")}${formule("premium", "Premium", "La version pro")}</div>
+      <ul class="pf-inclus">${INCLUS.map(([t, niveau]) => {
+        const ok = abonne && (niveau === "plus" || premium);
+        return `<li class="${ok ? "ok" : ""}"><i aria-hidden="true">${ok ? "✓" : "—"}</i>${t}</li>`;
+      }).join("")}</ul>
+
+      ${abonne ? `
+      <div class="pf-h2-ligne"><h2 class="pf-h2">Mes fournisseurs</h2><span>${suivis.length ? `${suivis.length} suivi${suivis.length > 1 ? "s" : ""}` : ""}</span></div>
+      <div class="pf-club">${Object.entries(NOMS).map(([id, nom]) => `<button type="button" class="pf-chip${suivis.includes(id) ? " on" : ""}" data-pf-club="${id}" aria-pressed="${suivis.includes(id)}">${esc(nom)}</button>`).join("")}</div>
+      <p class="pf-note">${notifs ? (mvt ? `Dernier mouvement chez vos fournisseurs : <b>${esc(mvt.entreprise)}</b> ${(mvt.quitte || []).length ? "passe à" : "signe avec"} ${esc(mvt.pour)}.` : "Vous êtes prévenu dès qu'une entreprise les rejoint ou les quitte.") : "Activez les notifications pour suivre vos fournisseurs."}</p>
+      ${premium ? `<a class="pf-carte" href="#meteo"><span><b>Ma Météo</b><small>L'état de mes fournisseurs, heure par heure.</small></span><i aria-hidden="true">›</i></a>` : ""}` : ""}
+
+      <h2 class="pf-h2">Mes notifications</h2>
+      <div class="pf-bloc">
+        ${interrupteur("data-pf-activer", "1", "Les nouveaux articles", "À la une, Tous connectés, le Détour, le mercato.", notifs)}
+        ${interrupteur("data-pf-sujet", "plus", "Iris Plus", "La météo du dimanche, les « Et si… ? ».", notifs && sujets.includes("plus"), !abonne)}
+        ${interrupteur("data-pf-sujet", "alertes", "Les alertes de la sonde", "Une panne ou un ralentissement, dès que la sonde le voit.", notifs && sujets.includes("alertes"), !premium)}
+      </div>
+      <p class="pf-note" role="status">${esc(message) || (notifs ? "✓ Activées sur cet appareil." : "Désactivées sur cet appareil.")}</p>
+
+      <h2 class="pf-h2">Mon compte</h2>
+      <form class="pf-bloc pf-compte" data-pf-compte>
+        <label><span>Nom</span><input name="nom" type="text" autocomplete="name" value="${esc(moi.nom || "")}" placeholder="Prénom Nom" /></label>
+        <label><span>E-mail</span><input name="email" type="email" autocomplete="email" value="${esc(moi.email || "")}" placeholder="vous@exemple.fr" /></label>
+        <p class="pf-note">Gardés dans ce navigateur seulement. Bientôt : connexion par un lien envoyé par e-mail, sans mot de passe, et vos factures.</p>
+      </form>
+      ${abonne ? `<button type="button" class="pf-desabo" data-pf-desabo>${confirmer ? "Confirmer : repasser en Standard" : "Se désabonner"}</button>` : ""}
+      <p class="pf-pied">Iris n'est jamais financé par les fournisseurs qu'il mesure. Vos choix de fournisseurs restent privés.</p>`;
+  }
+
+  const plusTard = () => { rendre(); setTimeout(rendre, 800); setTimeout(rendre, 2500); };
+  el.addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    message = "";
+    const notifs = !!document.querySelector("[data-cloche].on");
+    if (b.dataset.pfPlan) {
+      const moi = lire("iris-profil", {});
+      if (!moi.depuis) ecrire("iris-profil", { ...moi, depuis: `${MOIS_PROFIL[new Date().getMonth()]} ${new Date().getFullYear()}` });
+      setPlan(b.dataset.pfPlan); confirmer = false;
+    } else if (b.hasAttribute("data-pf-fermer")) {
+      try { sessionStorage.removeItem("iris-bienvenue"); } catch (err) { /* rien */ }
+    } else if (b.hasAttribute("data-pf-desabo")) {
+      if (confirmer) { setPlan("standard"); confirmer = false; message = "Vous êtes repassé en Standard."; }
+      else confirmer = true;
+    } else if (b.dataset.pfClub || b.dataset.pfSujet) {
+      if (!notifs) { message = "Activez d'abord les nouveaux articles : c'est ce qui permet à Iris de vous prévenir."; }
+      else {
+        const cible = document.querySelector(b.dataset.pfClub ? `[data-club="${b.dataset.pfClub}"]` : `[data-push-sujet="${b.dataset.pfSujet}"]`);
+        if (cible) cible.click();
+      }
+    } else if (b.hasAttribute("data-pf-activer")) {
+      const action = document.querySelector("[data-push-activer]");
+      if (action && !action.hidden) action.click();
+      else message = "Ce navigateur ne permet pas les notifications. Sur iPhone : Partager → « Sur l'écran d'accueil », puis ouvrez Iris depuis l'icône.";
+    }
+    plusTard();
+  });
+  el.addEventListener("change", (e) => {
+    const f = e.target.closest("[data-pf-compte]");
+    if (!f) return;
+    ecrire("iris-profil", { ...lire("iris-profil", {}), nom: f.nom.value.trim().slice(0, 80), email: f.email.value.trim().slice(0, 120) });
+    rendre();
+  });
+  el.addEventListener("submit", (e) => e.preventDefault());
+  // S'abonner depuis un bouton « Passer à Iris Plus / en Premium » : on arrive sur son profil, avec un mot d'accueil.
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-set-plan]");
+    if (!b || b.closest(".plan-switch") || b.dataset.setPlan === "standard" || document.body.dataset.plan !== "standard") return;
+    const moi = lire("iris-profil", {});
+    if (!moi.depuis) ecrire("iris-profil", { ...moi, depuis: `${MOIS_PROFIL[new Date().getMonth()]} ${new Date().getFullYear()}` });
+    try { sessionStorage.setItem("iris-bienvenue", "1"); } catch (err) { /* rien */ }
+    setTimeout(() => { location.hash = "profil"; }, 0);
+  }, true);
+  window.addEventListener("hashchange", () => { if (location.hash === "#profil") plusTard(); });
+  rendre();
+})();
+
 if (typeof module !== "undefined") module.exports = { rendreMercato, rendrePoint, idMercato, deLaSemaine };

@@ -1047,3 +1047,54 @@ body.ess-ouvert { overflow: hidden; }
 .series-prec { margin: 10px 0 0; font-size: 14px; }
 .series-prec a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .series-prec a:hover { color: var(--yellow); }
+
+/* ================= Mon profil (#profil) ================= */
+.avatar { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; border-radius: 50%; }
+.avatar:hover svg, .avatar:focus-visible svg { color: var(--yellow); }
+.profil { max-width: 560px; margin: 0 auto; padding: 28px 20px 64px; }
+.pf-bienvenue { display: flex; gap: 12px; align-items: flex-start; background: var(--yellow); color: var(--bg); border-radius: 14px; padding: 14px 16px; margin-bottom: 22px; }
+.pf-bienvenue p { margin: 0; font-size: 15px; line-height: 1.45; }
+.pf-bienvenue button { flex-shrink: 0; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgba(0,0,0,.12); color: var(--bg); font-size: 16px; cursor: pointer; }
+.pf-tete { display: flex; align-items: center; gap: 16px; }
+.pf-initiales { flex-shrink: 0; width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--yellow); background: var(--panel-2); display: flex; align-items: center; justify-content: center; font-family: var(--f-display); font-weight: 800; font-size: 26px; color: var(--cream); }
+.pf-badge { display: inline-block; background: var(--yellow); color: var(--bg); font-family: var(--f-display); font-weight: 800; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; padding: 2px 7px; }
+.pf-nom { margin: 6px 0 0; font-family: var(--f-display); font-weight: 800; font-size: 34px; line-height: 1; text-transform: uppercase; color: var(--cream); }
+.pf-depuis { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+.pf-h2 { margin: 30px 0 10px; font-family: var(--f-display); font-weight: 800; font-size: 24px; text-transform: uppercase; color: var(--cream); }
+.pf-h2-ligne { display: flex; align-items: baseline; justify-content: space-between; }
+.pf-h2-ligne span { color: var(--muted); font-size: 14px; }
+.pf-formules { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pf-formule { min-height: 64px; text-align: left; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; }
+.pf-formule b { display: block; font-family: var(--f-display); font-weight: 800; font-size: 22px; text-transform: uppercase; line-height: 1; }
+.pf-formule span { display: block; margin-top: 5px; font-size: 13px; font-weight: 600; }
+.pf-formule.on { background: var(--yellow); border-color: var(--yellow); color: var(--bg); }
+.pf-inclus { list-style: none; margin: 12px 0 0; padding: 0; }
+.pf-inclus li { display: flex; gap: 10px; padding: 5px 0; color: var(--muted); font-size: 15px; }
+.pf-inclus li i { width: 16px; font-style: normal; }
+.pf-inclus li.ok { color: var(--text); }
+.pf-inclus li.ok i { color: var(--yellow); }
+.pf-club { display: flex; flex-wrap: wrap; gap: 8px; }
+.pf-chip { min-height: 40px; padding: 8px 14px; border-radius: 99px; border: 1.5px solid var(--line); background: var(--panel); color: var(--text); font: 600 14px var(--f-body); cursor: pointer; }
+.pf-chip.on { background: var(--yellow); border-color: var(--yellow); color: var(--bg); }
+.pf-note { margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.pf-note b { color: var(--text); }
+.pf-carte { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; color: var(--text); text-decoration: none; }
+.pf-carte:hover { border-color: var(--yellow); }
+.pf-carte b, .pf-ligne b { display: block; color: var(--cream); }
+.pf-carte small, .pf-ligne small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+.pf-carte i { color: var(--yellow); font-style: normal; font-size: 22px; }
+.pf-bloc { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 2px 16px; }
+.pf-ligne { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 14px; min-height: 60px; padding: 8px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; color: inherit; text-align: left; font: 15px/1.3 var(--f-body); cursor: pointer; }
+.pf-ligne:last-child { border-bottom: 0; }
+.pf-switch { position: relative; flex-shrink: 0; width: 46px; height: 28px; border-radius: 99px; background: #3A3A3A; }
+.pf-switch::after { content: ""; position: absolute; top: 4px; left: 4px; width: 20px; height: 20px; border-radius: 50%; background: #BDBDBD; transition: left .15s; }
+.pf-ligne[aria-checked="true"] .pf-switch { background: var(--yellow); }
+.pf-ligne[aria-checked="true"] .pf-switch::after { left: 22px; background: var(--bg); }
+.pf-compte { padding: 12px 16px 14px; }
+.pf-compte label { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; color: var(--muted); font-size: 13px; }
+.pf-compte input { min-height: 44px; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: 15px var(--f-body); }
+.pf-compte input:focus { outline: 2px solid var(--yellow); outline-offset: 1px; }
+.pf-compte .pf-note { margin: 0; font-size: 13px; }
+.pf-desabo { display: block; width: 100%; min-height: 48px; margin-top: 18px; border-radius: 99px; border: 1px solid #3A3A3A; background: transparent; color: var(--grey); font: 600 15px var(--f-body); cursor: pointer; }
+.pf-desabo:hover { border-color: var(--red); color: var(--red); }
+.pf-pied { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
