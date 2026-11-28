@@ -1,0 +1,148 @@
+# Le calendrier de Tous connectés
+# -------------------------------
+# Les rendez-vous où tout le monde se sert de la technologie au même moment (achats, inscriptions, départs…).
+# Quelques jours avant (« veille », 14 jours par défaut), le rédacteur les voit arriver :
+#   - la page des propositions les annonce, avec les études à aller chercher ;
+#   - pendant le rendez-vous, il le préfère aux autres tendances, SI la presse ou une étude du panier en parle.
+# Un rendez-vous n'est jamais un article à lui seul : il faut une preuve (charte, section 3).
+#
+# Pour donner une étude au rédacteur : colle-la dans redaction/panier.yaml avec
+#   pour: tous_connectes
+#   rendez_vous: noel        (l'identifiant ci-dessous)
+#
+# Champs : id, nom, debut, fin (AAAA-MM-JJ), veille (jours), angle, mots (pour reconnaître la presse),
+#          etudes (où chercher les chiffres), a_confirmer (dates pas encore officielles).
+# À mettre à jour chaque automne pour l'année suivante.
+
+rendez_vous:
+  - id: cyber-monday
+    nom: "Cyber Monday"
+    debut: 2026-11-30
+    fin: 2026-11-30
+    veille: 3
+    angle: "La suite du Black Friday : les promos qui reviennent, les colis qui s'accumulent, les avis en ligne qu'on lit (ou pas)."
+    mots: 'cyber ?monday'
+    etudes: "Fevad, Médiamétrie, communiqués des transporteurs (La Poste, Colissimo)."
+
+  - id: noel
+    nom: "Les achats de Noël et les cadeaux connectés"
+    debut: 2026-12-01
+    fin: 2026-12-24
+    angle: "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24."
+    mots: 'no[ëe]l.{0,60}(cadeau|jouet|achat|livraison|connect)|(cadeau|jouet)s? connect|jouets?.{0,40}(appli|wi-?fi|bluetooth|donn[ée]es)'
+    etudes: "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie."
+
+  - id: parcoursup-carte
+    nom: "Parcoursup : ouverture de la carte des formations"
+    debut: 2026-12-17
+    fin: 2026-12-20
+    veille: 7
+    angle: "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour."
+    mots: 'parcoursup'
+    etudes: "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr."
+
+  - id: revente-cadeaux
+    nom: "Le lendemain de Noël : la revente des cadeaux"
+    debut: 2026-12-25
+    fin: 2026-12-31
+    veille: 5
+    angle: "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés)."
+    mots: '(revente|revendre|revendu).{0,40}cadeaux?|cadeaux?.{0,40}(revente|revendu|vinted|leboncoin|ebay)'
+    etudes: "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper."
+
+  - id: nouvel-an
+    nom: "Minuit du Nouvel An : les réseaux mobiles à l'épreuve"
+    debut: 2026-12-31
+    fin: 2027-01-02
+    veille: 5
+    angle: "Tout le monde envoie ses vœux à la même minute : ce que les opérateurs prévoient, et ce qui sature."
+    mots: '(nouvel an|r[ée]veillon|minuit).{0,60}(r[ée]seau|sms|messages?|op[ée]rateur|satur)'
+    etudes: "Communiqués des opérateurs (Orange, SFR, Bouygues Telecom, Free) sur le trafic du réveillon."
+
+  - id: soldes-hiver
+    nom: "Les soldes d'hiver"
+    debut: 2027-01-06
+    fin: 2027-02-02
+    veille: 10
+    angle: "Les soldes se jouent sur le téléphone : ventes privées par appli, prix qui changent, faux sites de soldes."
+    mots: 'soldes'
+    etudes: "Fevad, ministère de l'Économie (règles des soldes), DGCCRF (faux sites, arnaques)."
+
+  - id: parcoursup-voeux
+    nom: "Parcoursup : les inscriptions et les vœux"
+    debut: 2027-01-18
+    fin: 2027-03-11
+    veille: 7
+    angle: "Les lettres de motivation écrites avec une IA, la plateforme dernier jour, la dépendance d'une génération à un seul site."
+    mots: 'parcoursup'
+    etudes: "Ministère de l'Enseignement supérieur, Onisep, enquêtes de L'Étudiant (à nommer, avec leur méthode)."
+
+  - id: saint-valentin
+    nom: "La Saint-Valentin et les applis de rencontre"
+    debut: 2027-02-07
+    fin: 2027-02-14
+    veille: 10
+    angle: "L'IA dans les applis de rencontre (profils, messages suggérés), les arnaques sentimentales, les réservations en ligne."
+    mots: 'saint[- ]valentin|applis? de rencontre|tinder|bumble|hinge|meetic|arnaques? sentimentales?|brouteurs?'
+    etudes: "Communiqués des applis (Match Group, Bumble), Cybermalveillance.gouv.fr (arnaques sentimentales)."
+
+  - id: impots
+    nom: "La déclaration de revenus en ligne"
+    debut: 2027-04-08
+    fin: 2027-06-10
+    a_confirmer: true
+    angle: "Tout un pays sur impots.gouv.fr, la déclaration automatique, les faux mails des impôts."
+    mots: 'imp[ôo]ts?\.gouv|d[ée]claration (de revenus|d.imp[ôo]ts?)'
+    etudes: "Direction générale des Finances publiques (calendrier officiel, chiffres de connexion), Cybermalveillance.gouv.fr."
+
+  - id: fete-des-meres
+    nom: "La fête des mères"
+    debut: 2027-05-24
+    fin: 2027-05-30
+    veille: 10
+    angle: "Le cadeau commandé la veille et livré à temps (ou pas), les cartes et vidéos faites avec une IA."
+    mots: 'f[êe]te des m[èe]res'
+    etudes: "Fevad, transporteurs."
+
+  - id: parcoursup-resultats
+    nom: "Parcoursup : les premières réponses"
+    debut: 2027-06-01
+    fin: 2027-06-05
+    veille: 7
+    angle: "Le matin où des centaines de milliers de familles actualisent la même page."
+    mots: 'parcoursup'
+    etudes: "Ministère de l'Enseignement supérieur."
+
+  - id: soldes-ete
+    nom: "Les soldes d'été"
+    debut: 2027-06-23
+    fin: 2027-07-20
+    veille: 10
+    angle: "Comme l'hiver, côté téléphone : applis, notifications, faux sites."
+    mots: 'soldes'
+    etudes: "Fevad, DGCCRF."
+
+  - id: vacances
+    nom: "Les départs en vacances"
+    debut: 2027-07-03
+    fin: 2027-08-31
+    angle: "Le GPS qui envoie tout le monde sur la même petite route, le forfait à l'étranger, les locations réservées sur une appli, le téléphone qu'on n'arrive pas à lâcher."
+    mots: '(d[ée]parts?|chass[ée]-crois[ée]|vacances).{0,60}(gps|waze|appli|r[ée]servation|itin[ée]ran|roaming|forfait|t[ée]l[ée]phone)|bison fut[ée]'
+    etudes: "Bison Futé (prévisions officielles), Arcep (itinérance), communiqués de Waze ou Google Maps."
+
+  - id: rentree
+    nom: "La rentrée scolaire"
+    debut: 2027-08-25
+    fin: 2027-09-10
+    veille: 10
+    angle: "L'espace numérique de travail qui sature le premier jour, les listes de fournitures commandées en ligne, le premier téléphone."
+    mots: 'rentr[ée]e.{0,60}(scolaire|num[ée]rique|ent\b|pronote|t[ée]l[ée]phone|portable|[ée]cran)|pronote'
+    etudes: "Ministère de l'Éducation nationale (date officielle : jeudi 2 septembre 2027), Arcom, Médiamétrie."
+
+  - id: black-friday-2027
+    nom: "Le Black Friday"
+    debut: 2027-11-26
+    fin: 2027-11-29
+    angle: "Déjà traité le 28 novembre 2026 : chercher un angle neuf (ce qui a changé en un an)."
+    mots: 'black friday'
+    etudes: "BCG, YouGov, Fevad (comme en 2026 : nommer, donner la méthode, recouper)."

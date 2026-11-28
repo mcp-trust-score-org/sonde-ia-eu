@@ -159,6 +159,13 @@ Puis : **Le bon réflexe** (3 conseils concrets, faisables tout de suite), les *
 
 **Le ton** : simple, concret, sans jargon, sans faire peur. On ne parle jamais de « vos fournisseurs » : le lecteur n'a pas Iris. Les données de la sonde n'apparaissent pas ici.
 
+**Le calendrier : les rendez-vous de tout le monde.** Certains moments reviennent chaque année et tout le monde y vit la même chose sur son écran : les achats de Noël, les soldes, Parcoursup, la Saint-Valentin, la déclaration d'impôts, les départs en vacances, la rentrée, le Black Friday. Ils sont notés dans `redaction/calendrier.yaml`, avec un angle et les études à chercher.
+- Quelques jours avant, la page des propositions les annonce : c'est le moment de trouver l'étude et de la coller dans le panier (`pour: tous_connectes`, `rendez_vous: <id>`).
+- Pendant le rendez-vous, le rédacteur le préfère aux autres tendances, **seulement si la presse ou une étude en parle**. La date seule n'est pas une preuve.
+- Les études suivent les règles de la section 1 : nommer le cabinet, donner la méthode, un sondage n'est pas un fait, recouper.
+- Le bon moment : le jour même ou le lendemain, quand tout le monde en parle (comme le Black Friday, publié le 28 novembre 2026).
+- Les dates « à confirmer » sont vérifiées sur un site officiel avant d'être écrites dans un article.
+
 **Deux angles pour un même événement** : quand un événement marche pour les deux éditions, on propose deux articles, l'histoire grand public ici et l'angle entreprise dans À la une, avec un lien de l'un à l'autre.
 
 ## 4. Le Détour : ailleurs dans les médias

@@ -8,6 +8,7 @@
 #   note  : ce que tu en penses, ou le sujet (aide le rédacteur, surtout si la page ne s'ouvre pas : vidéo, PDF)
 #   media : le nom à afficher, s'il n'est pas reconnu tout seul
 #   pour  : detour (par défaut) ou idee (pense-bête pour Iris Plus / Retour sur : jamais proposé automatiquement)
+#           ou tous_connectes : une étude pour un rendez-vous du calendrier (ajouter rendez_vous: <id>, voir calendrier.yaml)
 
 liens:
   - url: https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-maitre-ce-que-vous-avez-fait-chatgpt-me-l-a-fait-en-cinq-minutes-comment-l-intelligence-artificielle-bouscule-la-profession-d-avocat_8275346.html
@@ -25,6 +26,25 @@ liens:
 
   - url: https://www.youtube.com/watch?v=Ok6QdZHCcI8
     note: "Vidéo signalée par la rédaction : sujet à préciser."
+
+  # Études pour le calendrier de Tous connectés (lues seulement pendant le rendez-vous)
+  - url: https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/
+    pour: tous_connectes
+    rendez_vous: noel
+    media: Journal du Geek
+    note: "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+
+  - url: https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes
+    pour: tous_connectes
+    rendez_vous: noel
+    media: CNIL
+    note: "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+
+  - url: https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/
+    pour: tous_connectes
+    rendez_vous: noel
+    media: Leptidigital
+    note: "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
 
   # Pense-bêtes (jamais proposés automatiquement)
   - url: https://www.ouest-france.fr/societe/cyberattaque/une-cyberattaque-touche-les-systemes-frigorifiques-de-magasins-super-u-intermarche-et-leclerc-57838856-c61e-11f1-92e9-819eb738846b
