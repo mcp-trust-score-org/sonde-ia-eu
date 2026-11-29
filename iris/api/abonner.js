@@ -1,5 +1,5 @@
 // POST /api/abonner   : enregistre un appareil (le navigateur envoie son abonnement et ses sujets :
-//                       « articles », et en option « plus » pour L'Observatoire
+//                       « articles », et en option « plus » pour Le Récit de la semaine
 //                       et « alertes » pour les alertes Premium). « redaction » (rappels de rédaction)
 //                       n'est accepté qu'avec la clé de pilotage (en-tête Authorization: Bearer PILOTAGE_CLE),
 //                       avec { "redaction": true | false } ; le site, lui, ne l'enlève jamais.

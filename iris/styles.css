@@ -1086,7 +1086,12 @@ body.ess-ouvert { overflow: hidden; }
 .tabs a { position: relative; display: flex; align-items: center; gap: 8px; color: #CFCFCF; font-weight: 500; white-space: nowrap; text-decoration: none; }
 .tabs a:hover { color: #fff; }
 .tabs a.active { color: #fff; font-weight: 700; }
-.famille-nom { margin: 0; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; color: var(--yellow); }
+/* Le nom des familles : la police du logo, et le signe de l'icône d'Iris (le i, la bulle, le rond jaune) */
+.famille-nom { margin: 0; display: flex; align-items: center; gap: 10px; font-family: "Roboto Slab", var(--f-display); font-weight: 900; color: var(--cream); letter-spacing: .01em; }
+.famille-nom em { font-style: normal; color: var(--yellow); }
+.famille-ico { flex-shrink: 0; width: 22px; height: 22px; fill: var(--cream); }
+.famille-ico .yeux { fill: var(--bg); }
+.famille-rond { display: inline-block; width: 18px; height: 18px; margin: 0 2px; border-radius: 50%; background: var(--yellow); }
 .famille-nom .prem { font-style: normal; font-family: var(--f-body); vertical-align: middle; margin-left: 4px; }
 .signature { margin: 0; flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 6px 16px; flex-wrap: wrap; }
 .signature b { font-family: var(--f-display); font-weight: 700; font-size: 17px; letter-spacing: .06em; text-transform: uppercase; color: var(--cream); white-space: nowrap; }
@@ -1111,7 +1116,7 @@ body.ess-ouvert { overflow: hidden; }
   .brand-entete { display: none; }
   .tabs { flex-direction: column; flex: 1; }
   .famille { display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-top: 1px solid var(--line); }
-  .famille-nom { font-size: 19px; padding: 0 10px 6px; }
+  .famille-nom { font-size: 19px; padding: 0 10px 8px; }
   .tabs a { min-height: 42px; padding: 0 12px; border-radius: 10px; font-size: 16px; }
   .tabs a:hover { background: var(--panel); }
   .tabs a.active { background: var(--yellow); color: var(--bg); }
@@ -1137,17 +1142,19 @@ body.ess-ouvert { overflow: hidden; }
   .tabs { overflow-x: auto; scrollbar-width: none; padding: 8px 16px; gap: 6px; }
   .tabs::-webkit-scrollbar { display: none; }
   .famille { display: none; gap: 6px; }
+  body[data-famille="informe"] .famille[data-famille="informe"],
   body[data-famille="raconte"] .famille[data-famille="raconte"],
-  body[data-famille="observe"] .famille[data-famille="observe"],
   body[data-famille="anticipe"] .famille[data-famille="anticipe"],
   body[data-famille="compte"] .famille[data-famille="compte"],
-  body:not([data-famille]) .famille[data-famille="raconte"] { display: flex; align-items: center; }
+  body:not([data-famille]) .famille[data-famille="informe"] { display: flex; align-items: center; }
   .famille-nom { display: none; }
   .tabs a { min-height: 38px; padding: 0 14px; border-radius: 99px; border: 1px solid #3A3A3A; font-size: 14px; font-weight: 600; }
   .tabs a.active { background: var(--yellow); border-color: var(--yellow); color: var(--bg); }
   .barre-bas { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: rgba(15,15,15,.97); backdrop-filter: blur(10px); border-top: 1px solid var(--line); padding: 4px 4px calc(6px + env(safe-area-inset-bottom)); }
   .barre-bas a { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 54px; color: #BDBDBD; text-decoration: none; font-family: var(--f-display); font-weight: 800; font-size: 16px; text-transform: uppercase; border-top: 3px solid transparent; }
-  .barre-bas a small { font-family: var(--f-body); font-size: 10px; font-weight: 700; letter-spacing: .1em; opacity: .8; }
+  .barre-bas a { gap: 4px; }
+  .barre-bas .famille-ico { width: 20px; height: 20px; fill: currentColor; }
+  .barre-bas .famille-rond { width: 16px; height: 16px; margin: 2px 0; }
   .barre-bas a[aria-current="page"] { color: var(--yellow); border-top-color: var(--yellow); }
   body { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
   .toast { bottom: calc(86px + env(safe-area-inset-bottom)); }

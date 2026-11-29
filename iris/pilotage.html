@@ -173,8 +173,8 @@ fetch("/d/donnees/pilotage.json?t=" + Math.floor(Date.now() / 60000), { cache: "
   const lignes = [
     ["Données météo, alertes, indicateurs", `${heure(st.donnees_meteo)} <span class="rub">(${depuis(st.donnees_meteo)})</span>`],
     ...Object.values(d).map((x) => [x.nom, x.publie_le ? `${echap(sansBalises(x.titre))}<br/><span class="rub">publié ${heure(x.publie_le)} · ${x.nombre} en ligne</span>` : `<span class="muted">rien publié pour l'instant</span>`]),
-    ["L'Observatoire · météo de la semaine", st.iris_plus.meteo.publie_le ? `${echap(st.iris_plus.meteo.titre)}<br/><span class="rub">${jour(st.iris_plus.meteo.publie_le)}</span>` : "—"],
-    ["L'Observatoire · Et si…", st.iris_plus.et_si.publie_le ? `${echap(st.iris_plus.et_si.titre)}<br/><span class="rub">${jour(st.iris_plus.et_si.publie_le)} · prochain : ${st.iris_plus.prochains[0] ? jour(st.iris_plus.prochains[0].date) : "—"}</span>` : "—"],
+    ["Le Récit de la semaine · la météo", st.iris_plus.meteo.publie_le ? `${echap(st.iris_plus.meteo.titre)}<br/><span class="rub">${jour(st.iris_plus.meteo.publie_le)}</span>` : "—"],
+    ["Le Récit de la semaine · Et si…", st.iris_plus.et_si.publie_le ? `${echap(st.iris_plus.et_si.titre)}<br/><span class="rub">${jour(st.iris_plus.et_si.publie_le)} · prochain : ${st.iris_plus.prochains[0] ? jour(st.iris_plus.prochains[0].date) : "—"}</span>` : "—"],
   ];
   document.querySelector("#site tbody").innerHTML = lignes.map(([a, b]) => `<tr><th style="width:34%">${a}</th><td>${b}</td></tr>`).join("");
 }).catch(() => { document.getElementById("maj").textContent = "Impossible de lire donnees/pilotage.json : la sonde ne l'a peut-être pas encore produit."; });
@@ -198,7 +198,7 @@ function audience() {
       <div class="cartes" style="margin-top:0">
         <div class="carte"><span>Lectures sur 7 jours</span><b>${a.lectures_par_jour.reduce((s, x) => s + x.lectures, 0)}</b><span>articles ouverts</span></div>
         <div class="carte"><span>Appareils abonnés</span><b>${a.abonnes.appareils}</b><span>notifications</span></div>
-        <div class="carte"><span>Abonnés à L'Observatoire</span><b>${a.abonnes.sujets.plus || 0}</b><span>option cochée</span></div>
+        <div class="carte"><span>Abonnés au Récit de la semaine</span><b>${a.abonnes.sujets.plus || 0}</b><span>option cochée</span></div>
         <div class="carte"><span>Abonnés alertes</span><b>${a.abonnes.sujets.alertes || 0}</b><span>option cochée</span></div>
         <div class="carte"><span>« L'essentiel en 2 min »</span><b>${(a.essentiel || {}).ouvertes || 0}</b><span>ouvertures · ${(a.essentiel || {}).jusqu_au_bout || 0} jusqu'au bout</span></div>
       </div>

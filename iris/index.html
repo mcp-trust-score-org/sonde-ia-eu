@@ -40,7 +40,7 @@
       <button type="button" class="offre-bouton" data-offre aria-expanded="false" aria-controls="offre-menu">Mon offre : <b data-offre-nom>Standard</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="plan-switch offre-menu" id="offre-menu" role="group" aria-label="Mon offre (démo)" hidden>
         <button type="button" data-set-plan="standard">Standard</button>
-        <button type="button" data-set-plan="plus">Observateur</button>
+        <button type="button" data-set-plan="plus">Membre</button>
         <button type="button" data-set-plan="premium">Premium</button>
       </div>
     </div>
@@ -59,7 +59,7 @@
           <p class="pa-ios" data-push-ios hidden>Sur iPhone : touchez Partager → « Sur l'écran d'accueil », puis ouvrez Iris depuis l'icône et revenez ici.</p>
           <label class="pa-option" data-acces="plus" data-push-option hidden>
             <input type="checkbox" data-push-sujet="plus" />
-            <span><b>Aussi L'Observatoire</b> <i class="prem prem-plus">Observateur</i><br/>La météo de la semaine, chaque dimanche, et chaque nouveau « Et si… ? ».</span>
+            <span><b>Aussi Le Récit de la semaine</b> <i class="prem prem-plus">Membre</i><br/>La météo de la semaine, chaque dimanche, et chaque nouveau « Et si… ? ».</span>
           </label>
           <label class="pa-option" data-plan="premium" data-push-option hidden>
             <input type="checkbox" data-push-sujet="alertes" />
@@ -108,25 +108,25 @@
 
 <!-- ================= MENU : LES TROIS FAMILLES =================
      Ordinateur : colonne fixe à gauche. Téléphone : la rangée des rubriques de la famille ouverte (sous l'en-tête)
-     et la barre du bas (.barre-bas). Raconte : informer, grand public. Observe : mesurer, curieux et pros.
-     Anticipe : les risques à venir, décideurs (Premium). -->
+     et la barre du bas (.barre-bas). Chaque famille porte un signe de l'icône d'Iris : le i (IRIS informe,
+     grand public), la bulle (IRIS raconte, curieux et pros), le rond jaune (IRIS anticipe, décideurs, Premium). -->
 <aside class="menu-familles" aria-label="Rubriques">
   <a href="#une" class="brand brand-menu" aria-label="Iris, à la une">
     <span class="brand-word">IRIS</span><span class="brand-dot" aria-hidden="true"></span>
   </a>
   <nav class="tabs" aria-label="Rubriques">
-    <div class="famille" data-famille="raconte" role="group" aria-labelledby="fam-raconte">
-      <p class="famille-nom" id="fam-raconte">IRIS raconte</p>
+    <div class="famille" data-famille="informe" role="group" aria-labelledby="fam-informe">
+      <p class="famille-nom" id="fam-informe"><svg class="famille-ico" viewBox="0 0 16 24" aria-hidden="true"><circle cx="8" cy="3.6" r="3.1"/><path d="M1.5 9h9.5v11h3.5v4H1.5v-4h3.8v-7H1.5z"/></svg><span>IRIS <em>informe</em></span></p>
       <a href="#une" data-view="une">À la une</a>
       <a href="#vies" data-view="vies">Tous connectés</a>
       <a href="#detour" data-view="detour">Le Détour</a>
     </div>
-    <div class="famille" data-famille="observe" role="group" aria-labelledby="fam-observe">
-      <p class="famille-nom" id="fam-observe">IRIS observe</p>
-      <a href="#plus" data-view="plus" class="tab-plus">L'Observatoire</a>
+    <div class="famille" data-famille="raconte" role="group" aria-labelledby="fam-raconte">
+      <p class="famille-nom" id="fam-raconte"><svg class="famille-ico" viewBox="0 0 30 26" aria-hidden="true"><path d="M5 1h20a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4H12l-7 5.5V20a4 4 0 0 1-4-4V5a4 4 0 0 1 4-4z"/><circle class="yeux" cx="10.5" cy="10.5" r="2.6"/><circle class="yeux" cx="19.5" cy="10.5" r="2.6"/></svg><span>IRIS <em>raconte</em></span></p>
+      <a href="#plus" data-view="plus" class="tab-plus">Le Récit de la semaine</a>
     </div>
     <div class="famille famille-premium" data-famille="anticipe" role="group" aria-labelledby="fam-anticipe">
-      <p class="famille-nom" id="fam-anticipe">IRIS anticipe <i class="prem">Premium</i></p>
+      <p class="famille-nom" id="fam-anticipe"><span class="famille-ico famille-rond" aria-hidden="true"></span><span>IRIS <em>anticipe</em></span> <i class="prem">Premium</i></p>
       <a href="#meteo" data-view="meteo">Ma Météo</a>
       <a href="#alertes" data-view="alertes">Alertes <span class="badge" id="alertes-badge" hidden></span></a>
       <a href="#indicateurs" data-view="indicateurs">Indicateurs</a>
@@ -142,10 +142,10 @@
 
 
 <nav class="barre-bas" aria-label="Les trois familles">
-  <a href="#une" data-barre="raconte"><small>IRIS</small>Raconte</a>
-  <a href="#plus" data-barre="observe"><small>IRIS</small>Observe</a>
-  <a href="#meteo" data-barre="anticipe"><small>IRIS</small>Anticipe</a>
-  <a href="#profil" data-barre="compte"><small>Mon</small>Compte</a>
+  <a href="#une" data-barre="informe"><svg class="famille-ico" viewBox="0 0 16 24" aria-hidden="true"><circle cx="8" cy="3.6" r="3.1"/><path d="M1.5 9h9.5v11h3.5v4H1.5v-4h3.8v-7H1.5z"/></svg>Informe</a>
+  <a href="#plus" data-barre="raconte"><svg class="famille-ico" viewBox="0 0 30 26" aria-hidden="true"><path d="M5 1h20a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4H12l-7 5.5V20a4 4 0 0 1-4-4V5a4 4 0 0 1 4-4z"/><circle class="yeux" cx="10.5" cy="10.5" r="2.6"/><circle class="yeux" cx="19.5" cy="10.5" r="2.6"/></svg>Raconte</a>
+  <a href="#meteo" data-barre="anticipe"><span class="famille-ico famille-rond" aria-hidden="true"></span>Anticipe</a>
+  <a href="#profil" data-barre="compte"><svg class="famille-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21.5c1.6-4.3 4.7-6.4 8.5-6.4s6.9 2.1 8.5 6.4z"/></svg>Compte</a>
 </nav>
 
 <main>
@@ -376,12 +376,12 @@
   <p class="rule">Liens externes : les articles s'ouvrent sur le site de leur éditeur. Iris ne reprend ni leurs textes ni leurs images.</p>
 </section>
 
-<!-- ================= L'OBSERVATOIRE (rubrique de la famille IRIS observe ; ouverte par l'abonnement Observateur) ================= -->
+<!-- ================= LE RÉCIT DE LA SEMAINE (famille IRIS raconte ; ouvert par l'abonnement Membre ; ex-IRIS Plus, ex-Le Récit de la semaine) ================= -->
 <section class="view" id="view-plus" data-view="plus">
   <div class="plus-bandeau">
-    <div class="plus-logo" aria-label="L'Observatoire d'IRIS"><span class="brand-word">IRIS</span><span class="plus-box">Observatoire</span></div>
+    <div class="plus-logo" aria-label="Le Récit de la semaine d'IRIS"><span class="brand-word">IRIS</span><span class="plus-box">Le Récit</span></div>
     <div class="plus-intro">
-      <p class="plus-tagline">Mesurer, vérifier, comprendre dans la durée.</p>
+      <p class="plus-tagline">La semaine racontée, et le recul qui va avec.</p>
       <p class="plus-sous">Deux rendez-vous pour comprendre et explorer ce que la tech change, dès aujourd'hui et demain.</p>
     </div>
     <ul class="plus-rdv">
@@ -398,16 +398,16 @@
     </aside>
   </div>
 
-  <p class="rule">L'Observatoire · avec l'abonnement Observateur, inclus dans Premium. Mesures de la sonde Iris et sources publiques citées : rien n'est publié sans preuve, et aucun avis n'est donné.</p>
+  <p class="rule">Le Récit de la semaine · avec l'abonnement Membre, inclus dans Premium. Mesures de la sonde Iris et sources publiques citées : rien n'est publié sans preuve, et aucun avis n'est donné.</p>
 </section>
 
-<!-- L'Observatoire : lecture d'un « Et si… ? » ou de la météo complète -->
+<!-- Le Récit de la semaine : lecture d'un « Et si… ? » ou de la météo complète -->
 <section class="view" id="view-pluslecture" data-view="pluslecture">
   <div id="plus-lecture"></div>
   <section class="plus-teaser" data-acces="sans-plus">
     <h3 class="display-sm">La suite est réservée aux abonnés.</h3>
-    <p>Chaque dimanche, la météo de la semaine complète. Chaque mois, un « Et si… ? » pour réfléchir aux limites de la technologie. Avec l'abonnement Observateur, inclus dans Premium.</p>
-    <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Observateur</button></div>
+    <p>Chaque dimanche, la météo de la semaine complète. Chaque mois, un « Et si… ? » pour réfléchir aux limites de la technologie. Avec l'abonnement Membre, inclus dans Premium.</p>
+    <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Membre</button></div>
   </section>
 </section>
 
@@ -454,8 +454,8 @@
   <div class="page-texte">
     <div class="faq">
       <details><summary>Comment recevoir les notifications ?</summary><p>Touchez la cloche en haut de la page, puis « Activer les notifications ». Sur iPhone, ajoutez d'abord Iris à l'écran d'accueil (bouton Partager, puis « Sur l'écran d'accueil ») et ouvrez Iris depuis son icône.</p></details>
-      <details><summary>C'est quoi, l'Iris Club ?</summary><p>Avec l'abonnement Observateur ou Premium, vous suivez vos fournisseurs d'IA (Mistral AI, OVHcloud, Scaleway…). Dès qu'une entreprise les rejoint ou les quitte, Iris vous prévient. Vous voyez aussi les résultats des votes du point mercato.</p></details>
-      <details><summary>Quelle différence entre Observateur et Premium ?</summary><p>Observateur ouvre L'Observatoire : la météo de la semaine, les « Et si… ? », et l'Iris Club. Premium ajoute la famille « IRIS anticipe » : Ma Météo heure par heure, les alertes, les indicateurs et les rapports.</p></details>
+      <details><summary>C'est quoi, l'Iris Club ?</summary><p>Avec l'abonnement Membre ou Premium, vous suivez vos fournisseurs d'IA (Mistral AI, OVHcloud, Scaleway…). Dès qu'une entreprise les rejoint ou les quitte, Iris vous prévient. Vous voyez aussi les résultats des votes du point mercato.</p></details>
+      <details><summary>Quelle différence entre Membre et Premium ?</summary><p>Membre ouvre Le Récit de la semaine : la météo de la semaine, les « Et si… ? », et l'Iris Club. Premium ajoute la famille « IRIS anticipe » : Ma Météo heure par heure, les alertes, les indicateurs et les rapports.</p></details>
       <details><summary>Que sait Iris de moi ?</summary><p>Presque rien. Vos réglages (formule, fournisseurs suivis, temps de lecture) restent dans votre navigateur. Pour les notifications, nous gardons seulement l'adresse technique de votre appareil, les sujets et les fournisseurs choisis. Pour les votes, un identifiant tiré au hasard, sans lien avec vous.</p></details>
       <details><summary>D'où viennent les mesures ?</summary><p>De notre sonde, qui interroge les services d'IA de l'extérieur. Voir <a href="#methode">Comment on travaille</a>.</p></details>
     </div>
