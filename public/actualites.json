@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-28T22:51:50+00:00",
+ "genere_le": "2026-11-29T03:49:36+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -208,6 +208,22 @@
  ],
  "angles_morts_sonde": [
   {
+   "id": "github-0fj57jwq889s",
+   "titre": "GitHub : Incident with Actions",
+   "type": "incident_amont",
+   "debut": "2026-11-29T03:22+00:00",
+   "fin": "2026-11-29T03:48+00:00",
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://stspg.io/16fzv2z31r0q",
+     "titre": "Incident with Actions"
+    }
+   ],
+   "source_auto": "github"
+  },
+  {
    "id": "github-qn8mfv6q5hlx",
    "titre": "GitHub : Investigating degraded experiences across GitHub products",
    "type": "incident_amont",
@@ -225,6 +241,12 @@
   }
  ],
  "ecartes_pages_de_statut": [
+  {
+   "titre": "Cloudflare : Availability issues affecting Workers AI Deepgram models",
+   "debut": "2026-11-29T02:54+00:00",
+   "raison": "service non utilisé par nos fournisseurs",
+   "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb"
+  },
   {
    "titre": "Cloudflare : Elevated error rates on subset of R2 requests",
    "debut": "2026-11-28T22:23+00:00",
@@ -314,12 +336,6 @@
    "debut": "2026-11-22T21:00+00:00",
    "raison": "sans impact déclaré",
    "url": "https://www.cloudflarestatus.com/incidents/5siv904vn94q"
-  },
-  {
-   "titre": "Cloudflare : Network Performance Issues in Chicago datacenter (ORD)",
-   "debut": "2026-11-22T00:32+00:00",
-   "raison": "service non utilisé par nos fournisseurs",
-   "url": "https://www.cloudflarestatus.com/incidents/d2m4kw94ut4f"
   }
  ],
  "tri_presse": {
