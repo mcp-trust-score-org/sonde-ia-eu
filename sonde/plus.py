@@ -1,8 +1,8 @@
-"""Prévenir les abonnés de L'Observatoire (ex-IRIS Plus) quand une nouvelle météo de la semaine ou un nouveau « Et si… ? » est en ligne.
+"""Prévenir les abonnés du Récit de la semaine (ex-IRIS Plus, ex-L'Observatoire) quand une nouvelle météo de la semaine ou un nouveau « Et si… ? » est en ligne.
 
 Lancé par GitHub (.github/workflows/plus.yml) à chaque dépôt de iris/plus.json : on compare la version
 précédente du fichier à la nouvelle, et seuls les éléments nouveaux déclenchent une notification
-(sujet « plus » : les appareils des abonnés Observateur et Premium qui ont coché l'option dans la cloche).
+(sujet « plus » : les appareils des abonnés Membre et Premium qui ont coché l'option dans la cloche).
 Une simple correction de texte ne renvoie rien. Variables : NOTIF_SECRET (déjà utilisé pour les articles)
 et SITE_URL.
 """
@@ -31,12 +31,12 @@ def nouveautes(avant: dict | None, apres: dict | None) -> list[dict]:
     vues = {e.get("id") for e in avant.get("meteo_semaine") or []}
     for e in apres.get("meteo_semaine") or []:
         if e.get("id") and e["id"] not in vues:
-            sortie.append({"sujet": "plus", "titre": "L'Observatoire · La météo de la semaine",
+            sortie.append({"sujet": "plus", "titre": "Le Récit de la semaine · La météo",
                            "texte": e.get("titre") or "La météo de la semaine est en ligne.", "url": "/#plus-meteo"})
     vus = {a.get("id") for a in avant.get("et_si") or []}
     for a in apres.get("et_si") or []:
         if a.get("id") and a["id"] not in vus:
-            sortie.append({"sujet": "plus", "titre": "L'Observatoire · Et si… ?",
+            sortie.append({"sujet": "plus", "titre": "Le Récit de la semaine · Et si… ?",
                            "texte": a.get("question") or "", "url": f"/#plus-etsi-{a['id']}"})
     return sortie
 

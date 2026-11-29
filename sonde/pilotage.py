@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 
 PARIS = ZoneInfo("Europe/Paris")
 NOMS = {"une": "À la une", "tous_connectes": "Tous connectés", "detour": "Le Détour",
-        "et_si": "Et si… ? (L'Observatoire)", "meteo_semaine": "Météo de la semaine (L'Observatoire)", "et_si_verif": "Et si… · revérification"}
+        "et_si": "Et si… ? (Le Récit de la semaine)", "meteo_semaine": "La météo (Le Récit de la semaine)", "et_si_verif": "Et si… · revérification"}
 INTERRUPTION_H = 2
 
 
