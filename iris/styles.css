@@ -1090,6 +1090,10 @@ body.ess-ouvert { overflow: hidden; }
 .famille-nom { margin: 0; display: flex; align-items: center; gap: 10px; font-family: "Roboto Slab", var(--f-display); font-weight: 900; color: var(--cream); letter-spacing: .01em; }
 .famille-nom em { font-style: normal; color: var(--yellow); }
 .famille-ico { flex-shrink: 0; width: 22px; height: 22px; fill: var(--cream); }
+/* Le signe est centré sur les majuscules du titre, pas sur la ligne entière (qui compte la place des jambages) */
+.famille-nom .famille-ico { position: relative; top: 1px; }
+.famille-nom .famille-rond { top: 0; }
+.famille-nom > span { line-height: 1; }
 .famille-ico .yeux { fill: var(--bg); }
 .famille-rond { display: inline-block; width: 18px; height: 18px; margin: 0 2px; border-radius: 50%; background: var(--yellow); }
 .famille-nom .prem { font-style: normal; font-family: var(--f-body); vertical-align: middle; margin-left: 4px; }
