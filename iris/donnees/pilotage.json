@@ -1,28 +1,7 @@
 {
- "genere_le": "2026-11-28T22:52:52+00:00",
+ "genere_le": "2026-11-29T00:55:09+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
-  {
-   "date": "2026-11-15",
-   "aujourdhui": false,
-   "redaction_lancee": false,
-   "lignes": [
-    {
-     "rubrique": "une",
-     "nom": "À la une",
-     "quoi": "À chaud, s'il y a un incident",
-     "optionnel": true,
-     "etat": "avant le lancement"
-    },
-    {
-     "rubrique": "meteo_semaine",
-     "nom": "Météo de la semaine (L'Observatoire)",
-     "quoi": "Météo de la semaine (à écrire et déposer)",
-     "optionnel": false,
-     "etat": "avant le lancement"
-    }
-   ]
-  },
   {
    "date": "2026-11-16",
    "aujourdhui": false,
@@ -293,7 +272,7 @@
   },
   {
    "date": "2026-11-28",
-   "aujourdhui": true,
+   "aujourdhui": false,
    "redaction_lancee": true,
    "lignes": [
     {
@@ -301,7 +280,7 @@
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "à vérifier",
+     "etat": "non retenu",
      "brouillons": 1
     },
     {
@@ -316,7 +295,7 @@
   },
   {
    "date": "2026-11-29",
-   "aujourdhui": false,
+   "aujourdhui": true,
    "redaction_lancee": false,
    "lignes": [
     {
@@ -324,7 +303,7 @@
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "à venir"
+     "etat": "rien (pas d'incident ?)"
     },
     {
      "rubrique": "meteo_semaine",
@@ -439,27 +418,41 @@
      "etat": "à venir"
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "aujourdhui": false,
+   "redaction_lancee": false,
+   "lignes": [
+    {
+     "rubrique": "une",
+     "nom": "À la une",
+     "quoi": "À chaud, s'il y a un incident",
+     "optionnel": true,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "tous_connectes",
+     "nom": "Tous connectés",
+     "quoi": "Sujet du jour",
+     "optionnel": false,
+     "etat": "à venir"
+    }
+   ]
   }
  ],
  "sonde": {
   "veille": {
-   "derniere": "2026-11-28T22:52+00:00",
+   "derniere": "2026-11-29T00:55+00:00",
    "etat": "ok",
    "prevue": "toutes les 10 minutes"
   },
   "mesure": {
    "derniere": "2026-11-28T22:47+00:00",
-   "etat": "ok",
+   "etat": "en retard",
    "prevue": "toutes les heures"
   },
   "jours": [
-   {
-    "date": "2026-11-22",
-    "veille": 5,
-    "veille_prevue": 144,
-    "mesures": 1,
-    "mesures_prevues": 24
-   },
    {
     "date": "2026-11-23",
     "veille": 6,
@@ -501,15 +494,16 @@
     "veille_prevue": 144,
     "mesures": 4,
     "mesures_prevues": 24
+   },
+   {
+    "date": "2026-11-29",
+    "veille": 1,
+    "veille_prevue": 144,
+    "mesures": 0,
+    "mesures_prevues": 24
    }
   ],
   "interruptions": [
-   {
-    "de": "2026-11-27T05:06+00:00",
-    "a": "2026-11-27T12:24+00:00",
-    "heures": 7.3,
-    "en_cours": false
-   },
    {
     "de": "2026-11-27T12:24+00:00",
     "a": "2026-11-27T15:09+00:00",
@@ -563,11 +557,17 @@
     "a": "2026-11-28T22:52+00:00",
     "heures": 3.0,
     "en_cours": false
+   },
+   {
+    "de": "2026-11-28T22:52+00:00",
+    "a": "2026-11-29T00:55+00:00",
+    "heures": 2.0,
+    "en_cours": false
    }
   ]
  },
  "site": {
-  "donnees_meteo": "2026-11-28T22:52:50+00:00",
+  "donnees_meteo": "2026-11-29T00:55:07+00:00",
   "articles_mis_a_jour": "2026-11-28T11:43:41+00:00",
   "derniers": {
    "une": {
