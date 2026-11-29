@@ -97,7 +97,7 @@ def test_brouillon_du_mois_et_etat(tmp_path):
     etat = json.loads((racine / "redaction" / "et-si.json").read_text())
     assert etat["sujets"]["post-quantique"]["propose_le"] == "2026-12-07"
     md = en_markdown({"date": "2026-12-07", "propositions": props})
-    assert "Et si… ? (L'Observatoire)" in md and "**La vraie question**" in md and "**Le geste**" in md
+    assert "Et si… ? (Le Récit de la semaine)" in md and "**La vraie question**" in md and "**Le geste**" in md
     # Un autre jour du mois : rien.
     assert preparer(red, _client(), racine, TEND, PREMIER_LUNDI.replace(day=9), PREMIER_LUNDI, {"actif": True}) == []
 
