@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-30T04:49:06+00:00",
+ "genere_le": "2026-11-30T14:35:57+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -164,26 +164,6 @@
     "mistral"
    ],
    "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-00dp7cliyqqt",
-   "titre": "Cloudflare : Cloudflare Workers API – Delayed or Inconsistent Responses",
-   "type": "incident_amont",
-   "debut": "2026-11-23T13:52+00:00",
-   "fin": "2026-11-24T21:35+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/00dp7cliyqqt",
-     "titre": "Cloudflare Workers API – Delayed or Inconsistent Responses"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
   }
  ],
  "angles_morts_sonde": [
@@ -221,6 +201,18 @@
   }
  ],
  "ecartes_pages_de_statut": [
+  {
+   "titre": "Cloudflare : R2 elevated 500 errors",
+   "debut": "2026-11-30T12:30+00:00",
+   "raison": "service non utilisé par nos fournisseurs",
+   "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a"
+  },
+  {
+   "titre": "Cloudflare : R2 elevated 500 errors",
+   "debut": "2026-11-30T14:08+00:00",
+   "raison": "service non utilisé par nos fournisseurs",
+   "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0"
+  },
   {
    "titre": "Cloudflare : Availability issues affecting Workers AI Deepgram models",
    "debut": "2026-11-29T02:54+00:00",
@@ -304,12 +296,6 @@
    "debut": "2026-11-24T07:25+00:00",
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/idlaxmxz4unz"
-  },
-  {
-   "titre": "Cloudflare : Elevated latency in Frankfurt",
-   "debut": "2026-11-23T04:52+00:00",
-   "raison": "sans impact déclaré",
-   "url": "https://www.cloudflarestatus.com/incidents/nosp2iizzvc7"
   }
  ],
  "tri_presse": {
