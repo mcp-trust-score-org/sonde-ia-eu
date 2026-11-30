@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-29T22:56:33+00:00",
+ "genere_le": "2026-11-30T03:33:28+00:00",
  "suivis": {
   "mistral": "Mistral",
   "scaleway": "Scaleway",
@@ -7,32 +7,6 @@
   "ionos": "IONOS"
  },
  "jours": [
-  {
-   "date": "2026-11-16",
-   "etat": "orage",
-   "fournisseurs": {
-    "mistral": {
-     "etat": "soleil",
-     "mesures": 3,
-     "echecs": 0
-    },
-    "scaleway": {
-     "etat": "soleil",
-     "mesures": 3,
-     "echecs": 0
-    },
-    "ovhcloud": {
-     "etat": "orage",
-     "mesures": 8,
-     "echecs": 2
-    },
-    "ionos": {
-     "etat": "soleil",
-     "mesures": 3,
-     "echecs": 0
-    }
-   }
-  },
   {
    "date": "2026-11-17",
    "etat": "soleil",
@@ -370,19 +344,35 @@
      "echecs": 0
     }
    }
+  },
+  {
+   "date": "2026-11-30",
+   "etat": "soleil",
+   "fournisseurs": {
+    "mistral": {
+     "etat": "soleil",
+     "mesures": 1,
+     "echecs": 0
+    },
+    "scaleway": {
+     "etat": "soleil",
+     "mesures": 1,
+     "echecs": 0
+    },
+    "ovhcloud": {
+     "etat": "inconnu",
+     "mesures": 0,
+     "echecs": 0
+    },
+    "ionos": {
+     "etat": "soleil",
+     "mesures": 1,
+     "echecs": 0
+    }
+   }
   }
  ],
  "coupures": [
-  {
-   "fournisseur": "ovhcloud",
-   "nom": "OVHcloud",
-   "debut": "2026-11-16T09:56:47+00:00",
-   "mesures_en_echec": 2,
-   "fin": "2026-11-16T11:29:42+00:00",
-   "jour": "2026-11-16",
-   "de": "10 h 56",
-   "a": "12 h 29"
-  },
   {
    "fournisseur": "ovhcloud",
    "nom": "OVHcloud",
