@@ -1,0 +1,761 @@
+{
+ "date": "2026-11-30",
+ "genere_le": "2026-11-30T04:49:38+00:00",
+ "statut": "a_relire",
+ "propositions": [
+  {
+   "rubrique": "une",
+   "format": "bilan",
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/reseau.jpg",
+   "article": {
+    "tag": "Bilan · Réseau · semaine 48",
+    "title": "Une semaine d'incidents chez Cloudflare.<br/><mark>8</mark> perturbations détectées.",
+    "chapo": "Durant la semaine 48, la sonde a relevé huit incidents en amont signalés par Cloudflare. Aucun de ces incidents n’a entraîné d’anomalie mesurée sur les services suivis. Cette situation met en lumière la dépendance aux fournisseurs d’infrastructure.",
+    "fait": [
+     "La sonde a enregistré huit incidents remontés par Cloudflare, tous classés comme incidents amont.",
+     "Ces événements n’ont pas généré de perturbation visible dans nos mesures."
+    ],
+    "consequence": [
+     "L’absence d’anomalies mesurées montre que les services restent opérationnels malgré les incidents.",
+     "Cela illustre la résilience perçue mais masque la dépendance à un acteur unique."
+    ],
+    "lien": [
+     "Face à ces incidents non mesurés, les entreprises doivent se demander si leurs stratégies de continuité tiennent compte des risques en amont.",
+     "Comment renforcer la visibilité sur les fournisseurs intermédiaires ?"
+    ],
+    "une_mini": {
+     "fait": "Cloudflare a signalé 8 incidents en amont cette semaine.",
+     "consequence": "Aucune anomalie n’a été détectée sur les services surveillés.",
+     "dependance": "La dépendance à Cloudflare reste invisible sans mesures directes."
+    },
+    "sources": [],
+    "a_verifier": [
+     "Confirmer l'absence d'anomalies mesurées",
+     "Vérifier que le chiffre 8 correspond bien aux incidents collectés",
+     "S’assurer que le tag correspond à la semaine 48"
+    ]
+   },
+   "fiche": {
+    "semaine": "du lundi 23 novembre au dimanche 29 novembre",
+    "numero_de_semaine": 48,
+    "evenements_collectes": 8,
+    "par_acteur": {
+     "Cloudflare": 8
+    },
+    "par_type": {
+     "incident_amont": 8
+    },
+    "croisements_par_niveau": {
+     "Aucune anomalie": 4
+    },
+    "anomalies_mesurees": [],
+    "non_couverts": 5,
+    "evenements_ecartes_pages_de_statut": 15
+   },
+   "alertes_charte": [
+    "Aucune source avec un lien.",
+    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
+  },
+  {
+   "rubrique": "tous_connectes",
+   "format": "a_chaud",
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/jeux-video.jpg",
+   "article": {
+    "tag": "Innovation",
+    "title": "La peluche IA envahit les listes de Noël.<br/>Un jouet qui <mark>enregistre vos mots</mark>.",
+    "chapo": "ELO Cat, la nouvelle peluche de Lexibook, est présentée comme le cadeau phare de Noël 2026. Elle intègre un chatbot vocal et un enregistreur intégré, accessible via une application dédiée. Cette promesse soulève la question de la collecte de données dès le plus jeune âge.",
+    "fait": [
+     "ELO Cat, la peluche IA de Lexibook, comprend un chatbot dans son ventre et un micro qui capte les paroles.",
+     "Son fonctionnement repose sur la création d’un compte et l’installation d’une application mobile."
+    ],
+    "consequence": [
+     "Les enfants peuvent dialoguer avec le jouet, qui conserve chaque échange.",
+     "Ces enregistrements sont stockés en ligne, rendant le jouet dépendant d’une connexion numérique."
+    ],
+    "lien": [
+     "Cette dépendance montre à quel point les objets du quotidien s’appuient désormais sur des services cloud.",
+     "Pensez‑vous que confier les paroles de vos enfants à un appareil connecté est une évolution naturelle ou un risque à surveiller ?"
+    ],
+    "une_mini": {
+     "fait": "ELO Cat, la peluche IA de Lexibook, enregistre les conversations des enfants.",
+     "consequence": "Les enregistrements sont liés à un compte en ligne, créant une dépendance numérique.",
+     "dependance": "Chaque interaction renforce la collecte de données personnelles via le jouet."
+    },
+    "sources": [
+     {
+      "label": "Journal du Geek : article sur la peluche IA",
+      "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/"
+     }
+    ],
+    "a_verifier": [],
+    "sujet": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026",
+    "categorie": "jeux-video",
+    "reflexes": [
+     "Vérifiez les conditions d’utilisation avant d’installer l’application du jouet.",
+     "Désactivez le microphone quand le jouet n’est pas utilisé.",
+     "Supprimez régulièrement les enregistrements depuis le compte en ligne."
+    ],
+    "reflexes_intro": "Trois gestes simples pour protéger la vie privée de vos enfants face aux jouets connectés.",
+    "reflexe_de_la_semaine": {
+     "titre": "Contrôlez les données de vos jouets connectés",
+     "texte": "Avant d’acheter un jouet qui collecte des données, lisez la politique de confidentialité et décidez si vous êtes à l’aise avec le suivi."
+    }
+   },
+   "fiche": {
+    "sujet": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026",
+    "technologie": "jouet connecté qui nécessite une application/compte et enregistre des données",
+    "preuve": "Cette peluche dopée à l'IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre",
+    "et_vous": "Et vous, avez‑vous déjà confié des données personnelles à un jouet pour enfants ?",
+    "articles_de_presse": [
+     {
+      "titre": "Cette peluche dopée à l'IA qui enregistre tout veut devenir la star de vos enfants, et ce n'est que le début",
+      "media": "Journal du Geek",
+      "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+      "etat": "lu",
+      "texte": "Un chat tout doux, une enceinte sans fil et un chatbot dans le ventre. Avec ELO Cat, Lexibook confirme que la peluche IA sera LE cadeau de Noël 2026.\nDe grands yeux sans doute empruntés au chat bleu de Kpop Hunters, une esthétique mignonne et un enregistreur vocal intégré pour parler avec votre enfant jusqu’au bout de la nuit. Ce n’était qu’une question de temps avant que les jouets boostés à l’IA générative arrivent sur le marché. L’enceinte Compagnon nous en avait offert un aperçu plus tôt cette année. Pour Noël l’IA veut séduire même les plus jeunes, en s’implantant dans des peluches aux airs de Labubu. L’industrie a peut-être trouvé son nouveau filon. En tout cas, JoueClub y croit dur comme fer. Cette semaine, à l’occasion de sa conférence de presse de Noël, le fabricant présentait ELO Cat, le dernier-né de Lexibook. Une boule de poils capable de tout écouter, et de converser sur (presque) tous les sujets avec votre enfant grâce à l’intelligence artificielle.\nDerrière son visage de chat, ELO Cat est le dernier-né de la gamme ELO de Lexibook, marque bien connue des amateurs de jouets électroniques. Le concept est simple, mais prometteur : un compagnon intelligent, qui parle, réagit et répond aux questions grâce à une IA embarquée. La bestiole fait aussi office d’enceinte sans fil, et s’accroche au sac à dos grâce à un porte-clé intégré. Âge conseillé : 5 ans et plus.\nSur le papier, Lexibook a soigné les arguments qui rassurent. La marque a d’ailleurs pris soin de les marteler tout au long de la conférence de presse : contrôle parental via l’application dédiée, apprentissage ludique et sans écran, ajustement automatique du niveau de l’enfant (et donc des réponses de l’IA) en fonction de ses réponses… L’argumentaire veut faire mouche auprès de parents saturés de tablettes. D’autant plus que la peluche, vendue en exclusivité chez JouéClub, promet une sécurité totale avec stockage des données en Allemagne, et pas d’abonnement à la clé.\nSi Lexibook met le paquet, ce n’est pas un hasard. En juin dernier, sa gamme ELO avait remporté le Grand Prix du Jouet 2026 dans la nouvelle catégorie Jouet IA. Une consécration, mais surtout la preuve que les fabricants ont flairé le bon filon. Céline Kern, fraîchement nommée au poste de PDG de JouéClub en est convaincue : l’IA n’a pas vocation à être une mode passagère dans le secteur du jouet. L’intelligence artificielle générative a déjà envahi nos navigateurs, nos moteurs de recherche et nos boîtes mail, il était logique que les enfants soient les prochaines cibles de cette déferlante. Chez la concurrence, Mattel a déjà signé un partenariat avec OpenAI.\nIl faut dire qu’au-delà des inquiétudes parentales (très légitimes) sur la protection de la vie privée, la promesse est alléchante. Un doudou qui raconte des histoires, répond aux interminables questions des enfants et sait presque tout, on a bien envie de signer. Pour les fabricants, c’est aussi un moyen de transformer un produit à 20 € en objet tech à 70 ou 100 €, avec application compagnon et écosystème maison. Lexibook, qui affiche un chiffre d’affaires record de 74 millions d’euros en hausse de 26,3 % sur son dernier exercice, compte bien surfer sur la vague au moment le plus stratégique de l’année.\nReste que’il va falloir montrer patte blanche. Aux États-Unis, le rapport Trouble in Toyland a mis en lumière un jouet dopé à l’IA, capable d’entretenir des conversations sexuellement explicites et de donner des conseils sur des objets dangereux de la maison. En France, la CNIL et la DGCCRF multiplient les mises en garde sur ces jouets connectés qui écoutent, enregistrent et stockent les données.\nLexibook a manifestement anticipé la critique, en insistant sur un fonctionnement possible hors Wi-Fi pour une partie des contenus et sur ses garde-fous parentaux, comme la transcription automatique des conversations, et la possibilité (à venir) de modérer certains sujets et d’être averti en cas d’échange suspicieux. Suffisant pour rassurer ? Pas sûr. Reste qu’à 69,99€, ELO Cat et ses congénères ont toutes les chances de se retrouver sur les listes au Père Noël cette année."
+     }
+    ],
+    "tendances": {
+     "tendances_wikipedia": [
+      {
+       "sujet": "Robert Oppenheimer",
+       "langue": "fr",
+       "rang_wikipedia": 1,
+       "page": "https://fr.wikipedia.org/wiki/Robert_Oppenheimer",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Oppenheimer (film)",
+       "langue": "fr",
+       "rang_wikipedia": 2,
+       "page": "https://fr.wikipedia.org/wiki/Oppenheimer_%28film%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "L'Amour ouf",
+       "langue": "fr",
+       "rang_wikipedia": 3,
+       "page": "https://fr.wikipedia.org/wiki/L%27Amour_ouf",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Le Canon français",
+       "langue": "fr",
+       "rang_wikipedia": 4,
+       "page": "https://fr.wikipedia.org/wiki/Le_Canon_fran%C3%A7ais",
+       "titres_de_presse": [
+        {
+         "titre": "« Violences inadmissibles », policier hospitalisé… Ce que l’on sait des heurts en marge du Canon français à Biarritz",
+         "media": "20 Minutes",
+         "url": "https://www.20minutes.fr/societe/4266561-20261129-violences-inadmissibles-policier-hospitalise-sait-heurts-marge-canon-francais-biarritz"
+        },
+        {
+         "titre": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où se pratique selon elle « une valorisation du nazisme »",
+         "media": "Le Monde",
+         "url": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Élections générales espagnoles de 2026",
+       "langue": "fr",
+       "rang_wikipedia": 5,
+       "page": "https://fr.wikipedia.org/wiki/%C3%89lections_g%C3%A9n%C3%A9rales_espagnoles_de_2026",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Teddy Riner",
+       "langue": "fr",
+       "rang_wikipedia": 6,
+       "page": "https://fr.wikipedia.org/wiki/Teddy_Riner",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Robert Boulin",
+       "langue": "fr",
+       "rang_wikipedia": 7,
+       "page": "https://fr.wikipedia.org/wiki/Robert_Boulin",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+       "langue": "fr",
+       "rang_wikipedia": 8,
+       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Championnat des nations",
+       "langue": "fr",
+       "rang_wikipedia": 9,
+       "page": "https://fr.wikipedia.org/wiki/Championnat_des_nations",
+       "titres_de_presse": [
+        {
+         "titre": "Au bout du suspense, le XV de France remporte le premier Championnat des nations face à l'Afrique du Sud",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/au-bout-du-suspense-le-xv-de-france-remporte-le-premier-championnat-des-nations-face-a-l-afrique-du-sud_8306001.html"
+        },
+        {
+         "titre": "Blessé à la cheville, Louis Bielle-Biarrey sort sur civière pendant la finale du Championnat des nations contre l'Afrique du Sud",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/blesse-a-la-cheville-louis-bielle-biarrey-sort-sur-civiere-pendant-la-finale-du-championnat-des-nations-contre-l-afrique-du-sud_8306049.html"
+        },
+        {
+         "titre": "France-Afrique du Sud : revivez le premier sacre des Bleus dans le Championnat des nations",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/direct-france-afrique-du-sud-qui-remportera-le-premier-championnat-des-nations-suivez-la-finale-avec-nous_8302800.html"
+        },
+        {
+         "titre": "Grâce à un « essai de survivants », le XV de France terrasse l’Afrique du Sud en finale du Championnat des nations",
+         "media": "Le Monde",
+         "url": "https://www.lemonde.fr/sport/article/2026/11/29/grace-a-un-essai-de-survivants-le-xv-de-france-terrasse-l-afrique-du-sud-en-finale-du-championnat-des-nations_6816418_3242.html"
+        }
+       ]
+      },
+      {
+       "sujet": "David Lisnard",
+       "langue": "fr",
+       "rang_wikipedia": 10,
+       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Raphaël Glucksmann",
+       "langue": "fr",
+       "rang_wikipedia": 11,
+       "page": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Dominique Rocheteau",
+       "langue": "fr",
+       "rang_wikipedia": 12,
+       "page": "https://fr.wikipedia.org/wiki/Dominique_Rocheteau",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Championnat des nations 2026",
+       "langue": "fr",
+       "rang_wikipedia": 13,
+       "page": "https://fr.wikipedia.org/wiki/Championnat_des_nations_2026",
+       "titres_de_presse": [
+        {
+         "titre": "Au bout du suspense, le XV de France remporte le premier Championnat des nations face à l'Afrique du Sud",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/au-bout-du-suspense-le-xv-de-france-remporte-le-premier-championnat-des-nations-face-a-l-afrique-du-sud_8306001.html"
+        },
+        {
+         "titre": "Blessé à la cheville, Louis Bielle-Biarrey sort sur civière pendant la finale du Championnat des nations contre l'Afrique du Sud",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/blesse-a-la-cheville-louis-bielle-biarrey-sort-sur-civiere-pendant-la-finale-du-championnat-des-nations-contre-l-afrique-du-sud_8306049.html"
+        },
+        {
+         "titre": "France-Afrique du Sud : revivez le premier sacre des Bleus dans le Championnat des nations",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/direct-france-afrique-du-sud-qui-remportera-le-premier-championnat-des-nations-suivez-la-finale-avec-nous_8302800.html"
+        },
+        {
+         "titre": "Grâce à un « essai de survivants », le XV de France terrasse l’Afrique du Sud en finale du Championnat des nations",
+         "media": "Le Monde",
+         "url": "https://www.lemonde.fr/sport/article/2026/11/29/grace-a-un-essai-de-survivants-le-xv-de-france-terrasse-l-afrique-du-sud-en-finale-du-championnat-des-nations_6816418_3242.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Pierre-Édouard Stérin",
+       "langue": "fr",
+       "rang_wikipedia": 14,
+       "page": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_St%C3%A9rin",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Eben Etzebeth",
+       "langue": "fr",
+       "rang_wikipedia": 15,
+       "page": "https://fr.wikipedia.org/wiki/Eben_Etzebeth",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Mike Love",
+       "langue": "fr",
+       "rang_wikipedia": 16,
+       "page": "https://fr.wikipedia.org/wiki/Mike_Love",
+       "titres_de_presse": [
+        {
+         "titre": "Mort de Mike Love, l'autre âme des Beach Boys : cinq choses à savoir pour comprendre son parcours",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/culture/musique/mike-love-l-autre-ame-des-beach-boys-cinq-choses-a-savoir-pour-comprendre-son-parcours_8305575.html"
+        },
+        {
+         "titre": "Mike Love, cofondateur des Beach Boys, est mort à 85 ans",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/culture/mike-love-cofondateur-des-beach-boys-est-mort-a-85-ans_8305623.html"
+        },
+        {
+         "titre": "Mike Love, chanteur et cofondateur des Beach Boys, le mythique groupe américain, est mort à l'âge de 85 ans",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Théo Attissogbe",
+       "langue": "fr",
+       "rang_wikipedia": 17,
+       "page": "https://fr.wikipedia.org/wiki/Th%C3%A9o_Attissogbe",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Marc Márquez",
+       "langue": "fr",
+       "rang_wikipedia": 18,
+       "page": "https://fr.wikipedia.org/wiki/Marc_M%C3%A1rquez",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Bernard Ménez",
+       "langue": "fr",
+       "rang_wikipedia": 19,
+       "page": "https://fr.wikipedia.org/wiki/Bernard_M%C3%A9nez",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Ludovic Obraniak",
+       "langue": "fr",
+       "rang_wikipedia": 20,
+       "page": "https://fr.wikipedia.org/wiki/Ludovic_Obraniak",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Antoine Dupont",
+       "langue": "fr",
+       "rang_wikipedia": 21,
+       "page": "https://fr.wikipedia.org/wiki/Antoine_Dupont",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Adèle Exarchopoulos",
+       "langue": "fr",
+       "rang_wikipedia": 22,
+       "page": "https://fr.wikipedia.org/wiki/Ad%C3%A8le_Exarchopoulos",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "The Beach Boys",
+       "langue": "fr",
+       "rang_wikipedia": 23,
+       "page": "https://fr.wikipedia.org/wiki/The_Beach_Boys",
+       "titres_de_presse": [
+        {
+         "titre": "Les Beach Boys, plus qu’un groupe, un art de vivre dans la Californie des années 60",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/les-beach-boys-plus-qu-un-groupe-un-art-de-vivre-dans-la-californie-des-annees-60_8305824.html"
+        },
+        {
+         "titre": "Mort de Mike Love, l'autre âme des Beach Boys : cinq choses à savoir pour comprendre son parcours",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/culture/musique/mike-love-l-autre-ame-des-beach-boys-cinq-choses-a-savoir-pour-comprendre-son-parcours_8305575.html"
+        },
+        {
+         "titre": "Mike Love, cofondateur des Beach Boys, est mort à 85 ans",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/culture/mike-love-cofondateur-des-beach-boys-est-mort-a-85-ans_8305623.html"
+        },
+        {
+         "titre": "Mike Love, chanteur et cofondateur des Beach Boys, le mythique groupe américain, est mort à l'âge de 85 ans",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Linh",
+       "langue": "fr",
+       "rang_wikipedia": 24,
+       "page": "https://fr.wikipedia.org/wiki/Linh",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Affaire Robert Boulin",
+       "langue": "fr",
+       "rang_wikipedia": 25,
+       "page": "https://fr.wikipedia.org/wiki/Affaire_Robert_Boulin",
+       "titres_de_presse": []
+      }
+     ],
+     "presse_grand_public": [
+      {
+       "titre": "Législatives en Espagne : la droite donnée en tête, en route vers une majorité absolue en s'alliant avec l'extrême droite, selon des résultats provisoires",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/espagne/legislatives-en-espagne-la-droite-donnee-en-tete-en-route-vers-une-majorite-absolue-avec-l-extreme-droite-selon-des-resultats-provisoires_8306175.html"
+      },
+      {
+       "titre": "Au bout du suspense, le XV de France remporte le premier Championnat des nations face à l'Afrique du Sud",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/au-bout-du-suspense-le-xv-de-france-remporte-le-premier-championnat-des-nations-face-a-l-afrique-du-sud_8306001.html"
+      },
+      {
+       "titre": "Quatorze sportifs français ont été arrêtés au Chili après être entrés illégalement sur un site archéologique",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/ameriques/quatorze-sportifs-francais-ont-ete-arretes-pour-la-profanation-d-un-site-archeologique-au-chili_8305965.html"
+      },
+      {
+       "titre": "Le président salvadorien Nayib Bukele met de nouveau en garde les gangs haïtiens et leur demande de déposer les armes",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/ameriques/le-president-salvadorien-nayib-bukele-met-de-nouveau-en-garde-les-gangs-haitiens-et-leur-demande-de-deposer-les-armes_8306046.html"
+      },
+      {
+       "titre": "Le Sénat approuve la partie \"recettes\" du budget 2027, avant une semaine de négociations politiques pour trouver un compromis",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/budget/le-senat-donne-un-premier-feu-vert-au-budget-a-l-aube-d-une-semaine-de-negociations-politiques-pour-trouver-un-compromis_8306064.html"
+      },
+      {
+       "titre": "Facile vainqueur à Auxerre, l'OM réalise la bonne affaire du week-end et grimpe provisoirement sur le podium de Ligue 1",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-1/facile-vainqueur-a-auxerre-l-om-realise-la-bonne-affaire-du-week-end-et-grimpe-provisoirement-sur-le-podium-de-ligue-1_8305866.html"
+      },
+      {
+       "titre": "La mobilisation sociale du 1er décembre n'aura \"pas d'impact\" sur les transports, selon la SNCF et la RATP",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html"
+      },
+      {
+       "titre": "\"Spoutnik-S\" : ce projet russe d'arme nucléaire spatiale qui inquiète l'Occident",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/spoutnik-s-ce-projet-russe-d-arme-nucleaire-spatiale-qui-inquiete-l-occident_8306130.html"
+      },
+      {
+       "titre": "La justice israélienne va demander la peine de mort contre le meurtrier palestinien présumé d'un colon, une première",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/israel/la-justice-israelienne-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_8305911.html"
+      },
+      {
+       "titre": "En patron, Kimi Antonelli remporte au Qatar l'avant-dernier Grand Prix de la saison de F1",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/auto-moto/formule-1/en-patron-kimi-antonelli-remporte-au-qatar-l-avant-dernier-grand-prix-de-la-saison-de-f1_8306016.html"
+      },
+      {
+       "titre": "Justine Braisaz-Bouchet prend la deuxième place sur le sprint de Kontiolahti derrière Elvira Oeberg en Coupe du monde de biathlon",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/justine-braisaz-bouchet/justine-braisaz-bouchet-prend-la-deuxieme-place-sur-le-sprint-de-kontiolahti-derriere-elvira-oeberg_8305872.html"
+      },
+      {
+       "titre": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT après des heurts lors d'une manifestation féministe",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts-en-manifestation_8305887.html"
+      },
+      {
+       "titre": "Gardien de légende, l'Allemand Manuel Neuer annonce son intention de prendre sa retraite à l'issue de la saison",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/bayern-munich/gardien-de-legende-manuel-neuer-annonce-son-intention-de-prendre-sa-retraite-a-l-issue-de-la-saison_8305857.html"
+      },
+      {
+       "titre": "Profil des soldats tués, batailles les plus meurtrières... Ce que révèle la gigantesque fuite de données russes sur le bilan de la guerre en Ukraine",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/profil-des-soldats-tues-batailles-les-plus-meurtrieres-ce-que-revele-la-gigantesque-fuite-de-donnees-russes-sur-le-bilan-de-la-guerre-en-ukraine_8297457.html"
+      },
+      {
+       "titre": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont constaté leurs \"profondes divergences\" lors de négociations en vue de former un gouvernement",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html"
+      },
+      {
+       "titre": "Le navire-citerne naufragé en Méditerranée est toujours en cours de remorquage et devrait arriver mercredi à Carthagène",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/pollution/le-navire-citerne-naufrage-en-mediterranee-est-toujours-en-cours-de-remorquage-et-devrait-arriver-mercredi-a-carthagene_8305818.html"
+      },
+      {
+       "titre": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/commerce/on-ne-peut-pas-construire-un-prix-sans-tenir-compte-de-nos-couts-de-production-alerte-legumes-de-france-a-l-approche-des-negociations-commerciales_8305842.html"
+      },
+      {
+       "titre": "\"Un coup de poker \" : après huit années au pouvoir en Espagne, le socialiste Pedro Sanchez défend son bilan lors d'élections législatives cruciales",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html"
+      },
+      {
+       "titre": "\"Ma première préoccupation, c'est que Sánchez s'en aille\" : en Espagne, le rejet du gouvernement profite au parti d'extrême droite Vox",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-ma-premiere-preoccupation-c-est-que-sanchez-s-en-aille-en-espagne-le-rejet-du-gouvernement-profite-au-parti-d-extreme-droite-vox_8281901.html"
+      },
+      {
+       "titre": "Élections législatives en Espagne : qui est Santiago Abascal, l'homme fort de l'extrême droite ?",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/elections-legislatives-en-espagne-qui-est-santiago-abascal-l-homme-fort-de-l-extreme-droite_8305779.html"
+      },
+      {
+       "titre": "Blessé à la cheville, Louis Bielle-Biarrey sort sur civière pendant la finale du Championnat des nations contre l'Afrique du Sud",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/blesse-a-la-cheville-louis-bielle-biarrey-sort-sur-civiere-pendant-la-finale-du-championnat-des-nations-contre-l-afrique-du-sud_8306049.html"
+      },
+      {
+       "titre": "France-Afrique du Sud : revivez le premier sacre des Bleus dans le Championnat des nations",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/direct-france-afrique-du-sud-qui-remportera-le-premier-championnat-des-nations-suivez-la-finale-avec-nous_8302800.html"
+      },
+      {
+       "titre": "Lucky Luke fête ses 80 ans",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/bd-bande-dessinee/lucky-luke-fete-ses-80-ans_8303202.html"
+      },
+      {
+       "titre": "Adèle Castillon et les guest-stars de son rêve",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/adele-castillon-et-les-guest-stars-de-son-reve_8250532.html"
+      },
+      {
+       "titre": "\"Anatomie d'un instant\" : Quand la démocratie a failli basculer en Espagne, en 1981",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/anatomie-d-un-instant-quand-la-democratie-a-failli-basculer-en-espagne-en-1981_8250502.html"
+      },
+      {
+       "titre": "Les Beach Boys, plus qu’un groupe, un art de vivre dans la Californie des années 60",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/les-beach-boys-plus-qu-un-groupe-un-art-de-vivre-dans-la-californie-des-annees-60_8305824.html"
+      },
+      {
+       "titre": "Christophe Blain : \"Blueberry, c'est mon doudou\"",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/l-invite-culture/christophe-blain-blueberry-c-est-mon-doudou_8250463.html"
+      },
+      {
+       "titre": "\"Mon fils président\" : après \"À bicyclette !\", Mathias Mlekuz et Philippe Rebbot sont de retour sur les routes avec un jeune candidat à l'élection présidentielle",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/mon-fils-president-apres-a-bicyclette-mathias-mlekuz-et-philippe-rebbot-sont-de-retour-sur-les-routes-avec-un-jeune-candidat-a-l-election-presidentielle_8302968.html"
+      },
+      {
+       "titre": "Mort de Mike Love, l'autre âme des Beach Boys : cinq choses à savoir pour comprendre son parcours",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/mike-love-l-autre-ame-des-beach-boys-cinq-choses-a-savoir-pour-comprendre-son-parcours_8305575.html"
+      },
+      {
+       "titre": "\"Mission info\" : comment améliorer sa lecture ?",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/livres/mission-info-comment-ameliorer-sa-lecture_8303145.html"
+      },
+      {
+       "titre": "Mike Love, cofondateur des Beach Boys, est mort à 85 ans",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/mike-love-cofondateur-des-beach-boys-est-mort-a-85-ans_8305623.html"
+      },
+      {
+       "titre": "\"Quand on a une place, on la garde\" : à Strasbourg, le combat pour les bonnes places sur les marchés de Noël",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/quand-on-a-une-place-on-la-garde-a-strasbourg-le-combat-pour-les-bonnes-places-sur-les-marches-de-noel_8273195.html"
+      },
+      {
+       "titre": "Autour de ses saisissantes broderies, Sandrine Torredemer invite six artistes à sa table \"Esmorzar\" installée à la Slow Galerie Luxembourg",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/mode/autour-de-ses-saisissantes-broderies-sandrine-torredemer-invite-six-artistes-a-sa-table-esmorzar-installee-a-la-slow-galerie-luxembourg_8264030.html"
+      },
+      {
+       "titre": "\"Fatherland\" : le retour de Thomas Mann et de sa fille en Allemagne dans un road-movie déchirant du réalisateur polonais Pawel Pawlikowski avec Sandra Hüller",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/fatherland-le-retour-de-thomas-mann-et-de-sa-fille-en-allemagne-dans-un-road-movie-dechirant-du-realisateur-polonais-pawel-pawlikowski-avec-sandra-huller_8301675.html"
+      },
+      {
+       "titre": "The Body : une pétition pour retirer la série de Netflix",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/the-body-une-petition-pour-retirer-la-serie-de-netflix_8303304.html"
+      },
+      {
+       "titre": "\"My Moon My Man\" : quand TikTok remet au goût du jour des anciens morceaux musicaux",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/my-moon-my-man-quand-tiktok-remet-au-gout-du-jour-des-anciens-morceaux-musicaux_8250526.html"
+      },
+      {
+       "titre": "\"L'exception culturelle, quel avenir ?\" : questions sur l'ambition française pour la culture, avant la présidentielle",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/livre-actu/l-exception-culturelle-quel-avenir-questions-sur-l-ambition-francaise-pour-la-culture-avant-la-presidentielle_8250469.html"
+      },
+      {
+       "titre": "Mike Love, chanteur et cofondateur des Beach Boys, le mythique groupe américain, est mort à l'âge de 85 ans",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html"
+      },
+      {
+       "titre": "L'histoire oubliée des Lumières en Iran retracée dans un ouvrage salutaire par Stéphanie Roza et Amirpasha Tavakkoli",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/livres/prix-litteraires/l-histoire-oubliee-des-lumieres-en-iran-retracee-dans-un-ouvrage-salutaire-par-stephanie-roza-et-amirpasha-tavakkoli_8298006.html"
+      },
+      {
+       "titre": "Marie-Antoinette : comment la reine la plus controversée de France est devenue une icône pop",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/marie-antoinette-comment-la-reine-la-plus-controversee-de-france-est-devenue-une-icone-pop_8305143.html"
+      }
+     ],
+     "ecartes_hors_ligne": 15,
+     "deja_en_ligne": [
+      "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+      "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+      "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+      "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+      "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+      "Une peluche affole la planète. Les robots achètent avant vous.",
+      "Gardez un peu d'argent liquide chez vous."
+     ],
+     "rendez_vous_du_calendrier": [
+      {
+       "rendez_vous": "Cyber Monday",
+       "phase": "pendant",
+       "dates": "du 2026-11-30 au 2026-11-30",
+       "angle": "La suite du Black Friday : les promos qui reviennent, les colis qui s'accumulent, les avis en ligne qu'on lit (ou pas).",
+       "ou_chercher": "Fevad, Médiamétrie, communiqués des transporteurs (La Poste, Colissimo).",
+       "titres_de_presse": [],
+       "etudes_du_panier": []
+      },
+      {
+       "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+       "phase": "avant",
+       "dans_jours": 1,
+       "dates": "du 2026-12-01 au 2026-12-24",
+       "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+       "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+       "titres_de_presse": [],
+       "etudes_du_panier": [
+        {
+         "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+         "media": "Journal du Geek",
+         "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+         "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+        },
+        {
+         "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+         "media": "CNIL",
+         "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+         "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+        },
+        {
+         "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+         "media": "Leptidigital",
+         "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+         "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "alertes_charte": [
+    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « numérique », « téléphone », « internet », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
+   ]
+  }
+ ],
+ "reserve_une": [],
+ "sources_tendances": {
+  "Wikipédia": {
+   "etat": "ok",
+   "nombre": 60
+  },
+  "Presse grand public (flux RSS)": {
+   "etat": "ok",
+   "nombre": 153
+  },
+  "Détour (flux RSS)": {
+   "etat": "ok",
+   "nombre": 254
+  }
+ },
+ "journal_redacteur": [
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  }
+ ],
+ "pistes_reflexion": [
+  {
+   "titre": "Chinese giants use only local tech on best open-weight model to date",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+   "media": "The Register",
+   "date": "2026-11-30T00:09+00:00",
+   "themes": [
+    "modèles ouverts"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
+  }
+ ],
+ "marches_publics": [
+  {
+   "id": "ted:831491-2026",
+   "base": "TED",
+   "pays": "FRA",
+   "type": "appel_offres",
+   "date": "2026-11-30",
+   "acheteur": "EXPERTISE FRANCE",
+   "objet": "France – Services de gestion d'installations pour le développement de systèmes informatiques – APPUI A L'ELABORATION DU SCHEMA DIRECTEUR DES SYSTEMES D'INFORMATION (SDSI) DE L'AGENCE MAROCAINE DES MEDICAMENTS ET DES PRODUITS DE SANTE (AMMPS), FONDE SUR LA CARTOGRAPHIE ET L'ANALYSE DES PROCESSUS, ET ",
+   "fournisseurs": [],
+   "titulaire": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/831491-2026",
+   "vu_le": "2026-11-30"
+  }
+ ],
+ "rendez_vous": [
+  {
+   "rendez_vous": "Cyber Monday",
+   "phase": "pendant",
+   "dates": "du 2026-11-30 au 2026-11-30",
+   "angle": "La suite du Black Friday : les promos qui reviennent, les colis qui s'accumulent, les avis en ligne qu'on lit (ou pas).",
+   "ou_chercher": "Fevad, Médiamétrie, communiqués des transporteurs (La Poste, Colissimo).",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+   "phase": "avant",
+   "dans_jours": 1,
+   "dates": "du 2026-12-01 au 2026-12-24",
+   "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+   "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+   "titres_de_presse": [],
+   "etudes_du_panier": [
+    {
+     "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+     "media": "Journal du Geek",
+     "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+     "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+    },
+    {
+     "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+     "media": "CNIL",
+     "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+     "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+    },
+    {
+     "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+     "media": "Leptidigital",
+     "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+     "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+    }
+   ]
+  },
+  {
+   "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+   "phase": "avant",
+   "dans_jours": 17,
+   "dates": "du 2026-12-17 au 2026-12-20",
+   "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+   "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  }
+ ]
+}
