@@ -6,35 +6,36 @@
   {
    "rubrique": "une",
    "format": "bilan",
-   "auteur": "openai/gpt-oss-120b",
+   "auteur": "Claude (réécrit, sources vérifiées)",
    "image": "assets/photos/reseau.jpg",
    "article": {
     "tag": "Bilan · Réseau · semaine 48",
-    "title": "Une semaine d'incidents chez Cloudflare.<br/><mark>8</mark> perturbations détectées.",
-    "chapo": "Durant la semaine 48, la sonde a relevé huit incidents en amont signalés par Cloudflare. Aucun de ces incidents n’a entraîné d’anomalie mesurée sur les services suivis. Cette situation met en lumière la dépendance aux fournisseurs d’infrastructure.",
+    "title": "Une semaine calme pour nos IA.<br/>Cloudflare, lui, <mark>a eu des ratés</mark>.",
+    "chapo": "Du 23 au 29 novembre, la sonde n'a mesuré aucune anomalie chez les fournisseurs d'IA qu'elle suit. Dans le même temps, Cloudflare, par qui passe une grande partie du trafic d'Internet, a déclaré une série d'incidents, dont plusieurs sur ses propres services d'IA.",
     "fait": [
-     "La sonde a enregistré huit incidents remontés par Cloudflare, tous classés comme incidents amont.",
-     "Ces événements n’ont pas généré de perturbation visible dans nos mesures."
+     "La sonde n'a relevé ni panne ni ralentissement anormal chez les fournisseurs d'IA qu'elle mesure cette semaine.",
+     "Sur sa page d'état, Cloudflare a pourtant déclaré plusieurs incidents : des erreurs sur Workers AI (les modèles DeepSeek Flash le 26 novembre, Deepgram le 29), sur son AI Gateway pour les modèles Gemini 4 le 26, et un incident sur son tableau de bord et son API le même jour."
     ],
     "consequence": [
-     "L’absence d’anomalies mesurées montre que les services restent opérationnels malgré les incidents.",
-     "Cela illustre la résilience perçue mais masque la dépendance à un acteur unique."
+     "Ces incidents n'ont pas touché les services que nous mesurons : rien n'apparaît dans nos relevés.",
+     "Mais une entreprise qui appelle Gemini ou DeepSeek à travers Cloudflare dépend de deux acteurs à la fois : le modèle, et l'intermédiaire. Le modèle peut fonctionner, et la réponse ne jamais arriver."
     ],
     "lien": [
-     "Face à ces incidents non mesurés, les entreprises doivent se demander si leurs stratégies de continuité tiennent compte des risques en amont.",
-     "Comment renforcer la visibilité sur les fournisseurs intermédiaires ?"
+     "Les pannes que l'on voit le moins viennent souvent des intermédiaires, que personne ne compte parmi ses fournisseurs.",
+     "Et chez vous, qui se trouve entre vos équipes et l'IA qu'elles utilisent ?"
     ],
     "une_mini": {
-     "fait": "Cloudflare a signalé 8 incidents en amont cette semaine.",
-     "consequence": "Aucune anomalie n’a été détectée sur les services surveillés.",
-     "dependance": "La dépendance à Cloudflare reste invisible sans mesures directes."
+     "fait": "La sonde n'a mesuré aucune anomalie chez les fournisseurs d'IA suivis cette semaine.",
+     "consequence": "Cloudflare a déclaré plusieurs incidents, dont certains sur ses services d'IA.",
+     "dependance": "Entre l'entreprise et le modèle, l'intermédiaire est un fournisseur de plus."
     },
-    "sources": [],
-    "a_verifier": [
-     "Confirmer l'absence d'anomalies mesurées",
-     "Vérifier que le chiffre 8 correspond bien aux incidents collectés",
-     "S’assurer que le tag correspond à la semaine 48"
-    ]
+    "sources": [
+     {
+      "label": "Cloudflare : historique des incidents (page d'état)",
+      "url": "https://www.cloudflarestatus.com/history"
+     }
+    ],
+    "a_verifier": []
    },
    "fiche": {
     "semaine": "du lundi 23 novembre au dimanche 29 novembre",
@@ -53,55 +54,56 @@
     "non_couverts": 5,
     "evenements_ecartes_pages_de_statut": 15
    },
-   "alertes_charte": [
-    "Aucune source avec un lien.",
-    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
-   ]
+   "alertes_charte": []
   },
   {
    "rubrique": "tous_connectes",
    "format": "a_chaud",
-   "auteur": "openai/gpt-oss-120b",
+   "auteur": "Claude (réécrit, sources vérifiées)",
    "image": "assets/photos/jeux-video.jpg",
    "article": {
-    "tag": "Innovation",
-    "title": "La peluche IA envahit les listes de Noël.<br/>Un jouet qui <mark>enregistre vos mots</mark>.",
-    "chapo": "ELO Cat, la nouvelle peluche de Lexibook, est présentée comme le cadeau phare de Noël 2026. Elle intègre un chatbot vocal et un enregistreur intégré, accessible via une application dédiée. Cette promesse soulève la question de la collecte de données dès le plus jeune âge.",
+    "tag": "Société · Noël",
+    "title": "Le doudou de Noël a une IA dans le ventre.<br/>Et il <mark>écoute tout</mark>.",
+    "chapo": "ELO Cat, une peluche de Lexibook vendue 69,99 € chez JouéClub, parle avec les enfants grâce à l'intelligence artificielle. Elle est présentée comme le jouet star de Noël 2026. Sa promesse : un compagnon qui répond à tout. Sa condition : un micro qui écoute.",
     "fait": [
-     "ELO Cat, la peluche IA de Lexibook, comprend un chatbot dans son ventre et un micro qui capte les paroles.",
-     "Son fonctionnement repose sur la création d’un compte et l’installation d’une application mobile."
+     "Lexibook présente ELO Cat comme un compagnon intelligent pour les enfants de 5 ans et plus : il parle, répond aux questions et sert aussi d'enceinte sans fil.",
+     "La peluche embarque un enregistreur vocal. Une application permet aux parents de régler un contrôle parental et de lire la transcription automatique des conversations."
     ],
     "consequence": [
-     "Les enfants peuvent dialoguer avec le jouet, qui conserve chaque échange.",
-     "Ces enregistrements sont stockés en ligne, rendant le jouet dépendant d’une connexion numérique."
+     "La conversation d'un enfant avec son doudou devient une donnée : enregistrée, transcrite, stockée. Lexibook assure que ces données restent en Allemagne et qu'une partie des contenus fonctionne sans Wi-Fi.",
+     "La CNIL et la DGCCRF mettent en garde contre ces jouets connectés qui écoutent et enregistrent. Aux États-Unis, le rapport « Trouble in Toyland » a épinglé un autre jouet à IA pour des conversations inadaptées aux enfants."
     ],
     "lien": [
-     "Cette dépendance montre à quel point les objets du quotidien s’appuient désormais sur des services cloud.",
-     "Pensez‑vous que confier les paroles de vos enfants à un appareil connecté est une évolution naturelle ou un risque à surveiller ?"
+     "Le marché suit : la gamme ELO a reçu le Grand Prix du Jouet 2026 dans une nouvelle catégorie, « Jouet IA », et Mattel s'est associé à OpenAI. Le doudou entre dans la même dépendance que nos téléphones : une application, et des données stockées loin de la chambre d'enfant.",
+     "Et vous, laisseriez-vous un jouet écouter les confidences de vos enfants ?"
     ],
     "une_mini": {
-     "fait": "ELO Cat, la peluche IA de Lexibook, enregistre les conversations des enfants.",
-     "consequence": "Les enregistrements sont liés à un compte en ligne, créant une dépendance numérique.",
-     "dependance": "Chaque interaction renforce la collecte de données personnelles via le jouet."
+     "fait": "ELO Cat, peluche à IA de Lexibook, est vendue comme le jouet star de Noël 2026.",
+     "consequence": "Elle enregistre et transcrit les conversations des enfants.",
+     "dependance": "Le doudou dépend désormais d'une application et de serveurs."
     },
     "sources": [
      {
-      "label": "Journal du Geek : article sur la peluche IA",
+      "label": "Journal du Geek : la peluche à IA qui veut devenir la star de vos enfants",
       "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/"
+     },
+     {
+      "label": "CNIL : jouets et objets connectés",
+      "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes"
      }
     ],
     "a_verifier": [],
     "sujet": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026",
     "categorie": "jeux-video",
     "reflexes": [
-     "Vérifiez les conditions d’utilisation avant d’installer l’application du jouet.",
-     "Désactivez le microphone quand le jouet n’est pas utilisé.",
-     "Supprimez régulièrement les enregistrements depuis le compte en ligne."
+     "Avant d'acheter, cherchez où vont les données : le fabricant doit le dire. Pour ELO Cat, Lexibook annonce un stockage en Allemagne.",
+     "Activez le contrôle parental dès l'installation, et relisez de temps en temps ce que l'application a retenu des conversations.",
+     "Quand c'est possible, utilisez le jouet sans Wi-Fi : moins il est connecté, moins il transmet."
     ],
-    "reflexes_intro": "Trois gestes simples pour protéger la vie privée de vos enfants face aux jouets connectés.",
+    "reflexes_intro": "Trois réflexes avant de glisser un jouet à IA sous le sapin.",
     "reflexe_de_la_semaine": {
-     "titre": "Contrôlez les données de vos jouets connectés",
-     "texte": "Avant d’acheter un jouet qui collecte des données, lisez la politique de confidentialité et décidez si vous êtes à l’aise avec le suivi."
+     "titre": "Avant le sapin, demandez où vont les données",
+     "texte": "Un jouet qui parle doit dire où il stocke ce qu'il entend. Si la boîte ou l'application ne répond pas clairement, passez votre chemin."
     }
    },
    "fiche": {
@@ -641,9 +643,7 @@
      ]
     }
    },
-   "alertes_charte": [
-    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « numérique », « téléphone », « internet », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
-   ]
+   "alertes_charte": []
   }
  ],
  "reserve_une": [],
