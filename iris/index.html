@@ -44,6 +44,7 @@
         <button type="button" data-set-plan="premium">Premium</button>
       </div>
     </div>
+    <button type="button" class="loupe" data-ouvrir-recherche aria-label="Chercher dans Iris" title="Chercher dans Iris"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></button>
     <div class="alerte-wrap">
       <button class="cloche" type="button" data-cloche aria-expanded="false" aria-controls="panneau-alerte" title="Être prévenu des nouveaux articles">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
@@ -501,24 +502,50 @@
   <span class="foot-tag">Voir venir. Transmettre l'essentiel.</span>
 </footer>
 
-<!-- ================= TALK TO MY DATA (tiroir) ================= -->
-<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Talk to IRIS' data">
+<!-- ================= CHERCHER DANS IRIS / DEMANDER À IRIS (un seul tiroir, deux onglets) =================
+     Chercher : gratuit, dans tous les articles, le mercato et Le Récit de la semaine (main.js, recherche).
+     Demander à Iris : Talk to IRIS' data, Premium, répond avec les mesures de la sonde (démo pour l'instant). -->
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Chercher dans Iris">
   <div class="drawer-head">
-    <div><span class="cap-label">Talk to IRIS' data</span> <span class="prem-chip">★ Premium · version pro</span><h3>Posez la question.<br/>Iris répond avec ses mesures.</h3></div>
+    <div class="drawer-onglets" role="tablist" aria-label="Chercher ou demander">
+      <button type="button" role="tab" id="onglet-chercher" data-onglet="chercher" aria-selected="true" aria-controls="panneau-chercher">Chercher</button>
+      <button type="button" role="tab" id="onglet-demander" data-onglet="demander" aria-selected="false" aria-controls="panneau-demander">Demander à Iris <span aria-hidden="true">★</span></button>
+    </div>
     <button class="x" type="button" data-close-chat aria-label="Fermer">✕</button>
   </div>
-  <div class="chat-log" id="chat-log" aria-live="polite">
-    <div class="msg msg-iris">Bonjour. Je réponds avec les mesures de la sonde Iris sur les fournisseurs d'IA européens qu'elle suit. Je n'ai pas accès à vos systèmes : mes chiffres sont indicatifs.</div>
-  </div>
-  <div class="chat-chips" id="chat-chips">
-    <button type="button" data-q="0">Qui a eu le plus de minutes de panne ce mois-ci ?</button>
-    <button type="button" data-q="1">Un avoir est-il possible ce mois-ci ?</button>
-    <button type="button" data-q="2">Qui répond le plus vite en ce moment ?</button>
-  </div>
-  <form class="chat-input" id="chat-form">
-    <input type="text" id="chat-text" placeholder="Posez votre question…" autocomplete="off" />
-    <button type="submit" class="btn btn-yellow btn-sm">Envoyer</button>
-  </form>
+
+  <section class="drawer-panneau" id="panneau-chercher" role="tabpanel" aria-labelledby="onglet-chercher">
+    <h3>Chercher dans Iris</h3>
+    <label class="cherche-champ">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+      <span class="sr-only">Chercher un sujet, une entreprise ou un fournisseur</span>
+      <input type="search" id="cherche-texte" placeholder="Un sujet, une entreprise, un fournisseur…" autocomplete="off" />
+    </label>
+    <div class="cherche-puces" id="cherche-puces"></div>
+    <p class="cherche-titre" id="cherche-titre" aria-live="polite"></p>
+    <div class="cherche-liste" id="cherche-liste"></div>
+    <div class="cherche-demander">
+      <p>Une question sur les mesures plutôt qu'un article ?</p>
+      <button type="button" class="btn btn-yellow" data-vers-demander>Demander à Iris avec ses mesures <span aria-hidden="true">★</span></button>
+    </div>
+  </section>
+
+  <section class="drawer-panneau" id="panneau-demander" role="tabpanel" aria-labelledby="onglet-demander" hidden>
+    <div class="demander-tete"><span class="prem-chip">★ Premium · version pro</span><h3>Posez la question.<br/>Iris répond avec ses mesures.</h3></div>
+    <div class="chat-log" id="chat-log" aria-live="polite">
+      <div class="msg msg-iris">Bonjour. Je réponds avec les mesures de la sonde Iris sur les fournisseurs d'IA européens qu'elle suit. Je n'ai pas accès à vos systèmes : mes chiffres sont indicatifs.</div>
+    </div>
+    <div class="chat-chips" id="chat-chips">
+      <button type="button" data-q="0">Qui a eu le plus de minutes de panne ce mois-ci ?</button>
+      <button type="button" data-q="1">Un avoir est-il possible ce mois-ci ?</button>
+      <button type="button" data-q="2">Qui répond le plus vite en ce moment ?</button>
+    </div>
+    <form class="chat-input" id="chat-form">
+      <label class="sr-only" for="chat-text">Votre question</label>
+      <input type="text" id="chat-text" placeholder="Posez votre question…" autocomplete="off" />
+      <button type="submit" class="btn btn-yellow btn-sm">Envoyer</button>
+    </form>
+  </section>
 </aside>
 <div class="scrim" data-close-chat></div>
 <div class="toast" id="toast" role="status"></div>

@@ -451,6 +451,37 @@ function show(hash) {
 }
 window.addEventListener("hashchange", () => show(location.hash.slice(1)));
 
+/* ---------- Les cartes en carrousel (toutes les rangées .cards3) ----------
+   On fait défiler au doigt, au pavé tactile, ou avec les flèches (ordinateur). Les flèches se cachent au bout. */
+function carrousels() {
+  document.querySelectorAll(".cards3").forEach((rangee) => {
+    if (rangee.closest(".carrousel")) return;
+    const boite = document.createElement("div");
+    boite.className = "carrousel";
+    rangee.parentNode.insertBefore(boite, rangee);
+    boite.appendChild(rangee);
+    const fleche = (sens, label) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = `carrousel-btn carrousel-${sens}`; b.setAttribute("aria-label", label);
+      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + (sens === "prec" ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7") + '"/></svg>';
+      b.addEventListener("click", () => rangee.scrollBy({ left: (sens === "prec" ? -1 : 1) * rangee.clientWidth * 0.9, behavior: "smooth" }));
+      boite.appendChild(b);
+      return b;
+    };
+    const prec = fleche("prec", "Cartes précédentes"), suiv = fleche("suiv", "Cartes suivantes");
+    const maj = () => {
+      prec.hidden = rangee.scrollLeft < 8;
+      suiv.hidden = rangee.scrollLeft + rangee.clientWidth >= rangee.scrollWidth - 8;
+    };
+    rangee.addEventListener("scroll", maj, { passive: true });
+    window.addEventListener("resize", maj);
+    // Des cartes ajoutées au début (articles publiés) : on revient à la première.
+    new MutationObserver(() => { rangee.scrollLeft = 0; maj(); }).observe(rangee, { childList: true });
+    setTimeout(maj, 50);
+  });
+}
+carrousels();
+
 /* ---------- Date du jour : « Édition du samedi 28 novembre » dans l'en-tête ---------- */
 document.querySelectorAll("[data-edition]").forEach((el) => {
   const t = new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
@@ -803,12 +834,26 @@ document.addEventListener("click", (e) => {
   if (t) toast(t.dataset.toast);
 });
 
-/* ---------- Talk to my data (tiroir + démo scriptée) ---------- */
+/* ---------- Le tiroir : « Chercher » (gratuit) et « Demander à Iris » (Talk to IRIS' data, Premium) ---------- */
 const drawer = document.getElementById("drawer");
 const scrim = document.querySelector(".scrim");
-const openChat = () => { drawer.classList.add("open"); scrim.classList.add("open"); drawer.setAttribute("aria-hidden", "false"); setTimeout(() => document.getElementById("chat-text").focus(), 300); };
+function onglet(nom) {
+  document.querySelectorAll("[data-onglet]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.onglet === nom)));
+  document.getElementById("panneau-chercher").hidden = nom !== "chercher";
+  document.getElementById("panneau-demander").hidden = nom !== "demander";
+  drawer.setAttribute("aria-label", nom === "chercher" ? "Chercher dans Iris" : "Demander à Iris");
+}
+const ouvrirTiroir = (nom, focus) => {
+  onglet(nom);
+  drawer.classList.add("open"); scrim.classList.add("open"); drawer.setAttribute("aria-hidden", "false");
+  setTimeout(() => document.getElementById(focus || (nom === "chercher" ? "cherche-texte" : "chat-text")).focus(), 300);
+  if (nom === "chercher" && window.irisRecherche) window.irisRecherche.ouvrir();
+};
+const openChat = () => ouvrirTiroir("demander");
 const closeChat = () => { drawer.classList.remove("open"); scrim.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); };
 document.querySelectorAll("[data-open-chat]").forEach((b) => b.addEventListener("click", openChat));
+document.querySelectorAll("[data-ouvrir-recherche]").forEach((b) => b.addEventListener("click", () => ouvrirTiroir("chercher")));
+document.querySelectorAll("[data-onglet]").forEach((b) => b.addEventListener("click", () => ouvrirTiroir(b.dataset.onglet)));
 document.querySelectorAll("[data-close-chat]").forEach((b) => b.addEventListener("click", closeChat));
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeChat(); });
 
@@ -853,6 +898,121 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
   });
 })();
 
+/* ---------- Chercher dans Iris ----------
+   Cherche dans tous les articles (ceux du site et ceux publiés par la rédaction), le mercato de l'IA et
+   Le Récit de la semaine. Des étiquettes (fournisseurs, thèmes, formats) servent de raccourcis ; les étiquettes
+   des cartes y mènent aussi. En bas : « Demander à Iris », qui passe la question à Talk to IRIS' data. */
+(function recherche() {
+  const champ = document.getElementById("cherche-texte");
+  const zonePuces = document.getElementById("cherche-puces");
+  const titre = document.getElementById("cherche-titre");
+  const liste = document.getElementById("cherche-liste");
+  const versDemander = document.querySelector("[data-vers-demander]");
+  if (!champ) return;
+  const FOURNISSEURS = ["Mistral AI", "OVHcloud", "Scaleway", "IONOS", "Cloudflare", "Anthropic", "OpenAI", "Nvidia"];
+  const FORMATS = ["Bilan", "Retour sur", "24 h chez…", "Et si…", "Mercato"];
+  const sansBalises = (t) => String(t || "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  const plat = (t) => sansBalises(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  let extra = [], charge = false, choix = null;   // choix : { type: "fournisseur" | "theme" | "format", nom }
+
+  function themeDe(tag) {
+    const morceaux = sansBalises(tag).split("·").map((x) => x.trim()).filter(Boolean);
+    const utiles = morceaux.filter((x) => !/^(bilan|retour sur|24 h chez…?|à chaud|épisode|semaine|\d{4}|[a-zéû]+\.? \d{4}|été \d{4})/i.test(x));
+    const t = utiles[0] || "";
+    return /^ia$/i.test(t) ? "Intelligence artificielle" : t;
+  }
+  function formatDe(tag) {
+    const t = sansBalises(tag);
+    return FORMATS.find((f) => t.toLowerCase().startsWith(f.toLowerCase().replace("…", ""))) || "";
+  }
+  function elements() {
+    const arts = Object.entries(ARTICLES).filter(([, a]) => a && a.title).map(([id, a]) => ({
+      titre: sansBalises(a.title), etiquette: sansBalises(a.tag), img: a.img, lien: `#article-${id}`, date: a.date || "",
+      theme: themeDe(a.tag), format: formatDe(a.tag),
+      texte: plat([a.title, a.tag, a.chapo, ...(a.fait || []), ...(a.consequence || []), ...(a.lien || []), ...((a.sources || []).map((x) => x.label || ""))].join(" ")),
+    }));
+    return [...arts, ...extra];
+  }
+  async function ouvrir() {
+    if (!charge) {
+      charge = true;
+      try {
+        const d = await frais("mercato.json").then((r) => (r.ok ? r.json() : null));
+        ((d && d.transferts) || []).forEach((x) => extra.push({
+          titre: `${x.entreprise} ${(x.quitte || []).length ? `quitte ${x.quitte.join(", ")} pour` : "signe avec"} ${x.pour}`,
+          etiquette: `Mercato · ${x.annonce === "entreprise" ? "Officiel" : "Presse"}`, img: "assets/photos/mercato.jpg",
+          lien: "#mercato", date: String((x.source || {}).date || x.date || ""), theme: "", format: "Mercato",
+          texte: plat([x.entreprise, x.secteur, x.pays, x.pour, ...(x.quitte || []), x.comment, x.enjeu, "mercato"].join(" ")),
+        }));
+      } catch (e) { /* hors ligne : les articles suffisent */ }
+      try {
+        const pl = await frais("plus.json").then((r) => (r.ok ? r.json() : null));
+        const es = pl && (pl.et_si || [])[0];
+        if (es) extra.push({ titre: sansBalises(es.question), etiquette: "Le Récit de la semaine · Et si…", img: es.image || "assets/photos/et-si-edge.jpg",
+          lien: "#plus", date: es.publie_le || "", theme: "", format: "Et si…", texte: plat([es.question, ...(es.en_bref || []).map((x) => (x && x.texte) || x)].join(" ")) });
+      } catch (e) { /* rien */ }
+    }
+    rendre();
+  }
+  function correspond(x) {
+    const q = plat(champ.value);
+    if (q && !q.split(" ").every((m) => x.texte.includes(m) || plat(x.etiquette).includes(m))) return false;
+    if (!choix) return true;
+    if (choix.type === "theme") return x.theme === choix.nom;
+    if (choix.type === "format") return x.format === choix.nom;
+    return x.texte.includes(plat(choix.nom).replace(/ ai$/, ""));
+  }
+  function rendre() {
+    const tous = elements();
+    const res = tous.filter(correspond).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    const themes = [...new Set(tous.map((x) => x.theme).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
+    const puces = [
+      ...FOURNISSEURS.filter((f) => tous.some((x) => x.texte.includes(plat(f).replace(/ ai$/, "")))).map((nom) => ({ type: "fournisseur", nom })),
+      ...themes.map((nom) => ({ type: "theme", nom })),
+      ...FORMATS.filter((f) => tous.some((x) => x.format === f)).map((nom) => ({ type: "format", nom })),
+    ];
+    zonePuces.innerHTML = puces.map((p) => `<button type="button" class="cherche-puce cherche-${p.type}" aria-pressed="${!!(choix && choix.type === p.type && choix.nom === p.nom)}" data-type="${p.type}" data-nom="${htmlSur(p.nom)}">${htmlSur(p.nom)}</button>`).join("");
+    const quoi = [choix && choix.nom, champ.value.trim() && `« ${champ.value.trim()} »`].filter(Boolean).join(" · ");
+    titre.textContent = `${res.length} résultat${res.length > 1 ? "s" : ""}${quoi ? " · " + quoi : ""}`;
+    liste.innerHTML = res.length ? res.slice(0, 30).map((x) => `<a class="cherche-res" href="${x.lien}" data-close-chat>
+        <span class="cherche-img" style="background-image:url('${x.img}')"></span>
+        <span><span class="cherche-etiquette">${htmlSur(x.etiquette)}</span><span class="cherche-res-titre">${htmlSur(x.titre)}</span></span></a>`).join("")
+      : `<p class="cherche-vide">Rien pour l'instant. <button type="button" data-tout-effacer>Tout voir</button></p>`;
+    const sujet = (choix && choix.type === "fournisseur" && choix.nom) || (FOURNISSEURS.find((f) => plat(champ.value) && plat(f).startsWith(plat(champ.value))) || "");
+    versDemander.innerHTML = sujet ? `Demander à Iris : « Comment va ${htmlSur(sujet)} ? » <span aria-hidden="true">★</span>` : `Demander à Iris avec ses mesures <span aria-hidden="true">★</span>`;
+    versDemander.dataset.question = sujet ? `Comment va ${sujet} en ce moment ?` : "";
+  }
+  champ.addEventListener("input", rendre);
+  zonePuces.addEventListener("click", (e) => {
+    const b = e.target.closest(".cherche-puce");
+    if (!b) return;
+    choix = choix && choix.type === b.dataset.type && choix.nom === b.dataset.nom ? null : { type: b.dataset.type, nom: b.dataset.nom };
+    rendre();
+  });
+  liste.addEventListener("click", (e) => {
+    if (e.target.closest("[data-tout-effacer]")) { choix = null; champ.value = ""; rendre(); return; }
+    const a = e.target.closest(".cherche-res");
+    if (a) { closeChat(); if (a.getAttribute("href") === "#mercato") { e.preventDefault(); document.querySelector("[data-ouvrir-mercato]")?.click(); } }
+  });
+  versDemander.addEventListener("click", () => {
+    ouvrirTiroir("demander");
+    const q = versDemander.dataset.question;
+    if (q) document.getElementById("chat-text").value = q;
+  });
+  // Les étiquettes des cartes (« Société », « Bilan · Réseau »…) ouvrent la recherche sur ce thème.
+  document.addEventListener("click", (e) => {
+    const tag = e.target.closest(".photo-card .pc-tag");
+    if (!tag) return;
+    const th = themeDe(tag.textContent), fo = formatDe(tag.textContent);
+    if (!th && !fo) return;
+    e.preventDefault(); e.stopPropagation();
+    choix = th ? { type: "theme", nom: th } : { type: "format", nom: fo };
+    champ.value = "";
+    ouvrirTiroir("chercher");
+  }, true);
+  window.irisRecherche = { ouvrir, choisir: (type, nom) => { choix = { type, nom }; } };
+})();
+
 /* ---------- Articles publiés par la rédaction (iris/publies.json) ----------
    Écrits par la sonde, validés dans GitHub (Actions → « Publier un brouillon »).
    Le fichier est relu à chaque visite : un article publié apparaît sans toucher au code. */
@@ -865,10 +1025,16 @@ function etiquetteJour(iso) {
   const d = new Date(iso + "T12:00:00");
   return `${JOURS[d.getDay()]} ${d.getDate()} ${MOIS[d.getMonth()]}`;
 }
+// « Bilan · Réseau · semaine 48 » → l'étiquette noire « BILAN », puis le reste (comme « Retour sur »).
+function tagCarte(tag) {
+  const t = propre(tag);
+  const m = t.match(/^\s*(Bilan|Retour sur)\s*(?:·\s*)?(.*)$/i);
+  return m ? `<span class="suite">${m[1]}</span> ${m[2]}` : t;
+}
 function carte(a, lien) {
   return `<a class="photo-card" href="#article-${a.id}">
       <div class="pc-img pc-photo" style="background-image:url('${a.img}')"></div>
-      <div class="pc-body"><span class="pc-tag">${propre(a.tag)}</span><h3>${propre(a.title).replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</h3><span class="pc-link">${lien}</span><span class="pc-time">${a.date ? etiquetteJour(a.date) + " · " : ""}${a.time} de lecture</span></div>
+      <div class="pc-body"><span class="pc-tag">${tagCarte(a.tag)}</span><h3>${propre(a.title).replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</h3><span class="pc-link">${lien}</span><span class="pc-time">${a.date ? etiquetteJour(a.date) + " · " : ""}${a.time} de lecture</span></div>
     </a>`;
 }
 // Le grand titre d'À la une porte toujours le visage d'Iris ; l'article retrouve l'image de sa catégorie
@@ -907,7 +1073,7 @@ function carteDepuisGrandTitre(h, lienTexte = "Et vous ? →") {
   const temps = (lien.textContent.match(/\(([^)]+)\)/) || [])[1] || "4 min";
   return `<a class="photo-card" href="${lien.getAttribute("href")}">
       <div class="pc-img pc-photo" style="background-image:url('${img}')"></div>
-      <div class="pc-body"><span class="pc-tag">${art.tag ? propre(art.tag) : h.querySelector(".flag").textContent}</span><h3>${h.querySelector("h1").innerHTML.replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</h3><span class="pc-link">${lienTexte}</span><span class="pc-time">${temps} de lecture</span></div>
+      <div class="pc-body"><span class="pc-tag">${art.tag ? tagCarte(art.tag) : h.querySelector(".flag").textContent}</span><h3>${h.querySelector("h1").innerHTML.replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</h3><span class="pc-link">${lienTexte}</span><span class="pc-time">${temps} de lecture</span></div>
     </a>`;
 }
 var PUB = null;   // les articles publiés, pour « L'essentiel du jour »
@@ -931,7 +1097,7 @@ frais("publies.json")
     if (cartesUne && pubUne.length) {
       const tete = choisirTete(pubUne);
       const ancien = document.querySelector("#view-une .une-hero");
-      let cartes = pubUne.filter((a) => a !== tete).slice(0, 3).map((a) => carte(a, "Lire l'analyse →")).join("");
+      let cartes = pubUne.filter((a) => a !== tete).slice(0, 8).map((a) => carte(a, "Lire l'analyse →")).join("");
       if (tete && ancien) {
         cartes += carteDepuisGrandTitre(ancien, "Lire l'analyse →");
         ancien.outerHTML = une(tete);
