@@ -132,6 +132,7 @@
       <a href="#alertes" data-view="alertes">Alertes <span class="badge" id="alertes-badge" hidden></span></a>
       <a href="#indicateurs" data-view="indicateurs">Indicateurs</a>
       <a href="#rapports" data-view="rapports">Rapports</a>
+      <a href="#talk" data-view="talk">Talk to my IRIS data</a>
     </div>
     <div class="famille famille-compte" data-famille="compte" role="group" aria-label="Mon compte et aide">
       <a href="#profil" data-view="profil">Mon compte</a>
@@ -430,6 +431,25 @@
   <p class="rule">Les dossiers aident à documenter la surveillance d'un prestataire (DORA, NIS2). Ils ne remplacent ni une évaluation des risques, ni un audit, ni un avis juridique.</p>
 </section>
 
+<!-- ================= TALK TO MY IRIS DATA : une question, une réponse en tableau de bord ================= -->
+<section class="view" id="view-talk" data-view="talk">
+  <div class="caption"><span class="cap-label">Talk to my IRIS data</span><span class="prem-chip">★ Premium · version pro</span><p>Posez une question. Iris répond avec ses articles, son mercato et les mesures de la sonde, en tableau de bord.</p></div>
+  <div class="tk">
+    <aside class="tk-cote" aria-label="Vos questions">
+      <p class="tk-sur">Questions types</p>
+      <div class="tk-types" id="tk-types"></div>
+      <form class="tk-form" id="tk-form">
+        <label class="sr-only" for="tk-texte">Votre question</label>
+        <input type="text" id="tk-texte" placeholder="Votre question…" autocomplete="off" />
+        <button type="submit" class="tk-envoyer" aria-label="Envoyer">→</button>
+      </form>
+      <p class="tk-aide" id="tk-aide" role="status"></p>
+      <details class="tk-deja" id="tk-deja"><summary class="tk-sur">Déjà demandé</summary><ol class="tk-histo" id="tk-histo"></ol></details>
+    </aside>
+    <div class="tk-reponse" id="tk-reponse" aria-live="polite"><p class="muted">Chargement des données…</p></div>
+  </div>
+</section>
+
 <!-- ================= COMMENT ON TRAVAILLE (tiré de redaction/CHARTE.md) ================= -->
 <section class="view" id="view-methode" data-view="methode">
   <div class="caption"><span class="cap-label">Comment on travaille</span><p>Les règles qu'Iris s'impose, pour que vous puissiez nous faire confiance.</p></div>
@@ -540,6 +560,7 @@
       <button type="button" data-q="1">Un avoir est-il possible ce mois-ci ?</button>
       <button type="button" data-q="2">Qui répond le plus vite en ce moment ?</button>
     </div>
+    <a href="#talk" class="tk-lien-tiroir" data-close-chat>Voir les réponses en tableau de bord →</a>
     <form class="chat-input" id="chat-form">
       <label class="sr-only" for="chat-text">Votre question</label>
       <input type="text" id="chat-text" placeholder="Posez votre question…" autocomplete="off" />

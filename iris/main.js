@@ -410,10 +410,10 @@ try { savedPlan = localStorage.getItem("iris-plan") || "standard"; } catch (e) {
 setPlan(savedPlan);
 
 /* ---------- Navigation par onglets (hash) ---------- */
-const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "meteo", "alertes", "indicateurs", "detour", "rapports", "profil", "methode", "aide"];
+const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide"];
 // Les trois familles d'Iris (et le compte) : sert au menu du téléphone, qui ne montre que la famille ouverte.
 const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte",
-  meteo: "anticipe", alertes: "anticipe", indicateurs: "anticipe", rapports: "anticipe",
+  meteo: "anticipe", alertes: "anticipe", indicateurs: "anticipe", rapports: "anticipe", talk: "anticipe",
   profil: "compte", methode: "compte", aide: "compte" };
 // Compte une lecture d'article pour le tableau de pilotage (une fois par article et par visite, sans rien
 // savoir du lecteur). Rien n'est compté pour les pages de pilotage ou les rubriques.
@@ -1973,5 +1973,275 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
   window.addEventListener("hashchange", () => { if (location.hash === "#profil") plusTard(); });
   rendre();
 })();
+
+/* ---------- Talk to my IRIS data ----------
+   Une question → une réponse en tableau de bord. Uniquement des données réelles :
+   le mercato (mercato.json), les mesures de la sonde (donnees/meteo.json) et les articles publiés.
+   Le résumé est calculé par des règles à partir des chiffres affichés : aucune phrase inventée. */
+const TALK = (function talk() {
+  const zone = document.getElementById("tk-reponse");
+  if (!zone) return null;
+  const types = document.getElementById("tk-types"), form = document.getElementById("tk-form"), champ = document.getElementById("tk-texte");
+  const aide = document.getElementById("tk-aide"), histo = document.getElementById("tk-histo"), deja = document.getElementById("tk-deja");
+  const CARTE_TERRES = "M24,28 L110,20 L170,16 L200,14 L236,40 L250,60 L228,70 L220,76 L208,90 L198,110 L196,100 L180,102 L166,108 L166,118 L180,118 L186,128 L194,140 L204,144 L194,144 L176,132 L150,120 L136,100 L124,92 L112,80 L112,64 L90,44 L60,40 L30,40Z M204,144 L240,140 L260,160 L290,172 L280,204 L264,214 L244,236 L230,270 L214,260 L216,220 L220,196 L198,170 L204,144Z M340,88 L342,74 L358,68 L350,64 L366,58 L376,52 L372,44 L370,36 L390,22 L420,18 L480,20 L520,14 L580,6 L640,16 L720,24 L720,32 L680,40 L644,56 L640,70 L620,76 L604,80 L604,100 L580,120 L570,140 L560,134 L556,144 L544,116 L520,130 L514,144 L504,120 L492,110 L474,110 L460,100 L472,124 L448,136 L430,104 L424,98 L432,88 L414,86 L408,80 L400,80 L392,84 L396,76 L384,72 L376,72 L366,74 L350,88Z M326,118 L340,100 L348,88 L380,86 L400,96 L424,98 L430,104 L448,136 L462,136 L440,164 L440,190 L430,210 L400,230 L390,216 L384,190 L378,162 L376,152 L344,152 L326,132Z M588,204 L620,184 L634,184 L650,190 L666,216 L652,238 L630,230 L590,230Z M348,60 L364,58 L356,46 L350,44Z M340,56 L348,56 L348,50 L340,52Z M250,40 L320,20 L320,0 L240,0 L214,4Z M620,98 L642,88 L644,72 L636,84Z M550,150 L570,172 L590,176 L600,170 L580,156Z M448,190 L460,190 L454,210 L448,204Z";
+  const CARTE_GRILLE = "M0,40 H720 M0,100 H720 M0,160 H720 M0,220 H720 M120,0 V274 M240,0 V274 M360,0 V274 M480,0 V274 M600,0 V274";
+  const MOIS_C = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+  const MOIS_L = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  const PAYS = { "France": [2.3, 46.8], "Royaume-Uni": [-2, 53.5], "Allemagne": [10.5, 51.2], "États-Unis": [-98, 39], "Chine": [105, 35],
+    "Italie": [12.5, 42.8], "Espagne": [-3.7, 40.4], "Pays-Bas": [5.3, 52.1], "Belgique": [4.5, 50.6], "Suisse": [8.2, 46.8], "Pologne": [19.4, 52],
+    "Suède": [16, 62], "Irlande": [-8, 53.2], "Japon": [138, 36.5], "Corée du Sud": [127.8, 36.5], "Inde": [79, 22], "Canada": [-100, 56],
+    "Brésil": [-52, -10], "Australie": [134, -25], "Israël": [35, 31.5], "Émirats arabes unis": [54, 24] };
+  const ORIGINE = { usa: "États-Unis", chine: "Chine", europe: "Europe" };
+  const EUROPEENS = /mistral|ovh|scaleway|ionos|aleph alpha|deepl/i;
+  const esc = (t) => String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const brut = (t) => String(t || "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  const nb = (n, mot, motP) => `${n} ${n > 1 ? (motP || mot + "s") : mot}`;
+  const pct = (x) => (x == null ? "—" : `${String(Math.round(x * 10) / 10).replace(".", ",")} %`);
+  const xy = (lon, lat) => [(lon + 180) * 2, (80 - lat) * 2];
+
+  let meteo = null, mercato = null;
+  const st = { cle: "mercato", f: "mistral", q: null, per: null };
+  const HISTO_CLE = "iris-talk-histo";
+  const lireHisto = () => { try { return JSON.parse(localStorage.getItem(HISTO_CLE) || "[]"); } catch (e) { return []; } };
+  const ecrireHisto = (h) => { try { localStorage.setItem(HISTO_CLE, JSON.stringify(h.slice(0, 8))); } catch (e) { /* navigation privée */ } };
+
+  const fournisseurs = () => (meteo && meteo.fournisseurs) || [];
+  const nomF = (id) => (fournisseurs().find((f) => f.id === id) || {}).nom || ({ mistral: "Mistral AI", ovhcloud: "OVHcloud", scaleway: "Scaleway", ionos: "IONOS" }[id] || id);
+  const QUESTIONS = () => [
+    { cle: "mercato", court: "Qui change d'IA ? (mercato)", longue: "Qui a changé de fournisseur d'IA ces derniers mois ?" },
+    { cle: "fournisseur", f: "mistral", court: `${nomF("mistral")} est-elle fiable ?`, longue: `${nomF("mistral")} a-t-elle été fiable ces derniers jours ?` },
+    { cle: "maison", court: "L'IA à la maison, on en est où ?", longue: "L'IA à la maison : qu'en dit IRIS en ce moment ?" },
+  ];
+  function deviner(t) {
+    const p = t.toLowerCase();
+    const f = fournisseurs().find((x) => new RegExp("\\b" + (x.nom_court || x.nom).toLowerCase().split(" ")[0] + "\\b").test(p) || p.includes(x.id));
+    if (/mercato|transf|client|quitt|change|chang[ée]|bouge|passe[nt]? (à|aux|chez)|fournisseur d/.test(p) && !/fiable|panne|lent|marche/.test(p)) return { cle: "mercato" };
+    if (f) return { cle: "fournisseur", f: f.id };
+    if (/maison|jouet|famil|no[ëe]l|enfant|quotidien|soci[ée]t[ée]|tous connect|grand public/.test(p)) return { cle: "maison" };
+    if (/fiable|panne|lent|rapide|marche|dispon/.test(p)) return { cle: "fournisseur", f: st.f };
+    return null;
+  }
+
+  /* --- briques communes --- */
+  const puce = (on, attr, nom) => `<button type="button" class="tk-puce${on ? " on" : ""}" aria-pressed="${on}" ${attr}>${esc(nom)}</button>`;
+  const tuile = (titre, corps, cls = "") => `<section class="tk-tuile ${cls}"><h3>${titre}</h3>${corps}</section>`;
+  function carte(points, fleches, sous) {
+    const pts = points.map((p) => { const [x, y] = xy(p.lon, p.lat); return `<circle cx="${x}" cy="${y}" r="${p.arrivee ? 5 : 6}" class="${p.arrivee ? "tk-pt-g" : "tk-pt-o"}"/>`; }).join("");
+    const fl = fleches.map((f) => {
+      const [x1, y1] = xy(f.de[0], f.de[1]), [x2, y2] = xy(f.vers[0], f.vers[1]);
+      const d = Math.hypot(x2 - x1, y2 - y1), cx = (x1 + x2) / 2, cy = Math.min(y1, y2) - d * 0.3;
+      return `<path d="M${x1},${y1} Q${cx.toFixed(1)},${cy.toFixed(1)} ${x2},${y2}" class="${f.europe ? "tk-fl-c" : "tk-fl"}" marker-end="url(#tk-fleche)"/>`;
+    }).join("");
+    const legende = points.filter((p) => p.texte).map((p) => `<li><i class="${p.arrivee ? "tk-pt-g" : "tk-pt-o"}"></i><b>${esc(p.nom)}</b> ${esc(p.texte)}</li>`).join("");
+    return `<p class="tk-sous">${sous}</p><div class="tk-carte"><svg viewBox="0 0 720 274" role="img" aria-label="Carte du monde">
+      <defs><marker id="tk-fleche" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#FFCC00"/></marker></defs>
+      <path d="${CARTE_GRILLE}" class="tk-graticule"/><path d="${CARTE_TERRES}" class="tk-terres"/>${fl}${pts}</svg></div><ul class="tk-legende">${legende}</ul>`;
+  }
+  const barres = (liste) => `<div class="tk-barres" aria-hidden="true">${liste.map((b) => `<div><span style="height:${Math.max(6, b.h)}%" class="${b.on ? "on" : ""}"></span><em>${esc(b.nom)}</em></div>`).join("")}</div>`;
+  const resume = (phrases, conseil, note) => tuile(`<span class="tk-rond" aria-hidden="true"></span>Le résumé d'Iris`,
+    phrases.map((p) => `<p>${p}</p>`).join("") + (conseil ? `<p class="tk-conseil">${conseil}</p>` : "") + `<p class="tk-note">${note}</p>`, "tk-large tk-analyse");
+  const exporter = () => `<section class="tk-export"><h3>Export du rapport</h3>
+    <button type="button" class="btn btn-yellow" data-tk-export="pdf">Télécharger en PDF</button>
+    <button type="button" class="btn btn-outline" data-tk-export="mail">L'envoyer par e-mail</button>
+    <button type="button" class="btn btn-outline" data-tk-export="lien">Copier le lien</button></section>`;
+  function cadre(question, periodes, titre, sources, tuiles, apres = "") {
+    return `<div class="tk-tete"><p class="tk-bulle">${esc(question)}</p></div>
+      <div class="tk-perimetre" role="group" aria-label="Périmètre"><span class="tk-sur">Périmètre</span>${periodes}</div>
+      <p class="tk-sur tk-jaune">La réponse d'Iris · ${sources}</p><h2 class="tk-titre">${titre}</h2>
+      <div class="tk-grille">${tuiles}</div>${apres}${exporter()}
+      <p class="rule">${typeof RAPPEL !== "undefined" ? RAPPEL : ""}</p>`;
+  }
+  const periodes = (liste, actuel) => liste.map(([v, nom]) => puce(actuel === v, `data-tk-per="${v}"`, nom)).join("");
+
+  /* --- 1. Le mercato --- */
+  function repMercato(question) {
+    const tous = ((mercato && mercato.transferts) || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    if (!tous.length) return `<p class="muted">Le mercato se charge…</p>`;
+    const dernier = tous[0].date;   // « AAAA-MM »
+    const recul = (n) => { const [a, m] = dernier.split("-").map(Number); const d = new Date(a, m - 1 - n, 1); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`; };
+    const premier = tous[tous.length - 1].date;
+    const moisTxt = (am) => `${MOIS_L[+am.slice(5) - 1]} ${am.slice(0, 4)}`;
+    const PER = [["mois", `En ${MOIS_L[+dernier.slice(5) - 1]}`], ["3m", "3 mois"], ["tout", "Tout"]];
+    const per = PER.some(([v]) => v === st.per) ? st.per : "tout";
+    const depuis = { mois: dernier, "3m": recul(2), tout: premier }[per];
+    const perTxt = per === "mois" ? `en ${moisTxt(dernier)}` : `depuis ${moisTxt(depuis)}`;
+    const mv = tous.filter((m) => m.date >= depuis);
+    const n = mv.length;
+    const compte = (o) => mv.filter((m) => m.pour_origine === o).length;
+    const ouverts = mv.filter((m) => /ouvert/i.test((m.comment || "") + " " + (m.pour || ""))).length;
+    const partiels = mv.filter((m) => m.en_partie).length;
+    const quittentEurope = mv.filter((m) => (m.quitte || []).some((q) => EUROPEENS.test(q))).length;
+    const versEurope = compte("europe");
+    const dest = ["chine", "usa", "europe"].map((o) => [o, compte(o)]).sort((a, b) => b[1] - a[1]);
+    const titre = n ? `${nb(n, "mouvement")} ${perTxt}.${dest[0][1] ? ` ${dest[0][1]} vers ${dest[0][0] === "usa" ? "les États-Unis" : dest[0][0] === "chine" ? "la Chine" : "l'Europe"}.` : ""}` : `Aucun mouvement public ${perTxt}.`;
+
+    const lignes = [["Vers la Chine", compte("chine"), "chine"], ["Vers les États-Unis", compte("usa"), "usa"], ["Vers l'Europe", versEurope, "europe"]];
+    const bilan = lignes.map(([nom, c, o]) => `<div class="tk-jauge"><p><span>${nom}</span><b>${c}</b></p><div><span class="tk-j-${o}" style="width:${n ? (c / n) * 100 : 0}%"></span></div></div>`).join("")
+      + (n ? `<p class="tk-encart">${ouverts} sur ${n} passent à des modèles ouverts</p><p class="tk-encart">${partiels} ne changent qu'en partie</p>` : "");
+
+    // La carte : d'où part l'entreprise, vers le pays du nouveau modèle.
+    const parPays = {};
+    mv.forEach((m) => { if (PAYS[m.pays]) (parPays[m.pays] = parPays[m.pays] || []).push(m.entreprise); });
+    const paysDest = (m) => Object.keys(PAYS).find((p) => (m.pour || "").includes(p)) || ORIGINE[m.pour_origine];
+    const arrivees = {};
+    mv.forEach((m) => { const p = paysDest(m); if (p && PAYS[p]) arrivees[p] = (arrivees[p] || 0) + 1; });
+    const points = [
+      ...Object.entries(parPays).map(([p, ents]) => ({ nom: p, lon: PAYS[p][0], lat: PAYS[p][1], texte: [...new Set(ents)].join(", ") })),
+      ...Object.entries(arrivees).filter(([p]) => !parPays[p]).map(([p, c]) => ({ nom: p, lon: PAYS[p][0], lat: PAYS[p][1], arrivee: true, texte: nb(c, "arrivée") })),
+    ];
+    const fleches = mv.map((m) => ({ de: PAYS[m.pays], vers: PAYS[paysDest(m)], europe: m.pour_origine === "europe" }))
+      .filter((f) => f.de && f.vers && (f.de[0] !== f.vers[0] || f.de[1] !== f.vers[1]));
+
+    // Mois par mois
+    const mois = [];
+    for (let i = 0; ; i++) { const am = recul(i); mois.unshift(am); if (am <= premier || i > 23) break; }
+    const parMois = mois.map((am) => [am, tous.filter((m) => m.date === am).length]);
+    const mx = Math.max(1, ...parMois.map((x) => x[1]));
+    const tableau = mv.map((m) => `<tr><td><b>${esc(m.entreprise)}</b><span>${esc(m.pays)}</span></td><td>${esc((m.quitte || []).join(", ") || "Nouveau client")}</td>
+      <td><i class="tk-j-${esc(m.pour_origine)}"></i><b>${esc(m.pour)}</b><span>${m.en_partie ? "En partie" : "En entier"}</span></td><td>${MOIS_C[+m.date.slice(5) - 1]} ${m.date.slice(0, 4)}</td>
+      <td>${m.source && m.source.url ? `<a href="${esc(m.source.url)}" target="_blank" rel="noopener">${esc(m.source.media)} ↗</a>` : esc((m.source || {}).media || "")}</td></tr>`).join("");
+
+    const phrases = n ? [
+      `${nb(n, "changement")} de fournisseur ${n > 1 ? "annoncés" : "annoncé"} publiquement ${perTxt}. Chaque ligne du tableau renvoie à sa source : pas de rumeur.`,
+      dest[0][1] ? `La destination qui revient le plus : ${dest[0][0] === "usa" ? "les États-Unis" : dest[0][0] === "chine" ? "la Chine" : "l'Europe"}, ${dest[0][1]} sur ${n}.` : "",
+      `${ouverts} ${ouverts > 1 ? "entreprises passent" : "entreprise passe"} à des modèles ouverts, et ${partiels} ne ${partiels > 1 ? "changent" : "change"} qu'en partie.`,
+      `Côté fournisseurs européens : ${nb(versEurope, "arrivée")}, ${nb(quittentEurope, "départ")}.`,
+    ].filter(Boolean) : [`Aucun changement public ${perTxt}. Essayez une période plus longue.`];
+    const vendredi = [5, 6].includes(new Date().getDay());
+
+    return cadre(question, periodes(PER, per), esc(titre), `${nb(n, "annonce")} ${n > 1 ? "publiques" : "publique"}, toutes sourcées`,
+      tuile("Vers où ils partent", bilan)
+      + tuile("Qui part, vers où", carte(points, fleches, "Jaune : l'entreprise qui change · Flèche : vers le pays du nouveau modèle"), "tk-large")
+      + tuile("Mois par mois", `<p class="tk-chiffre"><b>${n}</b><span>${n > 1 ? "mouvements" : "mouvement"}<br/><em>${perTxt}</em></span></p>`
+        + barres(parMois.map(([am, c]) => ({ nom: MOIS_C[+am.slice(5) - 1], h: (c / mx) * 100, on: am >= depuis }))) + `<a href="#une" class="tk-plus">Voir le mercato →</a>`)
+      + resume(phrases, vendredi ? `Le point du mercato est en ligne : <a href="#une">votez pour le prochain à changer →</a>` : `Vendredi, le point du mercato : à vous de voter pour le prochain à changer.`,
+        "Résumé calculé automatiquement à partir des seules données ci-dessus (iris/mercato.json)."),
+      n ? `<section class="tk-tuile tk-tableau"><h3>Les mouvements, un par un</h3><div class="tk-defile"><table><thead><tr><th>Entreprise</th><th>Quitte</th><th>Pour</th><th>Quand</th><th>Source</th></tr></thead><tbody>${tableau}</tbody></table></div>
+        <p class="tk-note">Uniquement des annonces publiques et sourcées. Pas de rumeurs.</p></section>` : "");
+  }
+
+  /* --- 2. Un fournisseur mesuré par la sonde --- */
+  const ICONE = { soleil: "sun", eclaircie: "cloudsun", nuage: "fog", brouillard: "fog", averse: "rain", pluie: "rain", orage: "storm" };
+  const COULEUR = { soleil: "#FFCC00", eclaircie: "#E8C34A", nuage: "#9A9A9A", brouillard: "#9A9A9A", averse: "#7FA6F5", pluie: "#7FA6F5", orage: "#FF4A3D" };
+  function repFournisseur(question) {
+    const fs = fournisseurs();
+    if (!fs.length) return `<p class="muted">Les mesures de la sonde se chargent…</p>`;
+    const f = fs.find((x) => x.id === st.f) || fs[0];
+    const PER = [["24h", "24 h"], ["7j", "7 jours"], ["30j", "30 jours"]];
+    const per = PER.some(([v]) => v === st.per) ? st.per : "7j";
+    const perTxt = { "24h": "sur 24 heures", "7j": "sur 7 jours", "30j": "sur 30 jours" }[per];
+    const dispo = (x) => ((x.disponibilite || {})[per]);
+    const d = dispo(f), incidents = (f.incidents_30j || []);
+    const bien = f.etat === "soleil" || f.etat === "eclaircie";
+    const titre = d == null ? `${f.nom} : ${f.libelle.toLowerCase()}.`
+      : bien ? `${f.nom} va bien : disponible à ${pct(d)} ${perTxt}.` : `${f.nom} : ${f.libelle.toLowerCase()}. Disponible à ${pct(d)} ${perTxt}.`;
+    const meteoListe = fs.map((x) => `<button type="button" class="tk-meteo${x.id === f.id ? " on" : ""}" data-tk-f="${esc(x.id)}" aria-pressed="${x.id === f.id}">
+      <svg class="wx" aria-hidden="true"><use href="#wx-${ICONE[x.etat] || "unknown"}"/></svg><span><b>${esc(x.nom_court || x.nom)}</b><em>${esc(x.libelle)}</em></span><strong>${pct(dispo(x))}</strong></button>`).join("");
+    const chrono = (f.chronologie || []).slice(-24);
+    const heures = chrono.map((c) => `<span title="${esc(c.heure.slice(11, 16))} : ${esc(c.etat)}${c.ttft_ms ? " · " + c.ttft_ms + " ms" : ""}" style="background:${COULEUR[c.etat] || "#2A2A2A"}"></span>`).join("");
+    const arts = Object.entries(ARTICLES).filter(([, a]) => a && a.title && (SUIVIS.find((s) => s.id === f.id) || { motif: new RegExp(f.nom, "i") }).motif
+      .test(brut([a.title, a.chapo, ...(a.fait || []), ...(a.consequence || []), ...(a.lien || [])].join(" "))))
+      .sort(([, a], [, b]) => String(b.date || "").localeCompare(String(a.date || "")));
+    const lenteur = f.lenteur ? Math.round((f.lenteur - 1) * 100) : null;
+    const phrases = [
+      d != null ? `La sonde a trouvé ${f.nom} disponible ${pct(d)} du temps ${perTxt}.` : `Pas assez de mesures ${perTxt} pour donner un chiffre.`,
+      f.ttft_ms ? `À la dernière mesure, il fallait ${f.ttft_ms.toLocaleString("fr-FR")} ms pour obtenir le premier mot${f.reference_ttft_ms ? `, contre ${f.reference_ttft_ms.toLocaleString("fr-FR")} ms d'habitude` : ""}${lenteur != null && Math.abs(lenteur) >= 5 ? ` (${lenteur > 0 ? "+" : ""}${lenteur} %)` : ""}.` : "",
+      incidents.length ? `${nb(incidents.length, "incident")} sur les 30 derniers jours.` : "Aucun incident sur les 30 derniers jours.",
+      arts.length ? `IRIS en parle dans ${nb(arts.length, "article")}.` : "",
+    ].filter(Boolean);
+    return cadre(question, periodes(PER, per), esc(titre), `les mesures de la sonde · ${nb(arts.length, "article")}`,
+      tuile("La météo de vos fournisseurs", `<div class="tk-meteos">${meteoListe}</div><p class="tk-note">Disponibilité ${perTxt}. Touchez un fournisseur pour changer de réponse.</p>`)
+      + tuile(`${esc(f.nom)}, heure par heure`, `<p class="tk-sous">Les dernières heures mesurées, une case par heure</p><div class="tk-heures">${heures || '<p class="muted">Pas de mesures récentes.</p>'}</div>
+        <ul class="tk-legende tk-legende-ciel"><li><i style="background:#FFCC00"></i>Tout va bien</li><li><i style="background:#9A9A9A"></i>Ça ralentit</li><li><i style="background:#FF4A3D"></i>Panne</li><li><i style="background:#2A2A2A"></i>Pas de mesure</li></ul>
+        <div class="tk-dispos">${[["24h", "24 h"], ["7j", "7 jours"], ["30j", "30 jours"]].map(([k, nom]) => `<p><b>${pct((f.disponibilite || {})[k])}</b><span>disponible<br/>sur ${nom}</span></p>`).join("")}${f.ttft_ms ? `<p><b>${f.ttft_ms.toLocaleString("fr-FR")} ms</b><span>avant le premier mot<br/>(dernière mesure)</span></p>` : ""}</div>
+        ${incidents.length ? `<p class="tk-sous">Incidents sur 30 jours</p><ul class="tk-incidents">${incidents.slice(0, 4).map((i) => `<li>${i.debut ? esc(etiquetteJour(i.debut.slice(0, 10))) + ", " + esc(i.debut.slice(11, 16).replace(":", " h ")) : ""}${i.duree_min ? ` · ${i.duree_min} min` : ""}${i.en_cours ? " · <b>en cours</b>" : ""}</li>`).join("")}</ul>` : ""}`, "tk-large")
+      + tuile("Dans l'actualité", `<p class="tk-chiffre"><b>${arts.length}</b><span>${arts.length > 1 ? "articles" : "article"} IRIS<br/><em>citent ${esc(f.nom)}</em></span></p>
+        <ul class="tk-arts">${arts.slice(0, 3).map(([id, a]) => `<li><a href="#article-${esc(id)}">${esc(brut(a.title))}</a></li>`).join("")}</ul>`)
+      + resume(phrases, bien ? "" : `Voir le détail dans <a href="#alertes">Alertes</a>.`, "Résumé calculé automatiquement à partir des mesures de la sonde (donnees/meteo.json). Mesures externes, indicatives."));
+  }
+
+  /* --- 3. L'IA à la maison (Tous connectés) --- */
+  function repMaison(question) {
+    const idsPub = new Set(((typeof PUB !== "undefined" && PUB && PUB.tous_connectes) || []).map((a) => a && a.id));
+    const arts = Object.entries(ARTICLES).filter(([id, a]) => a && a.title && (a.audience === "public" || idsPub.has(id)))
+      .sort(([, a], [, b]) => String(b.date || "").localeCompare(String(a.date || "")));
+    const PER = [["tout", "Toutes les histoires"]];
+    const textes = arts.map(([, a]) => brut([a.title, a.tag, a.chapo, ...(a.fait || []), ...(a.consequence || []), ...(a.lien || [])].join(" ")));
+    const themes = {};
+    arts.forEach(([, a]) => brut(a.tag).split("·").map((x) => x.trim()).filter((x) => x && !/^(retour sur|bilan|[a-zéû]+\.? \d{4}|été \d{4}|\d{4})$/i.test(x)).forEach((t) => { themes[t] = (themes[t] || 0) + 1; }));
+    const topThemes = Object.entries(themes).sort((a, b) => b[1] - a[1]).slice(0, 5);
+    const mxT = Math.max(1, ...topThemes.map((t) => t[1]));
+    const paysCites = Object.keys(PAYS).map((p) => [p, textes.filter((t) => t.includes(p)).length]).filter((x) => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const points = paysCites.map(([p, c], i) => ({ nom: p, lon: PAYS[p][0], lat: PAYS[p][1], arrivee: i > 0, texte: nb(c, "histoire") }));
+    const n = arts.length;
+    const titre = n ? `${nb(n, "histoire")} dans Tous connectés.${topThemes[0] ? ` Le thème qui revient : ${topThemes[0][0].toLowerCase()}.` : ""}` : "Pas encore d'histoire publiée.";
+    const dernier = arts[0] && arts[0][1];
+    const phrases = [
+      `Tous connectés raconte l'IA et le numérique du quotidien : ${nb(n, "histoire")} publiée${n > 1 ? "s" : ""} à ce jour.`,
+      topThemes.length ? `Les thèmes qui reviennent : ${topThemes.slice(0, 3).map((t) => t[0].toLowerCase()).join(", ")}.` : "",
+      dernier ? `La plus récente : « ${esc(brut(dernier.title))} »${dernier.date ? `, le ${etiquetteJour(dernier.date).toLowerCase()}` : ""}`.replace(/\.?$/, ".") : "",
+      paysCites.length ? `Le pays le plus cité : ${paysCites[0][0]} (${nb(paysCites[0][1], "histoire")}).` : "",
+    ].filter(Boolean);
+    return cadre(question, periodes(PER, "tout"), esc(titre), `${nb(n, "histoire")} de Tous connectés`,
+      tuile("Les thèmes", topThemes.map(([t, c]) => `<div class="tk-jauge"><p><span>${esc(t)}</span><b>${c}</b></p><div><span class="tk-j-chine" style="width:${(c / mxT) * 100}%"></span></div></div>`).join("") || '<p class="muted">—</p>')
+      + tuile("Les pays dont on parle", carte(points, [], "Nombre d'histoires qui citent chaque pays"), "tk-large")
+      + tuile("Les dernières histoires", `<p class="tk-chiffre"><b>${n}</b><span>histoires<br/><em>publiées</em></span></p>
+        <ul class="tk-arts">${arts.slice(0, 3).map(([id, a]) => `<li><a href="#article-${esc(id)}">${esc(brut(a.title))}</a></li>`).join("")}</ul><a href="#vies" class="tk-plus">Ouvrir Tous connectés →</a>`)
+      + resume(phrases, "", "Résumé calculé automatiquement à partir des articles publiés."));
+  }
+
+  /* --- rendu --- */
+  function rendre() {
+    const qs = QUESTIONS();
+    const type = qs.find((q) => q.cle === st.cle && (q.cle !== "fournisseur" || q.f === st.f));
+    const question = st.q || (type ? type.longue : st.cle === "fournisseur" ? `${nomF(st.f)} est-il fiable en ce moment ?` : "");
+    types.innerHTML = qs.map((q) => puce(!st.q && q.cle === st.cle && (q.cle !== "fournisseur" || q.f === st.f), `data-tk-type="${q.cle}" data-tk-type-f="${q.f || ""}"`, q.court)).join("");
+    const h = lireHisto();
+    histo.innerHTML = h.length ? h.map((x, i) => `<li><button type="button" data-tk-histo="${i}" class="${st.q === x.q ? "on" : ""}">${esc(x.q)}<em>${esc(x.quand)}</em></button></li>`).join("")
+      : `<li class="tk-vide">Vos questions apparaîtront ici.</li>`;
+    zone.innerHTML = st.cle === "fournisseur" ? repFournisseur(question) : st.cle === "maison" ? repMaison(question) : repMercato(question);
+  }
+  function choisir(cle, f, q) {
+    st.cle = cle; if (f) st.f = f; st.q = q || null; st.per = null; aide.textContent = "";
+    rendre();
+  }
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-tk-type]");
+    if (t) return choisir(t.dataset.tkType, t.dataset.tkTypeF);
+    const hb = e.target.closest("[data-tk-histo]");
+    if (hb) { const x = lireHisto()[+hb.dataset.tkHisto]; if (x) choisir(x.cle, x.f, x.q); return; }
+    const p = e.target.closest("[data-tk-per]");
+    if (p) { st.per = p.dataset.tkPer; return rendre(); }
+    const fb = e.target.closest("[data-tk-f]");
+    if (fb) { st.f = fb.dataset.tkF; st.q = null; return rendre(); }
+    const x = e.target.closest("[data-tk-export]");
+    if (!x) return;
+    const titre = (zone.querySelector(".tk-titre") || {}).textContent || "IRIS";
+    const lien = location.origin + location.pathname + "#talk";
+    if (x.dataset.tkExport === "pdf") { document.body.classList.add("tk-impression"); window.print(); setTimeout(() => document.body.classList.remove("tk-impression"), 500); }
+    else if (x.dataset.tkExport === "mail") location.href = `mailto:?subject=${encodeURIComponent("IRIS · " + titre)}&body=${encodeURIComponent(titre + "\n\nLa réponse complète sur IRIS : " + lien)}`;
+    else if (navigator.clipboard) navigator.clipboard.writeText(lien).then(() => toast("Lien copié.")).catch(() => toast(lien));
+  });
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const q = champ.value.trim();
+    if (!q) return;
+    const r = deviner(q);
+    if (!r) { aide.textContent = "Pour l'instant, Iris sait répondre sur le mercato, sur un fournisseur mesuré (Mistral AI, OVHcloud, Scaleway, IONOS) et sur l'IA à la maison. Essayez une question type."; return; }
+    const d = new Date();
+    const quand = `${etiquetteJour(d.toISOString().slice(0, 10))}, ${d.getHours()} h ${String(d.getMinutes()).padStart(2, "0")}`;
+    ecrireHisto([{ q, cle: r.cle, f: r.f, quand }, ...lireHisto().filter((x) => x.q !== q)]);
+    champ.value = "";
+    choisir(r.cle, r.f, q);
+    if (window.matchMedia("(max-width: 1000px)").matches) zone.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  if (deja && window.matchMedia("(min-width: 900px)").matches) deja.open = true;
+  lire("meteo.json").then((m) => { meteo = m; rendre(); });
+  frais("mercato.json").then((r) => (r.ok ? r.json() : null)).then((d) => { mercato = d; rendre(); }).catch(() => {});
+  rendre();
+  return { rendre };
+})();
+// Les articles publiés arrivent après : on refait la réponse quand on ouvre la page.
+window.addEventListener("hashchange", () => { if (location.hash === "#talk" && TALK) TALK.rendre(); });
 
 if (typeof module !== "undefined") module.exports = { rendreMercato, rendrePoint, rendreBarre, idMercato, deLaSemaine };
