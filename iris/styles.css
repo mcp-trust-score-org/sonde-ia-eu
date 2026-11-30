@@ -1450,3 +1450,18 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .tk-dispos b { display: block; font-family: var(--f-display); font-weight: 800; font-size: 30px; line-height: 1; color: var(--cream); }
 .tk-dispos span { display: block; margin-top: 4px; font-size: 13px; line-height: 1.3; color: #A8A8A8; }
 .tk-incidents { margin-top: 0; }
+
+/* Barre du bas, plus fine (v2) : petites étiquettes, la famille active dans une pastille jaune.
+   Le compte n'est plus en double : sur téléphone et tablette, il est dans la barre du bas seulement. */
+@media (max-width: 1099px) {
+  header .avatar { display: none; }
+  .barre-bas { padding: 6px 8px calc(4px + env(safe-area-inset-bottom)); background: rgba(12,12,12,.94); }
+  .barre-bas a { min-height: 50px; gap: 3px; border-top: 0; font-family: var(--f-body); font-weight: 600; font-size: 11px; letter-spacing: .01em; text-transform: none; color: #9A9A9A; }
+  .bb-ico { display: flex; align-items: center; justify-content: center; width: 54px; height: 28px; border-radius: 99px; transition: background .15s; }
+  .barre-bas .famille-ico { width: 18px; height: 18px; fill: currentColor; }
+  .barre-bas .famille-rond { width: 14px; height: 14px; margin: 0; background: currentColor; }
+  .barre-bas a[aria-current="page"] { color: var(--cream); }
+  .barre-bas a[aria-current="page"] .bb-ico { background: var(--yellow); color: var(--bg); }
+  .barre-bas a[aria-current="page"] .yeux { fill: var(--yellow); }
+  body { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
+}
