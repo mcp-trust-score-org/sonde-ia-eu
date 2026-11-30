@@ -1,6 +1,63 @@
 {
  "une": [
   {
+   "id": "20261130-une-semaine-calme-pour-nos-ia-cloudflare-lui-a-eu-",
+   "rubrique": "une",
+   "date": "2026-11-30",
+   "tag": "Bilan · Réseau · semaine 48",
+   "tagClass": "flag-red",
+   "img": "assets/photos/reseau.jpg",
+   "time": "4 min",
+   "title": "Une semaine calme pour nos IA.<br/>Cloudflare, lui, <mark>a eu des ratés</mark>.",
+   "chapo": "Du 23 au 29 novembre, la sonde n'a mesuré aucune anomalie chez les fournisseurs d'IA qu'elle suit. Dans le même temps, Cloudflare, par qui passe une grande partie du trafic d'Internet, a déclaré une série d'incidents, dont plusieurs sur ses propres services d'IA.",
+   "fait": [
+    "La sonde n'a relevé ni panne ni ralentissement anormal chez les fournisseurs d'IA qu'elle mesure cette semaine.",
+    "Sur sa page d'état, Cloudflare a pourtant déclaré plusieurs incidents : des erreurs sur Workers AI (les modèles DeepSeek Flash le 26 novembre, Deepgram le 29), sur son AI Gateway pour les modèles Gemini 4 le 26, et un incident sur son tableau de bord et son API le même jour."
+   ],
+   "consequence": [
+    "Ces incidents n'ont pas touché les services que nous mesurons : rien n'apparaît dans nos relevés.",
+    "Mais une entreprise qui appelle Gemini ou DeepSeek à travers Cloudflare dépend de deux acteurs à la fois : le modèle, et l'intermédiaire. Le modèle peut fonctionner, et la réponse ne jamais arriver."
+   ],
+   "lien": [
+    "Les pannes que l'on voit le moins viennent souvent des intermédiaires, que personne ne compte parmi ses fournisseurs.",
+    "Et chez vous, qui se trouve entre vos équipes et l'IA qu'elles utilisent ?"
+   ],
+   "sources": [
+    {
+     "label": "Cloudflare : historique des incidents (page d'état)",
+     "url": "https://www.cloudflarestatus.com/history"
+    }
+   ],
+   "mini": {
+    "fait": "La sonde n'a mesuré aucune anomalie chez les fournisseurs d'IA suivis cette semaine.",
+    "consequence": "Cloudflare a déclaré plusieurs incidents, dont certains sur ses services d'IA.",
+    "dependance": "Entre l'entreprise et le modèle, l'intermédiaire est un fournisseur de plus."
+   },
+   "impact": {
+    "status": "Aucune anomalie mesurée chez les fournisseurs suivis",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Aucune anomalie mesurée chez les fournisseurs suivis"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-11-30T07:59:26+00:00"
+  },
+  {
    "id": "20261126-quatre-clouds-europeens-des-puces-concues-aux-etat",
    "rubrique": "une",
    "date": "2026-11-26",
@@ -400,5 +457,5 @@
    "publie_le": "2026-11-24T07:24:02+00:00"
   }
  ],
- "mis_a_jour": "2026-11-28T11:43:41+00:00"
+ "mis_a_jour": "2026-11-30T07:59:26+00:00"
 }
