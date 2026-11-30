@@ -1312,3 +1312,10 @@ button.mxb-cadre:hover { box-shadow: 0 0 0 3px var(--yellow); }
   .cherche-puce { flex-shrink: 0; }
   .cherche-demander { margin: 12px -16px -18px; padding: 14px 16px 18px; }
 }
+/* Le Détour : la vedette en grand, puis le carrousel sur toute la largeur */
+.ext-grid > .carrousel, .ext-grid > .cards3 { grid-column: 1 / -1; }
+.ext-rangee > .ext-card { height: auto; }
+.ext-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ext-grid > .carrousel { min-width: 0; }
+@media (max-width: 1000px) { .ext-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .ext-grid { grid-template-columns: minmax(0, 1fr); } }

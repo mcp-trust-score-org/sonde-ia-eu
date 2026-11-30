@@ -372,10 +372,13 @@ function renderExternal() {
     .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || String(b.publie_le || "").localeCompare(String(a.publie_le || "")))
     .slice(0, 9);
   const quand = (d) => new Date(d + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
-  el.innerHTML = liens.map((x, i) => `<a class="ext-card${i === 0 ? " ext-vedette" : ""}" href="${x.url}" target="_blank" rel="noopener">
+  const carteExt = (x, i) => `<a class="ext-card${i === 0 ? " ext-vedette" : ""}" href="${x.url}" target="_blank" rel="noopener">
       <div class="ext-img" style="background-image:url('assets/photos/${x.img}.jpg')"></div>
       <div class="ext-body"><span class="ext-src">${x.source} ↗${x.date > jour(3) ? ' <b class="ext-new">Nouveau</b>' : ""}</span><span class="pc-tag">${x.cat} · ${quand(x.date)}</span><h3>${x.title}</h3><p>${x.why}</p></div>
-    </a>`).join("");
+    </a>`;
+  // Le plus récent en grand, les autres en carrousel (comme À la une et Tous connectés).
+  el.innerHTML = (liens[0] ? carteExt(liens[0], 0) : "") + (liens.length > 1 ? `<div class="cards3 ext-rangee">${liens.slice(1).map((x, i) => carteExt(x, i + 1)).join("")}</div>` : "");
+  if (typeof carrousels === "function") carrousels();
 }
 renderExternal();
 
