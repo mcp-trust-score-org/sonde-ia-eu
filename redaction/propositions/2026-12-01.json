@@ -1,91 +1,148 @@
 {
  "date": "2026-12-01",
- "genere_le": "2026-12-01T04:52:13+00:00",
+ "genere_le": "2026-12-01T22:10:58+00:00",
  "statut": "a_relire",
  "propositions": [
   {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "evenement_id": "cloudflare-24in41ymi5yy",
+   "tag_interne": "Aucune anomalie",
+   "score": 9.8,
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/reseau.jpg",
+   "article": {
+    "tag": "Réseau",
+    "title": "Une interruption du service Cloudflare Workers.<br/>Mistral n’a détecté <mark>aucune anomalie mesurée.</mark>",
+    "chapo": "Le 1 décembre 2026, Cloudflare a signalé une panne de son API Workers pendant neuf minutes. Le trafic de Mistral transite par ce service, ce qui a déclenché une alerte. La sonde, pourtant active, n’a rien relevé d’anormal.",
+    "fait": [
+     "De 21 h 20 à 21 h 29, l’API Workers de Cloudflare a été indisponible, comme l’indique le tableau d’état officiel.",
+     "Cette coupure a concerné les requêtes transitant par le réseau de Cloudflare vers Mistral."
+    ],
+    "consequence": [
+     "Notre sonde a effectué cinq relevés pendant l’incident et n’a constaté aucune anomalie chez Mistral.",
+     "L’absence de mesure ne signifie pas que le service était totalement isolé, mais montre les limites de la visibilité externe."
+    ],
+    "lien": [
+     "L’incident souligne la dépendance des modèles d’IA aux fournisseurs d’infrastructure tierce, même lorsqu’aucune perturbation n’est détectée. Comment les entreprises peuvent‑elles garantir la continuité quand la chaîne de fournisseurs reste opaque ?"
+    ],
+    "une_mini": {
+     "fait": "Cloudflare Workers API indisponible 9 minutes le 1 décembre 2026.",
+     "consequence": "Mistral n’a enregistré aucune anomalie mesurée pendant l’incident.",
+     "dependance": "L’incident rappelle la dépendance des IA aux services d’infrastructure externes."
+    },
+    "sources": [
+     {
+      "label": "Cloudflare Workers API Availability",
+      "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy"
+     }
+    ],
+    "a_verifier": [
+     "Vérifier l’existence éventuelle d’articles de presse détaillant l’incident pour enrichir le contexte."
+    ]
+   },
+   "fiche": {
+    "evenement": "Cloudflare : Cloudflare Workers API Availabiity",
+    "type": "incident_amont",
+    "debut": "mardi 1 décembre, 21 h 20",
+    "fin": "mardi 1 décembre, 21 h 29",
+    "fournisseurs_concernes": [
+     "Mistral"
+    ],
+    "pourquoi_ce_fournisseur": "mistral passe(nt) par Cloudflare (chemin réseau relevé)",
+    "mesures_de_la_sonde": [
+     {
+      "fournisseur": "Mistral",
+      "ce_que_la_sonde_a_vu": "Aucune anomalie mesurée chez vos fournisseurs",
+      "anomalies": [],
+      "nombre_de_mesures_pendant_l_evenement": 5,
+      "incident_officiel": false
+     }
+    ],
+    "presse": null,
+    "sources": [
+     {
+      "label": "Cloudflare Workers API Availabiity",
+      "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy"
+     }
+    ]
+   },
+   "alertes_charte": [
+    "Titre long (plus de 90 caractères) : deux phrases courtes.",
+    "Trop de chiffres dans le texte (5) : en garder 3 au plus, le détail va dans l'encadré Premium.",
+    "Le rédacteur signale 1 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
+  },
+  {
    "rubrique": "detour",
-   "auteur": "openai/gpt-oss-120b, sélection refaite par la rédaction",
+   "auteur": "openai/gpt-oss-120b",
    "liens": [
     {
      "media": "Next",
-     "titre": "Panne Microsoft : plus précis, le rapport final nie toute cyberattaque ou usage de l’IA",
-     "url": "https://next.ink/269535/panne-microsoft-plus-precis-le-rapport-final-nie-toute-cyberattaque-ou-usage-de-lia/",
-     "date": "2026-11-24T11:55+01:00",
+     "titre": "☕️ Shadow toujours à l’arrêt après des attaques",
+     "url": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
+     "date": "2026-12-01T20:53+00:00",
+     "resume": "Depuis dimanche 29 novembre, Shadow est dans les choux. La plateforme de PC dans le nuage a essuyé un incident de sécurité qui l&#8217;a forcé à suspendre temporairement Shadow PC, le service en ligne et Shadow Drive. «&#160;Les équipes techniques de Shadow se relaient jour et nuit pour contrer des tentatives de cyberattaque et sécuriser [&#8230;]",
      "langue": "français",
      "etat_lecture": "lu",
-     "categorie": "Cloud",
-     "pourquoi": "Une mise à jour installée trois mois plus tôt a suffi à couper Outlook et Teams pendant près de 24 heures : le récit, pièce par pièce, de notre dépendance à un seul éditeur."
-    },
-    {
-     "media": "The Register",
-     "titre": "Tech's outage problem needs maintenance, not conspiracy theories",
-     "url": "https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180",
-     "date": "2026-11-26T17:09+00:00",
-     "langue": "anglais",
-     "etat_lecture": "lu",
-     "categorie": "Internet",
-     "mention": "(en anglais)",
-     "pourquoi": "Pour le cabinet Forrester, les pannes en série de novembre ne viennent ni d'attaques ni de l'IA, mais d'années d'économies sur l'entretien des systèmes dont tout dépend."
-    },
-    {
-     "media": "The Shift Project",
-     "titre": "Intelligence artificielle, données, calculs : quelles infrastructures dans un monde décarboné ? (mise à jour de novembre 2026)",
-     "url": "https://theshiftproject.org/publications/intelligence-artificielle-centres-de-donnees-rapport-final/",
-     "date": "2026-11-26",
-     "langue": "français",
-     "etat_lecture": "lu",
-     "categorie": "Énergie",
-     "pourquoi": "Si les projets annoncés se réalisent, les centres de données consommeraient 7,5 % de l'électricité française en 2035, contre environ 2 % aujourd'hui : un rapport public pour comprendre ce que l'IA demande au réseau."
-    },
-    {
-     "media": "Rest of World",
-     "titre": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-     "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/",
-     "date": "2026-11-25",
-     "langue": "anglais",
-     "etat_lecture": "lu",
-     "categorie": "IA",
-     "mention": "(en anglais)",
-     "pourquoi": "Plus de 4 millions de téléchargements d'applis de compagnie IA en Afrique du Sud et au Nigeria en 2025 : une enquête sur des jeunes qui s'attachent à des bots conçus ailleurs, sans règle locale pour les encadrer."
-    }
-   ],
-   "alertes_charte": [
-    "1 article(s) non lu(s) (payant ou protégé ?) : leur « pourquoi le lire » vient du titre seul."
-   ],
-   "ecartes": [
-    {
-     "media": "Next",
-     "titre": "Éric Bothorel, bloqué en ADSL, proposé à la présidence de l’Arcep"
+     "categorie": "Cloud gaming",
+     "pourquoi": "Il montre comment une panne de sécurité d’un PC dans le cloud peut bloquer l’accès à ses données et à ses applications, révélant notre dépendance au cloud gaming."
     },
     {
      "media": "Next",
-     "titre": "☕️ Flock : partenariat de Stockholm entre presse et IA"
+     "titre": "Quatre ans d’IA générative : d’une « démo maladroite » à l’omniprésence",
+     "url": "https://next.ink/271372/quatre-ans-dia-generative-dune-demo-maladroite-a-lomnipresence/",
+     "date": "2026-12-01T17:04+00:00",
+     "resume": "Quatre ans seulement, c’est hier à l’échelle d’une vie. Et pourtant, c’est le temps qui nous sépare du lancement de ChatGPT et de l’arrivée massive des IA génératives dans nos vies. Le 30 novembre 2022, OpenAI présente un produit qui va révolutionner le monde numérique : ChatGPT, une IA générative accessible au grand public. Le [&#8230;]",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "IA générative",
+     "pourquoi": "Il retrace l’essor des IA génératives depuis 2022, illustrant à quel point les outils d’écriture et de création s’appuient désormais sur l’IA."
     },
     {
      "media": "Numerama",
-     "titre": "Essai BMW i3 : la nouvelle Série 3 électrique vaut-elle ses 10 000 € de plus qu’une Tesla Model 3 ?"
+     "titre": "Amazon retire 1 000 € au Galaxy Z Fold8 Ultra, le plus haut de gamme des smartphones pliables de Samsung",
+     "url": "https://www.numerama.com/tech/2389289-amazon-retire-300-e-au-galaxy-z-fold8-ultra-le-plus-haut-de-gamme-des-smartphones-pliables-de-samsung.html",
+     "date": "2026-12-01T16:23+00:00",
+     "resume": "[Deal du jour] Le Galaxy Z Fold8 Ultra, le smartphone pliable le plus ambitieux de Samsung, profite d'une réduction de 1 000 € sur Amazon par rapport à son prix à sa sortie. Une occasion de s'offrir le modèle le plus complet de la gamme Fold, à quelques semaines de Noël.",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Smartphone haut de gamme",
+     "pourquoi": "Il explique que la forte réduction du Galaxy Z Fold8 Ultra met en lumière la dépendance des utilisateurs aux smartphones ultra‑premium pour consommer le numérique."
     },
     {
      "media": "Numerama",
-     "titre": "Cyber Monday : avant que les prix remontent, voici les meilleures offres Amazon, Fnac, Boulanger et Cdiscount (EN DIRECT)"
+     "titre": "Voltron : pourquoi le nouveau film avec Henry Cavill se fait moquer sur les réseaux sociaux",
+     "url": "https://www.numerama.com/pop-culture/2389209-voltron-pourquoi-le-nouveau-film-avec-henry-cavill-se-fait-moquer-sur-les-reseaux-sociaux.html",
+     "date": "2026-12-01T16:21+00:00",
+     "resume": "À peine dévoilées par Amazon MGM Studios, les premières photos officielles de l’adaptation en prises de vues réelles de Voltron ainsi que le trailer déclenchent un torrent de critiques et de moqueries sur X.",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Streaming vidéo",
+     "pourquoi": "Il analyse la moquerie autour du film Voltron, révélant comment le streaming devient le principal canal de diffusion, rendant les spectateurs dépendants des plateformes en ligne."
     },
     {
      "media": "Usbek & Rica",
-     "titre": "La réglementation climatique peut devenir la meilleure des politiques industrielles pour la France"
+     "titre": "En Inde, les « cafards » rebattent les cartes de la contestation numérique",
+     "url": "https://usbeketrica.com/fr/article/en-inde-les-cafards-rebattent-les-cartes-de-la-contestation-numerique",
+     "date": "2026-11-25T06:00+00:00",
+     "resume": "Quinze ans après les printemps arabes, la Gen Z est descendue dans les rues de New Delhi et de plusieurs grandes villes du pays pour dénoncer la précarité de la jeunesse indienne. Née en ligne, cette fronde inédite par son ampleur montre que les réseaux sociaux peuvent encore constituer un puissant contre-pouvoir. Mais comment manifester à l’ère des drones et des lunettes connectées ? Un reportage",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Activisme numérique",
+     "pourquoi": "Il décrit la mobilisation de la Gen Z en Inde via les réseaux sociaux, montrant que la contestation moderne repose sur les plateformes numériques."
     }
    ],
-   "liens_gardes": [
-    "https://next.ink/269535/panne-microsoft-plus-precis-le-rapport-final-nie-toute-cyberattaque-ou-usage-de-lia/",
-    "https://www.theregister.com/research/2026/11/26/techs-outage-problem-needs-maintenance-not-conspiracy-theories/5312180",
-    "https://theshiftproject.org/publications/intelligence-artificielle-centres-de-donnees-rapport-final/",
-    "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/"
-   ],
-   "statut": "publie",
-   "publie_le": "2026-12-01T08:26:28+00:00"
+   "alertes_charte": []
   }
  ],
- "reserve_une": [],
+ "reserve_une": [
+  {
+   "titre": "[GENERATIVE API] GPT-OSS-120B model downtime",
+   "tag_interne": "Aucune anomalie",
+   "score": 9.2
+  }
+ ],
  "sources_tendances": {
   "Wikipédia": {
    "etat": "ok",
@@ -93,14 +150,20 @@
   },
   "Presse grand public (flux RSS)": {
    "etat": "ok",
-   "nombre": 163
+   "nombre": 149
   },
   "Détour (flux RSS)": {
    "etat": "ok",
-   "nombre": 251
+   "nombre": 238
   }
  },
  "journal_redacteur": [
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
+   "resultat": "ok"
+  },
   {
    "service": "Groq",
    "modele": "openai/gpt-oss-120b",
@@ -110,37 +173,70 @@
  ],
  "pistes_reflexion": [
   {
-   "titre": "« Des conditions inhumaines »… La famille de Nicolas Manuby se bat pour le sortir de l’enfer de la prison au Cambodge",
-   "url": "https://www.20minutes.fr/societe/4266976-20261130-conditions-inhumaines-famille-nicolas-manuby-bat-sortir-enfer-prison-cambodge",
-   "media": "20 Minutes",
-   "date": "2026-11-30T17:28+00:00",
+   "titre": "Amazon publie Ergo, un modèle d'IA géant avec licence gratuite que chacun peut télécharger et modifier",
+   "url": "https://www.clubic.com/actualite-642049-amazon-publie-ergo-un-modele-d-ia-geant-avec-licence-gratuite-que-chacun-peut-telecharger-et-modifier.html",
+   "media": "Clubic",
+   "date": "2026-12-01T17:45+00:00",
    "themes": [
-    "changer de fournisseur"
+    "modèles ouverts"
    ],
-   "sujet": "Tout louer ou tout installer chez soi ?"
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
   },
   {
-   "titre": "SUPPORT CYBER JOURNALISM",
-   "url": "https://www.404media.co/support-cyber-journalism/",
-   "media": "404 Media",
-   "date": "2026-11-30T15:49+00:00",
+   "titre": "Chinese giants reveal best open-weight model they've made with only local hardware",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-reveal-best-open-weight-model-theyve-made-with-only-local-hardware/5313239",
+   "media": "The Register",
+   "date": "2026-11-30T00:09+00:00",
+   "themes": [
+    "modèles ouverts"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
+  },
+  {
+   "titre": "Emmanuel Macron appelle à réduire la dépendance de l'Europe envers Nvidia et à diversifier ses approvisionnements en semi-conducteurs",
+   "url": "https://www.franceinfo.fr/internet/emmanuel-macron-appelle-a-reduire-la-dependance-de-l-europe-envers-nvidia-et-a-diversifier-ses-approvisionnements-en-semi-conducteurs_8309961.html",
+   "media": "franceinfo",
+   "date": "2026-12-01T18:58+00:00",
    "themes": [],
-   "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
+   "sujet": "Un cloud européen sur des puces américaines, souverain sur quoi ?"
+  },
+  {
+   "titre": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/01/le-champion-neerlandais-asml-de-plus-en-plus-menace-par-la-guerre-des-puces-entre-les-etats-unis-et-la-chine_6817258_3234.html",
+   "media": "Pixels (Le Monde)",
+   "date": "2026-12-01T17:02+00:00",
+   "themes": [],
+   "sujet": "Un cloud européen sur des puces américaines, souverain sur quoi ?"
+  },
+  {
+   "titre": "HPE gives private AI agents tighter reins and a spending limit",
+   "url": "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652",
+   "media": "The Register",
+   "date": "2026-12-01T15:45+00:00",
+   "themes": [],
+   "sujet": "Un modèle par tâche ?"
   }
  ],
- "marches_publics": [
+ "marches_publics": [],
+ "mercato_candidats": [
   {
-   "id": "ted:832420-2026",
-   "base": "TED",
-   "pays": "ITA",
-   "type": "appel_offres",
-   "date": "2026-12-01",
-   "acheteur": "Insiel Spa con socio unico Regione Autonoma Friuli Venezia Giulia",
-   "objet": "Italie – Services de formation du personnel – ID 8593 - Consultazione preliminare di mercato per servizi di formazione specialistica in ambito Artificial Intelligence per analisti IT e sistemi documentali",
-   "fournisseurs": [],
-   "titulaire": null,
-   "url": "https://ted.europa.eu/fr/notice/-/detail/832420-2026",
-   "vu_le": "2026-12-01"
+   "media": "OpenAI",
+   "titre": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "date": "2026-11-30T00:00+00:00",
+   "resume": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-01T09:02+00:00"
   }
  ],
  "rendez_vous": [
