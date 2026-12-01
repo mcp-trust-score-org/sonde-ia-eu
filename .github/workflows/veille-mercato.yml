@@ -1,0 +1,57 @@
+name: Veille du mercato
+
+# Trois passages par jour dans la presse économique, informatique et les blogs des fournisseurs :
+# les entreprises qui choisissent, changent ou quittent un fournisseur d'IA.
+# Des CANDIDATS seulement (redaction/mercato-candidats.md) : rien n'entre au mercato sans relecture.
+# Un nouveau candidat sérieux (ni rumeur, ni déjà au mercato) : la rédaction est prévenue sur son téléphone
+# (rappels de rédaction activés dans le pilotage). Les lecteurs, eux, ne reçoivent rien.
+on:
+  schedule:
+    - cron: "23 6,11,16 * * *"   # 7 h 23, 12 h 23 et 17 h 23 à Paris (heure d'hiver)
+  workflow_dispatch: {}          # bouton « Run workflow » : un passage à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille-mercato
+  cancel-in-progress: false
+
+jobs:
+  veiller:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Lire la presse et les blogs
+        run: python -m sonde veille-mercato
+      - name: Prévenir la rédaction s'il y a du nouveau
+        env:
+          SITE_URL: https://sonde-ia-eu-iris.vercel.app
+          NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
+        run: |
+          if [ -z "$NOTIF_SECRET" ]; then echo "NOTIF_SECRET absent : pas de notification."; exit 0; fi
+          if [ "$(cat public/mercato-notification.json 2>/dev/null)" = "{}" ] || [ ! -s public/mercato-notification.json ]; then
+            echo "Rien de nouveau."; exit 0
+          fi
+          curl -sS -L --post301 --post302 --post303 --fail-with-body -X POST "${SITE_URL%/}/api/file" \
+            -H "Authorization: Bearer $NOTIF_SECRET" -H "Content-Type: application/json" \
+            --data @public/mercato-notification.json || echo "::warning::Le site n'a pas répondu."
+        continue-on-error: true
+      - name: Enregistrer
+        run: |
+          git config user.name "sonde-ia-eu"
+          git config user.email "sonde-ia-eu@users.noreply.github.com"
+          git add public/mercato-candidats.json redaction/mercato-candidats.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Veille du mercato $(date -u +%Y-%m-%dT%H:%MZ)"
+          for essai in 1 2 3 4 5; do
+            git pull --rebase -X theirs --quiet && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((essai * 7))
+          done
+          exit 1
