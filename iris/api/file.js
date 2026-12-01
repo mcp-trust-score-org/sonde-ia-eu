@@ -4,6 +4,8 @@
 // Depuis GitHub (secret NOTIF_SECRET) :
 //   POST { action: "proposer", item: { cle, type, titre, texte, url, sujet, fournisseurs, details } }
 //        → la notification attend dans « À valider », et la rédaction est prévenue sur son téléphone (sujet « redaction »).
+//   POST { action: "signaler", titre, texte, url } → prévient SEULEMENT la rédaction sur son téléphone
+//        (sujet « redaction »), sans rien mettre dans la file : par exemple, la veille du mercato a trouvé un candidat.
 //   POST { action: "tic" } → envoie ce qui était programmé et dont l'heure est passée (appelé toutes les 15 min).
 // Depuis le pilotage (clé PILOTAGE_CLE) :
 //   GET → { a_valider, a_venir, envoyees } (et fait partir au passage ce qui est programmé et dû)
@@ -68,6 +70,13 @@ module.exports = async (req, res) => {
     const c = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
 
     if (c.action === "tic") return res.status(200).json({ partis: await tic() });
+
+    if (c.action === "signaler") {
+      if (!github) return res.status(401).json({ erreur: "Réservé à GitHub." });
+      const r = await envoyer({ titre: String(c.titre || "IRIS").slice(0, 120), texte: String(c.texte || "").slice(0, 240),
+        url: c.url || "/pilotage.html", sujet: "redaction" }, { journal: false });
+      return res.status(200).json({ ok: true, recus: r.envoyes });
+    }
 
     if (c.action === "proposer") {
       if (!github) return res.status(401).json({ erreur: "Réservé à GitHub." });
