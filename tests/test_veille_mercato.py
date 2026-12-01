@@ -31,8 +31,18 @@ def test_ce_qui_est_ecarte():
               "OpenAI echoes Anthropic's call to pace AI",        # pas de mouvement
               "L'équipe de France choisit son capitaine",         # pas de fournisseur
               "Confier ses peines de cœur à ChatGPT peut jeter de l'huile sur le feu",   # « confier » n'est pas un contrat
-              "Claude Guéant choisit son avocat"]:                # un prénom, pas Anthropic
+              "Claude Guéant choisit son avocat",                 # un prénom, pas Anthropic
+              # Le fournisseur parle de lui-même (vraies fausses alertes du 1er décembre) :
+              "AI Act : dès mercredi, ChatGPT, Claude ou encore Gemini passent au filigrane obligatoire en Europe",
+              "Anthropic tue Claude Dispatch, son agent piloté depuis le smartphone, et dégaine son remplaçant",
+              "OpenAI préférerait « ne jamais créer de superintelligence » plutôt que de perdre le contrôle",
+              "L'IA d'Anthropic fissure la cryptographie post-quantique avant même sa mise en œuvre"]:
         assert analyser({"titre": t, "url": "u", "media": "m"}) is None, t
+
+
+def test_partenariat_annonce_par_le_fournisseur():
+    a = analyser({"titre": "Mistral AI signe un partenariat avec CMA CGM", "url": "u", "media": "m"})
+    assert a and a["fournisseurs"] == ["Mistral AI"]
 
 
 def test_blog_du_fournisseur():
