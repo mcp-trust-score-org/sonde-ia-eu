@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-01T20:25:31Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-01T20:10:00Z
+Généré le 2026-12-01T21:24:27Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-01T21:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -21,9 +21,8 @@ _7 événement(s) tombent hors de la période mesurée par la sonde : non crois�
 
 ### Cloudflare : Cloudflare Workers API Availabiity — Mistral
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 1
+- Mesures dans la fenêtre : 5
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
-- ⚠️ Seulement 1 mesure(s) dans la fenêtre : peu de recul.
 
 ### Cloudflare : Email Delivery Delays — Mistral
 - Tag : **Aucune anomalie**
