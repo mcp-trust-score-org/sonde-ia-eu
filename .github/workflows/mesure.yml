@@ -1,9 +1,9 @@
 name: Mesure horaire
 
+# Réveillée toutes les heures à la 17e minute par cron-job.org (réveil « IRIS · Mesure horaire ») :
+# GitHub sautait des heures entières (aucune mesure du 1er décembre 8 h au soir).
 on:
-  schedule:
-    - cron: "17 * * * *"   # toutes les heures, à la 17e minute
-  workflow_dispatch: {}     # lancement manuel depuis l'onglet Actions
+  workflow_dispatch: {}     # cron-job.org, ou le bouton « Run workflow »
 
 permissions:
   contents: write           # pour enregistrer les mesures dans le dépôt
