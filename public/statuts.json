@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-01T06:56:47+00:00",
+ "genere_le": "2026-12-01T13:50:15+00:00",
  "fournisseurs": {
   "mistral": {
    "type": "lien",
@@ -8,10 +8,23 @@
   "scaleway": {
    "type": "statuspage",
    "url": "https://status.scaleway.com",
-   "etat_officiel": "Tout fonctionne",
-   "gravite": 0,
-   "incident_en_cours": null,
+   "etat_officiel": "Performances dégradées",
+   "gravite": 2,
+   "incident_en_cours": {
+    "titre": "[GENERATIVE API] GPT-OSS-120B model downtime",
+    "debut": "2026-12-01T12:30+00:00",
+    "fin": null,
+    "impact": "none",
+    "lien": "https://stspg.io/r1357smbg5j9"
+   },
    "incidents_30j": [
+    {
+     "titre": "[GENERATIVE API] GPT-OSS-120B model downtime",
+     "debut": "2026-12-01T12:30+00:00",
+     "fin": null,
+     "impact": "none",
+     "lien": "https://stspg.io/r1357smbg5j9"
+    },
     {
      "titre": "[GENERATIVE API] - [GLOBAL] - Increased error rate for model DeepSeek v4.1 Flash 1017",
      "debut": "2026-11-17T14:43+00:00",
