@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-11-30T15:27:08+00:00",
+ "genere_le": "2026-12-01T04:49:42+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -26,6 +25,46 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-zjz0mjlrqcm1",
+   "titre": "Cloudflare : Cloudflare Workers API errors during script uploads",
+   "type": "incident_amont",
+   "debut": "2026-11-30T23:31+00:00",
+   "fin": "2026-11-30T23:47+00:00",
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
+     "titre": "Cloudflare Workers API errors during script uploads"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
+  {
+   "id": "cloudflare-sq6rtkl7zldz",
+   "titre": "Cloudflare : Network Performance Issues in Paris, France",
+   "type": "incident_amont",
+   "debut": "2026-11-30T18:04+00:00",
+   "fin": "2026-11-30T10:21+00:00",
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz",
+     "titre": "Network Performance Issues in Paris, France"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-27xnfvjy0n6j",
    "titre": "Cloudflare : Email Delivery Delays",
@@ -203,6 +242,12 @@
  ],
  "ecartes_pages_de_statut": [
   {
+   "titre": "Cloudflare : Network Performance Issues in Seoul, South Korea",
+   "debut": "2026-12-01T02:24+00:00",
+   "raison": "localisé hors de nos zones",
+   "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu"
+  },
+  {
    "titre": "Cloudflare : R2 elevated 500 errors",
    "debut": "2026-11-30T12:30+00:00",
    "raison": "service non utilisé par nos fournisseurs",
@@ -298,5 +343,14 @@
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/idlaxmxz4unz"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
