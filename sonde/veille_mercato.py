@@ -26,7 +26,9 @@ from .tendances import lire_flux
 FOURNISSEURS = {
     "Mistral AI": r"\bmistral\b|\bcodestral\b",
     "OpenAI": r"\bopenai\b|\bchatgpt\b|\bgpt-?\d",
-    "Anthropic": r"\banthropic\b|\bclaude\b",
+    # « Claude » seul est aussi un prénom (Claude Guéant…) : il faut un mot d'IA dans le même texte.
+    "Anthropic": r"\banthropic\b|\bclaude (ai|code|opus|sonnet|haiku|pro|max|enterprise)\b|"
+                 r"\bclaude\b(?=.*\b(ia|ai|chatbot|modeles?|models?|assistants?|agents?|llm)\b)",
     "Google": r"\bgemini\b|\bgemma\b|google cloud|\bvertex ai\b|google deepmind",
     "Microsoft": r"\bcopilot\b|azure openai|azure ai foundry",
     "Meta": r"\bllama\b|\bmeta ai\b",
@@ -52,7 +54,7 @@ CHANGEMENT = (r"\bquitt\w*|\babandonn\w*|\bremplac\w*|\bdelaiss\w*|\blach\w* |\b
               r"\breplac\w*|\bmov\w* (to|away)|\bmigrat\w*|\babandon\w*|\bin-house\b|\bbreaks? up\b|\bpart\w* ways\b")
 CLIENT = (r"\bchoisi\w*|\bopte\w* pour|\badopt\w*|\bsign\w* (avec|un accord|un partenariat|un contrat|with|a deal|an agreement)|"
           r"\bpartenariat\b|\bs.associe\w*|\bdeploi\w*|\bdeploy\w*|\bgeneralis\w*|\bselectionn\w*|\bretient\b|"
-          r"\bs.appuie sur\b|\bconfie\w*|\bchoos\w*|\bpicks?\b|\bselect\w*|\bpartner\w* with|\bpartnership\b|\bteams? up\b|"
+          r"\bs.appuie sur\b|\bchoos\w*|\bpicks?\b|\bselect\w*|\bpartner\w* with|\bpartnership\b|\bteams? up\b|"
           r"\btaps?\b|\brolls? out\b|\bsigns?\b|\bstrikes? (a )?deal\b|\binks?\b|\bpowered by\b|\bbuilds? (on|with)\b")
 HORS_SUJET = (r"\blevee de fonds\b|\bleve \d|\bfundrais\w*|\bfunding round\b|\braises? \$|\bvalorisation\b|\bvaluation\b|"
               r"\bbourse\b|\bstock\b|\bshares?\b|\bearnings\b|\bresultats (trimestriels|annuels)\b|\bipo\b|"
