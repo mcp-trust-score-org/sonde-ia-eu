@@ -165,17 +165,17 @@ mercato_veille:
     # Presse économique et informatique (là où sortent les annonces d'entreprises)
     - { nom: Le Monde Informatique, url: "https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml" }  # vérifié le 1/12
     - { nom: Silicon.fr,           url: "https://www.silicon.fr/feed" }                                   # vérifié le 1/12
-    - { nom: Les Echos (Tech),     url: "https://services.lesechos.fr/rss/les-echos-tech-medias.xml" }    # à confirmer au premier passage
-    - { nom: LeMagIT,              url: "https://www.lemagit.fr/rss/Toutes-les-actualites.xml" }           # à confirmer
+    - { nom: LeMagIT,              url: "https://www.lemagit.fr/rss/ContentSyndication.xml" }              # vérifié le 1/12
+    - { nom: Journal du Net (IA),  url: "https://www.journaldunet.com/intelligence-artificielle/rss/" }   # vérifié le 1/12 : cas clients
     - { nom: ZDNet France,         url: "https://www.zdnet.fr/feeds/rss/actualites/" }                     # à confirmer
     - { nom: Maddyness,            url: "https://www.maddyness.com/feed/" }                                # à confirmer
     - { nom: L'Usine Digitale,     url: "https://www.usine-digitale.fr/rss" }                              # en panne depuis le 6/11 : réessayé à chaque passage
     - { nom: TechCrunch (IA),      url: "https://techcrunch.com/category/artificial-intelligence/feed/", langue: anglais }  # vérifié le 1/12
-    - { nom: VentureBeat (IA),     url: "https://venturebeat.com/category/ai/feed/", langue: anglais }    # à confirmer
+    - { nom: VentureBeat,          url: "https://venturebeat.com/feed/", langue: anglais }                # vérifié le 1/12
     # Blogs des fournisseurs (leurs clients s'y racontent)
     - { nom: OpenAI,               url: "https://openai.com/news/rss.xml", langue: anglais, fournisseur: OpenAI }   # vérifié le 1/12
     - { nom: Google (blog IA),     url: "https://blog.google/technology/ai/rss/", langue: anglais, fournisseur: Google }  # à confirmer
-    # Mistral AI et Anthropic n'ont pas de flux public trouvé : leurs annonces passent par la presse ci-dessus.
+    # Les Echos : flux refusé depuis GitHub (1/12). Mistral AI et Anthropic n'ont pas de flux public trouvé : leurs annonces passent par la presse ci-dessus.
 
 # ---------------------------------------------------------------------------
 # Images : la catégorie de l'article choisit la photo de la banque (iris/assets/photos/).
