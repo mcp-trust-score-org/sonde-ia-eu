@@ -223,10 +223,12 @@ async function rappels(action) {
     boite.innerHTML = `<span><b>Rappels de rédaction</b> sur cet appareil : dès qu'une notification attend votre feu vert, et à 7 h si la rédaction n'a pas tourné, 11 h s'il reste des brouillons à relire, 18 h si un article prévu n'est pas publié.</span>
       ${!pret ? `<span class="muted">Ce navigateur ne reçoit pas les notifications. Sur iPhone : ouvrez Iris depuis l'icône de l'écran d'accueil, puis cloche → Espace rédaction.</span>`
         : !cle ? `<form id="f-cle-rappels" style="display:flex;gap:8px;flex-wrap:wrap;width:100%"><input type="password" id="i-cle-rappels" placeholder="Votre clé de pilotage" autocomplete="off" /><button class="btn">Valider la clé</button></form>`
-        : `<button class="btn" id="b-rappels">${actifs ? "Couper les rappels" : "Activer les rappels"}</button>`}
+        : `<button class="btn" id="b-rappels">${actifs ? "Couper les rappels" : "Activer les rappels"}</button>${actifs ? ` <button class="nf-sec" id="b-essai-rappels" style="background:transparent;color:var(--cream);border:2px solid var(--line)">Envoyer un essai</button>` : ""}`}
       ${msg ? `<span class="muted">${msg}</span>` : ""}`;
     const b = document.getElementById("b-rappels");
     if (b) b.addEventListener("click", () => rappels(!actifs));
+    const essai = document.getElementById("b-essai-rappels");
+    if (essai) essai.addEventListener("click", () => rappels("essai"));
     const f = document.getElementById("f-cle-rappels");
     if (f) f.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -235,6 +237,8 @@ async function rappels(action) {
     });
   };
   if (action === undefined) return dessiner(actifs ? "Activés." : "");
+  const essai = action === "essai";
+  if (essai) action = true;   // un essai réinscrit d'abord cet appareil, puis envoie une notification de test
   try {
     const reg = await navigator.serviceWorker.register("/sw.js");
     await navigator.serviceWorker.ready;
@@ -249,6 +253,13 @@ async function rappels(action) {
     if (!r.ok) return dessiner(r.status === 401 ? "Clé de pilotage refusée." : "Ça n'a pas marché. Réessayez dans un instant.");
     try { action ? localStorage.setItem("iris-rappels", "1") : localStorage.removeItem("iris-rappels"); } catch (e) { /* */ }
     actifs = !!action;
+    if (essai) {
+      const t = await fetch("/api/file", { method: "POST", headers: { "Content-Type": "application/json", Authorization: "Bearer " + cle },
+        body: JSON.stringify({ action: "signaler", titre: "Essai IRIS", texte: "Les rappels de rédaction arrivent bien sur cet appareil.", url: "/pilotage.html" }) });
+      const j = await t.json().catch(() => ({}));
+      return dessiner(t.ok ? `Essai envoyé à ${j.recus} appareil${j.recus > 1 ? "s" : ""} de la rédaction. Rien reçu d'ici 1 minute ? Réglages → Notifications → Iris, et vérifiez qu'aucun mode Concentration n'est actif.`
+        : "L'essai n'est pas parti. Réessayez dans un instant.");
+    }
     dessiner(action ? "Activés : vous serez prévenue dès qu'une notification attend votre feu vert, et à 7 h, 11 h et 18 h s'il y a quelque chose à faire." : "Rappels coupés sur cet appareil.");
   } catch (e) { dessiner("Ça n'a pas marché : " + e.message); }
 }
