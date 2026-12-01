@@ -60,6 +60,7 @@ HORS_SUJET = (r"\blevee de fonds\b|\bleve \d|\bfundrais\w*|\bfunding round\b|\br
               r"\bbourse\b|\bstock\b|\bshares?\b|\bearnings\b|\bresultats (trimestriels|annuels)\b|\bipo\b|"
               r"\btest\b|\bessai\b|\breview\b|\bcode promo\b|\bbon plan\b|\bblack friday\b|\bcyber monday\b|"
               r"\btutori\w*|\bhow to\b|\bcomment (utiliser|installer)\b|\brecrut\w*|\bhiring\b|\bjob\b")
+PARTENARIAT = r"\bsign\w* (avec|un accord|un partenariat|un contrat|with|a deal)|\bpartenariat\b|\bs.associe\w*|\bpartner\w* with|\bpartnership\b|\bteams? up\b|\bstrikes? (a )?deal\b"
 RUMEUR = (r"\bselon des sources\b|\bselon nos informations\b|\ben discussion\w*\b|\bpourrait\b|\bnegocie\w*\b|\brumeur\w*\b|"
           r"\breportedly\b|\bin talks\b|\bsources say\b|\bpeople familiar\b|\bconsidering\b|\bmay\b|\bcould\b|\bplans? to\b")
 
@@ -91,16 +92,19 @@ def analyser(article: dict, fournisseur_du_flux: str | None = None) -> dict | No
                 "alertes": ["Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."]}
     if not fz:
         return None
+    # Le verbe doit être DANS LE TITRE (le résumé seul donnait trop de fausses alertes),
+    # et le fournisseur doit être celui qu'on choisit ou qu'on quitte, donc cité APRÈS le verbe :
+    # « Revolut abandonne OpenAI » oui ; « Anthropic remplace Claude Dispatch » ou « ChatGPT et Gemini
+    # passent au filigrane » non (le fournisseur parle de lui-même). Exception : les partenariats
+    # (« Mistral signe avec CMA CGM »), où le fournisseur peut être cité en premier.
+    v = re.search(CHANGEMENT, titre) or re.search(CLIENT, titre)
+    if not v:
+        return None
     changement = bool(re.search(CHANGEMENT, titre))
-    client = bool(re.search(CLIENT, titre))
-    if not (changement or client):
-        # Le verbe est parfois seulement dans le résumé : accepté si le titre cite un fournisseur.
-        if not fournisseurs_cites(article.get("titre") or ""):
-            return None
-        changement = bool(re.search(CHANGEMENT, t))
-        client = bool(re.search(CLIENT, t))
-        if not (changement or client):
-            return None
+    partenariat = re.search(PARTENARIAT, titre)
+    apres = titre[v.start():]
+    if not partenariat and not any(re.search(FOURNISSEURS[f], apres, re.I) for f in fournisseurs_cites(article.get("titre") or "")):
+        return None
     alertes = []
     if re.search(RUMEUR, titre):
         alertes.append("Ressemble à une rumeur ou à un projet : la charte demande une annonce publique.")
