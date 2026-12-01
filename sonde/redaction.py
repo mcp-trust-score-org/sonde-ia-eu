@@ -1115,6 +1115,10 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
         etat["marches"] = a_signaler(racine, deja.get("marches", set()))
         deja.setdefault("marches", set()).update(a["id"] for a in etat["marches"])
 
+        # ---- La veille du mercato (presse et blogs) : candidats, jamais ajoutés tout seuls
+        from .veille_mercato import a_signaler as candidats_mercato
+        etat["mercato"] = candidats_mercato(racine)
+
         # ---- Et si… ? (Iris Plus) : le premier lundi du mois, et la revérification des anciens sujets
         from .et_si import preparer
         for p in preparer(redacteur, client, racine, tend, jour, maintenant, lecture):
@@ -1136,6 +1140,7 @@ def enregistrer(etat: dict, statut: str) -> dict:
               "statut": statut, "propositions": etat["propositions"], "reserve_une": etat["reserve_une"],
               "sources_tendances": etat["tend"].get("sources"), "journal_redacteur": etat["redacteur"].journal,
               "pistes_reflexion": etat.get("pistes") or [], "marches_publics": etat.get("marches") or [],
+              "mercato_candidats": etat.get("mercato") or [],
               "rendez_vous": etat.get("rendez_vous") or []}
     if etat.get("erreur"):
         sortie["erreur"] = etat["erreur"]
@@ -1235,6 +1240,13 @@ def en_markdown(s: dict) -> str:
               "Rien n'est rédigé. Une piste qui vous plaît : ajoutez-la à `redaction/panier.yaml` avec `pour: idee`._", ""]
         l += [f"- **{p.get('media') or '?'}** · [{p['titre']}]({p['url']})" + (f" · _{', '.join(p['themes'])}_" if p['themes'] else "")
               + (f" · **rejoint l'idée : {p['sujet']}**" if p.get("sujet") else "") for p in s["pistes_reflexion"]] + [""]
+    if s.get("mercato_candidats"):
+        from .veille_mercato import lignes_markdown
+        l += ["## Candidats au mercato de l'IA (presse et blogs)", "",
+              "_Repérés par la veille du mercato (passages à 7 h 23, 12 h 23 et 17 h 23, détail dans `redaction/mercato-candidats.md`). "
+              "Un candidat n'est pas un mouvement : lire la source, vérifier que l'annonce est publique, puis l'ajouter "
+              "à `iris/mercato.json`. 🆕 = apparu depuis le passage précédent._", ""]
+        l += lignes_markdown(s["mercato_candidats"]) + [""]
     if s.get("marches_publics"):
         attrib = [a for a in s["marches_publics"] if a["type"] == "attribution"]
         appels = [a for a in s["marches_publics"] if a["type"] != "attribution"]

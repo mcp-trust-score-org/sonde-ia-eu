@@ -215,6 +215,7 @@ def main(argv: list[str] | None = None) -> int:
     sous.add_parser("croiser", help="croiser les événements avec les mesures")
     sous.add_parser("tendances", help="sujets grand public et articles pour le Détour")
     sous.add_parser("marches", help="marchés publics de l'IA (BOAMP, TED) pour le mercato (public/marches.json)")
+    sous.add_parser("veille-mercato", help="candidats au mercato de l'IA dans la presse (public/mercato-candidats.json)")
     sous.add_parser("rediger", help="propositions d'articles du jour, selon la charte")
     sous.add_parser("site", help="données des onglets Premium du site (iris/donnees/)")
     pub = sous.add_parser("publier", help="publier un brouillon validé sur le site (iris/publies.json)")
@@ -320,6 +321,18 @@ def main(argv: list[str] | None = None) -> int:
         for nom, etat in res["sources"].items():
             print(f"  - {nom} : {etat['etat']}" + (f" ({etat.get('nombre')})" if "nombre" in etat else f" ({etat.get('raison')})"))
         print(f"  → public/marches.json : {len(res['avis'])} avis sur 60 jours")
+        return 0
+
+    if args.commande == "veille-mercato":
+        from .veille_mercato import veiller
+        res = veiller(charger_yaml(RACINE / "config" / "redaction.yaml"), RACINE)
+        for nom, etat in res["flux"].items():
+            print(f"  - {nom} : {etat}")
+        print(f"  → {len(res['candidats'])} candidat(s) · redaction/mercato-candidats.md")
+        from .veille_mercato import notification
+        notif = notification(res)
+        (RACINE / "public" / "mercato-notification.json").write_text(json.dumps(notif or {}, ensure_ascii=False), encoding="utf-8")
+        print("  → téléphone de la rédaction : " + (notif["titre"] if notif else "rien de nouveau"))
         return 0
 
     if args.commande == "rediger":
