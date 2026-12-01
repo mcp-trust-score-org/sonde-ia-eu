@@ -1,28 +1,7 @@
 {
- "genere_le": "2026-12-01T22:50:38+00:00",
+ "genere_le": "2026-12-01T23:01:08+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
-  {
-   "date": "2026-11-18",
-   "aujourdhui": false,
-   "redaction_lancee": false,
-   "lignes": [
-    {
-     "rubrique": "une",
-     "nom": "À la une",
-     "quoi": "À chaud, s'il y a un incident",
-     "optionnel": true,
-     "etat": "avant le lancement"
-    },
-    {
-     "rubrique": "tous_connectes",
-     "nom": "Tous connectés",
-     "quoi": "Sujet du jour",
-     "optionnel": false,
-     "etat": "avant le lancement"
-    }
-   ]
-  },
   {
    "date": "2026-11-19",
    "aujourdhui": false,
@@ -297,7 +276,7 @@
   },
   {
    "date": "2026-12-01",
-   "aujourdhui": true,
+   "aujourdhui": false,
    "redaction_lancee": true,
    "lignes": [
     {
@@ -305,7 +284,7 @@
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "à vérifier",
+     "etat": "non retenu",
      "brouillons": 1
     },
     {
@@ -320,7 +299,7 @@
   },
   {
    "date": "2026-12-02",
-   "aujourdhui": false,
+   "aujourdhui": true,
    "redaction_lancee": false,
    "lignes": [
     {
@@ -328,14 +307,14 @@
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "à venir"
+     "etat": "rien (pas d'incident ?)"
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     }
    ]
   },
@@ -450,11 +429,32 @@
      "etat": "à venir"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "aujourdhui": false,
+   "redaction_lancee": false,
+   "lignes": [
+    {
+     "rubrique": "une",
+     "nom": "À la une",
+     "quoi": "À chaud, s'il y a un incident",
+     "optionnel": true,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "detour",
+     "nom": "Le Détour",
+     "quoi": "Sélection de liens",
+     "optionnel": false,
+     "etat": "à venir"
+    }
+   ]
   }
  ],
  "sonde": {
   "veille": {
-   "derniere": "2026-12-01T22:50+00:00",
+   "derniere": "2026-12-01T23:01+00:00",
    "etat": "ok",
    "prevue": "toutes les 10 minutes"
   },
@@ -464,13 +464,6 @@
    "prevue": "toutes les heures"
   },
   "jours": [
-   {
-    "date": "2026-11-25",
-    "veille": 6,
-    "veille_prevue": 144,
-    "mesures": 3,
-    "mesures_prevues": 24
-   },
    {
     "date": "2026-11-26",
     "veille": 5,
@@ -511,6 +504,13 @@
     "veille": 57,
     "veille_prevue": 144,
     "mesures": 4,
+    "mesures_prevues": 24
+   },
+   {
+    "date": "2026-12-02",
+    "veille": 1,
+    "veille_prevue": 144,
+    "mesures": 0,
     "mesures_prevues": 24
    }
   ],
@@ -578,7 +578,7 @@
   ]
  },
  "site": {
-  "donnees_meteo": "2026-12-01T22:50:37+00:00",
+  "donnees_meteo": "2026-12-01T23:01:07+00:00",
   "articles_mis_a_jour": "2026-12-01T08:26:28+00:00",
   "derniers": {
    "une": {
