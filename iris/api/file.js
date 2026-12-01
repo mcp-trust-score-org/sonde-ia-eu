@@ -36,15 +36,23 @@ async function partir(it) {
 
 // Ce qui est programmé et dont l'heure est passée part maintenant. Les envois et annulations de plus de 30 jours s'effacent.
 async function tic() {
-  const maintenant = Date.now();
-  let partis = 0;
-  for (const it of await lire()) {
-    if (it.etat === "programme" && Date.parse(it.quand) <= maintenant) { await partir(it); partis++; }
-    else if (["envoye", "annule"].includes(it.etat) && maintenant - Date.parse(it.envoye_le || it.annule_le || it.cree_le) > 30 * 864e5) {
-      await stockage.commande("HDEL", FILE, it.id);
+  // Verrou d'une minute : GitHub, cron-job.org et le pilotage peuvent appeler tic() en même temps ;
+  // sans verrou, une notification programmée pourrait partir deux fois aux lecteurs.
+  const libre = await stockage.commande("SET", "iris:file:verrou", String(Date.now()), "NX", "EX", 60);
+  if (libre !== "OK") return 0;
+  try {
+    const maintenant = Date.now();
+    let partis = 0;
+    for (const it of await lire()) {
+      if (it.etat === "programme" && Date.parse(it.quand) <= maintenant) { await partir(it); partis++; }
+      else if (["envoye", "annule"].includes(it.etat) && maintenant - Date.parse(it.envoye_le || it.annule_le || it.cree_le) > 30 * 864e5) {
+        await stockage.commande("HDEL", FILE, it.id);
+      }
     }
+    return partis;
+  } finally {
+    await stockage.commande("DEL", "iris:file:verrou");
   }
-  return partis;
 }
 
 module.exports = async (req, res) => {
