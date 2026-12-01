@@ -29,7 +29,9 @@ def test_ce_qui_est_ecarte():
               "Essai : Gemini 3 face à ChatGPT",                  # test produit
               "Le mistral souffle sur la Provence : coupures",    # le vent
               "OpenAI echoes Anthropic's call to pace AI",        # pas de mouvement
-              "L'équipe de France choisit son capitaine"]:        # pas de fournisseur
+              "L'équipe de France choisit son capitaine",         # pas de fournisseur
+              "Confier ses peines de cœur à ChatGPT peut jeter de l'huile sur le feu",   # « confier » n'est pas un contrat
+              "Claude Guéant choisit son avocat"]:                # un prénom, pas Anthropic
         assert analyser({"titre": t, "url": "u", "media": "m"}) is None, t
 
 
