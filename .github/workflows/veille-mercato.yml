@@ -5,10 +5,10 @@ name: Veille du mercato
 # Des CANDIDATS seulement (redaction/mercato-candidats.md) : rien n'entre au mercato sans relecture.
 # Un nouveau candidat sérieux (ni rumeur, ni déjà au mercato) : la rédaction est prévenue sur son téléphone
 # (rappels de rédaction activés dans le pilotage). Les lecteurs, eux, ne reçoivent rien.
+# Réveillée à 7 h 23, 12 h 23 et 17 h 23 (heure de Paris, été comme hiver) par cron-job.org
+# (réveil « IRIS · Veille du mercato ») : plus d'horaire GitHub ici, il sautait des passages.
 on:
-  schedule:
-    - cron: "23 6,11,16 * * *"   # 7 h 23, 12 h 23 et 17 h 23 à Paris (heure d'hiver)
-  workflow_dispatch: {}          # bouton « Run workflow » : un passage à la main
+  workflow_dispatch: {}          # cron-job.org, ou le bouton « Run workflow » pour un passage à la main
 
 permissions:
   contents: write

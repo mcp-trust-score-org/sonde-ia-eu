@@ -1,8 +1,8 @@
 name: Veille (sans serveur)
 
+# Réveillée toutes les 10 minutes par cron-job.org (réveil « IRIS · Veille (sonde) »), qui appelle
+# l'API GitHub : plus d'horaire ici, sinon elle tournerait deux fois (GitHub sautait des passages).
 on:
-  schedule:
-    - cron: "*/10 * * * *"
   workflow_dispatch: {}
 
 permissions:
