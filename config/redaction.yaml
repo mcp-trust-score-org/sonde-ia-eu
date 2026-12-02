@@ -201,6 +201,19 @@ themes:
       - { nom: Le Monde Informatique,   url: "https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml" }
 
 # ---------------------------------------------------------------------------
+# À suivre : des sites de référence sans flux RSS. Chaque matin, on lit leur page d'articles ; les titres apparus
+# depuis 7 jours vont dans les brouillons (section « À suivre »), 🆕 le jour où ils apparaissent.
+# On cite et on renvoie vers eux ; on ne reprend jamais leurs chiffres sans les nommer.
+# ---------------------------------------------------------------------------
+a_suivre:
+  - nom: Artificial Analysis
+    url: "https://artificialanalysis.ai/articles"
+    motif: "/articles/[a-z0-9-]+"
+    langue: anglais
+    pourquoi: "Classe les modèles (intelligence, prix) et mesure les fournisseurs toutes les 6 h, Mistral compris. Ne mesure ni OVHcloud, ni Scaleway, ni IONOS."
+    max: 12
+
+# ---------------------------------------------------------------------------
 # Images : la catégorie de l'article choisit la photo de la banque (iris/assets/photos/).
 # ---------------------------------------------------------------------------
 images:
