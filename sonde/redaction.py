@@ -650,6 +650,24 @@ def _parle_de(sujet: str, titre: str) -> bool:
     return False
 
 
+def a_suivre_recents(tend: dict, jour: str, jours: int = 7) -> list[dict]:
+    """Les articles « à suivre » vus pour la première fois ces `jours` derniers jours (🆕 = vus aujourd'hui)."""
+    from datetime import date as _date
+    try:
+        j = _date.fromisoformat(str(jour)[:10])
+    except ValueError:
+        return []
+    garde = []
+    for a in tend.get("a_suivre") or []:
+        try:
+            age = (j - _date.fromisoformat(a.get("vu_le", "")[:10])).days
+        except ValueError:
+            continue
+        if 0 <= age <= jours:
+            garde.append(dict(a, nouveau=age == 0))
+    return garde
+
+
 def themes_suivis(tend: dict, conf: dict, deja_urls: set | None = None) -> list[dict]:
     """Les thèmes que la rédaction ne veut plus rater (config `themes`) : articles récents qui croisent
     le lien avec l'IA ET le thème, lus dans les flux du thème, la presse grand public et le Détour."""
@@ -1182,6 +1200,7 @@ def enregistrer(etat: dict, statut: str) -> dict:
               "pistes_reflexion": etat.get("pistes") or [], "marches_publics": etat.get("marches") or [],
               "mercato_candidats": etat.get("mercato") or [],
               "themes_suivis": (etat.get("tend") or {}).get("themes_suivis") or [],
+              "a_suivre": a_suivre_recents(etat.get("tend") or {}, etat["jour"].date().isoformat()),
               "rendez_vous": etat.get("rendez_vous") or []}
     if etat.get("erreur"):
         sortie["erreur"] = etat["erreur"]
@@ -1281,6 +1300,13 @@ def en_markdown(s: dict) -> str:
               "Rien n'est rédigé. Une piste qui vous plaît : ajoutez-la à `redaction/panier.yaml` avec `pour: idee`._", ""]
         l += [f"- **{p.get('media') or '?'}** · [{p['titre']}]({p['url']})" + (f" · _{', '.join(p['themes'])}_" if p['themes'] else "")
               + (f" · **rejoint l'idée : {p['sujet']}**" if p.get("sujet") else "") for p in s["pistes_reflexion"]] + [""]
+    if s.get("a_suivre"):
+        l += ["## À suivre (sites de référence)", "",
+              "_Nouveaux articles des 7 derniers jours sur des sites sans flux RSS. Un sujet pour À la une ou Le Détour ; "
+              "leurs chiffres se citent toujours avec leur nom._", ""]
+        l += [f"- {'🆕 ' if a.get('nouveau') else ''}{a['vu_le']} · **{a['media']}** · [{a['titre']}]({a['url']})"
+              + (" (en anglais)" if a.get("langue") == "anglais" else "") for a in s["a_suivre"]]
+        l.append("")
     for th in s.get("themes_suivis") or []:
         l += [f"## Thème suivi : {th['nom']}", "",
               "_Articles récents qui croisent l'IA et ce thème (flux du thème, presse grand public, Détour), "

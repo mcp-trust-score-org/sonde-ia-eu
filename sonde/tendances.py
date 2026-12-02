@@ -187,6 +187,29 @@ def lire_detour(client, conf: dict, maintenant: datetime) -> tuple[list, dict]:
 
 # ---------------------------------------------------------------- production
 
+def lire_pages_articles(client, sources: list[dict], vus_avant: dict, maintenant: datetime) -> list:
+    """Des sites sans flux RSS (Artificial Analysis…) : on lit leur page d'articles et on garde les liens
+    `motif` avec leur titre. `vu_le` = premier jour où l'article a été vu (pour marquer les nouveautés)."""
+    import html as _html
+    sortie = []
+    for src in sources:
+        r = client.get(src["url"])
+        r.raise_for_status()
+        base = re.match(r"https?://[^/]+", src["url"]).group(0)
+        vus = set()
+        for m in re.finditer(r'<a\b[^>]*href="((?:%s)?(%s)[^"#?]*)"[^>]*>(.*?)</a>' % (re.escape(base), src["motif"]), r.text, re.S | re.I):
+            url = m.group(1) if m.group(1).startswith("http") else base + m.group(1)
+            titre = re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", m.group(3)))).strip()
+            if url in vus or len(titre) < 12:
+                continue
+            vus.add(url)
+            sortie.append({"media": src["nom"], "titre": titre[:220], "url": url, "langue": src.get("langue", "anglais"),
+                           "vu_le": vus_avant.get(url) or maintenant.date().isoformat()})
+            if len(vus) >= src.get("max", 12):
+                break
+    return sortie
+
+
 def produire_tendances(conf: dict, racine: Path, client: httpx.Client | None = None,
                        maintenant: datetime | None = None, attendre=time.sleep) -> dict:
     """Écrit public/tendances.json. Ne lève jamais : chaque source a son propre état."""
@@ -194,7 +217,12 @@ def produire_tendances(conf: dict, racine: Path, client: httpx.Client | None = N
     t = conf.get("tendances") or {}
     propre = client is None
     client = client or httpx.Client(timeout=30, follow_redirects=True, headers=ENTETES)
-    etats, res, detail = {}, {"wikipedia": [], "presse": [], "detour": [], "themes": []}, {}
+    etats, res, detail = {}, {"wikipedia": [], "presse": [], "detour": [], "themes": [], "a_suivre": []}, {}
+    try:                                   # pour savoir depuis quand un article « à suivre » est en ligne
+        avant = json.loads((racine / "public" / "tendances.json").read_text(encoding="utf-8"))
+        vus_avant = {a["url"]: a.get("vu_le") for a in avant.get("a_suivre") or [] if a.get("url")}
+    except (OSError, ValueError, AttributeError):
+        vus_avant = {}
 
     def tenter(nom, cle, fonction, *a):
         try:
@@ -219,6 +247,8 @@ def produire_tendances(conf: dict, racine: Path, client: httpx.Client | None = N
             if th.get("flux"):
                 tenter(f"Thème : {th.get('nom', th.get('id'))}", "themes", lire_flux, client,
                        [dict(f, tout=True) for f in th["flux"]], maintenant - timedelta(days=th.get("jours", 10)))
+        if conf.get("a_suivre"):                       # sites sans flux RSS (Artificial Analysis…)
+            tenter("À suivre (pages d'articles)", "a_suivre", lire_pages_articles, client, conf["a_suivre"], vus_avant, maintenant)
     finally:
         if propre:
             client.close()
