@@ -27,6 +27,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: Relire les choix de la rédaction (pilotage → Veille)
+        env:
+          SITE_URL: https://sonde-ia-eu-iris.vercel.app
+          NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
+        run: |
+          mkdir -p public
+          curl -sS -L --fail -H "Authorization: Bearer $NOTIF_SECRET" "${SITE_URL%/}/api/file?boite=1" -o public/mercato-boite.json \
+            || echo '{}' > public/mercato-boite.json
+        continue-on-error: true
       - name: Lire la presse et les blogs
         run: python -m sonde veille-mercato
       - name: Prévenir la rédaction s'il y a du nouveau
