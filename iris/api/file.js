@@ -4,11 +4,14 @@
 // Depuis GitHub (secret NOTIF_SECRET) :
 //   POST { action: "proposer", item: { cle, type, titre, texte, url, sujet, fournisseurs, details } }
 //        → la notification attend dans « À valider », et la rédaction est prévenue sur son téléphone (sujet « redaction »).
-//   POST { action: "signaler", titre, texte, url } → prévient SEULEMENT la rédaction sur ses appareils
-//        (sujet « redaction »), sans rien mettre dans la file : par exemple, la veille du mercato a trouvé un candidat.
+//   POST { action: "signaler", titre, texte, url, elements? } → prévient SEULEMENT la rédaction sur ses appareils
+//        (sujet « redaction »). Avec `elements` (la veille du mercato a trouvé des candidats), ils sont rangés dans la
+//        boîte « Veille » du pilotage, où ils restent jusqu'à ce que la rédaction les retienne ou les écarte.
+//   GET ?boite=1 → { boite } : les choix de la rédaction, relus par la veille du mercato à chaque passage.
 //   POST { action: "tic" } → envoie ce qui était programmé et dont l'heure est passée (appelé toutes les 15 min).
 // Depuis le pilotage (clé PILOTAGE_CLE) :
-//   GET → { a_valider, a_venir, envoyees } (et fait partir au passage ce qui est programmé et dû)
+//   GET → { a_valider, a_venir, envoyees, boite } (et fait partir au passage ce qui est programmé et dû)
+//   POST { action: "trier", id, decision: "retenu" | "ecarte" | "nouveau" } → range un candidat de la boîte « Veille »
 //   POST { action: "envoyer" | "programmer" (avec quand) | "annuler" | "tester", id }
 //   « tester » : envoie la notification aux seuls appareils de la rédaction, avec « [Test] » devant.
 const crypto = require("crypto");
@@ -16,6 +19,20 @@ const stockage = require("./_stockage");
 const { envoyer } = require("./_envoi");
 
 const FILE = "iris:file";
+const BOITE = "iris:boite";          // la boîte « Veille » : candidats au mercato repérés dans la presse
+const lireBoite = async () => {
+  const plat = (await stockage.commande("HGETALL", BOITE)) || [];
+  const items = [];
+  const limite = Date.now() - 60 * 864e5;            // on oublie au bout de 60 jours
+  for (let i = 1; i < plat.length; i += 2) {
+    try {
+      const it = JSON.parse(plat[i]);
+      if (Date.parse(it.recu_le) < limite) await stockage.commande("HDEL", BOITE, it.id);
+      else items.push(it);
+    } catch (e) { /* abîmé */ }
+  }
+  return items.sort((a, b) => String(b.recu_le).localeCompare(String(a.recu_le)));
+};
 const TYPES = { mercato: "Mercato", point: "Point du vendredi", autre: "Notification" };
 
 const lire = async () => {
@@ -62,6 +79,8 @@ module.exports = async (req, res) => {
   if (!github && !redaction) return res.status(401).json({ erreur: "Non autorisé." });
   try {
     if (req.method === "GET") {
+      res.setHeader("Cache-Control", "no-store");
+      if (req.query && req.query.boite) return res.status(200).json({ boite: await lireBoite() });
       if (!redaction) return res.status(401).json({ erreur: "Clé de pilotage attendue." });
       await tic();
       const items = (await lire()).sort((a, b) => String(b.cree_le).localeCompare(String(a.cree_le)));
@@ -72,6 +91,7 @@ module.exports = async (req, res) => {
         a_valider: items.filter((i) => i.etat === "a_valider"),
         a_venir: items.filter((i) => i.etat === "programme").sort((a, b) => a.quand.localeCompare(b.quand)),
         envoyees,
+        boite: (await lireBoite()).filter((b) => b.etat !== "ecarte"),
       });
     }
     if (req.method !== "POST") return res.status(405).json({ erreur: "Méthode non permise." });
@@ -81,6 +101,19 @@ module.exports = async (req, res) => {
 
     if (c.action === "signaler") {
       // GitHub (veille du mercato) ou la rédaction elle-même (bouton « Envoyer un essai » du pilotage).
+      if (github && Array.isArray(c.elements)) {
+        for (const x of c.elements.slice(0, 30)) {
+          if (!x || !x.url) continue;
+          const id = crypto.createHash("sha1").update(String(x.url)).digest("hex").slice(0, 16);
+          if (await stockage.commande("HEXISTS", BOITE, id)) continue;
+          await stockage.commande("HSET", BOITE, id, JSON.stringify({ id, genre: "mercato",
+            titre: String(x.titre || "").slice(0, 200), media: String(x.media || "").slice(0, 60), url: String(x.url).slice(0, 500),
+            date: String(x.date || "").slice(0, 25), type: String(x.type || "").slice(0, 30),
+            fournisseurs: Array.isArray(x.fournisseurs) ? x.fournisseurs.slice(0, 6).map(String) : [],
+            alertes: Array.isArray(x.alertes) ? x.alertes.slice(0, 3).map(String) : [],
+            recu_le: new Date().toISOString(), etat: "nouveau" }));
+        }
+      }
       const r = await envoyer({ titre: String(c.titre || "IRIS").slice(0, 120), texte: String(c.texte || "").slice(0, 240),
         url: c.url || "/pilotage.html", sujet: "redaction" }, { journal: false });
       return res.status(200).json({ ok: true, recus: r.envoyes });
@@ -103,6 +136,14 @@ module.exports = async (req, res) => {
     }
 
     if (!redaction) return res.status(401).json({ erreur: "Clé de pilotage attendue." });
+    if (c.action === "trier") {
+      const b = await stockage.commande("HGET", BOITE, String(c.id || ""));
+      if (!b) return res.status(404).json({ erreur: "Candidat introuvable." });
+      if (!["retenu", "ecarte", "nouveau"].includes(c.decision)) return res.status(400).json({ erreur: "Décision inconnue." });
+      const it = Object.assign(JSON.parse(b), { etat: c.decision, trie_le: new Date().toISOString() });
+      await stockage.commande("HSET", BOITE, it.id, JSON.stringify(it));
+      return res.status(200).json({ ok: true, etat: it.etat });
+    }
     const brut = await stockage.commande("HGET", FILE, String(c.id || ""));
     if (!brut) return res.status(404).json({ erreur: "Notification introuvable." });
     const it = JSON.parse(brut);

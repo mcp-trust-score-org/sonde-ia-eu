@@ -97,7 +97,7 @@
   <div class="cle" id="rappels" style="margin-top:12px"></div>
 
   <h2 id="notifications">Notifications</h2>
-  <p class="aide">Rien ne part vers les lecteurs sans votre feu vert : mercato et point du vendredi attendent ici. Testez sur votre téléphone, puis envoyez, programmez ou annulez. Les articles, eux, partent à la publication.</p>
+  <p class="aide">Rien ne part vers les lecteurs sans votre feu vert : mercato et point du vendredi attendent ici. Testez sur votre téléphone, puis envoyez, programmez ou annulez. Les articles, eux, partent à la publication. L'onglet <b>Veille</b> garde les candidats au mercato repérés dans la presse, jusqu'à ce que vous les reteniez ou les écartiez.</p>
   <div class="onglets" role="tablist" id="nf-onglets"></div>
   <div id="nf-liste"><p class="nf-vide">Chargement…</p></div>
 
@@ -267,7 +267,8 @@ rappels();
 document.addEventListener("submit", () => setTimeout(() => rappels(), 50));
 
 /* ---------- Notifications : à valider, à venir, envoyées (/api/file, clé de pilotage) ---------- */
-const NF = { onglet: "valider", donnees: null, marches: [] };
+const NF = { onglet: location.hash === "#veille" ? "veille" : "valider", donnees: null, marches: [] };
+const NF_GENRES = { changement: "Changement de fournisseur", "nouveau client": "Nouveau client", "annonce du fournisseur": "Annonce du fournisseur" };
 const nfEchap = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const nfQuand = (iso) => new Date(iso).toLocaleString("fr-FR", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 const NF_NOMS = { mistral: "Mistral AI", ovhcloud: "OVHcloud", scaleway: "Scaleway", ionos: "IONOS", anthropic: "Anthropic", openai: "OpenAI", google: "Google", meta: "Meta" };
@@ -281,17 +282,31 @@ async function nfAppel(methode, corps) {
   return j;
 }
 function nfDessiner(msg) {
-  const d = NF.donnees || { a_valider: [], a_venir: [], envoyees: [] };
+  const d = NF.donnees || { a_valider: [], a_venir: [], envoyees: [], boite: [] };
+  const boite = d.boite || [];
   const marches = NF.marches.filter((a) => a.type === "attribution" && !nfIgnores().includes(a.id));
-  const nb = { valider: d.a_valider.length + marches.length, venir: d.a_venir.length };
-  document.getElementById("nf-onglets").innerHTML = [["valider", `À valider · ${nb.valider}`], ["venir", `À venir · ${nb.venir}`], ["envoyees", "Envoyées"]]
+  const nb = { valider: d.a_valider.length + marches.length, venir: d.a_venir.length, veille: boite.filter((b) => b.etat === "nouveau").length };
+  document.getElementById("nf-onglets").innerHTML = [["veille", `Veille · ${nb.veille}`], ["valider", `À valider · ${nb.valider}`], ["venir", `À venir · ${nb.venir}`], ["envoyees", "Envoyées"]]
     .map(([k, t]) => `<button type="button" role="tab" data-onglet="${k}" aria-selected="${NF.onglet === k}">${t}</button>`).join("");
   const liste = document.getElementById("nf-liste");
   if (!nfCle()) { liste.innerHTML = `<p class="nf-vide">Entrez votre clé de pilotage (section Audience, plus bas) pour voir les notifications.</p>`; return; }
   const badge = (t) => { const [n, c] = NF_TYPES[t] || NF_TYPES.autre; return `<span class="nf-badge ${c}">${n}</span>`; };
   const apercu = (it) => `<div class="nf-apercu"><b>${nfEchap(it.titre)}</b><br/><span>${nfEchap(it.texte)}</span></div>`;
   let h = "";
-  if (NF.onglet === "valider") {
+  if (NF.onglet === "veille") {
+    const carte = (b) => `<div class="nf${b.etat === "nouveau" ? " attend" : ""}" data-boite="${nfEchap(b.id)}"><div class="nf-corps">
+        <span class="nf-badge">Mercato · candidat</span>${b.etat === "retenu" ? `<span class="nf-badge gris">Retenu</span>` : ""}<span class="muted">${nfEchap(b.media)}${b.date ? " · " + nfEchap(String(b.date).slice(0, 10)) : ""} · reçu ${nfQuand(b.recu_le)}</span>
+        <p style="margin:10px 0 0;font-size:17px;line-height:1.35"><a href="${nfEchap(b.url)}" target="_blank" rel="noopener" style="color:var(--cream)"><b>${nfEchap(b.titre)}</b> ↗</a></p>
+        <p class="muted" style="margin:6px 0 0;font-size:14px">${nfEchap(NF_GENRES[b.type] || b.type || "")}${(b.fournisseurs || []).length ? " · " + b.fournisseurs.map(nfEchap).join(", ") : ""}</p>
+        ${(b.alertes || []).map((a) => `<p style="margin:6px 0 0;font-size:13px;color:var(--yellow)">⚠ ${nfEchap(a)}</p>`).join("")}
+        ${b.etat === "retenu" ? `<p class="muted" style="margin:8px 0 0;font-size:13px">Retenu ${b.trie_le ? nfQuand(b.trie_le) : ""} : Claude le vérifie à la source au prochain « on publie ? », et prépare la ligne du mercato si l'annonce est publique.</p>` : ""}</div>
+      <div class="nf-actions"><a class="nf-sec" href="${nfEchap(b.url)}" target="_blank" rel="noopener">Lire l'article ↗</a>
+        ${b.etat === "nouveau" ? `<button class="nf-envoyer" data-trier="retenu">Retenir pour le mercato</button>` : `<button class="nf-sec" data-trier="nouveau">Remettre à trier</button>`}
+        <button class="nf-annuler" data-trier="ecarte">Écarter</button></div></div>`;
+    const nouveaux = boite.filter((b) => b.etat === "nouveau"), retenus = boite.filter((b) => b.etat === "retenu");
+    h = (nouveaux.length ? nouveaux.map(carte).join("") : `<p class="nf-vide">Rien à trier. Quand la veille du mercato repère un candidat sérieux (7 h 23, 12 h 23, 17 h 23), il arrive ici et vous êtes prévenue sur votre téléphone.</p>`)
+      + (retenus.length ? `<p class="muted" style="margin:18px 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:700">Retenus · ${retenus.length}</p>` + retenus.map(carte).join("") : "");
+  } else if (NF.onglet === "valider") {
     const demain8 = new Date(Date.now() + 864e5); demain8.setHours(8, 0, 0, 0);
     const defaut = new Date(demain8.getTime() - demain8.getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
     h = d.a_valider.map((it) => `<div class="nf attend" data-id="${nfEchap(it.id)}"><div class="nf-corps">${badge(it.type)}<span class="muted">Proposée ${nfQuand(it.cree_le)} · attend votre feu vert</span>
@@ -330,6 +345,15 @@ async function nfCharger(msg) {
 document.addEventListener("click", async (e) => {
   const onglet = e.target.closest("[data-onglet]");
   if (onglet) { NF.onglet = onglet.dataset.onglet; return nfDessiner(); }
+  const t = e.target.closest("#nf-liste [data-trier]");
+  if (t) {
+    const decision = t.dataset.trier, id = t.closest("[data-boite]").dataset.boite;
+    t.disabled = true;
+    try {
+      await nfAppel("POST", { action: "trier", id, decision });
+      return nfCharger({ retenu: "Retenu : Claude le vérifiera au prochain « on publie ? ».", ecarte: "Écarté.", nouveau: "Remis à trier." }[decision]);
+    } catch (err) { t.disabled = false; return nfDessiner("Ça n'a pas marché : " + err.message); }
+  }
   const b = e.target.closest("#nf-liste [data-action]");
   if (!b) return;
   const action = b.dataset.action;
@@ -356,7 +380,7 @@ document.addEventListener("click", async (e) => {
     await nfCharger(msg);
   } catch (err) { b.disabled = false; nfDessiner("Ça n'a pas marché : " + err.message); }
 });
-nfCharger();
+nfCharger().then(() => { if (location.hash === "#veille") document.getElementById("notifications").scrollIntoView(); });
 document.addEventListener("submit", () => setTimeout(() => nfCharger(), 80));
 
 </script>
