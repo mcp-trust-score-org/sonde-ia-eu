@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-02T10:23:17Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-02T10:10:00Z
+Généré le 2026-12-02T11:24:22Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-02T11:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -12,7 +12,6 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] - [GLOBAL] - Increased error rate for model DeepSeek v4.1 Flash 1017 | 2026-11-17T14:43:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative API] - [global] - GLM-5.3 timeouts | 2026-11-16T14:06:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
-| **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Confirmé** | OVHcloud | [Global][AI & Machine Learning] - AI Endpoint Incident Notification | 2026-11-20T06:53:00Z | ✓ Lieu · ✓ Moment · ✓ Symptôme · ✓ Officiel | Nos mesures montrent une interruption qui correspond à l'incident reconnu par OVHcloud. |
 
 _5 événement(s) tombent hors de la période mesurée par la sonde : non croisés._
@@ -38,8 +37,8 @@ _5 événement(s) tombent hors de la période mesurée par la sonde : non crois�
 
 ### [GENERATIVE API] GPT-OSS-120B model downtime — Scaleway
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 7
-- Incident officiel : [GENERATIVE API] GPT-OSS-120B model downtime (2026-12-01T12:30+00:00 → None, impact none)
+- Mesures dans la fenêtre : 128
+- Incident officiel : [GENERATIVE API] GPT-OSS-120B model downtime (2026-12-01T12:30+00:00 → 2026-12-02T10:35+00:00, impact none)
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 - ⚠️ Le fournisseur a déclaré un incident, mais la sonde n'a rien vu (modèle ou région non mesurés ?).
 
@@ -54,13 +53,6 @@ _5 événement(s) tombent hors de la période mesurée par la sonde : non crois�
 - Tag : **Aucune anomalie**
 - Mesures dans la fenêtre : 11
 - Incident officiel : [GENERATIVE API] - [GLOBAL] - Increased error rate for model DeepSeek v4.1 Flash 1017 (2026-11-17T14:43+00:00 → 2026-11-19T13:20+00:00, impact minor)
-- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
-- ⚠️ Le fournisseur a déclaré un incident, mais la sonde n'a rien vu (modèle ou région non mesurés ?).
-
-### [GENERATIVE API] GPT-OSS-120B model downtime — Scaleway
-- Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 7
-- Incident officiel : [GENERATIVE API] GPT-OSS-120B model downtime (2026-12-01T12:30+00:00 → None, impact none)
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 - ⚠️ Le fournisseur a déclaré un incident, mais la sonde n'a rien vu (modèle ou région non mesurés ?).
 
