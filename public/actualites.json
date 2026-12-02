@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T07:22:11+00:00",
+ "genere_le": "2026-12-02T08:22:16+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -157,26 +158,6 @@
      "type": "statut_fournisseur",
      "url": "https://www.cloudflarestatus.com/incidents/vk87u9j2g6if",
      "titre": "Some customers cannot create monitors"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-xufkpdtfdglk",
-   "titre": "Cloudflare : Firewall Configuration Delay",
-   "type": "incident_amont",
-   "debut": "2026-11-25T07:24+00:00",
-   "fin": "2026-11-25T09:11+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/xufkpdtfdglk",
-     "titre": "Firewall Configuration Delay"
     }
    ],
    "source_auto": "cloudflare",
@@ -329,14 +310,5 @@
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/2quqh864hxdi"
   }
- ],
- "tri_presse": {
-  "articles": 0,
-  "sans_acteur": 0,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
