@@ -49,7 +49,7 @@ FOURNISSEURS = {
     "IONOS": r"\bionos\b",
 }
 # Ce que la phrase raconte : un changement (on quitte quelqu'un) ou un nouveau client.
-CHANGEMENT = (r"\bquitt\w*|\babandonn\w*|\bremplac\w*|\bdelaiss\w*|\blach\w* |\bpass\w* (a|au|aux|sur|chez) |\bmigr\w*|"
+CHANGEMENT = (r"\bquitt\w*|\babandonn\w*|\bremplac\w*|\bdelaiss\w*|\bpass\w* (a|au|aux|sur|chez) |\bmigr\w*|"
               r"\bbascul\w*|\brenonce\w*|\bdivorce|\binternalis\w*|\bswitch\w*|\bditch\w*|\bdump\w*|\bdrop\w* |"
               r"\breplac\w*|\bmov\w* (to|away)|\bmigrat\w*|\babandon\w*|\bin-house\b|\bbreaks? up\b|\bpart\w* ways\b")
 CLIENT = (r"\bchoisi\w*|\bopte\w* pour|\badopt\w*|\bsign\w* (avec|un accord|un partenariat|un contrat|with|a deal|an agreement)|"
