@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T16:22:15+00:00",
+ "genere_le": "2026-12-02T17:22:24+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -145,29 +145,25 @@
     "mistral"
    ],
    "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-vk87u9j2g6if",
-   "titre": "Cloudflare : Some customers cannot create monitors",
-   "type": "incident_amont",
-   "debut": "2026-11-25T16:42+00:00",
-   "fin": "2026-11-25T17:48+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/vk87u9j2g6if",
-     "titre": "Some customers cannot create monitors"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
   }
  ],
  "angles_morts_sonde": [
+  {
+   "id": "github-121bhnw0ptrb",
+   "titre": "GitHub : Incident with Webhooks and Actions",
+   "type": "incident_amont",
+   "debut": "2026-12-02T16:26+00:00",
+   "fin": null,
+   "gravite": "critical",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://stspg.io/1vhl5mtky7g3",
+     "titre": "Incident with Webhooks and Actions"
+    }
+   ],
+   "source_auto": "github"
+  },
   {
    "id": "github-0fj57jwq889s",
    "titre": "GitHub : Incident with Actions",
@@ -287,12 +283,6 @@
    "debut": "2026-11-25T20:08+00:00",
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/ef6928vi0mic"
-  },
-  {
-   "titre": "Cloudflare : Elevated R2 errors for buckets in APAC region",
-   "debut": "2026-11-25T16:50+00:00",
-   "raison": "service non utilisé par nos fournisseurs",
-   "url": "https://www.cloudflarestatus.com/incidents/2quqh864hxdi"
   }
  ]
 }
