@@ -194,7 +194,7 @@ def produire_tendances(conf: dict, racine: Path, client: httpx.Client | None = N
     t = conf.get("tendances") or {}
     propre = client is None
     client = client or httpx.Client(timeout=30, follow_redirects=True, headers=ENTETES)
-    etats, res, detail = {}, {"wikipedia": [], "presse": [], "detour": []}, {}
+    etats, res, detail = {}, {"wikipedia": [], "presse": [], "detour": [], "themes": []}, {}
 
     def tenter(nom, cle, fonction, *a):
         try:
@@ -215,6 +215,10 @@ def produire_tendances(conf: dict, racine: Path, client: httpx.Client | None = N
             tenter("Presse grand public (GDELT)", "presse", lire_presse_grand_public, client, t["gdelt"], maintenant, attendre)
         if conf.get("detour"):
             tenter("Détour (flux RSS)", "detour", lire_detour, client, conf["detour"], maintenant)
+        for th in conf.get("themes") or []:           # thèmes suivis (IA et travail…) : leurs propres flux
+            if th.get("flux"):
+                tenter(f"Thème : {th.get('nom', th.get('id'))}", "themes", lire_flux, client,
+                       [dict(f, tout=True) for f in th["flux"]], maintenant - timedelta(days=th.get("jours", 10)))
     finally:
         if propre:
             client.close()

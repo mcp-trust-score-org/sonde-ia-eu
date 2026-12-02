@@ -650,6 +650,36 @@ def _parle_de(sujet: str, titre: str) -> bool:
     return False
 
 
+def themes_suivis(tend: dict, conf: dict, deja_urls: set | None = None) -> list[dict]:
+    """Les thèmes que la rédaction ne veut plus rater (config `themes`) : articles récents qui croisent
+    le lien avec l'IA ET le thème, lus dans les flux du thème, la presse grand public et le Détour."""
+    from .actualites import _plat
+    deja_urls = deja_urls or set()
+    pool, vus = [], set()
+    for a in (tend.get("themes") or []) + (tend.get("presse") or []) + (tend.get("detour") or []):
+        if a.get("url") and a["url"] not in vus:
+            vus.add(a["url"])
+            pool.append(a)
+    sortie = []
+    for th in conf.get("themes") or []:
+        try:
+            rx_ia, rx_mots = re.compile(th["ia"], re.I), re.compile(th["mots"], re.I)
+        except (KeyError, re.error):
+            continue
+        garde, titres = [], set()
+        for a in sorted(pool, key=lambda x: x.get("date") or "", reverse=True):
+            t = _plat(f"{a.get('titre') or ''} {a.get('resume') or ''}")
+            if a["url"] in deja_urls or hors_ligne(a["url"]) or _plat(a.get("titre") or "") in titres:
+                continue
+            if rx_ia.search(t) and rx_mots.search(_plat(a.get("titre") or "")):
+                titres.add(_plat(a.get("titre") or ""))
+                garde.append({"titre": a.get("titre"), "media": a.get("media"), "url": a["url"],
+                              "date": (a.get("date") or "")[:10], "langue": a.get("langue")})
+        sortie.append({"id": th.get("id"), "nom": th.get("nom"), "rubriques": th.get("rubriques") or [],
+                       "articles": garde[: th.get("max", 12)]})
+    return sortie
+
+
 def fiche_tous_connectes(tend: dict, deja: set, n: int = 25, en_ligne: list[str] | None = None,
                          rdv: list[dict] | None = None) -> dict:
     """Ce qui occupe les gens, avec les titres de presse qui en parlent (seules sources de faits).
@@ -672,6 +702,10 @@ def fiche_tous_connectes(tend: dict, deja: set, n: int = 25, en_ligne: list[str]
         fiche["deja_en_ligne"] = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)).strip() for t in en_ligne]
     if rdv:
         fiche["rendez_vous_du_calendrier"] = rdv
+    themes = [{"theme": t["nom"], "articles": t["articles"][:6]} for t in tend.get("themes_suivis") or []
+              if "tous_connectes" in t.get("rubriques", []) and t["articles"]]
+    if themes:
+        fiche["themes_suivis_par_la_redaction"] = themes
     return fiche
 
 
@@ -1033,6 +1067,12 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
     chemin_deja = racine / "redaction" / "deja-proposes.json"
     deja_brut = _lire(chemin_deja, {"une": [], "tous_connectes": [], "detour": []})
     deja = {k: set(v) for k, v in deja_brut.items()}
+    # Thèmes suivis (IA et travail…) : sans les articles déjà cités par IRIS.
+    try:
+        deja_urls = set(re.findall(r'https?://[^"\s]+', (racine / "iris" / "publies.json").read_text(encoding="utf-8")))
+    except OSError:
+        deja_urls = set()
+    tend["themes_suivis"] = themes_suivis(tend, conf, deja_urls)
 
     propre = client is None
     client = client or httpx.Client(timeout=90)
@@ -1141,6 +1181,7 @@ def enregistrer(etat: dict, statut: str) -> dict:
               "sources_tendances": etat["tend"].get("sources"), "journal_redacteur": etat["redacteur"].journal,
               "pistes_reflexion": etat.get("pistes") or [], "marches_publics": etat.get("marches") or [],
               "mercato_candidats": etat.get("mercato") or [],
+              "themes_suivis": (etat.get("tend") or {}).get("themes_suivis") or [],
               "rendez_vous": etat.get("rendez_vous") or []}
     if etat.get("erreur"):
         sortie["erreur"] = etat["erreur"]
@@ -1240,6 +1281,13 @@ def en_markdown(s: dict) -> str:
               "Rien n'est rédigé. Une piste qui vous plaît : ajoutez-la à `redaction/panier.yaml` avec `pour: idee`._", ""]
         l += [f"- **{p.get('media') or '?'}** · [{p['titre']}]({p['url']})" + (f" · _{', '.join(p['themes'])}_" if p['themes'] else "")
               + (f" · **rejoint l'idée : {p['sujet']}**" if p.get("sujet") else "") for p in s["pistes_reflexion"]] + [""]
+    for th in s.get("themes_suivis") or []:
+        l += [f"## Thème suivi : {th['nom']}", "",
+              "_Articles récents qui croisent l'IA et ce thème (flux du thème, presse grand public, Détour), "
+              "hors articles déjà cités par IRIS. Un sujet pour Tous connectés ou À la une : le dire à Claude au « on publie ? »._", ""]
+        l += [f"- {a['date']} · **{a['media']}** · [{a['titre']}]({a['url']})" + (" (en anglais)" if a.get("langue") == "anglais" else "")
+              for a in th["articles"]] or ["Rien de neuf sur la période."]
+        l.append("")
     if s.get("mercato_candidats"):
         from .veille_mercato import lignes_markdown
         l += ["## Candidats au mercato de l'IA (presse et blogs)", "",
