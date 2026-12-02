@@ -170,6 +170,12 @@ def veiller(conf: dict, racine: Path, client: httpx.Client | None = None, mainte
         mercato = json.loads((racine / "iris" / "mercato.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         mercato = {}
+    # Les choix faits dans le pilotage (onglet Veille), relus avant chaque passage par le workflow.
+    try:
+        boite = json.loads((racine / "public" / "mercato-boite.json").read_text(encoding="utf-8")).get("boite") or []
+    except (OSError, ValueError, AttributeError):
+        boite = []
+    choix = {b.get("url"): b.get("etat") for b in boite if b.get("url")}
     candidats, titres = [], set()
     for a in articles:
         c = analyser(a, blog_de.get(a.get("media")))
@@ -179,8 +185,11 @@ def veiller(conf: dict, racine: Path, client: httpx.Client | None = None, mainte
         c["deja_au_mercato"] = deja_au_mercato(c, mercato)
         c["nouveau"] = bool(avant) and c["url"] not in vus_avant
         c["vu_le"] = premiere_vue.get(c["url"]) or maintenant.isoformat(timespec="minutes")
+        c["choix"] = choix.get(c["url"]) or "nouveau"
+        if c["choix"] == "ecarte":
+            continue
         candidats.append(c)
-    candidats.sort(key=lambda c: (c["deja_au_mercato"] is None, c["score"], c.get("date") or ""), reverse=True)
+    candidats.sort(key=lambda c: (c["choix"] == "retenu", c["deja_au_mercato"] is None, c["score"], c.get("date") or ""), reverse=True)
     sortie = {"genere_le": maintenant.isoformat(timespec="seconds"), "flux": etats,
               "candidats": candidats[: m.get("max", 25)]}
     (racine / "public").mkdir(parents=True, exist_ok=True)
@@ -193,7 +202,7 @@ def veiller(conf: dict, racine: Path, client: httpx.Client | None = None, mainte
 def lignes_markdown(candidats: list[dict]) -> list[str]:
     l = []
     for c in candidats:
-        marque = "🆕 " if c.get("nouveau") else ""
+        marque = ("✅ **retenu par la rédaction** · " if c.get("choix") == "retenu" else "") + ("🆕 " if c.get("nouveau") else "")
         quoi = {"changement": "**changement**"}.get(c["type"], c["type"])
         lang = " (en anglais)" if c.get("langue") == "anglais" else ""
         l.append(f"- {marque}{(c.get('date') or '')[:10]} · **{c['media']}** · {quoi} · {', '.join(c['fournisseurs'])} : "
@@ -228,9 +237,6 @@ def a_signaler(racine: Path, n: int = 12) -> list[dict]:
     return (s.get("candidats") or [])[:n]
 
 
-LIEN_FICHIER = "https://github.com/mcp-trust-score-org/sonde-ia-eu/blob/main/redaction/mercato-candidats.md"
-
-
 def notification(s: dict) -> dict | None:
     """Le message pour le téléphone de la rédaction quand un passage trouve de NOUVEAUX candidats sérieux
     (ni rumeur, ni entreprise déjà au mercato, ni simple annonce d'un fournisseur). Sinon : rien."""
@@ -243,4 +249,5 @@ def notification(s: dict) -> dict | None:
     texte = f"{premier['media']} · {premier['titre']}"
     if len(neufs) > 1:
         texte += f" (et {len(neufs) - 1} autre{'s' if len(neufs) > 2 else ''})"
-    return {"action": "signaler", "titre": titre, "texte": texte[:240], "url": LIEN_FICHIER}
+    elements = [{k: c.get(k) for k in ("media", "titre", "url", "date", "type", "fournisseurs", "alertes")} for c in neufs]
+    return {"action": "signaler", "titre": titre, "texte": texte[:240], "url": "/pilotage.html#veille", "elements": elements}
