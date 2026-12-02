@@ -178,6 +178,29 @@ mercato_veille:
     # Les Echos : flux refusé depuis GitHub (1/12). Mistral AI et Anthropic n'ont pas de flux public trouvé : leurs annonces passent par la presse ci-dessus.
 
 # ---------------------------------------------------------------------------
+# Thèmes suivis : des sujets IRIS qui ne passent ni par une panne ni par un fournisseur, et qu'on ne veut plus rater.
+# Chaque matin, la rédaction liste les articles qui croisent `ia` (titre ou résumé) ET `mots` (dans le TITRE), lus dans :
+# les flux du thème ci-dessous + la presse grand public + les médias du Détour. Ils vont dans les brouillons
+# (section « Thèmes suivis ») et dans la fiche de Tous connectés, où le rédacteur peut les choisir.
+# ---------------------------------------------------------------------------
+themes:
+  - id: ia-travail
+    nom: IA et travail
+    rubriques: [tous_connectes, une]
+    jours: 10
+    max: 12
+    # Le lien avec l'IA (au moins un de ces mots)
+    ia: "\\b(ia|ias|intelligence artificielle|ai|chatgpt|copilot|claude|gemini|mistral|agents? (ia|ai)|automatis\\w*|algorithm\\w*|robots?)\\b"
+    # Le lien avec le travail (au moins un de ces mots)
+    mots: "\\b(emplois?|licenci\\w*|recrut\\w*|recrues?|embauch\\w*|salari\\w*|(au|du|le monde du|march[eé] du) travail|travailleurs?|boulot|postes?|plans? sociaux|plan social|ressources humaines|rh|drh|france travail|ch[oô]mage|syndicats?|offres? d.emploi|t[eé]l[eé]travail|m[eé]tiers?|comp[eé]tences|reconversion|cadres|freelances?|jobs?|layoffs?|hiring|workers?|workforce|employees|unemployment)\\b"
+    flux:
+      - { nom: Siècle Digital,          url: "https://siecledigital.fr/feed/" }                         # vérifié le 2/12
+      - { nom: Blog du Modérateur,      url: "https://www.blogdumoderateur.com/feed/" }                 # à confirmer
+      - { nom: franceinfo Économie,     url: "https://www.francetvinfo.fr/economie.rss" }               # à confirmer
+      - { nom: Le Monde Emploi,         url: "https://www.lemonde.fr/emploi/rss_full.xml" }             # à confirmer
+      - { nom: Le Monde Informatique,   url: "https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml" }
+
+# ---------------------------------------------------------------------------
 # Images : la catégorie de l'article choisit la photo de la banque (iris/assets/photos/).
 # ---------------------------------------------------------------------------
 images:
