@@ -96,6 +96,14 @@ def test_veiller(tmp_path):
     assert notification(s) is None                       # premier passage : on ne prévient pas pour le stock
     n = notification(s2)
     assert n["action"] == "signaler" and n["titre"] == "Mercato : un candidat à vérifier" and "Orange" in n["texte"]
+    assert n["url"] == "/pilotage.html#veille" and n["elements"][0]["url"].endswith("orange")   # rangé dans la boîte Veille
+
+    # La rédaction écarte la SNCF et retient Orange dans le pilotage : la SNCF disparaît, Orange passe en tête.
+    (tmp_path / "public" / "mercato-boite.json").write_text(json.dumps({"boite": [
+        {"url": "https://presse.test/sncf", "etat": "ecarte"}, {"url": "https://presse.test/orange", "etat": "retenu"}]}), encoding="utf-8")
+    s3 = veiller(conf, tmp_path, client, MAINTENANT.replace(hour=16))
+    assert [c["url"] for c in s3["candidats"]][0].endswith("orange") and not any(c["url"].endswith("sncf") for c in s3["candidats"])
+    assert "retenu par la rédaction" in (tmp_path / "redaction" / "mercato-candidats.md").read_text(encoding="utf-8")
     # Une rumeur ou une entreprise déjà au mercato ne réveille personne.
     assert notification({"candidats": [{**orange, "alertes": ["rumeur"]}, {**orange, "deja_au_mercato": "Orange"}]}) is None
 
