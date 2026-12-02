@@ -164,7 +164,7 @@ def _racine(tmp_path: Path) -> Path:
 
 def test_tendances(tmp_path):
     client, _ = _reseau()
-    res = produire_tendances(CONF, tmp_path, client=client, maintenant=LUNDI, attendre=lambda s: None)
+    res = produire_tendances({k: v for k, v in CONF.items() if k != "a_suivre"}, tmp_path, client=client, maintenant=LUNDI, attendre=lambda s: None)
     wiki = [w["sujet"] for w in res["wikipedia"] if w["projet"] == "fr.wikipedia.org"]
     assert wiki == ["Grand Theft Auto VI", "Labubu"]                  # pages techniques écartées
     assert res["wikipedia"][0]["jour"] == "2026-11-21"                 # repli sur l'avant-veille
