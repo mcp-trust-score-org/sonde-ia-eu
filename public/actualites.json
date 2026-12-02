@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T02:22:28+00:00",
+ "genere_le": "2026-12-02T03:22:18+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -184,26 +185,6 @@
     "mistral"
    ],
    "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-lqojvojhdcjv",
-   "titre": "Cloudflare : Elevated number of 5xx errors in Frankfurt",
-   "type": "incident_amont",
-   "debut": "2026-11-25T03:03+00:00",
-   "fin": "2026-11-25T02:45+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/lqojvojhdcjv",
-     "titre": "Elevated number of 5xx errors in Frankfurt"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
   }
  ],
  "angles_morts_sonde": [
@@ -343,14 +324,5 @@
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/2quqh864hxdi"
   }
- ],
- "tri_presse": {
-  "articles": 0,
-  "sans_acteur": 0,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }

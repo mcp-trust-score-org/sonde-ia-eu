@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-02T02:22:47Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-02T02:10:00Z
+Généré le 2026-12-02T03:24:30Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-02T03:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -15,7 +15,7 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Confirmé** | OVHcloud | [GLOBAL][AI & Machine Learning] - AI Endpoint Incident Notification | 2026-11-20T06:53:00Z | ✓ Lieu · ✓ Moment · ✓ Symptôme · ✓ Officiel | Nos mesures montrent une interruption qui correspond à l'incident reconnu par OVHcloud. |
 
-_7 événement(s) tombent hors de la période mesurée par la sonde : non croisés._
+_6 événement(s) tombent hors de la période mesurée par la sonde : non croisés._
 
 ## Détail
 
