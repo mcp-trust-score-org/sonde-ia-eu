@@ -70,3 +70,20 @@ def test_fournisseurs_et_point():
     assert n["texte"] == "C'est signé : Groupement Mousquetaires × Claude. La semaine en 2 min."
     assert point_du_vendredi({"transferts": [rev]}, date(2026, 11, 27)) is None      # rien cette semaine : rien
     assert identifiant(sig) == "groupement-mousquetaires-2026-11-claude-anthropic-etats-unis"
+
+
+def test_cote_fournisseurs_valide():
+    d = json.loads((Path(__file__).parent.parent / "iris" / "fournisseurs.json").read_text(encoding="utf-8"))
+    assert d["annonces"]
+    for x in d["annonces"]:
+        assert x["etiquette"] in {"prix", "fin", "donnees", "alliance", "confiance"}
+        assert len(x["date"]) == 10 and x["qui"] and x["fait"] and x["pour"]
+        assert x["source"]["url"].startswith("https://") and x["source"]["media"]
+
+
+def test_comparateur_valide():
+    d = json.loads((Path(__file__).parent.parent / "iris" / "comparateur.json").read_text(encoding="utf-8"))
+    assert d["fournisseurs"]
+    for f in d["fournisseurs"]:
+        assert f["origine"] in {"eu", "us", "cn", "autre"} and f["nom"] and f["donnees_ue"] and f["loi"]
+        assert f["sources"] and all(s["url"].startswith("https://") for s in f["sources"])
