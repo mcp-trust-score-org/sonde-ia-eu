@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-03T11:20:38+00:00",
- "phrase": "Temps calme sur les 4 fournisseurs.",
+ "genere_le": "2026-12-03T11:23:27+00:00",
+ "phrase": "Temps calme sur 3 fournisseurs, nuages sur Scaleway.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-03T11:20:37+00:00",
+   "derniere_mesure": "2026-12-03T11:23:26+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -110,15 +110,15 @@
    "categorie": "fournisseur",
    "offre": "porte",
    "source": "veille",
-   "etat": "soleil",
-   "ciel": "Soleil",
-   "libelle": "Tout va bien",
+   "etat": "eclaircie",
+   "ciel": "Éclaircies",
+   "libelle": "Ça marche, un peu lent",
    "taux_erreur": 0.0,
-   "ttft_ms": 560,
+   "ttft_ms": 915,
    "reference_ttft_ms": 628,
-   "lenteur": 0.89,
-   "vigilance": "vert",
-   "raison": null,
+   "lenteur": 1.46,
+   "vigilance": "jaune",
+   "raison": "Temps de réponse 1,5 fois plus long que d'habitude",
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 100.0,
@@ -171,8 +171,8 @@
     },
     {
      "heure": "2026-12-03T11:00+00:00",
-     "etat": "soleil",
-     "ttft_ms": 560,
+     "etat": "eclaircie",
+     "ttft_ms": 915,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-03T11:20:37+00:00",
+   "derniere_mesure": "2026-12-03T11:23:26+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -315,7 +315,7 @@
    ],
    "derniere_mesure": "2026-12-03T11:20:37+00:00",
    "modele_veille": "mistral-small-3.2",
-   "limites_de_debit_30j": 90,
+   "limites_de_debit_30j": 91,
    "acces_impossible": false,
    "derniere_erreur": "HTTP 503 · HTTP 503: { \"message\":\"failure to get a peer from the ring-balancer\", \"request_id\":\"1cf2cb7875aa2216da07d3675a3c5220\" }"
   },
@@ -412,7 +412,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-03T11:20:37+00:00",
+   "derniere_mesure": "2026-12-03T11:23:26+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,

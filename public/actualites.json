@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T10:22:11+00:00",
+ "genere_le": "2026-12-03T11:22:22+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -163,6 +162,12 @@
  ],
  "ecartes_pages_de_statut": [
   {
+   "titre": "Cloudflare : Cloudflare Tunnel and WARP Registration Issues",
+   "debut": "2026-12-03T11:12+00:00",
+   "raison": "service non utilisé par nos fournisseurs",
+   "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j"
+  },
+  {
    "titre": "Cloudflare : Network Performance Issues in Dallas–Fort Worth",
    "debut": "2026-12-02T18:57+00:00",
    "raison": "localisé hors de nos zones",
@@ -264,5 +269,14 @@
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/6crqy1zulybd"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
