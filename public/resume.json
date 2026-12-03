@@ -3,44 +3,41 @@
     {
       "modele": "gpt-oss-120b",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 58,
-      "disponibilite_pct": 87.9,
-      "ttft_p50_ms": 782,
-      "ttft_p95_ms": 1384,
-      "duree_p50_ms": 2266,
-      "jetons_par_s_median": 82.8,
+      "appels": 55,
+      "disponibilite_pct": 90.9,
+      "ttft_p50_ms": 776,
+      "ttft_p95_ms": 1268,
+      "duree_p50_ms": 2258,
+      "jetons_par_s_median": 83.0,
       "qualite_pct": 98.0,
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {
-        "réponse vide": 5,
-        "délai dépassé": 2
+        "réponse vide": 5
       }
     },
     {
       "modele": "llama-3.3-70b",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 57,
-      "disponibilite_pct": 98.2,
-      "ttft_p50_ms": 754,
-      "ttft_p95_ms": 1371,
-      "duree_p50_ms": 941,
-      "jetons_par_s_median": 35.8,
-      "qualite_pct": 91.1,
+      "appels": 55,
+      "disponibilite_pct": 100.0,
+      "ttft_p50_ms": 748,
+      "ttft_p95_ms": 1264,
+      "duree_p50_ms": 939,
+      "jetons_par_s_median": 36.5,
+      "qualite_pct": 90.9,
       "cout_moyen_eur_par_1000_taches": null,
-      "principales_erreurs": {
-        "HTTP 500: {\"error\":{\"code\":null,\"message\":\"Something happene": 1
-      }
+      "principales_erreurs": {}
     },
     {
       "modele": "mistral-small-3.2",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 57,
+      "appels": 56,
       "disponibilite_pct": 100.0,
       "ttft_p50_ms": 268,
-      "ttft_p95_ms": 2319,
-      "duree_p50_ms": 896,
-      "jetons_par_s_median": 36.9,
-      "qualite_pct": 82.5,
+      "ttft_p95_ms": 2337,
+      "duree_p50_ms": 881,
+      "jetons_par_s_median": 36.6,
+      "qualite_pct": 82.1,
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {}
     }
@@ -54,7 +51,7 @@
   ],
   "incidents_catalogue": {},
   "periode_jours": 7,
-  "genere_le": "2026-12-03T21:22:11+00:00",
+  "genere_le": "2026-12-03T22:22:15+00:00",
   "total_mesures": 357,
   "premiere_mesure": "2026-11-15T19:39:19+00:00",
   "fournisseurs_mesures": [
