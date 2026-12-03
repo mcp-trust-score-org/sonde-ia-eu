@@ -102,8 +102,12 @@ def analyser(article: dict, fournisseur_du_flux: str | None = None) -> dict | No
         return None
     changement = bool(re.search(CHANGEMENT, titre))
     partenariat = re.search(PARTENARIAT, titre)
-    apres = titre[v.start():]
-    if not partenariat and not any(re.search(FOURNISSEURS[f], apres, re.I) for f in fournisseurs_cites(article.get("titre") or "")):
+    apres, avant = titre[v.start():], titre[:v.start()]
+    cites_apres = {f for f in fournisseurs_cites(article.get("titre") or "") if re.search(FOURNISSEURS[f], apres, re.I)}
+    cites_avant = {f for f in FOURNISSEURS if re.search(FOURNISSEURS[f], avant, re.I)}
+    # Le fournisseur cité après le verbe doit être un AUTRE que celui qui parle : « OpenAI déploie son agent
+    # dans ChatGPT » est un lancement de produit, pas un client.
+    if not partenariat and not (cites_apres - cites_avant):
         return None
     alertes = []
     if re.search(RUMEUR, titre):

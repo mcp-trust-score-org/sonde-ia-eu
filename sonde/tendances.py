@@ -200,6 +200,8 @@ def lire_pages_articles(client, sources: list[dict], vus_avant: dict, maintenant
         for m in re.finditer(r'<a\b[^>]*href="((?:%s)?(%s)[^"#?]*)"[^>]*>(.*?)</a>' % (re.escape(base), src["motif"]), r.text, re.S | re.I):
             url = m.group(1) if m.group(1).startswith("http") else base + m.group(1)
             titre = re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", m.group(3)))).strip()
+            # La date collée au titre sur la carte (« … December 1, 2026 ») : on la retire.
+            titre = re.sub(r"\s*(January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}$", "", titre)
             if url in vus or len(titre) < 12:
                 continue
             vus.add(url)
