@@ -38,7 +38,9 @@ def test_ce_qui_est_ecarte():
               "OpenAI préférerait « ne jamais créer de superintelligence » plutôt que de perdre le contrôle",
               "L'IA d'Anthropic fissure la cryptographie post-quantique avant même sa mise en œuvre",
               # « lâcher » veut souvent dire « lancer » (2 décembre) :
-              "AWS lâche les IA Mythos et GPT-6 Cyber sur les agents fantômes qui se cachent dans les entreprises"]:
+              "AWS lâche les IA Mythos et GPT-6 Cyber sur les agents fantômes qui se cachent dans les entreprises",
+              # un fournisseur qui déploie son propre produit (3 décembre) :
+              "OpenAI rolls out Dots agent to ChatGPT Plus"]:
         assert analyser({"titre": t, "url": "u", "media": "m"}) is None, t
 
 

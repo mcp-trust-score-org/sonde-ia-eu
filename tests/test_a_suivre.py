@@ -7,7 +7,7 @@ from sonde.redaction import a_suivre_recents, en_markdown
 from sonde.tendances import lire_pages_articles
 
 PAGE = """<html><body><nav><a href="/articles">Articles</a></nav>
-<a class="card" href="/articles/artificial-analysis-safety-index"><h3>Toward a safer future: the Artificial Analysis Safety Index</h3><span>Dec 1</span></a>
+<a class="card" href="/articles/artificial-analysis-safety-index"><h3>Toward a safer future: the Artificial Analysis Safety Index</h3><span>December 1, 2026</span></a>
 <a href="https://artificialanalysis.ai/articles/aa-robotics-sim"><div>Can language models drive a humanoid robot?</div></a>
 <a href="/articles/artificial-analysis-safety-index">Read more</a>
 <a href="/models/gpt-6">GPT-6 model page</a></body></html>"""
@@ -20,7 +20,7 @@ def test_lire_la_page_d_articles():
     maintenant = datetime(2026, 12, 2, 4, 40, tzinfo=timezone.utc)
     vus = lire_pages_articles(client, SRC, {"https://artificialanalysis.ai/articles/aa-robotics-sim": "2026-11-25"}, maintenant)
     assert [a["url"].rsplit("/", 1)[1] for a in vus] == ["artificial-analysis-safety-index", "aa-robotics-sim"]
-    assert vus[0]["titre"].startswith("Toward a safer future") and vus[0]["vu_le"] == "2026-12-02"
+    assert vus[0]["titre"] == "Toward a safer future: the Artificial Analysis Safety Index" and vus[0]["vu_le"] == "2026-12-02"
     assert vus[1]["vu_le"] == "2026-11-25"          # déjà vu : garde sa première date
 
 
