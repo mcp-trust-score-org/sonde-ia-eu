@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-03T09:24:21Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-03T09:10:00Z
+Généré le 2026-12-03T10:24:18Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-03T10:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -14,7 +14,7 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 | **Aucune anomalie** | Scaleway | [Generative API] - [global] - GLM-5.3 timeouts | 2026-11-16T14:06:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Confirmé** | OVHcloud | [Global][AI & Machine Learning] - AI Endpoint Incident Notification | 2026-11-20T06:53:00Z | ✓ Lieu · ✓ Moment · ✓ Symptôme · ✓ Officiel | Nos mesures montrent une interruption qui correspond à l'incident reconnu par OVHcloud. |
 
-_4 événement(s) tombent hors de la période mesurée par la sonde : non croisés._
+_3 événement(s) tombent hors de la période mesurée par la sonde : non croisés._
 
 ## Détail
 
