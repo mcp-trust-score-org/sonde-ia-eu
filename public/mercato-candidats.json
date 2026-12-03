@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-12-03T06:23:29+00:00",
+ "genere_le": "2026-12-03T11:23:20+00:00",
  "flux": {
-  "Le Monde Informatique": "ok (30)",
-  "Silicon.fr": "ok (19)",
+  "Le Monde Informatique": "ok (34)",
+  "Silicon.fr": "ok (23)",
   "LeMagIT": "ok (20)",
-  "Journal du Net (IA)": "ok (0)",
+  "Journal du Net (IA)": "ok (46)",
   "ZDNet France": "ok (50)",
   "Maddyness": "ok (10)",
   "L'Usine Digitale": "erreur (HTTPStatusError)",
@@ -12,50 +12,32 @@
   "VentureBeat": "erreur (HTTPStatusError)",
   "OpenAI": "ok (11)",
   "Google (blog IA)": "ok (2)",
-  "Next": "ok (44)",
+  "Next": "ok (50)",
   "Numerama": "ok (15)",
   "Usbek & Rica": "ok (2)",
   "Pixels (Le Monde)": "ok (20)",
   "Le Grand Continent": "ok (10)",
   "Reporterre": "ok (30)",
-  "Rest of World": "ok (1)",
+  "Rest of World": "ok (2)",
   "404 Media": "ok (10)",
   "Ars Technica": "ok (20)",
   "The Register": "ok (50)",
-  "franceinfo": "ok (26)",
+  "franceinfo": "ok (28)",
   "IT for Business": "ok (10)",
   "Ouest-France": "ok (10)",
   "Le Monde du Droit": "erreur (ParseError)",
   "CNIL": "ok (0)",
   "Clubic": "ok (50)",
   "ActuIA": "ok (3)",
-  "Les Numériques": "ok (14)",
+  "Les Numériques": "ok (13)",
   "CNRS Le journal": "ok (3)",
-  "franceinfo Culture": "ok (18)",
+  "franceinfo Culture": "ok (17)",
   "20 Minutes": "ok (28)",
   "Le Monde": "ok (14)",
   "France 24": "ok (24)",
-  "BBC News": "ok (30)"
+  "BBC News": "ok (31)"
  },
  "candidats": [
-  {
-   "media": "TechCrunch (IA)",
-   "titre": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "date": "2026-12-02T14:35+00:00",
-   "resume": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-   "langue": "anglais",
-   "fournisseurs": [
-    "OpenAI"
-   ],
-   "type": "nouveau client",
-   "score": 2,
-   "alertes": [],
-   "deja_au_mercato": null,
-   "nouveau": false,
-   "vu_le": "2026-12-02T16:23+00:00",
-   "choix": "retenu"
-  },
   {
    "media": "IT for Business",
    "titre": "Jadwiga Gajda (Crédit Agricole) : « L’IA agentique est l’une des raisons de notre partenariat avec Mistral »",
@@ -69,10 +51,28 @@
    "type": "nouveau client",
    "score": 2,
    "alertes": [],
-   "deja_au_mercato": null,
+   "deja_au_mercato": "Crédit Agricole",
    "nouveau": false,
    "vu_le": "2026-12-02T11:23+00:00",
    "choix": "retenu"
+  },
+  {
+   "media": "Silicon.fr",
+   "titre": "OVHcloud s’associe à Inria pour accélérer sa R&D en IA et quantique",
+   "url": "https://www.silicon.fr/data-ia-1372/ovhcloud-sassocie-a-inria-pour-accelerer-sa-rd-en-ia-et-230825",
+   "date": "2026-12-03T08:36+00:00",
+   "resume": "OVHcloud signe un partenariat de recherche avec l'Inria et ouvre un programme d'innovation à quatre startups européennes. Il veut transformer plus vite la recherche en produits, de la puce d'inférence au LLM. The post OVHcloud s&rsquo;associe à Inria pour accélérer sa R&#038;D en IA et quantique appeared first on Silicon.fr .",
+   "langue": "français",
+   "fournisseurs": [
+    "OVHcloud"
+   ],
+   "type": "nouveau client",
+   "score": 2,
+   "alertes": [],
+   "deja_au_mercato": null,
+   "nouveau": true,
+   "vu_le": "2026-12-03T11:23+00:00",
+   "choix": "nouveau"
   },
   {
    "media": "OpenAI",
@@ -90,7 +90,7 @@
     "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
    ],
    "deja_au_mercato": null,
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-03T06:23+00:00",
    "choix": "nouveau"
   },
@@ -110,7 +110,7 @@
     "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
    ],
    "deja_au_mercato": null,
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-03T06:23+00:00",
    "choix": "nouveau"
   },
@@ -130,7 +130,7 @@
     "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
    ],
    "deja_au_mercato": null,
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-03T06:23+00:00",
    "choix": "nouveau"
   },
