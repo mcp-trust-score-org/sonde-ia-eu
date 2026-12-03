@@ -1,6 +1,6 @@
 {
   "_regles": "Le mercato de l'IA (CHARTE, « Les sujets qui font réfléchir »). Une ligne = un changement de fournisseur (ou une « signature » : quitte vide, quand on ne sait pas ce que l'entreprise utilisait avant) ANNONCÉ publiquement ou rapporté par un média reconnu, avec sa source. « dit » = ce que l'entreprise affirme, présenté comme tel. « en_partie » = l'entreprise garde une partie de l'ancien fournisseur. Du plus récent au plus ancien. Ce fichier est lu en direct (/d/mercato.json) : le modifier ne redéploie pas le site. « annonce » : « entreprise » (annoncé par l'entreprise elle-même ou son dirigeant, tampon OFFICIEL) ou « presse » (rapporté par un média, tampon PRESSE). « enjeu » (facultatif) : une phrase, sourcée, affichée dans l'encadré « L'enjeu » de la carte partageable.",
-  "mis_a_jour": "2026-11-27",
+  "mis_a_jour": "2026-12-02",
   "transferts": [
     {
       "entreprise": "Groupement Mousquetaires",
@@ -41,6 +41,25 @@
         "url": "https://www.youtube.com/watch?v=Ok6QdZHCcI8"
       },
       "annonce": "entreprise"
+    },
+    {
+      "entreprise": "Crédit Agricole",
+      "secteur": "Banque (LCL, Caisses régionales…)",
+      "pays": "France",
+      "date": "2026-10",
+      "quitte": [],
+      "pour": "Mistral AI (France)",
+      "pour_origine": "europe",
+      "comment": "Mistral construit avec la banque sa plateforme d'IA interne, au-delà de l'accès à ses modèles",
+      "en_partie": false,
+      "dit": "Le groupe parle d'un partenariat sans exclusivité, pour garder son autonomie stratégique.",
+      "source": {
+        "media": "ActuIA, d'après le communiqué du Crédit Agricole",
+        "date": "2026-10-20",
+        "url": "https://www.actuia.com/actualite/pourquoi-le-credit-agricole-associe-mistral-a-sa-plateforme-dia/"
+      },
+      "annonce": "entreprise",
+      "enjeu": "Un agent conversationnel pour les clients des banques de proximité, développé avec Mistral."
     },
     {
       "entreprise": "Ecosia",
