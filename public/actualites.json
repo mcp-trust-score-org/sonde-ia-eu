@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T20:22:10+00:00",
+ "genere_le": "2026-12-03T21:22:12+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -26,6 +26,26 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-d9zakjmbx6h6",
+   "titre": "Cloudflare : Issues with Sending Email on recent workers paid accounts",
+   "type": "incident_amont",
+   "debut": "2026-12-03T20:51+00:00",
+   "fin": "2026-12-03T20:58+00:00",
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
+     "titre": "Issues with Sending Email on recent workers paid accounts"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-ocom6bohjq7l",
    "titre": "Cloudflare : Network Performance Issues in Dallas and Amsterdam",
