@@ -1,43 +1,61 @@
 {
- "genere_le": "2026-12-02T16:23:23+00:00",
+ "genere_le": "2026-12-03T06:23:29+00:00",
  "flux": {
   "Le Monde Informatique": "ok (30)",
-  "Silicon.fr": "ok (17)",
-  "LeMagIT": "ok (16)",
+  "Silicon.fr": "ok (19)",
+  "LeMagIT": "ok (20)",
   "Journal du Net (IA)": "ok (0)",
   "ZDNet France": "ok (50)",
   "Maddyness": "ok (10)",
   "L'Usine Digitale": "erreur (HTTPStatusError)",
   "TechCrunch (IA)": "ok (20)",
   "VentureBeat": "erreur (HTTPStatusError)",
-  "OpenAI": "ok (5)",
+  "OpenAI": "ok (11)",
   "Google (blog IA)": "ok (2)",
-  "Next": "ok (43)",
+  "Next": "ok (44)",
   "Numerama": "ok (15)",
-  "Usbek & Rica": "ok (3)",
+  "Usbek & Rica": "ok (2)",
   "Pixels (Le Monde)": "ok (20)",
   "Le Grand Continent": "ok (10)",
-  "Reporterre": "ok (26)",
+  "Reporterre": "ok (30)",
   "Rest of World": "ok (1)",
-  "404 Media": "ok (9)",
+  "404 Media": "ok (10)",
   "Ars Technica": "ok (20)",
   "The Register": "ok (50)",
-  "franceinfo": "ok (27)",
+  "franceinfo": "ok (26)",
   "IT for Business": "ok (10)",
   "Ouest-France": "ok (10)",
   "Le Monde du Droit": "erreur (ParseError)",
   "CNIL": "ok (0)",
   "Clubic": "ok (50)",
-  "ActuIA": "ok (2)",
-  "Les Numériques": "ok (11)",
+  "ActuIA": "ok (3)",
+  "Les Numériques": "ok (14)",
   "CNRS Le journal": "ok (3)",
   "franceinfo Culture": "ok (18)",
-  "20 Minutes": "ok (27)",
-  "Le Monde": "ok (15)",
-  "France 24": "erreur (HTTPStatusError)",
-  "BBC News": "ok (36)"
+  "20 Minutes": "ok (28)",
+  "Le Monde": "ok (14)",
+  "France 24": "ok (24)",
+  "BBC News": "ok (30)"
  },
  "candidats": [
+  {
+   "media": "TechCrunch (IA)",
+   "titre": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "date": "2026-12-02T14:35+00:00",
+   "resume": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "nouveau client",
+   "score": 2,
+   "alertes": [],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-02T16:23+00:00",
+   "choix": "retenu"
+  },
   {
    "media": "IT for Business",
    "titre": "Jadwiga Gajda (Crédit Agricole) : « L’IA agentique est l’une des raisons de notre partenariat avec Mistral »",
@@ -57,21 +75,63 @@
    "choix": "retenu"
   },
   {
-   "media": "TechCrunch (IA)",
-   "titre": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "date": "2026-12-02T14:35+00:00",
-   "resume": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+   "media": "OpenAI",
+   "titre": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "date": "2026-12-02T01:05+00:00",
+   "resume": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
    "langue": "anglais",
    "fournisseurs": [
     "OpenAI"
    ],
-   "type": "nouveau client",
-   "score": 2,
-   "alertes": [],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
    "deja_au_mercato": null,
    "nouveau": true,
-   "vu_le": "2026-12-02T16:23+00:00",
+   "vu_le": "2026-12-03T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "date": "2026-12-02T00:00+00:00",
+   "resume": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": true,
+   "vu_le": "2026-12-03T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "date": "2026-12-02T00:00+00:00",
+   "resume": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": true,
+   "vu_le": "2026-12-03T06:23+00:00",
    "choix": "nouveau"
   },
   {
