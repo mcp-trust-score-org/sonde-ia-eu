@@ -1781,7 +1781,7 @@ function dateCf(iso) {
   const [a, m, j] = String(iso).split("-").map(Number);
   return j && MOIS[m - 1] ? `${j === 1 ? "1<sup>er</sup>" : j} ${MOIS[m - 1]}` : "";
 }
-function rendreFournisseurs(f, jour = new Date()) {
+function rendreFournisseurs(f, jour = new Date(), mode = "") {
   const liste = annoncesFournisseurs(f, jour);
   if (!liste.length) return "";
   const auj = Date.parse(jour.toISOString().slice(0, 10));
@@ -1796,6 +1796,17 @@ function rendreFournisseurs(f, jour = new Date()) {
     </article>`;
   };
   const etiquettes = Object.keys(CF_ETIQUETTES).map((k) => `<button type="button" class="cf-filtre" data-cf-filtre="${k}" aria-pressed="false">${CF_ETIQUETTES[k]}</button>`).join("");
+  const tete = `<section class="cf${mode === "apercu" ? " cf-apercu" : ""}" aria-labelledby="cf-titre${mode}">
+    <div class="cf-image" aria-hidden="true"></div>
+    <div class="cf-entete">
+      <p class="cf-sur">Le mercato de l'IA <span aria-hidden="true"></span></p>
+      <h2 class="cf-titre" id="cf-titre${mode}">Côté<br/>fournisseurs</h2>
+      <p class="cf-chapo">Ce qui change chez ceux qui vendent l'IA, et ce que <mark>ça change pour les entreprises</mark> dans les prochaines semaines.</p>
+    </div>`;
+  if (mode === "apercu") return `${tete}
+    <div class="cf-liste">${ligne(liste[0])}</div>
+    <div class="cf-pied"><span>${liste.length > 1 ? `Les ${liste.length} dernières annonces` : "La dernière annonce"}</span><a class="cf-histo" href="#fournisseurs" data-view="fournisseurs">${liste.length > 1 ? "Voir les autres" : "Voir la rubrique"} ${CF_FLECHE}</a></div>
+  </section>`;
   return `<section class="cf" aria-labelledby="cf-titre">
     <div class="cf-image" aria-hidden="true"></div>
     <div class="cf-entete">
@@ -1844,6 +1855,82 @@ function carteComparateur(f, meteo) {
   </article>`;
 }
 
+/* Les tableaux de « Sur qui compter ? ». Règle publique, tirée seulement des faits validés (champ grille de
+   comparateur.json) et de la sonde. Pas de note d'intelligence, pas de prix : rien qu'on ne puisse prouver. */
+const CP_DONNEES = { oui: 100, option: 50, non: 0 };
+function cpFiabilite(f, meteo) {
+  const m = f.sonde && meteo ? (meteo.fournisseurs || []).find((x) => x.id === f.sonde) : null;
+  const d = m && m.disponibilite ? m.disponibilite["30j"] : null;
+  return typeof d === "number" ? d : null;
+}
+function cpNotes(f) {
+  const g = f.grille || {};
+  const donnees = g.donnees_ue in CP_DONNEES ? CP_DONNEES[g.donnees_ue] : null;
+  const loi = g.loi === "ue" ? 100 : g.loi === "etrangere" ? 0 : null;
+  const partir = typeof g.ouverts === "boolean" && typeof g.api_standard === "boolean" ? (g.ouverts ? 50 : 0) + (g.api_standard ? 50 : 0) : null;
+  const ok = [donnees, loi, partir].every((x) => x != null);
+  return { donnees, loi, partir, global: ok ? Math.round((donnees + loi + partir) / 3) : null };
+}
+function cpAnnonce(f, annonces, jour = new Date()) {
+  const auj = Date.parse(jour.toISOString().slice(0, 10));
+  const nom = (f.court || f.nom).toLowerCase();
+  return ((annonces && annonces.annonces) || []).filter((a) => a && ["fin", "prix", "donnees"].includes(a.etiquette) && String(a.qui).toLowerCase().includes(nom))
+    .map((a) => ({ a, j: Math.round((Date.parse(a.date) - auj) / 864e5) })).filter((x) => x.j >= -30 && x.j <= 90)
+    .sort((p, q) => p.j - q.j)[0] || null;
+}
+const pct = (x) => String(Math.round(x * 10) / 10).replace(".", ",") + " %";
+function cpChaleur(v, risque) { // 0 → crème, 100 → jaune franc (or foncé pour un risque)
+  if (v == null) return "";
+  const n = Math.max(0, Math.min(100, v)) / 100;
+  return ` style="background:rgba(${risque ? "230,170,0" : "255,204,0"},${(0.08 + n * 0.82).toFixed(2)})"`;
+}
+function cpNiveau(n) { return n === 2 ? '<span class="cp-niv cp-niv-h">Élevé</span>' : n === 1 ? '<span class="cp-niv cp-niv-m">Moyen</span>' : n === 0 ? '<span class="cp-niv cp-niv-b">Faible</span>' : '<span class="cp-gris">Non mesuré</span>'; }
+const CP_INFO = '<svg class="cp-i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7"/><path d="M8 7v4.5M8 4.6v.1"/></svg>';
+function rendreMatrices(liste, meteo, annonces, jour = new Date(), seulement = "") {
+  if (!liste.length) return "";
+  const nom = (f) => `<th scope="row">${htmlSur(f.court || f.nom)}</th>`;
+  const lignes = liste.map((f) => ({ f, n: cpNotes(f), fi: cpFiabilite(f, meteo) }))
+    .sort((p, q) => (q.n.global ?? -1) - (p.n.global ?? -1) || (q.fi ?? 0) - (p.fi ?? 0));
+  const cell = (v) => `<td${cpChaleur(v)}>${v == null ? '<span class="cp-gris">—</span>' : v}</td>`;
+  const titre = (t, s, aide) => `<h3 class="cp-btitre">${t}</h3><p class="cp-bsous">${s} <span class="cp-aide" tabindex="0" title="${htmlSur(aide)}">${CP_INFO}</span></p>`;
+  const eval_ = `<section class="cp-bloc cp-eval">${titre("Matrice d'évaluation", "Note de 0 à 100 par critère : plus c'est jaune, plus l'entreprise garde la main.",
+    "Données en Europe : 100 par défaut ou au choix de la région, 50 sur demande ou plus cher, 0 sinon. Lois étrangères : 100 pour une société européenne, 0 si le Cloud Act ou une loi chinoise peut s'appliquer. Réversibilité : 50 pour des modèles ouverts, 50 pour un format d'appel standard. Score global : moyenne des trois. Fiabilité : disponibilité mesurée par la sonde IRIS sur 30 jours, montrée à part.")}
+    <div class="cp-defile"><table class="cp-table"><thead><tr><th scope="col">Fournisseur</th><th scope="col">Données<br/>en Europe</th><th scope="col">Lois<br/>étrangères</th><th scope="col">Réversi-<br/>bilité</th><th scope="col">Fiabilité<br/>(30 j)</th><th scope="col" class="cp-noir">Score<br/>global</th></tr></thead>
+    <tbody>${lignes.map(({ f, n, fi }) => `<tr>${nom(f)}${cell(n.donnees)}${cell(n.loi)}${cell(n.partir)}<td${fi == null ? "" : cpChaleur(Math.max(0, (fi - 99) * 100))}>${fi == null ? '<span class="cp-gris">—</span>' : pct(fi)}</td><td class="cp-noir">${n.global ?? "—"}</td></tr>`).join("")}</tbody></table></div></section>`;
+  if (seulement === "eval") return eval_;
+
+  const risques = lignes.map(({ f, n, fi }) => {
+    const r = [n.loi == null ? null : 100 - n.loi, n.donnees == null ? null : 100 - n.donnees, n.partir == null ? null : 100 - n.partir,
+      fi == null ? null : Math.round(Math.max(0, Math.min(100, (100 - fi) * 100)))];
+    const ok = r.filter((x) => x != null);
+    return { f, r, global: ok.length ? Math.round(ok.reduce((a, b) => a + b, 0) / ok.length) : null };
+  }).sort((p, q) => (q.global ?? -1) - (p.global ?? -1));
+  const risque = `<section class="cp-bloc cp-risques">${titre("Matrice des risques", "Exposition par type de risque (0 à 100) : plus c'est foncé, plus c'est risqué.",
+    "Juridique : une loi étrangère peut s'appliquer (100). Données : elles peuvent sortir d'Europe (100, ou 50 si l'option est payante ou réservée). Dépendance : ni modèle ouvert ni format standard (100), un seul des deux (50). Panne : 100 − disponibilité mesurée, ×100 (99 % → 100, 99,9 % → 10). Risque global : moyenne des risques connus.")}
+    <div class="cp-defile"><table class="cp-table"><thead><tr><th scope="col">Fournisseur</th><th scope="col">Juridique</th><th scope="col">Données</th><th scope="col">Dépendance</th><th scope="col">Panne</th><th scope="col" class="cp-noir">Risque<br/>global</th></tr></thead>
+    <tbody>${risques.map(({ f, r, global }) => `<tr>${nom(f)}${r.map((x) => `<td${cpChaleur(x, 1)}>${x == null ? '<span class="cp-gris">—</span>' : x}</td>`).join("")}<td class="cp-noir">${global ?? "—"}</td></tr>`).join("")}</tbody></table></div></section>`;
+
+  const passe = `<section class="cp-bloc cp-passage">${titre("Matrice de passage", "Changer de fournisseur sans réécrire son code.",
+    "Direct : les deux fournisseurs annoncent un format d'appel compatible OpenAI, le code change peu. À adapter : l'un des deux ne l'annonce pas, le code doit être modifié. Reprendre ses données reste à vérifier dans chaque contrat.")}
+    <div class="cp-passe-corps"><div class="cp-defile"><table class="cp-table cp-passe"><thead><tr><th scope="col">Depuis ↓ &nbsp;Vers →</th>${liste.map((f) => `<th scope="col">${htmlSur(f.court || f.nom)}</th>`).join("")}</tr></thead>
+    <tbody>${liste.map((a) => `<tr>${nom(a)}${liste.map((b) => {
+      if (a === b) return '<td class="cp-vide">—</td>';
+      return (a.grille || {}).api_standard && (b.grille || {}).api_standard ? '<td class="cp-direct">Direct</td>' : '<td class="cp-adapter">À adapter</td>';
+    }).join("")}</tr>`).join("")}</tbody></table></div>
+    <aside class="cp-lecture"><p class="cp-lecture-tit">${CP_INFO} Lecture</p><p><span class="cp-pastille cp-direct">Direct</span> même format d'appel : on change d'adresse et de clé, le code reste.</p><p><span class="cp-pastille cp-adapter">À adapter</span> il faut modifier le code.</p></aside></div></section>`;
+  return `<div class="cp-deux">${eval_}${risque}</div>${passe}`;
+}
+function cpChiffres(liste, maj) {
+  const sources = new Set(liste.flatMap((f) => (f.sources || []).map((s) => s.url))).size;
+  const ic = {
+    f: '<path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 12.5l9 5 9-5M3 17l9 5 9-5"/>',
+    c: '<path d="M5 21v-6M10 21V10M15 21V6M20 21V3"/>',
+    s: '<path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h8M9 17h8"/>',
+    d: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>' };
+  const c = (i, n, t) => `<div class="cp-chiffre"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[i]}</svg><div><b>${n}</b><span>${t}</span></div></div>`;
+  return c("f", liste.length, "Fournisseurs analysés") + c("c", 4, "Critères vérifiés") + c("s", sources, "Sources publiques") + (maj ? c("d", maj, "Dernière mise à jour") : "");
+}
+
 // La rubrique « Côté fournisseurs » d'IRIS raconte : le même bloc que dans le tableau complet du mercato.
 (function vueFournisseurs() {
   const el = document.getElementById("cf-vue");
@@ -1855,22 +1942,27 @@ function carteComparateur(f, meteo) {
 (function comparateur() {
   const grille = document.getElementById("cp-grille");
   if (!grille) return;
-  Promise.all([frais("comparateur.json").then((r) => (r.ok ? r.json() : null)).catch(() => null), lire("meteo.json")]).then(([d, meteo]) => {
-    const liste = ((d && d.fournisseurs) || []).filter((f) => f && f.nom && (f.sources || []).length);
-    if (!liste.length) { grille.innerHTML = '<p class="muted">Le comparateur arrive bientôt.</p>'; return; }
+  let tout = [], meteo = null, annonces = null;
+  const per = document.getElementById("cp-perimetre"), reg = document.getElementById("cp-region");
+  const garde = (f) => (per.value !== "sonde" || !!f.sonde) && (reg.value === "tous" || f.origine === reg.value);
+  const dessiner = () => {
+    const liste = tout.filter(garde);
+    document.getElementById("cp-matrices").innerHTML = liste.length ? rendreMatrices(liste, meteo, annonces) : '<p class="muted">Aucun fournisseur validé dans ce périmètre pour l\'instant.</p>';
     grille.innerHTML = liste.map((f) => carteComparateur(f, meteo)).join("");
+  };
+  Promise.all([frais("comparateur.json").then((r) => (r.ok ? r.json() : null)).catch(() => null), lire("meteo.json"),
+    frais("fournisseurs.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)]).then(([d, me, an]) => {
+    meteo = me; annonces = an;
+    tout = ((d && d.fournisseurs) || []).filter((f) => f && f.nom && (f.sources || []).length);
+    if (!tout.length) { document.getElementById("cp-matrices").innerHTML = '<p class="muted">Le comparateur arrive bientôt.</p>'; return; }
+    const maj = d.mis_a_jour ? new Date(d.mis_a_jour + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" }) : "";
+    document.getElementById("cp-chiffres").innerHTML = cpChiffres(tout, maj);
+    dessiner();
     const apercu = document.getElementById("cp-apercu");
-    if (apercu) apercu.innerHTML = carteComparateur(liste[0], meteo);
-    const maj = d.mis_a_jour ? new Date(d.mis_a_jour + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }) : "";
-    document.getElementById("cp-pied").textContent = `${liste.length} fournisseurs, faits vérifiés et validés par la rédaction${maj ? ` le ${maj}` : ""}. D'autres arrivent au fil des vérifications. Fiabilité : sonde IRIS, un appel par fournisseur à chaque passage.`;
+    if (apercu) apercu.innerHTML = rendreMatrices(tout.slice(0, 4), meteo, annonces, new Date(), "eval");
   });
-  document.getElementById("cp-filtres").addEventListener("click", (e) => {
-    const b = e.target.closest("[data-cp]");
-    if (!b) return;
-    document.querySelectorAll("#cp-filtres [data-cp]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    const f = b.dataset.cp;
-    grille.querySelectorAll(".cp-carte").forEach((c) => { c.hidden = !(f === "tous" || (f === "sonde" ? c.dataset.sonde === "1" : c.dataset.origine === f)); });
-  });
+  per.addEventListener("change", () => tout.length && dessiner());
+  reg.addEventListener("change", () => tout.length && dessiner());
 })();
 
 (function mercato() {
@@ -2353,4 +2445,4 @@ const TALK = (function talk() {
 // Les articles publiés arrivent après : on refait la réponse quand on ouvre la page.
 window.addEventListener("hashchange", () => { if (location.hash === "#talk" && TALK) TALK.rendre(); });
 
-if (typeof module !== "undefined") module.exports = { rendreMercato, rendreFournisseurs, carteComparateur, annoncesFournisseurs, rendrePoint, rendreBarre, idMercato, deLaSemaine };
+if (typeof module !== "undefined") module.exports = { rendreMercato, rendreFournisseurs, carteComparateur, rendreMatrices, cpNotes, annoncesFournisseurs, rendrePoint, rendreBarre, idMercato, deLaSemaine };

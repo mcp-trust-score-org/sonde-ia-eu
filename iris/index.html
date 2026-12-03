@@ -441,23 +441,24 @@
 <!-- ================= SUR QUI COMPTER ? Le comparateur des fournisseurs (iris/comparateur.json, réservé aux membres) ================= -->
 <section class="view" id="view-comparateur" data-view="comparateur">
   <div class="cp">
-    <p class="cf-sur">Iris · le comparateur <span aria-hidden="true"></span></p>
-    <h2 class="cf-titre">Sur qui<br/>compter ?</h2>
-    <p class="cp-chapo">Des faits sur chaque fournisseur d'IA, chacun avec sa source : <mark>garder ses données en Europe, pouvoir partir, et que ça marche.</mark></p>
-    <aside class="cp-note"><p class="cp-note-tit">Note</p><p>IRIS ne vend aucune IA et n'est payé par aucun fournisseur. On ne note pas l'intelligence des modèles : on regarde si une entreprise peut compter sur un fournisseur, et si elle garde la main. La fiabilité vient de notre sonde, le reste de sources publiques vérifiées.</p></aside>
-    <div data-acces="plus">
-      <div class="cf-filtres" role="group" aria-label="Filtrer les fournisseurs" id="cp-filtres">
-        <button type="button" class="cf-filtre" data-cp="tous" aria-pressed="true">Tous</button>
-        <button type="button" class="cf-filtre" data-cp="eu" aria-pressed="false">Europe</button>
-        <button type="button" class="cf-filtre" data-cp="us" aria-pressed="false">États-Unis</button>
-        <button type="button" class="cf-filtre" data-cp="cn" aria-pressed="false">Chine</button>
-        <button type="button" class="cf-filtre" data-cp="sonde" aria-pressed="false">Mesurés par IRIS</button>
+    <header class="cp-entete">
+      <div>
+        <p class="cf-sur">Le comparateur d'IRIS <span aria-hidden="true"></span></p>
+        <h2 class="cp-titre">Sur qui compter ?</h2>
+        <p class="cp-sous">Évaluation des fournisseurs d'IA, fait par fait, sans note d'intelligence.</p>
       </div>
-      <div class="cp-grille" id="cp-grille"><p class="muted">Chargement…</p></div>
-      <p class="cp-pied" id="cp-pied"></p>
+      <div class="cp-choix" data-acces="plus">
+        <label>Périmètre<select id="cp-perimetre"><option value="tous">Tous les fournisseurs</option><option value="sonde">Mesurés par IRIS</option></select></label>
+        <label>Région<select id="cp-region"><option value="tous">Toutes</option><option value="eu">Europe</option><option value="us">États-Unis</option><option value="cn">Chine</option></select></label>
+      </div>
+    </header>
+    <div data-acces="plus">
+      <div class="cp-chiffres" id="cp-chiffres"></div>
+      <div class="cp-matrices" id="cp-matrices"><p class="muted">Chargement…</p></div>
+      <details class="cp-sources"><summary>Les faits et leurs sources</summary><div class="cp-grille" id="cp-grille"></div></details>
     </div>
     <div data-acces="sans-plus">
-      <div class="cp-grille cf-floue" aria-hidden="true" id="cp-apercu"></div>
+      <div class="cp-matrices cf-floue" aria-hidden="true" id="cp-apercu"></div>
       <div class="cf-membre"><p>Réservé aux membres d'Iris : le comparateur des fournisseurs d'IA, fait par fait, avec les sources.</p>
         <button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Membre</button></div>
     </div>
