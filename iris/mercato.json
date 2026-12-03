@@ -1,6 +1,6 @@
 {
   "_regles": "Le mercato de l'IA (CHARTE, « Les sujets qui font réfléchir »). Une ligne = un changement de fournisseur (ou une « signature » : quitte vide, quand on ne sait pas ce que l'entreprise utilisait avant) ANNONCÉ publiquement ou rapporté par un média reconnu, avec sa source. « dit » = ce que l'entreprise affirme, présenté comme tel. « en_partie » = l'entreprise garde une partie de l'ancien fournisseur. Du plus récent au plus ancien. Ce fichier est lu en direct (/d/mercato.json) : le modifier ne redéploie pas le site. « annonce » : « entreprise » (annoncé par l'entreprise elle-même ou son dirigeant, tampon OFFICIEL) ou « presse » (rapporté par un média, tampon PRESSE). « enjeu » (facultatif) : une phrase, sourcée, affichée dans l'encadré « L'enjeu » de la carte partageable.",
-  "mis_a_jour": "2026-12-02",
+  "mis_a_jour": "2026-12-03",
   "transferts": [
     {
       "entreprise": "Groupement Mousquetaires",
@@ -22,10 +22,28 @@
       "enjeu": "Déployer l'IA dans les opérations et les services des enseignes du groupe."
     },
     {
+      "entreprise": "Dukhan Bank",
+      "secteur": "Banque",
+      "pays": "Qatar",
+      "quitte": [],
+      "pour": "Claude (Anthropic, États-Unis)",
+      "pour_origine": "usa",
+      "en_partie": false,
+      "date": "2026-11",
+      "annonce": "entreprise",
+      "comment": "Déploiement par étapes, d'abord pour un petit groupe de salariés",
+      "dit": "La banque dit qu'elle n'élargira qu'après avoir vu des résultats et terminé ses contrôles de risques.",
+      "source": {
+        "date": "2026-11-24",
+        "media": "Communiqué de Dukhan Bank (via MENAFN)",
+        "url": "https://menafn.com/1112019332/Dukhan-Bank-signs-an-agreement-with-Anthropic-to-Build-Enterprise-AI-Capability-with-Claude"
+      }
+    },
+    {
       "entreprise": "Revolut",
       "secteur": "Banque en ligne",
       "pays": "Royaume-Uni",
-      "date": "2026-11",
+      "date": "2026-10",
       "quitte": [
         "Anthropic",
         "OpenAI"
@@ -41,6 +59,26 @@
         "url": "https://www.youtube.com/watch?v=Ok6QdZHCcI8"
       },
       "annonce": "entreprise"
+    },
+    {
+      "entreprise": "Rippling",
+      "secteur": "Logiciel RH",
+      "pays": "États-Unis",
+      "quitte": [
+        "Anthropic"
+      ],
+      "pour": "OpenAI (États-Unis)",
+      "pour_origine": "usa",
+      "en_partie": true,
+      "date": "2026-10",
+      "annonce": "presse",
+      "comment": "Pour écrire son code : OpenAI passe de 16 % à 52 %, Anthropic de 57 % à 18 % depuis mai",
+      "dit": "Chiffres donnés par le patron, Parker Conrad, à The Information. Anthropic n'a pas commenté.",
+      "source": {
+        "date": "2026-10-26",
+        "media": "The Next Web, d'après The Information",
+        "url": "https://thenextweb.com/news/openai-discounts-anthropic-customers-replit-rippling"
+      }
     },
     {
       "entreprise": "Crédit Agricole",
@@ -60,6 +98,26 @@
       },
       "annonce": "entreprise",
       "enjeu": "Un agent conversationnel pour les clients des banques de proximité, développé avec Mistral."
+    },
+    {
+      "entreprise": "Replit",
+      "secteur": "Outil pour coder avec l'IA",
+      "pays": "États-Unis",
+      "quitte": [
+        "Anthropic"
+      ],
+      "pour": "OpenAI (États-Unis)",
+      "pour_origine": "usa",
+      "en_partie": true,
+      "date": "2026-10",
+      "annonce": "entreprise",
+      "comment": "Le patron, Amjad Masad, l'a annoncé sur scène : « coût, partenariat et performance »",
+      "dit": "Replit dit rester « agnostique » : Claude reste au choix des utilisateurs. Une source proche dit que le partenariat avec Anthropic continue.",
+      "source": {
+        "date": "2026-10-16",
+        "media": "Magica, d'après TechCrunch",
+        "url": "https://magica.com/news/replit-anthropic-partnership-dispute"
+      }
     },
     {
       "entreprise": "Ecosia",
