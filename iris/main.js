@@ -410,9 +410,9 @@ try { savedPlan = localStorage.getItem("iris-plan") || "standard"; } catch (e) {
 setPlan(savedPlan);
 
 /* ---------- Navigation par onglets (hash) ---------- */
-const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "comparateur", "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide"];
+const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "fournisseurs", "comparateur", "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide"];
 // Les trois familles d'Iris (et le compte) : sert au menu du téléphone, qui ne montre que la famille ouverte.
-const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte", comparateur: "raconte",
+const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte", fournisseurs: "raconte", comparateur: "raconte",
   meteo: "anticipe", alertes: "anticipe", indicateurs: "anticipe", rapports: "anticipe", talk: "anticipe",
   profil: "compte", methode: "compte", aide: "compte" };
 // Compte une lecture d'article pour le tableau de pilotage (une fois par article et par visite, sans rien
@@ -1843,6 +1843,15 @@ function carteComparateur(f, meteo) {
     <p class="cf-source">Sources : ${(f.sources || []).map((s) => `<a href="${htmlSur(s.url)}" target="_blank" rel="noopener">${htmlSur(s.titre)}</a>`).join(" · ")}</p>
   </article>`;
 }
+
+// La rubrique « Côté fournisseurs » d'IRIS raconte : le même bloc que dans le tableau complet du mercato.
+(function vueFournisseurs() {
+  const el = document.getElementById("cf-vue");
+  if (!el) return;
+  frais("fournisseurs.json").then((r) => (r.ok ? r.json() : null)).then((f) => {
+    el.innerHTML = rendreFournisseurs(f) || '<p class="muted">Aucune annonce pour l\'instant.</p>';
+  }).catch(() => { el.innerHTML = '<p class="muted">Aucune annonce pour l\'instant.</p>'; });
+})();
 (function comparateur() {
   const grille = document.getElementById("cp-grille");
   if (!grille) return;
