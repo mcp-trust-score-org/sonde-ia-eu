@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-03T18:22:35+00:00",
+ "genere_le": "2026-12-03T19:22:19+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -26,6 +25,26 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-ocom6bohjq7l",
+   "titre": "Cloudflare : Network Performance Issues in Dallas and Amsterdam",
+   "type": "incident_amont",
+   "debut": "2026-12-03T18:25+00:00",
+   "fin": null,
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
+     "titre": "Network Performance Issues in Dallas and Amsterdam"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-24in41ymi5yy",
    "titre": "Cloudflare : Cloudflare Workers API Availabiity",
@@ -163,16 +182,16 @@
  ],
  "ecartes_pages_de_statut": [
   {
-   "titre": "Cloudflare : Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
-   "debut": "2026-12-03T11:12+00:00",
-   "raison": "service non utilisé par nos fournisseurs",
-   "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j"
-  },
-  {
    "titre": "Cloudflare : Network Performance Issues in Dallas–Fort Worth",
    "debut": "2026-12-02T18:57+00:00",
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj"
+  },
+  {
+   "titre": "Cloudflare : Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
+   "debut": "2026-12-03T11:12+00:00",
+   "raison": "service non utilisé par nos fournisseurs",
+   "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j"
   },
   {
    "titre": "Cloudflare : Network Performance Issues in Istanbul, Turkey",
@@ -252,5 +271,14 @@
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
