@@ -1,0 +1,185 @@
+{
+  "_regles": "Le comparateur IRIS : des faits sur chaque fournisseur, chacun avec sa source, validés par la rédaction dans la feuille « faits à valider ». Seules les lignes « Validé par IRIS » vont ici. Pas de note d'intelligence : on évalue si une entreprise peut compter sur un fournisseur et garder la main. La fiabilité vient en direct de la sonde (champ sonde = id dans donnees/meteo.json). Lu en direct par le site.",
+  "mis_a_jour": "2026-12-03",
+  "fournisseurs": [
+    {
+      "nom": "OpenAI",
+      "siege": "États-Unis",
+      "origine": "us",
+      "donnees_ue": "Oui, sur demande : projets « Europe » (eu.api.openai.com), pour les clients éligibles. +10 % sur les modèles récents.",
+      "loi": "Cloud Act (société américaine)",
+      "ouverts": "Oui (gpt-oss)",
+      "api": "Oui (c'est la référence)",
+      "mercato": "+2 / −3",
+      "remarque": "Fin de service de GPT-5 et o3 le 11 décembre (préavis de 6 mois).",
+      "sources": [
+        {
+          "titre": "OpenAI, résidence des données",
+          "url": "https://developers.openai.com/api/docs/guides/data-residency"
+        },
+        {
+          "titre": "Google Cloud, modèles ouverts (gpt-oss)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency"
+        }
+      ]
+    },
+    {
+      "nom": "Google",
+      "siege": "États-Unis",
+      "origine": "us",
+      "donnees_ue": "Oui : Vertex AI, multi-région UE (Paris, Francfort, Pays-Bas…).",
+      "loi": "Cloud Act (société américaine)",
+      "ouverts": "Oui (Gemma)",
+      "api": "Oui (point d'accès compatible OpenAI)",
+      "mercato": "+1",
+      "sources": [
+        {
+          "titre": "Google Cloud, résidence des données",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency"
+        },
+        {
+          "titre": "Google, compatibilité OpenAI",
+          "url": "https://ai.google.dev/gemini-api/docs/openai"
+        },
+        {
+          "titre": "Google, conditions de Gemma",
+          "url": "https://ai.google.dev/gemma/terms"
+        }
+      ]
+    },
+    {
+      "nom": "DeepSeek",
+      "siege": "Chine",
+      "origine": "cn",
+      "donnees_ue": "Non : données stockées en Chine, selon sa politique de confidentialité.",
+      "loi": "Lois chinoises",
+      "ouverts": "Oui",
+      "api": "Oui (formats OpenAI et Anthropic)",
+      "mercato": "—",
+      "remarque": "Ses modèles ouverts peuvent tourner chez un hébergeur européen : les données ne partent alors pas en Chine.",
+      "sources": [
+        {
+          "titre": "DeepSeek, politique de confidentialité",
+          "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy-2025-02-14.html"
+        },
+        {
+          "titre": "DeepSeek, documentation API",
+          "url": "https://api-docs.deepseek.com/"
+        },
+        {
+          "titre": "Google Cloud, modèles ouverts (DeepSeek)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency"
+        }
+      ]
+    },
+    {
+      "nom": "Qwen (Alibaba)",
+      "siege": "Chine",
+      "origine": "cn",
+      "donnees_ue": "Oui : région Francfort, mode « UE » (calcul limité à l'UE).",
+      "loi": "Lois chinoises (société chinoise)",
+      "ouverts": "Oui (licence Apache 2.0 pour plusieurs modèles)",
+      "api": "Oui (« compatible-mode »)",
+      "mercato": "+1",
+      "sources": [
+        {
+          "titre": "Alibaba Cloud, régions Model Studio",
+          "url": "https://www.alibabacloud.com/help/en/model-studio/regions"
+        },
+        {
+          "titre": "Alibaba Cloud, Model Studio",
+          "url": "https://alibabacloud.com/help/en/model-studio"
+        },
+        {
+          "titre": "eWeek, Qwen3.8-27B sous Apache 2.0",
+          "url": "https://www.eweek.com/news/alibaba-qwen3-8-27b-license-apac-china/"
+        }
+      ]
+    },
+    {
+      "nom": "Mistral AI",
+      "siege": "France",
+      "origine": "eu",
+      "sonde": "mistral",
+      "donnees_ue": "Oui, par défaut : hébergé en Europe. Point d'accès UE (api.eu.mistral.ai).",
+      "loi": "Aucune connue (société française)",
+      "ouverts": "Oui (licence Apache 2.0)",
+      "api": "Pas annoncée par Mistral (outil propre)",
+      "mercato": "+2 / −2",
+      "remarque": "Aussi distribué via Azure, Google Cloud et AWS.",
+      "sources": [
+        {
+          "titre": "Mistral, La Plateforme",
+          "url": "https://www.mistral.ai/products/la-plateforme"
+        },
+        {
+          "titre": "Mistral, inférence régionale",
+          "url": "https://docs.mistral.ai/inference/regional-inference"
+        },
+        {
+          "titre": "Mistral, lancement de Mistral 3",
+          "url": "https://mistral.ai/fr/news/mistral-3"
+        }
+      ]
+    },
+    {
+      "nom": "Scaleway",
+      "siege": "France",
+      "origine": "eu",
+      "sonde": "scaleway",
+      "donnees_ue": "Oui : tous les modèles hébergés à Paris.",
+      "loi": "Aucune connue (société française)",
+      "ouverts": "Héberge des modèles ouverts",
+      "api": "Oui",
+      "mercato": "—",
+      "sources": [
+        {
+          "titre": "Scaleway, Generative APIs",
+          "url": "https://www.scaleway.com/fr/generative-apis/"
+        }
+      ]
+    },
+    {
+      "nom": "Cloud Temple",
+      "siege": "France",
+      "origine": "eu",
+      "donnees_ue": "Oui : calculé en France, sur une infrastructure qualifiée SecNumCloud et certifiée HDS.",
+      "loi": "Aucune connue (société française)",
+      "ouverts": "Héberge des modèles ouverts",
+      "api": "Oui (« 100 % compatible OpenAI »)",
+      "mercato": "—",
+      "remarque": "Seul de la liste qualifié SecNumCloud pour l'IA.",
+      "sources": [
+        {
+          "titre": "Cloud Temple, LLMaaS",
+          "url": "https://www.cloud-temple.com/en/large-language-model-as-a-service-llmaas/"
+        },
+        {
+          "titre": "Cloud Temple, architecture LLMaaS",
+          "url": "https://cloud-temple.github.io/docs/en/llmaas/concepts"
+        }
+      ]
+    },
+    {
+      "nom": "STACKIT (groupe Schwarz)",
+      "siege": "Allemagne",
+      "origine": "eu",
+      "donnees_ue": "Oui : centres de données en Allemagne et en Autriche.",
+      "loi": "Aucune connue (société allemande)",
+      "ouverts": "Héberge des modèles ouverts",
+      "api": "Oui",
+      "mercato": "—",
+      "remarque": "Groupe Lidl. Héberge aussi PhariaAI d'Aleph Alpha.",
+      "sources": [
+        {
+          "titre": "STACKIT, IA et LLM",
+          "url": "https://stackit.com/en/learn/knowledge/llm"
+        },
+        {
+          "titre": "STACKIT, FAQ AI Model Serving",
+          "url": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/faq/"
+        }
+      ]
+    }
+  ]
+}

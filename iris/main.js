@@ -410,9 +410,9 @@ try { savedPlan = localStorage.getItem("iris-plan") || "standard"; } catch (e) {
 setPlan(savedPlan);
 
 /* ---------- Navigation par onglets (hash) ---------- */
-const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide"];
+const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "comparateur", "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide"];
 // Les trois familles d'Iris (et le compte) : sert au menu du téléphone, qui ne montre que la famille ouverte.
-const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte",
+const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte", comparateur: "raconte",
   meteo: "anticipe", alertes: "anticipe", indicateurs: "anticipe", rapports: "anticipe", talk: "anticipe",
   profil: "compte", methode: "compte", aide: "compte" };
 // Compte une lecture d'article pour le tableau de pilotage (une fois par article et par visite, sans rien
@@ -1765,14 +1765,114 @@ function rendrePoint(d, resultats) {
     <p class="pv-info">Avis des lecteurs d'Iris. Ce n'est pas un sondage représentatif : seuls ceux qui le veulent votent.</p>`;
 }
 
+/* ---------- Côté fournisseurs (dans le tableau complet du mercato, réservé aux membres) ----------
+   Ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises (iris/fournisseurs.json,
+   lu en direct). Jamais un lancement de produit. Les non-membres voient le titre et une annonce floutée. */
+const CF_ETIQUETTES = { prix: "Prix", fin: "Fin de service", donnees: "Données", alliance: "Alliance", confiance: "Confiance" };
+const CF_FLECHE = '<svg class="cf-fleche" viewBox="0 0 22 16" aria-hidden="true"><path d="M1 8h19M13.5 1.5L20 8l-6.5 6.5"/></svg>';
+function annoncesFournisseurs(f, jour = new Date()) {
+  const auj = jour.toISOString().slice(0, 10);
+  const a = ((f && f.annonces) || []).filter((x) => x && x.qui && x.fait && x.source && x.source.url);
+  const avenir = a.filter((x) => x.date > auj).sort((p, q) => p.date.localeCompare(q.date));
+  const passees = a.filter((x) => x.date <= auj).sort((p, q) => q.date.localeCompare(p.date));
+  return [...avenir, ...passees].slice(0, 10);
+}
+function dateCf(iso) {
+  const [a, m, j] = String(iso).split("-").map(Number);
+  return j && MOIS[m - 1] ? `${j === 1 ? "1<sup>er</sup>" : j} ${MOIS[m - 1]}` : "";
+}
+function rendreFournisseurs(f, jour = new Date()) {
+  const liste = annoncesFournisseurs(f, jour);
+  if (!liste.length) return "";
+  const auj = Date.parse(jour.toISOString().slice(0, 10));
+  const ligne = (x) => {
+    const j = Math.round((Date.parse(x.date) - auj) / 864e5);
+    return `<article class="cf-ligne" data-cf-etiquette="${htmlSur(x.etiquette)}">
+      <div class="cf-quand"><p class="cf-date">${dateCf(x.date)}</p><span class="cf-tag">${htmlSur(CF_ETIQUETTES[x.etiquette] || x.etiquette)}</span>${j > 0 && j <= 60 ? `<span class="cf-jours">J−${j}</span>` : ""}</div>
+      <div class="cf-corps"><div class="cf-haut"><div><h3 class="cf-qui">${htmlSur(x.qui)}</h3><p class="cf-fait">${htmlSur(x.fait)}</p></div>
+        <a class="cf-ouvrir" href="${htmlSur(x.source.url)}" target="_blank" rel="noopener" aria-label="Lire la source : ${htmlSur(x.source.media)}"><svg viewBox="0 0 10 14" aria-hidden="true"><path d="M2.5 2l5 5-5 5"/></svg></a></div>
+        ${x.pour ? `<p class="cf-pour">${CF_FLECHE}<span><b>Pour les entreprises.</b> ${htmlSur(x.pour)}</span></p>` : ""}
+        <p class="cf-source">Source : ${htmlSur(x.source.media)}</p></div>
+    </article>`;
+  };
+  const etiquettes = Object.keys(CF_ETIQUETTES).map((k) => `<button type="button" class="cf-filtre" data-cf-filtre="${k}" aria-pressed="false">${CF_ETIQUETTES[k]}</button>`).join("");
+  return `<section class="cf" aria-labelledby="cf-titre">
+    <div class="cf-image" aria-hidden="true"></div>
+    <div class="cf-entete">
+      <p class="cf-sur">Le mercato de l'IA <span aria-hidden="true"></span></p>
+      <h2 class="cf-titre" id="cf-titre">Côté<br/>fournisseurs</h2>
+      <p class="cf-chapo">Ce qui change chez ceux qui vendent l'IA, et ce que <mark>ça change pour les entreprises</mark> dans les prochaines semaines.</p>
+    </div>
+    <div data-acces="plus">
+      <div class="cf-filtres" role="group" aria-label="Filtrer par type de changement">${etiquettes}</div>
+      <div class="cf-liste">${liste.map(ligne).join("")}</div>
+      <p class="cf-vide" hidden>Rien de ce type pour l'instant.</p>
+      <div class="cf-pied"><span>${liste.length > 1 ? `Les ${liste.length} dernières annonces` : "La dernière annonce"}</span></div>
+      <p class="cf-regle">Jamais de lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Chaque annonce est vérifiée à sa source.</p>
+    </div>
+    <div data-acces="sans-plus">
+      <div class="cf-liste cf-floue" aria-hidden="true">${ligne(liste[0])}</div>
+      <div class="cf-membre"><p>Réservé aux membres d'Iris : chaque changement chez les fournisseurs d'IA, et ce qu'il change pour vous.</p>
+        <button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Membre</button></div>
+    </div>
+  </section>`;
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-cf-filtre]");
+  if (!b) return;
+  const cf = b.closest(".cf"), actif = b.getAttribute("aria-pressed") !== "true";
+  cf.querySelectorAll("[data-cf-filtre]").forEach((x) => x.setAttribute("aria-pressed", String(x === b && actif)));
+  let vus = 0;
+  cf.querySelectorAll("[data-acces='plus'] .cf-ligne").forEach((l) => { const ok = !actif || l.dataset.cfEtiquette === b.dataset.cfFiltre; l.hidden = !ok; vus += ok ? 1 : 0; });
+  cf.querySelector(".cf-vide").hidden = vus > 0;
+});
+
+
+/* ---------- Sur qui compter ? Le comparateur des fournisseurs (#comparateur, réservé aux membres) ----------
+   Les faits viennent d'iris/comparateur.json (lignes validées par la rédaction), la fiabilité de la sonde en direct. */
+function carteComparateur(f, meteo) {
+  const m = f.sonde && meteo ? (meteo.fournisseurs || []).find((x) => x.id === f.sonde) : null;
+  const dispo = m && m.disponibilite ? m.disponibilite["30j"] : null;
+  const fiab = dispo != null ? `<b>${String(Math.round(dispo * 10) / 10).replace(".", ",")} %</b> sur 30 jours <span class="cp-mesure">mesuré par IRIS</span>` : '<span class="cp-gris">pas encore mesuré par IRIS</span>';
+  const ligne = (t, v) => `<div class="cp-ligne"><dt>${t}</dt><dd>${v}</dd></div>`;
+  const ORIG = { eu: "Europe", us: "États-Unis", cn: "Chine" };
+  return `<article class="cp-carte" data-origine="${htmlSur(f.origine)}" data-sonde="${f.sonde ? "1" : ""}">
+    <div class="cp-tete"><h3 class="cf-qui">${htmlSur(f.nom)}</h3><span class="cf-tag">${htmlSur(f.siege)}</span></div>
+    <dl class="cp-faits">${ligne("Fiabilité", fiab)}${ligne("Données en Europe", htmlSur(f.donnees_ue))}${ligne("Loi étrangère possible", htmlSur(f.loi))}${ligne("Modèles ouverts", htmlSur(f.ouverts))}${ligne("API standard", htmlSur(f.api))}${ligne("Mercato", htmlSur(f.mercato || "—"))}</dl>
+    ${f.remarque ? `<p class="cf-pour">${CF_FLECHE}<span>${htmlSur(f.remarque)}</span></p>` : ""}
+    <p class="cf-source">Sources : ${(f.sources || []).map((s) => `<a href="${htmlSur(s.url)}" target="_blank" rel="noopener">${htmlSur(s.titre)}</a>`).join(" · ")}</p>
+  </article>`;
+}
+(function comparateur() {
+  const grille = document.getElementById("cp-grille");
+  if (!grille) return;
+  Promise.all([frais("comparateur.json").then((r) => (r.ok ? r.json() : null)).catch(() => null), lire("meteo.json")]).then(([d, meteo]) => {
+    const liste = ((d && d.fournisseurs) || []).filter((f) => f && f.nom && (f.sources || []).length);
+    if (!liste.length) { grille.innerHTML = '<p class="muted">Le comparateur arrive bientôt.</p>'; return; }
+    grille.innerHTML = liste.map((f) => carteComparateur(f, meteo)).join("");
+    const apercu = document.getElementById("cp-apercu");
+    if (apercu) apercu.innerHTML = carteComparateur(liste[0], meteo);
+    const maj = d.mis_a_jour ? new Date(d.mis_a_jour + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }) : "";
+    document.getElementById("cp-pied").textContent = `${liste.length} fournisseurs, faits vérifiés et validés par la rédaction${maj ? ` le ${maj}` : ""}. D'autres arrivent au fil des vérifications. Fiabilité : sonde IRIS, un appel par fournisseur à chaque passage.`;
+  });
+  document.getElementById("cp-filtres").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-cp]");
+    if (!b) return;
+    document.querySelectorAll("#cp-filtres [data-cp]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    const f = b.dataset.cp;
+    grille.querySelectorAll(".cp-carte").forEach((c) => { c.hidden = !(f === "tous" || (f === "sonde" ? c.dataset.sonde === "1" : c.dataset.origine === f)); });
+  });
+})();
+
 (function mercato() {
   const el = document.querySelector("[data-mercato]");
   const ecran = document.getElementById("mercato-complet");
   if (!el) return;
-  let donnees = null;
+  let donnees = null, fournisseurs = null;
+  const pf = frais("fournisseurs.json").then((r) => (r.ok ? r.json() : null)).then((f) => { fournisseurs = f; }).catch(() => {});
   const ouvrir = () => {
     if (!ecran || !donnees) return;
-    document.getElementById("mxc-contenu").innerHTML = rendreMercato(donnees, true);
+    document.getElementById("mxc-contenu").innerHTML = rendreMercato(donnees, true) + rendreFournisseurs(fournisseurs);
     ecran.hidden = false; document.body.style.overflow = "hidden";
     ecran.querySelector("[data-fermer-mercato]").focus();
   };
@@ -1829,7 +1929,7 @@ function rendrePoint(d, resultats) {
     // Depuis une notification du mercato : /?mercato=1#une ouvre le tableau complet.
     const q = new URLSearchParams(location.search);
     if (q.get("point") === "1") ouvrirPoint();          // la notification du vendredi
-    else if (q.get("mercato") === "1") ouvrir();
+    else if (q.get("mercato") === "1") pf.finally(ouvrir);
   }).catch(() => {});
 })();
 
@@ -2244,4 +2344,4 @@ const TALK = (function talk() {
 // Les articles publiés arrivent après : on refait la réponse quand on ouvre la page.
 window.addEventListener("hashchange", () => { if (location.hash === "#talk" && TALK) TALK.rendre(); });
 
-if (typeof module !== "undefined") module.exports = { rendreMercato, rendrePoint, rendreBarre, idMercato, deLaSemaine };
+if (typeof module !== "undefined") module.exports = { rendreMercato, rendreFournisseurs, carteComparateur, annoncesFournisseurs, rendrePoint, rendreBarre, idMercato, deLaSemaine };

@@ -23,7 +23,7 @@
   <link rel="alternate" type="application/rss+xml" title="Iris · les nouveaux articles" href="flux.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,800..900;1,62..125,900&family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800;1,900&family=Barlow:wght@400;500;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="preload" href="assets/fonts/roboto-slab-900.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -125,6 +125,7 @@
     <div class="famille" data-famille="raconte" role="group" aria-labelledby="fam-raconte">
       <p class="famille-nom" id="fam-raconte"><svg class="famille-ico" viewBox="0 0 30 26" aria-hidden="true"><path d="M5 1h20a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4H12l-7 5.5V20a4 4 0 0 1-4-4V5a4 4 0 0 1 4-4z"/><circle class="yeux" cx="10.5" cy="10.5" r="2.6"/><circle class="yeux" cx="19.5" cy="10.5" r="2.6"/></svg><span>IRIS <em>raconte</em></span></p>
       <a href="#plus" data-view="plus" class="tab-plus">Le Récit de la semaine</a>
+      <a href="#comparateur" data-view="comparateur">Sur qui compter ?</a>
     </div>
     <div class="famille famille-premium" data-famille="anticipe" role="group" aria-labelledby="fam-anticipe">
       <p class="famille-nom" id="fam-anticipe"><span class="famille-ico famille-rond" aria-hidden="true"></span><span>IRIS <em>anticipe</em></span> <i class="prem">Premium</i></p>
@@ -429,6 +430,32 @@
   </div>
   <div class="report-list" id="rapports-liste"><p class="muted">Chargement des rapports…</p></div>
   <p class="rule">Les dossiers aident à documenter la surveillance d'un prestataire (DORA, NIS2). Ils ne remplacent ni une évaluation des risques, ni un audit, ni un avis juridique.</p>
+</section>
+
+<!-- ================= SUR QUI COMPTER ? Le comparateur des fournisseurs (iris/comparateur.json, réservé aux membres) ================= -->
+<section class="view" id="view-comparateur" data-view="comparateur">
+  <div class="cp">
+    <p class="cf-sur">Iris · le comparateur <span aria-hidden="true"></span></p>
+    <h2 class="cf-titre">Sur qui<br/>compter ?</h2>
+    <p class="cp-chapo">Des faits sur chaque fournisseur d'IA, chacun avec sa source : <mark>garder ses données en Europe, pouvoir partir, et que ça marche.</mark></p>
+    <aside class="cp-note"><p class="cp-note-tit">Note</p><p>IRIS ne vend aucune IA et n'est payé par aucun fournisseur. On ne note pas l'intelligence des modèles : on regarde si une entreprise peut compter sur un fournisseur, et si elle garde la main. La fiabilité vient de notre sonde, le reste de sources publiques vérifiées.</p></aside>
+    <div data-acces="plus">
+      <div class="cf-filtres" role="group" aria-label="Filtrer les fournisseurs" id="cp-filtres">
+        <button type="button" class="cf-filtre" data-cp="tous" aria-pressed="true">Tous</button>
+        <button type="button" class="cf-filtre" data-cp="eu" aria-pressed="false">Europe</button>
+        <button type="button" class="cf-filtre" data-cp="us" aria-pressed="false">États-Unis</button>
+        <button type="button" class="cf-filtre" data-cp="cn" aria-pressed="false">Chine</button>
+        <button type="button" class="cf-filtre" data-cp="sonde" aria-pressed="false">Mesurés par IRIS</button>
+      </div>
+      <div class="cp-grille" id="cp-grille"><p class="muted">Chargement…</p></div>
+      <p class="cp-pied" id="cp-pied"></p>
+    </div>
+    <div data-acces="sans-plus">
+      <div class="cp-grille cf-floue" aria-hidden="true" id="cp-apercu"></div>
+      <div class="cf-membre"><p>Réservé aux membres d'Iris : le comparateur des fournisseurs d'IA, fait par fait, avec les sources.</p>
+        <button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Membre</button></div>
+    </div>
+  </div>
 </section>
 
 <!-- ================= TALK TO MY IRIS DATA : une question, une réponse en tableau de bord ================= -->

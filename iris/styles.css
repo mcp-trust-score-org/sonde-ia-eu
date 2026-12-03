@@ -1465,3 +1465,76 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
   .barre-bas a[aria-current="page"] .yeux { fill: var(--yellow); }
   body { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
 }
+
+/* ---------- Côté fournisseurs (dans le tableau complet du mercato) : le design d'Emmanuelle ----------
+   Fond crème, cavalier sur le rond jaune, titre Archivo noir penché et serré, textes en Inter. */
+.cf { position: relative; overflow: hidden; margin: 6px 16px 18px; padding: 22px 20px 18px; background: #F7F1E9; color: #0A0A0A; border-radius: 16px; font-family: Inter, Barlow, sans-serif; }
+.cf-image { position: absolute; top: 2px; right: 0; width: 46%; max-width: 270px; aspect-ratio: 427 / 406; background: url(assets/photos/cavalier.jpg) center / 100% 100% no-repeat;
+  -webkit-mask-image: linear-gradient(to top, transparent 0, #000 22%); mask-image: linear-gradient(to top, transparent 0, #000 22%); }
+.cf-entete { position: relative; }
+.cf-sur { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 13px; font-weight: 500; letter-spacing: .02em; text-transform: uppercase; }
+.cf-sur span { width: 22px; height: 3px; background: #FFCC00; border-radius: 2px; }
+.cf-titre { color: #0A0A0A; margin: 0; font-family: Archivo, "Barlow Condensed", sans-serif; font-style: italic; font-stretch: 72%; font-weight: 900; font-size: clamp(34px, 8vw, 48px); line-height: .93; text-transform: uppercase; letter-spacing: -.01em; }
+.cf-chapo { max-width: 56%; margin: 12px 0 16px; font-size: 15px; line-height: 1.4; }
+.cf-chapo mark { background: #FFCC00; color: #0A0A0A; font-weight: 700; padding: 0 4px; border-radius: 3px; }
+.cf-filtres { position: relative; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.cf-filtre { border: 1.6px solid #0A0A0A; border-radius: 99px; background: transparent; color: #0A0A0A; padding: 5px 13px; font-family: Archivo, "Barlow Condensed", sans-serif; font-stretch: 80%; font-weight: 800; font-size: 14px; text-transform: uppercase; cursor: pointer; }
+.cf-filtre[aria-pressed="true"] { background: #0A0A0A; color: #FFCC00; }
+.cf-liste { position: relative; border-top: 1.4px solid #0A0A0A; }
+.cf-ligne { display: grid; grid-template-columns: 86px 1fr; padding: 16px 0; border-top: 1px solid #D9D1C2; }
+.cf-liste .cf-ligne:first-child { border-top: 0; }
+.cf-quand { padding-right: 12px; margin-right: 14px; border-right: 1px solid #3A3631; }
+.cf-date { margin: 0 0 7px; font-size: 14px; font-weight: 600; text-transform: uppercase; }
+.cf-date sup { font-size: .62em; }
+.cf-tag { display: inline-block; background: #FFCC00; padding: 4px 7px; border-radius: 5px; font-family: Archivo, "Barlow Condensed", sans-serif; font-stretch: 78%; font-weight: 900; font-size: 14px; line-height: 1.05; text-transform: uppercase; }
+.cf-jours { display: inline-block; margin-top: 7px; background: #E5484D; color: #fff; padding: 2px 7px; border-radius: 5px; font-family: Archivo, "Barlow Condensed", sans-serif; font-stretch: 80%; font-weight: 800; font-size: 13px; }
+.cf-haut { display: flex; gap: 12px; align-items: flex-start; }
+.cf-haut > div { flex: 1; min-width: 0; }
+.cf-qui { color: #0A0A0A; margin: 0 0 3px; font-family: Archivo, "Barlow Condensed", sans-serif; font-stretch: 82%; font-weight: 900; font-size: 22px; line-height: 1; text-transform: uppercase; }
+.cf-fait { margin: 0; font-size: 15px; line-height: 1.38; color: #1E1C1A; }
+.cf-ouvrir { flex-shrink: 0; align-self: center; width: 34px; height: 34px; border: 1.6px solid #0A0A0A; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: #FFFDF8; }
+.cf-ouvrir svg { width: 10px; height: 14px; fill: none; stroke: #0A0A0A; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.cf-pour { display: flex; gap: 9px; margin: 10px 0 0; padding: 9px 11px; background: #FBE7A4; border-radius: 7px; font-size: 14px; line-height: 1.4; color: #1E1C1A; }
+.cf-pour b { color: #0A0A0A; }
+.cf-fleche { flex-shrink: 0; width: 20px; height: 14px; margin-top: 3px; fill: none; stroke: #0A0A0A; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.cf-source { margin: 7px 0 0; font-size: 12px; color: #6B655C; }
+.cf-vide { margin: 14px 0; font-size: 14px; color: #6B655C; }
+.cf-pied { display: flex; justify-content: space-between; padding-top: 12px; border-top: 1.4px solid #0A0A0A; font-size: 14px; }
+.cf-regle { margin: 10px 0 0; font-size: 12px; line-height: 1.45; color: #6B655C; }
+.cf-floue { filter: blur(5px); pointer-events: none; user-select: none; }
+.cf-membre { position: relative; margin-top: 10px; padding: 14px; background: #0A0A0A; color: #F7F1E9; border-radius: 10px; font-size: 14px; line-height: 1.45; }
+.cf-membre p { margin: 0 0 10px; }
+@media (max-width: 520px) {
+  .cf { margin: 6px 10px 14px; padding: 18px 15px 14px; }
+  .cf-image { width: 44%; }
+  .cf-titre { font-size: 32px; }
+  .cf-chapo { max-width: 54%; font-size: 13.5px; }
+  .cf-ligne { grid-template-columns: 82px 1fr; }
+  .cf-quand { padding-right: 9px; margin-right: 11px; }
+  .cf-tag { font-size: 12.5px; }
+  .cf-qui { font-size: 19px; }
+  .cf-fait { font-size: 13.5px; }
+  .cf-pour { font-size: 13px; }
+  .cf-filtre { font-size: 12.5px; padding: 4px 11px; }
+}
+
+/* ---------- Sur qui compter ? (#comparateur) : même style que Côté fournisseurs ---------- */
+.cp { background: #F7F1E9; color: #0A0A0A; border-radius: 18px; padding: 28px 28px 22px; font-family: Inter, Barlow, sans-serif; max-width: 1100px; }
+.cp-chapo { margin: 12px 0 14px; font-size: 16px; line-height: 1.45; max-width: 640px; }
+.cp-chapo mark { background: #FFCC00; color: #0A0A0A; font-weight: 700; padding: 0 4px; border-radius: 3px; }
+.cp-note { border-left: 4px solid #FFCC00; background: #FFFDF8; padding: 10px 14px; margin: 0 0 16px; max-width: 760px; font-size: 14px; line-height: 1.45; }
+.cp-note p { margin: 0; }
+.cp-note .cp-note-tit { margin-bottom: 4px; font-family: Archivo, "Barlow Condensed", sans-serif; font-stretch: 80%; font-weight: 900; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #8A6D00; }
+.cp-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+.cp-carte { background: #FFFDF8; border: 1.6px solid #0A0A0A; border-radius: 12px; padding: 14px 16px; }
+.cp-carte[hidden] { display: none; }
+.cp-tete { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
+.cp-faits { margin: 0; }
+.cp-ligne { display: grid; grid-template-columns: 120px 1fr; gap: 10px; padding: 6px 0; border-top: 1px solid #E4DCCD; font-size: 13.5px; line-height: 1.4; }
+.cp-ligne dt { color: #5E574D; }
+.cp-ligne dd { margin: 0; color: #1E1C1A; }
+.cp-mesure { display: inline-block; margin-left: 4px; background: #FFCC00; font-size: 11px; font-weight: 700; padding: 0 5px; border-radius: 4px; }
+.cp-gris { color: #8A8276; }
+.cp-carte .cf-source a { color: #0A0A0A; }
+.cp-pied { margin: 14px 0 0; font-size: 12.5px; color: #6B655C; }
+@media (max-width: 520px) { .cp { padding: 20px 15px 16px; border-radius: 14px; } .cp-ligne { grid-template-columns: 1fr; gap: 2px; } }
