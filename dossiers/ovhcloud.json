@@ -4,19 +4,19 @@
     "nom": "OVHcloud AI Endpoints",
     "pays": "FR"
   },
-  "genere_le": "2026-12-03T03:16:27+00:00",
+  "genere_le": "2026-12-04T04:48:54+00:00",
   "periode": {
     "debut": "2026-11-15T19:39:19+00:00",
-    "fin": "2026-12-03T03:16:27+00:00"
+    "fin": "2026-12-04T04:48:54+00:00"
   },
   "performance": [
     {
       "modele": "gpt-oss-120b",
-      "appels": 103,
-      "disponibilite_pct": 87.38,
-      "ttft_median_ms": 833,
-      "ttft_p95_ms": 1268,
-      "heures_avec_echec": 12,
+      "appels": 125,
+      "disponibilite_pct": 88.0,
+      "ttft_median_ms": 789,
+      "ttft_p95_ms": 1393,
+      "heures_avec_echec": 14,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
         "anonyme"
@@ -24,10 +24,10 @@
     },
     {
       "modele": "llama-3.3-70b",
-      "appels": 101,
-      "disponibilite_pct": 98.02,
-      "ttft_median_ms": 854,
-      "ttft_p95_ms": 83671,
+      "appels": 122,
+      "disponibilite_pct": 98.36,
+      "ttft_median_ms": 835,
+      "ttft_p95_ms": 36396,
       "heures_avec_echec": 2,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -36,10 +36,10 @@
     },
     {
       "modele": "mistral-small-3.2",
-      "appels": 102,
+      "appels": 123,
       "disponibilite_pct": 100.0,
-      "ttft_median_ms": 545,
-      "ttft_p95_ms": 16975,
+      "ttft_median_ms": 351,
+      "ttft_p95_ms": 9539,
       "heures_avec_echec": 0,
       "plus_longue_serie_echecs_h": 0,
       "offres": [
@@ -48,7 +48,7 @@
     }
   ],
   "reseau": {
-    "dernier_releve": "2026-12-03T03:03:44+00:00",
+    "dernier_releve": "2026-12-04T04:36:11+00:00",
     "point_de_mesure": "GitHub Actions (runner hébergé, région non garantie)",
     "verdict": "ue_observe",
     "constats": [
@@ -77,14 +77,14 @@
     {
       "modele": "llama-3.3-70b",
       "empreintes": 32,
-      "derniere_similarite": 0.5799,
+      "derniere_similarite": 0.625,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "mistral-small-3.2",
       "empreintes": 32,
-      "derniere_similarite": 0.5829,
+      "derniere_similarite": 0.7273,
       "alertes": [
         {
           "horodatage": "2026-11-21T16:43:28+00:00",
@@ -163,8 +163,8 @@
           "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
         },
         {
-          "horodatage": "2026-12-03T03:08:01+00:00",
-          "raison": "similarité 0.58 sous la variation normale (médiane 1.00, limite 0.96)"
+          "horodatage": "2026-12-04T04:40:27+00:00",
+          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
         }
       ],
       "changements_identifiant": []
@@ -277,6 +277,10 @@
     },
     {
       "manifeste": "2026-12-02.json",
+      "ancrage_ots": true
+    },
+    {
+      "manifeste": "2026-12-03.json",
       "ancrage_ots": true
     }
   ],

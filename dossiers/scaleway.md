@@ -1,6 +1,6 @@
 # Dossier de surveillance – Scaleway Generative APIs
 
-Période : 2026-11-15 → 2026-12-03 · généré le 2026-12-03 03:16 UTC
+Période : 2026-11-15 → 2026-12-04 · généré le 2026-12-04 04:48 UTC
 
 > Ce dossier rassemble des mesures externes indépendantes. Il aide à documenter la surveillance d'un prestataire TIC ; il ne constitue ni une évaluation des risques de l'entité, ni un audit, ni un avis juridique. Les correspondances réglementaires sont indicatives.
 
@@ -30,7 +30,7 @@ Aucune mesure sur la période.
 
 ## 2. Chemin réseau observé
 
-**Constat au 2026-12-03 : Entrées réseau opérées et localisées dans l'UE/EEE**
+**Constat au 2026-12-04 : Entrées réseau opérées et localisées dans l'UE/EEE**
 
 - Toutes les entrées réseau observées sont opérées et localisées dans l'UE/EEE
 
@@ -50,5 +50,5 @@ Pas encore d'empreinte.
 
 ## 5. Preuves horodatées
 
-14 manifestes quotidiens sur la période, dont 14 ancrés via OpenTimestamps.
+15 manifestes quotidiens sur la période, dont 15 ancrés via OpenTimestamps.
 Méthode de vérification : voir `sonde/horodatage.py`.

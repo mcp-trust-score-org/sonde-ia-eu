@@ -1,0 +1,1155 @@
+{
+ "date": "2026-12-04",
+ "genere_le": "2026-12-04T04:50:33+00:00",
+ "statut": "a_relire",
+ "propositions": [
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "evenement_id": "cloudflare-2t8v134lo6g8",
+   "tag_interne": "Aucune anomalie",
+   "score": 9.6,
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/reseau.jpg",
+   "article": {
+    "tag": "Réseau",
+    "title": "Des problèmes de performance réseau à Helsinki.<br/>Mistral n'a enregistré <mark>Aucune anomalie mesurée</mark>.",
+    "chapo": "Le 4 décembre 2026, Cloudflare a signalé des difficultés de performance sur son réseau à Helsinki. Le trafic de Mistral, qui transite par ce fournisseur, était concerné. Pourtant, notre sonde n’a détecté aucun impact sur les services de Mistral.",
+    "fait": [
+     "Le statut de Cloudflare indique des perturbations de performance réseau à Helsinki depuis 1 h 18 jusqu’à la fin de la journée.",
+     "Ces incidents peuvent ralentir les échanges pour les services dépendant de ce point d’accès."
+    ],
+    "consequence": [
+     "Notre suivi montre que Mistral n’a enregistré aucune anomalie durant l’incident.",
+     "Cela rappelle que la visibilité d’un problème dépend de la capacité de mesure du client."
+    ],
+    "lien": [
+     "Plus de détails sur l’incident sont disponibles sur le site de Cloudflare.",
+     "Cette situation vous amène-t-elle à reconsidérer la chaîne de dépendance de vos services ?"
+    ],
+    "une_mini": {
+     "fait": "Cloudflare signale des problèmes de performance réseau à Helsinki le 4 décembre 2026.",
+     "consequence": "Mistral n’a détecté aucune anomalie mesurée durant l’incident.",
+     "dependance": "L’incident montre que la dépendance à un intermédiaire ne garantit pas toujours la visibilité d’un problème."
+    },
+    "sources": [
+     {
+      "label": "Network Performance Issues in Helsinki",
+      "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8"
+     }
+    ],
+    "a_verifier": [
+     "Vérifier si d’autres fournisseurs utilisant Cloudflare ont été impactés."
+    ]
+   },
+   "fiche": {
+    "evenement": "Cloudflare : Network Performance Issues in Helsinki",
+    "type": "incident_amont",
+    "debut": "vendredi 4 décembre, 1 h 18",
+    "fin": "vendredi 4 décembre, 23 h 59",
+    "fournisseurs_concernes": [
+     "Mistral"
+    ],
+    "pourquoi_ce_fournisseur": "mistral passe(nt) par Cloudflare (chemin réseau relevé)",
+    "mesures_de_la_sonde": [
+     {
+      "fournisseur": "Mistral",
+      "ce_que_la_sonde_a_vu": "Aucune anomalie mesurée chez vos fournisseurs",
+      "anomalies": [],
+      "nombre_de_mesures_pendant_l_evenement": 27,
+      "incident_officiel": false
+     }
+    ],
+    "presse": null,
+    "sources": [
+     {
+      "label": "Network Performance Issues in Helsinki",
+      "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8"
+     }
+    ]
+   },
+   "alertes_charte": [
+    "Titre long (plus de 90 caractères) : deux phrases courtes.",
+    "Le rédacteur signale 1 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
+  },
+  {
+   "rubrique": "tous_connectes",
+   "format": "a_chaud",
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/innovation.jpg",
+   "article": {
+    "tag": "Innovation",
+    "title": "Une peluche qui écoute vos enfants.<br/>Attention à l'<mark>enregistrement permanent</mark>",
+    "chapo": "Le Journal du Geek a présenté la peluche ELO Cat, un jouet en forme de chat doté d’un chatbot et d’un micro intégré, annoncé comme le cadeau de Noël 2026. Ce dispositif promet des conversations interactives, mais il enregistre tout ce qui se dit autour de lui. Cette nouveauté soulève des questions de protection de la vie privée des plus jeunes.",
+    "fait": [
+     "Le Journal du Geek décrit la peluche ELO Cat comme un chat en peluche équipé d’un microphone et d’un chatbot intégré.",
+     "Ce jouet s’inscrit dans la vague croissante des objets connectés destinés aux enfants."
+    ],
+    "consequence": [
+     "En capturant chaque parole, la peluche collecte des données vocales qui sont ensuite traitées via une application mobile.",
+     "Ces enregistrements peuvent être exploités à des fins commerciales ou de profilage, posant un risque pour la vie privée."
+    ],
+    "lien": [
+     "Face à ce constat, il devient essentiel de se demander comment protéger les informations de nos enfants.",
+     "Et vous, avez‑vous déjà confié des données personnelles à un jouet sans le remarquer ?"
+    ],
+    "une_mini": {
+     "fait": "Journal du Geek signale que la peluche ELO Cat enregistre les conversations.",
+     "consequence": "Cette capacité d’enregistrement soulève des questions de vie privée.",
+     "dependance": "Nous dépendons de jouets connectés qui collectent nos données sans que l’on s’en rende compte."
+    },
+    "sources": [
+     {
+      "label": "Journal du Geek – article détaillé",
+      "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/"
+     },
+     {
+      "label": "CNIL – page sur jouets et objets connectés (texte non lu)",
+      "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes"
+     }
+    ],
+    "a_verifier": [
+     "Vérifier le contenu complet de la page CNIL pour confirmer les bonnes pratiques mentionnées.",
+     "Confirmer que la peluche ELO Cat enregistre réellement toutes les conversations (détails techniques).",
+     "Valider la date de publication de l’article du Journal du Geek (2 septembre 2026)."
+    ],
+    "sujet": "Peluche connectée qui enregistre les conversations",
+    "categorie": "innovation",
+    "reflexes_intro": "Voici trois gestes simples pour protéger la vie privée de vos enfants face aux jouets connectés :",
+    "reflexes": [
+     "Avant d’acheter, lisez la notice et désactivez le microphone de la peluche si possible.",
+     "Vérifiez les paramètres de confidentialité de l’application associée et refusez le partage de données inutiles.",
+     "Privilégiez les jouets dont les données sont hébergées en Europe et soumises à la réglementation CNIL."
+    ]
+   },
+   "fiche": {
+    "sujet": "Peluche connectée qui enregistre les conversations",
+    "technologie": "jouet connecté avec IA et application mobile",
+    "preuve": "Journal du Geek – « La peluche à IA … un chatbot dans le ventre, qui écoute et enregistre »",
+    "et_vous": "Et vous, avez‑vous déjà confié des données personnelles à un jouet sans le remarquer ?",
+    "articles_de_presse": [
+     {
+      "titre": "Cette peluche dopée à l'IA qui enregistre tout veut devenir la star de vos enfants, et ce n'est que le début",
+      "media": "Journal du Geek",
+      "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+      "etat": "lu",
+      "texte": "Un chat tout doux, une enceinte sans fil et un chatbot dans le ventre. Avec ELO Cat, Lexibook confirme que la peluche IA sera LE cadeau de Noël 2026.\nDe grands yeux sans doute empruntés au chat bleu de Kpop Hunters, une esthétique mignonne et un enregistreur vocal intégré pour parler avec votre enfant jusqu’au bout de la nuit. Ce n’était qu’une question de temps avant que les jouets boostés à l’IA générative arrivent sur le marché. L’enceinte Compagnon nous en avait offert un aperçu plus tôt cette année. Pour Noël l’IA veut séduire même les plus jeunes, en s’implantant dans des peluches aux airs de Labubu. L’industrie a peut-être trouvé son nouveau filon. En tout cas, JoueClub y croit dur comme fer. Cette semaine, à l’occasion de sa conférence de presse de Noël, le fabricant présentait ELO Cat, le dernier-né de Lexibook. Une boule de poils capable de tout écouter, et de converser sur (presque) tous les sujets avec votre enfant grâce à l’intelligence artificielle.\nDerrière son visage de chat, ELO Cat est le dernier-né de la gamme ELO de Lexibook, marque bien connue des amateurs de jouets électroniques. Le concept est simple, mais prometteur : un compagnon intelligent, qui parle, réagit et répond aux questions grâce à une IA embarquée. La bestiole fait aussi office d’enceinte sans fil, et s’accroche au sac à dos grâce à un porte-clé intégré. Âge conseillé : 5 ans et plus.\nSur le papier, Lexibook a soigné les arguments qui rassurent. La marque a d’ailleurs pris soin de les marteler tout au long de la conférence de presse : contrôle parental via l’application dédiée, apprentissage ludique et sans écran, ajustement automatique du niveau de l’enfant (et donc des réponses de l’IA) en fonction de ses réponses… L’argumentaire veut faire mouche auprès de parents saturés de tablettes. D’autant plus que la peluche, vendue en exclusivité chez JouéClub, promet une sécurité totale avec stockage des données en Allemagne, et pas d’abonnement à la clé.\nSi Lexibook met le paquet, ce n’est pas un hasard. En juin dernier, sa gamme ELO avait remporté le Grand Prix du Jouet 2026 dans la nouvelle catégorie Jouet IA. Une consécration, mais surtout la preuve que les fabricants ont flairé le bon filon. Céline Kern, fraîchement nommée au poste de PDG de JouéClub en est convaincue : l’IA n’a pas vocation à être une mode passagère dans le secteur du jouet. L’intelligence artificielle générative a déjà envahi nos navigateurs, nos moteurs de recherche et nos boîtes mail, il était logique que les enfants soient les prochaines cibles de cette déferlante. Chez la concurrence, Mattel a déjà signé un partenariat avec OpenAI.\nIl faut dire qu’au-delà des inquiétudes parentales (très légitimes) sur la protection de la vie privée, la promesse est alléchante. Un doudou qui raconte des histoires, répond aux interminables questions des enfants et sait presque tout, on a bien envie de signer. Pour les fabricants, c’est aussi un moyen de transformer un produit à 20 € en objet tech à 70 ou 100 €, avec application compagnon et écosystème maison. Lexibook, qui affiche un chiffre d’affaires record de 74 millions d’euros en hausse de 26,3 % sur son dernier exercice, compte bien surfer sur la vague au moment le plus stratégique de l’année.\nReste que’il va falloir montrer patte blanche. Aux États-Unis, le rapport Trouble in Toyland a mis en lumière un jouet dopé à l’IA, capable d’entretenir des conversations sexuellement explicites et de donner des conseils sur des objets dangereux de la maison. En France, la CNIL et la DGCCRF multiplient les mises en garde sur ces jouets connectés qui écoutent, enregistrent et stockent les données.\nLexibook a manifestement anticipé la critique, en insistant sur un fonctionnement possible hors Wi-Fi pour une partie des contenus et sur ses garde-fous parentaux, comme la transcription automatique des conversations, et la possibilité (à venir) de modérer certains sujets et d’être averti en cas d’échange suspicieux. Suffisant pour rassurer ? Pas sûr. Reste qu’à 69,99€, ELO Cat et ses congénères ont toutes les chances de se retrouver sur les listes au Père Noël cette année."
+     },
+     {
+      "titre": "Jouets et objets connectés",
+      "media": "CNIL",
+      "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+      "etat": "texte trop court (article payant ou page protégée ?)",
+      "texte": "De plus en plus d’adultes et d’enfants ont des objets connectés. Face aux risques pour la vie privée, quelles sont les bonnes pratiques pour se protéger ?"
+     }
+    ],
+    "tendances": {
+     "tendances_wikipedia": [
+      {
+       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+       "langue": "fr",
+       "rang_wikipedia": 1,
+       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "David Lisnard",
+       "langue": "fr",
+       "rang_wikipedia": 2,
+       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Mathilde Panot",
+       "langue": "fr",
+       "rang_wikipedia": 3,
+       "page": "https://fr.wikipedia.org/wiki/Mathilde_Panot",
+       "titres_de_presse": [
+        {
+         "titre": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
+         "media": "Le Monde",
+         "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Michael Caine",
+       "langue": "fr",
+       "rang_wikipedia": 4,
+       "page": "https://fr.wikipedia.org/wiki/Michael_Caine",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Chi McBride",
+       "langue": "fr",
+       "rang_wikipedia": 5,
+       "page": "https://fr.wikipedia.org/wiki/Chi_McBride",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Un silence",
+       "langue": "fr",
+       "rang_wikipedia": 6,
+       "page": "https://fr.wikipedia.org/wiki/Un_silence",
+       "titres_de_presse": [
+        {
+         "titre": "Agressions sexuelles : un rapport interne dénonce le silence de l'Église",
+         "media": "France 24",
+         "url": "https://www.france24.com/fr/europe/20261203-agressions-sexuelles-rapport-interne-d%C3%A9nonce-silence-%C3%A9glise"
+        }
+       ]
+      },
+      {
+       "sujet": "Le Canon français",
+       "langue": "fr",
+       "rang_wikipedia": 7,
+       "page": "https://fr.wikipedia.org/wiki/Le_Canon_fran%C3%A7ais",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Warren Buffett",
+       "langue": "fr",
+       "rang_wikipedia": 8,
+       "page": "https://fr.wikipedia.org/wiki/Warren_Buffett",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "General Sherman (arbre)",
+       "langue": "fr",
+       "rang_wikipedia": 9,
+       "page": "https://fr.wikipedia.org/wiki/General_Sherman_%28arbre%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Sarah Knafo",
+       "langue": "fr",
+       "rang_wikipedia": 10,
+       "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Pierre-Édouard Stérin",
+       "langue": "fr",
+       "rang_wikipedia": 11,
+       "page": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_St%C3%A9rin",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Michel-Ange",
+       "langue": "fr",
+       "rang_wikipedia": 12,
+       "page": "https://fr.wikipedia.org/wiki/Michel-Ange",
+       "titres_de_presse": [
+        {
+         "titre": "Comment le David de Michel-Ange a-t-il fait plier Netflix ?",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/culture/comment-le-david-de-michel-ange-a-t-il-fait-plier-netflix_8312211.html"
+        }
+       ]
+      },
+      {
+       "sujet": "François Sureau",
+       "langue": "fr",
+       "rang_wikipedia": 13,
+       "page": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Sureau",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Leïla Bekhti",
+       "langue": "fr",
+       "rang_wikipedia": 14,
+       "page": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Mon beau-père, mes parents et moi",
+       "langue": "fr",
+       "rang_wikipedia": 15,
+       "page": "https://fr.wikipedia.org/wiki/Mon_beau-p%C3%A8re%2C_mes_parents_et_moi",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Léon Marchand",
+       "langue": "fr",
+       "rang_wikipedia": 16,
+       "page": "https://fr.wikipedia.org/wiki/L%C3%A9on_Marchand",
+       "titres_de_presse": [
+        {
+         "titre": "Léon Marchand bat le record du monde sur 200 m papillon et décroche son deuxième titre mondial en petit bassin",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-bat-encore-le-record-du-monde-sur-200-m-papillon-et-decroche-son-deuxieme-titre-mondial-en-petit-bassin_8312535.html"
+        },
+        {
+         "titre": "Mondiaux natation petit bassin : Mais où va s'arrêter Léon Marchand, encore titré avec un record du monde ?... Revivez les courses avec nous...",
+         "media": "20 Minutes",
+         "url": "https://www.20minutes.fr/sport/natation/4267508-20261203-direct-mondiaux-natation-petit-bassin-dieu-leon-marchand-conquete-grousset-chaud-suivez-finales-jour"
+        }
+       ]
+      },
+      {
+       "sujet": "Minecraft",
+       "langue": "fr",
+       "rang_wikipedia": 17,
+       "page": "https://fr.wikipedia.org/wiki/Minecraft",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Christophe Honoré",
+       "langue": "fr",
+       "rang_wikipedia": 18,
+       "page": "https://fr.wikipedia.org/wiki/Christophe_Honor%C3%A9",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Shakira Caine",
+       "langue": "fr",
+       "rang_wikipedia": 19,
+       "page": "https://fr.wikipedia.org/wiki/Shakira_Caine",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Soudan du Sud",
+       "langue": "fr",
+       "rang_wikipedia": 20,
+       "page": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Jean-Luc Mélenchon",
+       "langue": "fr",
+       "rang_wikipedia": 21,
+       "page": "https://fr.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon",
+       "titres_de_presse": [
+        {
+         "titre": "Présidentielle 2027 : des députés saisissent la justice après l’appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter pour Jean-Luc Mélenchon",
+         "media": "Le Monde",
+         "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-des-deputes-saisissent-la-justice-apres-l-appel-de-mathilde-panot-aux-jeunes-a-convaincre-leurs-grands-parents-de-voter-pour-jean-luc-melenchon_6817946_6205049.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Famille du Fayet de La Tour",
+       "langue": "fr",
+       "rang_wikipedia": 22,
+       "page": "https://fr.wikipedia.org/wiki/Famille_du_Fayet_de_La_Tour",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Décès en décembre 2026",
+       "langue": "fr",
+       "rang_wikipedia": 23,
+       "page": "https://fr.wikipedia.org/wiki/D%C3%A9c%C3%A8s_en_d%C3%A9cembre_2026",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Michel Bonnus (homme politique)",
+       "langue": "fr",
+       "rang_wikipedia": 24,
+       "page": "https://fr.wikipedia.org/wiki/Michel_Bonnus_%28homme_politique%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Élection présidentielle française de 2027",
+       "langue": "fr",
+       "rang_wikipedia": 25,
+       "page": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+       "titres_de_presse": []
+      }
+     ],
+     "presse_grand_public": [
+      {
+       "titre": "Température inédite, sécheresse extrême, incendies généralisés... Météo-France dresse le bilan climatique de l'année 2026",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/temperature-inedite-secheresse-extreme-incendies-generalises-meteo-france-dresse-le-bilan-climatique-de-l-annee-2026_8312478.html"
+      },
+      {
+       "titre": "Un supporter marseillais mis en examen après des violences lors du match OM-Levski Sofia",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/un-supporter-marseillais-mis-en-examen-apres-des-violences-lors-du-match-om-levski-sofia_8313360.html"
+      },
+      {
+       "titre": "Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants_8313339.html"
+      },
+      {
+       "titre": "Guerre en Ukraine : l'Allemagne va fournir davantage de missiles de défense aérienne à Kiev",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-berlin-convoque-l-ambassadeur-de-russie-en-allemagne-apres-une-attaque-de-drones-sur-son-ambassade-a-kiev_8312427.html"
+      },
+      {
+       "titre": "Les crédits des Monuments nationaux vont augmenter jusqu'à 12 millions d'euros par an d'ici 2029 pour s'adapter au changement climatique",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-credits-des-monuments-nationaux-vont-augmenter-jusqu-a-12-millions-d-euros-par-an-d-ici-2029-pour-s-adapter-au-changement-climatique_8313300.html"
+      },
+      {
+       "titre": "Moscou convoque les ambassadeurs français et britannique après la \"fuite\" d'un document qualifié de \"faux grossier\" par Paris",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html"
+      },
+      {
+       "titre": "\"On est en sécurité nulle part\" : à Kiev, le sentiment d'insécurité s'accroît parmi la population",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-est-en-securite-nulle-part-a-kiev-le-sentiment-d-insecurite-s-accroit-parmi-la-population_8313132.html"
+      },
+      {
+       "titre": "Les députés adoptent à l'unanimité un texte pour mieux indemniser les dégâts causés par la sécheresse sur les maisons",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/les-deputes-adoptent-a-l-unanimite-un-texte-pour-mieux-indemniser-les-degats-causes-par-la-secheresse_8313195.html"
+      },
+      {
+       "titre": "Une personne interpellée dans les Bouches-du-Rhône après des tirs de mortiers d'artifice contre un lycée à Istres",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/une-personne-interpellee-dans-les-bouches-du-rhone-apres-des-tirs-de-mortiers-d-artifice-contre-un-lycee-a-istres_8313219.html"
+      },
+      {
+       "titre": "\"Nous sommes épuisés\" : à Gaza, les habitants placent leurs espoirs dans l'arrivée d'une force multinationale",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/palestine/gaza/reportage-nous-sommes-epuises-a-gaza-les-habitants-placent-leurs-espoirs-dans-l-arrivee-d-une-force-multinationale_8313033.html"
+      },
+      {
+       "titre": "Travail de nuit, radiations, produits chimiques... Que dit la science sur le lien entre activité professionnelle et cancer du sein ?",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/travail-de-nuit-radiations-produits-chimiques-que-dit-la-science-sur-le-lien-entre-activite-professionnelle-et-cancer-du-sein_8312847.html"
+      },
+      {
+       "titre": "L'IA de Doctolib accusée de vouloir \"supprimer le médecin pour faire du fric\", critique l'Union française pour une médecine libre",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-de-doctolib-accusee-de-vouloir-supprimer-le-medecin-pour-faire-du-fric-critique-l-union-francaise-pour-une-medecine-libre_8313213.html"
+      },
+      {
+       "titre": "Attaques chimiques en Syrie : l'ex-général Bassam al-Hassan mis en examen en France pour \"complicité de crimes contre l'humanité\"",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/attaques-chimiques-en-syrie-l-ex-general-bassam-al-hassan-mis-en-examen-en-france-pour-complicite-de-crimes-contre-l-humanite_8313012.html"
+      },
+      {
+       "titre": "\"Audio Twin\" : pourquoi cette nouveauté de Spotify suscite autant de curiosité sur les réseaux sociaux",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/streaming/spotify/audio-twin-pourquoi-cette-nouveaute-de-spotify-suscite-autant-de-curiosite-sur-les-reseaux-sociaux_8312508.html"
+      },
+      {
+       "titre": "Des inégalités persistent \"à tous les étages\" entre les femmes et les hommes sur le marché du travail, selon l'Insee",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/des-inegalites-a-tous-les-etages-persistent-entre-les-femmes-et-les-hommes-sur-le-marche-du-travail-selon-l-insee_8313063.html"
+      },
+      {
+       "titre": "Douze hommes soupçonnés d'avoir commandité des viols et agressions sexuelles de mineurs en direct ont été interpellés en France",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/pedocriminalite/douze-hommes-soupconnes-d-avoir-commandite-des-viols-et-agressions-sexuelles-de-mineurs-en-direct-ont-ete-interpelles-en-france_8313084.html"
+      },
+      {
+       "titre": "Visualisez les régions où l'épidémie de grippe progresse",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe/carte-visualisez-quelles-sont-les-premieres-regions-en-epidemie-de-grippe-ou-en-pre-epidemie_8312490.html"
+      },
+      {
+       "titre": "Léon Marchand bat le record du monde sur 200 m papillon et décroche son deuxième titre mondial en petit bassin",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-bat-encore-le-record-du-monde-sur-200-m-papillon-et-decroche-son-deuxieme-titre-mondial-en-petit-bassin_8312535.html"
+      },
+      {
+       "titre": "Les députés adoptent à l'unanimité une résolution pour faciliter la reconnaissance du cancer du sein comme maladie professionnelle",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/cancer/les-deputes-adoptent-a-l-unanimite-une-resolution-pour-faciliter-la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle_8312577.html"
+      },
+      {
+       "titre": "L'épisode en cours du phénomène climatique El Niño est le plus puissant jamais observé, selon l'ONU",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/l-episode-en-cours-d-el-nino-est-le-plus-puissant-jamais-observe-selon-l-onu_8312643.html"
+      },
+      {
+       "titre": "De la Révolution française à Mai 68 : un trésor de 200 000 pièces retrouvé dans l'appartement d'un collectionneur",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/de-la-revolution-francaise-a-mai-68-un-tresor-de-200-000-pieces-retrouve-dans-l-appartement-d-un-collectionneur_8313336.html"
+      },
+      {
+       "titre": "REPORTAGE. \"On est en sécurité nulle part\" : à Kiev, le sentiment d'insécurité s'accroît parmi la population",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-on-est-en-securite-nulle-part-a-kiev-le-sentiment-d-insecurite-s-accroit-parmi-la-population_8313132.html"
+      },
+      {
+       "titre": "Héritées du Moyen Âge, les rissoles, petits chaussons dorés des montagnes, font toujours fondre en Haute-Savoie",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/heritees-du-moyen-age-les-rissoles-petits-chaussons-dores-des-montagnes-font-toujours-fondre-en-haute-savoie_8313018.html"
+      },
+      {
+       "titre": "Le Mucem de Marseille reporte son conseil d'administration et s'enfonce dans la crise",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/arts-expos/mucem/le-mucem-de-marseille-reporte-son-conseil-d-administration-et-s-enfonce-dans-la-crise_8312895.html"
+      },
+      {
+       "titre": "\"GTA VI\" fait son entrée dans les collections de la Bibliothèque nationale de France",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/gta-vi-fait-son-entree-dans-les-collections-de-la-bibliotheque-nationale-de-france_8312772.html"
+      },
+      {
+       "titre": "Vers des sapins de Noël plus rares et plus chers en raison des étés caniculaires ?",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/vers-des-sapins-de-noel-plus-rares-et-plus-chers-en-raison-des-etes-caniculaires_8312892.html"
+      },
+      {
+       "titre": "\"20h30 le samedi\". Le fabuleux succès d'Amélie Poulain",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-magazine/france-2/20h30-le-samedi/20h30-le-samedi-le-fabuleux-succes-d-amelie-poulain_8287346.html"
+      },
+      {
+       "titre": "\"20h30 le vendredi\". Estelle, la corde sensible",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-magazine/france-2/20h30-le-vendredi/20h30-le-vendredi-estelle-la-corde-sensible_8281916.html"
+      },
+      {
+       "titre": "Kyo, PLK et Placebo viennent compléter l'affiche des Eurockéennes 2027",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/kyo-plk-et-placebo-viennent-completer-l-affiche-des-eurockeennes-2027_8312529.html"
+      },
+      {
+       "titre": "Dans cette résidence pour séniors, les résidents jouent au jeu-vidéo phénomène du moment GTA 6",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/dans-cette-residence-pour-seniors-les-residents-jouent-au-jeu-video-phenomene-du-moment-gta-6_8312640.html"
+      },
+      {
+       "titre": "Le \"conte de fées\" d'Allan Petre, de la Seine-Saint-Denis à la NASA : \"Il y a eu des obstacles\"",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/le-conte-de-fees-d-allan-petre-de-la-seine-saint-denis-a-la-nasa-il-y-a-eu-des-obstacles_8289209.html"
+      },
+      {
+       "titre": "Jul numéro 1 français du streaming, Bad Bunny champion du monde selon le classement 2026 de Spotify",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/jul-numero-1-francais-du-streaming-bad-bunny-champion-du-monde-selon-le-classement-2026-de-spotify_8312349.html"
+      },
+      {
+       "titre": "La sortie du prochain livre de Michel Houellebecq suspendue par Flammarion",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/la-sortie-du-prochain-livre-de-michel-houellebecq-suspendue-par-flammarion_8312286.html"
+      },
+      {
+       "titre": "Comment le David de Michel-Ange a-t-il fait plier Netflix ?",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/comment-le-david-de-michel-ange-a-t-il-fait-plier-netflix_8312211.html"
+      },
+      {
+       "titre": "L'Opéra national d'Ukraine annule toutes ses prochaines représentations après la mort d'un musicien dans une frappe russe sur Kiev",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-opera-national-d-ukraine-annule-toutes-ses-prochaines-representations-apres-la-mort-d-un-musicien-dans-une-frappe-russe-sur-kiev_8312043.html"
+      },
+      {
+       "titre": "\"Westend Girl\" : entre thriller familial et comédie noire, une série allemande à la folie douce",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/series/westend-girl-entre-thriller-familial-et-comedie-noire-une-serie-allemande-a-la-folie-douce_8310864.html"
+      },
+      {
+       "titre": "Le romancier Louis Gardel, auteur de \"Fort Saganne\", est mort à l'âge de 87 ans",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/livres/le-romancier-louis-gardel-auteur-de-fort-saganne-est-mort-a-l-age-de-87-ans_8311413.html"
+      },
+      {
+       "titre": "C'est quoi l'\"humeur rococo\" du groupe français Adkin ?",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/c-est-quoi-l-humeur-rococo-du-groupe-francais-adkin_8311527.html"
+      },
+      {
+       "titre": "Jensen Huang face au Congrès américain : \"Vous croyez qu'Elvis est toujours en vie ?\"",
+       "media": "franceinfo Internet",
+       "url": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-face-au-congres-americain-vous-croyez-qu-elvis-est-toujours-en-vie_8313324.html"
+      },
+      {
+       "titre": "\"Je ne savais pas qu'elle pouvait être une espionne\" : Jensen Huang, le patron de Nvidia, à nouveau entendu par le congrès américain",
+       "media": "franceinfo Internet",
+       "url": "https://www.franceinfo.fr/internet/nvidia/je-ne-savais-pas-qu-elle-pouvait-etre-une-espionne-jensen-huang-le-patron-de-nvidia-a-nouveau-entendu-par-le-congres-americain_8313282.html"
+      }
+     ],
+     "ecartes_hors_ligne": 20,
+     "deja_en_ligne": [
+      "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
+      "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
+      "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
+      "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+      "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+      "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+      "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+      "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+      "Une peluche affole la planète. Les robots achètent avant vous.",
+      "Gardez un peu d'argent liquide chez vous."
+     ],
+     "rendez_vous_du_calendrier": [
+      {
+       "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+       "phase": "pendant",
+       "dates": "du 2026-12-01 au 2026-12-24",
+       "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+       "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+       "titres_de_presse": [],
+       "etudes_du_panier": [
+        {
+         "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+         "media": "Journal du Geek",
+         "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+         "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+        },
+        {
+         "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+         "media": "CNIL",
+         "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+         "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+        },
+        {
+         "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+         "media": "Leptidigital",
+         "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+         "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+        }
+       ]
+      }
+     ],
+     "themes_suivis_par_la_redaction": [
+      {
+       "theme": "IA et travail",
+       "articles": [
+        {
+         "titre": "A Suzhou, l’essor des « One Person Company », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+         "media": "Le Monde Emploi",
+         "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+         "date": "2026-12-03",
+         "langue": "français"
+        },
+        {
+         "titre": "IA obligatoire au travail : 200 questions par mois sous peine d'amende, l'entreprise a dû rétropédaler",
+         "media": "Les Numériques",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-obligatoire-au-travail-200-questions-par-mois-sous-peine-d-amende-l-entreprise-a-du-retropedaler-n269141.html",
+         "date": "2026-12-02",
+         "langue": "français"
+        },
+        {
+         "titre": "Eric Boisson président du groupe Zol, « Les entreprises qui n'embauchent plus de jeunes sont mortes dans 10 ou 15 ans »",
+         "media": "Le Monde Informatique",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/eric-boisson-president-du-groupe-zol-les-entreprises-qui-n-embauchent-plus-de-jeunes-sont-mortes-dans-10-ou-15-ans",
+         "date": "2026-12-01",
+         "langue": "français"
+        },
+        {
+         "titre": "SAP prépare plus de 10 000 suppressions de postes",
+         "media": "Le Monde Informatique",
+         "url": "https://www.lemondeinformatique.fr/it-direction/sap-prepare-plus-de-10-000-suppressions-de-postes",
+         "date": "2026-11-27",
+         "langue": "français"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "alertes_charte": [
+    "L'essentiel en 2 min : « La conséquence » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
+    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
+    "Article non lu (texte trop court (article payant ou page protégée ?)) : https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes — vérifier à la main ce qui en vient.",
+    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « téléphone », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
+   ]
+  },
+  {
+   "rubrique": "detour",
+   "auteur": "openai/gpt-oss-120b",
+   "liens": [
+    {
+     "media": "Next",
+     "titre": "En Moldavie, l’ingérence russe passe aussi par les IPTV et les VPN",
+     "url": "https://next.ink/270680/en-moldavie-lingerence-russe-passe-aussi-par-les-iptv-et-les-vpn/",
+     "date": "2026-12-03T16:29+00:00",
+     "resume": "Au-delà des réseaux sociaux, l&#8217;ingérence russe peut passer par d&#8217;autres outils numériques. En Moldavie, les chercheurs Kevin Limonier et Maxime Audinet ont pu constater l&#8217;utilisation de boîtiers&#160;IPTV pour contourner le blocage de la TV russe et aussi la promotion, dans un kiosque en pleine ville, de l&#8217;utilisation de VPN pour consulter les sites de médias [&#8230;]",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Next",
+     "pourquoi": "Il montre comment les Moldaves dépendent des boîtiers IPTV et des VPN pour contourner le blocage des chaînes, révélant une vulnérabilité aux manipulations étrangères."
+    },
+    {
+     "media": "Next",
+     "titre": "KIDS Act : le Sénat veut durcir les règles pour toutes les plateformes",
+     "url": "https://next.ink/272098/kids-act-le-senat-veut-durcir-les-regles-pour-toutes-les-plateformes/",
+     "date": "2026-12-03T16:01+00:00",
+     "resume": "La commission des affaires européennes du Sénat met son grain de sel dans le KIDS Act européen. Elle approuve les restrictions graduées selon l’âge et propose notamment un contrôle parental commun à plusieurs services et des règles de sécurité pour les plateformes de jeux vidéo. Peut mieux faire. La commission des affaires européennes du Sénat [&#8230;]",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Next",
+     "pourquoi": "Il expose la dépendance croissante des plateformes numériques aux règles de contrôle parental imposées par les législateurs, soulignant les enjeux de sécurité pour les jeunes utilisateurs."
+    },
+    {
+     "media": "Numerama",
+     "titre": "Oubliez Spotify Wrapped, la Rétrainspective 2026 de SNCF Connect est arrivée dans l’application",
+     "url": "https://www.numerama.com/vroom/2390867-oubliez-spotify-wrapped-la-retrainspective-2026-de-sncf-connect-est-arrivee-dans-lapplication.html",
+     "date": "2026-12-03T14:06+00:00",
+     "resume": "Comme Spotify avec son Wrapped, SNCF Connect a lancé ce jeudi 3 décembre 2026 son bilan de fin d'année : la cinquième édition de Ma Rétrainspective est ouverte à plus de 11 millions d'utilisateurs jusqu'au 4 janvier 2027.",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Numerama",
+     "pourquoi": "Il illustre la dépendance des voyageurs aux services numériques de la SNCF, qui collectent et restituent leurs données de déplacement via une application dédiée."
+    },
+    {
+     "media": "Usbek & Rica",
+     "titre": "ChatGPT fait-il de nous de meilleurs parents ?",
+     "url": "https://usbeketrica.com/fr/article/chatgpt-fait-il-de-nous-de-meilleurs-parents",
+     "date": "2026-12-02T08:23+00:00",
+     "resume": "Pour recevoir des conseils avisés (au cœur de la nuit mais pas seulement), de plus en plus de jeunes parents se tournent vers un chatbot plutôt que vers leur mère ou leur pédiatre. Toujours disponible, jamais dans le jugement, l’IA générative promet des réponses sur mesure à l’énorme point d’interrogation que représente un nouveau-né. Une aide précieuse mais pas sans risques.",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Usbek & Rica",
+     "pourquoi": "Il révèle comment les parents s’appuient de plus en plus sur l’IA générative pour obtenir des conseils, mettant en lumière une nouvelle forme de dépendance aux chatbots."
+    },
+    {
+     "media": "Pixels (Le Monde)",
+     "titre": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
+     "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+     "date": "2026-12-04T04:28+00:00",
+     "resume": "Entendu par la commission bancaire du Sénat alors que le scandale d’adultère et d’espionnage qui secoue l’entreprise est en passe de devenir une affaire d’Etat et de sécurité nationale, le PDG a admis l’existence d’une contrebande mais nié avoir été informé d’un quelconque risque.",
+     "langue": "français",
+     "etat_lecture": "illisible (HTTP 402)",
+     "categorie": "Pixels (Le Monde)",
+     "pourquoi": "Le titre indique que les puces Nvidia, essentielles aux IA, sont détournées vers la Chine, soulignant la dépendance mondiale aux composants de calcul américains."
+    }
+   ],
+   "alertes_charte": [
+    "1 article(s) non lu(s) (payant ou protégé ?) : leur « pourquoi le lire » vient du titre seul."
+   ]
+  }
+ ],
+ "reserve_une": [
+  {
+   "titre": "Cloudflare : Issues with Sending Email on recent workers paid accounts",
+   "tag_interne": "Aucune anomalie",
+   "score": 9.3
+  },
+  {
+   "titre": "Cloudflare : Network Performance Issues in Dallas and Amsterdam",
+   "tag_interne": "Aucune anomalie",
+   "score": 9.1
+  }
+ ],
+ "sources_tendances": {
+  "Wikipédia": {
+   "etat": "ok",
+   "nombre": 60
+  },
+  "Presse grand public (flux RSS)": {
+   "etat": "ok",
+   "nombre": 165
+  },
+  "Détour (flux RSS)": {
+   "etat": "ok",
+   "nombre": 232
+  },
+  "Thème : IA et travail": {
+   "etat": "ok",
+   "nombre": 133
+  },
+  "À suivre (pages d'articles)": {
+   "etat": "ok",
+   "nombre": 12
+  }
+ },
+ "journal_redacteur": [
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "detour",
+   "resultat": "ok"
+  }
+ ],
+ "pistes_reflexion": [
+  {
+   "titre": "Chinese open-weight models now about six months behind the leaders",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
+   "media": "The Register",
+   "date": "2026-12-04T02:33+00:00",
+   "themes": [
+    "modèles ouverts",
+    "modèles chinois"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
+  },
+  {
+   "titre": "France Travail peaufine sa stratégie de cloud hybride",
+   "url": "https://www.itforbusiness.fr/france-travail-cloud-hybride-ovhcloud-s3ns-110703",
+   "media": "IT for Business",
+   "date": "2026-12-03T16:00+00:00",
+   "themes": [
+    "stratégies"
+   ],
+   "sujet": "Tout louer ou tout installer chez soi ?"
+  },
+  {
+   "titre": "Les centres de données pourraient accaparer autant d'eau que 8,8 millions de Français",
+   "url": "https://reporterre.net/Les-centres-de-donnees-pourraient-accaparer-autant-d-eau-que-8-8-millions-de-Francais",
+   "media": "Reporterre",
+   "date": "2026-12-03T14:59+00:00",
+   "themes": [
+    "usages"
+   ],
+   "sujet": "L'IA chez soi, plus écolo ?"
+  },
+  {
+   "titre": "Comment les futurs data centers en France risquent d’accaparer l’eau et l’électricité",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-l-eau-et-l-electricite_6817826_4355771.html",
+   "media": "Pixels (Le Monde)",
+   "date": "2026-12-03T06:11+00:00",
+   "themes": [
+    "usages"
+   ],
+   "sujet": "L'IA chez soi, plus écolo ?"
+  },
+  {
+   "titre": "☕️ [MàJ] Retour à la normale pour Shadow après plusieurs jours de panne",
+   "url": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/",
+   "media": "Next",
+   "date": "2026-12-03T16:02+00:00",
+   "themes": [],
+   "sujet": "Le fournisseur le plus honnête a-t-il l'air le moins fiable ?"
+  }
+ ],
+ "marches_publics": [],
+ "mercato_candidats": [
+  {
+   "media": "Silicon.fr",
+   "titre": "OVHcloud s’associe à Inria pour accélérer sa R&D en IA et quantique",
+   "url": "https://www.silicon.fr/data-ia-1372/ovhcloud-sassocie-a-inria-pour-accelerer-sa-rd-en-ia-et-230825",
+   "date": "2026-12-03T08:36+00:00",
+   "resume": "OVHcloud signe un partenariat de recherche avec l'Inria et ouvre un programme d'innovation à quatre startups européennes. Il veut transformer plus vite la recherche en produits, de la puce d'inférence au LLM. The post OVHcloud s&rsquo;associe à Inria pour accélérer sa R&#038;D en IA et quantique appeared first on Silicon.fr .",
+   "langue": "français",
+   "fournisseurs": [
+    "OVHcloud"
+   ],
+   "type": "nouveau client",
+   "score": 2,
+   "alertes": [],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-03T11:23+00:00",
+   "choix": "retenu"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "date": "2026-12-03T14:00+00:00",
+   "resume": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": true,
+   "vu_le": "2026-12-03T16:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "date": "2026-12-02T01:05+00:00",
+   "resume": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-03T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "date": "2026-12-02T00:00+00:00",
+   "resume": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-03T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "date": "2026-12-02T00:00+00:00",
+   "resume": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-03T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "date": "2026-12-01T16:30+00:00",
+   "resume": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-02T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "date": "2026-11-30T00:00+00:00",
+   "resume": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-01T09:02+00:00",
+   "choix": "nouveau"
+  }
+ ],
+ "themes_suivis": [
+  {
+   "id": "ia-travail",
+   "nom": "IA et travail",
+   "rubriques": [
+    "tous_connectes",
+    "une"
+   ],
+   "articles": [
+    {
+     "titre": "A Suzhou, l’essor des « One Person Company », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+     "media": "Le Monde Emploi",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+     "date": "2026-12-03",
+     "langue": "français"
+    },
+    {
+     "titre": "IA obligatoire au travail : 200 questions par mois sous peine d'amende, l'entreprise a dû rétropédaler",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-obligatoire-au-travail-200-questions-par-mois-sous-peine-d-amende-l-entreprise-a-du-retropedaler-n269141.html",
+     "date": "2026-12-02",
+     "langue": "français"
+    },
+    {
+     "titre": "Eric Boisson président du groupe Zol, « Les entreprises qui n'embauchent plus de jeunes sont mortes dans 10 ou 15 ans »",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/eric-boisson-president-du-groupe-zol-les-entreprises-qui-n-embauchent-plus-de-jeunes-sont-mortes-dans-10-ou-15-ans",
+     "date": "2026-12-01",
+     "langue": "français"
+    },
+    {
+     "titre": "SAP prépare plus de 10 000 suppressions de postes",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/it-direction/sap-prepare-plus-de-10-000-suppressions-de-postes",
+     "date": "2026-11-27",
+     "langue": "français"
+    }
+   ]
+  }
+ ],
+ "a_suivre": [
+  {
+   "media": "Artificial Analysis",
+   "titre": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parameters",
+   "url": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+   "langue": "anglais",
+   "vu_le": "2026-12-04",
+   "nouveau": true
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Toward a safer future: the Artificial Analysis Safety Index",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
+   "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
+   "url": "https://artificialanalysis.ai/articles/inkling-2-mini",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Google continues to accelerate its release cadence with Gemini 4 Neon",
+   "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
+   "url": "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual files",
+   "url": "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverage",
+   "url": "https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Introducing the Artificial Analysis Decision Index v2",
+   "url": "https://artificialanalysis.ai/articles/decision-index-v2",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "VIALS-AA: different paths to scientific image reasoning",
+   "url": "https://artificialanalysis.ai/articles/vials-aa",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Thinking Machines Inkling 2 Small: the highest scoring open weights model outside of China pending weights release",
+   "url": "https://artificialanalysis.ai/articles/thinking-machines-releases-inkling-2-small-highest-scoring-open-weights-model-outside-of-chinia-upon-weights-release-it",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  }
+ ],
+ "rendez_vous": [
+  {
+   "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+   "phase": "pendant",
+   "dates": "du 2026-12-01 au 2026-12-24",
+   "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+   "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+   "titres_de_presse": [],
+   "etudes_du_panier": [
+    {
+     "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+     "media": "Journal du Geek",
+     "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+     "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+    },
+    {
+     "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+     "media": "CNIL",
+     "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+     "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+    },
+    {
+     "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+     "media": "Leptidigital",
+     "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+     "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+    }
+   ]
+  },
+  {
+   "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+   "phase": "avant",
+   "dans_jours": 13,
+   "dates": "du 2026-12-17 au 2026-12-20",
+   "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+   "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
+   "phase": "avant",
+   "dans_jours": 21,
+   "dates": "du 2026-12-25 au 2026-12-31",
+   "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
+   "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  }
+ ]
+}
