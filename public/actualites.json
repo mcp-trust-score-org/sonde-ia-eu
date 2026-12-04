@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-04T22:22:08+00:00",
+ "genere_le": "2026-12-04T23:22:09+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -218,6 +219,12 @@
  ],
  "ecartes_pages_de_statut": [
   {
+   "titre": "Cloudflare : Workers for Platforms deploy errors in Wrangler",
+   "debut": "2026-12-04T22:39+00:00",
+   "raison": "localisé hors de nos zones",
+   "url": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j"
+  },
+  {
    "titre": "Cloudflare : Elevated R2 latency for North America region",
    "debut": "2026-12-04T15:36+00:00",
    "raison": "service non utilisé par nos fournisseurs",
@@ -331,14 +338,5 @@
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb"
   }
- ],
- "tri_presse": {
-  "articles": 0,
-  "sans_acteur": 0,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
