@@ -1,11 +1,56 @@
 {
-  "genere_le": "2026-12-03T23:24:18Z",
+  "genere_le": "2026-12-04T00:24:33Z",
   "regles_version": "1.3.1",
   "periode_mesuree": {
     "debut": "2026-11-16T09:56:00Z",
-    "fin": "2026-12-03T23:10:00Z"
+    "fin": "2026-12-04T00:10:00Z"
   },
   "impacts": [
+    {
+      "impact_id": "imp-cloudflare-2t8v134lo6g8-mistral",
+      "client_id": "sonde-publique",
+      "regles_version": "1.3.1",
+      "evenement": {
+        "id": "cloudflare-2t8v134lo6g8",
+        "titre": "Cloudflare : Network Performance Issues in Helsinki",
+        "type": "incident_amont",
+        "fournisseur": "Mistral",
+        "debut": "2026-12-04T00:18:00Z",
+        "fin": "2026-12-04T22:59:00Z",
+        "exemple": false,
+        "sources": [
+          {
+            "type": "statut_fournisseur",
+            "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
+            "titre": "Network Performance Issues in Helsinki"
+          }
+        ],
+        "source_auto": "cloudflare",
+        "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+      },
+      "correlation": {
+        "lieu": true,
+        "moment": false,
+        "symptome": false,
+        "officiel": false,
+        "multi_points": false,
+        "niveau": "non_concerne",
+        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
+      },
+      "mesures": {
+        "mesures_dans_la_fenetre": 1,
+        "symptomes": [],
+        "anomalies": [],
+        "incident_officiel": null
+      },
+      "alertes_relecture": [
+        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.",
+        "Seulement 1 mesure(s) dans la fenêtre : peu de recul."
+      ],
+      "statut_editorial": "a_relire",
+      "valide_par": null,
+      "valide_le": null
+    },
     {
       "impact_id": "imp-cloudflare-d9zakjmbx6h6-mistral",
       "client_id": "sonde-publique",

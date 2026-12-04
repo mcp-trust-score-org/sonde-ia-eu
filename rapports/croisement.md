@@ -1,11 +1,12 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-03T23:24:18Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-03T23:10:00Z
+Généré le 2026-12-04T00:24:33Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-04T00:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
 | Tag | Fournisseur | Événement | Début (UTC) | Critères | Texte proposé |
 |---|---|---|---|---|---|
+| **Aucune anomalie** | Mistral | Cloudflare : Network Performance Issues in Helsinki | 2026-12-04T00:18:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Issues with Sending Email on recent workers paid accounts | 2026-12-03T20:51:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Network Performance Issues in Dallas and Amsterdam | 2026-12-03T18:25:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Cloudflare Workers API Availabiity | 2026-12-01T20:20:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
@@ -19,6 +20,12 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 _3 événement(s) tombent hors de la période mesurée par la sonde : non croisés._
 
 ## Détail
+
+### Cloudflare : Network Performance Issues in Helsinki — Mistral
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 1
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+- ⚠️ Seulement 1 mesure(s) dans la fenêtre : peu de recul.
 
 ### Cloudflare : Issues with Sending Email on recent workers paid accounts — Mistral
 - Tag : **Aucune anomalie**
