@@ -206,7 +206,7 @@ On varie les formats : enquête, explication, vidéo, podcast.
 
 **Le panier de la rédaction** (`redaction/panier.yaml`) : la rédaction y colle les liens qu'elle croise (veille, études, vidéos, rapports publics). Au Détour suivant, ils sont proposés en premier, avec leur phrase « pourquoi le lire » ; le rédacteur signale ceux qui sortent de la ligne éditoriale au lieu de les retenir. Un lien du panier n'est proposé qu'une fois. Les lignes marquées `pour: idee` ne sont jamais proposées automatiquement : c'est un pense-bête pour Iris Plus ou un « Retour sur ».
 
-**La série « 24 h chez… »** : une journée, par écran interposé, dans une entreprise qui vit de l'IA. Elle est racontée à partir d'une vidéo ou d'un reportage public, toujours cité, avec la même structure en trois temps. Elle est choisie à la main par la rédaction.
+**La série « 24 h chez… »** : une journée, par écran interposé, dans une entreprise qui vit de l'IA. Elle est racontée à partir d'une vidéo ou d'un reportage public, toujours cité, avec la même structure en trois temps. Elle est choisie à la main par la rédaction. Chaque matin, les brouillons proposent des candidats (section « Candidats pour 24 h chez… ») : des vidéos de conférences, de start-up ou des reportages où une entreprise raconte son travail avec l'IA. Une vidéo publiée par le fournisseur lui-même se recoupe avec la presse ou avec l'entreprise avant d'en faire un épisode.
 
 ## 5. Contrôles automatiques
 
