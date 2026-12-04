@@ -178,6 +178,27 @@ mercato_veille:
     # Les Echos : flux refusé depuis GitHub (1/12). Mistral AI et Anthropic n'ont pas de flux public trouvé : leurs annonces passent par la presse ci-dessus.
 
 # ---------------------------------------------------------------------------
+# La série « 24 h chez… » (Le Détour) : chaque matin, des vidéos candidates où une entreprise montre son travail
+# avec l'IA (section « Candidats pour 24 h chez… » des brouillons). L'épisode reste choisi à la main.
+# Chaînes YouTube : on donne le nom en @ (celui de l'adresse youtube.com/@…). L'identifiant de la chaîne est
+# retrouvé tout seul la première fois, puis gardé dans public/serie-24h-candidats.json. Une chaîne introuvable
+# est signalée dans les brouillons : corriger son nom ici, ou ajouter channel_id: UC… à la main.
+# ia: true = chaîne entièrement consacrée à l'IA (pas besoin du mot « IA » dans le titre).
+# ---------------------------------------------------------------------------
+serie_24h:
+  jours: 14                     # vidéos des 14 derniers jours
+  max: 8                        # candidats affichés au plus
+  aussi_mercato: true           # relire aussi les flux du mercato (presse informatique, blogs des fournisseurs, Détour, presse)
+  chaines:
+    - { nom: AI Engineer (conférences), handle: "@aiDotEngineer", ia: true }   # là où Revolut a raconté son IA (à confirmer)
+    - { nom: Y Combinator,              handle: "@ycombinator" }                # les start-up « nées de l'IA » (à confirmer)
+    - { nom: AWS Events,                handle: "@AWSEventsChannel" }           # re:Invent : les clients racontent (à confirmer)
+    - { nom: Google Cloud Tech,         handle: "@googlecloudtech" }            # à confirmer
+    - { nom: VivaTech,                  handle: "@VivaTech", langue: français } # à confirmer
+    - { nom: Mistral AI,                handle: "@MistralAI", ia: true }        # à confirmer
+    - { nom: Scaleway,                  handle: "@Scaleway", langue: français } # à confirmer
+
+# ---------------------------------------------------------------------------
 # Thèmes suivis : des sujets IRIS qui ne passent ni par une panne ni par un fournisseur, et qu'on ne veut plus rater.
 # Chaque matin, la rédaction liste les articles qui croisent `ia` (titre ou résumé) ET `mots` (dans le TITRE), lus dans :
 # les flux du thème ci-dessous + la presse grand public + les médias du Détour. Ils vont dans les brouillons
