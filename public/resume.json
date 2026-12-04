@@ -3,12 +3,12 @@
     {
       "modele": "gpt-oss-120b",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 70,
-      "disponibilite_pct": 88.6,
-      "ttft_p50_ms": 745,
-      "ttft_p95_ms": 1235,
-      "duree_p50_ms": 2249,
-      "jetons_par_s_median": 83.5,
+      "appels": 71,
+      "disponibilite_pct": 88.7,
+      "ttft_p50_ms": 742,
+      "ttft_p95_ms": 1227,
+      "duree_p50_ms": 2250,
+      "jetons_par_s_median": 83.7,
       "qualite_pct": 98.4,
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {
@@ -19,8 +19,8 @@
     {
       "modele": "llama-3.3-70b",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 69,
-      "disponibilite_pct": 98.6,
+      "appels": 70,
+      "disponibilite_pct": 97.1,
       "ttft_p50_ms": 734,
       "ttft_p95_ms": 1302,
       "duree_p50_ms": 947,
@@ -28,19 +28,20 @@
       "qualite_pct": 91.2,
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {
-        "HTTP 500: {\"error\":{\"code\":null,\"message\":\"Something happene": 1
+        "HTTP 500: {\"error\":{\"code\":null,\"message\":\"Something happene": 1,
+        "réponse vide": 1
       }
     },
     {
       "modele": "mistral-small-3.2",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 69,
+      "appels": 70,
       "disponibilite_pct": 100.0,
-      "ttft_p50_ms": 269,
-      "ttft_p95_ms": 2218,
-      "duree_p50_ms": 794,
+      "ttft_p50_ms": 272,
+      "ttft_p95_ms": 2214,
+      "duree_p50_ms": 829,
       "jetons_par_s_median": 39.3,
-      "qualite_pct": 81.2,
+      "qualite_pct": 81.4,
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {}
     }
@@ -54,8 +55,8 @@
   ],
   "incidents_catalogue": {},
   "periode_jours": 7,
-  "genere_le": "2026-12-04T16:22:11+00:00",
-  "total_mesures": 405,
+  "genere_le": "2026-12-04T17:22:09+00:00",
+  "total_mesures": 408,
   "premiere_mesure": "2026-11-15T19:39:19+00:00",
   "fournisseurs_mesures": [
     "ovhcloud"
