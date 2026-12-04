@@ -1177,6 +1177,14 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
         from .veille_mercato import a_signaler as candidats_mercato
         etat["mercato"] = candidats_mercato(racine)
 
+        # ---- La série « 24 h chez… » (Le Détour) : des vidéos candidates, l'épisode reste choisi à la main
+        if conf.get("serie_24h"):
+            from .serie_24h import veiller as veille_24h
+            try:
+                etat["serie_24h"] = veille_24h(conf, racine, client, maintenant)
+            except Exception as e:   # une veille en panne ne doit pas bloquer les brouillons
+                etat["serie_24h"] = {"erreur": f"{type(e).__name__}: {e}"}
+
         # ---- Et si… ? (Iris Plus) : le premier lundi du mois, et la revérification des anciens sujets
         from .et_si import preparer
         for p in preparer(redacteur, client, racine, tend, jour, maintenant, lecture):
@@ -1191,6 +1199,13 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
     return enregistrer(etat, "a_relire" if not etat.get("erreur") else "erreur")
 
 
+def _pannes_24h(s: dict) -> list[str]:
+    if s.get("erreur"):
+        return [s["erreur"]]
+    from .serie_24h import flux_en_panne
+    return flux_en_panne(s)
+
+
 def enregistrer(etat: dict, statut: str) -> dict:
     """Écrit les brouillons tels qu'ils sont. Appelé à chaque étape : un passage coupé laisse quand même
     un fichier qui dit où il s'est arrêté."""
@@ -1199,6 +1214,8 @@ def enregistrer(etat: dict, statut: str) -> dict:
               "sources_tendances": etat["tend"].get("sources"), "journal_redacteur": etat["redacteur"].journal,
               "pistes_reflexion": etat.get("pistes") or [], "marches_publics": etat.get("marches") or [],
               "mercato_candidats": etat.get("mercato") or [],
+              "serie_24h_candidats": (etat.get("serie_24h") or {}).get("candidats") or [],
+              "serie_24h_pannes": _pannes_24h(etat.get("serie_24h") or {}),
               "themes_suivis": (etat.get("tend") or {}).get("themes_suivis") or [],
               "a_suivre": a_suivre_recents(etat.get("tend") or {}, etat["jour"].date().isoformat()),
               "rendez_vous": etat.get("rendez_vous") or []}
@@ -1321,6 +1338,17 @@ def en_markdown(s: dict) -> str:
               "Un candidat n'est pas un mouvement : lire la source, vérifier que l'annonce est publique, puis l'ajouter "
               "à `iris/mercato.json`. 🆕 = apparu depuis le passage précédent._", ""]
         l += lignes_markdown(s["mercato_candidats"]) + [""]
+    if s.get("serie_24h_candidats") or s.get("serie_24h_pannes"):
+        from .serie_24h import lignes_markdown as lignes_24h
+        l += ["## Candidats pour « 24 h chez… » (Le Détour)", "",
+              "_Des vidéos et des reportages où une entreprise montre son travail avec l'IA. Un épisode toutes les deux "
+              "semaines, choisi à la main : une vidéo vous plaît, envoyez-la à Claude, qui rédige l'épisode en trois temps. "
+              "🆕 = apparu depuis la veille._", ""]
+        l += lignes_24h(s.get("serie_24h_candidats") or []) or ["Rien de neuf sur les 14 derniers jours."]
+        if s.get("serie_24h_pannes"):
+            l.append("")
+            l.append("**Chaînes à vérifier** (dans `config/redaction.yaml`, bloc `serie_24h`) : " + " · ".join(s["serie_24h_pannes"]))
+        l.append("")
     if s.get("marches_publics"):
         attrib = [a for a in s["marches_publics"] if a["type"] == "attribution"]
         appels = [a for a in s["marches_publics"] if a["type"] != "attribution"]
