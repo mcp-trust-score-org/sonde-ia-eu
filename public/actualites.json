@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-05T13:22:13+00:00",
+ "genere_le": "2026-12-05T14:22:14+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -199,6 +198,12 @@
  ],
  "ecartes_pages_de_statut": [
   {
+   "titre": "Cloudflare : Increased latency and errors for Workflows in WNAM",
+   "debut": "2026-12-05T14:08+00:00",
+   "raison": "localisé hors de nos zones",
+   "url": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp"
+  },
+  {
    "titre": "Cloudflare : Workers for Platforms deploy errors in Wrangler",
    "debut": "2026-12-04T22:39+00:00",
    "raison": "localisé hors de nos zones",
@@ -312,5 +317,14 @@
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
