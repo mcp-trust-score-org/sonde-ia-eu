@@ -196,7 +196,10 @@ serie_24h:
     - { nom: Google Cloud Tech,         handle: "@googlecloudtech" }            # à confirmer
     - { nom: VivaTech,                  handle: "@VivaTech", langue: français } # à confirmer
     - { nom: Mistral AI,                handle: "@MistralAI", ia: true }        # à confirmer
-    - { nom: Scaleway,                  handle: "@Scaleway", langue: français } # à confirmer
+    # Scaleway : « @Scaleway » introuvable ; ajouter son vrai nom en @ (ou channel_id: UC…) quand on l'aura vérifié.
+  # Des entreprises dont on attend une vidéo : tout article ou vidéo qui les cite remonte en tête, avec 🔔.
+  surveiller:
+    - Opella        # Lumen, 14 agents d'IA qui relisent les pubs (avec Microsoft). Pas « Lumen » : homonyme (Lumen Technologies).
 
 # ---------------------------------------------------------------------------
 # Thèmes suivis : des sujets IRIS qui ne passent ni par une panne ni par un fournisseur, et qu'on ne veut plus rater.
