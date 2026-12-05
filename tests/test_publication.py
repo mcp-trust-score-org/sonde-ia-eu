@@ -179,3 +179,33 @@ def test_detour_liens_a_garder(tmp_path):
     (d / "2026-11-24.json").write_text(json.dumps({"propositions": [{"rubrique": "detour", "liens": liens}]}))
     res = publier(tmp_path, "detour", "2026-11-24", liens="1, 5", maintenant=SAMEDI)
     assert res["rubrique"] == "detour" and res["nouveaux"] == 1     # « next » était déjà en ligne : la notification dira 1
+
+
+def test_notification_detour_mene_a_la_selection(tmp_path):
+    """Le Détour : la notification mène à la sélection (#detour-selection), pas en haut de la page."""
+    import json as _json
+    from sonde.publication import publier
+    (tmp_path / "redaction" / "propositions").mkdir(parents=True)
+    (tmp_path / "iris").mkdir()
+    (tmp_path / "redaction" / "propositions" / "2026-12-05.json").write_text(_json.dumps({"date": "2026-12-05", "propositions": [
+        {"rubrique": "detour", "liens": [{"media": "Journal du Net", "titre": "Le Doliprane et l'IA", "url": "https://exemple.fr/a",
+                                          "categorie": "Santé", "pourquoi": "Parce que."}]}]}), encoding="utf-8")
+    res = publier(tmp_path, "detour", "2026-12-05", 1, liens="1")
+    assert res["url"] == "/#detour-selection" and res["premier"] == "Le Doliprane et l'IA"
+
+
+def test_notifications_style_b_et_d():
+    """Notifications (choix du 5 décembre) : D = la question en gras si elle est courte, sinon B = le titre d'abord."""
+    from sonde.__main__ import notification_article, notification_detour
+    res = {"rubrique": "une", "titre": "Shadow coupé quatre jours.<br/>Selon lui, l'attaque venait <mark>d'agents IA</mark>.",
+           "url": "/#article-x", "question": "Et si votre ordinateur disparaissait 4 jours ?"}
+    n = notification_article(res)
+    assert n["titre"] == "Et si votre ordinateur disparaissait 4 jours ?"
+    assert n["texte"].startswith("Shadow coupé quatre jours. Selon lui") and "À la une, l'essentiel en 2 min." in n["texte"]
+    res["question"] = "Et chez vous, que reste-t-il le jour où le poste de travail ne répond plus du tout ?"   # trop longue
+    n = notification_article(res)
+    assert n["titre"] == "Shadow coupé quatre jours." and n["texte"].endswith("À la une · 2 min")
+    d = notification_detour({"nouveaux": 1, "url": "/#detour-selection", "source": "Journal du Net",
+                             "premier": "D'une semaine à 20 minutes : comment le fabricant du Doliprane automatise son marketing grâce à l'IA"})
+    assert d["titre"] == "D'une semaine à 20 minutes" and d["texte"].startswith("Comment le fabricant du Doliprane")
+    assert d["texte"].endswith("Le Détour · Journal du Net") and d["url"] == "/#detour-selection"

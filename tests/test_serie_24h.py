@@ -97,3 +97,12 @@ def test_section_dans_les_brouillons():
     md = en_markdown(s)
     assert "## Candidats pour « 24 h chez… » (Le Détour)" in md
     assert "🆕" in md and "Chaînes à vérifier" in md
+
+
+def test_moins_de_bruit_et_entreprises_suivies():
+    assert analyser({"titre": "En immersion dans la Légion", "resume": "des agents et des modèles", "url": "u"}) is None
+    assert analyser({"titre": "REPORTAGE. Un collectif réclame une convention citoyenne sur l'IA", "url": "u"}) is None
+    assert analyser({"titre": "Building coding agents at Shopify", "url": "https://www.youtube.com/watch?v=2"}, chaine_ia=True)
+    assert analyser({"titre": "Revolut: self-hosting open models", "url": "https://www.youtube.com/watch?v=1"}, chaine_ia=True)
+    c = analyser({"titre": "Opella et Microsoft : la santé vérifiée par l'IA", "url": "u"}, surveiller=["Opella"])
+    assert c["suivie"] == "Opella" and c["score"] >= 3 and "🔔" in c["alertes"][0]
