@@ -4,7 +4,7 @@
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 89 | 89.9 % | 741 ms / 1181 ms | 2132 ms | 100.7 | 98.8 % | – |
+| 1 | ovhcloud (anonyme) | 90 | 90 % | 740 ms / 1178 ms | 2120 ms | 102.9 | 98.8 % | – |
 
 Erreurs : ovhcloud (anonyme) – réponse vide (7) ; ovhcloud (anonyme) – HTTP 504:  (1) ; ovhcloud (anonyme) – HTTP 500: {"error":{"code":null,"message":"Something happene (1)
 
@@ -12,7 +12,7 @@ Erreurs : ovhcloud (anonyme) – réponse vide (7) ; ovhcloud (anonyme) – HTTP
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 87 | 97.7 % | 704 ms / 1214 ms | 939 ms | 36.9 | 90.6 % | – |
+| 1 | ovhcloud (anonyme) | 88 | 97.7 % | 702 ms / 1210 ms | 929 ms | 36.8 | 90.7 % | – |
 
 Erreurs : ovhcloud (anonyme) – HTTP 500: {"error":{"code":null,"message":"Something happene (1) ; ovhcloud (anonyme) – réponse vide (1)
 
@@ -20,7 +20,7 @@ Erreurs : ovhcloud (anonyme) – HTTP 500: {"error":{"code":null,"message":"Some
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 90 | 100 % | 276 ms / 1887 ms | 730 ms | 43.2 | 82.2 % | – |
+| 1 | ovhcloud (anonyme) | 91 | 100 % | 278 ms / 2427 ms | 742 ms | 43.6 | 82.4 % | – |
 
 ## Modèles absents du catalogue
 
