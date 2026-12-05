@@ -1120,6 +1120,28 @@ function daterCartes(rangee) {
   const vus = new Set();
   [...rangee.querySelectorAll(":scope > .photo-card")].forEach((c) => { const h = c.getAttribute("href"); if (vus.has(h)) c.remove(); else vus.add(h); });
 }
+/* ---------- « Ce soir, la sonde » : l'état des fournisseurs mesurés, sous l'article d'À la une ---------- */
+function rendreBandeauSonde(m, maintenant = new Date()) {
+  const f = ((m && m.fournisseurs) || []).filter((x) => x.categorie !== "assistant");
+  if (!f.length) return "";
+  const quand = new Date(m.genere_le || maintenant);
+  const h = parseInt(new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", hourCycle: "h23", timeZone: "Europe/Paris" }).format(quand), 10);
+  const moment = h < 12 ? "Ce matin" : h < 18 ? "Cet après-midi" : "Ce soir";
+  const heure = quand.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" }).replace(":", " h ");
+  const ic = (e) => ({ soleil: "sun", eclaircie: "cloudsun", nuage: "fog", orage: "storm" }[e] || "unknown");
+  const cases = f.map((x) => `<li class="sb-f${x.etat === "orage" ? " sb-orage" : ""}"><svg class="wx" aria-hidden="true"><use href="#wx-${ic(x.etat)}"/></svg>
+      <span><b>${htmlSur(x.nom_court || x.nom)}</b><small>${htmlSur(x.libelle || "")}${x.ttft_ms ? " · " + x.ttft_ms.toLocaleString("fr-FR") + " ms" : ""}</small></span></li>`).join("");
+  return `<div class="sb-tete"><p class="sb-titre">${moment}, la sonde <span aria-hidden="true"></span></p>
+      <span class="sb-quand">Mesuré à ${heure} · ${htmlSur(m.phrase || "")}</span></div>
+    <ul class="sb-liste">${cases}<li class="sb-f sb-bientot"><span><b>OpenAI · Anthropic · Google</b><small>Bientôt mesurés</small></span></li></ul>
+    <a class="sb-lien" href="#meteo">Voir la météo heure par heure →</a>`;
+}
+lire("meteo.json").then((m) => {
+  const el = document.getElementById("sonde-bandeau");
+  const h = el && rendreBandeauSonde(m);
+  if (h) { el.innerHTML = h; el.hidden = false; }
+}).catch(() => {});
+
 var PUB = null;   // les articles publiés, pour « L'essentiel du jour »
 frais("publies.json")
   .then((r) => (r.ok ? r.json() : null))
@@ -1734,11 +1756,14 @@ function rendreBarre(d, jour = new Date()) {
   }
   const x = dernierMouvement(t);
   const age = (jour - new Date(dateMouvement(x) + "T12:00")) / 864e5;
+  // « En direct » seulement si le dernier mouvement a moins de 48 h ; sinon, la date de l'annonce, tout simplement.
+  const enDirect = age >= 0 && age <= 2;
   const tampon = x.annonce === "entreprise" ? '<span class="mx-tampon mx-officiel">Officiel</span>'
     : x.annonce === "presse" ? '<span class="mx-tampon mx-presse">Presse</span>' : "";
   const verbe = (x.quitte || []).length ? `passe${x.en_partie ? " en partie" : ""} à` : "signe avec";
   return `<button type="button" class="mxb-cadre mxb-direct" data-ouvrir-mercato>${image}
-      <span class="mxb-titre"><span class="mxb-etiquette"><i aria-hidden="true"></i>En direct</span><span class="mxb-grand">Le mercato<br/>de l'IA</span>${eclats}</span>
+      <span class="mxb-titre">${enDirect ? '<span class="mxb-etiquette"><i aria-hidden="true"></i>En direct</span>'
+        : `<span class="mxb-etiquette mxb-date">Annoncé le ${new Date(dateMouvement(x) + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "short" })}</span>`}<span class="mxb-grand">Le mercato<br/>de l'IA</span>${eclats}</span>
       <span class="mxb-trait" aria-hidden="true"></span>
       <span class="mxb-milieu">
         <span class="mxb-petit">${age >= 0 && age <= 2 ? '<span class="mxb-nouveau">Nouveau</span>' : ""}Dernier mouvement</span>
@@ -2488,4 +2513,4 @@ const TALK = (function talk() {
 // Les articles publiés arrivent après : on refait la réponse quand on ouvre la page.
 window.addEventListener("hashchange", () => { if (location.hash === "#talk" && TALK) TALK.rendre(); });
 
-if (typeof module !== "undefined") module.exports = { rendreMercato, rendreFournisseurs, carteComparateur, rendreMatrices, cpNotes, annoncesFournisseurs, rendrePoint, rendreBarre, idMercato, deLaSemaine };
+if (typeof module !== "undefined") module.exports = { rendreBandeauSonde, rendreMercato, rendreFournisseurs, carteComparateur, rendreMatrices, cpNotes, annoncesFournisseurs, rendrePoint, rendreBarre, idMercato, deLaSemaine };

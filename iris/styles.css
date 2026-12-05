@@ -1640,3 +1640,31 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 @keyframes ext-eclat { 0%, 60% { box-shadow: 0 0 0 3px var(--yellow); } 100% { box-shadow: 0 0 0 0 transparent; } }
 .ext-card.ext-eclat { animation: ext-eclat 2.4s ease-out; }
 #view-detour .also { scroll-margin-top: 140px; }
+
+/* La barre du mercato : la date de l'annonce quand le dernier mouvement a plus de 48 h */
+.mxb-etiquette.mxb-date { font-style: normal; letter-spacing: .03em; }
+
+/* « Ce soir, la sonde » : sous l'article d'À la une */
+.sonde-bandeau { margin: 18px 0; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); padding: 14px 4px 8px; }
+.sonde-bandeau[hidden] { display: none; }
+.sb-tete { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 14px; flex-wrap: wrap; padding: 0 14px 10px; }
+.sb-titre { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: 22px; text-transform: uppercase; color: var(--text); }
+.sb-titre span { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--yellow); margin-left: 4px; vertical-align: 3px; }
+.sb-quand { font-size: 13px; color: var(--muted, #8E8E8E); }
+.sb-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.sb-f { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-left: 1px solid var(--line); }
+.sb-f:first-child { border-left: 0; }
+.sb-f .wx { width: 28px; height: 28px; flex: none; }
+.sb-f b { display: block; font-family: var(--f-display); font-weight: 800; font-size: 18px; color: var(--text); }
+.sb-f small { display: block; font-size: 13px; color: #C9C9C9; }
+.sb-orage b { color: var(--red); }
+.sb-bientot { border-left-style: dashed; }
+.sb-bientot b, .sb-bientot small { color: #8E8E8E; }
+.sb-lien { display: inline-block; margin: 6px 14px 4px; font-size: 14px; font-weight: 600; color: var(--yellow); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 520px) {
+  .sb-liste { grid-template-columns: 1fr 1fr; }
+  .sb-f { border-left: 0; border-top: 1px solid var(--line); gap: 8px; padding: 10px 10px 10px 14px; }
+  .sb-f .wx { width: 22px; height: 22px; }
+  .sb-f small { font-size: 12px; white-space: nowrap; }
+  .sb-bientot { grid-column: 1 / -1; }
+}
