@@ -1,6 +1,6 @@
 # Veille du mercato de l'IA
 
-Dernier passage : 2026-12-04 à 16:23 UTC · 32 flux lus sur 35.
+Dernier passage : 2026-12-05 à 06:23 UTC · 32 flux lus sur 35.
 
 _Des candidats, pas des mouvements : rien n'entre au mercato (`iris/mercato.json`) sans lecture de la source. Une annonce publique ou un média reconnu, jamais une rumeur. 🆕 = apparu depuis le passage précédent._
 
