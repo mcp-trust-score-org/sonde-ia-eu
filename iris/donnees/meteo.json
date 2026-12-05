@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-05T22:10:42+00:00",
- "phrase": "Temps calme sur 3 fournisseurs, nuages sur Mistral.",
+ "genere_le": "2026-12-05T22:20:38+00:00",
+ "phrase": "Temps calme sur les 4 fournisseurs.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -11,15 +11,15 @@
    "categorie": "fournisseur",
    "offre": "porte",
    "source": "veille",
-   "etat": "nuage",
-   "ciel": "Nuageux",
-   "libelle": "Ça ralentit",
+   "etat": "soleil",
+   "ciel": "Soleil",
+   "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 1033,
+   "ttft_ms": 248,
    "reference_ttft_ms": 233,
-   "lenteur": 4.44,
-   "vigilance": "orange",
-   "raison": "Temps de réponse 4,4 fois plus long que d'habitude",
+   "lenteur": 1.06,
+   "vigilance": "vert",
+   "raison": null,
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 100.0,
@@ -72,16 +72,16 @@
     },
     {
      "heure": "2026-12-05T22:00+00:00",
-     "etat": "nuage",
-     "ttft_ms": 612,
+     "etat": "soleil",
+     "ttft_ms": 248,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
     {
      "heure": "2026-12-05T23:00+00:00",
-     "etat": "nuage",
+     "etat": "inconnu",
      "nature": "prevision",
-     "certitude": "situation actuelle prolongée"
+     "certitude": "rien d'annoncé"
     },
     {
      "heure": "2026-12-06T00:00+00:00",
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-05T22:10:41+00:00",
+   "derniere_mesure": "2026-12-05T22:20:36+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -114,9 +114,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 528,
-   "reference_ttft_ms": 624,
-   "lenteur": 0.85,
+   "ttft_ms": 542,
+   "reference_ttft_ms": 623,
+   "lenteur": 0.87,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -172,7 +172,7 @@
     {
      "heure": "2026-12-05T22:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 535,
+     "ttft_ms": 542,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-05T22:10:41+00:00",
+   "derniere_mesure": "2026-12-05T22:20:36+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -213,16 +213,16 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 648,
-   "reference_ttft_ms": 940,
-   "lenteur": 0.69,
+   "ttft_ms": 999,
+   "reference_ttft_ms": 942,
+   "lenteur": 1.06,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
    "disponibilite": {
-    "24h": 99.029,
-    "7j": 99.161,
-    "30j": 98.679
+    "24h": 99.038,
+    "7j": 99.163,
+    "30j": 98.682
    },
    "incidents_30j": [
     {
@@ -289,8 +289,8 @@
     },
     {
      "heure": "2026-12-05T22:00+00:00",
-     "etat": "nuage",
-     "ttft_ms": 4272,
+     "etat": "soleil",
+     "ttft_ms": 999,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -313,7 +313,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-05T22:10:41+00:00",
+   "derniere_mesure": "2026-12-05T22:20:36+00:00",
    "modele_veille": "mistral-small-3.2",
    "limites_de_debit_30j": 185,
    "acces_impossible": false,
@@ -331,7 +331,7 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 442,
+   "ttft_ms": 444,
    "reference_ttft_ms": 520,
    "lenteur": 0.85,
    "vigilance": "vert",
@@ -389,7 +389,7 @@
     {
      "heure": "2026-12-05T22:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 435,
+     "ttft_ms": 444,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -412,7 +412,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-05T22:10:41+00:00",
+   "derniere_mesure": "2026-12-05T22:20:36+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
