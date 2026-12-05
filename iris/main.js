@@ -2012,11 +2012,11 @@ function cpChiffres(liste, maj) {
   const el = document.querySelector("[data-mercato]");
   const ecran = document.getElementById("mercato-complet");
   if (!el) return;
-  let donnees = null, fournisseurs = null;
-  const pf = frais("fournisseurs.json").then((r) => (r.ok ? r.json() : null)).then((f) => { fournisseurs = f; }).catch(() => {});
+  let donnees = null;
+  // Le tableau complet ne montre que le mercato (Côté fournisseurs a sa propre rubrique dans IRIS raconte).
   const ouvrir = () => {
     if (!ecran || !donnees) return;
-    document.getElementById("mxc-contenu").innerHTML = rendreMercato(donnees, true) + rendreFournisseurs(fournisseurs);
+    document.getElementById("mxc-contenu").innerHTML = rendreMercato(donnees, true);
     ecran.hidden = false; document.body.style.overflow = "hidden";
     ecran.querySelector("[data-fermer-mercato]").focus();
   };
@@ -2073,7 +2073,7 @@ function cpChiffres(liste, maj) {
     // Depuis une notification du mercato : /?mercato=1#une ouvre le tableau complet.
     const q = new URLSearchParams(location.search);
     if (q.get("point") === "1") ouvrirPoint();          // la notification du vendredi
-    else if (q.get("mercato") === "1") pf.finally(ouvrir);
+    else if (q.get("mercato") === "1") ouvrir();
   }).catch(() => {});
 })();
 
