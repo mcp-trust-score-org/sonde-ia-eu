@@ -1610,3 +1610,16 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 }
 .cp .cf-sur { margin: 0 0 4px; font-family: Archivo, "Barlow Condensed", sans-serif; font-stretch: 90%; font-size: 15px; font-weight: 800; letter-spacing: .08em; color: #0A0A0A; }
 .cp .cf-sur span { width: 34px; height: 4px; }
+
+/* Les archives : sous les cartes, un lien vers tous les articles (Chercher dans Iris) */
+.archives { margin: 14px 0 0; text-align: right; }
+.archives a { color: var(--text); font-weight: 600; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
+.archives a:hover { color: var(--yellow); }
+
+/* « Les articles les plus lus » retirés (pas encore de mesure d'audience) : Tous connectés prend toute la largeur */
+#view-vies .with-aside { grid-template-columns: minmax(0, 1fr); }
+
+/* Arrivée depuis une notification du Détour : la dernière lecture brille un instant */
+@keyframes ext-eclat { 0%, 60% { box-shadow: 0 0 0 3px var(--yellow); } 100% { box-shadow: 0 0 0 0 transparent; } }
+.ext-card.ext-eclat { animation: ext-eclat 2.4s ease-out; }
+#view-detour .also { scroll-margin-top: 140px; }

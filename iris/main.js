@@ -14,6 +14,7 @@
    puis se termine par « Quel impact chez moi ? » qui renvoie vers Ma Météo. */
 const ARTICLES = {
   maj: {
+    date: "2026-11-22",   // mise en ligne sur IRIS
     tag: "Retour sur · juillet 2024", img: "assets/photos/logiciel.jpg", time: "5 min", demo: false,
     title: "Une mise à jour de routine.<br/><mark>8,5 millions</mark> d'écrans bleus.",
     chapo: "En juillet 2024, un fichier de mise à jour d'un logiciel de sécurité a bloqué des millions d'ordinateurs Windows en quelques heures. Le rappel le plus spectaculaire de notre dépendance à un seul maillon.",
@@ -28,6 +29,7 @@ const ARTICLES = {
     },
   },
   ovh: {
+    date: "2026-11-20",   // mise en ligne sur IRIS
     tag: "Intelligence artificielle", tagClass: "flag-red", img: "assets/photos/ia.jpg", time: "4 min", demo: false,
     title: "Un matin comme les autres.<br/>Une IA <mark>14 fois</mark> plus lente.",
     chapo: "Ce vendredi, le modèle d'IA qu'OVHcloud loue aux entreprises s'est mis à hésiter longuement avant chaque réponse. Pas d'écran noir, pas d'alerte : juste une attente. C'est souvent comme ça que commence une panne d'IA.",
@@ -43,6 +45,7 @@ const ARTICLES = {
     },
   },
   cloudflare: {
+    date: "2026-11-22",   // mise en ligne sur IRIS
     tag: "Bilan · Réseau · semaine 47", img: "assets/photos/reseau.jpg", time: "4 min", demo: false,
     title: "Une semaine ordinaire sur Internet.<br/><mark>32 incidents</mark> chez un seul acteur.",
     chapo: "Cette semaine, Cloudflare, l'entreprise américaine qui transporte une large part du web, a signalé des incidents presque tous les jours. La plupart se sont produits loin d'ici. L'un d'eux, à Paris, rappelle un détail que peu d'entreprises connaissent : l'IA de Mistral passe par Cloudflare.",
@@ -58,6 +61,7 @@ const ARTICLES = {
     },
   },
   labubu: {
+    date: "2026-11-22",   // mise en ligne sur IRIS
     audience: "public", tag: "Retour sur · Société · été 2025", tagClass: "flag-cream", img: "assets/photos/societe.jpg", time: "4 min",
     title: "Une peluche affole la planète.<br/>Les robots <mark>achètent avant vous.</mark>",
     chapo: "Les Labubu, petits monstres aux dents pointues vendus par le fabricant chinois Pop Mart, partent en quelques minutes à chaque sortie. Souvent pas dans les mains des fans.",
@@ -67,6 +71,7 @@ const ARTICLES = {
     reflexes: ["Achetez sur les canaux officiels : un prix trop beau cache souvent une contrefaçon.", "Méfiez-vous des liens « dernière chance » reçus par message : c'est un appât classique d'arnaque.", "Dans une file d'attente en ligne, rafraîchir sans arrêt ne fait pas gagner : ça peut même vous faire bloquer."],
   },
   blackout: {
+    date: "2026-11-22",   // mise en ligne sur IRIS
     audience: "public", tag: "Retour sur · Énergie · avril 2025", tagClass: "flag-cream", img: "assets/photos/energie.jpg", time: "5 min",
     title: "L'Espagne s'éteint à 12 h 33.<br/>Plus moyen de <mark>payer son pain.</mark>",
     chapo: "Le 28 avril 2025, une panne d'électricité géante a plongé l'Espagne et le Portugal dans le noir. En quelques secondes, tout ce qui passe par un écran s'est arrêté.",
@@ -76,6 +81,7 @@ const ARTICLES = {
     reflexes: ["Gardez un peu d'argent liquide chez vous.", "Une radio à piles et une batterie externe chargée tiennent dans un tiroir.", "Notez sur papier quelques numéros importants : ils sont tous dans un téléphone qui peut s'éteindre."],
   },
   harper: {
+    date: "2026-11-22",   // mise en ligne sur IRIS
     audience: "detour", tag: "24 h chez… · IA · Épisode 1", img: "assets/photos/ia.jpg", time: "6 min",
     title: "Ils font en un jour<br/>ce qui en prenait <mark>sept.</mark>",
     chapo: "Dans « 24 h chez… », Iris passe une journée, par écran interposé, dans une entreprise qui vit de l'IA. Premier épisode : Harper, un courtier en assurance soutenu par Y Combinator.",
@@ -85,6 +91,7 @@ const ARTICLES = {
     source: { label: "« 24 Hours Inside a $47M YC AI-native Insurance Startup », chaîne Will Phillips, août 2026", url: "https://www.youtube.com/watch?v=5tjNU_hsERk" },
   },
   revolut: {
+    date: "2026-11-27",   // mise en ligne sur IRIS
     audience: "detour", tag: "24 h chez… · IA · Épisode 2", img: "assets/photos/puces.jpg", time: "5 min",
     title: "La banque qui a ramené<br/>son IA <mark>à la maison.</mark>",
     chapo: "Dans « 24 h chez… », Iris passe une journée, par écran interposé, dans une entreprise qui vit de l'IA. Deuxième épisode : Revolut, la banque en ligne, racontée par celui qui dirige ses opérations d'IA.",
@@ -437,6 +444,7 @@ function show(hash) {
     tab = aud === "public" ? "vies" : aud === "detour" ? "detour" : "une";
   }
   else if (hash.startsWith("plus-")) { view = "pluslecture"; tab = "plus"; plusLecture(hash.slice(5)); }
+  else if (hash.startsWith("detour-")) { view = tab = "detour"; }   // #detour-selection : depuis une notification
   else if (!VIEWS.includes(hash)) { view = tab = "une"; }
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.dataset.view === view));
   document.querySelectorAll(".tabs a").forEach((a) => {
@@ -451,6 +459,15 @@ function show(hash) {
   const t = document.querySelector(`.tabs a[data-view="${tab}"]`);
   if (t && window.matchMedia("(max-width: 1099px)").matches) t.scrollIntoView({ block: "nearest", inline: "center" });
   window.scrollTo(0, 0);
+  if (hash.startsWith("detour-")) allerALaSelection();
+}
+// Depuis une notification du Détour : on descend jusqu'à la sélection et on fait briller la dernière lecture.
+function allerALaSelection(essai = 0) {
+  const carte = document.querySelector("#ext-grid .ext-card");
+  if (!carte) { if (essai < 20) setTimeout(() => allerALaSelection(essai + 1), 250); return; }
+  const titre = document.querySelector("#view-detour .ext-grid")?.previousElementSibling || carte;
+  titre.scrollIntoView({ behavior: "smooth", block: "start" });
+  carte.classList.remove("ext-eclat"); void carte.offsetWidth; carte.classList.add("ext-eclat");
 }
 window.addEventListener("hashchange", () => show(location.hash.slice(1)));
 
@@ -977,7 +994,7 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
     zonePuces.innerHTML = puces.map((p) => `<button type="button" class="cherche-puce cherche-${p.type}" aria-pressed="${!!(choix && choix.type === p.type && choix.nom === p.nom)}" data-type="${p.type}" data-nom="${htmlSur(p.nom)}">${htmlSur(p.nom)}</button>`).join("");
     const quoi = [choix && choix.nom, champ.value.trim() && `« ${champ.value.trim()} »`].filter(Boolean).join(" · ");
     titre.textContent = `${res.length} résultat${res.length > 1 ? "s" : ""}${quoi ? " · " + quoi : ""}`;
-    liste.innerHTML = res.length ? res.slice(0, 30).map((x) => `<a class="cherche-res" href="${x.lien}" data-close-chat>
+    liste.innerHTML = res.length ? res.slice(0, 100).map((x) => `<a class="cherche-res" href="${x.lien}" data-close-chat>
         <span class="cherche-img" style="background-image:url('${x.img}')"></span>
         <span><span class="cherche-etiquette">${htmlSur(x.etiquette)}</span><span class="cherche-res-titre">${htmlSur(x.titre)}</span></span></a>`).join("")
       : `<p class="cherche-vide">Rien pour l'instant. <button type="button" data-tout-effacer>Tout voir</button></p>`;
@@ -1014,6 +1031,14 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
     ouvrirTiroir("chercher");
   }, true);
   window.irisRecherche = { ouvrir, choisir: (type, nom) => { choix = { type, nom }; } };
+  // « Toutes les archives » : la recherche vide, filtrée sur un format si demandé, du plus récent au plus ancien.
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-archives]");
+    if (!b) return;
+    e.preventDefault();
+    choix = null; champ.value = "";
+    ouvrirTiroir("chercher");
+  });
 })();
 
 /* ---------- Articles publiés par la rédaction (iris/publies.json) ----------
@@ -1079,6 +1104,22 @@ function carteDepuisGrandTitre(h, lienTexte = "Et vous ? →") {
       <div class="pc-body"><span class="pc-tag">${art.tag ? tagCarte(art.tag) : h.querySelector(".flag").textContent}</span><h3>${h.querySelector("h1").innerHTML.replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</h3><span class="pc-link">${lienTexte}</span><span class="pc-time">${temps} de lecture</span></div>
     </a>`;
 }
+// Les rangées de cartes (À la une, Tous connectés) : chaque carte porte sa date, la plus récente d'abord.
+// Les cartes écrites dans index.html n'ont pas de date : on la prend dans ARTICLES.
+function daterCartes(rangee) {
+  if (!rangee) return;
+  const cartes = [...rangee.querySelectorAll(":scope > .photo-card")];
+  const dateDe = (c) => (ARTICLES[(c.getAttribute("href") || "").replace(/^#article-/, "")] || {}).date || "";
+  cartes.forEach((c) => {
+    const t = c.querySelector(".pc-time"), d = dateDe(c);
+    if (t && d && !t.dataset.date) { t.dataset.date = d; if (!/^[A-ZÉ][a-zé]+\.? \d/.test(t.textContent)) t.textContent = `${etiquetteJour(d)} · ${t.textContent}`; }
+  });
+  const suite = rangee.querySelector(":scope > :not(.photo-card)");
+  cartes.sort((a, b) => dateDe(b).localeCompare(dateDe(a))).forEach((c) => rangee.insertBefore(c, suite));
+  // Une même carte ne doit pas apparaître deux fois (un article publié qui existait déjà en dur).
+  const vus = new Set();
+  [...rangee.querySelectorAll(":scope > .photo-card")].forEach((c) => { const h = c.getAttribute("href"); if (vus.has(h)) c.remove(); else vus.add(h); });
+}
 var PUB = null;   // les articles publiés, pour « L'essentiel du jour »
 frais("publies.json")
   .then((r) => (r.ok ? r.json() : null))
@@ -1107,6 +1148,7 @@ frais("publies.json")
       }
       cartesUne.insertAdjacentHTML("afterbegin", cartes);
     }
+    daterCartes(cartesUne);
 
     // Tous connectés : le dernier article publié devient le grand titre ; l'ancien grand titre
     // et les autres articles publiés passent en tête des cartes (« carte seulement » : cartes uniquement).
@@ -1122,6 +1164,7 @@ frais("publies.json")
         ancien.outerHTML = une(tete, true);
       }
       grille.insertAdjacentHTML("afterbegin", cartes);
+      daterCartes(grille);
       // Le bon réflexe : celui « de la semaine » proposé par le rédacteur (moins de 7 jours),
       // sinon le premier réflexe de l'article en grand titre. Jamais écrit à la main.
       const rc = grille.querySelector(".reflex-card");
