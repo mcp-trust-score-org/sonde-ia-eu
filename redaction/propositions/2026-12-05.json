@@ -1,0 +1,1152 @@
+{
+ "date": "2026-12-05",
+ "genere_le": "2026-12-05T04:49:51+00:00",
+ "statut": "a_relire",
+ "propositions": [
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "evenement_id": "cloudflare-d9zakjmbx6h6",
+   "tag_interne": "Aucune anomalie",
+   "score": 7.3,
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/reseau.jpg",
+   "article": {
+    "tag": "Réseau",
+    "title": "Des comptes workers payés rencontrent des problèmes d’envoi d’e‑mail.<br/>Cloudflare a connu <mark>7 minutes</mark> d’incident.",
+    "chapo": "Le 3 décembre, Cloudflare a signalé un incident affectant l’envoi d’e‑mail depuis des comptes workers payés. Le problème, bien que bref, a mis en lumière la dépendance de services comme Mistral à l’infrastructure de Cloudflare. La sonde n’a toutefois détecté aucune anomalie chez le fournisseur.",
+    "fait": [
+     "Le 3 décembre à 21 h 51, Cloudflare a indiqué des difficultés d’envoi d’e‑mail sur des comptes workers payés.",
+     "Ces comptes sont utilisés par des services tiers, dont Mistral, qui transitent par le réseau de Cloudflare."
+    ],
+    "consequence": [
+     "L’incident a duré sept minutes, se terminant à 21 h 58, sans que la sonde ne relève d’anomalie chez Mistral.",
+     "Cela montre que, même en l’absence d’impact mesuré, la chaîne de dépendance reste exposée aux pannes d’infrastructure."
+    ],
+    "lien": [
+     "Pour plus de détails, consultez le rapport d’incident de Cloudflare.",
+     "Dans quelle mesure votre organisation dépend‑elle de services intermédiaires comme Cloudflare ?"
+    ],
+    "une_mini": {
+     "fait": "Cloudflare signale un incident d’envoi d’e‑mail sur des workers payés le 3 décembre.",
+     "consequence": "L’incident a duré 7 minutes, sans anomalie mesurée chez Mistral.",
+     "dependance": "Cet épisode rappelle la dépendance des services IA à l’infrastructure Cloudflare."
+    },
+    "sources": [
+     {
+      "label": "Issues with Sending Email on recent workers paid accounts",
+      "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6"
+     }
+    ],
+    "a_verifier": [
+     "Confirmer que Mistral utilise le réseau Cloudflare comme indiqué dans la fiche",
+     "Vérifier la durée exacte de l’incident (7 minutes)",
+     "S’assurer qu’aucune anomalie n’a été mesurée par la sonde pendant l’incident"
+    ]
+   },
+   "fiche": {
+    "evenement": "Cloudflare : Issues with Sending Email on recent workers paid accounts",
+    "type": "incident_amont",
+    "debut": "jeudi 3 décembre, 21 h 51",
+    "fin": "jeudi 3 décembre, 21 h 58",
+    "fournisseurs_concernes": [
+     "Mistral"
+    ],
+    "pourquoi_ce_fournisseur": "mistral passe(nt) par Cloudflare (chemin réseau relevé)",
+    "mesures_de_la_sonde": [
+     {
+      "fournisseur": "Mistral",
+      "ce_que_la_sonde_a_vu": "Aucune anomalie mesurée chez vos fournisseurs",
+      "anomalies": [],
+      "nombre_de_mesures_pendant_l_evenement": 5,
+      "incident_officiel": false
+     }
+    ],
+    "presse": null,
+    "sources": [
+     {
+      "label": "Issues with Sending Email on recent workers paid accounts",
+      "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6"
+     }
+    ]
+   },
+   "alertes_charte": [
+    "Titre long (plus de 90 caractères) : deux phrases courtes.",
+    "Trop de chiffres dans le texte (6) : en garder 3 au plus, le détail va dans l'encadré Premium.",
+    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
+  },
+  {
+   "rubrique": "tous_connectes",
+   "format": "a_chaud",
+   "auteur": "openai/gpt-oss-20b",
+   "image": "assets/photos/medias-tv.jpg",
+   "article": {
+    "tag": "Medias",
+    "title": "Meta purge 1,8 million de comptes.<br/>Plus de <mark>sécurité sur Facebook.</mark>",
+    "chapo": "Meta a supprimé 1,8 million de comptes liés à la sextorsion au Nigeria et en Côte d'Ivoire, et 59 000 comptes supplémentaires associés à trois réseaux de sextorsion. Cette opération, menée conjointement avec les autorités, rappelle la fragilité de nos présences numériques.",
+    "fait": [
+     "Meta a ajouté la suppression de 59 000 comptes Facebook et Instagram supplémentaires, liés à trois réseaux de sextorsion.",
+     "Cette opération montre l'ampleur de la lutte contre la sextorsion en ligne."
+    ],
+    "consequence": [
+     "Les comptes supprimés concernent principalement des utilisateurs du Nigeria et de la Côte d'Ivoire, ce qui peut entraîner la perte de données personnelles et d'achats en ligne.",
+     "Les victimes peuvent se retrouver sans accès à leurs données et à leurs souvenirs numériques."
+    ],
+    "lien": [
+     "Vous pourriez perdre votre compte Meta sans préavis, n'est-ce pas?",
+     "Comment vous protégez-vous contre une suppression soudaine?"
+    ],
+    "une_mini": {
+     "fait": "Meta a supprimé 1,8 million de comptes de sextorsion.",
+     "consequence": "Les comptes supprimés concernent principalement le Nigeria et la Côte d'Ivoire.",
+     "dependance": "Les utilisateurs doivent être vigilants face aux risques de suppression."
+    },
+    "sources": [
+     {
+      "label": "Franceinfo : Meta supprime 1,8 million de comptes de sextorsion au Nigeria et en Côte d'Ivoire",
+      "url": "https://www.franceinfo.fr/internet/meta-supprime-1-8-million-de-comptes-de-sextorsion-au-nigeria-et-en-cote-d-ivoire_8315433.html"
+     }
+    ],
+    "a_verifier": [
+     "Vérifier la date de publication de l'article pour confirmer l'actualité.",
+     "Vérifier si Meta a publié une déclaration officielle confirmant la suppression de 59 000 comptes supplémentaires."
+    ],
+    "sujet": "Suppression massive de comptes Meta",
+    "categorie": "medias",
+    "reflexes": [
+     "Vérifiez les paramètres de sécurité de votre compte Meta.",
+     "Sauvegardez régulièrement vos données personnelles.",
+     "Restez informé des alertes de la plateforme."
+    ],
+    "reflexes_intro": "Trois gestes simples pour garder le contrôle sur votre compte Meta, aujourd'hui et demain."
+   },
+   "fiche": {
+    "sujet": "Suppression massive de comptes Meta",
+    "technologie": "Plateforme Meta (réseaux sociaux)",
+    "preuve": "Meta supprime 1,8 million de comptes de \"sextorsion\" au Nigeria et en Côte d'Ivoire",
+    "et_vous": "Vous pourriez perdre votre compte Meta sans préavis, n'est-ce pas?",
+    "articles_de_presse": [
+     {
+      "titre": "Meta supprime 1,8 million de comptes de \"sextorsion\" au Nigeria et en Côte d'Ivoire",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/internet/meta-supprime-1-8-million-de-comptes-de-sextorsion-au-nigeria-et-en-cote-d-ivoire_8315433.html",
+      "etat": "lu",
+      "texte": "Le géant américain de la tech a ajouté avoir supprimé 59 000 comptes Facebook et Instagram supplémentaires, basés au Nigeria et liés à trois réseaux de sextorsion, dans le cadre d'\"une opération conjointe inédite avec les autorités\".\nPour sauvegarder cet article, connectez-vous ou créez un compte franceinfo\nMeta a annoncé, vendredi 4 décembre, avoir supprimé 1,8 million de comptes soupçonnés d'être liés à des réseaux de chantage sexuel (\"sextorsion\") au Nigeria et en Côte d'Ivoire au cours des trois derniers mois, disant avoir intensifié sa lutte contre la cybercriminalité en Afrique de l'Ouest.\nLe géant américain de la tech a ajouté avoir supprimé 59 000 comptes Facebook et Instagram supplémentaires, basés au Nigeria et liés à trois réseaux de sextorsion, dans le cadre d'\"une opération conjointe inédite avec les autorités\" impliquant le département de la Justice des États-Unis, le FBI (police fédérale américaine), les services d'enquêtes du département américain de la Sécurité intérieure, ainsi que des services de police nigérians et ivoiriens.\nUne plateforme vendant des contenus intimes volés à plus de 17 000 femmes fermée, deux personnes interpellées\nDes gangs orchestrent des arnaques à la sextorsion en se faisant passer pour des personnes du sexe opposé et en convainquant leurs victimes de leur envoyer des images explicites, puis en les menaçant de les diffuser publiquement à moins qu'elles ne paient. \"Il y a eu une recrudescence de ces escroqueries horribles sur internet, largement alimentée par des fraudeurs en Afrique de l'Ouest visant de jeunes hommes et des garçons adolescents aux États-Unis et partout dans le monde\", a expliqué dans un communiqué Meta, société mère de Facebook, Instagram, WhatsApp et Threads.\nLe département américain de la Justice a déclaré vendredi que des dizaines de personnes des deux pays ouest-africains avaient été arrêtées ou condamnées pour leur rôle dans des opérations de sextorsion visant des milliers de personnes aux États-Unis, au Canada, au Royaume-Uni, en France, en Espagne et en Italie, y compris des mineurs. Au moins 13 criminels ont été directement impliqués dans des stratagèmes qui ont entraîné la mort de victimes, selon la même source.\nVous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?\nLes cyberpirates, des dons pour le Téléthon et un hommage contre le racisme\nHommage après l'attentat raciste des Yvelines, Guyanais de retour et sosie musical : ça dit quoi ce 4 décembre ?\nPolémique après une vidéo sur les violences policières tournée dans l'Hémicycle : que dit le règlement de l'Assemblée nationale ?\nAu procès des masculinistes de Telegram, un créateur \"plaqué\" par sa fiancée, des contributeurs en manque de \"lien social\" et des réquisitions exemplaires\nLe militant suédois Andreas Malm arrêté et expulsé de France, LFI dénonce un \"scandale politique\"\nLes centres antipoison débordés à cause des conseils de l'IA\n\"Pour moi, la critique, c'est 20% de ce que j'ai vécu\", confie Edgar Grospiron, trois mois après son départ du Cojop Alpes 2030\nOn vous explique la trend du “jumeau musical” lancée par Spotify\nViolences conjugales : le difficile accès à la justice pour les victimes\nDeux bébés lions blancs sont devenus les vedettes du zoo de Peshawar, au Pakistan\nL'incroyable nouveau record du monde de Léon Marchand à Pékin\nL'équipe de France, lancée par Léon Marchand, remporte l'argent sur le 4x200 m nage libre\nLe vote Jean-Luc Mélenchon va-t-il pourrir le réveillon de Noël ?\nL’Algérie fait inscrire l’art du zellige au patrimoine immatériel de l’Unesco\nHommage aux victimes de l’attentat de Trappes : “Il a été assassiné parce qu’il était noir” déclare la mère de Pengo Bossio Wangi\nTrappes et La Verrière : \"C'est important de montrer que toute la France reste unie face à ce type d'attentat\"\nSix autochtones guyanais rentrent chez eux, 134 ans après leur mort\nHommage aux victimes de l'attentat raciste dans les Yvelines : les membres du RN \"pourraient avoir la décence\" de ne pas venir, estime le maire de Trappes, Ali Rabeh\n\"Une revanche sur la maladie\" : Lubin, enfant du Téléthon, est devenu photographe pro\nDes ultra-riches français échappent-ils à l'impôt sur le revenu ?\nActivez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo.\nFrance Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée. En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants. En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports. Ces traceurs nous informent notamment de l'ouverture de vos courriels, des liens cliqués et de certaines informations relatives à votre terminal. Ce consentement peut être retiré à tout moment via le lien en bas de chaque newsletter. France Télévisions utilise aussi les pixels de suivi et les liens traçants pour garder la date de dernière ouverture des courriels afin de vous désinscrire automatiquement en cas d'inactivité. Vous pouvez vous désinscrire de ces newsletters à tout moment via le lien en bas de ces newsletters."
+     }
+    ],
+    "tendances": {
+     "tendances_wikipedia": [
+      {
+       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+       "langue": "fr",
+       "rang_wikipedia": 1,
+       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Le Canon français",
+       "langue": "fr",
+       "rang_wikipedia": 2,
+       "page": "https://fr.wikipedia.org/wiki/Le_Canon_fran%C3%A7ais",
+       "titres_de_presse": [
+        {
+         "titre": "Canon Français : des syndicats et organisations appellent à manifester contre le banquet prévu à Vannes",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/societe/le-canon-francais/canon-francais-des-syndicats-et-organisations-appellent-a-manifester-contre-le-banquet-prevu-a-vannes_8313813.html"
+        },
+        {
+         "titre": "Le prochain banquet du Canon français, à Vannes, inquiète",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/societe/le-canon-francais/le-prochain-banquet-du-canon-francais-a-vannes-inquiete_8312565.html"
+        }
+       ]
+      },
+      {
+       "sujet": "David Lisnard",
+       "langue": "fr",
+       "rang_wikipedia": 3,
+       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "L'Affaire Thomas Crown (film, 1968)",
+       "langue": "fr",
+       "rang_wikipedia": 4,
+       "page": "https://fr.wikipedia.org/wiki/L%27Affaire_Thomas_Crown_%28film%2C_1968%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Mathilde Panot",
+       "langue": "fr",
+       "rang_wikipedia": 5,
+       "page": "https://fr.wikipedia.org/wiki/Mathilde_Panot",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Attentat de Trappes et La Verrière",
+       "langue": "fr",
+       "rang_wikipedia": 6,
+       "page": "https://fr.wikipedia.org/wiki/Attentat_de_Trappes_et_La_Verri%C3%A8re",
+       "titres_de_presse": [
+        {
+         "titre": "Attentat de Trappes : Un hommage national aux victimes « nécessaire » mais controversé à cause de Macron et du RN",
+         "media": "20 Minutes",
+         "url": "https://www.20minutes.fr/societe/4267874-20261204-attentat-trappes-hommage-national-victimes-necessaire-cause-macron-rn"
+        },
+        {
+         "titre": "Attentat de Trappes : La mère de Pengo Bossio Wangi « refuse que la haine raciale devienne une réalité »",
+         "media": "20 Minutes",
+         "url": "https://www.20minutes.fr/societe/4267799-20261204-attentat-trappes-mere-pengo-bossio-wangi-refuse-haine-raciale-devienne-realite"
+        },
+        {
+         "titre": "Attentat raciste à Trappes : la soeur de Pengo Bossio Wangi témoigne",
+         "media": "France 24",
+         "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-raciste-%C3%A0-trappes-la-soeur-de-pengo-bossio-wangi-t%C3%A9moigne"
+        }
+       ]
+      },
+      {
+       "sujet": "Constance Gay",
+       "langue": "fr",
+       "rang_wikipedia": 7,
+       "page": "https://fr.wikipedia.org/wiki/Constance_Gay",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Steve McQueen",
+       "langue": "fr",
+       "rang_wikipedia": 8,
+       "page": "https://fr.wikipedia.org/wiki/Steve_McQueen",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Andreas Malm",
+       "langue": "fr",
+       "rang_wikipedia": 9,
+       "page": "https://fr.wikipedia.org/wiki/Andreas_Malm",
+       "titres_de_presse": [
+        {
+         "titre": "Le militant écologiste et propalestinien Andreas Malm, arrêté à Paris, a été expulsé vers la Suède",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/environnement/militants-pour-l-environnement/le-militant-ecologiste-et-propalestinien-andreas-malm-arrete-a-paris-a-ete-expulse-vers-la-suede_8315082.html"
+        },
+        {
+         "titre": "L’arrestation à Paris et l’expulsion du chercheur suédois controversé Andreas Malm suscitent l’indignation",
+         "media": "Le Monde",
+         "url": "https://www.lemonde.fr/societe/article/2026/12/04/l-arrestation-a-paris-suivie-de-l-expulsion-du-chercheur-suedois-controverse-andreas-malm-suscitent-l-indignation_6818305_3224.html"
+        },
+        {
+         "titre": "Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
+         "media": "France 24",
+         "url": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez"
+        }
+       ]
+      },
+      {
+       "sujet": "Faye Dunaway",
+       "langue": "fr",
+       "rang_wikipedia": 10,
+       "page": "https://fr.wikipedia.org/wiki/Faye_Dunaway",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "General Sherman (arbre)",
+       "langue": "fr",
+       "rang_wikipedia": 11,
+       "page": "https://fr.wikipedia.org/wiki/General_Sherman_%28arbre%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Pierre-Édouard Stérin",
+       "langue": "fr",
+       "rang_wikipedia": 12,
+       "page": "https://fr.wikipedia.org/wiki/Pierre-%C3%89douard_St%C3%A9rin",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Michael Caine",
+       "langue": "fr",
+       "rang_wikipedia": 13,
+       "page": "https://fr.wikipedia.org/wiki/Michael_Caine",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Here (film, 2024)",
+       "langue": "fr",
+       "rang_wikipedia": 14,
+       "page": "https://fr.wikipedia.org/wiki/Here_%28film%2C_2024%29",
+       "titres_de_presse": [
+        {
+         "titre": "Warren Buffett made billions - here's what you can learn from his approach to money",
+         "media": "BBC News",
+         "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o"
+        }
+       ]
+      },
+      {
+       "sujet": "Billy Idol",
+       "langue": "fr",
+       "rang_wikipedia": 15,
+       "page": "https://fr.wikipedia.org/wiki/Billy_Idol",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Sarah Knafo",
+       "langue": "fr",
+       "rang_wikipedia": 16,
+       "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Warren Buffett",
+       "langue": "fr",
+       "rang_wikipedia": 17,
+       "page": "https://fr.wikipedia.org/wiki/Warren_Buffett",
+       "titres_de_presse": [
+        {
+         "titre": "Warren Buffett made billions - here's what you can learn from his approach to money",
+         "media": "BBC News",
+         "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o"
+        }
+       ]
+      },
+      {
+       "sujet": "Jenifer",
+       "langue": "fr",
+       "rang_wikipedia": 18,
+       "page": "https://fr.wikipedia.org/wiki/Jenifer",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Adèle Castillon",
+       "langue": "fr",
+       "rang_wikipedia": 19,
+       "page": "https://fr.wikipedia.org/wiki/Ad%C3%A8le_Castillon",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Lio",
+       "langue": "fr",
+       "rang_wikipedia": 20,
+       "page": "https://fr.wikipedia.org/wiki/Lio",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Chi McBride",
+       "langue": "fr",
+       "rang_wikipedia": 21,
+       "page": "https://fr.wikipedia.org/wiki/Chi_McBride",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Hélène Mannarino",
+       "langue": "fr",
+       "rang_wikipedia": 22,
+       "page": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Mannarino",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Isabelle Ithurburu",
+       "langue": "fr",
+       "rang_wikipedia": 23,
+       "page": "https://fr.wikipedia.org/wiki/Isabelle_Ithurburu",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Alizée",
+       "langue": "fr",
+       "rang_wikipedia": 24,
+       "page": "https://fr.wikipedia.org/wiki/Aliz%C3%A9e",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Leïla Bekhti",
+       "langue": "fr",
+       "rang_wikipedia": 25,
+       "page": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
+       "titres_de_presse": [
+        {
+         "titre": "\"20h30 le dimanche\". Avec Étienne Daho et Leïla Bekhti",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/replay-magazine/france-2/19h-le-dimanche/20h30-le-dimanche-avec-etienne-daho-et-leila-bekhti_8307690.html"
+        }
+       ]
+      }
+     ],
+     "presse_grand_public": [
+      {
+       "titre": "La décision pour l'appel d'offres des droits TV de la Ligue 1 reportée de plusieurs jours par la Ligue de football professionnel",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-1/la-decision-pour-l-appel-d-offres-des-droits-tv-de-la-ligue-1-reportee-de-plusieurs-jours-par-la-ligue-de-football-professionnel_8315460.html"
+      },
+      {
+       "titre": "Meta supprime 1,8 million de comptes de \"sextorsion\" au Nigeria et en Côte d'Ivoire",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/meta-supprime-1-8-million-de-comptes-de-sextorsion-au-nigeria-et-en-cote-d-ivoire_8315433.html"
+      },
+      {
+       "titre": "Le PSG se promène à Toulouse et enchaîne un dixième succès en Ligue 1",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-se-promene-a-toulouse-et-enchaine-un-dixieme-succes-en-ligue-1_8315430.html"
+      },
+      {
+       "titre": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html"
+      },
+      {
+       "titre": "\"C'est un sujet qui a un impact tellement fort\" : un collectif réclame une convention citoyenne sur l'IA",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-c-est-un-sujet-qui-a-un-impact-tellement-fort-un-collectif-reclame-une-convention-citoyenne-sur-l-ia_8315292.html"
+      },
+      {
+       "titre": "Un enfant suspecté de violences sexuelles sur ses camarades dans une maternelle en Alsace, une enquête ouverte",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/un-enfant-suspecte-de-violences-sexuelles-sur-ses-camarades-dans-une-maternelle-en-alsace-une-enquete-ouverte_8315385.html"
+      },
+      {
+       "titre": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html"
+      },
+      {
+       "titre": "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html"
+      },
+      {
+       "titre": "Christine Lagarde élue présidente du Forum économique mondial",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html"
+      },
+      {
+       "titre": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html"
+      },
+      {
+       "titre": "Deux ans après sa terrible chute, Cyprien Sarrazin se fait peur pour son retour et abandonne la descente de Beaver Creek",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/deux-ans-apres-sa-terrible-chute-cyprien-sarrazin-se-fait-peur-pour-son-retour-et-abandonne-la-descente-de-beaver-creek_8313003.html"
+      },
+      {
+       "titre": "Trois hommes mis en examen dans l'enquête sur Brixhub, un moteur de recherche illicite qui revend des données personnelles volées",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html"
+      },
+      {
+       "titre": "Fumer du cannabis est \"probablement cancérogène\", selon une étude de l'OMS",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html"
+      },
+      {
+       "titre": "Corps retrouvé dans un camion-poubelle dans le Var : il s'agirait d'une mère de famille belge, la thèse accidentelle privilégiée",
+       "media": "franceinfo",
+       "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/corps-retrouve-dans-un-camion-poubelle-dans-le-var-il-s-agirait-d-une-mere-de-famille-belge-de-39-ans-portee-disparue-3460931.html"
+      },
+      {
+       "titre": "Malgré un nouveau record du monde de Léon Marchand, les Français prennent l'argent sur le relais 4x200 mètres nage libre aux Mondiaux en petit bassin",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/malgre-un-nouveau-record-du-monde-de-leon-marchand-les-francais-prennent-l-argent-sur-le-relais-4x200-metres-nage-libre-aux-mondiaux-en-petit-bassin_8314239.html"
+      },
+      {
+       "titre": "Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de faits sexuels",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html"
+      },
+      {
+       "titre": "Le militant écologiste et propalestinien Andreas Malm, arrêté à Paris, a été expulsé vers la Suède",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/militants-pour-l-environnement/le-militant-ecologiste-et-propalestinien-andreas-malm-arrete-a-paris-a-ete-expulse-vers-la-suede_8315082.html"
+      },
+      {
+       "titre": "Canon Français : des syndicats et organisations appellent à manifester contre le banquet prévu à Vannes",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/le-canon-francais/canon-francais-des-syndicats-et-organisations-appellent-a-manifester-contre-le-banquet-prevu-a-vannes_8313813.html"
+      },
+      {
+       "titre": "Le prochain banquet du Canon français, à Vannes, inquiète",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/le-canon-francais/le-prochain-banquet-du-canon-francais-a-vannes-inquiete_8312565.html"
+      },
+      {
+       "titre": "Haute-Loire : ce petit village de 7 000 habitants est devenu une capitale mondiale de la pâtisserie",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/haute-loire-ce-petit-village-de-7-000-habitants-est-devenu-une-capitale-mondiale-de-la-patisserie_8315418.html"
+      },
+      {
+       "titre": "L'Allemagne restitue à la Grèce des objets préhistoriques spoliés par les nazis",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/l-allemagne-restitue-a-la-grece-des-objets-prehistoriques-spolies-par-les-nazis_8315124.html"
+      },
+      {
+       "titre": "\"Devenir Loup\" : le chanteur et musicien rochelais Mathieu Lescop signe un premier roman très personnel, au style fantastique et cinématographique",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/livres/devenir-loup-le-chanteur-et-musicien-rochelais-mathieu-lescop-signe-un-premier-roman-tres-personnel-au-style-fantastique-et-cinematographique_8309811.html"
+      },
+      {
+       "titre": "On vous explique la trend du “jumeau musical” lancée par Spotify",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/on-vous-explique-la-trend-du-jumeau-musical-lancee-par-spotify_8315085.html"
+      },
+      {
+       "titre": "\"C'est la plus belle vue de toute la Provence\" : citadelle, falaises et agneau d'exception… À la découverte de Sisteron",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/c-est-la-plus-belle-vue-de-toute-la-provence-citadelle-falaises-et-agneau-d-exception-a-la-decouverte-de-sisteron_8315019.html"
+      },
+      {
+       "titre": "Yssingeaux, petite commune rurale auvergnate, abrite la plus grande école de pâtisserie au monde",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/yssingeaux-petite-commune-rurale-auvergnate-abrite-la-plus-grande-ecole-de-patisserie-au-monde_8315022.html"
+      },
+      {
+       "titre": "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/j-espere-que-tu-vas-bien-les-utilisateurs-de-spotify-recherchent-leurs-jumeaux-musicaux-ukrainiens-et-s-inquietent-pour-leur-securite_8314875.html"
+      },
+      {
+       "titre": "Comment trouver ton sosie Spotify",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/comment-trouver-ton-sosie-spotify_8314419.html"
+      },
+      {
+       "titre": "\"13h15 le dimanche\". Le secret d'Agatha Christie",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-magazine/france-2/13h15/13h15-le-dimanche-le-secret-d-agatha-christie_8313948.html"
+      },
+      {
+       "titre": "\"20h30 le dimanche\". Avec Étienne Daho et Leïla Bekhti",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-magazine/france-2/19h-le-dimanche/20h30-le-dimanche-avec-etienne-daho-et-leila-bekhti_8307690.html"
+      },
+      {
+       "titre": "La nouvelle surprise de Céline Dion à ses fans : elle sera en concert les 8 et 9 juillet à Londres",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/la-nouvelle-surprise-de-celine-dion-a-ses-fans-elle-sera-en-concert-les-8-et-9-juillet-a-londres_8314326.html"
+      },
+      {
+       "titre": "La saison des prix s'ouvre à Hollywood : les nominations aux Golden Globes annoncées lundi",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/cinema/la-saison-des-prix-s-ouvre-a-hollywood-les-nominations-aux-golden-globes-annoncees-lundi_8313963.html"
+      },
+      {
+       "titre": "L’Algérie fait inscrire l’art du zellige au patrimoine immatériel de l’Unesco",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/monde/afrique/algerie/l-algerie-fait-inscrire-l-art-du-zellige-au-patrimoine-immateriel-de-l-unesco_8314215.html"
+      },
+      {
+       "titre": "L'Algérie fait inscrire le zellige, l'art de la céramique émaillée, au patrimoine de l'Unesco",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/l-algerie-fait-inscrire-le-zellige-l-art-de-la-ceramique-emaillee-au-patrimoine-de-l-unesco_8313900.html"
+      },
+      {
+       "titre": "Feu! Chatterton continue de se perdre avec \"Grand Labyrinthe\" : \"C'est l'idée qu'on a découverte en faisant l'album\"",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/feu-chatterton-continue-de-se-perdre-avec-grand-labyrinthe-c-est-l-idee-qu-on-a-decouverte-en-faisant-l-album_8291003.html"
+      },
+      {
+       "titre": "Les wrapped Spotify sont sortis et tout le monde cherche son \"sosie audio\"",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/les-wrapped-spotify-sont-sortis-et-tout-le-monde-cherche-son-sosie-audio_8290997.html"
+      },
+      {
+       "titre": "\"Je pense qu'il y aura un certain vertige\", confie Ariane Mnouchkine avant de laisser en septembre la direction du Théâtre du Soleil à Simon Abkarian",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/spectacles/theatre/je-pense-qu-il-y-aura-un-certain-vertige-confie-ariane-mnouchkine-avant-de-laisser-en-septembre-la-direction-du-theatre-du-soleil-a-simon-abkarian_8313930.html"
+      },
+      {
+       "titre": "Le créateur britannique Paul Smith veut monter un centre pour les jeunes designers de mode à Londres",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/mode/le-createur-britannique-paul-smith-veut-monter-un-centre-pour-les-jeunes-designers-de-mode-a-londres_8313894.html"
+      },
+      {
+       "titre": "Un tableau du peintre Gustave Caillebotte, \"un de ses plus beaux\", entre au musée d’Orsay",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/arts-expos/peinture/un-nouveau-tableau-du-peintre-gustave-caillebotte-pour-le-musee-d-orsay_8313858.html"
+      },
+      {
+       "titre": "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?",
+       "media": "franceinfo Internet",
+       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html"
+      },
+      {
+       "titre": "REPORTAGE. \"C'est un sujet qui a un impact tellement fort\" : un collectif réclame une convention citoyenne sur l'IA",
+       "media": "franceinfo Internet",
+       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-c-est-un-sujet-qui-a-un-impact-tellement-fort-un-collectif-reclame-une-convention-citoyenne-sur-l-ia_8315292.html"
+      }
+     ],
+     "ecartes_hors_ligne": 20,
+     "deja_en_ligne": [
+      "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
+      "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
+      "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
+      "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+      "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+      "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+      "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+      "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+      "Une peluche affole la planète. Les robots achètent avant vous.",
+      "Gardez un peu d'argent liquide chez vous."
+     ],
+     "rendez_vous_du_calendrier": [
+      {
+       "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+       "phase": "pendant",
+       "dates": "du 2026-12-01 au 2026-12-24",
+       "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+       "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+       "titres_de_presse": [],
+       "etudes_du_panier": [
+        {
+         "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+         "media": "Journal du Geek",
+         "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+         "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+        },
+        {
+         "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+         "media": "CNIL",
+         "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+         "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+        },
+        {
+         "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+         "media": "Leptidigital",
+         "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+         "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+        }
+       ]
+      }
+     ],
+     "themes_suivis_par_la_redaction": [
+      {
+       "theme": "IA et travail",
+       "articles": [
+        {
+         "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
+         "media": "Le Monde Informatique",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
+         "date": "2026-12-04",
+         "langue": "français"
+        },
+        {
+         "titre": "Gestion des compétences : le Cigref fait des soft skills les « nouveaux hard skills » du numérique",
+         "media": "IT for Business",
+         "url": "https://www.itforbusiness.fr/gestion-competences-cigref-soft-skills-110734",
+         "date": "2026-12-04",
+         "langue": "français"
+        },
+        {
+         "titre": "A Suzhou, l’essor des « One Person Company », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+         "media": "Le Monde Emploi",
+         "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+         "date": "2026-12-03",
+         "langue": "français"
+        },
+        {
+         "titre": "IA obligatoire au travail : 200 questions par mois sous peine d'amende, l'entreprise a dû rétropédaler",
+         "media": "Les Numériques",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-obligatoire-au-travail-200-questions-par-mois-sous-peine-d-amende-l-entreprise-a-du-retropedaler-n269141.html",
+         "date": "2026-12-02",
+         "langue": "français"
+        },
+        {
+         "titre": "Eric Boisson président du groupe Zol, « Les entreprises qui n'embauchent plus de jeunes sont mortes dans 10 ou 15 ans »",
+         "media": "Le Monde Informatique",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/eric-boisson-president-du-groupe-zol-les-entreprises-qui-n-embauchent-plus-de-jeunes-sont-mortes-dans-10-ou-15-ans",
+         "date": "2026-12-01",
+         "langue": "français"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "alertes_charte": [
+    "Trop de chiffres dans le texte (5) : en garder 3 au plus, le détail va dans l'encadré Premium.",
+    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
+    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « numérique », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
+   ]
+  }
+ ],
+ "reserve_une": [
+  {
+   "titre": "Cloudflare : Network Performance Issues in Dallas and Amsterdam",
+   "tag_interne": "Aucune anomalie",
+   "score": 7.1
+  }
+ ],
+ "sources_tendances": {
+  "Wikipédia": {
+   "etat": "ok",
+   "nombre": 60
+  },
+  "Presse grand public (flux RSS)": {
+   "etat": "ok",
+   "nombre": 159
+  },
+  "Détour (flux RSS)": {
+   "etat": "ok",
+   "nombre": 233
+  },
+  "Thème : IA et travail": {
+   "etat": "ok",
+   "nombre": 134
+  },
+  "À suivre (pages d'articles)": {
+   "etat": "ok",
+   "nombre": 12
+  }
+ },
+ "journal_redacteur": [
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m086fx"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m086fx"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-20b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-20b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  }
+ ],
+ "pistes_reflexion": [
+  {
+   "titre": "Qwen4-35B-A3B : 35 milliards de paramètres et une architecture hybride à poids ouverts",
+   "url": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/",
+   "media": "Next",
+   "date": "2026-12-04T10:01+00:00",
+   "themes": [
+    "modèles ouverts",
+    "modèles chinois"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
+  },
+  {
+   "titre": "Du gaz pour faire tourner l'IA : « L'industrie des data centers relance l'industrie des fossiles »",
+   "url": "https://reporterre.net/Du-gaz-pour-faire-tourner-l-IA-L-industrie-des-data-centers-relance-l-industrie-des",
+   "media": "Reporterre",
+   "date": "2026-12-04T18:24+00:00",
+   "themes": [
+    "usages"
+   ],
+   "sujet": "L'IA chez soi, plus écolo ?"
+  },
+  {
+   "titre": "Le dernier modèle d’IA de Mistral est conçu pour simuler des accidents de voiture",
+   "url": "https://www.clubic.com/actualite-642655-le-dernier-modele-d-ia-de-mistral-est-concu-pour-simuler-des-accidents-de-voiture.html",
+   "media": "Clubic",
+   "date": "2026-12-04T09:43+00:00",
+   "themes": [
+    "modèles ouverts"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
+  },
+  {
+   "titre": "Datacenters dans l’espace : le plan de NVIDIA et SpaceX, Google tempère, l’Europe avance",
+   "url": "https://next.ink/272141/datacenters-dans-lespace-le-plan-de-nvidia-et-spacex-google-tempere-leurope-avance/",
+   "media": "Next",
+   "date": "2026-12-04T14:04+00:00",
+   "themes": [],
+   "sujet": "Un cloud européen sur des puces américaines, souverain sur quoi ?"
+  },
+  {
+   "titre": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+   "url": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+   "media": "ActuIA",
+   "date": "2026-12-03T03:54+00:00",
+   "themes": [],
+   "sujet": "Un cloud européen sur des puces américaines, souverain sur quoi ?"
+  }
+ ],
+ "marches_publics": [],
+ "mercato_candidats": [
+  {
+   "media": "OpenAI",
+   "titre": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "date": "2026-12-03T14:00+00:00",
+   "resume": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-03T16:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "date": "2026-12-02T01:05+00:00",
+   "resume": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-03T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "date": "2026-12-02T00:00+00:00",
+   "resume": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-03T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "date": "2026-12-02T00:00+00:00",
+   "resume": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-03T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "date": "2026-12-01T16:30+00:00",
+   "resume": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-02T06:23+00:00",
+   "choix": "nouveau"
+  }
+ ],
+ "serie_24h_candidats": [
+  {
+   "media": "CNRS Le journal",
+   "titre": "En immersion dans la Légion",
+   "url": "https://lejournal.cnrs.fr/articles/en-immersion-dans-la-legion",
+   "date": "2026-12-02T15:41+00:00",
+   "resume": "Comment les légionnaires conjuguent-ils leurs diverses identités, entre l’esprit de corps, la France et leur pays d’origine ? Le géographe François-Michel Le Tourneau a enquêté sur la Légion, une institution méconnue, et met au jour un modèle d’intégration.",
+   "langue": "français",
+   "video": false,
+   "type": "une journée",
+   "score": 2,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-05T04:49+00:00"
+  },
+  {
+   "media": "franceinfo",
+   "titre": "REPORTAGE. \"C'est un sujet qui a un impact tellement fort\" : un collectif réclame une convention citoyenne sur l'IA",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-c-est-un-sujet-qui-a-un-impact-tellement-fort-un-collectif-reclame-une-convention-citoyenne-sur-l-ia_8315292.html",
+   "date": "2026-12-04T20:32+00:00",
+   "resume": "Alors que cinq candidats à la présidentielle ont débattu de l'IA à Paris ce vendredi, le collectif \"IA : réveillons-nous\", soutenu par le mathématicien Cédric Villani, notamment, demande que les citoyens définissent eux-mêmes les réglementations.",
+   "langue": "français",
+   "video": false,
+   "type": "récit d'entreprise",
+   "score": 1,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-05T04:49+00:00"
+  },
+  {
+   "media": "Journal du Net (IA)",
+   "titre": "D'une semaine à 20 minutes : comment le fabricant du Doliprane automatise son marketing grâce à l'IA",
+   "url": "https://www.journaldunet.com/intelligence-artificielle/1559115-comment-le-fabricant-du-doliprane-automatise-son-marketing-grace-a-l-ia/",
+   "date": "2026-11-25T10:45+00:00",
+   "resume": "Opella, ancienne branche grand public de Sanofi, fait contrôler ses publications marketing par 14 agents d'intelligence artificielle avant de confier la validation finale à un humain.",
+   "langue": "français",
+   "video": false,
+   "type": "récit d'entreprise",
+   "score": 1,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-05T04:49+00:00"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "date": "2026-11-24T00:00+00:00",
+   "resume": null,
+   "langue": "anglais",
+   "video": false,
+   "type": "récit d'entreprise",
+   "score": 0,
+   "alertes": [
+    "Raconté par OpenAI, le fournisseur lui-même : à recouper avec la presse ou l'entreprise.",
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-05T04:49+00:00"
+  }
+ ],
+ "serie_24h_pannes": [
+  "Scaleway (erreur (chaîne introuvable : vérifier son nom en @))"
+ ],
+ "themes_suivis": [
+  {
+   "id": "ia-travail",
+   "nom": "IA et travail",
+   "rubriques": [
+    "tous_connectes",
+    "une"
+   ],
+   "articles": [
+    {
+     "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
+     "date": "2026-12-04",
+     "langue": "français"
+    },
+    {
+     "titre": "Gestion des compétences : le Cigref fait des soft skills les « nouveaux hard skills » du numérique",
+     "media": "IT for Business",
+     "url": "https://www.itforbusiness.fr/gestion-competences-cigref-soft-skills-110734",
+     "date": "2026-12-04",
+     "langue": "français"
+    },
+    {
+     "titre": "A Suzhou, l’essor des « One Person Company », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+     "media": "Le Monde Emploi",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+     "date": "2026-12-03",
+     "langue": "français"
+    },
+    {
+     "titre": "IA obligatoire au travail : 200 questions par mois sous peine d'amende, l'entreprise a dû rétropédaler",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-obligatoire-au-travail-200-questions-par-mois-sous-peine-d-amende-l-entreprise-a-du-retropedaler-n269141.html",
+     "date": "2026-12-02",
+     "langue": "français"
+    },
+    {
+     "titre": "Eric Boisson président du groupe Zol, « Les entreprises qui n'embauchent plus de jeunes sont mortes dans 10 ou 15 ans »",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/eric-boisson-president-du-groupe-zol-les-entreprises-qui-n-embauchent-plus-de-jeunes-sont-mortes-dans-10-ou-15-ans",
+     "date": "2026-12-01",
+     "langue": "français"
+    }
+   ]
+  }
+ ],
+ "a_suivre": [
+  {
+   "media": "Artificial Analysis",
+   "titre": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parameters",
+   "url": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+   "langue": "anglais",
+   "vu_le": "2026-12-04",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Toward a safer future: the Artificial Analysis Safety Index",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
+   "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
+   "url": "https://artificialanalysis.ai/articles/inkling-2-mini",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Google continues to accelerate its release cadence with Gemini 4 Neon",
+   "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
+   "url": "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual files",
+   "url": "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverage",
+   "url": "https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Introducing the Artificial Analysis Decision Index v2",
+   "url": "https://artificialanalysis.ai/articles/decision-index-v2",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "VIALS-AA: different paths to scientific image reasoning",
+   "url": "https://artificialanalysis.ai/articles/vials-aa",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Thinking Machines Inkling 2 Small: the highest scoring open weights model outside of China pending weights release",
+   "url": "https://artificialanalysis.ai/articles/thinking-machines-releases-inkling-2-small-highest-scoring-open-weights-model-outside-of-chinia-upon-weights-release-it",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  }
+ ],
+ "rendez_vous": [
+  {
+   "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+   "phase": "pendant",
+   "dates": "du 2026-12-01 au 2026-12-24",
+   "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+   "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+   "titres_de_presse": [],
+   "etudes_du_panier": [
+    {
+     "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+     "media": "Journal du Geek",
+     "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+     "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+    },
+    {
+     "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+     "media": "CNIL",
+     "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+     "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+    },
+    {
+     "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+     "media": "Leptidigital",
+     "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+     "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+    }
+   ]
+  },
+  {
+   "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+   "phase": "avant",
+   "dans_jours": 12,
+   "dates": "du 2026-12-17 au 2026-12-20",
+   "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+   "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
+   "phase": "avant",
+   "dans_jours": 20,
+   "dates": "du 2026-12-25 au 2026-12-31",
+   "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
+   "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  }
+ ]
+}
