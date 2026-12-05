@@ -162,18 +162,40 @@ def _commandes_direct(args, donnees: Path, preuves: Path) -> int:
     return 1
 
 
+QUESTION_MAX = 60   # au-delà, la question serait coupée en gras sur iPhone : on repasse au titre de l'article
+
+
+def _couper(t: str, n: int = 120) -> str:
+    t = re.sub(r"\s+", " ", t).strip()
+    return t if len(t) <= n else t[: n - 1].rsplit(" ", 1)[0] + "…"
+
+
 def notification_article(res: dict) -> dict:
-    """La notification d'un article : « Tous connectés · <1re phrase du titre> » puis la suite, et « 2 min ».
-    Le texte tient dans une notification (environ 110 caractères) ; « deux_modes » ajoute les boutons
-    « 2 min » / « En entier » là où le téléphone les affiche (Android, ordinateur)."""
+    """La notification d'un article (À la une, Tous connectés). Deux styles, choisis le 5 décembre :
+    D · la question de l'article en gras (« Et chez vous, que reste-t-il… ? »), puis la 1re phrase du titre ;
+    B · si la question manque ou est trop longue : la 1re phrase du titre en gras, puis la suite, la rubrique et « 2 min ».
+    « deux_modes » ajoute les boutons « 2 min » / « En entier » là où le téléphone les affiche (Android, ordinateur)."""
     rubrique = "À la une" if res["rubrique"] == "une" else "Tous connectés"
-    titre = re.sub(r"\s+", " ", res["titre"]).replace(" .", ".").strip()
+    titre = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", res["titre"])).replace(" .", ".").strip()
     m = re.match(r"^(.+?[.!?…])\s+(.+)$", titre)
     tete, suite = (m.group(1), m.group(2)) if m else (titre, "")
-    texte = (suite + " " if suite else "") + "L'essentiel en 2 min."
-    if len(texte) > 120:
-        texte = texte[:110].rsplit(" ", 1)[0] + "… L'essentiel en 2 min."
-    return {"titre": f"{rubrique} · {tete}", "texte": texte, "url": res["url"], "deux_modes": True}
+    q = re.sub(r"\s+", " ", res.get("question") or "").strip()
+    if q and len(q) <= QUESTION_MAX:
+        return {"titre": q, "texte": _couper(f"{titre} {rubrique}, l'essentiel en 2 min."), "url": res["url"], "deux_modes": True}
+    return {"titre": tete, "texte": _couper((suite + " · " if suite else "") + f"{rubrique} · 2 min"), "url": res["url"], "deux_modes": True}
+
+
+def notification_detour(res: dict) -> dict:
+    """Le Détour (style B) : le titre du lien en gras, coupé au « : » s'il est long ; puis la suite et la source.
+    Plusieurs liens nouveaux : « Le Détour : 3 nouvelles lectures » et le premier titre."""
+    n = res.get("nouveaux") or 0
+    premier = re.sub(r"\s+", " ", res.get("premier") or "").strip()
+    if n == 1 and premier:
+        tete, _, suite = premier.partition(" : ") if len(premier) > 60 else (premier, "", "")
+        texte = (suite[:1].upper() + suite[1:] + " · " if suite else "") + "Le Détour" + (f" · {res['source']}" if res.get("source") else "")
+        return {"titre": _couper(tete, 70), "texte": _couper(texte), "url": res.get("url") or "/#detour"}
+    return {"titre": f"Le Détour : {n} nouvelles lectures", "texte": _couper(premier or "Une sélection d'IRIS."),
+            "url": res.get("url") or "/#detour"}
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -300,11 +322,7 @@ def main(argv: list[str] | None = None) -> int:
             (RACINE / "notification.json").write_text(json.dumps(
                 notification_article(res), ensure_ascii=False), encoding="utf-8")
         elif res.get("nouveaux"):           # Le Détour : seulement s'il y a de vraies nouveautés
-            n = res["nouveaux"]
-            (RACINE / "notification.json").write_text(json.dumps(
-                {"titre": "Iris · Le Détour", "url": "/#detour",
-                 "texte": f"{n} nouvelle{'s' if n > 1 else ''} lecture{'s' if n > 1 else ''} sélectionnée{'s' if n > 1 else ''} pour vous."},
-                ensure_ascii=False), encoding="utf-8")
+            (RACINE / "notification.json").write_text(json.dumps(notification_detour(res), ensure_ascii=False), encoding="utf-8")
         for a in res["alertes"]:
             print(f"::warning::{a}")
         return 0

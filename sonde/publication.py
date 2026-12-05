@@ -237,7 +237,13 @@ def publier(racine: Path, rubrique: str, date: str | None = None, numero: int = 
     chemin.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
     texte = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", article.get("chapo") or "")).strip()
     return {"id": ident, "rubrique": rub, "date": date, "alertes": p.get("alertes_charte") or [], "nouveaux": nouveaux,
-            "url": f"/#article-{ident}" if rub != "detour" else "/#detour", "texte": texte[:200],
+            # Le Détour : on arrive directement sur la sélection (pas sur la série « 24 h chez… » du haut de la page)
+            "url": f"/#article-{ident}" if rub != "detour" else "/#detour-selection", "texte": texte[:200],
+            "premier": ((article.get("liens") or [{}])[0].get("title") or "") if rub == "detour" else "",
+            "source": ((article.get("liens") or [{}])[0].get("source") or "") if rub == "detour" else "",
+            # La question posée au lecteur (« Et chez vous… ? ») : elle peut devenir le titre de la notification.
+            "question": next((re.sub(r"<[^>]+>", "", q).strip() for q in reversed(article.get("lien") or [])
+                              if isinstance(q, str) and q.strip().endswith("?")), ""),
             "archive": date < maintenant.astimezone(PARIS).date().isoformat(),
             "titre": re.sub(r"<[^>]+>", " ", article.get("title") or f"{len(article.get('liens', []))} lien(s)")}
 
