@@ -1233,7 +1233,7 @@ def enregistrer(etat: dict, statut: str) -> dict:
 # ---------------------------------------------------------------- lecture humaine
 
 NOMS = {"une": "À la une", "tous_connectes": "Tous connectés", "detour": "Le Détour",
-        "et_si": "Et si… ? (Le Récit de la semaine)", "et_si_verif": "Et si… ? · revérification à six mois"}
+        "et_si": "Plan B (Le Récit de la semaine)", "et_si_verif": "Plan B · revérification à six mois"}
 FORMATS = {"a_chaud": "À chaud", "bilan": "Bilan"}
 
 
@@ -1312,7 +1312,7 @@ def en_markdown(s: dict) -> str:
             l += [f"  Presse : [{p['titre']}]({p['url']}) ({p['media']})" for p in r["titres_de_presse"][:2]]
         l.append("")
     if s.get("pistes_reflexion"):
-        l += ["## Sujets qui font réfléchir (pistes pour Le Récit de la semaine ou un « Et si… ? »)", "",
+        l += ["## Sujets qui font réfléchir (pistes pour Le Récit de la semaine ou un Plan B)", "",
               "_Repérés automatiquement : des articles qui touchent à plusieurs débats sur nos dépendances. "
               "Rien n'est rédigé. Une piste qui vous plaît : ajoutez-la à `redaction/panier.yaml` avec `pour: idee`._", ""]
         l += [f"- **{p.get('media') or '?'}** · [{p['titre']}]({p['url']})" + (f" · _{', '.join(p['themes'])}_" if p['themes'] else "")

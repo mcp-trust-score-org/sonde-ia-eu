@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 
 PARIS = ZoneInfo("Europe/Paris")
 NOMS = {"une": "À la une", "tous_connectes": "Tous connectés", "detour": "Le Détour",
-        "et_si": "Et si… ? (Le Récit de la semaine)", "meteo_semaine": "La météo (Le Récit de la semaine)", "et_si_verif": "Et si… · revérification"}
+        "et_si": "Plan B (Le Récit de la semaine)", "meteo_semaine": "La météo (Le Récit de la semaine)", "et_si_verif": "Et si… · revérification"}
 INTERRUPTION_H = 2
 
 
@@ -54,7 +54,7 @@ def attendus(jour: date, rythme: dict) -> list[dict]:
     if j in ((rythme.get("detour") or {}).get("jours") or []):
         sortie.append({"rubrique": "detour", "quoi": "Sélection de liens"})
     if j == 0 and jour.day <= 7:
-        sortie.append({"rubrique": "et_si", "quoi": "Nouveau « Et si… ? »"})
+        sortie.append({"rubrique": "et_si", "quoi": "Nouveau Plan B"})
     if j == 6:
         sortie.append({"rubrique": "meteo_semaine", "quoi": "Météo de la semaine (à écrire et déposer)"})
     return sortie
