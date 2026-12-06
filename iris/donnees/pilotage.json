@@ -1,30 +1,7 @@
 {
- "genere_le": "2026-12-06T22:50:40+00:00",
+ "genere_le": "2026-12-06T23:01:01+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
-  {
-   "date": "2026-11-23",
-   "aujourdhui": false,
-   "redaction_lancee": true,
-   "lignes": [
-    {
-     "rubrique": "une",
-     "nom": "À la une",
-     "quoi": "Bilan de la semaine",
-     "optionnel": false,
-     "etat": "écarté",
-     "brouillons": 1
-    },
-    {
-     "rubrique": "tous_connectes",
-     "nom": "Tous connectés",
-     "quoi": "Sujet du jour + réflexe de la semaine",
-     "optionnel": false,
-     "etat": "publié",
-     "titre": "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre."
-    }
-   ]
-  },
   {
    "date": "2026-11-24",
    "aujourdhui": false,
@@ -311,7 +288,7 @@
   },
   {
    "date": "2026-12-06",
-   "aujourdhui": true,
+   "aujourdhui": false,
    "redaction_lancee": true,
    "lignes": [
     {
@@ -326,13 +303,13 @@
      "nom": "La météo (Le Récit de la semaine)",
      "quoi": "Météo de la semaine (à écrire et déposer)",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "non publié"
     }
    ]
   },
   {
    "date": "2026-12-07",
-   "aujourdhui": false,
+   "aujourdhui": true,
    "redaction_lancee": false,
    "lignes": [
     {
@@ -340,21 +317,21 @@
      "nom": "À la une",
      "quoi": "Bilan de la semaine",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour + réflexe de la semaine",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     },
     {
      "rubrique": "et_si",
      "nom": "Plan B (Le Récit de la semaine)",
      "quoi": "Nouveau Plan B",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     }
    ]
   },
@@ -462,11 +439,32 @@
      "etat": "à venir"
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "aujourdhui": false,
+   "redaction_lancee": false,
+   "lignes": [
+    {
+     "rubrique": "une",
+     "nom": "À la une",
+     "quoi": "À chaud, s'il y a un incident",
+     "optionnel": true,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "meteo_semaine",
+     "nom": "La météo (Le Récit de la semaine)",
+     "quoi": "Météo de la semaine (à écrire et déposer)",
+     "optionnel": false,
+     "etat": "à venir"
+    }
+   ]
   }
  ],
  "sonde": {
   "veille": {
-   "derniere": "2026-12-06T22:50+00:00",
+   "derniere": "2026-12-06T23:00+00:00",
    "etat": "ok",
    "prevue": "toutes les 10 minutes"
   },
@@ -476,13 +474,6 @@
    "prevue": "toutes les heures"
   },
   "jours": [
-   {
-    "date": "2026-11-30",
-    "veille": 4,
-    "veille_prevue": 144,
-    "mesures": 2,
-    "mesures_prevues": 24
-   },
    {
     "date": "2026-12-01",
     "veille": 57,
@@ -524,15 +515,16 @@
     "veille_prevue": 144,
     "mesures": 24,
     "mesures_prevues": 24
+   },
+   {
+    "date": "2026-12-07",
+    "veille": 1,
+    "veille_prevue": 144,
+    "mesures": 0,
+    "mesures_prevues": 24
    }
   ],
   "interruptions": [
-   {
-    "de": "2026-11-29T22:56+00:00",
-    "a": "2026-11-30T03:33+00:00",
-    "heures": 4.6,
-    "en_cours": false
-   },
    {
     "de": "2026-11-30T03:52+00:00",
     "a": "2026-11-30T14:42+00:00",
@@ -554,7 +546,7 @@
   ]
  },
  "site": {
-  "donnees_meteo": "2026-12-06T22:50:39+00:00",
+  "donnees_meteo": "2026-12-06T23:00:59+00:00",
   "articles_mis_a_jour": "2026-12-05T10:19:01+00:00",
   "derniers": {
    "une": {
