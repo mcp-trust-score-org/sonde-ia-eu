@@ -1,6 +1,63 @@
 {
  "une": [
   {
+   "id": "20261207-trois-de-nos-ia-sans-un-rate-ovhcloud-a-coupe-quat",
+   "rubrique": "une",
+   "date": "2026-12-07",
+   "tag": "Bilan · Semaine 49",
+   "tagClass": "flag-red",
+   "img": "assets/photos/reseau.jpg",
+   "time": "4 min",
+   "title": "Trois de nos IA sans un raté.<br/>OVHcloud a coupé <mark>quatre fois</mark>.",
+   "chapo": "Du 30 novembre au 6 décembre, notre sonde a interrogé quatre fournisseurs d'IA européens, jusqu'à 144 fois par jour. Mistral, Scaleway et IONOS n'ont pas raté une réponse. OVHcloud a connu quatre courtes coupures, de 10 à 20 minutes.",
+   "fait": [
+    "Mistral, Scaleway et IONOS : aucune réponse ratée sur la semaine, sur plus de 770 appels chacun.",
+    "OVHcloud AI Endpoints : 5 appels en échec sur 578, en quatre coupures : mercredi 2 décembre de 20 h 50 à 21 h 10, vendredi 4 de 21 h 30 à 21 h 40, samedi 5 de 3 h 40 à 3 h 50 et dimanche 6 de 17 h à 17 h 10."
+   ],
+   "consequence": [
+    "Pendant ces créneaux, une appli branchée sur OVHcloud a pu rester sans réponse : une question à reposer, un résumé à relancer. Trois des quatre coupures sont tombées le soir ou la nuit.",
+    "Sur sept jours, la disponibilité mesurée d'OVHcloud est de 99,2 % ; celle des trois autres, 100 %. Une coupure va de la première mesure ratée à la première réussie : elle a pu être plus courte."
+   ],
+   "lien": [
+    "Les quatre fournisseurs sont européens. Être européen dit où vont les données, pas si le service répond : seule la mesure le dit.",
+    "Et chez vous, qui voit quand l'IA ne répond pas ?"
+   ],
+   "sources": [
+    {
+     "label": "Sonde IRIS : mesures du 30 novembre au 6 décembre 2026 (Ma Météo)",
+     "url": "https://sonde-ia-eu-iris.vercel.app/#meteo"
+    }
+   ],
+   "mini": {
+    "fait": "Mistral, Scaleway et IONOS : pas une réponse ratée cette semaine.",
+    "consequence": "OVHcloud a coupé quatre fois, de 10 à 20 minutes, surtout le soir.",
+    "dependance": "Être européen ne garantit pas que le service répond : seule la mesure le dit."
+   },
+   "impact": {
+    "status": "Les fournisseurs suivis par Iris ont été touchés",
+    "level": "red",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Les fournisseurs suivis par Iris ont été touchés"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-07T08:54:12+00:00"
+  },
+  {
    "id": "20261204-shadow-coupe-quatre-jours-selon-lui-l-attaque-vena",
    "rubrique": "une",
    "date": "2026-12-04",
@@ -739,5 +796,5 @@
    "publie_le": "2026-11-24T07:24:02+00:00"
   }
  ],
- "mis_a_jour": "2026-12-05T10:19:01+00:00"
+ "mis_a_jour": "2026-12-07T08:54:12+00:00"
 }
