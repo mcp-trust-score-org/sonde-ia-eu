@@ -1144,8 +1144,8 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
             art, auteur, alertes = _brouillon(redacteur, (
                 "Rubrique : À la une (édition entreprises). Format : Bilan de la semaine. "
                 "Raconte la semaine comme une histoire, avec UN chiffre fort dans le titre. "
-                "Tag au format « Bilan · catégorie · semaine N »."), fiche, "une", "bilan")
-            propositions.append({"rubrique": "une", "format": "bilan", "auteur": auteur, "image": f"assets/photos/{images.get('bilan', 'cloud.jpg')}",
+                "Tag au format « Bilan · Cloud · semaine N »."), fiche, "une", "bilan")
+            propositions.append({"rubrique": "une", "format": "bilan", "theme": "cloud", "auteur": auteur, "image": f"assets/photos/{images.get('bilan', 'cloud.jpg')}",
                                  "article": art, "fiche": fiche, "alertes_charte": alertes})
 
         # ---- Tous connectés : 1) choisir le sujet, 2) lire les articles, 3) écrire
