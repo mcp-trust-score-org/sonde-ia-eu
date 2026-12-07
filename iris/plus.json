@@ -266,6 +266,90 @@
  ],
  "et_si": [
   {
+   "id": "post-quantique",
+   "publie_le": "2026-12-07",
+   "verifie_le": "2026-12-07",
+   "question": "Et si un ordinateur quantique lisait vos messages d'aujourd'hui ?",
+   "surligne": "ordinateur quantique",
+   "image": "assets/photos/reseau.jpg",
+   "temps_lecture": "5 min",
+   "chapo": "Le 1er décembre, Anthropic a publié des travaux qui attaquent, sur le papier, les nouveaux verrous censés résister aux ordinateurs quantiques. Trois jours plus tard, l'ANSSI a répondu : pas de danger immédiat, mais pas question de ralentir. Ce que ça veut dire pour vos messages.",
+   "et_si": [
+    "**Le 1er décembre, Anthropic a mis en ligne quatre articles scientifiques**, produits avec ses propres modèles d'IA. Ils attaquent, sur le papier, les méthodes de chiffrement « post-quantiques », celles qui doivent remplacer les verrous d'aujourd'hui quand les ordinateurs quantiques seront assez puissants.",
+    "**Le 4 décembre, l'ANSSI**, l'agence française de cybersécurité, a répondu dans un avis : pas de conséquence pratique immédiate, mais toutes les organisations sont appelées à faire de cette transition une haute priorité.",
+    "**Pourquoi s'en soucier dès maintenant ?** Parce qu'un attaquant peut enregistrer aujourd'hui des messages chiffrés, et attendre de pouvoir les lire plus tard. L'ANSSI appelle ça « store now, decrypt later » : stocker maintenant, déchiffrer plus tard."
+   ],
+   "existe_deja": [
+    "**iMessage d'Apple** protège les conversations avec un chiffrement post-quantique depuis 2024 (protocole PQ3), mélangé au chiffrement classique. Signal avait fait un premier pas en 2023.",
+    "**L'ANSSI fixe une date : fin 2030.** Tous les systèmes sensibles doivent alors être passés à un chiffrement post-quantique « hybride », et plus rien ne doit être déployé sans lui ensuite. Ses exigences pour qualifier les produits de sécurité changent dès 2027 pour les plus critiques, puis en 2028 pour les autres.",
+    "**L'Union européenne a un calendrier commun** depuis juin 2025 : tous les pays commencent fin 2026, les usages à haut risque et les infrastructures critiques sont protégés fin 2030 au plus tard, le reste d'ici 2035."
+   ],
+   "ca_coince": [
+    "**La machine n'existe pas encore.** En mai 2025, un chercheur de Google estimait qu'il faudrait moins d'un million de qubits, pendant une semaine, pour casser une clé RSA-2048. C'est vingt fois moins que l'estimation de 2019, mais toujours très loin des machines actuelles.",
+    "**L'attaque d'Anthropic reste théorique.** Elle ne marche que sur des réglages bien plus grands que ceux utilisés en pratique. Des cryptographes cités par Next jugent son coût « galactique ». Pour Vincent Strubel, directeur de l'ANSSI, c'est un résultat théorique important, sans impact concret.",
+    "**Les nouveaux verrous sont jeunes.** Ils sont encore étudiés, et parfois fragilisés. C'est pour ça que l'ANSSI demande de les combiner avec les anciens (l'« hybridation ») et de pouvoir changer d'algorithme vite.",
+    "**Changer de chiffrement prend des années.** Vieux équipements, logiciels qu'on ne met plus à jour, fournisseurs sans plan : la migration coûte cher."
+   ],
+   "vraie_question": [
+    "Qu'est-ce qui, dans vos messages ou vos fichiers d'aujourd'hui, serait **encore sensible dans dix ou quinze ans** ?",
+    "Savez-vous quels outils, chez vous ou dans votre entreprise, ne seront plus mis à jour en 2030 ?",
+    "Si vos fournisseurs n'ont pas de plan post-quantique, qui s'en rendra compte, et quand ?",
+    "Une IA qui trouve des failles dans le chiffrement : est-ce une menace, ou une aide pour réparer plus tôt ?"
+   ],
+   "geste": "Gardez votre téléphone, vos applications de messagerie et votre navigateur à jour : c'est par les mises à jour que le chiffrement post-quantique arrive chez vous. En entreprise : faites la liste des données qui doivent rester secrètes longtemps, et demandez à vos fournisseurs leur plan post-quantique (hybride) avant 2030.",
+   "sources": [
+    {
+     "label": "Next – Crypto post-quantique : Anthropic publie une attaque théorique, sans réel danger (1er déc. 2026)",
+     "url": "https://next.ink/271137/crypto-post-quantique-anthropic-publie-une-attaque-theorique-sans-reel-danger/"
+    },
+    {
+     "label": "ANSSI – Avis sur les avancées permises par l'IA et leur impact sur la cryptographie (4 déc. 2026)",
+     "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+    },
+    {
+     "label": "ANSSI – Avis sur la migration vers la cryptographie post-quantique (2022)",
+     "url": "https://cyber.gouv.fr/sites/default/files/2022/04/anssi-avis-migration-vers-la-cryptographie-post-quantique.pdf"
+    },
+    {
+     "label": "Commission européenne – Feuille de route pour la transition post-quantique (juin 2025)",
+     "url": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography"
+    },
+    {
+     "label": "Apple Security Research – iMessage avec PQ3 (février 2024)",
+     "url": "https://security.apple.com/blog/imessage-pq3/"
+    },
+    {
+     "label": "Google – Tracking the Cost of Quantum Factoring (mai 2025)",
+     "url": "https://blog.google/security/tracking-cost-of-quantum-factori/"
+    }
+   ],
+   "sous_titres": {
+    "et_si": "Et si les messages chiffrés d'aujourd'hui pouvaient être lus demain ?",
+    "existe_deja": "Les nouveaux verrous arrivent déjà.",
+    "ca_coince": "Une menace réelle, mais pas pour tout de suite.",
+    "vraie_question": "Qu'est-ce qui doit rester secret longtemps ?",
+    "geste": "Ce que vous pouvez faire dès aujourd'hui."
+   },
+   "en_bref": [
+    {
+     "label": "Le fait",
+     "texte": "Anthropic publie une attaque théorique contre le chiffrement post-quantique (1er décembre). L'ANSSI : pas de danger immédiat (4 décembre)."
+    },
+    {
+     "label": "Ce qui existe",
+     "texte": "iMessage et Signal déjà protégés. Échéance fin 2030 pour les systèmes sensibles, en France et en Europe."
+    },
+    {
+     "label": "La limite",
+     "texte": "Aucun ordinateur quantique capable de casser le chiffrement n'existe encore, et migrer prend des années."
+    },
+    {
+     "label": "L'enjeu",
+     "texte": "Ce qui doit rester secret dix ans doit être protégé dès maintenant."
+    }
+   ]
+  },
+  {
    "id": "edge",
    "publie_le": "2026-11-22",
    "verifie_le": "2026-11-22",
@@ -356,11 +440,6 @@
   }
  ],
  "prochains_et_si": [
-  {
-   "date": "2026-12-07",
-   "id": "post-quantique",
-   "question": "Et si un ordinateur quantique lisait vos messages d'aujourd'hui ?"
-  },
   {
    "date": "2027-01-04",
    "id": "sans-mot-de-passe",
