@@ -67,3 +67,10 @@ def test_tout_ce_qui_est_publie_montre_son_theme_dans_l_etiquette():
     for rub in ("une", "tous_connectes"):
         for a in pub.get(rub) or []:
             assert _cherche(a.get("tag")), a.get("tag")
+
+
+def test_le_bilan_du_lundi_est_en_cloud_comme_son_image():
+    p = {"rubrique": "une", "format": "bilan", "theme": "cloud", "image": "assets/photos/cloud.jpg",
+         "article": {"tag": "Bilan · Semaine 50", "title": "Nos IA ont tenu.<br/>Mistral sans un raté."}}
+    art = vers_le_site(p, "2026-12-14")
+    assert art["theme"] == "cloud" and art["tag"] == "Bilan · Cloud · Semaine 50"
