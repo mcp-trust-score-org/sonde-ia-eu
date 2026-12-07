@@ -48,3 +48,22 @@ def test_la_publication_ecrit_le_theme():
     d = {"rubrique": "detour", "liens": [{"media": "Next", "categorie": "Cloud", "titre": "Panne AWS", "pourquoi": "Parce que.",
                                           "url": "https://next.ink/x"}]}
     assert vers_le_site(d, "2026-12-07")["liens"][0]["theme"] == "cloud"
+
+
+def test_le_theme_s_affiche_dans_l_etiquette():
+    from sonde.themes import etiquette_avec_theme
+    assert etiquette_avec_theme("Bilan · Semaine 49", "ia") == "Bilan · IA · Semaine 49"
+    assert etiquette_avec_theme("Bilan · Réseau · semaine 48", "reseau") == "Bilan · Réseau · semaine 48"
+    assert etiquette_avec_theme("Retour sur · juillet 2024", "logiciel") == "Retour sur · Logiciel · juillet 2024"
+    assert etiquette_avec_theme("Travail", "travail") == "Travail"
+    assert etiquette_avec_theme("", "science") == "Science"
+    p = {"rubrique": "une", "article": {"tag": "Bilan · Semaine 50", "title": "Nos IA ont tenu.<br/>Mistral sans un raté."}}
+    assert vers_le_site(p, "2026-12-14")["tag"] == "Bilan · IA · Semaine 50"
+
+
+def test_tout_ce_qui_est_publie_montre_son_theme_dans_l_etiquette():
+    from sonde.themes import _cherche
+    pub = json.loads((RACINE / "iris" / "publies.json").read_text(encoding="utf-8"))
+    for rub in ("une", "tous_connectes"):
+        for a in pub.get(rub) or []:
+            assert _cherche(a.get("tag")), a.get("tag")
