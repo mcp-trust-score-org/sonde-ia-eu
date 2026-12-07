@@ -30,6 +30,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from .themes import theme_de
 from .coherence import doublon, titre_perime, titres_en_ligne
 from .flux import ecrire_flux
 
@@ -150,6 +151,7 @@ def vers_le_site(p: dict, date: str, liens_a_garder: str | None = None) -> dict:
         return {"rubrique": "detour", "date": date, "liens": [{
             "source": l["media"], "cat": l.get("categorie") or "À lire",
             "img": image_detour(l.get("categorie"), l.get("titre")),
+            "theme": l.get("theme") or theme_de(l.get("categorie"), l.get("titre")),
             "title": l["titre"] + (f" {l['mention']}" if l.get("mention") else ""), "why": l["pourquoi"], "url": l["url"],
             "date": date,
         } for l in liens]}
@@ -162,6 +164,7 @@ def vers_le_site(p: dict, date: str, liens_a_garder: str | None = None) -> dict:
         "tag": a.get("tag") or ("À la une" if rub == "une" else "Tous connectés"),
         "tagClass": "flag-red" if rub == "une" else "flag-cream",
         "img": p.get("image") or "assets/photos/innovation.jpg",
+        "theme": p.get("theme") or a.get("theme") or theme_de(a.get("tag"), a.get("title"), a.get("chapo")),
         "time": "4 min", "title": a["title"], "chapo": a.get("chapo", ""),
         "fait": a.get("fait") or [], "consequence": a.get("consequence") or [], "lien": a.get("lien") or [],
         "sources": [{"label": s.get("label") or s.get("url"), "url": s["url"]} for s in a.get("sources") or [] if s.get("url")],

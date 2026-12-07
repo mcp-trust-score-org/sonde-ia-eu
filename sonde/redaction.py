@@ -926,7 +926,7 @@ def _tous_connectes(redacteur, client, tend, deja, tc, jour, images, lecture, en
         "Étape 3 : « Et vous ? ». Ajoute exactement 3 bons réflexes."
         + (" Ajoute aussi le bon réflexe de la semaine (une phrase-titre et une phrase d'explication)." if reflexe else "")),
         fiche_sujet, "tous_connectes", "a_chaud",
-        ',\n "sujet": "le sujet",\n "categorie": "jeux-video, musique, cinema, societe, travail, sante, politique, medias, savoir, innovation ou autre",\n "reflexes": ["…", "…", "…"],\n "reflexes_intro": "une phrase qui présente les 3 gestes, par exemple : Trois gestes simples pour garder le contrôle sur vos jeux, aujourd\'hui et demain."'
+        ',\n "sujet": "le sujet",\n "categorie": "jeux-video, musique, cinema, societe, travail, science, sante, politique, medias, savoir, innovation ou autre",\n "reflexes": ["…", "…", "…"],\n "reflexes_intro": "une phrase qui présente les 3 gestes, par exemple : Trois gestes simples pour garder le contrôle sur vos jeux, aujourd\'hui et demain."'
         + (',\n "reflexe_de_la_semaine": {"titre": "…", "texte": "…"}' if reflexe else ""),
         {"date": jour.date(), "en_ligne": en_ligne})
     if not urls:
