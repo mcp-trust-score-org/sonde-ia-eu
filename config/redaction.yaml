@@ -272,3 +272,19 @@ images:
   science: science.jpg           # 7/12 : science, recherche, quantique
   innovation: innovation.jpg
   autre: innovation.jpg
+
+# La veille de Côté fournisseurs et de Sur qui compter ? (passe avec celle du mercato, 3 fois par jour,
+# sur les mêmes articles : sonde/veille_fournisseurs.py). Des candidats seulement, dans
+# redaction/fournisseurs-candidats.md et les brouillons du matin.
+fournisseurs_veille:
+  max: 20                 # candidats gardés pour Côté fournisseurs
+  max_pistes: 10          # articles qui pourraient changer une note du comparateur
+  relecture_jours: 7      # les sources du comparateur (iris/comparateur.json) sont relues une fois par semaine
+  # Pages officielles : une ligne nouvelle depuis le passage précédent est signalée (le premier passage ne fait
+  # que noter la page). Vérifiées le 7/12 ; une page illisible pour un robot est signalée dans le fichier.
+  pages:
+    - { nom: "OpenAI · arrêts de modèles", fournisseur: OpenAI, etiquette: fin, url: "https://developers.openai.com/api/docs/deprecations" }
+    - { nom: "Anthropic · arrêts de modèles", fournisseur: Anthropic, etiquette: fin, url: "https://platform.claude.com/docs/en/about-claude/model-deprecations" }
+    - { nom: "Mistral · journal des modifications", fournisseur: Mistral AI, url: "https://docs.mistral.ai/getting-started/changelog/" }
+    - { nom: "Microsoft Azure · retraits de modèles", fournisseur: Microsoft, etiquette: fin, url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule" }
+    - { nom: "Google Gemini · journal des modifications", fournisseur: Google, url: "https://ai.google.dev/gemini-api/docs/changelog" }
