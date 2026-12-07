@@ -47,6 +47,8 @@ FOURNISSEURS = {
     "OVHcloud": r"\bovh(cloud)?\b",
     "Scaleway": r"\bscaleway\b",
     "IONOS": r"\bionos\b",
+    "Cloud Temple": r"\bcloud temple\b",
+    "STACKIT": r"\bstackit\b",
 }
 # Ce que la phrase raconte : un changement (on quitte quelqu'un) ou un nouveau client.
 CHANGEMENT = (r"\bquitt\w*|\babandonn\w*|\bremplac\w*|\bdelaiss\w*|\bpass\w* (a|au|aux|sur|chez) |\bmigr\w*|"
@@ -200,6 +202,7 @@ def veiller(conf: dict, racine: Path, client: httpx.Client | None = None, mainte
     chemin.write_text(json.dumps(sortie, ensure_ascii=False, indent=1), encoding="utf-8")
     (racine / "redaction").mkdir(parents=True, exist_ok=True)
     (racine / "redaction" / "mercato-candidats.md").write_text(en_markdown(sortie), encoding="utf-8")
+    sortie["_articles"] = articles      # pour la veille de Côté fournisseurs (même passage), jamais écrit
     return sortie
 
 

@@ -349,6 +349,25 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  → {len(res['candidats'])} candidat(s) · redaction/mercato-candidats.md")
         from .veille_mercato import notification
         notif = notification(res)
+        # Le même passage nourrit Côté fournisseurs et Sur qui compter ? (sur les mêmes articles).
+        conf = charger_yaml(RACINE / "config" / "redaction.yaml")
+        if conf.get("fournisseurs_veille"):
+            from .veille_fournisseurs import notification as notif_fournisseurs, veiller as veiller_fournisseurs
+            try:
+                cf = veiller_fournisseurs(conf, RACINE, res.get("_articles") or [])
+                for nom, etat in cf["pages"].items():
+                    print(f"  - page officielle {nom} : {etat}")
+                cmp = cf["comparateur"]
+                print(f"  → Côté fournisseurs : {len(cf['candidats'])} candidat(s) · Sur qui compter ? : "
+                      f"{len(cmp['a_reverifier'])} source(s) à revérifier, {len(cmp['pistes'])} piste(s) · redaction/fournisseurs-candidats.md")
+                n2 = notif_fournisseurs(cf)
+                if n2 and not notif:
+                    notif = n2
+                elif n2:
+                    notif["titre"] = f"Veille : {notif['titre'].split(' : ')[-1]} au mercato, {n2['titre'].split(' : ')[-1]} côté fournisseurs"
+                    notif["elements"] = (notif.get("elements") or []) + n2["elements"]
+            except Exception as e:   # une veille en panne ne bloque pas celle du mercato
+                print(f"  ⚠ veille de Côté fournisseurs en panne : {type(e).__name__}: {e}")
         (RACINE / "public" / "mercato-notification.json").write_text(json.dumps(notif or {}, ensure_ascii=False), encoding="utf-8")
         print("  → téléphone de la rédaction : " + (notif["titre"] if notif else "rien de nouveau"))
         return 0

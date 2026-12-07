@@ -1177,6 +1177,10 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
         from .veille_mercato import a_signaler as candidats_mercato
         etat["mercato"] = candidats_mercato(racine)
 
+        # ---- Côté fournisseurs et Sur qui compter ? (même veille) : candidats, jamais ajoutés tout seuls
+        from .veille_fournisseurs import a_signaler as candidats_fournisseurs
+        etat["fournisseurs"] = candidats_fournisseurs(racine)
+
         # ---- La série « 24 h chez… » (Le Détour) : des vidéos candidates, l'épisode reste choisi à la main
         if conf.get("serie_24h"):
             from .serie_24h import veiller as veille_24h
@@ -1214,6 +1218,7 @@ def enregistrer(etat: dict, statut: str) -> dict:
               "sources_tendances": etat["tend"].get("sources"), "journal_redacteur": etat["redacteur"].journal,
               "pistes_reflexion": etat.get("pistes") or [], "marches_publics": etat.get("marches") or [],
               "mercato_candidats": etat.get("mercato") or [],
+              "fournisseurs_veille": etat.get("fournisseurs") or {},
               "serie_24h_candidats": (etat.get("serie_24h") or {}).get("candidats") or [],
               "serie_24h_pannes": _pannes_24h(etat.get("serie_24h") or {}),
               "themes_suivis": (etat.get("tend") or {}).get("themes_suivis") or [],
@@ -1338,6 +1343,15 @@ def en_markdown(s: dict) -> str:
               "Un candidat n'est pas un mouvement : lire la source, vérifier que l'annonce est publique, puis l'ajouter "
               "à `iris/mercato.json`. 🆕 = apparu depuis le passage précédent._", ""]
         l += lignes_markdown(s["mercato_candidats"]) + [""]
+    fv = s.get("fournisseurs_veille") or {}
+    if fv.get("candidats") or any((fv.get("comparateur") or {}).get(k) for k in ("a_reverifier", "pistes")):
+        from .veille_fournisseurs import lignes_candidats, lignes_comparateur
+        l += ["## Côté fournisseurs : à valider", "",
+              "_Repérés par la veille (presse, blogs et pages officielles d'arrêt des modèles ; détail dans "
+              "`redaction/fournisseurs-candidats.md`). Jamais un lancement de produit. Pour en ajouter un à la rubrique, "
+              "donner son numéro à Claude, qui lit la source et écrit l'annonce. 🆕 = apparu depuis le passage précédent._", ""]
+        l += lignes_candidats(fv.get("candidats") or []) or ["Rien de nouveau."]
+        l += ["", "## Sur qui compter ? : à revérifier", ""] + lignes_comparateur(fv.get("comparateur") or {})
     if s.get("serie_24h_candidats") or s.get("serie_24h_pannes"):
         from .serie_24h import lignes_markdown as lignes_24h
         l += ["## Candidats pour « 24 h chez… » (Le Détour)", "",
