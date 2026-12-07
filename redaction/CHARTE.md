@@ -86,7 +86,7 @@ Chaque article d'À la une et de Tous connectés a un résumé en trois lignes (
 
 ### Les images
 
-Elles viennent de la banque de photos par catégorie (`iris/assets/photos/`) : les mains pour l'IA et le logiciel, la borne d'arcade pour les jeux vidéo, l'antenne pour le réseau, etc. Jamais de logo, de produit de marque ni de personnage connu.
+Elles viennent de la banque de photos par catégorie (`iris/assets/photos/`) : les mains pour l'IA et le logiciel, la borne d'arcade pour les jeux vidéo, l'antenne pour le réseau, le nuage au-dessus des datacenters pour le cloud (et le bilan du lundi), les bureaux et les salariés pour le travail, etc. Jamais de logo, de produit de marque ni de personnage connu.
 
 ### Les quatre formats
 
