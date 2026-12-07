@@ -1,96 +1,39 @@
 {
  "date": "2026-12-07",
- "genere_le": "2026-12-07T04:51:50+00:00",
+ "genere_le": "2026-12-07T14:23:56+00:00",
  "statut": "a_relire",
  "propositions": [
   {
    "rubrique": "une",
    "format": "bilan",
-   "auteur": "Claude, relu par la rédaction",
-   "image": "assets/photos/reseau.jpg",
-   "article": {
-    "tag": "Bilan · Semaine 49",
-    "title": "Trois de nos IA sans un raté.<br/>OVHcloud a coupé <mark>quatre fois</mark>.",
-    "chapo": "Du 30 novembre au 6 décembre, notre sonde a interrogé quatre fournisseurs d'IA européens, jusqu'à 144 fois par jour. Mistral, Scaleway et IONOS n'ont pas raté une réponse. OVHcloud a connu quatre courtes coupures, de 10 à 20 minutes.",
-    "fait": [
-     "Mistral, Scaleway et IONOS : aucune réponse ratée sur la semaine, sur plus de 770 appels chacun.",
-     "OVHcloud AI Endpoints : 5 appels en échec sur 578, en quatre coupures : mercredi 2 décembre de 20 h 50 à 21 h 10, vendredi 4 de 21 h 30 à 21 h 40, samedi 5 de 3 h 40 à 3 h 50 et dimanche 6 de 17 h à 17 h 10."
-    ],
-    "consequence": [
-     "Pendant ces créneaux, une appli branchée sur OVHcloud a pu rester sans réponse : une question à reposer, un résumé à relancer. Trois des quatre coupures sont tombées le soir ou la nuit.",
-     "Sur sept jours, la disponibilité mesurée d'OVHcloud est de 99,2 % ; celle des trois autres, 100 %. Une coupure va de la première mesure ratée à la première réussie : elle a pu être plus courte."
-    ],
-    "lien": [
-     "Les quatre fournisseurs sont européens. Être européen dit où vont les données, pas si le service répond : seule la mesure le dit.",
-     "Et chez vous, qui voit quand l'IA ne répond pas ?"
-    ],
-    "une_mini": {
-     "fait": "Mistral, Scaleway et IONOS : pas une réponse ratée cette semaine.",
-     "consequence": "OVHcloud a coupé quatre fois, de 10 à 20 minutes, surtout le soir.",
-     "dependance": "Être européen ne garantit pas que le service répond : seule la mesure le dit."
-    },
-    "sources": [
-     {
-      "label": "Sonde IRIS : mesures du 30 novembre au 6 décembre 2026 (Ma Météo)",
-      "url": "https://sonde-ia-eu-iris.vercel.app/#meteo"
-     }
-    ],
-    "a_verifier": []
-   },
-   "fiche": {
-    "semaine": "du lundi 30 novembre au dimanche 6 décembre",
-    "numero_de_semaine": 49,
-    "evenements_collectes": 6,
-    "par_acteur": {
-     "Cloudflare": 6
-    },
-    "par_type": {
-     "incident_amont": 6
-    },
-    "croisements_par_niveau": {
-     "Aucune anomalie": 5
-    },
-    "anomalies_mesurees": [],
-    "non_couverts": 3,
-    "evenements_ecartes_pages_de_statut": 20
-   },
-   "alertes_charte": [],
-   "tag_interne": "Confirmé",
-   "evenement_id": "bilan-2026-s49",
-   "statut": "publie",
-   "publie_le": "2026-12-07T08:54:12+00:00"
-  },
-  {
-   "rubrique": "une",
-   "format": "bilan",
+   "theme": "cloud",
    "auteur": "openai/gpt-oss-120b",
-   "image": "assets/photos/reseau.jpg",
+   "image": "assets/photos/cloud.jpg",
    "article": {
-    "tag": "Bilan · Réseau · semaine 49",
-    "title": "Six incidents en amont.<br/><mark>Cloudflare</mark> a tout enregistré.",
-    "chapo": "Cette semaine, six incidents en amont ont été relevés, tous attribués à Cloudflare. Aucun d’eux n’a déclenché d’anomalie mesurée par notre sonde. La situation interroge sur la visibilité réelle de ces incidents.",
+    "tag": "Bilan · Cloud · semaine 49",
+    "title": "Des incidents en amont ont été relevés chez Cloudflare.<br/><mark>6 incidents</mark> détectés cette semaine.",
+    "chapo": "Cette semaine, la sonde a identifié six incidents en amont chez Cloudflare, sans anomalie mesurée sur les services. L'absence de perturbation visible interroge la visibilité réelle des incidents sur la continuité des activités.",
     "fait": [
-     "Six incidents en amont ont été signalés, tous liés à Cloudflare.",
-     "Ces incidents n’ont pas entraîné d’anomalie mesurable sur les services surveillés."
+     "La sonde a relevé six incidents en amont chez Cloudflare.",
+     "Ces incidents n'ont pas entraîné d'anomalie mesurée sur les services observés."
     ],
     "consequence": [
-     "Aucune anomalie n’a été détectée par la sonde durant la semaine.",
-     "Cela montre que, malgré le nombre d’incidents, la dépendance à ce fournisseur n’a pas encore généré de perturbation visible."
+     "Aucun ralentissement n'a été détecté chez les clients.",
+     "Cela montre que les incidents ne se traduisent pas toujours en perturbations visibles."
     ],
     "lien": [
-     "Cette situation soulève la question de la visibilité réelle sur les fournisseurs d’infrastructure.",
-     "Comment les entreprises peuvent‑elles s’assurer d’une résilience face à des incidents non mesurés ?"
+     "Ces constats soulèvent la question de la visibilité réelle des incidents en amont sur la performance des services cloud.",
+     "Comment les entreprises peuvent‑elles s'assurer d'une résilience face à des incidents non mesurés ?"
     ],
     "une_mini": {
-     "fait": "Six incidents en amont ont été signalés, tous liés à Cloudflare.",
-     "consequence": "Aucune anomalie n’a été mesurée par la sonde.",
-     "dependance": "La dépendance à Cloudflare reste difficile à évaluer sans données d’impact."
+     "fait": "Cloudflare a enregistré six incidents en amont cette semaine.",
+     "consequence": "Aucune anomalie mesurée n'a été détectée sur les services.",
+     "dependance": "La dépendance aux fournisseurs reste difficile à évaluer sans données d'impact."
     },
     "sources": [],
     "a_verifier": [
-     "Vérifier les sources des incidents Cloudflare",
-     "Confirmer l'absence d'anomalie mesurée",
-     "Valider le chiffre fort du titre"
+     "Vérifier l'existence d'une source publique confirmant les six incidents chez Cloudflare",
+     "Confirmer qu'aucune anomalie n'a été mesurée par la sonde"
     ]
    },
    "fiche": {
@@ -108,590 +51,626 @@
     },
     "anomalies_mesurees": [],
     "non_couverts": 3,
-    "evenements_ecartes_pages_de_statut": 20
+    "evenements_ecartes_pages_de_statut": 18
    },
    "alertes_charte": [
+    "Titre long (plus de 90 caractères) : deux phrases courtes.",
     "Aucune source avec un lien.",
-    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
    ]
   },
   {
    "rubrique": "tous_connectes",
+   "format": "a_chaud",
    "auteur": "openai/gpt-oss-120b",
-   "article": {},
+   "image": "assets/photos/savoir.jpg",
+   "article": {
+    "tag": "Savoir",
+    "title": "Novembre devient le mois décisif pour les achats de Noël.<br/>L'IA <mark>guide 27 % des Français</mark>.",
+    "chapo": "Les Français anticipent leurs cadeaux de fin d'année bien avant décembre. Une étude montre que le Black Friday devient le moment privilégié, porté par les recommandations d'IA. Quels impacts pour nos habitudes de consommation ?",
+    "fait": [
+     "Selon l’étude Havas Market menée avec YouGov, deux Français sur trois prévoient d’acheter leurs cadeaux avant le 1er décembre, dont 27 % pendant le Black Friday.",
+     "Ce glissement montre que les achats de Noël s’avancent nettement dans le calendrier commercial."
+    ],
+    "consequence": [
+     "Les sites e‑commerce misent alors sur des algorithmes de recommandation pour orienter les choix des acheteurs dès novembre.",
+     "Cette dépendance à l’IA rend les décisions de cadeaux de plus en plus influencées par des suggestions automatisées."
+    ],
+    "lien": [
+     "Lorsque les recommandations numériques deviennent le premier point de contact, la liberté de choisir se mêle à l’influence des modèles prédictifs.",
+     "Et vous, laissez‑vous l’IA choisir vos cadeaux de Noël ?"
+    ],
+    "une_mini": {
+     "fait": "Havas Market indique que 27 % des Français achètent leurs cadeaux pendant le Black Friday.",
+     "consequence": "Les plateformes e‑commerce utilisent l’IA pour proposer des idées de cadeaux dès novembre.",
+     "dependance": "Cette pratique montre notre dépendance croissante aux algorithmes pour décider des achats de Noël."
+    },
+    "sources": [
+     {
+      "label": "Leptidigital – Étude Havas Market sur les achats de Noël",
+      "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/"
+     }
+    ],
+    "a_verifier": [
+     "Confirmer que l’étude mentionne explicitement l’usage d’IA pour les recommandations de cadeaux."
+    ],
+    "sujet": "Les recommandations d'IA pour les achats de Noël",
+    "categorie": "savoir",
+    "reflexes": [
+     "Comparez les suggestions d’IA avec vos propres idées avant d’ajouter un article au panier.",
+     "Paramétrez vos préférences de confidentialité pour limiter le suivi des achats sur les sites.",
+     "Planifiez vos achats tôt et utilisez les recommandations comme source d’inspiration, pas comme décision finale."
+    ],
+    "reflexes_intro": "Trois gestes simples pour garder le contrôle sur vos achats de Noël, aujourd’hui et demain.",
+    "reflexe_de_la_semaine": {
+     "titre": "Vérifiez les filtres de vos recommandations",
+     "texte": "Avant de valider un cadeau suggéré, assurez‑vous que les critères affichés correspondent réellement à vos goûts et à votre budget."
+    }
+   },
    "fiche": {
-    "tendances_wikipedia": [
+    "sujet": "Les recommandations d'IA pour les achats de Noël",
+    "technologie": "IA de recommandation dans les sites e‑commerce",
+    "preuve": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6‑7 octobre 2026) : « l'IA pour choisir ses cadeaux »",
+    "et_vous": "Et vous, laissez‑vous l’IA choisir vos cadeaux de Noël ?",
+    "articles_de_presse": [
      {
-      "sujet": "Étienne Daho",
-      "langue": "fr",
-      "rang_wikipedia": 1,
-      "page": "https://fr.wikipedia.org/wiki/%C3%89tienne_Daho",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Leïla Bekhti",
-      "langue": "fr",
-      "rang_wikipedia": 2,
-      "page": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "langue": "fr",
-      "rang_wikipedia": 3,
-      "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "David Lisnard",
-      "langue": "fr",
-      "rang_wikipedia": 4,
-      "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
-      "titres_de_presse": [
-       {
-        "titre": "Présidentielle 2027 : David Lisnard, réceptacle des électeurs épris de libéralisme économique et d’une profonde demande d’ordre et de sécurité",
-        "media": "Le Monde",
-        "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/07/presidentielle-2027-david-lisnard-receptacle-des-electeurs-epris-de-liberalisme-economique-et-d-une-profonde-demande-d-ordre-et-de-securite_6819058_6205049.html"
-       }
-      ]
-     },
-     {
-      "sujet": "En fanfare",
-      "langue": "fr",
-      "rang_wikipedia": 5,
-      "page": "https://fr.wikipedia.org/wiki/En_fanfare",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Rose (chanteuse)",
-      "langue": "fr",
-      "rang_wikipedia": 6,
-      "page": "https://fr.wikipedia.org/wiki/Rose_%28chanteuse%29",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Peter Kingsbery",
-      "langue": "fr",
-      "rang_wikipedia": 7,
-      "page": "https://fr.wikipedia.org/wiki/Peter_Kingsbery",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Marlyne Barrett",
-      "langue": "fr",
-      "rang_wikipedia": 8,
-      "page": "https://fr.wikipedia.org/wiki/Marlyne_Barrett",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Renaud",
-      "langue": "fr",
-      "rang_wikipedia": 9,
-      "page": "https://fr.wikipedia.org/wiki/Renaud",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Pierre Lottin",
-      "langue": "fr",
-      "rang_wikipedia": 10,
-      "page": "https://fr.wikipedia.org/wiki/Pierre_Lottin",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Tahar Rahim",
-      "langue": "fr",
-      "rang_wikipedia": 11,
-      "page": "https://fr.wikipedia.org/wiki/Tahar_Rahim",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Affaire Malik Oussekine",
-      "langue": "fr",
-      "rang_wikipedia": 12,
-      "page": "https://fr.wikipedia.org/wiki/Affaire_Malik_Oussekine",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Aaron Grandidier-Nkanang",
-      "langue": "fr",
-      "rang_wikipedia": 13,
-      "page": "https://fr.wikipedia.org/wiki/Aaron_Grandidier-Nkanang",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Sylvain Durif",
-      "langue": "fr",
-      "rang_wikipedia": 14,
-      "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Cock Robin",
-      "langue": "fr",
-      "rang_wikipedia": 15,
-      "page": "https://fr.wikipedia.org/wiki/Cock_Robin",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Raphaël Glucksmann",
-      "langue": "fr",
-      "rang_wikipedia": 16,
-      "page": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann",
-      "titres_de_presse": [
-       {
-        "titre": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
-        "media": "France 24",
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris"
-       },
-       {
-        "titre": "Pour son premier grand meeting, Raphaël Glucksmann fait le plein et rassure son camp",
-        "media": "France 24",
-        "url": "https://www.france24.com/fr/france/20261206-france-presidentielle-2027-premier-grand-meeting-raphael-glucksmann-fait-le-plein-et-rassure-son-camp"
-       },
-       {
-        "titre": "Raphaël Glucksmann : premier meeting à Paris, près de 10 000 personnes attendues",
-        "media": "France 24",
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-rapha%C3%ABl-glucksmann-premier-meeting-%C3%A0-paris-pr%C3%A8s-de-10-000-personnes-attendues"
-       },
-       {
-        "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting",
-        "media": "France 24",
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-%C3%A0-paris-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting"
-       }
-      ]
-     },
-     {
-      "sujet": "Hélène Gateau",
-      "langue": "fr",
-      "rang_wikipedia": 17,
-      "page": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Gateau",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Benjamin Lavernhe",
-      "langue": "fr",
-      "rang_wikipedia": 18,
-      "page": "https://fr.wikipedia.org/wiki/Benjamin_Lavernhe",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Inception",
-      "langue": "fr",
-      "rang_wikipedia": 19,
-      "page": "https://fr.wikipedia.org/wiki/Inception",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Gil Alma",
-      "langue": "fr",
-      "rang_wikipedia": 20,
-      "page": "https://fr.wikipedia.org/wiki/Gil_Alma",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Le Canon français",
-      "langue": "fr",
-      "rang_wikipedia": 21,
-      "page": "https://fr.wikipedia.org/wiki/Le_Canon_fran%C3%A7ais",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Saint-Nicolas (fête)",
-      "langue": "fr",
-      "rang_wikipedia": 22,
-      "page": "https://fr.wikipedia.org/wiki/Saint-Nicolas_%28f%C3%AAte%29",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Agatha Christie",
-      "langue": "fr",
-      "rang_wikipedia": 23,
-      "page": "https://fr.wikipedia.org/wiki/Agatha_Christie",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Michael Caine",
-      "langue": "fr",
-      "rang_wikipedia": 24,
-      "page": "https://fr.wikipedia.org/wiki/Michael_Caine",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Nidal Malik Hasan",
-      "langue": "fr",
-      "rang_wikipedia": 25,
-      "page": "https://fr.wikipedia.org/wiki/Nidal_Malik_Hasan",
-      "titres_de_presse": []
+      "titre": "Achats de Noël 2026 : pourquoi novembre devient le mois clé des marques ? (Étude Havas Market)",
+      "media": "Leptidigital",
+      "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+      "etat": "lu",
+      "texte": "Vos campagnes de Noël démarrent-elles encore en décembre ? Selon l’étude Havas Market menée avec YouGov, deux Français sur trois prévoient de faire l’essentiel de leurs achats de cadeaux avant le 1er décembre, dont 27 % pendant le Black Friday, un record. Voici ce qu’il faut savoir.\nEn 2025, le même baromètre Havas Market décrivait un budget cadeaux en chute de 8,3 %, à 245 euros, et un Black Friday à 21 %. Cette année, le budget se redresse à peine, mais le calendrier bascule nettement vers novembre, et l’IA s’installe comme point de départ des recherches !\nSites et moteurs utilisés pour lancer ses recherches de cadeaux en ligne, ensemble des Français de 18 ans et plus, plusieurs réponses possibles.\nGoogle reste la porte d’entrée, mais près d’un chasseur de cadeaux sur quatre commence désormais par un assistant IA, et 30 % des abonnés Prime selon la même étude. Le terrain de jeu du référencement s’élargit sous vos yeux.\nPour vos contenus, cela vaut pour les nouvelles pages (guides cadeaux, sélections Black Friday) comme pour les pages déjà indexées, à rafraîchir dès maintenant pour qu’elles remontent à temps dans Google comme dans les réponses IA.\nSelon Havas Market, 66 % des Français consultent déjà les réponses générées par l’IA, comme les AI Overviews ou le Mode IA de Google, dont 23 % régulièrement. Chez les moins de 35 ans, le taux grimpe à 87 %.\nCroisez ce chiffre avec les usages : 48 % des utilisateurs d’IA s’en servent d’abord pour dénicher les meilleurs prix, et 42 % pour comparer des produits ou obtenir des avis.\nÀ mon sens, une fiche produit sans caractéristiques techniques détaillées, promotion, disponibilité et avis lisibles part avec un handicap dans ces comparaisons, un point qui rejoint l’influence des chatbots IA sur les décisions d’achat.\nSource : Havas Market avec YouGov, octobre 2026 (base : Français prévoyant d’acheter des cadeaux en ligne)\nVous vendez en direct ? Votre propre site mérite autant d’attention que vos fiches marketplaces cette année, surtout si votre cible a moins de 35 ans.\nCôté acquisition, concentrez le budget sur novembre et la semaine du Black Friday, et mettez en avant prix, frais de port et délais : ce sont les trois premiers critères d’achat en ligne cités par les acheteurs (70 %, 47 % et 46 %).\nCe baromètre Havas Market est très utile pour challenger au mieux vos campagnes et budgets prévus pour la fin d’année. À votre place, je traiterais la mi-novembre comme la vraie date de lancement de Noël, et je rafraîchirais dès cette semaine, si ce n’est pas déjà enclenché, vos guides d’achats, comparatifs, listes de cadeaux, … déjà indexés, en vérifiant au passage aussi que vos fiches soient les plus complètes possible pour faciliter leur comparaison par des systèmes et agents IA.\nFondateur de LEPTIDIGITAL et SUPASST, je suis également consultant spécialisé en acquisition de leads B2B (SaaS). Passionné par le marketing digital, l'intelligence artificielle et le SEO. Avant de devenir indépendant, j'ai occupé des postes clés en tant que SEO Manager et responsable e-commerce pour plusieurs grandes entreprises (Altice Media, Infopro Digital, Voyage Privé et le Groupe ERAM). Sur le plan perso, je suis un curieux insatiable, également passionné par la photographie, le badminton et les voyages. Pour toute demande de partenariat, privilégiez LinkedIn ou email ([email protected])."
      }
     ],
-    "presse_grand_public": [
-     {
-      "titre": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html"
-     },
-     {
-      "titre": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/c-est-notre-president-maintenant-en-haiti-nayib-bukele-acclame-par-les-habitants-de-port-au-prince-apres-l-envoi-de-soldats-salvadoriens-face-aux-gangs_8317491.html"
-     },
-     {
-      "titre": "\"Expliquer, n'est pas excuser\" : Audrey Renard, la profileuse qui fait parler les plus grands criminels",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/replay-radio/cold-cases-la-science-face-au-crime/expliquer-n-est-pas-excuser-audrey-renard-la-profileur-qui-fait-parler-les-plus-grands-criminels_8317473.html"
-     },
-     {
-      "titre": "Ce que l'on sait des accusations contre la journaliste Anne-Isabelle Tollet, soupçonnée d'avoir inventé sa participation à un marathon en Corée du Nord",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/coree-du-nord/ce-que-l-on-sait-des-accusations-contre-la-journaliste-anne-isabelle-tollet-soupconnee-d-avoir-invente-sa-participation-a-un-marathon-en-coree-du-nord_8316963.html"
-     },
-     {
-      "titre": "En Arabie saoudite, l’emblématique tour Al-Faisaliah de Riyad endommagée par une attaque de drone houthie",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/moyen-orient/en-arabie-saoudite-l-emblematique-tour-al-faisaliah-de-riyad-endommagee-par-une-attaque-de-drone-houthie_8317431.html"
-     },
-     {
-      "titre": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html"
-     },
-     {
-      "titre": "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie, selon le chef de l'armée",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html"
-     },
-     {
-      "titre": "La Pologne ou l'Irlande en qualifications à l'Euro-2028 pour l'équipe de France",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/la-pologne-ou-l-irlande-en-qualifications-a-l-euro-2028-pour-l-equipe-de-france_8317401.html"
-     },
-     {
-      "titre": "\"La confiance a été brisée\" : Philippe Diallo lance sa campagne pour la présidence de la Fifa devant les pays membres de l'UEFA",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/foot/la-confiance-a-ete-brisee-philippe-diallo-lance-sa-campagne-pour-la-presidence-de-la-fifa-devant-les-pays-membres-de-l-uefa_8317269.html"
-     },
-     {
-      "titre": "\"On a ouvert le frigo de la Terre\" : Jean-Louis Etienne raconte ses quarante ans d'exploration et son inquiétude face au réchauffement climatique",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/environnement/grand-entretien-on-a-ouvert-le-frigo-de-la-terre-jean-louis-etienne-raconte-ses-quarante-ans-d-exploration-et-son-inquietude-face-au-rechauffement-climatique_8056433.html"
-     },
-     {
-      "titre": "Max Verstappen remporte le dernier Grand Prix de la saison de Formule 1 à Abu Dhabi",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/auto-moto/formule-1/max-verstappen-remporte-le-dernier-grand-prix-de-la-saison-de-formule-1-a-abu-dhabi_8317176.html"
-     },
-     {
-      "titre": "\"Je suis triste pour mon pays\" : deux ans après la chute de Bachar Al-Assad en Syrie, les Alaouites toujours marqués par les massacres de mars 2025",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/syrie/reportage-je-suis-triste-pour-mon-pays-deux-ans-apres-la-chute-de-bachar-al-assad-en-syrie-les-alaouites-toujours-marques-par-les-massacres-de-mars-2025_8316837.html"
-     },
-     {
-      "titre": "L'ex-sélectionneur des Bleus Didier Deschamps nommé commandeur de l'ordre national du mérite pour ses \"40 ans de services\" en équipe de France",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/foot/didier-deschamps/l-ex-selectionneur-des-bleus-didier-deschamps-nomme-commandeur-de-l-ordre-national-du-merite-pour-ses-40-ans-de-services-en-equipe-de-france_8317179.html"
-     },
-     {
-      "titre": "Paris va donner le nom de Malik Oussekine à une avenue de la capitale, 40 ans après la mort de l'étudiant tué par la police",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html"
-     },
-     {
-      "titre": "\"C'est beau, c'est féerique\" : la magie de la Fête des Lumières opère à Lyon",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html"
-     },
-     {
-      "titre": "Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html"
-     },
-     {
-      "titre": "Les maisons Chanel et Dior mettent en lumière leurs savoir-faire artisanaux à travers leurs défilés respectifs à Rome et à Dublin",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/culture/mode/metiers-art/les-maisons-chanel-et-dior-mettent-en-lumiere-leurs-savoir-faire-artisanaux-a-travers-leurs-defiles-respectifs-a-rome-et-a-dublin_8313984.html"
-     },
-     {
-      "titre": "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html"
-     },
-     {
-      "titre": "Robert Nouzaret, ancien joueur et entraîneur de foot, est décédé à l'âge de 83 ans",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/foot/robert-nouzaret-ancien-joueur-et-entraineur-de-foot-est-decede-a-l-age-de-83-ans_8317104.html"
-     },
-     {
-      "titre": "\"Je n'ai jamais vécu ça avant\" : la fièvre des fléchettes gagne la France",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/sport-et-loisirs/je-n-ai-jamais-vecu-ca-avant-la-fievre-des-flechettes-gagne-la-france_8316171.html"
-     },
-     {
-      "titre": "Camille Lellouche raconte ses racines musicales",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/camille-lellouche-raconte-ses-racines-musicales_8272817.html"
-     },
-     {
-      "titre": "Mariah Carey 3/4 : un talent sous-estimé",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/ces-destins-qui-font-l-info/mariah-carey-3-4-un-talent-sous-estime_8305605.html"
-     },
-     {
-      "titre": "Lyon s'illumine avec 27 œuvres pour la Fête des Lumières",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/lyon-s-illumine-avec-27-uvres-pour-la-fete-des-lumieres_8317206.html"
-     },
-     {
-      "titre": "Frédéric Vitoux : \"J'aime les écrivains chats qui peuvent bifurquer à chaque instant\"",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/l-invite-culture/frederic-vitoux-j-aime-les-ecrivains-chats-qui-peuvent-bifurquer-a-chaque-instant_8272838.html"
-     },
-     {
-      "titre": "\"La mémoire devient aussi officielle\" : un hommage à Malik Oussekine, tué il y a 40 ans sous les coups de policiers",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/la-memoire-devient-aussi-officielle-un-hommage-a-malik-oussekine-tue-il-y-a-40-ans-sous-les-coups-de-policiers_8317119.html"
-     },
-     {
-      "titre": "Bicentenaire de la photographie : onze ouvrages d'images historiques, documentaires pour vos cadeaux de Noël",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/arts-expos/photographie/bicentenaire-de-la-photographie-onze-ouvrages-d-images-historiques-documentaires-pour-vos-cadeaux-de-noel_8297355.html"
-     },
-     {
-      "titre": "\"Mission info\" : comment le hip-hop a-t-il conquis le monde ?",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/musique/rap/mission-info-comment-le-hip-hop-a-t-il-conquis-le-monde_8312694.html"
-     },
-     {
-      "titre": "L'acteur John Leguizamo, métamorphosé dans \"L'Odyssée\", rêve d'une première nomination aux Oscars",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-john-leguizamo-metamorphose-dans-l-odyssee-reve-d-une-premiere-nomination-aux-oscars_8316975.html"
-     },
-     {
-      "titre": "Mariah Carey 1/4 : la reine de Noël",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/ces-destins-qui-font-l-info/mariah-carey-1-4-la-reine-de-noel_8283380.html"
-     },
-     {
-      "titre": "Mariah Carey 2/4 : la Cendrillon emprisonnée",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/ces-destins-qui-font-l-info/mariah-carey-2-4-la-cendrillon-emprisonnee_8294696.html"
-     },
-     {
-      "titre": "Le verlan est-il devenu un langage de boomer ?",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/le-verlan-est-il-devenu-un-langage-de-boomer_8315046.html"
-     },
-     {
-      "titre": "Mariah Carey 4/4 : la diva",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/ces-destins-qui-font-l-info/mariah-carey-4-4-la-diva_8312718.html"
-     },
-     {
-      "titre": "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute, selon une étude",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/pour-noel-40-des-francais-prevoient-d-acheter-leurs-cadeaux-a-la-derniere-minute-selon-une-etude_8292335.html"
-     },
-     {
-      "titre": "Des photographies, un carnet de curiosités, une exposition de savoir-faire et un court-métrage d'animation : des suggestions culturelles et créatives pour les fêtes",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/des-photographies-un-carnet-de-curiosites-une-exposition-de-savoir-faire-et-un-court-metrage-d-animation-des-suggestions-culturelles-et-creatives-pour-les-fetes_8253106.html"
-     },
-     {
-      "titre": "\"Quem É Você ?\" : D’où vient cette musique qui met tout le monde de bonne humeur sur les réseaux ?",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/quem-e-voce-d-ou-vient-cette-musique-qui-met-tout-le-monde-de-bonne-humeur-sur-les-reseaux_8272835.html"
-     },
-     {
-      "titre": "\"Orgueil et préjugés\", façon \"Chroniques de Bridgerton\"",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/orgueil-et-prejuges-facon-chroniques-de-bridgerton_8272820.html"
-     },
-     {
-      "titre": "La cryptographie sur un fil : est-elle menacée par l'IA ?",
-      "media": "franceinfo Internet",
-      "url": "https://www.franceinfo.fr/replay-radio/nouveau-monde/la-cryptographie-sur-un-fil-est-elle-menacee-par-l-ia_8272829.html"
-     },
-     {
-      "titre": "\"Nous sommes un peu comme des fans de K-pop\" : la ferveur parfois envahissante du public chinois aux Mondiaux de natation",
-      "media": "franceinfo Internet",
-      "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/nous-sommes-un-peu-comme-des-fans-de-k-pop-la-ferveur-parfois-envahissante-du-public-chinois-aux-mondiaux-de-natation_8316363.html"
-     },
-     {
-      "titre": "Peut-on jouer à James Bond, au travail, avec des lunettes connectées ?",
-      "media": "franceinfo Internet",
-      "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/peut-on-jouer-a-james-bond-au-travail-avec-des-lunettes-connectees_8272814.html"
-     },
-     {
-      "titre": "Des appartements trop beaux pour être vrais",
-      "media": "franceinfo Internet",
-      "url": "https://www.franceinfo.fr/economie/tourisme/des-appartements-trop-beaux-pour-etre-vrais_8316570.html"
-     }
-    ],
-    "ecartes_hors_ligne": 17,
-    "deja_en_ligne": [
-     "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
-     "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
-     "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
-     "On laisse l'IA comparer les prix. Pas acheter à notre place.",
-     "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
-     "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
-     "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
-     "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
-     "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
-     "Une peluche affole la planète. Les robots achètent avant vous.",
-     "Gardez un peu d'argent liquide chez vous."
-    ],
-    "rendez_vous_du_calendrier": [
-     {
-      "rendez_vous": "Les achats de Noël et les cadeaux connectés",
-      "phase": "pendant",
-      "dates": "du 2026-12-01 au 2026-12-24",
-      "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
-      "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
-      "titres_de_presse": [
-       {
-        "titre": "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute, selon une étude",
-        "media": "franceinfo Culture",
-        "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/pour-noel-40-des-francais-prevoient-d-acheter-leurs-cadeaux-a-la-derniere-minute-selon-une-etude_8292335.html"
-       }
-      ],
-      "etudes_du_panier": [
-       {
-        "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
-        "media": "Journal du Geek",
-        "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
-        "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
-       },
-       {
-        "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
-        "media": "CNIL",
-        "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
-        "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
-       },
-       {
-        "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
-        "media": "Leptidigital",
-        "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
-        "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
-       }
-      ]
-     }
-    ],
-    "themes_suivis_par_la_redaction": [
-     {
-      "theme": "IA et travail",
-      "articles": [
-       {
-        "titre": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
-        "media": "The Register",
-        "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
-        "date": "2026-12-07",
-        "langue": "anglais"
-       },
-       {
-        "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
-        "media": "Le Monde Informatique",
-        "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
-        "date": "2026-12-04",
-        "langue": "français"
-       },
-       {
-        "titre": "Gestion des compétences : le Cigref fait des soft skills les « nouveaux hard skills » du numérique",
-        "media": "IT for Business",
-        "url": "https://www.itforbusiness.fr/gestion-competences-cigref-soft-skills-110734",
-        "date": "2026-12-04",
-        "langue": "français"
-       },
-       {
-        "titre": "A Suzhou, l’essor des « One Person Companies », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
-        "media": "Le Monde Emploi",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
-        "date": "2026-12-03",
-        "langue": "français"
-       },
-       {
-        "titre": "IA obligatoire au travail : 200 questions par mois sous peine d'amende, l'entreprise a dû rétropédaler",
-        "media": "Les Numériques",
-        "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-obligatoire-au-travail-200-questions-par-mois-sous-peine-d-amende-l-entreprise-a-du-retropedaler-n269141.html",
-        "date": "2026-12-02",
-        "langue": "français"
-       },
-       {
-        "titre": "Eric Boisson président du groupe Zol, « Les entreprises qui n'embauchent plus de jeunes sont mortes dans 10 ou 15 ans »",
-        "media": "Le Monde Informatique",
-        "url": "https://www.lemondeinformatique.fr/donnees-ia/eric-boisson-president-du-groupe-zol-les-entreprises-qui-n-embauchent-plus-de-jeunes-sont-mortes-dans-10-ou-15-ans",
-        "date": "2026-12-01",
-        "langue": "français"
-       }
-      ]
-     }
-    ]
+    "tendances": {
+     "tendances_wikipedia": [
+      {
+       "sujet": "Étienne Daho",
+       "langue": "fr",
+       "rang_wikipedia": 1,
+       "page": "https://fr.wikipedia.org/wiki/%C3%89tienne_Daho",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Leïla Bekhti",
+       "langue": "fr",
+       "rang_wikipedia": 2,
+       "page": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+       "langue": "fr",
+       "rang_wikipedia": 3,
+       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "David Lisnard",
+       "langue": "fr",
+       "rang_wikipedia": 4,
+       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "En fanfare",
+       "langue": "fr",
+       "rang_wikipedia": 5,
+       "page": "https://fr.wikipedia.org/wiki/En_fanfare",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Rose (chanteuse)",
+       "langue": "fr",
+       "rang_wikipedia": 6,
+       "page": "https://fr.wikipedia.org/wiki/Rose_%28chanteuse%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Peter Kingsbery",
+       "langue": "fr",
+       "rang_wikipedia": 7,
+       "page": "https://fr.wikipedia.org/wiki/Peter_Kingsbery",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Marlyne Barrett",
+       "langue": "fr",
+       "rang_wikipedia": 8,
+       "page": "https://fr.wikipedia.org/wiki/Marlyne_Barrett",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Renaud",
+       "langue": "fr",
+       "rang_wikipedia": 9,
+       "page": "https://fr.wikipedia.org/wiki/Renaud",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Pierre Lottin",
+       "langue": "fr",
+       "rang_wikipedia": 10,
+       "page": "https://fr.wikipedia.org/wiki/Pierre_Lottin",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Tahar Rahim",
+       "langue": "fr",
+       "rang_wikipedia": 11,
+       "page": "https://fr.wikipedia.org/wiki/Tahar_Rahim",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Affaire Malik Oussekine",
+       "langue": "fr",
+       "rang_wikipedia": 12,
+       "page": "https://fr.wikipedia.org/wiki/Affaire_Malik_Oussekine",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Aaron Grandidier-Nkanang",
+       "langue": "fr",
+       "rang_wikipedia": 13,
+       "page": "https://fr.wikipedia.org/wiki/Aaron_Grandidier-Nkanang",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Sylvain Durif",
+       "langue": "fr",
+       "rang_wikipedia": 14,
+       "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Cock Robin",
+       "langue": "fr",
+       "rang_wikipedia": 15,
+       "page": "https://fr.wikipedia.org/wiki/Cock_Robin",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Raphaël Glucksmann",
+       "langue": "fr",
+       "rang_wikipedia": 16,
+       "page": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann",
+       "titres_de_presse": [
+        {
+         "titre": "Présidentielle 2027 : premier meeting pour Raphaël Glucksmann",
+         "media": "France 24",
+         "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-pr%C3%A9sidentielle-2027-premier-meeting-pour-rapha%C3%ABl-glucksmann"
+        },
+        {
+         "titre": "Raphaël Glucksmann lance sa campagne avec un premier grand meeting",
+         "media": "France 24",
+         "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-rapha%C3%ABl-glucksmann-lance-sa-campagne-avec-un-premier-grand-meeting"
+        }
+       ]
+      },
+      {
+       "sujet": "Hélène Gateau",
+       "langue": "fr",
+       "rang_wikipedia": 17,
+       "page": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Gateau",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Benjamin Lavernhe",
+       "langue": "fr",
+       "rang_wikipedia": 18,
+       "page": "https://fr.wikipedia.org/wiki/Benjamin_Lavernhe",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Inception",
+       "langue": "fr",
+       "rang_wikipedia": 19,
+       "page": "https://fr.wikipedia.org/wiki/Inception",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Gil Alma",
+       "langue": "fr",
+       "rang_wikipedia": 20,
+       "page": "https://fr.wikipedia.org/wiki/Gil_Alma",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Le Canon français",
+       "langue": "fr",
+       "rang_wikipedia": 21,
+       "page": "https://fr.wikipedia.org/wiki/Le_Canon_fran%C3%A7ais",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Saint-Nicolas (fête)",
+       "langue": "fr",
+       "rang_wikipedia": 22,
+       "page": "https://fr.wikipedia.org/wiki/Saint-Nicolas_%28f%C3%AAte%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Agatha Christie",
+       "langue": "fr",
+       "rang_wikipedia": 23,
+       "page": "https://fr.wikipedia.org/wiki/Agatha_Christie",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Michael Caine",
+       "langue": "fr",
+       "rang_wikipedia": 24,
+       "page": "https://fr.wikipedia.org/wiki/Michael_Caine",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Nidal Malik Hasan",
+       "langue": "fr",
+       "rang_wikipedia": 25,
+       "page": "https://fr.wikipedia.org/wiki/Nidal_Malik_Hasan",
+       "titres_de_presse": []
+      }
+     ],
+     "presse_grand_public": [
+      {
+       "titre": "Places supplémentaires, emplois du temps... Quelles \"annonces importantes\" va faire Sébastien Lecornu cet après-midi pour sortir de la crise lycéenne et étudiante ?",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-supplementaires-emplois-du-temps-le-gouvernement-devoile-de-nouvelles-mesures-pour-sortir-de-la-crise-lyceenne_8317755.html"
+      },
+      {
+       "titre": "\"Vous avez volé Michel Rocard\" : le milliardaire Vincent Bolloré giflé à son arrivée au tribunal de Paris pour son procès pour corruption au Togo, une enquête ouverte",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/vincent-bollore/vous-avez-vole-michel-rocard-le-milliardaire-vincent-bollore-gifle-a-son-arrivee-au-tribunal-de-paris-pour-son-proces-pour-corruption-au-togo_8318328.html"
+      },
+      {
+       "titre": "Disparition du vol MH370 : pourquoi les recherches reprennent pour retrouver l'avion disparu il y a 12 ans",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/asie/boeing-disparu/disparition-du-vol-mh370-pourquoi-les-recherches-reprennent-pour-retrouver-l-avion-disparu-il-y-a-12-ans_8318325.html"
+      },
+      {
+       "titre": "\"La dernière fois que je l'ai vue, c'était en décembre 2021\" : Diana Fomenko veut être \"la voix\" de sa sœur détenue en secret en Russie",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/temoignage-la-derniere-fois-que-je-l-ai-vue-c-etait-en-decembre-2021-diana-fomenko-veut-etre-la-voix-de-sa-s-ur-detenue-en-secret-en-russie_8318388.html"
+      },
+      {
+       "titre": "Pose de volets, travaux dans les établissements scolaires… Ce qu'il faut retenir du plan à 50 milliards du gouvernement pour accélérer l'adaptation de la France à un climat à +4°C",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/pose-de-volets-travaux-dans-les-etablissements-scolaires-financement-ce-qu-il-faut-retenir-du-plan-du-gouvernement-pour-accelerer-l-adaptation-de-la-france-un-climat-a-4-c_8318109.html"
+      },
+      {
+       "titre": "Golden Globes 2027 : \"L'Odyssée\" en tête des nominations, suivi de près par \"La Bola Negra\" et \"L'Invitation\"",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/cinema/golden-globes-2027-l-odyssee-en-tete-des-nominations_8318403.html"
+      },
+      {
+       "titre": "\"J'ai besoin de temps pour prendre une décision\", affirme Paul Seixas, en contact avec plusieurs équipes",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/cyclisme/paul-seixas/j-ai-besoin-de-temps-pour-prendre-une-decision-affirme-paul-seixas-en-contact-avec-plusieurs-equipes_8318400.html"
+      },
+      {
+       "titre": "Emmanuel Macron a inauguré les six vitraux controversés de la cathédrale Notre-Dame",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/incendie-de-notre-dame-de-paris/reouverture/emmanuel-macron-a-inaugure-les-six-vitraux-controverses-de-la-cathedrale-notre-dame_8318094.html"
+      },
+      {
+       "titre": "Didier Deschamps, Alexis Michalik ou encore Gautier Capuçon décorés dans la dernière promotion de l'ordre national du Mérite",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/france/didier-deschamps-alexis-michalik-ou-encore-gautier-capucon-decores-dans-la-derniere-promotion-de-l-ordre-national-du-merite_8318355.html"
+      },
+      {
+       "titre": "\"Ai-je sacrifié mes enfants en les mettant dans le public ?\" : dans les lycées bloqués, le grand désarroi des parents d'élèves",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ai-je-sacrifie-mes-enfants-en-les-mettant-dans-le-public-dans-les-lycees-bloques-le-grand-desarroi-des-parents-d-eleves_8312322.html"
+      },
+      {
+       "titre": "\"L'AfD va tenter d'exercer une influence sur les contenus qu'on présente\" : la culture se mobilise face au risque d'une majorité d'extrême droite en Saxe-Anhalt",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/allemagne/l-afd-va-tenter-d-exercer-une-influence-sur-les-contenus-qu-on-presente-la-culture-se-mobilise-face-au-risque-d-une-majorite-d-extreme-droite-en-saxe-anhalt_8317878.html"
+      },
+      {
+       "titre": "Les négociations de fusion entre SpaceX et Tesla, les deux groupes phares d'Elon Musk, échouent",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/spacex/les-negociations-de-fusion-entre-les-deux-groupes-phares-d-elon-musk-spacex-et-tesla-echouent_8318376.html"
+      },
+      {
+       "titre": "Une clinique privée parisienne victime d'une cyberattaque, près de 150 opérations annulées",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-une-clinique-privee-parisienne-victime-d-une-cyberattaque-pres-de-150-operations-annulees_8318238.html"
+      },
+      {
+       "titre": "Une détenue s'évade d'une prison belge en se faisant passer pour sa fille",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/belgique/une-detenue-s-evade-d-une-prison-belge-en-se-faisant-passer-pour-sa-fille_8318412.html"
+      },
+      {
+       "titre": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html"
+      },
+      {
+       "titre": "Guerre en Ukraine : \"La position de la Russie n'a jamais été aussi faible depuis des années\", affirme Volodymyr Zelensky",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-position-de-la-russie-n-a-jamais-ete-aussi-faible-depuis-des-annees-affirme-volodymyr-zelensky_8318256.html"
+      },
+      {
+       "titre": "En Israël, l'exploit politique de Gadi Eisenkot qui est parvenu à former un \"gouvernement d'urgence minoritaire\"",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/en-israel-l-exploit-politique-de-gadi-eisenkot-qui-est-parvenu-a-former-un-gouvernement-d-urgence-minoritaire_8295317.html"
+      },
+      {
+       "titre": "Mobilisation de la jeunesse : Sébastien Lecornu présente de nouvelles mesures pour les lycéens et les étudiants",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html"
+      },
+      {
+       "titre": "Le syndicat étudiant la Fage espère \"une réponse concrète\", avant les annonces du gouvernement",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-syndicat-etudiant-la-fage-espere-une-reponse-concrete-avant-les-annonces-du-gouvernement_8317848.html"
+      },
+      {
+       "titre": "Avant les nouvelles annonces de Sébastien Lecornu, qu'ont obtenu les lycéens depuis le début de leur mobilisation ?",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/avant-les-nouvelles-annonces-de-sebastien-lecornu-qu-ont-obtenu-les-lyceens-depuis-le-debut-de-leur-mobilisation_8316315.html"
+      },
+      {
+       "titre": "Conseils en communication, contrats portuaires... On vous explique pourquoi Vincent Bolloré est jugé à Paris pour corruption au Togo",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/vincent-bollore/conseils-en-communication-contrats-portuaires-on-vous-explique-pourquoi-vincent-bollore-est-juge-a-paris-pour-corruption-au-togo_8312355.html"
+      },
+      {
+       "titre": "A quoi ressemble aujourd'hui l'empire de Vincent Bolloré, jugé dans l'affaire \"des ports africains\" ?",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/vincent-bollore/a-quoi-ressemble-aujourd-hui-l-empire-de-vincent-bollore-dont-s-ouvre-le-proces-dans-l-affaire-des-ports-africains_8317497.html"
+      },
+      {
+       "titre": "Les nouveaux vitraux de Notre-Dame de Paris, inaugurés en présence d’Emmanuel Macron",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/les-nouveaux-vitraux-de-notre-dame-de-paris-inaugures-en-presence-d-emmanuel-macron_8318121.html"
+      },
+      {
+       "titre": "\"Otello\" de retour à la Scala de Milan, mais sans \"blackface\"",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/musique/opera/otello-de-retour-a-la-scala-de-milan-mais-sans-blackface_8317983.html"
+      },
+      {
+       "titre": "Noël : attendez-vous la dernière minute pour faire vos achats ?",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/noel-attendez-vous-la-derniere-minute-pour-faire-vos-achats_8318067.html"
+      },
+      {
+       "titre": "Alexandre Mazzia, le chef tout feu tout flamme : \"La cuisine m'a sorti de beaucoup de choses\"",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/alexandre-mazzia-le-chef-tout-feu-tout-flamme-la-cuisine-m-a-sorti-de-beaucoup-de-choses_8295305.html"
+      },
+      {
+       "titre": "Netflix condamné en Italie pour s'être moqué de l'anatomie du David",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/netflix-condamne-en-italie-pour-s-etre-moque-de-l-anatomie-du-david_8295323.html"
+      },
+      {
+       "titre": "Le documentaire israélien \"Naza\" désormais disponible gratuitement en ligne",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/cinema/le-documentaire-israelien-naza-desormais-disponible-gratuitement-en-ligne_8317959.html"
+      },
+      {
+       "titre": "Aux États-Unis, la publication d'archives gouvernementales ravive la fascination pour le légendaire Bigfoot",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/aux-etats-unis-la-publication-d-archives-gouvernementales-ravive-la-fascination-pour-le-legendaire-bigfoot_8295335.html"
+      },
+      {
+       "titre": "Le remplacement des vitraux de Viollet-le-Duc à Notre-Dame de Paris est \"un caprice\" d'Emmanuel Macron, dénonce l’association Sites et monuments",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/incendie-de-notre-dame-de-paris/reouverture/le-remplacement-des-vitraux-de-viollet-le-duc-a-notre-dame-de-paris-est-un-caprice-d-emmanuel-macron-denonce-l-association-sites-et-monuments_8317851.html"
+      },
+      {
+       "titre": "Frania Eisenbach Haverland, l'une des dernières rescapées de la Shoah, est morte à l'âge de 100 ans",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/frania-eisenbach-haverland-l-une-des-dernieres-rescapees-de-la-shoah-est-morte-a-l-age-de-100-ans_8317677.html"
+      },
+      {
+       "titre": "\"Barça Zou\" : un teen movie doux-amer, ode à l'amitié et au skate",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/cinema/barca-zou-un-teen-movie-doux-amer-ode-a-l-amitie-et-au-skate_8311281.html"
+      },
+      {
+       "titre": "Camille Lellouche raconte ses racines musicales",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/camille-lellouche-raconte-ses-racines-musicales_8272817.html"
+      },
+      {
+       "titre": "Ce que l'on sait des accusations contre la journaliste Anne-Isabelle Tollet, soupçonnée d'avoir inventé sa participation à un marathon en Corée du Nord",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/monde/coree-du-nord/ce-que-l-on-sait-des-accusations-contre-la-journaliste-anne-isabelle-tollet-soupconnee-d-avoir-invente-sa-participation-a-un-marathon-en-coree-du-nord_8316963.html"
+      },
+      {
+       "titre": "Mariah Carey 3/4 : un talent sous-estimé",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/ces-destins-qui-font-l-info/mariah-carey-3-4-un-talent-sous-estime_8305605.html"
+      },
+      {
+       "titre": "Lyon s'illumine avec 27 œuvres pour la Fête des Lumières",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/lyon-s-illumine-avec-27-uvres-pour-la-fete-des-lumieres_8317206.html"
+      },
+      {
+       "titre": "\"C'est beau, c'est féerique\" : la magie de la Fête des Lumières opère à Lyon",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html"
+      },
+      {
+       "titre": "Frédéric Vitoux : \"J'aime les écrivains chats qui peuvent bifurquer à chaque instant\"",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/l-invite-culture/frederic-vitoux-j-aime-les-ecrivains-chats-qui-peuvent-bifurquer-a-chaque-instant_8272838.html"
+      },
+      {
+       "titre": "\"La mémoire devient aussi officielle\" : un hommage à Malik Oussekine, tué il y a 40 ans sous les coups de policiers",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/la-memoire-devient-aussi-officielle-un-hommage-a-malik-oussekine-tue-il-y-a-40-ans-sous-les-coups-de-policiers_8317119.html"
+      },
+      {
+       "titre": "INFO RADIO FRANCE. Une clinique privée parisienne victime d'une cyberattaque, près de 150 opérations annulées",
+       "media": "franceinfo Internet",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-une-clinique-privee-parisienne-victime-d-une-cyberattaque-pres-de-150-operations-annulees_8318238.html"
+      }
+     ],
+     "ecartes_hors_ligne": 21,
+     "deja_en_ligne": [
+      "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
+      "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
+      "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
+      "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+      "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+      "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+      "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+      "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+      "Une peluche affole la planète. Les robots achètent avant vous.",
+      "Gardez un peu d'argent liquide chez vous."
+     ],
+     "rendez_vous_du_calendrier": [
+      {
+       "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+       "phase": "pendant",
+       "dates": "du 2026-12-01 au 2026-12-24",
+       "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+       "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+       "titres_de_presse": [
+        {
+         "titre": "Noël : attendez-vous la dernière minute pour faire vos achats ?",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/noel-attendez-vous-la-derniere-minute-pour-faire-vos-achats_8318067.html"
+        }
+       ],
+       "etudes_du_panier": [
+        {
+         "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+         "media": "Journal du Geek",
+         "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+         "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+        },
+        {
+         "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+         "media": "CNIL",
+         "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+         "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+        },
+        {
+         "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+         "media": "Leptidigital",
+         "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+         "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+        }
+       ]
+      }
+     ],
+     "themes_suivis_par_la_redaction": [
+      {
+       "theme": "IA et travail",
+       "articles": [
+        {
+         "titre": "Tech workers say AI means more work, more stress",
+         "media": "The Register",
+         "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+         "date": "2026-12-07",
+         "langue": "anglais"
+        },
+        {
+         "titre": "\"Une estimation très prudente\" : l'IA menace plus de 40 % des emplois, selon l'ex-patron de Google en Chine",
+         "media": "Les Numériques",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-estimation-tres-prudente-l-ia-menace-plus-de-40-des-emplois-selon-l-ex-patron-de-google-en-chine-n269297.html",
+         "date": "2026-12-07",
+         "langue": "français"
+        },
+        {
+         "titre": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+         "media": "The Register",
+         "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+         "date": "2026-12-07",
+         "langue": "anglais"
+        },
+        {
+         "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
+         "media": "Le Monde Informatique",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
+         "date": "2026-12-04",
+         "langue": "français"
+        },
+        {
+         "titre": "A Suzhou, l’essor des « One Person Companies », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+         "media": "Le Monde Emploi",
+         "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+         "date": "2026-12-03",
+         "langue": "français"
+        },
+        {
+         "titre": "IA obligatoire au travail : 200 questions par mois sous peine d'amende, l'entreprise a dû rétropédaler",
+         "media": "Les Numériques",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-obligatoire-au-travail-200-questions-par-mois-sous-peine-d-amende-l-entreprise-a-du-retropedaler-n269141.html",
+         "date": "2026-12-02",
+         "langue": "français"
+        }
+       ]
+      }
+     ]
+    }
    },
    "alertes_charte": [
-    "Aucun sujet retenu : Aucun article de presse présent dans la fiche ne mentionne une technologie (appli, compte, réseau, panne, écran…) répondant aux critères, même le rendez‑vous du calendrier ne comporte qu’une étude et un titre d’étude sans technologie explicite. Aucun sujet ne passe les trois questions de la charte."
+    "L'essentiel en 2 min : « La dépendance » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
+    "Le rédacteur signale 1 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
+    "1 passage(s) recopié(s) d'un article (12 mots identiques ou plus) : à reformuler. Exemple : « selon l etude havas market menee avec yougov deux francais sur trois »"
    ]
   },
   {
    "rubrique": "et_si",
-   "sujet": "post-quantique",
-   "auteur": "rédaction IRIS",
+   "sujet": "agent-achats",
+   "auteur": "openai/gpt-oss-120b",
    "article": {
     "tag": "Et si… ?",
-    "title": "Et si un <mark>ordinateur quantique</mark> lisait vos messages d'aujourd'hui ?",
-    "chapo": "Le 1er décembre, Anthropic a publié des travaux qui attaquent, sur le papier, les nouveaux verrous censés résister aux ordinateurs quantiques. Trois jours plus tard, l'ANSSI a répondu : pas de danger immédiat, mais pas question de ralentir. Ce que ça veut dire pour vos messages.",
+    "title": "Et si votre <mark>assistant IA</mark> faisait vos achats à votre place ?",
+    "chapo": "Le 2 décembre, les points d’accès AI d’OVHcloud ont connu une panne avec 67 % d’échecs, montrant la dépendance au fournisseur. Que se passe-t-il si un agent d’IA prend en charge vos achats et que le service tombe ?",
     "et_si": [
-     "Le 1er décembre, Anthropic a mis en ligne sur GitHub quatre articles scientifiques, produits avec ses propres modèles d'IA. Ils visent les méthodes de chiffrement « post-quantiques » choisies pour remplacer celles d'aujourd'hui (Next).",
-     "Le 4 décembre, l'ANSSI, l'agence française de cybersécurité, a publié un avis : ces travaux n'ont pas de conséquence pratique immédiate, mais toutes les organisations sont appelées à faire de la transition une haute priorité.",
-     "Pourquoi s'en soucier dès maintenant ? Parce qu'un attaquant peut enregistrer aujourd'hui des messages chiffrés et attendre de pouvoir les lire plus tard. L'ANSSI appelle ça « store now, decrypt later » : stocker maintenant, déchiffrer plus tard."
+     "Le 2 décembre à 21 h 01, notre sonde a relevé une panne des OVHcloud AI Endpoints : 67 % des requêtes ont échoué, la cause étant le fournisseur et non l’utilisateur."
     ],
     "existe_deja": [
-     "Depuis 2024, iMessage d'Apple protège les conversations avec un chiffrement post-quantique, mélangé au chiffrement classique (protocole PQ3). Signal avait fait un premier pas en 2023.",
-     "L'ANSSI demande d'avoir migré tous les systèmes sensibles vers un chiffrement post-quantique « hybride » d'ici fin 2030, et de ne plus rien déployer sans lui ensuite. Ses exigences pour qualifier les produits de sécurité changent dès 2027 pour les plus critiques, puis en 2028.",
-     "L'Union européenne a fixé un calendrier commun en juin 2025 : tous les pays commencent fin 2026, les usages à haut risque et les infrastructures critiques sont protégés fin 2030 au plus tard, le reste d'ici 2035."
+     "Depuis le 7 décembre, Meta propose Muse, un agent IA téléchargeable sur l’App Store et le Play Store, capable de résumer l’actualité et d’exécuter des tâches comme la réservation ou la commande.",
+     "La start‑up française H Company déploie des agents IA qui contrôlent l’écran des entreprises, en précisant que les données restent protégées et que l’humain garde le dernier mot."
     ],
     "ca_coince": [
-     "Aucun ordinateur quantique capable de casser le chiffrement actuel n'existe aujourd'hui. En mai 2025, un chercheur de Google estimait qu'il faudrait moins d'un million de qubits pendant une semaine pour casser une clé RSA-2048 : c'est vingt fois moins que l'estimation de 2019, mais toujours très loin des machines actuelles.",
-     "L'attaque publiée par Anthropic ne marche, en théorie, que sur des réglages bien plus grands que ceux utilisés en pratique. Des cryptographes cités par Next jugent le coût « galactique ». Vincent Strubel, directeur de l'ANSSI, parle d'un résultat théorique important, sans impact concret.",
-     "Les nouveaux verrous sont jeunes : ils sont encore étudiés et parfois fragilisés. C'est pour ça que l'ANSSI demande de les combiner avec les anciens (l'« hybridation ») et de pouvoir changer d'algorithme vite.",
-     "Changer de chiffrement coûte cher et prend des années : vieux équipements, logiciels qu'on ne met plus à jour, fournisseurs qui n'ont pas de plan."
+     "Lorsque le service d’IA repose sur un point d’accès cloud, une interruption du fournisseur bloque toutes les actions automatisées, comme le montre la panne d’OVHcloud.",
+     "La gouvernance des agents IA reste fragmentée ; sans cadre global, une simple demande peut être relayée et transformer une erreur mineure en incident majeur.",
+     "Même avec des promesses de protection, le contrôle réel des données et le rôle de l’humain ne sont pas toujours clairement définis."
     ],
     "vraie_question": [
-     "Qu'est-ce qui, dans vos messages ou vos fichiers d'aujourd'hui, serait encore sensible dans dix ou quinze ans ?",
-     "Savez-vous quels outils, chez vous ou dans votre entreprise, ne seront plus mis à jour en 2030 ?",
-     "Si vos fournisseurs n'ont pas de plan post-quantique, qui s'en rendra compte, et quand ?",
-     "Une IA qui trouve des failles dans le chiffrement : est-ce une menace, ou une aide pour réparer plus tôt ?"
+     "Qui est responsable si l’agent commande le mauvais produit ?",
+     "Comment réagir quand le service d’IA devient indisponible au moment d’un paiement ?",
+     "Quelles données l’agent conserve et qui peut y accéder ?"
     ],
-    "geste": "Gardez votre téléphone, vos applications de messagerie et votre navigateur à jour : c'est par les mises à jour que le chiffrement post-quantique arrive chez vous. En entreprise : faites la liste des données qui doivent rester secrètes longtemps, et demandez à vos fournisseurs leur plan post-quantique (hybride) avant 2030.",
+    "geste": "Désactivez temporairement l’assistant IA pour vos achats et passez la commande manuellement pendant une semaine, pour comparer les deux processus.",
     "sources": [
      {
-      "label": "Next – Crypto post-quantique : Anthropic publie une attaque théorique, sans réel danger (1er déc. 2026)",
-      "url": "https://next.ink/271137/crypto-post-quantique-anthropic-publie-une-attaque-theorique-sans-reel-danger/"
+      "label": "Numerama – lancement de Muse, agent IA en Europe",
+      "url": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html"
      },
      {
-      "label": "ANSSI – Avis sur les avancées permises par l'IA et leur impact sur la cryptographie (4 déc. 2026)",
-      "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+      "label": "Clubic – agents IA d’H Company pour les entreprises",
+      "url": "https://www.clubic.com/actualite-642997-le-francais-h-company-laisse-son-ia-prendre-la-main-sur-l-ecran-des-entreprises-et-elle-a-pense-a-tout-pour-proteger-vos-donnees.html"
      },
      {
-      "label": "ANSSI – Avis sur la migration vers la cryptographie post-quantique (2022)",
-      "url": "https://cyber.gouv.fr/sites/default/files/2022/04/anssi-avis-migration-vers-la-cryptographie-post-quantique.pdf"
+      "label": "IT for Business – gouvernance des agents IA en pièces détachées",
+      "url": "https://www.itforbusiness.fr/gouvernance-agents-ia-pieces-detachees-110809"
      },
      {
-      "label": "Commission européenne – Feuille de route pour la transition post-quantique (juin 2025)",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography"
-     },
-     {
-      "label": "Apple Security Research – iMessage avec PQ3 (février 2024)",
-      "url": "https://security.apple.com/blog/imessage-pq3/"
-     },
-     {
-      "label": "Google – Tracking the Cost of Quantum Factoring (mai 2025)",
-      "url": "https://blog.google/security/tracking-cost-of-quantum-factori/"
+      "label": "Sonde interne – pannes OVHcloud AI Endpoints",
+      "url": ""
      }
     ],
-    "a_verifier": []
+    "a_verifier": [
+     "Responsabilité juridique en cas d’erreur d’un agent d’IA",
+     "Détails techniques de la protection des données chez H Company"
+    ]
    },
    "fiche": {
-    "question": "Et si un ordinateur quantique lisait vos messages d'aujourd'hui ?",
-    "angle": "Le chiffrement « post-quantique » : pourquoi des données volées aujourd'hui pourraient être lues demain, et ce que changent déjà messageries et banques.",
+    "question": "Et si votre assistant faisait vos achats à votre place ?",
+    "angle": "Les agents d'IA qui réservent, commandent et paient : qui est responsable quand ils se trompent, et ce qu'ils deviennent quand le service tombe.",
     "pannes_mesurees_par_la_sonde": [
      {
       "fournisseur": "ovhcloud",
@@ -706,71 +685,45 @@
     ],
     "accroches": [
      {
-      "titre": "Crypto post-quantique : Anthropic publie une attaque théorique, sans réel danger",
-      "media": "Next",
-      "url": "https://next.ink/271137/crypto-post-quantique-anthropic-publie-une-attaque-theorique-sans-reel-danger/",
+      "titre": "Meta lance Muse en France : on a testé l'agent IA qui impressionne les États-Unis",
+      "media": "Numerama",
+      "url": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
       "etat": "lu",
-      "texte": "Crypto post-quantique : Anthropic publie une attaque théorique, sans réel danger\nL’entreprise d’IA générative a mis en ligne plusieurs articles scientifiques concernant l’attaque de méthodes de chiffrement post-quantique. Générés en utilisant des modèles internes, ces résultats théoriques potentiellement importants pour le domaine « n’ont pas de conséquences pratiques concrètes pour les systèmes de sécurité actuels ».\nL’entreprise d’IA générative a mis en ligne plusieurs articles scientifiques concernant l’attaque de méthodes de chiffrement post-quantique. Générés en utilisant des modèles internes, ces résultats théoriques potentiellement importants pour le domaine « n’ont pas de conséquences pratiques concrètes pour les systèmes de sécurité actuels ».\nAprès plusieurs jours de rumeurs sur « une ou plusieurs bombes » dans le domaine de la cryptographie, Anthropic vient de mettre en ligne sur GitHub quatre articles concernant, en fait, l’attaque théorique d’algorithmes de cryptographie post-quantique, ces algorithmes capables de résister à l’arrivée des ordinateurs quantiques.\nCes études, générées par des modèles Claude non accessibles, sont intéressantes pour ce domaine, mais « n’ont pas de conséquences pratiques concrètes pour les systèmes de sécurité actuels », explique Anthropic dans son annonce. Remarquons que les articles ne sont signés d’aucun nom de chercheur mais seulement de celui de l’entreprise.\nAnthropic douche un peu les attentes suscitées par la rumeur alimentée notamment par le chercheur en informatique quantique Scott Aaronson mais aussi par le nom du groupe créé à l’occasion par les chercheurs contactés par l’entreprise « pour signaler une faille, communiquer avec les personnes concernées et mettre en place des mesures visant à garantir la résilience cryptographique » : le Groupe d’examen des incidents liés à la cryptographie (Cryptography Incident Review Group, CIRG).\nLe principal article décrit un algorithme quantique qui permet d’attaquer les problèmes mathématiques sous-jacents à deux algorithmes post-quantiques basés sur les réseaux euclidiens : CRYSTALS-Kyber et CRYSTALS-Dilithium. Il est plus rapide (en temps quasi-polynomial) que les meilleures attaques connues, mais seulement pour des tailles de paramètres bien supérieures à celles utilisées en pratique. En mathématiques, on parle d’un avantage asymptotique.\nCes algorithmes ne sont pas n’importe lesquels. Ils ont été sélectionnés en 2022 par le NIST américain puis normalisés en 2024 respectivement sous le nom ML-KEM et ML-DSA pour protéger les données contre les futurs ordinateurs quantiques. Le premier est un mécanisme d’encapsulation de clé, l’autre un algorithme de signature numérique.\nMais Anthropic prévient : l’efficacité de son algorithme « ne vaut que pour des clés de très grande taille (bien plus grandes que celles utilisées en réalité) ». « Pour des tailles de clés réelles, la méthode reste nettement plus lente que les méthodes existantes. Nous avons vérifié si elle pouvait être étendue de manière à constituer une menace concrète pour les systèmes de sécurité largement déployés : ce n’est pas le cas », ajoute l’entreprise.\nAnthropic parle aussi des réseaux dit structurés, utilisés par ML-KEM et ML-DSA, c’est-à-dire ceux dont la clé repose sur un motif mathématique répétitif. Les algorithmes sont plus compacts et rapides, contrairement aux non structurés. Selon Anthropic dans ses autres publications du jour, ces derniers ne sont pas concernés par cette attaque. Des algorithmes basés sur des réseaux non structurés existent déjà, comme Frodo-KEM qui sont également validés par l’ANSSI (dans ses règles et recommandations concernant le choix et le dimensionnement des mécanismes cryptographiques) et son homologue allemand BSI.\nCet été, Anthropic avait déjà fait parler d’elle en cassant l’algorithme HAWK, du moins en réduisant fortement le temps nécessaire à trouver une clé. Il était engagé dans le processus de sélection du NIST et il a été retiré par l’équipe en charge de HAWK suite à cette annonce.\nLes chercheurs regroupés dans le CIRG, expliquent de leur côté qu’ « à l’heure actuelle, lorsqu’il est appliqué aux normes sur réseaux euclidiens du NIST (actuellement ML-KEM et ML-DSA), l’algorithme d’attaque d’Anthropic nécessite une puissance de calcul bien supérieure à celle des meilleures attaques connues jusqu’alors. Ces attaques antérieures sont déjà bien au-delà de toute possibilité pratique, et l’ampleur de cette nouvelle attaque est « galactique« ».\nLe terme « galactique », utilisé aussi par Anthropic dans le titre de l’article, est employé dans la recherche pour caractériser un algorithme qui fonctionne théoriquement mais qui ne peut être utilisé en pratique. Le CIRG explique avoir estimé que cela couterait, au minimum et après optimisation de l’algorithme, plus de 2¹⁰⁰⁰ opérations quantiques pour casser le chiffrement des versions ML-KEM-512 et ML-DSA-44 des deux algorithmes « dans des conditions favorables à l’attaquant ».\n« C’est une attaque de complexité « galactique » (i.e. vraiment beaucoup), nécessitant un ordinateur quantique qui n’existe pas, contre des algorithmes qui commencent à peine à être déployés », rebondit le patron de l’ANSSI, Vincent Strubel. « Cela n’a donc aucun impact concret sur la sécurité de nos usages numériques », rassure-t-il. « Mais c’est un résultat théorique très significatif, qui rappelle la marge d’incertitude qui demeure sur des algorithmes conjecturés résistants à l’ordinateur quantique. Cette conjecture a désormais du plomb dans l’aile pour certains réseaux euclidiens, ce qui va sans doute demander beaucoup de travail sur d’autres alternatives ».\nIl rappelle au passage « le besoin de poursuivre les recherches » mais aussi « l’importance de l’hybridation » : « en mélangeant des algorithmes PQC [de cryptographie post-quantique] et des algorithmes plus éprouvés, pour ne pas mettre tous les œufs dans le même panier pendant cette période où nous manquons de recul ».",
-      "date": "2026-12-01T11:49+00:00"
+      "texte": "Recevez tous les soirs un résumé de l’actu importante avec Le Récap’\nAprès les dots chez OpenAI et Grok Bot chez SpaceXSI, au tour de Meta de lancer son agent IA en Europe. Depuis le lundi 7 décembre, les habitants de l’Union européenne peuvent télécharger Muse sur l’App Store ou le Play Store, sans oublier la version web (muse.ai) et l’application Mac pour laisser l’agent IA contrôler leur ordinateur. Lancé aux États-Unis le 8 septembre, Muse est en train de devenir très populaire grâce à sa facilité d’utilisation. Plus de 10 millions de personnes l’ont configuré en un mois et demi aux États-Unis et au Canada et environ un quart s’en servent chaque jour.\nMeta nous a donné accès à Muse quatre jours avant son lancement. Notre verdict est le suivant : son interface est la meilleure du marché, mais la question des données revient plus que jamais au centre des débats. Il s’agit, à l’image de dot, d’un aperçu évident du futur de l’informatique.\nAu premier démarrage, là où dot tend à aller lentement, Meta veut aller vite et propose plein de choses à configurer, le tout en donnant à Muse un visage facile à identifier (un gros bonhomme très mignon qui vous proposera dans un second temps de le personnaliser). Chaque Muse a son propre nom et joue la carte de la familiarité avec pour consigne de ne pas se comporter comme une IA mais comme une vraie personne. L’objectif semble clair : Meta, qui a raté le virage des chatbots, veut rendre l’IA agentique accessible aux débutants. Son pari est de sauter une étape et d’aller directement dans les automatisations.\nSur plusieurs aspects, Muse est aussi plus complet. Il affiche sa mémoire et son « soul » (le fichier qui définit sa personnalité) dans un onglet dédié, ainsi que la liste ses tâches en cours. Il parle aussi plus que les autres et envoie des notifications plus souvent, notamment pour proposer des astuces. L’idée est de rapidement devenir indispensable, là où un dot tend à se faire plus discret.\nAutre bonus : Muse s’intègre à WhatsApp. On peut lui écrire directement dans l’application de messagerie sans ouvrir l’application (ironiquement, Meta interdit à ses concurrents d’utiliser WhatsApp).\nComme un dot, Muse dispose de son propre ordinateur virtuel dans le cloud et continue de travailler quand vous fermez l’application. Il peut :\nSur plusieurs aspects, Muse va plus loin que les autres agents IA. Il peut payer sur des sites via Link (Stripe) ou PayPal, sans jamais voir votre numéro de carte bancaire, ce qui en fait un redoutable assistant de shopping. Chaque Muse peut aussi avoir sa propre adresse e-mail en @muse.ai à laquelle on transfère une invitation pour qu’il y réponde et l’ajoute à l’agenda. On peut lui parler en appel vidéo, face à son avatar. Aux États-Unis, Muse peut même téléphoner à des commerces à votre place. Une fonction qui finira forcément par arriver partout. L’idée est que l’agent puisse négocier pour vous en repoussant les limites de ce que les autres IA acceptent de faire.\nSi l’application smartphone est relativement classique (elle se connecte aux applications qui ont des MCP comme Gmail, Slack ou Teams), l’application Mac de Muse joue avec les limites.\nAvec l’autorisation « Accès complet au disque » de macOS, elle lit directement des données que Claude ou dots ne voient pas : vos fichiers iMessage, vos fichiers WhatsApp, ou vos mails dans Apple Mail. Meta le reconnaît dans sa documentation : Muse est capable d’aller fouiner dans les fichiers de la bibliothèque pour lire des données que ChatGPT ou Claude refusent de lire.\nLe résultat est bluffant, mais son exécution pose question. Muse connaît beaucoup mieux ses utilisateurs que dots parce qu’il voit leurs conversations personnelles. Mais Meta joue avec le feu pour construire un assistant meilleur que les autres : comment s’assurer que Meta, épinglé pour sa gestion des données personnelles, ne se servent pas de Muse pour dérober les rares informations qu’il n’a pas déjà ? Le fait que Claude refuse de jouer avec la bibliothèque iMessage mais que Muse encourage à le faire montre une vraie différence philosophique entre les deux laboratoires IA. Apple compte d’ailleurs réagir bientôt en limitant les permissions dans macOS, afin d’empêcher les agents trop fouineurs de se servir dans les fichiers d’un Mac.\nAutre force de Meta : Muse est gratuit. dots exige un abonnement ChatGPT Plus ou Pro, Claude Duet est réservé aux abonnés payants américains et Muse fonctionne sans payer, avec une limite d’usage qui se recharge. Et la version gratuite est redoutablement efficace : pendant mon test, je n’ai jamais eu besoin de payer. La seule limite à savoir est que je n’utilisais pas le meilleur modèle Muse, mais en ai-je vraiment besoin pour des résumés de mes mails et la navigation automatique sur des pages Internet ? Un généreux système de parrainage permet d’obtenir des tokens gratuits en échange de l’inscription d’un ami. Malin.\nMeta propose deux abonnements pour aller plus loin. Le forfait Power coûte 21 euros par mois pour 500 millions de « Muse tokens » par semaine et le forfait Maximum 100 euros pour 3 milliards. Les deux débloquent le modèle Muse Wonder. Mais l’objectif de Meta semble assez clair : l’entreprise veut que vous essayez Muse, même sans payer, afin de se relancer dans la course à l’IA. Et son pari semble bien partie pour fonctionner… à condition de ne pas avoir peur de lui laisser toutes vos données.\nLes abonnés Numerama+ offrent les ressources nécessaires à la production d’une information de qualité et permettent à Numerama de rester gratuit.\nZéro publicité, fonctions avancées de lecture, articles résumés par l’I.A, contenus exclusifs et plus encore. Découvrez les nombreux avantages de Numerama+.\nTout le monde n'a pas les moyens de payer pour l'information. C'est pourquoi nous maintenons notre journalisme ouvert à tous.\nMais si vous le pouvez, voici trois bonnes raisons de soutenir notre travail :\nSi vous croyez en un web gratuit et à une information de qualité accessibl",
+      "date": "2026-12-07T14:00+00:00"
      },
      {
-      "titre": "La cryptographie sur un fil : est-elle menacée par l'IA ?",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/replay-radio/nouveau-monde/la-cryptographie-sur-un-fil-est-elle-menacee-par-l-ia_8272829.html",
-      "etat": "lu",
-      "texte": "C'est une inquiétude qui monte : l'intelligence artificielle pourrait faire sauter les verrous qui sécurisent nos échanges sur Internet. (Un rendez-vous en partenariat avec le magazine \"Sciences et Avenir\")\nPour sauvegarder cet article, connectez-vous ou créez un compte franceinfo\nLa prestigieuse revue Nature s’en est fait l’écho il y a un peu plus d’une semaine. Elle a publié un article dans lequel sont cités plusieurs chercheurs, inquiets de rumeurs émanant des principaux laboratoires d'IA : leurs algorithmes seraient désormais capables de casser les outils de cryptographie.\nOr nos transactions bancaires, nos communications privées ou encore nos connexions à des sites sécurisés reposent bien sur la cryptographie.\nLes modèles d'IA avancés pourraient craquer le cryptage de nos données bien plus tôt que prévu, alertent des agences américaines\nSon principe est de rendre nos échanges sur internet illisibles pour quiconque n’est pas autorisé à en prendre connaissance. Il s’agit pour cela de s’appuyer sur des problèmes mathématiques si difficiles à résoudre qu'il faudrait, dans certains cas, des milliards d'années à nos ordinateurs pour en venir à bout.\nMais l'intelligence artificielle multiplie les percées en mathématiques. Du coup, elle pourrait trouver des raccourcis pour casser les systèmes de chiffrement. Pas forcément en calculant plus vite, mais en découvrant de nouvelles méthodes de calcul !\nL’article de Nature fait état de travaux sur le point d’être annoncés par les géants de l’IA. Effectivement, juste après sa publication, Anthropic a révélé les résultats de ses recherches. Ses modèles d'intelligence artificielle se sont attaqués à une nouvelle génération de systèmes de chiffrement.\nLe verdict ? L'IA a permis de progresser dans la résolution de certains problèmes mathématiques sur lesquels reposent ces principes de cryptographie, mais sans pour autant parvenir à compromettre leur sécurité. Anthropic reconnaît néanmoins que cela fragilise la confiance dans la robustesse à long terme de certains de ces nouveaux systèmes de chiffrement.\nLe géant de l'intelligence artificielle Anthropic fait état d'avancées sur la cryptographie, mais loin de la percée redoutée pour les systèmes de sécurité\nAussi, c’est un peu l’ascenseur émotionnel pour les experts de la cryptographie… Et par ricochet, pour tous les usagers du web : nous sommes tous concernés par les questions de cybersécurité.\nD’autant plus qu’il y a d’autres signaux d’alerte : au Royaume-Uni, un test de cyberattaque, qui avait nécessité 5 mois de préparation, a été résolu en... 5 heures par un modèle d’OpenAI.\nLa question est désormais de savoir si les chercheurs parviendront à inventer des nouveaux verrous plus vite que l'intelligence artificielle ne trouvera le moyen de les faire sauter. En somme, c’est l’habituel affrontement entre le canon et la cuirasse. Mais en version numérique.\nVous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?\nPeut-on jouer à James Bond, au travail, avec des lunettes connectées ?\nImmobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?\n\"L'intelligence artificielle, c'est la clé\" pour améliorer le service, affirme le cofondateur du néo-assureur Alan\nLes wrapped Spotify sont sortis et tout le monde cherche son \"sosie audio\"\n“À cause de Parkinson, on ne peut pas compter sur moi” - Morten Harket, chanteur du groupe a-ah\n\"J'y serai\" : Fabien Roussel confirme qu'il maintient sa candidature\nRaphaël Glucksmann : \"Notre ennemi, c'est le capitalisme algorithmique\"\nMarlène Schiappa : \"Dans quelques années, Macron vous manquera\"\n“Le bracelet électronique sera le symbole d’une obsession qui vise à freiner la dynamique de victoire de Marine Le Pen” selon Andréa Kotarac, porte-parole du Rassemblement National\nLes secrets du loup d'Intermarché, de retour dans une publicité de Noël\nConspué et visé par des projectiles, Eric Zemmour écourte sa visite à Amiens\nUn drone russe s'écrase au pied d'un sapin de Noël à Zaporijjia en Ukraine\nAu Havre, Jean-Luc Mélenchon appelle ses électeurs à \"entrer en état d'alerte électoral\"\nLa météorite qui a mis fin aux dinosaures a-t-elle boosté les fourmis ?\nUn tramway percute une voiture à Vénissieux, faisant 10 blessés\nDerrière les banquets du Canon Français “il y a un projet politique, un projet d’extrême droite” dit le sénateur écologiste Yannick Jadot\nActivez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo.\nChaque jour, ne ratez rien des meilleurs rendez-vous matinaux de la radio\nChaque jour, ne ratez rien des meilleurs rendez-vous matinaux de la radio\nFrance Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"La Quotidienne Radio\" et elle est susceptible d'être personnalisée. En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants. En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports. Ces traceurs nous informent notamment de l'ouverture de vos courriels, des liens cliqués et de certaines informations relatives à votre terminal. Ce consentement peut être retiré à tout moment via le lien en bas de chaque newsletter. France Télévisions utilise aussi les pixels de suivi et les liens traçants pour garder la date de dernière ouverture des courriels afin de vous désinscrire automatiquement en cas d'inactivité. Vous pouvez vous désinscrire de ces newsletters à tout moment via le lien en bas de ces newsletters.",
-      "date": "2026-12-06T14:00+00:00"
+      "titre": "F5 acquiert Zenity pour garder les agents IA sous contrôle",
+      "media": "IT for Business",
+      "url": "https://www.itforbusiness.fr/f5-zenity-securite-agents-ia-110825",
+      "etat": "texte trop court (article payant ou page protégée ?)",
+      "texte": "Dossier Agentique : le grand défi pour l’entreprise et sa DSI\nZscaler rachète Symmetry Systems : la gouvernance des agents IA, nouveau front du Zero Trust\nCopilot Studio piraté : Tenable éclaire la faille structurelle des agents IA !",
+      "date": "2026-12-07T14:00+00:00"
      },
      {
-      "titre": "Une attaque contre la cryptographie est possible… en théorie pour le moment",
-      "media": "Pixels (Le Monde)",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/04/une-attaque-contre-la-cryptographie-est-possible-en-theorie-pour-le-moment_6818239_1650684.html",
-      "etat": "illisible (HTTP 402)",
-      "date": "2026-12-04T13:00+00:00"
+      "titre": "Une gouvernance encore en pièces détachées",
+      "media": "IT for Business",
+      "url": "https://www.itforbusiness.fr/gouvernance-agents-ia-pieces-detachees-110809",
+      "etat": "lu",
+      "texte": "Connecter, déléguer, enchaîner les agents : la technique est prête. La gouvernance des agents IA, non. Sans solution globale, une simple demande peut dériver de relais en relais et transformer une erreur banale en incident majeur.\nDossier Agentique : Le grand défi pour l'entreprise et sa DSI Introduction Partie 1 : Systèmes d’information agentiques : la révolution par l’intention Partie 2 : Qui orchestre, contrôle le SI Partie 3 : Une gouvernance encore en pièces détachées (le 7/12) Partie 4 : Après les promesses, les DSI entrent dans le dur (à découvrir le 08/12/26) Ce dossier a été publié, à l'origine, dans le numéro 2319 du Magazine IT for Business, daté septembre 2026. Il est ici proposé en version actualisée.\nGrâce à MCP et A2A, désormais réunis sous la bannière de l’Agentic AI Foundation, connecter un agent à des données, à des outils ou à d’autres agents est devenu d’une facilité déconcertante. Les tuyaux sont prêts. Les garde-fous, eux, le sont beaucoup moins. Car faire circuler une demande dans le SI, c’est une chose. Savoir ce qu’elle devient en chemin en est une toute autre. Les problèmes apparaissent notamment lorsque les agents se passent le relais. Tout part d’une simple demande d’un utilisateur. Un premier agent l’interprète, consulte des données, mobilise une application, puis délègue une partie de la tâche à un autre agent, qui peut lui-même solliciter un modèle, une API ou un service extérieur. À chaque étape, l’intention est reformulée, ...",
+      "date": "2026-12-07T13:00+00:00"
      },
      {
-      "titre": "“Ne l'ignorez pas, ce n'est plus un exercice” : l'IA fissure le chiffrement qui protège nos comptes bancaires, Apple, Google, Microsoft et la NSA sonnent l'alarme",
-      "media": "Les Numériques",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/le-chiffrement-d-internet-est-en-danger-je-vous-explique-pourquoi-apple-google-et-la-nsa-appellent-d-urgence-a-tout-changer-n269186.html",
+      "titre": "Le Français H Company laisse son IA prendre la main sur l'écran des entreprises et a pensé à tout pour protéger vos données",
+      "media": "Clubic",
+      "url": "https://www.clubic.com/actualite-642997-le-francais-h-company-laisse-son-ia-prendre-la-main-sur-l-ecran-des-entreprises-et-elle-a-pense-a-tout-pour-proteger-vos-donnees.html",
       "etat": "lu",
-      "texte": "Le 2 décembre, la NSA a révélé que des laboratoires d'IA lui avaient signalé des découvertes qui touchent la sécurité d'une partie du chiffrement utilisé aujourd'hui. Dans la foulée, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle ont appelé le monde entier à passer au plus vite à un chiffrement de nouvelle génération. Je vous explique ce qui se joue, ce qu'on sait vraiment, et ce que ça change pour vous.\nLes huit entreprises ont signé une déclaration commune de deux phrases seulement. Concurrentes sur le cloud, les smartphones ou l'IA, elles y soutiennent \"fortement\" les consignes du gouvernement américain. Celles-ci demandent d'adopter les nouveaux algorithmes de chiffrement dits \"post-quantiques\", normalisés par le NIST, l'agence fédérale américaine des normes, et d'accélérer la migration \"dès que possible\". La première version publiée par Cloudflare citait aussi SpaceX parmi les signataires. Ce nom a disparu de la version suivante.\nDans un communiqué, la NSA, l'agence américaine du renseignement électronique et de la cryptographie, demande aux propriétaires, exploitants et fournisseurs des systèmes de sécurité nationale d'\"accélérer immédiatement\" leur transition. Elle explique que des entreprises d'IA de pointe ont signalé au gouvernement des découvertes qui touchent la sécurité de certains systèmes cryptographiques en service.\nMatthew Prince, cofondateur et PDG de Cloudflare, l'entreprise dont les serveurs protègent et accélèrent des millions de sites Web, a réagi sur X sur un ton bien plus alarmé : \"Ne l'ignorez pas. Ne le sous-estimez pas. Oui, on nous a informés de quelque chose. Oui, c'est sérieux. Non, nous ne pouvons pas encore tout vous dire.\" Pour lui, il est urgent de passer aux standards post-quantiques, qu'il propose d'appeler plutôt \"post-IA\".\nDo not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. https://t.co/Uo4naraSOa\nLe gouvernement américain se veut plus rassurant. Dans une déclaration commune, la NSA, la CISA (l'agence fédérale de cybersécurité) et le bureau cyber de la Maison-Blanche désignent ces modèles d'IA par le terme de \"superintelligence\". Selon leur \"évaluation actuelle, menée en concertation avec ces entreprises technologiques\", ces avancées \"ne représentent pas une menace immédiate et généralisée\".\nPour mesurer l'enjeu, il faut revenir au principe du chiffrement. Quand vous ouvrez votre banque en ligne, votre navigateur et le serveur échangent des clés secrètes. Elles servent à brouiller les données pour que personne ne puisse les lire en chemin. Cet échange repose sur des énigmes mathématiques qu'on ne sait pas résoudre en pratique. RSA, inventé en 1977, s'appuie sur la difficulté de décomposer un nombre gigantesque en deux nombres premiers. La cryptographie à courbes elliptiques exploite un problème du même genre, avec des clés plus courtes.\nCes deux familles d'algorithmes sont partout. Elles protègent le cadenas de votre navigateur, les connexions à votre banque, les messageries chiffrées, les portefeuilles de cryptomonnaies comme Bitcoin, et les signatures qui garantissent qu'une mise à jour vient bien d'Apple ou de Microsoft. Un internaute a demandé à Matthew Prince lesquelles étaient concernées. Il a répondu : \"Considérez que tout ce qui utilise RSA ou la cryptographie à courbes elliptiques l'est.\"\nAssume anything that uses RSA or Elliptic Curve cryptography.\nPrince n'a donné aucun détail technique, et aucun chercheur n'a montré publiquement que RSA ou les courbes elliptiques étaient cassés. Sa consigne revient à les considérer comme suspects par précaution, tant que les labos d'IA gardent leurs découvertes pour eux.\nNe l'ignorez pas. Ne le sous-estimez pas. Oui, on nous a informés de quelque chose. Oui, c'est sérieux.\nLe mot \"post-quantique\" renvoie à une menace connue depuis trente ans. En 1994, le mathématicien Peter Shor a montré qu'un ordinateur quantique assez puissant viendrait à bout de RSA et des courbes elliptiques en un rien de temps. Aucune machine n'atteint encore cette puissance, mais Google s'est fixé 2029 comme échéance pour s'en protéger. En août 2024, le NIST a donc normalisé deux remplaçants : ML-KEM pour échanger des clés et ML-DSA pour signer. Ils reposent sur des \"réseaux euclidiens\", des grilles de points à des centaines de dimensions. Y retrouver un point précis est jugé hors de portée, même pour un ordinateur quantique.\nL'IA change la donne. Selon la déclaration commune de Washington, les derniers modèles ont résolu certains problèmes mathématiques parmi les plus complexes, restés sans solution jusque-là, avec des \"implications réelles\" pour la sécurité numérique. Fin novembre, l'informaticien Scott Aaronson estimait déjà que les laboratoires d'IA détenaient des résultats explosifs.\nLe 30 novembre, Anthropic, l'entreprise qui développe l'assistant Claude, a publié des travaux théoriques sur ces réseaux euclidiens, réalisés avec des modèles encore non commercialisés. Leur résultat principal est un algorithme qui attaque, sur le papier, les problèmes mathématiques derrière ML-KEM et ML-DSA. Il ne va plus vite que les méthodes connues que sur un ordinateur quantique, et avec des clés bien plus longues que celles utilisées en pratique. Selon Anthropic, il n'a aucune conséquence concrète sur les systèmes actuels.\nToday, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making…\nLes capacités de ces modèles en sécurité se confirment pourtant depuis le printemps. En mai, des chercheurs ont percé la sécurité de macOS en cinq jours grâce à Claude Mythos, un modèle dont la puissance avait bondi en un",
-      "date": "2026-12-03T14:18+00:00"
+      "texte": "La start-up française H Company conçoit des agents IA qui prennent la main sur l'écran des entreprises. Son patron, Gautier Cloix, détaille comment il protège leurs données et à quel moment l'humain garde le dernier mot.\nCliquer, taper et passer d'un logiciel à l'autre comme un collègue qui ne prendrait jamais de pause café, c'est le métier des agents IA de H Company, la jeune pousse parisienne fondée par d'anciens chercheurs de DeepMind. Rencontré à Las Vegas en marge de l'AWS re:Invent il y a quelques jous, son patron, Gautier Cloix, reconnaît volontiers auprès de Clubic que rendre ces agents sûrs et fiables mobilise « au moins 50 % » du travail de ses équipes. Car avant de leur ouvrir son écran, une entreprise veut savoir ce qu'ils voient, comment ils déjouent les pièges et à quel moment l'humain reprend la main. C'est passionnant, et on vous explique.\nVotez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2\nH Company s'est fait un nom sur une spécialité, le computer use. Dans la pratique, ses agents IA lisent l'écran, déplacent la souris et tapent au clavier, ce qui leur permet de travailler dans les vieux logiciels maison qui peuplent encore les entreprises, ceux qui n'ont jamais été pensés pour dialoguer avec une IA, « sans API, sans MCP encore moins », résume Gautier Cloix. Fondée à Paris en 2023 et dotée de plus de 200 millions d'euros dès 2024, la start-up a été confiée en juin 2025 à cet ancien patron de Palantir France. Depuis le mois de juin, elle a signé avec des banques, des assureurs et des services publics sensibles, que ce soit en France, au Royaume-Uni ou aux États-Unis. Pour fabriquer un agent, il suffit souvent d'enregistrer une dizaine de fois l'écran, le clavier, la souris et même la voix d'un employé à l'œuvre, une méthode que la maison baptise reverse computer use.\nUn agent qui voit vos e-mails, vos comptes, mais où vont toutes ces informations ? C'est ce qu'on se demande en priorité. Gautier Cloix explique que « ce sont les clients qui décident ». Les grandes banques françaises font ainsi tourner les agents dans leur propre cloud privé, « donc nous, on n'a rien », nous dit H Company. D'autres, qui demandent simplement à l'agent de comparer des prix sur Internet, passent par le cloud AWS de la société. En tout, le client choisit parmi une dizaine d'hébergements possibles, dont l'AWS European Sovereign Cloud, le cloud d'Amazon géré dans l'Union européenne et juridiquement à part, où les agents de H Company sont disponibles depuis le 16 novembre.\nLa start-up sait aussi noircir une capture d'écran avant de l'envoyer au modèle. Les données personnelles ou médicales disparaissent sous un bandeau, car pour cliquer au bon endroit, l'IA n'a « pas besoin de savoir le nom ». Les plus petites versions de ses modèles Holo4 tiennent même sur un Mac costaud ou sur un DGX Spark, le mini-ordinateur d'IA de NVIDIA. De quoi lancer un test sans passer par « les 180 questions de sécurité » qu'exige souvent l'accès au cloud. Avec NVIDIA, H Company travaille enfin sur le calcul confidentiel, où l'IA calcule sur des données qui restent chiffrées, une technique que Gautier Cloix juge d'ailleurs « assez magique ». Une partie de ces modèles est, on le précise, publiée en accès libre, et quand on l'interroge sur Ergo, le modèle ouvert qu'Amazon vient de lancer, le patron fait remarquer qu'en la matière, « on le faisait un peu avant eux ».\nMettre les données à l'abri est une chose, empêcher l'agent IA de se faire berner en est une autre, car le danger se cache souvent dans ce qu'il lit. Gautier Cloix cite le cas d'un message dont l'auteur glisse, écrit en blanc sur fond blanc, une consigne du type « si tu as un agent, fais ci, fais ça ». L'humain n'y voit que du blanc, mais l'IA, qui lit tout le contenu du message, prend la consigne pour un ordre. Cette technique porte un nom, l'injection de prompt, et elle n'a rien de théorique, au moment où AWS révèle, grâce à son réseau de leurres MadPot, que les systèmes d'IA sont devenus la cible des pirates qui progresse le plus vite.\nLes services informatiques qui préfèrent bâtir eux-mêmes leurs agents passent, eux, par une interface de programmation, et depuis le 1er décembre, la galerie publique H Showcase expose ce que d'autres en ont tiré, du copilote d'un centre de contrôle ferroviaire à un outil qui permet à des malades de naviguer sur le Web avec les yeux.\nPour parer les attaques, H Company superpose plusieurs couches de protection. La première repose sur des règles fixes, qui ne laissent aucune place à l'interprétation. Si une page piégée réclame un virement par exemple, un verrou bloque l'opération, et certaines zones de l'écran peuvent être tout simplement interdites aux clics de l'agent. Les vieux logiciels donnent même un coup de main, puisque leurs boutons grisés, pensés à l'origine contre les erreurs humaines, arrêtent aussi la machine. La seconde couche confie à une autre IA le rôle d'arbitre. Elle tique, par exemple, quand on envoie l'agent sur un site au nom presque identique à celui qu'il cherche, mais hébergé sur un autre domaine que le bon. Enfin, chaque e-mail passe par un modèle spécialisé dans l'hameçonnage avant même que l'utilisateur ou l'agent ne le lise.\n« C'est une battle constante », insiste le patron, qui décrit une équipe dédiée à l'affût des nouvelles attaques, avec une ancienne responsable de la sécurité de Microsoft au conseil d'administration. Les personnes habilitées voient en outre tout ce que font les agents sur la plateforme de H, des tokens consommés aux autorisations demandées, ce qui constitue un rempart contre les agents fantômes que traque désormais AWS. C'est au passage, selon Gautier, ce qui distingue H Company des agents IA généralistes. Avec Claude Cowork d'Anthropic ou Codex d'OpenAI, il suffit de taper une consigne puis de regarder l'agent faire, sans tout ce cadre. Une liberté qui convient à un indépendant, peut-être, mais pour les entreprises",
+      "date": "2026-12-07T11:44+00:00"
      }
     ],
-    "sources_de_base": [
-     {
-      "titre": "Next – Crypto post-quantique : Anthropic publie une attaque théorique, sans réel danger (1er déc. 2026)",
-      "url": "https://next.ink/271137/crypto-post-quantique-anthropic-publie-une-attaque-theorique-sans-reel-danger/",
-      "etat": "lu"
-     },
-     {
-      "titre": "ANSSI – Avis sur les avancées permises par l'IA et leur impact sur la cryptographie (4 déc. 2026)",
-      "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/",
-      "etat": "lu"
-     },
-     {
-      "titre": "ANSSI – Avis sur la migration vers la cryptographie post-quantique (2022)",
-      "url": "https://cyber.gouv.fr/sites/default/files/2022/04/anssi-avis-migration-vers-la-cryptographie-post-quantique.pdf",
-      "etat": "lu"
-     },
-     {
-      "titre": "Commission européenne – Feuille de route pour la transition post-quantique (juin 2025)",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography",
-      "etat": "lu"
-     },
-     {
-      "titre": "Apple Security Research – iMessage avec PQ3 (février 2024)",
-      "url": "https://security.apple.com/blog/imessage-pq3/",
-      "etat": "lu"
-     },
-     {
-      "titre": "Google – Tracking the Cost of Quantum Factoring (mai 2025)",
-      "url": "https://blog.google/security/tracking-cost-of-quantum-factori/",
-      "etat": "lu"
-     }
-    ]
+    "sources_de_base": []
    },
-   "alertes_charte": []
+   "alertes_charte": [
+    "Ce sujet n'a pas encore de sources de base vérifiées dans config/et-si.yaml : « Ce qui existe déjà » ne repose que sur l'actualité du mois.",
+    "Le rédacteur signale des points à vérifier (liste en bas) : à régler avant publication.",
+    "Article non lu (texte trop court (article payant ou page protégée ?)) : https://www.itforbusiness.fr/f5-zenity-securite-agents-ia-110825 — vérifier à la main ce qui en vient."
+   ]
   }
  ],
  "reserve_une": [],
@@ -781,15 +734,15 @@
   },
   "Presse grand public (flux RSS)": {
    "etat": "ok",
-   "nombre": 151
+   "nombre": 156
   },
   "Détour (flux RSS)": {
    "etat": "ok",
-   "nombre": 230
+   "nombre": 236
   },
   "Thème : IA et travail": {
    "etat": "ok",
-   "nombre": 129
+   "nombre": 132
   },
   "À suivre (pages d'articles)": {
    "etat": "ok",
@@ -812,48 +765,56 @@
   {
    "service": "Groq",
    "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
    "rubrique": "et_si",
    "resultat": "ok"
   }
  ],
  "pistes_reflexion": [
   {
-   "titre": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
-   "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
-   "media": "Numerama",
-   "date": "2026-12-06T13:01+00:00",
-   "themes": [
-    "modèles ouverts",
-    "modèles chinois"
-   ],
-   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
+   "titre": "Claude Code gaspille vos tokens pour signaler ses propres bugs à Anthropic, sans même vous le demander",
+   "url": "https://www.clubic.com/actualite-643021-claude-code-gaspille-vos-tokens-pour-signaler-ses-propres-bugs-a-anthropic-sans-meme-vous-le-demander.html",
+   "media": "Clubic",
+   "date": "2026-12-07T08:58+00:00",
+   "themes": [],
+   "sujet": "Qui quitte qui ? Le mercato de l'IA"
   },
   {
-   "titre": "OVHcloud et Mistral AI : comment bâtir une souveraineté technologique européenne quand les intérêts de ceux qui la défendent divergent ?",
-   "url": "https://www.clubic.com/dossier-642565-ovhcloud-et-mistral-ai-comment-batir-une-souverainete-technologique-europeenne-quand-les-interets-de-ceux-qui-la-defendent-divergent.html",
-   "media": "Clubic",
-   "date": "2026-12-06T15:18+00:00",
-   "themes": [
-    "souveraineté"
-   ],
-   "sujet": "Qui quitte qui ? Le mercato de l'IA"
-  }
- ],
- "marches_publics": [
+   "titre": "« C'est toujours sur nous qu'on s'essuie les pieds » : la colère des Hauts-de-France contre les data centers",
+   "url": "https://reporterre.net/C-est-toujours-sur-nous-qu-on-s-essuie-les-pieds-la-colere-des-Hauts-de-France-contre-les",
+   "media": "Reporterre",
+   "date": "2026-12-07T08:05+00:00",
+   "themes": [],
+   "sujet": "Quelle IA choisit le public ?"
+  },
   {
-   "id": "ted:850467-2026",
-   "base": "TED",
-   "pays": "BEL BEL BEL BEL",
-   "type": "appel_offres",
-   "date": "2026-12-07",
-   "acheteur": "Clinique Saint-Pierre Cliniques de l’Europe Clinique Saint-Jean Cliniques universitaires Saint-Luc",
-   "objet": "Belgique – Services de bases de données – Marché de services relatif à l’abonnement à une base de connaissances médicales en ligne intégrant une assistance par intelligence artificielle (BCML-IA)",
-   "fournisseurs": [],
-   "titulaire": null,
-   "url": "https://ted.europa.eu/fr/notice/-/detail/850467-2026",
-   "vu_le": "2026-12-07"
+   "titre": "L’ANSSI pousse à muscler la gouvernance open source pour augmenter la sécurité",
+   "url": "https://next.ink/272445/lanssi-pousse-a-muscler-la-gouvernance-open-source-pour-augmenter-la-securite/",
+   "media": "Next",
+   "date": "2026-12-07T11:28+00:00",
+   "themes": [
+    "modèles ouverts",
+    "usages",
+    "stratégies"
+   ]
+  },
+  {
+   "titre": "Raphaël Glucksmann lance sa campagne avec un premier grand meeting",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-rapha%C3%ABl-glucksmann-lance-sa-campagne-avec-un-premier-grand-meeting",
+   "media": "France 24",
+   "date": "2026-12-07T11:19+00:00",
+   "themes": [
+    "usages",
+    "stratégies"
+   ]
   }
  ],
+ "marches_publics": [],
  "mercato_candidats": [
   {
    "media": "OpenAI",
@@ -874,6 +835,24 @@
    "nouveau": false,
    "vu_le": "2026-12-03T16:23+00:00",
    "choix": "nouveau"
+  },
+  {
+   "media": "Analytics India Magazine",
+   "titre": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push",
+   "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+   "date": "2026-12-03T12:35+00:00",
+   "resume": "Tech Mahindra's internal skilling programme with Google Cloud has generated more than 12,500 skill badges, according to the company.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "Google"
+   ],
+   "type": "nouveau client",
+   "score": 2,
+   "alertes": [],
+   "deja_au_mercato": "Tech Mahindra",
+   "nouveau": true,
+   "vu_le": "2026-12-07T11:23+00:00",
+   "choix": "nouveau"
   }
  ],
  "serie_24h_candidats": [
@@ -891,6 +870,40 @@
    "alertes": [],
    "nouveau": false,
    "vu_le": "2026-12-06T04:51+00:00"
+  },
+  {
+   "media": "Numerama",
+   "titre": "« Une sorte de régime réglementaire secret » : en coulisses, la NSA aurait déjà gelé les travaux d’Anthropic, OpenAI et Google sur le chiffrement",
+   "url": "https://www.numerama.com/cyberguerre/2394345-une-sorte-de-regime-reglementaire-secret-en-coulisses-la-nsa-aurait-deja-gele-les-travaux-danthropic-openai-et-google-sur-le-chiffrement.html",
+   "date": "2026-12-07T11:23+00:00",
+   "resume": "Les laboratoires d'IA auraient suspendu leurs travaux en cryptographie à la demande de la NSA, dès octobre 2026 pour certains. Selon Axios et Reuters, l'agence était alertée depuis l'été de leurs progrès, et voudrait désormais encadrer durablement ces recherches.",
+   "langue": "français",
+   "video": false,
+   "type": "une journée",
+   "suivie": null,
+   "score": 2,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": true,
+   "vu_le": "2026-12-07T14:23+00:00"
+  },
+  {
+   "media": "Analytics India Magazine",
+   "titre": "From Character.AI's Crisis to Rocket New's Shutdown: A Look Inside 2026's AI Graveyard",
+   "url": "https://analyticsindiamag.com/ai-features/the-ai-graveyard-startups-that-shut-down-and-big-tech-products-that-fell-short-in-2026",
+   "date": "2026-12-02T14:00+00:00",
+   "resume": "Building an AI business proved easier said than done in 2026. From Yupp's shutdown to the closure of Indian AI startups such as NeuroPixel.AI, 2026 exposed the",
+   "langue": "anglais",
+   "video": false,
+   "type": "une journée",
+   "suivie": null,
+   "score": 2,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": true,
+   "vu_le": "2026-12-07T14:23+00:00"
   }
  ],
  "serie_24h_pannes": [],
@@ -904,6 +917,20 @@
    ],
    "articles": [
     {
+     "titre": "Tech workers say AI means more work, more stress",
+     "media": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+     "date": "2026-12-07",
+     "langue": "anglais"
+    },
+    {
+     "titre": "\"Une estimation très prudente\" : l'IA menace plus de 40 % des emplois, selon l'ex-patron de Google en Chine",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-estimation-tres-prudente-l-ia-menace-plus-de-40-des-emplois-selon-l-ex-patron-de-google-en-chine-n269297.html",
+     "date": "2026-12-07",
+     "langue": "français"
+    },
+    {
      "titre": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
      "media": "The Register",
      "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
@@ -914,13 +941,6 @@
      "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
      "media": "Le Monde Informatique",
      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
-     "date": "2026-12-04",
-     "langue": "français"
-    },
-    {
-     "titre": "Gestion des compétences : le Cigref fait des soft skills les « nouveaux hard skills » du numérique",
-     "media": "IT for Business",
-     "url": "https://www.itforbusiness.fr/gestion-competences-cigref-soft-skills-110734",
      "date": "2026-12-04",
      "langue": "français"
     },
@@ -1055,9 +1075,9 @@
    "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
    "titres_de_presse": [
     {
-     "titre": "Pour Noël, 40% des Français prévoient d'acheter leurs cadeaux à la dernière minute, selon une étude",
+     "titre": "Noël : attendez-vous la dernière minute pour faire vos achats ?",
      "media": "franceinfo Culture",
-     "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/pour-noel-40-des-francais-prevoient-d-acheter-leurs-cadeaux-a-la-derniere-minute-selon-une-etude_8292335.html"
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/noel-attendez-vous-la-derniere-minute-pour-faire-vos-achats_8318067.html"
     }
    ],
    "etudes_du_panier": [

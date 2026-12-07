@@ -120,6 +120,61 @@
      "Préciser le degré de maturité des ordinateurs quantiques capables de casser le chiffrement actuel."
     ]
    }
+  },
+  "agent-achats": {
+   "question": "Et si votre assistant faisait vos achats à votre place ?",
+   "propose_le": "2026-12-07",
+   "verifie_le": "2026-12-07",
+   "sources": [
+    "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
+    "https://www.clubic.com/actualite-642997-le-francais-h-company-laisse-son-ia-prendre-la-main-sur-l-ecran-des-entreprises-et-elle-a-pense-a-tout-pour-proteger-vos-donnees.html",
+    "https://www.itforbusiness.fr/gouvernance-agents-ia-pieces-detachees-110809"
+   ],
+   "article": {
+    "tag": "Et si… ?",
+    "title": "Et si votre <mark>assistant IA</mark> faisait vos achats à votre place ?",
+    "chapo": "Le 2 décembre, les points d’accès AI d’OVHcloud ont connu une panne avec 67 % d’échecs, montrant la dépendance au fournisseur. Que se passe-t-il si un agent d’IA prend en charge vos achats et que le service tombe ?",
+    "et_si": [
+     "Le 2 décembre à 21 h 01, notre sonde a relevé une panne des OVHcloud AI Endpoints : 67 % des requêtes ont échoué, la cause étant le fournisseur et non l’utilisateur."
+    ],
+    "existe_deja": [
+     "Depuis le 7 décembre, Meta propose Muse, un agent IA téléchargeable sur l’App Store et le Play Store, capable de résumer l’actualité et d’exécuter des tâches comme la réservation ou la commande.",
+     "La start‑up française H Company déploie des agents IA qui contrôlent l’écran des entreprises, en précisant que les données restent protégées et que l’humain garde le dernier mot."
+    ],
+    "ca_coince": [
+     "Lorsque le service d’IA repose sur un point d’accès cloud, une interruption du fournisseur bloque toutes les actions automatisées, comme le montre la panne d’OVHcloud.",
+     "La gouvernance des agents IA reste fragmentée ; sans cadre global, une simple demande peut être relayée et transformer une erreur mineure en incident majeur.",
+     "Même avec des promesses de protection, le contrôle réel des données et le rôle de l’humain ne sont pas toujours clairement définis."
+    ],
+    "vraie_question": [
+     "Qui est responsable si l’agent commande le mauvais produit ?",
+     "Comment réagir quand le service d’IA devient indisponible au moment d’un paiement ?",
+     "Quelles données l’agent conserve et qui peut y accéder ?"
+    ],
+    "geste": "Désactivez temporairement l’assistant IA pour vos achats et passez la commande manuellement pendant une semaine, pour comparer les deux processus.",
+    "sources": [
+     {
+      "label": "Numerama – lancement de Muse, agent IA en Europe",
+      "url": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html"
+     },
+     {
+      "label": "Clubic – agents IA d’H Company pour les entreprises",
+      "url": "https://www.clubic.com/actualite-642997-le-francais-h-company-laisse-son-ia-prendre-la-main-sur-l-ecran-des-entreprises-et-elle-a-pense-a-tout-pour-proteger-vos-donnees.html"
+     },
+     {
+      "label": "IT for Business – gouvernance des agents IA en pièces détachées",
+      "url": "https://www.itforbusiness.fr/gouvernance-agents-ia-pieces-detachees-110809"
+     },
+     {
+      "label": "Sonde interne – pannes OVHcloud AI Endpoints",
+      "url": ""
+     }
+    ],
+    "a_verifier": [
+     "Responsabilité juridique en cas d’erreur d’un agent d’IA",
+     "Détails techniques de la protection des données chez H Company"
+    ]
+   }
   }
  }
 }

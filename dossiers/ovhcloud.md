@@ -1,6 +1,6 @@
 # Dossier de surveillance – OVHcloud AI Endpoints
 
-Période : 2026-11-15 → 2026-12-07 · généré le 2026-12-07 04:49 UTC
+Période : 2026-11-15 → 2026-12-07 · généré le 2026-12-07 14:23 UTC
 
 > Ce dossier rassemble des mesures externes indépendantes. Il aide à documenter la surveillance d'un prestataire TIC ; il ne constitue ni une évaluation des risques de l'entité, ni un audit, ni un avis juridique. Les correspondances réglementaires sont indicatives.
 
@@ -28,9 +28,9 @@ Période : 2026-11-15 → 2026-12-07 · généré le 2026-12-07 04:49 UTC
 
 | Modèle | Appels | Disponibilité | 1er mot médian | 1er mot p95 | Heures avec échec | Plus longue série d'échecs | Offre mesurée |
 |---|---|---|---|---|---|---|---|
-| gpt-oss-120b | 185 | 88.11 % | 757 ms | 1,2 s | 21 | 1 h | anonyme |
-| llama-3.3-70b | 182 | 97.8 % | 786 ms | 24,9 s | 4 | 1 h | anonyme |
-| mistral-small-3.2 | 187 | 100 % | 315 ms | 7,5 s | 0 | 0 h | anonyme |
+| gpt-oss-120b | 192 | 88.02 % | 757 ms | 1,2 s | 22 | 1 h | anonyme |
+| llama-3.3-70b | 189 | 97.88 % | 773 ms | 22,9 s | 4 | 1 h | anonyme |
+| mistral-small-3.2 | 194 | 100 % | 315 ms | 7,8 s | 0 | 0 h | anonyme |
 
 Les mesures en offre gratuite ou anonyme subissent des limites de débit propres à ces offres : elles ne reflètent pas forcément le service contractuel d'un client payant.
 
@@ -43,7 +43,7 @@ Les mesures en offre gratuite ou anonyme subissent des limites de débit propres
 - Pays des points d'entrée observés : FR
 - Opérateurs réseau : OVHcloud
 - Intermédiaires visibles : aucun
-- Relevés sur la période : 37 · constats distincts : ue_observe
+- Relevés sur la période : 38 · constats distincts : ue_observe
 
 Portée : ce relevé montre l'infrastructure par laquelle les requêtes entrent. Il ne prouve pas à lui seul le lieu de traitement du modèle, à confirmer contractuellement (champ B_02.02.0160).
 
@@ -51,9 +51,9 @@ Portée : ce relevé montre l'infrastructure par laquelle les requêtes entrent.
 
 | Modèle | Empreintes | Similarité avec la référence | Alertes de changement | Changements d'identifiant |
 |---|---|---|---|---|
-| gpt-oss-120b | 37 | référence en cours | 0 | 0 |
-| llama-3.3-70b | 37 | 0.57 | 0 | 0 |
-| mistral-small-3.2 | 37 | 0.73 | 23 | 0 |
+| gpt-oss-120b | 38 | référence en cours | 0 | 0 |
+| llama-3.3-70b | 38 | 0.58 | 0 | 0 |
+| mistral-small-3.2 | 38 | 0.73 | 24 | 0 |
 - 2026-11-21 16:43 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-11-21 17:11 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-11-21 19:49 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
@@ -77,6 +77,7 @@ Portée : ce relevé montre l'infrastructure par laquelle les requêtes entrent.
 - 2026-12-05 04:40 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-12-06 12:38 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-12-07 04:40 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
+- 2026-12-07 14:14 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 
 Changements de catalogue :
 - 2026-11-17 : +9 / -0
@@ -91,5 +92,5 @@ Changements de catalogue :
 
 ## 5. Preuves horodatées
 
-18 manifestes quotidiens sur la période, dont 18 ancrés via OpenTimestamps.
+19 manifestes quotidiens sur la période, dont 19 ancrés via OpenTimestamps.
 Méthode de vérification : voir `sonde/horodatage.py`.
