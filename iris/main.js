@@ -16,7 +16,7 @@ const ARTICLES = {
   maj: {
     date: "2026-11-22",   // mise en ligne sur IRIS
     theme: "logiciel",
-    tag: "Retour sur · juillet 2024", img: "assets/photos/logiciel.jpg", time: "5 min", demo: false,
+    tag: "Retour sur · Logiciel · juillet 2024", img: "assets/photos/logiciel.jpg", time: "5 min", demo: false,
     title: "Une mise à jour de routine.<br/><mark>8,5 millions</mark> d'écrans bleus.",
     chapo: "En juillet 2024, un fichier de mise à jour d'un logiciel de sécurité a bloqué des millions d'ordinateurs Windows en quelques heures. Le rappel le plus spectaculaire de notre dépendance à un seul maillon.",
     fait: ["Le 19 juillet 2024, l'éditeur de cybersécurité CrowdStrike publie une mise à jour de contenu pour son agent Falcon.", "Une opération de routine, du genre qu'aucun dirigeant ne suit."],
@@ -1439,7 +1439,7 @@ function plusHero(a) {
   return `
     <div class="ph-haut">
       <div class="ph-texte">
-        <span class="ph-kicker">Plan B</span>
+        <span class="ph-kicker">Plan B${themeCourt(a.theme) ? " · " + echap(themeCourt(a.theme)) : ""}</span>
         <h2 class="plus-titre">${titreSurligne(a)}</h2>
         <p class="ph-chapo">${echap(a.chapo)}</p>
         <p class="ph-temps">${echap(a.temps_lecture)} de lecture</p>
@@ -1522,7 +1522,7 @@ function etSiComplet(a) {
   return `
   <section class="pl-hero pl-hero-etsi" style="--pl-img:url('${echap(a.image_entete || a.image)}')">
     <nav class="pl-fil"><a href="#plus">← Le Récit de la semaine</a><span>›</span>Plan B</nav>
-    <span class="pl-kicker">Plan B — ${dateLongue(a.publie_le)}</span>
+    <span class="pl-kicker">Plan B${themeCourt(a.theme) ? " · " + echap(themeCourt(a.theme)) : ""} — ${dateLongue(a.publie_le)}</span>
     <h1 class="pl-titre plus-titre">${titreSurligne(a)}</h1>
     <p class="pl-chapo">${echap(a.chapo)}</p>
     <p class="pl-temps">${echap(a.temps_lecture)} de lecture</p>
@@ -1564,8 +1564,13 @@ function plusLecture(id) {
   window.scrollTo(0, 0);
 }
 
-Promise.all([frais("plus.json").then((r) => (r.ok ? r.json() : null)).catch(() => null), lire("semaine.json")])
-  .then(([plus, semaine]) => {
+// Les thèmes d'IRIS (iris/themes.json) : le nom court s'affiche dans l'étiquette du Plan B.
+var THEMES_IRIS = [];
+const themeCourt = (cle) => { const t = THEMES_IRIS.find((x) => x.cle === cle); return t ? t.court || t.nom : ""; };
+Promise.all([frais("plus.json").then((r) => (r.ok ? r.json() : null)).catch(() => null), lire("semaine.json"),
+  frais("themes.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)])
+  .then(([plus, semaine, th]) => {
+    THEMES_IRIS = (th && th.themes) || [];
     PLUS = plus || { meteo_semaine: [], et_si: [] };
     SEMAINE = semaine;
     const hero = (PLUS.et_si || [])[0];
