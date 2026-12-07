@@ -20,7 +20,7 @@ Erreurs : ovhcloud (anonyme) – HTTP 500: {"error":{"code":null,"message":"Some
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 112 | 100 % | 284 ms / 2535 ms | 699 ms | 51.1 | 80.4 % | – |
+| 1 | ovhcloud (anonyme) | 113 | 100 % | 282 ms / 2528 ms | 711 ms | 51.8 | 80.5 % | – |
 
 ## Modèles absents du catalogue
 
