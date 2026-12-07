@@ -2,6 +2,8 @@ name: Veille du mercato
 
 # Trois passages par jour dans la presse économique, informatique et les blogs des fournisseurs :
 # les entreprises qui choisissent, changent ou quittent un fournisseur d'IA.
+# Le même passage nourrit Côté fournisseurs (presse + pages officielles d'arrêt des modèles) et
+# Sur qui compter ? (sources du comparateur relues une fois par semaine) : redaction/fournisseurs-candidats.md.
 # Des CANDIDATS seulement (redaction/mercato-candidats.md) : rien n'entre au mercato sans relecture.
 # Un nouveau candidat sérieux (ni rumeur, ni déjà au mercato) : la rédaction est prévenue sur son téléphone
 # (rappels de rédaction activés dans le pilotage). Les lecteurs, eux, ne reçoivent rien.
@@ -20,7 +22,7 @@ concurrency:
 jobs:
   veiller:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -56,6 +58,7 @@ jobs:
           git config user.name "sonde-ia-eu"
           git config user.email "sonde-ia-eu@users.noreply.github.com"
           git add public/mercato-candidats.json redaction/mercato-candidats.md
+          git add public/fournisseurs-candidats.json public/fournisseurs-pages.json public/comparateur-veille.json redaction/fournisseurs-candidats.md 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Veille du mercato $(date -u +%Y-%m-%dT%H:%MZ)"
           for essai in 1 2 3 4 5; do
