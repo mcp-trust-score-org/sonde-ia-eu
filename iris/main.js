@@ -2003,7 +2003,7 @@ function rendreMatrices(liste, meteo, annonces, jour = new Date(), seulement = "
   const lignes = liste.map((f) => ({ f, n: cpNotes(f), fi: cpFiabilite(f, meteo) }))
     .sort((p, q) => (q.n.global ?? -1) - (p.n.global ?? -1) || (q.fi ?? 0) - (p.fi ?? 0));
   const cell = (v) => `<td${cpChaleur(v)}>${v == null ? '<span class="cp-gris">—</span>' : v}</td>`;
-  const titre = (t, s, aide) => `<h3 class="cp-btitre">${t}</h3><p class="cp-bsous">${s} <span class="cp-aide" tabindex="0" title="${htmlSur(aide)}">${CP_INFO}</span></p>`;
+  const titre = (t, s, aide) => `<h3 class="cp-btitre">${t} <span aria-hidden="true"></span></h3><p class="cp-bsous">${s} <span class="cp-aide" tabindex="0" title="${htmlSur(aide)}">${CP_INFO}</span></p>`;
   const eval_ = `<section class="cp-bloc cp-eval">${titre("Matrice d'évaluation", "Note de 0 à 100 par critère : plus c'est jaune, plus l'entreprise garde la main.",
     "Données en Europe : 100 par défaut ou au choix de la région, 50 sur demande ou plus cher, 0 sinon. Lois étrangères : 100 pour une société européenne, 0 si le Cloud Act ou une loi chinoise peut s'appliquer. Réversibilité : 50 pour des modèles ouverts, 50 pour un format d'appel standard. Score global : moyenne des trois. Fiabilité : disponibilité mesurée par la sonde IRIS sur 30 jours, montrée à part.")}
     <div class="cp-defile"><table class="cp-table"><thead><tr><th scope="col">Fournisseur</th><th scope="col">Données<br/>en Europe</th><th scope="col">Lois<br/>étrangères</th><th scope="col">Réversi-<br/>bilité</th><th scope="col">Fiabilité<br/>(30 j)</th><th scope="col" class="cp-noir">Score<br/>global</th></tr></thead>
@@ -2028,18 +2028,12 @@ function rendreMatrices(liste, meteo, annonces, jour = new Date(), seulement = "
       if (a === b) return '<td class="cp-vide">—</td>';
       return (a.grille || {}).api_standard && (b.grille || {}).api_standard ? '<td class="cp-direct">Direct</td>' : '<td class="cp-adapter">À adapter</td>';
     }).join("")}</tr>`).join("")}</tbody></table></div>
-    <aside class="cp-lecture"><p class="cp-lecture-tit">${CP_INFO} Lecture</p><p><span class="cp-pastille cp-direct">Direct</span> même format d'appel : on change d'adresse et de clé, le code reste.</p><p><span class="cp-pastille cp-adapter">À adapter</span> il faut modifier le code.</p></aside></div></section>`;
+    <aside class="cp-lecture"><p><span class="cp-pastille cp-direct">Direct</span> même format d'appel : on change d'adresse et de clé, le code reste.</p><p><span class="cp-pastille cp-adapter">À adapter</span> il faut modifier le code.</p></aside></div></section>`;
   return `<div class="cp-deux">${eval_}${risque}</div>${passe}`;
 }
-function cpChiffres(liste, maj) {
+function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseurs
   const sources = new Set(liste.flatMap((f) => (f.sources || []).map((s) => s.url))).size;
-  const ic = {
-    f: '<path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 12.5l9 5 9-5M3 17l9 5 9-5"/>',
-    c: '<path d="M5 21v-6M10 21V10M15 21V6M20 21V3"/>',
-    s: '<path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h8M9 17h8"/>',
-    d: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>' };
-  const c = (i, n, t) => `<div class="cp-chiffre"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[i]}</svg><div><b>${n}</b><span>${t}</span></div></div>`;
-  return c("f", liste.length, "Fournisseurs analysés") + c("c", 4, "Critères vérifiés") + c("s", sources, "Sources publiques") + (maj ? c("d", maj, "Dernière mise à jour") : "");
+  return `<span>${liste.length} fournisseurs · 4 critères · ${sources} sources publiques. Seulement les fournisseurs validés par IRIS ; chaque note renvoie à ses sources, en bas de page.</span><span>${maj ? `Mis à jour le ${maj}` : ""}</span>`;
 }
 
 // La rubrique « Côté fournisseurs » d'IRIS raconte : le même bloc que dans le tableau complet du mercato.

@@ -443,21 +443,22 @@
 
 <!-- ================= SUR QUI COMPTER ? Le comparateur des fournisseurs (iris/comparateur.json, réservé aux membres) ================= -->
 <section class="view" id="view-comparateur" data-view="comparateur">
-  <div class="cp">
+  <div class="cp cp-rapport">
+    <div class="cf-image" aria-hidden="true"></div>
     <header class="cp-entete">
       <div>
         <p class="cf-sur">Le comparateur d'IRIS <span aria-hidden="true"></span></p>
-        <h2 class="cp-titre">Sur qui compter ?</h2>
-        <p class="cp-sous">Évaluation des fournisseurs d'IA, fait par fait, sans note d'intelligence.</p>
+        <h2 class="cp-titre">Sur qui<br/>compter ?</h2>
+        <p class="cp-sous">Les fournisseurs d'IA évalués fait par fait : où vont vos données, quelle loi s'applique, peut-on partir. <mark>Sans note d'intelligence.</mark></p>
       </div>
       <div class="cp-choix" data-acces="plus">
         <label>Périmètre<select id="cp-perimetre"><option value="tous">Tous les fournisseurs</option><option value="sonde">Mesurés par IRIS</option></select></label>
-        <label>Région<select id="cp-region"><option value="tous">Toutes</option><option value="eu">Europe</option><option value="us">États-Unis</option><option value="cn">Chine</option></select></label>
+        <label>Région<select id="cp-region"><option value="tous">Toutes les régions</option><option value="eu">Europe</option><option value="us">États-Unis</option><option value="cn">Chine</option></select></label>
       </div>
     </header>
     <div data-acces="plus">
-      <div class="cp-chiffres" id="cp-chiffres"></div>
       <div class="cp-matrices" id="cp-matrices"><p class="muted">Chargement…</p></div>
+      <div class="cft-pied" id="cp-chiffres"></div>
       <details class="cp-sources"><summary>Les faits et leurs sources</summary><div class="cp-grille" id="cp-grille"></div></details>
     </div>
     <div data-acces="sans-plus">
