@@ -1903,7 +1903,23 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
     <div class="cf-liste">${ligne(liste[0])}</div>
     <div class="cf-pied"><span>${liste.length > 1 ? `Les ${liste.length} dernières annonces` : "La dernière annonce"}</span><a class="cf-histo" href="#fournisseurs" data-view="fournisseurs">${liste.length > 1 ? "Voir les autres" : "Voir la rubrique"} ${CF_FLECHE}</a></div>
   </section>`;
-  return `<section class="cf" aria-labelledby="cf-titre">
+  // La rubrique : un tableau de rapport (date, fournisseur, type, ce qui change, pour les entreprises), prêt à
+  // être copié dans une présentation. Le cavalier du mercato en filigrane, derrière tout.
+  const rangee = (x) => {
+    const j = Math.round((Date.parse(x.date) - auj) / 864e5);
+    return `<div class="cft-ligne" role="row" data-cf-etiquette="${htmlSur(x.etiquette)}">
+      <div class="cft-date" role="cell">${dateCf(x.date)}${j > 0 && j <= 60 ? `<span class="cft-j">J−${j}</span>` : ""}</div>
+      <div class="cft-qui" role="cell">${htmlSur(x.qui)}</div>
+      <div class="cft-type" role="cell"><span class="cft-tag cft-${htmlSur(x.etiquette)}">${htmlSur(CF_ETIQUETTES[x.etiquette] || x.etiquette)}</span></div>
+      <div class="cft-fait" role="cell">${htmlSur(x.fait)} <a class="cft-source" href="${htmlSur(x.source.url)}" target="_blank" rel="noopener">Source : ${htmlSur(x.source.media)} ↗</a></div>
+      <div class="cft-pour" role="cell">${x.pour ? `<b class="cft-pour-tit">Pour les entreprises</b>${htmlSur(x.pour)}` : ""}</div>
+    </div>`;
+  };
+  const tableau = (l) => `<div class="cft" role="table" aria-label="Côté fournisseurs : les annonces">
+      <div class="cft-tete" role="row"><span role="columnheader">Date</span><span role="columnheader">Fournisseur</span><span role="columnheader">Type</span><span role="columnheader">Ce qui change</span><span role="columnheader">Pour les entreprises</span></div>
+      ${l.map(rangee).join("")}</div>`;
+  const maj = f && f.mis_a_jour ? `Mis à jour le ${dateCf(f.mis_a_jour)} ${String(f.mis_a_jour).slice(0, 4)}` : "";
+  return `<section class="cf cf-tableau" aria-labelledby="cf-titre">
     <div class="cf-image" aria-hidden="true"></div>
     <div class="cf-entete">
       <p class="cf-sur">Le mercato de l'IA <span aria-hidden="true"></span></p>
@@ -1911,14 +1927,13 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
       <p class="cf-chapo">Ce qui change chez ceux qui vendent l'IA, et ce que <mark>ça change pour les entreprises</mark> dans les prochaines semaines.</p>
     </div>
     <div data-acces="plus">
-      <div class="cf-filtres" role="group" aria-label="Filtrer par type de changement">${etiquettes}</div>
-      <div class="cf-liste">${liste.map(ligne).join("")}</div>
+      <div class="cf-filtres" role="group" aria-label="Filtrer par type de changement"><button type="button" class="cf-filtre" data-cf-filtre="" aria-pressed="true">Tout</button>${etiquettes}</div>
+      ${tableau(liste)}
       <p class="cf-vide" hidden>Rien de ce type pour l'instant.</p>
-      <div class="cf-pied"><span>${liste.length > 1 ? `Les ${liste.length} dernières annonces` : "La dernière annonce"}</span></div>
-      <p class="cf-regle">Jamais de lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Chaque annonce est vérifiée à sa source.</p>
+      <div class="cft-pied"><span>Jamais de lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Chaque annonce est vérifiée à sa source.</span><span>${maj}</span></div>
     </div>
     <div data-acces="sans-plus">
-      <div class="cf-liste cf-floue" aria-hidden="true">${ligne(liste[0])}</div>
+      <div class="cf-floue" aria-hidden="true">${tableau(liste.slice(0, 1))}</div>
       <div class="cf-membre"><p>Réservé aux membres d'Iris : chaque changement chez les fournisseurs d'IA, et ce qu'il change pour vous.</p>
         <button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Membre</button></div>
     </div>
@@ -1927,10 +1942,10 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-cf-filtre]");
   if (!b) return;
-  const cf = b.closest(".cf"), actif = b.getAttribute("aria-pressed") !== "true";
-  cf.querySelectorAll("[data-cf-filtre]").forEach((x) => x.setAttribute("aria-pressed", String(x === b && actif)));
+  const cf = b.closest(".cf"), actif = b.dataset.cfFiltre !== "" && b.getAttribute("aria-pressed") !== "true";
+  cf.querySelectorAll("[data-cf-filtre]").forEach((x) => x.setAttribute("aria-pressed", String(actif ? x === b : x.dataset.cfFiltre === "")));
   let vus = 0;
-  cf.querySelectorAll("[data-acces='plus'] .cf-ligne").forEach((l) => { const ok = !actif || l.dataset.cfEtiquette === b.dataset.cfFiltre; l.hidden = !ok; vus += ok ? 1 : 0; });
+  cf.querySelectorAll("[data-acces='plus'] .cf-ligne, [data-acces='plus'] .cft-ligne").forEach((l) => { const ok = !actif || l.dataset.cfEtiquette === b.dataset.cfFiltre; l.hidden = !ok; vus += ok ? 1 : 0; });
   cf.querySelector(".cf-vide").hidden = vus > 0;
 });
 
