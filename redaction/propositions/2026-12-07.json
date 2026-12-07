@@ -6,6 +6,61 @@
   {
    "rubrique": "une",
    "format": "bilan",
+   "auteur": "Claude, relu par la rédaction",
+   "image": "assets/photos/reseau.jpg",
+   "article": {
+    "tag": "Bilan · Semaine 49",
+    "title": "Trois de nos IA sans un raté.<br/>OVHcloud a coupé <mark>quatre fois</mark>.",
+    "chapo": "Du 30 novembre au 6 décembre, notre sonde a interrogé quatre fournisseurs d'IA européens, jusqu'à 144 fois par jour. Mistral, Scaleway et IONOS n'ont pas raté une réponse. OVHcloud a connu quatre courtes coupures, de 10 à 20 minutes.",
+    "fait": [
+     "Mistral, Scaleway et IONOS : aucune réponse ratée sur la semaine, sur plus de 770 appels chacun.",
+     "OVHcloud AI Endpoints : 5 appels en échec sur 578, en quatre coupures : mercredi 2 décembre de 20 h 50 à 21 h 10, vendredi 4 de 21 h 30 à 21 h 40, samedi 5 de 3 h 40 à 3 h 50 et dimanche 6 de 17 h à 17 h 10."
+    ],
+    "consequence": [
+     "Pendant ces créneaux, une appli branchée sur OVHcloud a pu rester sans réponse : une question à reposer, un résumé à relancer. Trois des quatre coupures sont tombées le soir ou la nuit.",
+     "Sur sept jours, la disponibilité mesurée d'OVHcloud est de 99,2 % ; celle des trois autres, 100 %. Une coupure va de la première mesure ratée à la première réussie : elle a pu être plus courte."
+    ],
+    "lien": [
+     "Les quatre fournisseurs sont européens. Être européen dit où vont les données, pas si le service répond : seule la mesure le dit.",
+     "Et chez vous, qui voit quand l'IA ne répond pas ?"
+    ],
+    "une_mini": {
+     "fait": "Mistral, Scaleway et IONOS : pas une réponse ratée cette semaine.",
+     "consequence": "OVHcloud a coupé quatre fois, de 10 à 20 minutes, surtout le soir.",
+     "dependance": "Être européen ne garantit pas que le service répond : seule la mesure le dit."
+    },
+    "sources": [
+     {
+      "label": "Sonde IRIS : mesures du 30 novembre au 6 décembre 2026 (Ma Météo)",
+      "url": "https://sonde-ia-eu-iris.vercel.app/#meteo"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "semaine": "du lundi 30 novembre au dimanche 6 décembre",
+    "numero_de_semaine": 49,
+    "evenements_collectes": 6,
+    "par_acteur": {
+     "Cloudflare": 6
+    },
+    "par_type": {
+     "incident_amont": 6
+    },
+    "croisements_par_niveau": {
+     "Aucune anomalie": 5
+    },
+    "anomalies_mesurees": [],
+    "non_couverts": 3,
+    "evenements_ecartes_pages_de_statut": 20
+   },
+   "alertes_charte": [],
+   "tag_interne": "Confirmé",
+   "evenement_id": "bilan-2026-s49"
+  },
+  {
+   "rubrique": "une",
+   "format": "bilan",
    "auteur": "openai/gpt-oss-120b",
    "image": "assets/photos/reseau.jpg",
    "article": {
@@ -576,48 +631,61 @@
   {
    "rubrique": "et_si",
    "sujet": "post-quantique",
-   "auteur": "openai/gpt-oss-120b",
+   "auteur": "rédaction IRIS",
    "article": {
     "tag": "Et si… ?",
     "title": "Et si un <mark>ordinateur quantique</mark> lisait vos messages d'aujourd'hui ?",
-    "chapo": "Le 2 décembre, OVHcloud a connu une panne majeure de ses AI Endpoints, avec 67 % d’échecs. Que se passerait‑il si un ordinateur quantique pouvait déchiffrer nos messages aujourd’hui ?",
+    "chapo": "Le 1er décembre, Anthropic a publié des travaux qui attaquent, sur le papier, les nouveaux verrous censés résister aux ordinateurs quantiques. Trois jours plus tard, l'ANSSI a répondu : pas de danger immédiat, mais pas question de ralentir. Ce que ça veut dire pour vos messages.",
     "et_si": [
-     "Le 2 décembre, la sonde a relevé une panne chez OVHcloud : 67 % des requêtes aux AI Endpoints ont échoué, la cause étant le fournisseur."
+     "Le 1er décembre, Anthropic a mis en ligne sur GitHub quatre articles scientifiques, produits avec ses propres modèles d'IA. Ils visent les méthodes de chiffrement « post-quantiques » choisies pour remplacer celles d'aujourd'hui (Next).",
+     "Le 4 décembre, l'ANSSI, l'agence française de cybersécurité, a publié un avis : ces travaux n'ont pas de conséquence pratique immédiate, mais toutes les organisations sont appelées à faire de la transition une haute priorité.",
+     "Pourquoi s'en soucier dès maintenant ? Parce qu'un attaquant peut enregistrer aujourd'hui des messages chiffrés et attendre de pouvoir les lire plus tard. L'ANSSI appelle ça « store now, decrypt later » : stocker maintenant, déchiffrer plus tard."
     ],
     "existe_deja": [
-     "Des chercheurs d’Anthropic ont publié des travaux théoriques sur la cryptographie post‑quantique, montrant que certaines méthodes pourraient être vulnérables à l’avenir (Next).",
-     "Franceinfo rapporte que l’IA suscite des inquiétudes quant à la capacité de casser les verrous de sécurité actuels (Franceinfo)."
+     "Depuis 2024, iMessage d'Apple protège les conversations avec un chiffrement post-quantique, mélangé au chiffrement classique (protocole PQ3). Signal avait fait un premier pas en 2023.",
+     "L'ANSSI demande d'avoir migré tous les systèmes sensibles vers un chiffrement post-quantique « hybride » d'ici fin 2030, et de ne plus rien déployer sans lui ensuite. Ses exigences pour qualifier les produits de sécurité changent dès 2027 pour les plus critiques, puis en 2028.",
+     "L'Union européenne a fixé un calendrier commun en juin 2025 : tous les pays commencent fin 2026, les usages à haut risque et les infrastructures critiques sont protégés fin 2030 au plus tard, le reste d'ici 2035."
     ],
     "ca_coince": [
-     "Les ordinateurs quantiques capables de lire le chiffrement actuel n’existent pas encore ; la technologie reste expérimentale et très coûteuse.",
-     "Le chiffrement post‑quantique n’est pas encore déployé partout, les implémentations restent hétérogènes et parfois non standardisées.",
-     "Même si le chiffrement était brisé, les services cloud comme OVHcloud pourraient encore interrompre l’accès aux données en cas de panne."
+     "Aucun ordinateur quantique capable de casser le chiffrement actuel n'existe aujourd'hui. En mai 2025, un chercheur de Google estimait qu'il faudrait moins d'un million de qubits pendant une semaine pour casser une clé RSA-2048 : c'est vingt fois moins que l'estimation de 2019, mais toujours très loin des machines actuelles.",
+     "L'attaque publiée par Anthropic ne marche, en théorie, que sur des réglages bien plus grands que ceux utilisés en pratique. Des cryptographes cités par Next jugent le coût « galactique ». Vincent Strubel, directeur de l'ANSSI, parle d'un résultat théorique important, sans impact concret.",
+     "Les nouveaux verrous sont jeunes : ils sont encore étudiés et parfois fragilisés. C'est pour ça que l'ANSSI demande de les combiner avec les anciens (l'« hybridation ») et de pouvoir changer d'algorithme vite.",
+     "Changer de chiffrement coûte cher et prend des années : vieux équipements, logiciels qu'on ne met plus à jour, fournisseurs qui n'ont pas de plan."
     ],
     "vraie_question": [
-     "Quel impact aurait la capacité de lire nos messages sur la confiance que nous plaçons dans les messageries et les banques ?",
-     "Comment les entreprises pourraient‑elles réagir face à une menace quantique émergente ?",
-     "Les utilisateurs seraient‑ils prêts à changer de fournisseur ou à adopter de nouveaux protocoles ?"
+     "Qu'est-ce qui, dans vos messages ou vos fichiers d'aujourd'hui, serait encore sensible dans dix ou quinze ans ?",
+     "Savez-vous quels outils, chez vous ou dans votre entreprise, ne seront plus mis à jour en 2030 ?",
+     "Si vos fournisseurs n'ont pas de plan post-quantique, qui s'en rendra compte, et quand ?",
+     "Une IA qui trouve des failles dans le chiffrement : est-ce une menace, ou une aide pour réparer plus tôt ?"
     ],
-    "geste": "Testez si votre messagerie propose le chiffrement de bout en bout et activez‑le si ce n’est pas déjà le cas.",
+    "geste": "Gardez votre téléphone, vos applications de messagerie et votre navigateur à jour : c'est par les mises à jour que le chiffrement post-quantique arrive chez vous. En entreprise : faites la liste des données qui doivent rester secrètes longtemps, et demandez à vos fournisseurs leur plan post-quantique (hybride) avant 2030.",
     "sources": [
      {
-      "label": "Next – Crypto post‑quantique : Anthropic publie une attaque théorique, sans réel danger",
+      "label": "Next – Crypto post-quantique : Anthropic publie une attaque théorique, sans réel danger (1er déc. 2026)",
       "url": "https://next.ink/271137/crypto-post-quantique-anthropic-publie-une-attaque-theorique-sans-reel-danger/"
      },
      {
-      "label": "Franceinfo – La cryptographie sur un fil : est‑elle menacée par l’IA ?",
-      "url": "https://www.franceinfo.fr/replay-radio/nouveau-monde/la-cryptographie-sur-un-fil-est-elle-menacee-par-l-ia_8272829.html"
+      "label": "ANSSI – Avis sur les avancées permises par l'IA et leur impact sur la cryptographie (4 déc. 2026)",
+      "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
      },
      {
-      "label": "Les Numériques – IA fissure le chiffrement qui protège nos comptes bancaires",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/le-chiffrement-d-internet-est-en-danger-je-vous-explique-pourquoi-apple-google-et-la-nsa-appellent-d-urgence-a-tout-changer-n269186.html"
+      "label": "ANSSI – Avis sur la migration vers la cryptographie post-quantique (2022)",
+      "url": "https://cyber.gouv.fr/sites/default/files/2022/04/anssi-avis-migration-vers-la-cryptographie-post-quantique.pdf"
+     },
+     {
+      "label": "Commission européenne – Feuille de route pour la transition post-quantique (juin 2025)",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography"
+     },
+     {
+      "label": "Apple Security Research – iMessage avec PQ3 (février 2024)",
+      "url": "https://security.apple.com/blog/imessage-pq3/"
+     },
+     {
+      "label": "Google – Tracking the Cost of Quantum Factoring (mai 2025)",
+      "url": "https://blog.google/security/tracking-cost-of-quantum-factori/"
      }
     ],
-    "a_verifier": [
-     "Confirmer que la panne d’OVHcloud AI Endpoints a bien eu lieu le 2 décembre à 21 h 01.",
-     "Vérifier les détails techniques des travaux d’Anthropic sur le chiffrement post‑quantique.",
-     "Préciser le degré de maturité des ordinateurs quantiques capables de casser le chiffrement actuel."
-    ]
+    "a_verifier": []
    },
    "fiche": {
     "question": "Et si un ordinateur quantique lisait vos messages d'aujourd'hui ?",
@@ -667,13 +735,40 @@
       "date": "2026-12-03T14:18+00:00"
      }
     ],
-    "sources_de_base": []
+    "sources_de_base": [
+     {
+      "titre": "Next – Crypto post-quantique : Anthropic publie une attaque théorique, sans réel danger (1er déc. 2026)",
+      "url": "https://next.ink/271137/crypto-post-quantique-anthropic-publie-une-attaque-theorique-sans-reel-danger/",
+      "etat": "lu"
+     },
+     {
+      "titre": "ANSSI – Avis sur les avancées permises par l'IA et leur impact sur la cryptographie (4 déc. 2026)",
+      "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/",
+      "etat": "lu"
+     },
+     {
+      "titre": "ANSSI – Avis sur la migration vers la cryptographie post-quantique (2022)",
+      "url": "https://cyber.gouv.fr/sites/default/files/2022/04/anssi-avis-migration-vers-la-cryptographie-post-quantique.pdf",
+      "etat": "lu"
+     },
+     {
+      "titre": "Commission européenne – Feuille de route pour la transition post-quantique (juin 2025)",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography",
+      "etat": "lu"
+     },
+     {
+      "titre": "Apple Security Research – iMessage avec PQ3 (février 2024)",
+      "url": "https://security.apple.com/blog/imessage-pq3/",
+      "etat": "lu"
+     },
+     {
+      "titre": "Google – Tracking the Cost of Quantum Factoring (mai 2025)",
+      "url": "https://blog.google/security/tracking-cost-of-quantum-factori/",
+      "etat": "lu"
+     }
+    ]
    },
-   "alertes_charte": [
-    "Ce sujet n'a pas encore de sources de base vérifiées dans config/et-si.yaml : « Ce qui existe déjà » ne repose que sur l'actualité du mois.",
-    "Le rédacteur signale des points à vérifier (liste en bas) : à régler avant publication.",
-    "Article non lu (illisible (HTTP 402)) : https://www.lemonde.fr/sciences/article/2026/12/04/une-attaque-contre-la-cryptographie-est-possible-en-theorie-pour-le-moment_6818239_1650684.html — vérifier à la main ce qui en vient."
-   ]
+   "alertes_charte": []
   }
  ],
  "reserve_une": [],
