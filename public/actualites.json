@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-07T17:22:09+00:00",
+ "genere_le": "2026-12-07T18:22:13+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -31,7 +30,7 @@
    "titre": "Cloudflare : Cloudflare Network Interconnect Performance Issues",
    "type": "incident_amont",
    "debut": "2026-12-07T16:12+00:00",
-   "fin": null,
+   "fin": "2026-12-07T18:06+00:00",
    "gravite": "minor",
    "sources": [
     {
@@ -145,26 +144,6 @@
     "mistral"
    ],
    "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-sq6rtkl7zldz",
-   "titre": "Cloudflare : Network Performance Issues in Paris, France",
-   "type": "incident_amont",
-   "debut": "2026-11-30T18:04+00:00",
-   "fin": "2026-11-30T10:21+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz",
-     "titre": "Network Performance Issues in Paris, France"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
   }
  ],
  "angles_morts_sonde": [
@@ -202,6 +181,12 @@
   }
  ],
  "ecartes_pages_de_statut": [
+  {
+   "titre": "Cloudflare : Degraded R2 download performance in Western North America",
+   "debut": "2026-12-07T18:20+00:00",
+   "raison": "service non utilisé par nos fournisseurs",
+   "url": "https://www.cloudflarestatus.com/incidents/wwzyc199f9ae"
+  },
   {
    "titre": "Cloudflare : Elevated R2 errors in Tel Aviv region",
    "debut": "2026-12-06T19:09+00:00",
@@ -310,5 +295,14 @@
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
