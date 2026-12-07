@@ -56,3 +56,24 @@ def image_du_theme(cle: str) -> str:
 
 def nom_du_theme(cle: str) -> str:
     return next((t["nom"] for t in themes() if t["cle"] == cle), cle)
+
+
+def court_du_theme(cle: str) -> str:
+    return next((t.get("court") or t["nom"] for t in themes() if t["cle"] == cle), cle)
+
+
+FORMATS = re.compile(r"^\s*(bilan|retour sur|24 h chez…?|à chaud)\b", re.I)
+
+
+def etiquette_avec_theme(etiquette: str | None, cle: str) -> str:
+    """Ajoute le thème à l'étiquette s'il n'y est pas : « Bilan · Semaine 49 » → « Bilan · IA · Semaine 49 »."""
+    e = (etiquette or "").strip()
+    if _cherche(e) or not cle:
+        return e
+    nom = court_du_theme(cle)
+    if not e:
+        return nom
+    morceaux = [m.strip() for m in e.split("·")]
+    if FORMATS.match(morceaux[0]):
+        return " · ".join([morceaux[0], nom, *morceaux[1:]])
+    return f"{nom} · {e}"

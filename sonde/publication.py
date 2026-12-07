@@ -30,7 +30,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from .themes import theme_de
+from .themes import etiquette_avec_theme, theme_de
 from .coherence import doublon, titre_perime, titres_en_ligne
 from .flux import ecrire_flux
 
@@ -170,6 +170,7 @@ def vers_le_site(p: dict, date: str, liens_a_garder: str | None = None) -> dict:
         "sources": [{"label": s.get("label") or s.get("url"), "url": s["url"]} for s in a.get("sources") or [] if s.get("url")],
         "mini": a.get("une_mini") or {},
     }
+    art["tag"] = etiquette_avec_theme(art["tag"], art["theme"])
     if rub == "tous_connectes":
         art["audience"] = "public"
         art["reflexes"] = a.get("reflexes") or []
