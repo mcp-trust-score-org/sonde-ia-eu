@@ -172,6 +172,15 @@ mercato_veille:
     - { nom: L'Usine Digitale,     url: "https://www.usine-digitale.fr/rss" }                              # en panne depuis le 6/11 : réessayé à chaque passage
     - { nom: TechCrunch (IA),      url: "https://techcrunch.com/category/artificial-intelligence/feed/", langue: anglais }  # vérifié le 1/12
     - { nom: VentureBeat,          url: "https://venturebeat.com/feed/", langue: anglais }                # vérifié le 1/12
+    # Ajouts du 7 décembre 2026 : l'annonce Tech Mahindra × Google (3/12) n'est passée par aucun flux ci-dessus.
+    # Presse internationale (Inde, Asie, Golfe, Europe), là où sortent les annonces des grands groupes hors de France.
+    - { nom: Analytics India Magazine, url: "https://analyticsindiamag.com/feed/", langue: anglais }       # vérifié le 7/12 ; a couvert Tech Mahindra
+    - { nom: Unite.AI,             url: "https://www.unite.ai/feed/", langue: anglais }                    # vérifié le 7/12 ; a couvert Tech Mahindra
+    - { nom: Computer Weekly,      url: "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml", langue: anglais }  # vérifié le 7/12
+    - { nom: Sifted,               url: "https://sifted.eu/feed", langue: anglais }                        # vérifié le 7/12 : start-up européennes
+    # Essayés le 7/12 sans succès : Economic Times et Tech in Asia (accès bloqué), Zawya (refuse les robots),
+    # Business Wire et Gulf Business (erreur), GlobeNewswire (flux arrêté au 23/11), PR Newswire (trop de communiqués :
+    # 20 derniers seulement, toutes langues). Leurs annonces passent souvent par les médias ci-dessus.
     # Blogs des fournisseurs (leurs clients s'y racontent)
     - { nom: OpenAI,               url: "https://openai.com/news/rss.xml", langue: anglais, fournisseur: OpenAI }   # vérifié le 1/12
     - { nom: Google (blog IA),     url: "https://blog.google/technology/ai/rss/", langue: anglais, fournisseur: Google }  # à confirmer
