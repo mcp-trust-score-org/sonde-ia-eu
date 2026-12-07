@@ -15,6 +15,7 @@
 const ARTICLES = {
   maj: {
     date: "2026-11-22",   // mise en ligne sur IRIS
+    theme: "logiciel",
     tag: "Retour sur · juillet 2024", img: "assets/photos/logiciel.jpg", time: "5 min", demo: false,
     title: "Une mise à jour de routine.<br/><mark>8,5 millions</mark> d'écrans bleus.",
     chapo: "En juillet 2024, un fichier de mise à jour d'un logiciel de sécurité a bloqué des millions d'ordinateurs Windows en quelques heures. Le rappel le plus spectaculaire de notre dépendance à un seul maillon.",
@@ -30,6 +31,7 @@ const ARTICLES = {
   },
   ovh: {
     date: "2026-11-20",   // mise en ligne sur IRIS
+    theme: "ia",
     tag: "Intelligence artificielle", tagClass: "flag-red", img: "assets/photos/ia.jpg", time: "4 min", demo: false,
     title: "Un matin comme les autres.<br/>Une IA <mark>14 fois</mark> plus lente.",
     chapo: "Ce vendredi, le modèle d'IA qu'OVHcloud loue aux entreprises s'est mis à hésiter longuement avant chaque réponse. Pas d'écran noir, pas d'alerte : juste une attente. C'est souvent comme ça que commence une panne d'IA.",
@@ -46,6 +48,7 @@ const ARTICLES = {
   },
   cloudflare: {
     date: "2026-11-22",   // mise en ligne sur IRIS
+    theme: "reseau",
     tag: "Bilan · Réseau · semaine 47", img: "assets/photos/reseau.jpg", time: "4 min", demo: false,
     title: "Une semaine ordinaire sur Internet.<br/><mark>32 incidents</mark> chez un seul acteur.",
     chapo: "Cette semaine, Cloudflare, l'entreprise américaine qui transporte une large part du web, a signalé des incidents presque tous les jours. La plupart se sont produits loin d'ici. L'un d'eux, à Paris, rappelle un détail que peu d'entreprises connaissent : l'IA de Mistral passe par Cloudflare.",
@@ -62,6 +65,7 @@ const ARTICLES = {
   },
   labubu: {
     date: "2026-11-22",   // mise en ligne sur IRIS
+    theme: "societe",
     audience: "public", tag: "Retour sur · Société · été 2025", tagClass: "flag-cream", img: "assets/photos/societe.jpg", time: "4 min",
     title: "Une peluche affole la planète.<br/>Les robots <mark>achètent avant vous.</mark>",
     chapo: "Les Labubu, petits monstres aux dents pointues vendus par le fabricant chinois Pop Mart, partent en quelques minutes à chaque sortie. Souvent pas dans les mains des fans.",
@@ -72,6 +76,7 @@ const ARTICLES = {
   },
   blackout: {
     date: "2026-11-22",   // mise en ligne sur IRIS
+    theme: "energie",
     audience: "public", tag: "Retour sur · Énergie · avril 2025", tagClass: "flag-cream", img: "assets/photos/energie.jpg", time: "5 min",
     title: "L'Espagne s'éteint à 12 h 33.<br/>Plus moyen de <mark>payer son pain.</mark>",
     chapo: "Le 28 avril 2025, une panne d'électricité géante a plongé l'Espagne et le Portugal dans le noir. En quelques secondes, tout ce qui passe par un écran s'est arrêté.",
@@ -82,6 +87,7 @@ const ARTICLES = {
   },
   harper: {
     date: "2026-11-22",   // mise en ligne sur IRIS
+    theme: "ia",
     audience: "detour", tag: "24 h chez… · IA · Épisode 1", img: "assets/photos/ia.jpg", time: "6 min",
     title: "Ils font en un jour<br/>ce qui en prenait <mark>sept.</mark>",
     chapo: "Dans « 24 h chez… », Iris passe une journée, par écran interposé, dans une entreprise qui vit de l'IA. Premier épisode : Harper, un courtier en assurance soutenu par Y Combinator.",
@@ -92,6 +98,7 @@ const ARTICLES = {
   },
   revolut: {
     date: "2026-11-27",   // mise en ligne sur IRIS
+    theme: "ia",
     audience: "detour", tag: "24 h chez… · IA · Épisode 2", img: "assets/photos/puces.jpg", time: "5 min",
     title: "La banque qui a ramené<br/>son IA <mark>à la maison.</mark>",
     chapo: "Dans « 24 h chez… », Iris passe une journée, par écran interposé, dans une entreprise qui vit de l'IA. Deuxième épisode : Revolut, la banque en ligne, racontée par celui qui dirige ses opérations d'IA.",
@@ -361,12 +368,12 @@ document.querySelectorAll("[data-most-read]").forEach((el) => {
 
 /* ---------- Le Détour : sélection d'articles d'autres médias ---------- */
 const EXTERNAL = [   // novembre 2026 au plus tôt : pas d'actualités trop anciennes dans le Détour
-  { source: "The Register", cat: "Cloud", img: "cloud", date: "2026-11-21", title: "AWS aussi est tombé en panne. Pourquoi personne n'en a parlé (en anglais)", why: "Une panne chez le géant du cloud, passée presque inaperçue.", url: "https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511" },
-  { source: "Ars Technica", cat: "Réseau", img: "reseau", date: "2026-11-20", title: "Tous les vols arrêtés aux États-Unis : la cause bientôt connue (en anglais)", why: "Un ancien de l'aviation civile américaine explique comment moderniser un réseau vieux de plusieurs décennies sans tout clouer au sol.", url: "https://arstechnica.com/gadgets/2026/11/how-faa-can-modernize-us-national-airspace-system-without-emergency-ground-stops/" },
-  { source: "Le Monde", cat: "Cybersécurité", img: "savoir", date: "2026-11-19", title: "Cybersécurité : « il y a urgence pour la résilience de la nation » (payant ?)", why: "Après le vote de la loi, 20 000 entreprises et entités publiques auront deux ans pour appliquer leurs nouvelles obligations.", url: "https://www.lemonde.fr/pixels/article/2026/11/19/anne-le-henanff-en-matiere-de-cybersecurite-il-y-a-urgence-pour-la-resilience-de-la-nation_6813364_4408996.html" },
-  { source: "Next", cat: "Énergie", img: "energie", date: "2026-11-19", title: "Datacenters : après la course à l'énergie, la bataille de l'acceptabilité", why: "Les opérateurs de datacenters ont un nouveau mot d'ordre : se faire accepter, par le public comme par les autorités.", url: "https://next.ink/268399/les-datacenters-face-au-mur-de-lacceptabilite/" },
-  { source: "Next", cat: "Réseau", img: "reseau", date: "2026-11-18", title: "Fibre optique : après le déploiement, le déchirement", why: "Qui paiera l'entretien des réseaux de fibre construits par les collectivités ? Le bras de fer est lancé.", url: "https://next.ink/268128/fibre-optique-apres-le-deploiement-le-dechirement/" },
-  { source: "404 Media", cat: "Logiciel", img: "logiciel", date: "2026-11-17", title: "« BREAKING: Everything » : quand tout repose sur la même pièce (en anglais)", why: "La célèbre tour de logiciels qui tient sur une seule brique, appliquée à tout le reste.", url: "https://www.404media.co/breaking-everything/" },
+  { source: "The Register", cat: "Cloud", theme: "cloud", img: "cloud", date: "2026-11-21", title: "AWS aussi est tombé en panne. Pourquoi personne n'en a parlé (en anglais)", why: "Une panne chez le géant du cloud, passée presque inaperçue.", url: "https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511" },
+  { source: "Ars Technica", cat: "Réseau", theme: "reseau", img: "reseau", date: "2026-11-20", title: "Tous les vols arrêtés aux États-Unis : la cause bientôt connue (en anglais)", why: "Un ancien de l'aviation civile américaine explique comment moderniser un réseau vieux de plusieurs décennies sans tout clouer au sol.", url: "https://arstechnica.com/gadgets/2026/11/how-faa-can-modernize-us-national-airspace-system-without-emergency-ground-stops/" },
+  { source: "Le Monde", cat: "Cybersécurité", theme: "cybersecurite", img: "savoir", date: "2026-11-19", title: "Cybersécurité : « il y a urgence pour la résilience de la nation » (payant ?)", why: "Après le vote de la loi, 20 000 entreprises et entités publiques auront deux ans pour appliquer leurs nouvelles obligations.", url: "https://www.lemonde.fr/pixels/article/2026/11/19/anne-le-henanff-en-matiere-de-cybersecurite-il-y-a-urgence-pour-la-resilience-de-la-nation_6813364_4408996.html" },
+  { source: "Next", cat: "Énergie", theme: "cloud", img: "energie", date: "2026-11-19", title: "Datacenters : après la course à l'énergie, la bataille de l'acceptabilité", why: "Les opérateurs de datacenters ont un nouveau mot d'ordre : se faire accepter, par le public comme par les autorités.", url: "https://next.ink/268399/les-datacenters-face-au-mur-de-lacceptabilite/" },
+  { source: "Next", cat: "Réseau", theme: "reseau", img: "reseau", date: "2026-11-18", title: "Fibre optique : après le déploiement, le déchirement", why: "Qui paiera l'entretien des réseaux de fibre construits par les collectivités ? Le bras de fer est lancé.", url: "https://next.ink/268128/fibre-optique-apres-le-deploiement-le-dechirement/" },
+  { source: "404 Media", cat: "Logiciel", theme: "logiciel", img: "logiciel", date: "2026-11-17", title: "« BREAKING: Everything » : quand tout repose sur la même pièce (en anglais)", why: "La célèbre tour de logiciels qui tient sur une seule brique, appliquée à tout le reste.", url: "https://www.404media.co/breaking-everything/" },
 ];
 // Le Détour reste frais tout seul : 30 jours au plus, 9 liens au plus, le plus récent en grand,
 // badge « Nouveau » pendant 3 jours. Rien d'avant novembre 2026.
@@ -930,14 +937,23 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
   const versDemander = document.querySelector("[data-vers-demander]");
   if (!champ) return;
   const FOURNISSEURS = ["Mistral AI", "OVHcloud", "Scaleway", "IONOS", "Cloudflare", "Anthropic", "OpenAI", "Nvidia"];
-  const FORMATS = ["Bilan", "Retour sur", "24 h chez…", "Plan B", "Mercato"];
+  const FORMATS = ["Bilan", "Retour sur", "24 h chez…", "Plan B", "Mercato", "Le Détour"];
   const sansBalises = (t) => String(t || "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
   const plat = (t) => sansBalises(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   let extra = [], charge = false, choix = null;   // choix : { type: "fournisseur" | "theme" | "format", nom }
-
+  // Les thèmes d'IRIS (iris/themes.json) : chaque article a un « theme » ; sinon on le devine d'après l'étiquette.
+  let THEMES = [];
+  frais("themes.json").then((r) => (r.ok ? r.json() : null)).then((d) => { THEMES = (d && d.themes) || []; }).catch(() => {});
+  const motsPlats = (t) => " " + plat(t).replace(/[^a-z0-9]+/g, " ").trim() + " ";
+  const nomTheme = (cle) => (THEMES.find((t) => t.cle === cle) || {}).nom || "";
   function themeDe(tag) {
-    const morceaux = sansBalises(tag).split("·").map((x) => x.trim()).filter(Boolean);
+    const morceaux = sansBalises(tag).split(/[·,]/).map((x) => x.trim()).filter(Boolean);
     const utiles = morceaux.filter((x) => !/^(bilan|retour sur|24 h chez…?|à chaud|épisode|semaine|\d{4}|[a-zéû]+\.? \d{4}|été \d{4})/i.test(x));
+    for (const m of utiles) {
+      const p = motsPlats(m);
+      const t = THEMES.find((x) => motsPlats(x.nom) === p || x.mots.some((w) => p.includes(" " + w + " ")));
+      if (t) return t.nom;
+    }
     const t = utiles[0] || "";
     return /^ia$/i.test(t) ? "Intelligence artificielle" : t;
   }
@@ -948,10 +964,17 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
   function elements() {
     const arts = Object.entries(ARTICLES).filter(([, a]) => a && a.title).map(([id, a]) => ({
       titre: sansBalises(a.title), etiquette: sansBalises(a.tag), img: a.img, lien: `#article-${id}`, date: a.date || "",
-      theme: themeDe(a.tag), format: formatDe(a.tag),
+      theme: nomTheme(a.theme) || themeDe(a.tag), format: formatDe(a.tag),
       texte: plat([a.title, a.tag, a.chapo, ...(a.fait || []), ...(a.consequence || []), ...(a.lien || []), ...((a.sources || []).map((x) => x.label || ""))].join(" ")),
     }));
-    return [...arts, ...extra];
+    // Les liens du Détour (publiés, puis ceux écrits dans la page), sans doublon.
+    const vus = new Set();
+    const detour = [...(((typeof PUB !== "undefined" && PUB && PUB.detour) || [])), ...EXTERNAL].filter((x) => x && x.url && !vus.has(x.url) && vus.add(x.url)).map((x) => ({
+      titre: sansBalises(x.title), etiquette: `Le Détour · ${sansBalises(x.source)}`, img: `assets/photos/${x.img}.jpg`, lien: x.url, externe: true,
+      date: x.date || "", theme: nomTheme(x.theme) || themeDe(x.cat), format: "Le Détour",
+      texte: plat([x.title, x.why, x.source, x.cat].join(" ")),
+    }));
+    return [...arts, ...extra, ...detour];
   }
   async function ouvrir() {
     if (!charge) {
@@ -961,15 +984,15 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
         ((d && d.transferts) || []).forEach((x) => extra.push({
           titre: `${x.entreprise} ${(x.quitte || []).length ? `quitte ${x.quitte.join(", ")} pour` : "signe avec"} ${x.pour}`,
           etiquette: `Mercato · ${x.annonce === "entreprise" ? "Officiel" : "Presse"}`, img: "assets/photos/mercato.jpg",
-          lien: "#mercato", date: String((x.source || {}).date || x.date || ""), theme: "", format: "Mercato",
+          lien: "#mercato", date: String((x.source || {}).date || x.date || ""), theme: nomTheme(x.theme || "ia"), format: "Mercato",
           texte: plat([x.entreprise, x.secteur, x.pays, x.pour, ...(x.quitte || []), x.comment, x.enjeu, "mercato"].join(" ")),
         }));
       } catch (e) { /* hors ligne : les articles suffisent */ }
       try {
         const pl = await frais("plus.json").then((r) => (r.ok ? r.json() : null));
-        const es = pl && (pl.et_si || [])[0];
-        if (es) extra.push({ titre: sansBalises(es.question), etiquette: "Le Récit de la semaine · Plan B", img: es.image || "assets/photos/et-si-edge.jpg",
-          lien: "#plus", date: es.publie_le || "", theme: "", format: "Plan B", texte: plat([es.question, ...(es.en_bref || []).map((x) => (x && x.texte) || x)].join(" ")) });
+        ((pl && pl.et_si) || []).forEach((es) => extra.push({ titre: sansBalises(es.question), etiquette: "Le Récit de la semaine · Plan B", img: es.image || "assets/photos/et-si-edge.jpg",
+          lien: `#plus-etsi-${es.id}`, date: es.publie_le || "", theme: nomTheme(es.theme), format: "Plan B",
+          texte: plat([es.question, es.chapo, ...(es.en_bref || []).map((x) => (x && x.texte) || x)].join(" ")) }));
       } catch (e) { /* rien */ }
     }
     rendre();
@@ -994,7 +1017,7 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
     zonePuces.innerHTML = puces.map((p) => `<button type="button" class="cherche-puce cherche-${p.type}" aria-pressed="${!!(choix && choix.type === p.type && choix.nom === p.nom)}" data-type="${p.type}" data-nom="${htmlSur(p.nom)}">${htmlSur(p.nom)}</button>`).join("");
     const quoi = [choix && choix.nom, champ.value.trim() && `« ${champ.value.trim()} »`].filter(Boolean).join(" · ");
     titre.textContent = `${res.length} résultat${res.length > 1 ? "s" : ""}${quoi ? " · " + quoi : ""}`;
-    liste.innerHTML = res.length ? res.slice(0, 100).map((x) => `<a class="cherche-res" href="${x.lien}" data-close-chat>
+    liste.innerHTML = res.length ? res.slice(0, 100).map((x) => `<a class="cherche-res" href="${x.lien}"${x.externe ? ' target="_blank" rel="noopener"' : " data-close-chat"}>
         <span class="cherche-img" style="background-image:url('${x.img}')"></span>
         <span><span class="cherche-etiquette">${htmlSur(x.etiquette)}</span><span class="cherche-res-titre">${htmlSur(x.titre)}</span></span></a>`).join("")
       : `<p class="cherche-vide">Rien pour l'instant. <button type="button" data-tout-effacer>Tout voir</button></p>`;
