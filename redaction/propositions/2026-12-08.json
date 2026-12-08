@@ -1,0 +1,454 @@
+{
+ "date": "2026-12-08",
+ "genere_le": "2026-12-08T04:51:43+00:00",
+ "statut": "a_relire",
+ "propositions": [
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "evenement_id": "cloudflare-bo4qdywxb4v1",
+   "tag_interne": "Aucune anomalie",
+   "score": 9.3,
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/reseau.jpg",
+   "article": {
+    "tag": "Réseau",
+    "title": "Une mise à jour du flux d'abonnement.<br/>Aucun impact mesuré <mark>0 minute.</mark>",
+    "chapo": "Le 7 décembre, Cloudflare a annoncé un problème de mise à jour du service Stream Subscription. La sonde a suivi le trafic vers Mistral, fournisseur traversant Cloudflare, sans détecter d’anomalie. L’incident montre que la visibilité externe reste limitée.",
+    "fait": [
+     "Le service Stream Subscription de Cloudflare a publié une mise à jour qui a généré des alertes internes.",
+     "Cette mise à jour a concerné les flux transitant par le réseau de Mistral, un acteur de l’IA."
+    ],
+    "consequence": [
+     "Notre sonde a effectué neuf relevés pendant la période, mais n’a enregistré aucune anomalie chez le fournisseur.",
+     "Cela indique que, du point de vue extérieur, le service est resté fonctionnel."
+    ],
+    "lien": [
+     "Pour les entreprises dépendantes de Mistral via Cloudflare, l’incident rappelle l’importance de disposer de sources de suivi multiples.",
+     "Comment garantir la résilience quand les incidents ne laissent aucune trace visible ?"
+    ],
+    "une_mini": {
+     "fait": "Cloudflare a publié une mise à jour du service Stream Subscription le 7 décembre.",
+     "consequence": "Aucun impact mesuré sur le fournisseur Mistral pendant l’incident.",
+     "dependance": "La dépendance aux chemins réseau cachés reste difficile à surveiller."
+    },
+    "sources": [
+     {
+      "label": "Cloudflare Status – Stream Subscription Update Issue",
+      "url": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1"
+     }
+    ],
+    "a_verifier": [
+     "Vérifier la traduction exacte du titre de l’incident sur le site Cloudflare"
+    ]
+   },
+   "fiche": {
+    "evenement": "Cloudflare : Stream Subscription Update Issue",
+    "type": "incident_amont",
+    "debut": "lundi 7 décembre, 21 h 20",
+    "fin": "lundi 7 décembre, 22 h 01",
+    "fournisseurs_concernes": [
+     "Mistral"
+    ],
+    "pourquoi_ce_fournisseur": "mistral passe(nt) par Cloudflare (chemin réseau relevé)",
+    "mesures_de_la_sonde": [
+     {
+      "fournisseur": "Mistral",
+      "ce_que_la_sonde_a_vu": "Aucune anomalie mesurée chez vos fournisseurs",
+      "anomalies": [],
+      "nombre_de_mesures_pendant_l_evenement": 9,
+      "incident_officiel": false
+     }
+    ],
+    "presse": null,
+    "sources": [
+     {
+      "label": "Stream Subscription Update Issue",
+      "url": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1"
+     }
+    ]
+   },
+   "alertes_charte": [
+    "Le rédacteur signale 1 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
+  },
+  {
+   "rubrique": "detour",
+   "auteur": "openai/gpt-oss-120b",
+   "liens": [
+    {
+     "media": "Next",
+     "titre": "Ibou lance son moteur de recherche « 100 % français »",
+     "url": "https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/",
+     "date": "2026-12-07T16:58+00:00",
+     "resume": "Ibou vient de mettre en ligne la brique principale de son moteur de recherche qui revendique une approche résolument souveraine, puisque l&#8217;index de 50 milliards de pages et les algorithmes de classement des résultats ont tous été élaborés en interne. C&#8217;est le jour J pour ibou (qui tient à écrire son nom en minuscules) : [&#8230;]",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Recherche",
+     "pourquoi": "Il montre comment la recherche en ligne dépend des moteurs étrangers et comment un indice 100 % français veut réduire cette dépendance."
+    },
+    {
+     "media": "Next",
+     "titre": "Pas de grand chambardement pour la première bêta d’Android 18",
+     "url": "https://next.ink/272622/pas-de-grand-chambardement-pour-la-premiere-beta-dandroid-18/",
+     "date": "2026-12-07T16:35+00:00",
+     "resume": "Depuis quelques versions, les grosses mises à jour d&#8217;Android sont presque des non-événements : le robinet des nouveautés est désormais ouvert tout au long de l&#8217;année via les «&#160;Android Drop&#160;» qui tombent chaque trimestre («&#160;Pixel Drop&#160;» pour les smartphones de Google). C&#8217;est pourquoi l&#8217;annonce d&#8217;une première beta pour la toute nouvelle version 18 d&",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Mobile",
+     "pourquoi": "Il révèle la dépendance des smartphones aux mises à jour continues d’Android, orchestrées par Google."
+    },
+    {
+     "media": "Numerama",
+     "titre": "Amazon coupe presque en deux le prix de cet immense écran gaming 45″ OLED incurvé de LG",
+     "url": "https://www.numerama.com/tech/2394719-amazon-coupe-presque-en-deux-le-prix-de-cet-immense-ecran-gaming-45%e2%80%b3-oled-incurve-de-lg.html",
+     "date": "2026-12-07T15:33+00:00",
+     "resume": "[Deal du jour] Amazon fait passer l'écran gaming LG UltraGear 45GX900A à 799,99 € au lieu de 1 499,99 €. Ce modèle a une dalle OLED incurvée de 45 pouces qui monte à 240 Hz. La remise atteint 700 €, soit presque la moitié du prix.",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "E‑commerce",
+     "pourquoi": "Il illustre la dépendance des consommateurs aux plateformes comme Amazon pour accéder à du matériel high‑tech, ici un écran OLED gaming."
+    },
+    {
+     "media": "Numerama",
+     "titre": "Le « Mozart des maths » a tenté une expérience : lire une preuve IA de Claude en direct pour l’expliquer (et la comprendre)",
+     "url": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html",
+     "date": "2026-12-07T14:52+00:00",
+     "resume": "Terence Tao, médaillé Fields en 2006, surnommé le « Mozart des maths », a tenté une expérience : lire en direct la preuve mathématique signée par Claude, l'IA d'Anthropic. Au fil de la séance, il schématise la construction comme le décalage d'une machine à écrire, demande un résumé à une autre IA, avoue avoir longtemps cherché à prouver l'inverse, et finit par accepter le contre-exemple.",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "IA",
+     "pourquoi": "Il met en lumière la dépendance croissante des mathématiciens aux IA comme Claude pour générer et expliquer des preuves."
+    },
+    {
+     "media": "Usbek & Rica",
+     "titre": "Pourquoi l’Arabie saoudite veut devenir l’épicentre mondial du quantique",
+     "url": "https://usbeketrica.com/fr/article/pourquoi-l-arabie-saoudite-veut-devenir-l-epicentre-mondial-du-quantique",
+     "date": "2026-12-07T14:22+00:00",
+     "resume": "ARCHIVE // Le pays qui parviendra à maîtriser l’informatique quantique pourra casser tous les systèmes de chiffrement numérique, et ainsi lire dans les secrets de ses adversaires. De quoi redessiner les équilibres géopolitiques futurs. Avec ses puits de pétrole et son prince héritier qui rêve de marquer l’Histoire, Riyad a décidé de se jeter dans la course, comme nous vous le racontions l’été dern",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Quantique",
+     "pourquoi": "Il expose la dépendance stratégique des États à la maîtrise du calcul quantique pour sécuriser leurs communications."
+    }
+   ],
+   "alertes_charte": []
+  }
+ ],
+ "reserve_une": [
+  {
+   "titre": "Cloudflare : Cloudflare Network Interconnect Performance Issues",
+   "tag_interne": "Aucune anomalie",
+   "score": 8.9
+  }
+ ],
+ "sources_tendances": {
+  "Wikipédia": {
+   "etat": "ok",
+   "nombre": 60
+  },
+  "Presse grand public (flux RSS)": {
+   "etat": "ok",
+   "nombre": 158
+  },
+  "Détour (flux RSS)": {
+   "etat": "ok",
+   "nombre": 234
+  },
+  "Thème : IA et travail": {
+   "etat": "ok",
+   "nombre": 132
+  },
+  "À suivre (pages d'articles)": {
+   "etat": "ok",
+   "nombre": 12
+  }
+ },
+ "journal_redacteur": [
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "detour",
+   "resultat": "ok"
+  }
+ ],
+ "pistes_reflexion": [
+  {
+   "titre": "SiPearl et Axelera AI marient leurs puces pour donner à l’Europe son premier serveur IA souverain",
+   "url": "https://www.itforbusiness.fr/sipearl-axelera-ai-serveur-ia-europeen-110831",
+   "media": "IT for Business",
+   "date": "2026-12-07T15:00+00:00",
+   "themes": [
+    "souveraineté"
+   ],
+   "sujet": "Un cloud européen sur des puces américaines, souverain sur quoi ?"
+  },
+  {
+   "titre": "À cause de l'IA, une ruée vers le gaz fossile débute en France",
+   "url": "https://reporterre.net/A-cause-de-l-IA-une-ruee-vers-le-gaz-fossile-debute-en-France",
+   "media": "Reporterre",
+   "date": "2026-12-04T18:24+00:00",
+   "themes": [
+    "usages"
+   ],
+   "sujet": "L'IA chez soi, plus écolo ?"
+  },
+  {
+   "titre": "Google double les tarifs de deux modèles Gemini 4, un coup dur pour les développeurs",
+   "url": "https://www.clubic.com/actualite-643186-google-double-les-tarifs-de-deux-modeles-gemini-4-un-coup-dur-pour-les-developpeurs.html",
+   "media": "Clubic",
+   "date": "2026-12-07T18:05+00:00",
+   "themes": [],
+   "sujet": "Un modèle par tâche ?"
+  },
+  {
+   "titre": "Le « Mozart des maths » a tenté une expérience : lire une preuve IA de Claude en direct pour l’expliquer (et la comprendre)",
+   "url": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html",
+   "media": "Numerama",
+   "date": "2026-12-07T14:52+00:00",
+   "themes": [],
+   "sujet": "Qui quitte qui ? Le mercato de l'IA"
+  },
+  {
+   "titre": "Ibou lance son moteur de recherche « 100 % français »",
+   "url": "https://next.ink/272610/ibou-lance-son-moteur-de-recherche-100-francais/",
+   "media": "Next",
+   "date": "2026-12-07T16:58+00:00",
+   "themes": [
+    "souveraineté",
+    "changer de fournisseur"
+   ]
+  }
+ ],
+ "marches_publics": [],
+ "mercato_candidats": [],
+ "fournisseurs_veille": {
+  "candidats": [],
+  "comparateur": {}
+ },
+ "serie_24h_candidats": [
+  {
+   "media": "AI Engineer (conférences)",
+   "titre": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+   "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+   "date": "2026-12-05T20:00+00:00",
+   "resume": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matte",
+   "langue": "anglais",
+   "video": true,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 3,
+   "alertes": [],
+   "nouveau": false,
+   "vu_le": "2026-12-06T04:51+00:00"
+  }
+ ],
+ "serie_24h_pannes": [],
+ "themes_suivis": [
+  {
+   "id": "ia-travail",
+   "nom": "IA et travail",
+   "rubriques": [
+    "tous_connectes",
+    "une"
+   ],
+   "articles": [
+    {
+     "titre": "Tech workers say AI means more work, more stress",
+     "media": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+     "date": "2026-12-07",
+     "langue": "anglais"
+    },
+    {
+     "titre": "\"Une estimation très prudente\" : l'IA menace plus de 40 % des emplois, selon l'ex-patron de Google en Chine",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-estimation-tres-prudente-l-ia-menace-plus-de-40-des-emplois-selon-l-ex-patron-de-google-en-chine-n269297.html",
+     "date": "2026-12-07",
+     "langue": "français"
+    },
+    {
+     "titre": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+     "media": "The Register",
+     "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+     "date": "2026-12-07",
+     "langue": "anglais"
+    },
+    {
+     "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
+     "date": "2026-12-04",
+     "langue": "français"
+    },
+    {
+     "titre": "A Suzhou, l’essor des « One Person Companies », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+     "media": "Le Monde Emploi",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+     "date": "2026-12-03",
+     "langue": "français"
+    }
+   ]
+  }
+ ],
+ "a_suivre": [
+  {
+   "media": "Artificial Analysis",
+   "titre": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1",
+   "url": "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-08",
+   "nouveau": true
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parameters",
+   "url": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+   "langue": "anglais",
+   "vu_le": "2026-12-04",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Toward a safer future: the Artificial Analysis Safety Index",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
+   "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
+   "url": "https://artificialanalysis.ai/articles/inkling-2-mini",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Google continues to accelerate its release cadence with Gemini 4 Neon",
+   "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
+   "url": "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual files",
+   "url": "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverage",
+   "url": "https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Introducing the Artificial Analysis Decision Index v2",
+   "url": "https://artificialanalysis.ai/articles/decision-index-v2",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "VIALS-AA: different paths to scientific image reasoning",
+   "url": "https://artificialanalysis.ai/articles/vials-aa",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  }
+ ],
+ "rendez_vous": [
+  {
+   "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+   "phase": "pendant",
+   "dates": "du 2026-12-01 au 2026-12-24",
+   "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+   "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+   "titres_de_presse": [
+    {
+     "titre": "Noël : attendez-vous la dernière minute pour faire vos achats ?",
+     "media": "franceinfo Culture",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/noel-attendez-vous-la-derniere-minute-pour-faire-vos-achats_8318067.html"
+    }
+   ],
+   "etudes_du_panier": [
+    {
+     "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+     "media": "Journal du Geek",
+     "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+     "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+    },
+    {
+     "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+     "media": "CNIL",
+     "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+     "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+    },
+    {
+     "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+     "media": "Leptidigital",
+     "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+     "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+    }
+   ]
+  },
+  {
+   "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+   "phase": "avant",
+   "dans_jours": 9,
+   "dates": "du 2026-12-17 au 2026-12-20",
+   "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+   "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
+   "phase": "avant",
+   "dans_jours": 17,
+   "dates": "du 2026-12-25 au 2026-12-31",
+   "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
+   "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  }
+ ]
+}
