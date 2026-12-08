@@ -8,7 +8,7 @@
       orage       plusieurs mesures en échec ;
       inconnu     aucune mesure ce jour-là ;
   - les coupures : de la première mesure en échec à la première mesure réussie qui suit.
-    La sonde passe environ une fois par heure : une coupure a pu être plus courte que la plage affichée.
+    La sonde passe environ toutes les dix minutes : une coupure a pu être plus courte que la plage affichée.
 
 Rien n'est déduit au-delà des mesures. Le texte de la lettre (iris/plus.json) est écrit par la rédaction.
 """
@@ -101,7 +101,7 @@ def calculer(lignes: list[dict], maintenant: datetime, jours: int = 14, suivis: 
         sortie_jours.append({"date": d.isoformat(), "etat": pire, "fournisseurs": etats})
     return {"genere_le": maintenant.isoformat(timespec="seconds"), "suivis": {f: NOMS.get(f, f) for f in suivis},
             "jours": sortie_jours, "coupures": sorted(coupures, key=lambda c: c["debut"]),
-            "methode": "Veille de la sonde Iris, environ une mesure par heure et par fournisseur. Une coupure va de la "
+            "methode": "Veille de la sonde Iris, environ une mesure toutes les dix minutes par fournisseur. Une coupure va de la "
                        "première mesure en échec à la première mesure réussie : elle a pu être plus courte."}
 
 
