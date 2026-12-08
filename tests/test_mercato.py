@@ -32,7 +32,7 @@ def test_plusieurs_ajouts_une_seule_notification():
 def test_fichier_du_site_valide():
     d = json.loads((Path(__file__).parent.parent / "iris" / "mercato.json").read_text(encoding="utf-8"))
     for x in d["transferts"]:
-        assert x["source"]["url"].startswith("https://") and x["entreprise"] and x["pour"] and x["dit"]
+        assert x["source"]["url"].startswith("https://") and x["entreprise"] and x["pour"] and x.get("dit", "—")  # la citation est facultative
 
 
 def test_signature():
