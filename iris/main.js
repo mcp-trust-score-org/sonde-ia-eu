@@ -1823,7 +1823,9 @@ function bilanMercato(tous, jour = new Date()) {
   </section>`;
 }
 function rendreMercato(d, complet = false) {
-  const t = (d && d.transferts) || [];
+  // Du plus récent au plus ancien : mois du mouvement, puis date de l'annonce (l'ordre du fichier ne compte pas).
+  const t = [...((d && d.transferts) || [])].sort((a, b) =>
+    String(b.date || "").localeCompare(String(a.date || "")) || dateMouvement(b).localeCompare(dateMouvement(a)));
   if (!t.length) return "";
   const maj = d.mis_a_jour ? new Date(d.mis_a_jour + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : "";
   return `${complet ? '<div class="mxc-filigrane" aria-hidden="true"></div>' : `<div class="mx-image" role="img" aria-label="Une main robotique déplace un pion sur un échiquier"></div>`}
