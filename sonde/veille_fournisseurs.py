@@ -66,6 +66,27 @@ CRITERES = {
     "api_standard": ("Réversibilité (format d'appel)", r"\bopenai[- ]compatib\w*|\bcompatible (avec )?(l.)?api (d.)?openai\b|"
                                                        r"\bopenai api compatib\w*|\bdrop-in replacement\b"),
 }
+# Jamais dans IRIS : les contenus payés par une marque (« partner content », publi-rédactionnel) et les faits
+# divers (la charte). Repérés à l'adresse de la page ou au titre.
+SPONSORISE_URL = (r"partner-content|sponsored|/sponsor|brandvoice|brand-studio|paid-content|paidpost|advertorial|"
+                  r"publi-?redactionnel|contenu-sponsorise|contenu-partenaire|/partenaire")
+SPONSORISE_TITRE = r"\bsponsored\b|\bsponsoris\w*|\bpubli-?redactionnel\b|\ben partenariat avec\b|\bbrought to you by\b|\bpromoted\b"
+FAITS_DIVERS = (r"\bshooting\w*|\bfusillade\w*|\bmeurtre\w*|\bmurder\w*|\bsuicid\w*|\btue\w? |\bkilled\b|\bdeaths?\b|"
+                r"\bdeces\b|\bmort (de|d.un|d.une)\b|\battentat\w*|\bagression\w*|\bviol\b|\brape\b|\bkidnap\w*|\benlevement\w*|"
+                r"\bhomicide\w*|\bterroris\w*|\bmassacre\w*|\bstabbing\b")
+
+
+def hors_charte(article: dict) -> str | None:
+    """« sponsorisé » ou « fait divers » si l'article n'a pas sa place dans IRIS, sinon None."""
+    url = (article.get("url") or "").lower()
+    titre = _plat(article.get("titre") or "")
+    if re.search(SPONSORISE_URL, url) or re.search(SPONSORISE_TITRE, titre):
+        return "sponsorisé"
+    if re.search(FAITS_DIVERS, titre + " "):
+        return "fait divers"
+    return None
+
+
 # Fournisseurs du comparateur absents de la liste du mercato.
 EN_PLUS = {"Cloud Temple": r"\bcloud temple\b", "STACKIT": r"\bstackit\b"}
 
@@ -136,7 +157,7 @@ def analyser(article: dict) -> dict | None:
     """Un article → une annonce candidate pour Côté fournisseurs (ou None)."""
     titre_brut = article.get("titre") or ""
     titre = _plat(titre_brut)
-    if not titre or re.search(HORS_SUJET, titre):
+    if not titre or re.search(HORS_SUJET, titre) or hors_charte(article):
         return None
     fz = [n for n, m in _motifs_fournisseurs().items() if re.search(m, titre, re.I)]
     if not fz:
@@ -183,7 +204,7 @@ def pistes_comparateur(articles: list[dict], comparateur: dict) -> list[dict]:
     pistes, vus = [], set()
     for a in articles:
         titre = _plat(a.get("titre") or "")
-        if not titre or re.search(HORS_SUJET, titre) or a.get("url") in vus:
+        if not titre or re.search(HORS_SUJET, titre) or hors_charte(a) or a.get("url") in vus:
             continue
         qui = [n for n, m in evalues.items() if re.search(m, titre, re.I)]
         if not qui:
