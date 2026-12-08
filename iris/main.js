@@ -1990,11 +1990,14 @@ function cpAnnonce(f, annonces, jour = new Date()) {
     .sort((p, q) => p.j - q.j)[0] || null;
 }
 const pct = (x) => String(Math.round(x * 10) / 10).replace(".", ",") + " %";
-function cpChaleur(v, risque) { // 0 → crème, 100 → jaune franc (or foncé pour un risque)
+// Trois couleurs, comme un feu : jaune de 80 à 100 (l'entreprise garde la main), orange de 50 à 79, rouge
+// sous 50. Pour un risque, c'est l'inverse : 0 à 20 jaune, 21 à 50 orange, plus de 50 rouge.
+function cpNiveauCouleur(v, risque) {
   if (v == null) return "";
-  const n = Math.max(0, Math.min(100, v)) / 100;
-  return ` style="background:rgba(${risque ? "230,170,0" : "255,204,0"},${(0.08 + n * 0.82).toFixed(2)})"`;
+  const n = risque ? 100 - v : v;
+  return n >= 80 ? "cp-c-jaune" : n >= 50 ? "cp-c-orange" : "cp-c-rouge";
 }
+function cpChaleur(v, risque) { const c = cpNiveauCouleur(v, risque); return c ? ` class="${c}"` : ""; }
 function cpNiveau(n) { return n === 2 ? '<span class="cp-niv cp-niv-h">Élevé</span>' : n === 1 ? '<span class="cp-niv cp-niv-m">Moyen</span>' : n === 0 ? '<span class="cp-niv cp-niv-b">Faible</span>' : '<span class="cp-gris">Non mesuré</span>'; }
 const CP_INFO = '<svg class="cp-i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7"/><path d="M8 7v4.5M8 4.6v.1"/></svg>';
 function rendreMatrices(liste, meteo, annonces, jour = new Date(), seulement = "") {
@@ -2004,10 +2007,10 @@ function rendreMatrices(liste, meteo, annonces, jour = new Date(), seulement = "
     .sort((p, q) => (q.n.global ?? -1) - (p.n.global ?? -1) || (q.fi ?? 0) - (p.fi ?? 0));
   const cell = (v) => `<td${cpChaleur(v)}>${v == null ? '<span class="cp-gris">—</span>' : v}</td>`;
   const titre = (t, s, aide) => `<h3 class="cp-btitre">${t} <span aria-hidden="true"></span></h3><p class="cp-bsous">${s} <span class="cp-aide" tabindex="0" title="${htmlSur(aide)}">${CP_INFO}</span></p>`;
-  const eval_ = `<section class="cp-bloc cp-eval">${titre("Matrice d'évaluation", "Note de 0 à 100 par critère : plus c'est jaune, plus l'entreprise garde la main.",
+  const eval_ = `<section class="cp-bloc cp-eval">${titre("Matrice d'évaluation", "Note de 0 à 100 par critère. <span class=\"cp-leg cp-c-jaune\">80 à 100</span> l'entreprise garde la main · <span class=\"cp-leg cp-c-orange\">50 à 79</span> · <span class=\"cp-leg cp-c-rouge\">moins de 50</span>",
     "Données en Europe : 100 par défaut ou au choix de la région, 50 sur demande ou plus cher, 0 sinon. Lois étrangères : 100 pour une société européenne, 0 si le Cloud Act ou une loi chinoise peut s'appliquer. Réversibilité : 50 pour des modèles ouverts, 50 pour un format d'appel standard. Score global : moyenne des trois. Fiabilité : disponibilité mesurée par la sonde IRIS sur 30 jours, montrée à part.")}
     <div class="cp-defile"><table class="cp-table"><thead><tr><th scope="col">Fournisseur</th><th scope="col">Données<br/>en Europe</th><th scope="col">Lois<br/>étrangères</th><th scope="col">Réversi-<br/>bilité</th><th scope="col">Fiabilité<br/>(30 j)</th><th scope="col" class="cp-noir">Score<br/>global</th></tr></thead>
-    <tbody>${lignes.map(({ f, n, fi }) => `<tr>${nom(f)}${cell(n.donnees)}${cell(n.loi)}${cell(n.partir)}<td${fi == null ? "" : cpChaleur(Math.max(0, (fi - 99) * 100))}>${fi == null ? '<span class="cp-gris">—</span>' : pct(fi)}</td><td class="cp-noir">${n.global ?? "—"}</td></tr>`).join("")}</tbody></table></div></section>`;
+    <tbody>${lignes.map(({ f, n, fi }) => `<tr>${nom(f)}${cell(n.donnees)}${cell(n.loi)}${cell(n.partir)}<td${fi == null ? "" : cpChaleur(Math.max(0, (fi - 99) * 100))}>${fi == null ? '<span class="cp-gris">—</span>' : pct(fi)}</td><td class="cp-noir ${cpNiveauCouleur(n.global)}">${n.global ?? "—"}</td></tr>`).join("")}</tbody></table></div></section>`;
   if (seulement === "eval") return eval_;
 
   const risques = lignes.map(({ f, n, fi }) => {
@@ -2016,10 +2019,10 @@ function rendreMatrices(liste, meteo, annonces, jour = new Date(), seulement = "
     const ok = r.filter((x) => x != null);
     return { f, r, global: ok.length ? Math.round(ok.reduce((a, b) => a + b, 0) / ok.length) : null };
   }).sort((p, q) => (q.global ?? -1) - (p.global ?? -1));
-  const risque = `<section class="cp-bloc cp-risques">${titre("Matrice des risques", "Exposition par type de risque (0 à 100) : plus c'est foncé, plus c'est risqué.",
+  const risque = `<section class="cp-bloc cp-risques">${titre("Matrice des risques", "Exposition par type de risque, de 0 à 100. <span class=\"cp-leg cp-c-jaune\">0 à 20</span> faible · <span class=\"cp-leg cp-c-orange\">21 à 50</span> · <span class=\"cp-leg cp-c-rouge\">plus de 50</span> élevé",
     "Juridique : une loi étrangère peut s'appliquer (100). Données : elles peuvent sortir d'Europe (100, ou 50 si l'option est payante ou réservée). Dépendance : ni modèle ouvert ni format standard (100), un seul des deux (50). Panne : 100 − disponibilité mesurée, ×100 (99 % → 100, 99,9 % → 10). Risque global : moyenne des risques connus.")}
     <div class="cp-defile"><table class="cp-table"><thead><tr><th scope="col">Fournisseur</th><th scope="col">Juridique</th><th scope="col">Données</th><th scope="col">Dépendance</th><th scope="col">Panne</th><th scope="col" class="cp-noir">Risque<br/>global</th></tr></thead>
-    <tbody>${risques.map(({ f, r, global }) => `<tr>${nom(f)}${r.map((x) => `<td${cpChaleur(x, 1)}>${x == null ? '<span class="cp-gris">—</span>' : x}</td>`).join("")}<td class="cp-noir">${global ?? "—"}</td></tr>`).join("")}</tbody></table></div></section>`;
+    <tbody>${risques.map(({ f, r, global }) => `<tr>${nom(f)}${r.map((x) => `<td${cpChaleur(x, 1)}>${x == null ? '<span class="cp-gris">—</span>' : x}</td>`).join("")}<td class="cp-noir ${cpNiveauCouleur(global, 1)}">${global ?? "—"}</td></tr>`).join("")}</tbody></table></div></section>`;
 
   const passe = `<section class="cp-bloc cp-passage">${titre("Matrice de passage", "Changer de fournisseur sans réécrire son code.",
     "Direct : les deux fournisseurs annoncent un format d'appel compatible OpenAI, le code change peu. À adapter : l'un des deux ne l'annonce pas, le code doit être modifié. Reprendre ses données reste à vérifier dans chaque contrat.")}

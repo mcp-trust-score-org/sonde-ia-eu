@@ -1760,3 +1760,18 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 }
 .cp-rapport .cp-choix label, .cp-rapport .cp-choix select { width: auto; max-width: 100%; }
 .cp-rapport .cp-choix { flex-wrap: wrap; width: auto; } .cp-rapport .cp-choix label { flex: 0 0 auto; }
+
+/* Les couleurs des matrices (8/12) : jaune, orange, rouge, comme un feu. */
+.cp-rapport .cp-table td.cp-c-jaune, .cp-leg.cp-c-jaune { background: #FFEB9E !important; }
+.cp-rapport .cp-table td.cp-c-orange, .cp-leg.cp-c-orange { background: #FCD3A4 !important; }
+.cp-rapport .cp-table td.cp-c-rouge, .cp-leg.cp-c-rouge { background: #F7B9B3 !important; }
+.cp-rapport .cp-table td.cp-noir.cp-c-jaune, .cp-rapport .cp-table td.cp-noir.cp-c-orange, .cp-rapport .cp-table td.cp-noir.cp-c-rouge { font-weight: 800; box-shadow: inset 2px 0 0 rgba(10,10,10,.55); }
+.cp-rapport .cp-table td { border-color: rgba(10, 10, 10, .08); }
+.cp-leg { display: inline-block; padding: 0 6px; border-radius: 3px; font-weight: 600; color: #0A0A0A; font-size: 12.5px; }
+/* Le surtitre, comme celui du mercato. */
+.cp-rapport .cf-sur { margin: 0 0 14px; font-family: inherit; font-stretch: normal; font-size: 13px; font-weight: 500; letter-spacing: .02em; color: inherit; }
+.cp-rapport .cf-sur span { width: 22px; height: 3px; }
+.cp-rapport .cp-risques .cp-table td.cp-noir.cp-c-jaune { background: #FFEB9E !important; }
+.cp-rapport .cp-risques .cp-table td.cp-noir.cp-c-orange { background: #FCD3A4 !important; }
+.cp-rapport .cp-risques .cp-table td.cp-noir.cp-c-rouge { background: #F7B9B3 !important; }
+.cp-rapport .cp-direct { background: #FFEB9E; }
