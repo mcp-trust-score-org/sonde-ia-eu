@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-08T16:22:27+00:00",
+ "genere_le": "2026-12-08T17:22:10+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -26,6 +26,26 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-uyxfli4eltgp",
+   "titre": "Cloudflare : Access Configuration Update Delays",
+   "type": "incident_amont",
+   "debut": "2026-12-08T17:20+00:00",
+   "fin": null,
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp",
+     "titre": "Access Configuration Update Delays"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-bo4qdywxb4v1",
    "titre": "Cloudflare : Stream Subscription Update Issue",
@@ -293,12 +313,6 @@
    "debut": "2026-12-01T23:54+00:00",
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8"
-  },
-  {
-   "titre": "Cloudflare : Network Performance Issues in Eastern North America",
-   "debut": "2026-12-01T17:03+00:00",
-   "raison": "localisé hors de nos zones",
-   "url": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv"
   }
  ]
 }
