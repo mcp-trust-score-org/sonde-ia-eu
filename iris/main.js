@@ -424,7 +424,10 @@ try { savedPlan = localStorage.getItem("iris-plan") || "standard"; } catch (e) {
 setPlan(savedPlan);
 
 /* ---------- Navigation par onglets (hash) ---------- */
-const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "fournisseurs", "comparateur", "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide"];
+// « Sur qui compter ? » est retiré du site le 8/12/2026 (choix de la rédaction). Données et code restent :
+// pour le remettre, passer COMPARATEUR_ACTIF à true (le lien du menu et la page reviennent).
+const COMPARATEUR_ACTIF = false;
+const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "fournisseurs", ...(COMPARATEUR_ACTIF ? ["comparateur"] : []), "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide"];
 // Les trois familles d'Iris (et le compte) : sert au menu du téléphone, qui ne montre que la famille ouverte.
 const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte", fournisseurs: "raconte", comparateur: "raconte",
   meteo: "anticipe", alertes: "anticipe", indicateurs: "anticipe", rapports: "anticipe", talk: "anticipe",
@@ -2205,6 +2208,10 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
   }).catch(() => { el.innerHTML = '<p class="muted">Aucune annonce pour l\'instant.</p>'; });
 })();
 (function comparateur() {
+  if (!COMPARATEUR_ACTIF) {   // retiré : ni lien dans le menu, ni page, ni chargement des données
+    document.querySelectorAll('[data-view="comparateur"]').forEach((n) => n.remove());
+    return;
+  }
   const grille = document.getElementById("cp-grille");
   if (!grille) return;
   let tout = [], meteo = null, annonces = null;
