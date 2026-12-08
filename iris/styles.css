@@ -1822,3 +1822,19 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 #mercato-complet .mx-corps { position: relative; z-index: 1; }
 #mercato-complet .mxc-fermer { z-index: 2; }
 @media (max-width: 520px) { .mxc-filigrane { width: 420px; height: 400px; right: -140px; top: 40px; } }
+
+/* Le texte du bouton du mercato, bien au milieu (8/12) */
+.mxb-bouton { justify-content: center; text-align: center; line-height: 1; padding-left: 30px; padding-right: 30px; }
+.mxb-bouton svg { flex: none; margin-right: -2px; }
+.mbi-seg small { margin-left: 4px; font-size: 12px; opacity: .75; }
+.mbi-mois { gap: 8px; }
+.mbi-col small { font-size: 11px; }
+.mbi-leg-barre { display: none; }
+@media (max-width: 520px) {
+  .mbi-seg-nom, .mbi-seg small { display: none; }
+  .mbi-seg { justify-content: center; }
+  .mbi-leg-barre { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+  .mbi-mois { gap: 3px; }
+  .mbi-col small { font-size: 9.5px; letter-spacing: -.02em; }
+  .mbi-pile { max-width: 22px; }
+}

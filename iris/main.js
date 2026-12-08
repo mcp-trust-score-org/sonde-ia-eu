@@ -1749,29 +1749,38 @@ function fournisseurDuPour(p) {
   nom = nom.trim().replace(/^Mistral AI$/, "Mistral");
   return nom;
 }
-function bilanMercato(t) {
+function bilanMercato(tous, jour = new Date()) {
+  // Le bilan de l'année en cours (en janvier, tant que l'année est vide : celui de l'année d'avant).
+  let annee = jour.getFullYear();
+  const deLAnnee = (a) => tous.filter((x) => String(x.date || dateMouvement(x)).startsWith(String(a)));
+  if (deLAnnee(annee).length < 3 && deLAnnee(annee - 1).length >= 3) annee -= 1;
+  const t = deLAnnee(annee);
   if (t.length < 3) return "";
+  const debut = t.map((x) => String(x.date || dateMouvement(x)).slice(0, 7)).sort()[0];
+  const depuis = debut && !debut.endsWith("-01")
+    ? `, depuis ${new Date(debut + "-15T12:00").toLocaleDateString("fr-FR", { month: "long" })}` : "";
+  const pc = (n) => Math.round((n / t.length) * 100) + " %";
   const orig = (x) => (ORIGINES.some(([k]) => k === x.pour_origine) ? x.pour_origine : "autre");
   // 1. Vers où
   const parOrig = {}; t.forEach((x) => { parOrig[orig(x)] = (parOrig[orig(x)] || 0) + 1; });
   const barre = ORIGINES.filter(([k]) => parOrig[k]).map(([k, nom]) =>
-    `<span class="mbi-seg mbi-${k}" style="flex:${parOrig[k]}"><b>${parOrig[k]}</b> ${nom}</span>`).join("");
+    `<span class="mbi-seg mbi-${k}" style="flex:${parOrig[k]}"><b>${pc(parOrig[k])}</b> <span class="mbi-seg-nom">${nom}</span>${parOrig[k] / t.length >= 0.2 ? ` <small>(${parOrig[k]})</small>` : ""}</span>`).join("");
   // 2. Qui gagne, qui perd
   const solde = {};
   const ajoute = (n, cle) => { if (!n || /mod[eè]les lou[eé]s/i.test(n)) return; solde[n] = solde[n] || { gagne: 0, perd: 0 }; solde[n][cle]++; };
   t.forEach((x) => { ajoute(fournisseurDuPour(x.pour), "gagne"); (x.quitte || []).forEach((q) => ajoute(String(q).replace(/^Mistral AI$/, "Mistral"), "perd")); });
-  // Les 8 fournisseurs les plus concernés (arrivées + départs), puis du plus gagnant au plus perdant.
-  const lignes = Object.entries(solde).sort((a, b) => (b[1].gagne + b[1].perd) - (a[1].gagne + a[1].perd)).slice(0, 8)
-    .sort((a, b) => (b[1].gagne - b[1].perd) - (a[1].gagne - a[1].perd) || b[1].gagne - a[1].gagne);
+  // Les 14 fournisseurs les plus concernés (arrivées + départs), du plus choisi au moins choisi.
+  const lignes = Object.entries(solde).sort((a, b) => (b[1].gagne + b[1].perd) - (a[1].gagne + a[1].perd)).slice(0, 14)
+    .sort((a, b) => b[1].gagne - a[1].gagne || a[1].perd - b[1].perd || a[0].localeCompare(b[0], "fr"));
   const max = Math.max(1, ...lignes.map(([, v]) => Math.max(v.gagne, v.perd)));
   const qui = lignes.map(([n, v]) => `<div class="mbi-l"><span class="mbi-perd">${v.perd ? `<i style="width:${(v.perd / max) * 100}%"></i><em>−${v.perd}</em>` : ""}</span>
       <span class="mbi-nom">${htmlSur(n)}</span><span class="mbi-gagne">${v.gagne ? `<i style="width:${(v.gagne / max) * 100}%"></i><em>+${v.gagne}</em>` : ""}</span></div>`).join("");
-  // 3. Mois par mois : les 6 derniers mois, sans trou (un mois sans mouvement compte aussi)
+  // 3. Mois par mois : de janvier au dernier mois de l'année, sans trou (un mois sans mouvement compte aussi)
   const parMois = {};
   t.forEach((x) => { const m = String(x.date || dateMouvement(x)).slice(0, 7); if (m.length === 7) { parMois[m] = parMois[m] || {}; parMois[m][orig(x)] = (parMois[m][orig(x)] || 0) + 1; } });
   const dernier = Object.keys(parMois).sort().pop();
   const mois = [];
-  if (dernier) for (let i = 5; i >= 0; i--) { const j = new Date(dernier + "-15T12:00"); j.setMonth(j.getMonth() - i); mois.push(j.toISOString().slice(0, 7)); }
+  if (dernier) for (let m = 1; m <= Number(dernier.slice(5, 7)); m++) mois.push(`${annee}-${String(m).padStart(2, "0")}`);
   mois.forEach((m) => { parMois[m] = parMois[m] || {}; });
   const hautMax = Math.max(1, ...mois.map((m) => Object.values(parMois[m]).reduce((a, b) => a + b, 0)));
   const colonnes = mois.map((m) => {
@@ -1781,10 +1790,11 @@ function bilanMercato(t) {
     return `<div class="mbi-col${tot ? "" : " mbi-vide"}"><b>${tot}</b><span class="mbi-pile" style="height:${(tot / hautMax) * 100}%">${pile}</span><small>${nom}</small></div>`;
   }).join("");
   return `<section class="mbi" aria-label="Le bilan du mercato en graphiques">
-    <p class="mbi-sur">Le bilan <span aria-hidden="true"></span></p>
-    <div class="mbi-bloc"><h3>Vers où vont les entreprises</h3><p class="mbi-sous">Origine des modèles choisis, sur ${t.length} mouvements.</p><div class="mbi-barre">${barre}</div></div>
+    <p class="mbi-sur">Le bilan ${annee}${depuis} <span aria-hidden="true"></span></p>
+    <div class="mbi-bloc"><h3>Vers où vont les entreprises</h3><p class="mbi-sous">Origine des modèles choisis, sur ${t.length} mouvements (entre parenthèses, leur nombre).</p><div class="mbi-barre">${barre}</div>
+      <p class="mbi-leg mbi-leg-barre">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n} (${parOrig[k]})</span>`).join("")}</p></div>
     <div class="mbi-bloc"><h3>Qui gagne, qui perd</h3><p class="mbi-sous">Entreprises arrivées <span class="mbi-pt mbi-pt-g"></span> et parties <span class="mbi-pt mbi-pt-p"></span>, par fournisseur.</p><div class="mbi-qui">${qui}</div></div>
-    <div class="mbi-bloc"><h3>Mois par mois</h3><p class="mbi-sous">Nombre de mouvements, par origine du modèle choisi.</p><div class="mbi-mois">${colonnes}</div>
+    <div class="mbi-bloc"><h3>Mois par mois</h3><p class="mbi-sous">Nombre de mouvements par mois en ${annee}, par origine du modèle choisi.</p><div class="mbi-mois">${colonnes}</div>
       <p class="mbi-leg">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n}</span>`).join("")}</p></div>
   </section>`;
 }
