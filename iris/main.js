@@ -1795,8 +1795,7 @@ function rendreMercato(d, complet = false) {
   return `${complet ? '<div class="mxc-filigrane" aria-hidden="true"></div>' : `<div class="mx-image" role="img" aria-label="Une main robotique déplace un pion sur un échiquier"></div>`}
     <div class="mx-corps">
     <p class="mx-titre"${complet ? ' id="mxc-titre"' : ""}>Le mercato de l'IA</p>
-    ${constatMercato(t)}
-    ${complet ? bilanMercato(t) : ""}
+    ${complet ? bilanMercato(t) : constatMercato(t)}
     <p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
     <ol class="mx-list">${(complet ? t : t.slice(0, 4)).map((x) => ligneMercato(x, complet)).join("")}</ol>
     ${complet ? `<p class="mx-pied">Une entreprise, c'est une anecdote. Plusieurs, une tendance. Chaque transfert a sa source : un changement annoncé publiquement ou rapporté par un média reconnu. « Ce qu'elle dit » est ce que l'entreprise affirme, pas un fait vérifié par Iris.${maj ? ` <span>Mis à jour le ${maj}.</span>` : ""}</p>`
