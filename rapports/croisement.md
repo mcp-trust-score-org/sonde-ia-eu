@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-08T19:22:49Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-08T19:10:00Z
+Généré le 2026-12-08T20:24:33Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-08T20:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -12,7 +12,6 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 | **Aucune anomalie** | Mistral | Cloudflare : Network Performance Issues in Helsinki | 2026-12-04T00:18:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Issues with Sending Email on recent workers paid accounts | 2026-12-03T20:51:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Network Performance Issues in Dallas and Amsterdam | 2026-12-03T18:25:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
-| **Aucune anomalie** | Mistral | Cloudflare : Cloudflare Workers API Availabiity | 2026-12-01T20:20:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] - [GLOBAL] - Increased error rate for model DeepSeek v4.1 Flash 1017 | 2026-11-17T14:43:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative API] - [global] - GLM-5.3 timeouts | 2026-11-16T14:06:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
@@ -50,11 +49,6 @@ _1 événement(s) tombent hors de la période mesurée par la sonde : non crois�
 ### Cloudflare : Network Performance Issues in Dallas and Amsterdam — Mistral
 - Tag : **Aucune anomalie**
 - Mesures dans la fenêtre : 50
-- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
-
-### Cloudflare : Cloudflare Workers API Availabiity — Mistral
-- Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 5
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### [GENERATIVE API] GPT-OSS-120B model downtime — Scaleway
