@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-07T23:22:11+00:00",
+ "genere_le": "2026-12-08T00:22:07+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -137,26 +138,6 @@
      "type": "statut_fournisseur",
      "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy",
      "titre": "Cloudflare Workers API Availabiity"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-zjz0mjlrqcm1",
-   "titre": "Cloudflare : Cloudflare Workers API errors during script uploads",
-   "type": "incident_amont",
-   "debut": "2026-11-30T23:31+00:00",
-   "fin": "2026-11-30T23:47+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
-     "titre": "Cloudflare Workers API errors during script uploads"
     }
    ],
    "source_auto": "cloudflare",
@@ -331,14 +312,5 @@
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu"
   }
- ],
- "tri_presse": {
-  "articles": 0,
-  "sans_acteur": 0,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
