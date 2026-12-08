@@ -293,6 +293,9 @@ def veiller(conf: dict, racine: Path, articles: list[dict], client: httpx.Client
         # 3. Sur qui compter ? : la presse à chaque passage, les sources une fois par semaine
         cmp_chemin = public / "comparateur-veille.json"
         cmp_avant = _charger(cmp_chemin)
+        actif = v.get("comparateur_actif", True)   # la rubrique peut être retirée du site (config)
+        if not actif:
+            comparateur = {}
         cmp = {"pistes": pistes_comparateur(articles, comparateur)[: v.get("max_pistes", 10)],
                "derniere_relecture": cmp_avant.get("derniere_relecture"),
                "a_reverifier": cmp_avant.get("a_reverifier") or [], "illisibles": cmp_avant.get("illisibles") or [],
@@ -301,7 +304,9 @@ def veiller(conf: dict, racine: Path, articles: list[dict], client: httpx.Client
             ecart = maintenant - datetime.fromisoformat(cmp["derniere_relecture"]) if cmp["derniere_relecture"] else None
         except ValueError:
             ecart = None
-        if forcer_comparateur or ecart is None or ecart >= timedelta(days=v.get("relecture_jours", 7)) - timedelta(hours=6):
+        if not actif:
+            cmp.update(a_reverifier=[], illisibles=[])
+        elif forcer_comparateur or ecart is None or ecart >= timedelta(days=v.get("relecture_jours", 7)) - timedelta(hours=6):
             a_rev, illisibles, sources = [], [], {}
             for f in comparateur.get("fournisseurs") or []:
                 for s in f.get("sources") or []:
