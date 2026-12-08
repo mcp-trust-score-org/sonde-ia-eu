@@ -1737,14 +1737,66 @@ function constatMercato(t) {
   const [orig, nb] = Object.entries(parOrigine).sort((a, b) => b[1] - a[1])[0] || [];
   return nb > 1 && noms[orig] ? `<p class="mx-constat"><b>${nb} mouvements sur ${t.length}</b> vont vers des modèles ${noms[orig]}.</p>` : "";
 }
+/* ---------- Le bilan du mercato en graphiques (tableau complet) ----------
+   Trois graphiques simples, calculés sur iris/mercato.json : vers où vont les entreprises (origine des modèles
+   choisis), qui gagne et qui perd (arrivées et départs par fournisseur), et le rythme mois par mois.
+   Des comptes, pas des pourcentages : avec une douzaine de mouvements, un pourcentage ferait croire à une mesure. */
+const ORIGINES = [["usa", "États-Unis"], ["europe", "Europe"], ["chine", "Chine"], ["autre", "Autre"]];
+function fournisseurDuPour(p) {
+  const s = String(p || "");
+  const m = s.match(/\(([^)]*)\)/);
+  let nom = m && m[1].includes(",") ? m[1].split(",")[0] : s.replace(/\s*\(.*$/, "");
+  nom = nom.trim().replace(/^Mistral AI$/, "Mistral");
+  return nom;
+}
+function bilanMercato(t) {
+  if (t.length < 3) return "";
+  const orig = (x) => (ORIGINES.some(([k]) => k === x.pour_origine) ? x.pour_origine : "autre");
+  // 1. Vers où
+  const parOrig = {}; t.forEach((x) => { parOrig[orig(x)] = (parOrig[orig(x)] || 0) + 1; });
+  const barre = ORIGINES.filter(([k]) => parOrig[k]).map(([k, nom]) =>
+    `<span class="mbi-seg mbi-${k}" style="flex:${parOrig[k]}"><b>${parOrig[k]}</b> ${nom}</span>`).join("");
+  // 2. Qui gagne, qui perd
+  const solde = {};
+  const ajoute = (n, cle) => { if (!n || /mod[eè]les lou[eé]s/i.test(n)) return; solde[n] = solde[n] || { gagne: 0, perd: 0 }; solde[n][cle]++; };
+  t.forEach((x) => { ajoute(fournisseurDuPour(x.pour), "gagne"); (x.quitte || []).forEach((q) => ajoute(String(q).replace(/^Mistral AI$/, "Mistral"), "perd")); });
+  // Les 8 fournisseurs les plus concernés (arrivées + départs), puis du plus gagnant au plus perdant.
+  const lignes = Object.entries(solde).sort((a, b) => (b[1].gagne + b[1].perd) - (a[1].gagne + a[1].perd)).slice(0, 8)
+    .sort((a, b) => (b[1].gagne - b[1].perd) - (a[1].gagne - a[1].perd) || b[1].gagne - a[1].gagne);
+  const max = Math.max(1, ...lignes.map(([, v]) => Math.max(v.gagne, v.perd)));
+  const qui = lignes.map(([n, v]) => `<div class="mbi-l"><span class="mbi-perd">${v.perd ? `<i style="width:${(v.perd / max) * 100}%"></i><em>−${v.perd}</em>` : ""}</span>
+      <span class="mbi-nom">${htmlSur(n)}</span><span class="mbi-gagne">${v.gagne ? `<i style="width:${(v.gagne / max) * 100}%"></i><em>+${v.gagne}</em>` : ""}</span></div>`).join("");
+  // 3. Mois par mois : les 6 derniers mois, sans trou (un mois sans mouvement compte aussi)
+  const parMois = {};
+  t.forEach((x) => { const m = String(x.date || dateMouvement(x)).slice(0, 7); if (m.length === 7) { parMois[m] = parMois[m] || {}; parMois[m][orig(x)] = (parMois[m][orig(x)] || 0) + 1; } });
+  const dernier = Object.keys(parMois).sort().pop();
+  const mois = [];
+  if (dernier) for (let i = 5; i >= 0; i--) { const j = new Date(dernier + "-15T12:00"); j.setMonth(j.getMonth() - i); mois.push(j.toISOString().slice(0, 7)); }
+  mois.forEach((m) => { parMois[m] = parMois[m] || {}; });
+  const hautMax = Math.max(1, ...mois.map((m) => Object.values(parMois[m]).reduce((a, b) => a + b, 0)));
+  const colonnes = mois.map((m) => {
+    const tot = Object.values(parMois[m]).reduce((a, b) => a + b, 0);
+    const pile = ORIGINES.filter(([k]) => parMois[m][k]).map(([k]) => `<i class="mbi-${k}" style="flex:${parMois[m][k]}"></i>`).join("");
+    const nom = new Date(m + "-15T12:00").toLocaleDateString("fr-FR", { month: "short" }).replace(".", "");
+    return `<div class="mbi-col${tot ? "" : " mbi-vide"}"><b>${tot}</b><span class="mbi-pile" style="height:${(tot / hautMax) * 100}%">${pile}</span><small>${nom}</small></div>`;
+  }).join("");
+  return `<section class="mbi" aria-label="Le bilan du mercato en graphiques">
+    <p class="mbi-sur">Le bilan <span aria-hidden="true"></span></p>
+    <div class="mbi-bloc"><h3>Vers où vont les entreprises</h3><p class="mbi-sous">Origine des modèles choisis, sur ${t.length} mouvements.</p><div class="mbi-barre">${barre}</div></div>
+    <div class="mbi-bloc"><h3>Qui gagne, qui perd</h3><p class="mbi-sous">Entreprises arrivées <span class="mbi-pt mbi-pt-g"></span> et parties <span class="mbi-pt mbi-pt-p"></span>, par fournisseur.</p><div class="mbi-qui">${qui}</div></div>
+    <div class="mbi-bloc"><h3>Mois par mois</h3><p class="mbi-sous">Nombre de mouvements, par origine du modèle choisi.</p><div class="mbi-mois">${colonnes}</div>
+      <p class="mbi-leg">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n}</span>`).join("")}</p></div>
+  </section>`;
+}
 function rendreMercato(d, complet = false) {
   const t = (d && d.transferts) || [];
   if (!t.length) return "";
   const maj = d.mis_a_jour ? new Date(d.mis_a_jour + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : "";
-  return `${complet ? "" : `<div class="mx-image" role="img" aria-label="Une main robotique déplace un pion sur un échiquier"></div>`}
+  return `${complet ? '<div class="mxc-filigrane" aria-hidden="true"></div>' : `<div class="mx-image" role="img" aria-label="Une main robotique déplace un pion sur un échiquier"></div>`}
     <div class="mx-corps">
     <p class="mx-titre"${complet ? ' id="mxc-titre"' : ""}>Le mercato de l'IA</p>
     ${constatMercato(t)}
+    ${complet ? bilanMercato(t) : ""}
     <p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
     <ol class="mx-list">${(complet ? t : t.slice(0, 4)).map((x) => ligneMercato(x, complet)).join("")}</ol>
     ${complet ? `<p class="mx-pied">Une entreprise, c'est une anecdote. Plusieurs, une tendance. Chaque transfert a sa source : un changement annoncé publiquement ou rapporté par un média reconnu. « Ce qu'elle dit » est ce que l'entreprise affirme, pas un fait vérifié par Iris.${maj ? ` <span>Mis à jour le ${maj}.</span>` : ""}</p>`

@@ -1775,3 +1775,50 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .cp-rapport .cp-risques .cp-table td.cp-noir.cp-c-orange { background: #FCD3A4 !important; }
 .cp-rapport .cp-risques .cp-table td.cp-noir.cp-c-rouge { background: #F7B9B3 !important; }
 .cp-rapport .cp-direct { background: #FFEB9E; }
+
+
+
+/* Le bilan du mercato en graphiques (tableau complet, 8/12) */
+.mbi { margin: 18px 0 18px; padding: 16px 0 4px; border-top: 1.4px solid #111; border-bottom: 1px solid #DDD4C4; }
+.mbi-sur { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; font-size: 13px; font-weight: 500; letter-spacing: .02em; text-transform: uppercase; }
+.mbi-sur span { width: 22px; height: 3px; background: #FFCC00; border-radius: 2px; }
+.mbi-bloc { margin: 0 0 18px; }
+.mbi h3 { margin: 0; font-family: "Times New Roman", Times, "Liberation Serif", serif; font-size: 19px; font-weight: 700; color: #111; }
+.mbi-sous { margin: 2px 0 9px; font-size: 12.5px; color: #5E574D; }
+.mbi-usa { background: #3A3631; color: #FFFFFF; }
+.mbi-europe { background: #FFCC00; color: #111; }
+.mbi-chine { background: #F2A39C; color: #111; }
+.mbi-autre { background: #D9D1C2; color: #111; }
+.mbi-barre { display: flex; gap: 2px; height: 38px; border-radius: 6px; overflow: hidden; }
+.mbi-seg { display: flex; align-items: center; padding: 0 10px; font-size: 13px; white-space: nowrap; overflow: hidden; }
+.mbi-seg b { font-size: 17px; margin-right: 5px; }
+.mbi-qui { display: grid; gap: 5px; }
+.mbi-l { display: grid; grid-template-columns: 1fr 150px 1fr; align-items: center; gap: 8px; font-size: 13px; }
+.mbi-nom { text-align: center; font-family: "Times New Roman", Times, "Liberation Serif", serif; font-weight: 700; font-size: 15px; line-height: 1.15; }
+.mbi-perd, .mbi-gagne { position: relative; display: flex; align-items: center; height: 20px; }
+.mbi-perd { justify-content: flex-end; }
+.mbi-perd i, .mbi-gagne i { display: block; height: 100%; border-radius: 3px; }
+.mbi-perd i { background: #F2A39C; }
+.mbi-gagne i { background: #FFCC00; }
+.mbi-perd em, .mbi-gagne em { font-style: normal; font-weight: 700; font-size: 12.5px; padding: 0 6px; }
+.mbi-perd em { order: -1; }
+.mbi-pt { display: inline-block; width: 10px; height: 10px; border-radius: 2px; vertical-align: -1px; }
+.mbi-pt-g { background: #FFCC00; } .mbi-pt-p { background: #F2A39C; }
+.mbi-mois { display: flex; align-items: flex-end; gap: 14px; height: 120px; padding-top: 18px; }
+.mbi-col { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; font-size: 12px; }
+.mbi-col b { font-size: 13px; }
+.mbi-pile { width: 100%; max-width: 46px; display: flex; flex-direction: column-reverse; gap: 2px; border-radius: 4px 4px 0 0; overflow: hidden; }
+.mbi-pile i { display: block; width: 100%; }
+.mbi-col small { color: #5E574D; text-transform: capitalize; }
+.mbi-vide b { color: #B9B0A2; font-weight: 500; }
+.mbi-leg { display: flex; gap: 14px; margin: 8px 0 0; font-size: 12px; color: #5E574D; }
+.mbi-leg i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+@media (max-width: 520px) { .mbi-l { grid-template-columns: 1fr 110px 1fr; } .mbi-seg { padding: 0 6px; font-size: 12px; } }
+/* Le tableau complet du mercato, comme Côté fournisseurs : le cavalier en filigrane derrière tout. */
+#mercato-complet .mxc-cadre { overflow-x: hidden; }
+.mxc-filigrane { position: absolute; z-index: 0; top: -10px; right: -90px; width: 620px; height: 600px; pointer-events: none;
+  background: url(assets/photos/cavalier.jpg) center / cover no-repeat; opacity: .16; filter: grayscale(1) contrast(1.1);
+  -webkit-mask-image: radial-gradient(closest-side, #000 60%, transparent); mask-image: radial-gradient(closest-side, #000 60%, transparent); }
+#mercato-complet .mx-corps { position: relative; z-index: 1; }
+#mercato-complet .mxc-fermer { z-index: 2; }
+@media (max-width: 520px) { .mxc-filigrane { width: 420px; height: 400px; right: -140px; top: 40px; } }
