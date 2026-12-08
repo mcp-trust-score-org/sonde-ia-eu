@@ -280,6 +280,7 @@ fournisseurs_veille:
   max: 20                 # candidats gardés pour Côté fournisseurs
   max_pistes: 10          # articles qui pourraient changer une note du comparateur
   relecture_jours: 7      # les sources du comparateur (iris/comparateur.json) sont relues une fois par semaine
+  comparateur_actif: false   # « Sur qui compter ? » retiré du site le 8/12 : plus de relecture ni de pistes (true pour reprendre)
   # Pages officielles : une ligne nouvelle depuis le passage précédent est signalée (le premier passage ne fait
   # que noter la page). Vérifiées le 7/12 ; une page illisible pour un robot est signalée dans le fichier.
   pages:
