@@ -1,16 +1,16 @@
 {
   "_regles": "Le comparateur IRIS : des faits sur chaque fournisseur, chacun avec sa source, validés par la rédaction dans la feuille « faits à valider ». Seules les lignes « Validé par IRIS » vont ici. Pas de note d'intelligence : on évalue si une entreprise peut compter sur un fournisseur et garder la main. La fiabilité vient en direct de la sonde (champ sonde = id dans donnees/meteo.json). Lu en direct par le site.",
-  "mis_a_jour": "2026-12-03",
+  "mis_a_jour": "2026-12-08",
   "fournisseurs": [
     {
       "nom": "OpenAI",
       "siege": "États-Unis",
       "origine": "us",
-      "donnees_ue": "Oui, sur demande : projets « Europe » (eu.api.openai.com), pour les clients éligibles. +10 % sur les modèles récents.",
+      "donnees_ue": "Oui, sur demande : projets « Europe » (eu.api.openai.com), pour les clients éligibles. +10 % sur les modèles sortis depuis mars 2026.",
       "loi": "Cloud Act (société américaine)",
       "ouverts": "Oui (gpt-oss)",
       "api": "Oui (c'est la référence)",
-      "mercato": "+2 / −3",
+      "mercato": "+2 / −4",
       "remarque": "Fin de service de GPT-5 et o3 le 11 décembre (préavis de 6 mois).",
       "sources": [
         {
@@ -18,8 +18,8 @@
           "url": "https://developers.openai.com/api/docs/guides/data-residency"
         },
         {
-          "titre": "Google Cloud, modèles ouverts (gpt-oss)",
-          "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency"
+          "titre": "Google Cloud, modèles ouverts sur Vertex AI (gpt-oss)",
+          "url": "https://docs.cloud.google.com/gemini/platform/resources/data-residency"
         }
       ],
       "court": "OpenAI",
@@ -34,7 +34,7 @@
       "nom": "Google",
       "siege": "États-Unis",
       "origine": "us",
-      "donnees_ue": "Oui : Vertex AI, multi-région UE (Paris, Francfort, Pays-Bas…).",
+      "donnees_ue": "Oui : Vertex AI, multi-région UE ou régions Paris, Francfort, Pays-Bas.",
       "loi": "Cloud Act (société américaine)",
       "ouverts": "Oui (Gemma)",
       "api": "Oui (point d'accès compatible OpenAI)",
@@ -42,11 +42,11 @@
       "sources": [
         {
           "titre": "Google Cloud, résidence des données",
-          "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency"
+          "url": "https://docs.cloud.google.com/gemini/platform/resources/data-residency"
         },
         {
           "titre": "Google, compatibilité OpenAI",
-          "url": "https://ai.google.dev/gemini-api/docs/openai"
+          "url": "https://aistudio.google.com/docs/openai"
         },
         {
           "titre": "Google, conditions de Gemma",
@@ -69,7 +69,7 @@
       "loi": "Lois chinoises",
       "ouverts": "Oui",
       "api": "Oui (formats OpenAI et Anthropic)",
-      "mercato": "—",
+      "mercato": "+1",
       "remarque": "Ses modèles ouverts peuvent tourner chez un hébergeur européen : les données ne partent alors pas en Chine.",
       "sources": [
         {
@@ -82,7 +82,7 @@
         },
         {
           "titre": "Google Cloud, modèles ouverts (DeepSeek)",
-          "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency"
+          "url": "https://docs.cloud.google.com/gemini/platform/resources/data-residency"
         }
       ],
       "court": "DeepSeek",
@@ -97,7 +97,7 @@
       "nom": "Qwen (Alibaba)",
       "siege": "Chine",
       "origine": "cn",
-      "donnees_ue": "Oui : région Francfort, mode « UE » (calcul limité à l'UE).",
+      "donnees_ue": "Oui : région Francfort, périmètre « Union européenne » (calcul limité à l'UE).",
       "loi": "Lois chinoises (société chinoise)",
       "ouverts": "Oui (licence Apache 2.0 pour plusieurs modèles)",
       "api": "Oui (« compatible-mode »)",
@@ -129,11 +129,11 @@
       "siege": "France",
       "origine": "eu",
       "sonde": "mistral",
-      "donnees_ue": "Oui, par défaut : hébergé en Europe. Point d'accès UE (api.eu.mistral.ai).",
+      "donnees_ue": "Oui, sur demande : point d'accès UE (api.eu.mistral.ai), +10 %. Le point d'accès par défaut ne garantit pas le lieu de calcul.",
       "loi": "Aucune connue (société française)",
       "ouverts": "Oui (licence Apache 2.0)",
       "api": "Pas annoncée par Mistral (outil propre)",
-      "mercato": "+2 / −2",
+      "mercato": "+10 / −2",
       "remarque": "Aussi distribué via Azure, Google Cloud et AWS.",
       "sources": [
         {
@@ -151,7 +151,7 @@
       ],
       "court": "Mistral",
       "grille": {
-        "donnees_ue": "oui",
+        "donnees_ue": "option",
         "loi": "ue",
         "ouverts": true,
         "api_standard": false
@@ -171,6 +171,10 @@
         {
           "titre": "Scaleway, Generative APIs",
           "url": "https://www.scaleway.com/fr/generative-apis/"
+        },
+        {
+          "titre": "Scaleway, FAQ Generative APIs",
+          "url": "https://www.scaleway.com/en/docs/generative-apis/faq/"
         }
       ],
       "court": "Scaleway",
@@ -188,7 +192,7 @@
       "donnees_ue": "Oui : calculé en France, sur une infrastructure qualifiée SecNumCloud et certifiée HDS.",
       "loi": "Aucune connue (société française)",
       "ouverts": "Héberge des modèles ouverts",
-      "api": "Oui (« 100 % compatible OpenAI »)",
+      "api": "Oui (compatible avec l'API OpenAI)",
       "mercato": "—",
       "remarque": "Seul de la liste qualifié SecNumCloud pour l'IA.",
       "sources": [

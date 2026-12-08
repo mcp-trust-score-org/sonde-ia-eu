@@ -1838,3 +1838,18 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
   .mbi-col small { font-size: 9.5px; letter-spacing: -.02em; }
   .mbi-pile { max-width: 22px; }
 }
+
+/* ---------- Télécharger pour une présentation (Côté fournisseurs, Sur qui compter ?) ---------- */
+.diapo-barre { position: relative; z-index: 1; display: flex; justify-content: flex-end; margin-top: 16px; }
+.diapo-bouton { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; padding: 0 18px; border: 1px solid #0A0A0A; border-radius: 999px; background: transparent; color: #0A0A0A; font-family: var(--f-body); font-weight: 600; font-size: 14px; cursor: pointer; transition: background .15s, color .15s; }
+.diapo-bouton:hover { background: #0A0A0A; color: #fff; }
+.diapo-bouton:disabled { opacity: .6; cursor: progress; }
+.diapo-bouton svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 640px) { .diapo-barre { justify-content: stretch; } .diapo-bouton { width: 100%; justify-content: center; } }
+/* Le cadre 16:9 hors de l'écran, photographié puis supprimé */
+.diapo-cache { position: fixed; left: 0; top: 0; width: 0; height: 0; overflow: hidden; z-index: -1; pointer-events: none; }
+.diapo { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; box-sizing: border-box; padding: 70px 70px 0; }
+.diapo .diapo-rubrique { transform-origin: 0 0; margin: 0 !important; max-width: none !important; border-radius: 0; box-shadow: none; }
+.diapo-pied { position: absolute; left: 70px; right: 70px; bottom: 0; height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-top: 1px solid rgba(10,10,10,.18); font-family: var(--f-body); font-size: 19px; color: #4A453E; }
+.diapo-pied .brand-word { color: #0A0A0A; font-size: 34px; }
+.diapo .cf-entete { padding-bottom: 22px; }

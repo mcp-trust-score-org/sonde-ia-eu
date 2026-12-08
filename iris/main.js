@@ -1992,6 +1992,7 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
       ${tableau(liste)}
       <p class="cf-vide" hidden>Rien de ce type pour l'instant.</p>
       <div class="cft-pied"><span>Jamais de lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Chaque annonce est vérifiée à sa source.</span><span>${maj}</span></div>
+      ${BOUTON_DIAPO("cote-fournisseurs")}
     </div>
     <div data-acces="sans-plus">
       <div class="cf-floue" aria-hidden="true">${tableau(liste.slice(0, 1))}</div>
@@ -2010,6 +2011,75 @@ document.addEventListener("click", (e) => {
   cf.querySelector(".cf-vide").hidden = vus > 0;
 });
 
+
+/* ---------- Télécharger pour une présentation : la rubrique en diapo 16:9 (image PNG 1920 × 1080) ----------
+   On copie la rubrique telle qu'elle est à l'écran (filtres compris), sans les boutons, dans un cadre 16:9 avec
+   le pied IRIS (date, adresse du site), puis on en fait une image. La bibliothèque (html-to-image, licence MIT)
+   est servie par le site lui-même et chargée seulement au clic. */
+function BOUTON_DIAPO(nom) { return `<div class="diapo-barre"><button type="button" class="diapo-bouton" data-diapo="${nom}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 16.5h12"/></svg>Télécharger pour une présentation</button></div>`; }
+let H2I = null;
+const chargerH2I = () => H2I || (H2I = new Promise((ok, ko) => {
+  if (window.htmlToImage) return ok(window.htmlToImage);
+  const sc = document.createElement("script");
+  sc.src = "vendor/html-to-image.js";
+  sc.onload = () => ok(window.htmlToImage);
+  sc.onerror = () => { H2I = null; ko(new Error("bibliothèque introuvable")); };
+  document.head.appendChild(sc);
+}));
+function cadreDiapo(source) {
+  const W = 1920, H = 1080, MARGE = 70, PIED = 86;
+  const cadre = document.createElement("div");
+  cadre.className = "diapo";
+  cadre.style.background = getComputedStyle(source).backgroundColor || "#F6F1E7";
+  const copie = source.cloneNode(true);
+  copie.querySelectorAll('[data-acces="sans-plus"], .cf-filtres, .cp-choix, .cp-sources, .diapo-barre, .cf-vide, [hidden]').forEach((n) => n.remove());
+  copie.classList.add("diapo-rubrique");
+  cadre.appendChild(copie);
+  const jour = new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+  cadre.insertAdjacentHTML("beforeend", `<div class="diapo-pied"><span class="brand"><span class="brand-word">IRIS</span><span class="brand-dot"></span></span><span>Faits vérifiés à leur source par la rédaction d'IRIS · ${jour}</span><span>sonde-ia-eu-iris.vercel.app</span></div>`);
+  // Le cadre reste dans la page (sinon l'image sort blanche), mais caché derrière une fenêtre de taille nulle.
+  const cache = document.createElement("div");
+  cache.className = "diapo-cache";
+  cache.appendChild(cadre);
+  document.body.appendChild(cache);
+  // La rubrique occupe toute la diapo : on cherche l'échelle qui la fait tenir en entier (texte plus gros si possible).
+  const largeur = W - 2 * MARGE, hauteur = H - MARGE - PIED;
+  let e = 1.5;
+  for (let i = 0; i < 4; i++) {
+    copie.style.width = Math.round(largeur / e) + "px";
+    e = Math.min(1.5, hauteur / copie.offsetHeight);
+  }
+  copie.style.width = Math.round(largeur / e) + "px";
+  copie.style.transform = `scale(${e})`;
+  return cadre;
+}
+document.addEventListener("click", async (ev) => {
+  const b = ev.target.closest("[data-diapo]");
+  if (!b || b.disabled) return;
+  const source = b.closest(".cf-tableau, .cp-rapport");
+  if (!source) return;
+  const texte = b.lastChild.textContent;
+  b.disabled = true; b.lastChild.textContent = "Préparation de l'image…";
+  let cadre = null;
+  try {
+    const h = await chargerH2I();
+    cadre = cadreDiapo(source);
+    await document.fonts.ready;
+    const url = await h.toPng(cadre, { width: 1920, height: 1080, pixelRatio: 1 });
+    const a = document.createElement("a");
+    a.download = `iris-${b.dataset.diapo}-${new Date().toISOString().slice(0, 10)}.png`;
+    a.href = url;
+    document.body.appendChild(a); a.click(); a.remove();
+    b.lastChild.textContent = texte;
+  } catch (err) {
+    console.warn("Diapo :", err);
+    b.lastChild.textContent = "Échec, réessayez";
+    setTimeout(() => { b.lastChild.textContent = texte; }, 3000);
+  } finally {
+    if (cadre) cadre.parentNode.remove();
+    b.disabled = false;
+  }
+});
 
 /* ---------- Sur qui compter ? Le comparateur des fournisseurs (#comparateur, réservé aux membres) ----------
    Les faits viennent d'iris/comparateur.json (lignes validées par la rédaction), la fiabilité de la sonde en direct. */
