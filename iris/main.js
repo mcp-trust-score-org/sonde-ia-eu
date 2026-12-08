@@ -1742,6 +1742,25 @@ function constatMercato(t) {
    choisis), qui gagne et qui perd (arrivées et départs par fournisseur), et le rythme mois par mois.
    Des comptes, pas des pourcentages : avec une douzaine de mouvements, un pourcentage ferait croire à une mesure. */
 const ORIGINES = [["usa", "États-Unis"], ["europe", "Europe"], ["chine", "Chine"], ["autre", "Autre"]];
+// Modèle ou produit → fournisseur, pour compter le mercato par fournisseur quand « pour_fournisseurs » manque.
+// Un mouvement vers plusieurs modèles (« ChatGPT, Gemini et Claude ») donne plusieurs fournisseurs, dans l'ordre du texte.
+const MODELES_FOURNISSEURS = [
+  [/\b(mistral|le chat|codestral)\b/i, "Mistral"], [/\b(claude|anthropic)\b/i, "Anthropic"],
+  [/\b(chatgpt|openai|gpt-?oss)\b|\bGPT\b/i, "OpenAI"], [/\b(gemini|gemma|google|vertex)\b/i, "Google"],
+  [/\b(llama|meta|muse)\b/i, "Meta"], [/\b(nemotron|nvidia)\b/i, "Nvidia"], [/\b(qwen|alibaba)\b/i, "Alibaba"],
+  [/\b(glm|z\.ai|zhipu)\b/i, "Z.ai"], [/\b(kimi|moonshot)\b/i, "Moonshot"], [/\bdeepseek\b/i, "DeepSeek"],
+  [/\bMAI\b|\b(microsoft|copilot)\b/, "Microsoft"], [/\b(ovhcloud|olala)\b/i, "OVHcloud"], [/\b(grok|xai)\b/i, "xAI"],
+  [/\b(cohere)\b/i, "Cohere"], [/\bscaleway\b/i, "Scaleway"], [/\baleph alpha\b/i, "Aleph Alpha"],
+  [/\b(amazon|bedrock)\b/i, "Amazon"], [/\b(ibm|granite)\b/i, "IBM"], [/\bperplexity\b/i, "Perplexity"],
+];
+function fournisseursDuPour(x) {
+  if (Array.isArray(x.pour_fournisseurs) && x.pour_fournisseurs.length) return [...new Set(x.pour_fournisseurs)];
+  const texte = String(x.pour || "");
+  const trouves = MODELES_FOURNISSEURS
+    .map(([re, nom]) => { const m = texte.match(re); return m ? [m.index, nom] : null; })
+    .filter(Boolean).sort((a, b) => a[0] - b[0]).map(([, nom]) => nom);
+  return trouves.length ? [...new Set(trouves)] : [fournisseurDuPour(texte)];
+}
 function fournisseurDuPour(p) {
   const s = String(p || "");
   const m = s.match(/\(([^)]*)\)/);
@@ -1768,7 +1787,12 @@ function bilanMercato(tous, jour = new Date()) {
   // 2. Qui gagne, qui perd
   const solde = {};
   const ajoute = (n, cle) => { if (!n || /mod[eè]les lou[eé]s/i.test(n)) return; solde[n] = solde[n] || { gagne: 0, perd: 0 }; solde[n][cle]++; };
-  t.forEach((x) => { ajoute(fournisseurDuPour(x.pour), "gagne"); (x.quitte || []).forEach((q) => ajoute(String(q).replace(/^Mistral AI$/, "Mistral"), "perd")); });
+  // Par fournisseur, jamais par modèle : une entreprise qui en choisit plusieurs compte pour chacun (pour_fournisseurs).
+  const PAS_UN_FOURNISSEUR = /^(modèles? loués?|ses? propres? modèles?)$/i;
+  t.forEach((x) => {
+    fournisseursDuPour(x).forEach((f) => ajoute(f, "gagne"));
+    (x.quitte || []).map((q) => String(q).replace(/^Mistral AI$/, "Mistral")).filter((q) => !PAS_UN_FOURNISSEUR.test(q.trim())).forEach((q) => ajoute(q, "perd"));
+  });
   // Les 14 fournisseurs les plus concernés (arrivées + départs), du plus choisi au moins choisi.
   const lignes = Object.entries(solde).sort((a, b) => (b[1].gagne + b[1].perd) - (a[1].gagne + a[1].perd)).slice(0, 14)
     .sort((a, b) => b[1].gagne - a[1].gagne || a[1].perd - b[1].perd || a[0].localeCompare(b[0], "fr"));
@@ -1793,7 +1817,7 @@ function bilanMercato(tous, jour = new Date()) {
     <p class="mbi-sur">Le bilan ${annee}${depuis} <span aria-hidden="true"></span></p>
     <div class="mbi-bloc"><h3>Vers où vont les entreprises</h3><p class="mbi-sous">Origine des modèles choisis, sur ${t.length} mouvements (entre parenthèses, leur nombre).</p><div class="mbi-barre">${barre}</div>
       <p class="mbi-leg mbi-leg-barre">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n} (${parOrig[k]})</span>`).join("")}</p></div>
-    <div class="mbi-bloc"><h3>Qui gagne, qui perd</h3><p class="mbi-sous">Entreprises arrivées <span class="mbi-pt mbi-pt-g"></span> et parties <span class="mbi-pt mbi-pt-p"></span>, par fournisseur.</p><div class="mbi-qui">${qui}</div></div>
+    <div class="mbi-bloc"><h3>Qui gagne, qui perd</h3><p class="mbi-sous">Entreprises arrivées <span class="mbi-pt mbi-pt-g"></span> et parties <span class="mbi-pt mbi-pt-p"></span>, par fournisseur. Une entreprise qui en choisit plusieurs compte pour chacun.</p><div class="mbi-qui">${qui}</div></div>
     <div class="mbi-bloc"><h3>Mois par mois</h3><p class="mbi-sous">Nombre de mouvements par mois en ${annee}, par origine du modèle choisi.</p><div class="mbi-mois">${colonnes}</div>
       <p class="mbi-leg">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n}</span>`).join("")}</p></div>
   </section>`;
