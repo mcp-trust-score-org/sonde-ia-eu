@@ -126,3 +126,12 @@ def test_notification_seulement_pour_du_nouveau_serieux():
 def test_markdown_vide():
     md = en_markdown({"genere_le": "2026-12-07T18:00:00", "candidats": [], "pages": {}, "comparateur": {}})
     assert "Rien de nouveau" in md and "Rien à revérifier" in md
+
+
+def test_ni_contenu_sponsorise_ni_fait_divers():
+    assert analyser(art("AWS European Sovereign Cloud: architecture, assurance, and compliance", media="The Register",
+                        url="https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-aws-european-sovereign-cloud")) is None
+    assert analyser(art("OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid")) is None
+    assert analyser(art("Contenu sponsorisé : Scaleway et la souveraineté des données")) is None
+    # … mais un vrai procès sur les données reste
+    assert analyser(art("La CNIL inflige une amende à OpenAI pour ses données d'entraînement"))["etiquette"] == "confiance"
