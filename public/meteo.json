@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-09T21:01:17+00:00",
- "phrase": "Temps calme sur 3 fournisseurs, nuages sur Mistral.",
+ "genere_le": "2026-12-09T21:10:40+00:00",
+ "phrase": "Temps calme sur les 4 fournisseurs.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -11,15 +11,15 @@
    "categorie": "fournisseur",
    "offre": "porte",
    "source": "veille",
-   "etat": "nuage",
-   "ciel": "Nuageux",
-   "libelle": "Ça ralentit",
+   "etat": "soleil",
+   "ciel": "Soleil",
+   "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 628,
+   "ttft_ms": 196,
    "reference_ttft_ms": 228,
-   "lenteur": 2.75,
-   "vigilance": "orange",
-   "raison": "Temps de réponse 2,8 fois plus long que d'habitude",
+   "lenteur": 0.86,
+   "vigilance": "vert",
+   "raison": null,
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 100.0,
@@ -73,15 +73,15 @@
     {
      "heure": "2026-12-09T21:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 152,
+     "ttft_ms": 174,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
     {
      "heure": "2026-12-09T22:00+00:00",
-     "etat": "nuage",
+     "etat": "inconnu",
      "nature": "prevision",
-     "certitude": "situation actuelle prolongée"
+     "certitude": "rien d'annoncé"
     },
     {
      "heure": "2026-12-09T23:00+00:00",
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-09T21:01:16+00:00",
+   "derniere_mesure": "2026-12-09T21:10:39+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -114,9 +114,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 582,
+   "ttft_ms": 560,
    "reference_ttft_ms": 644,
-   "lenteur": 0.9,
+   "lenteur": 0.87,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -172,7 +172,7 @@
     {
      "heure": "2026-12-09T21:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 560,
+     "ttft_ms": 549,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-09T21:01:16+00:00",
+   "derniere_mesure": "2026-12-09T21:10:39+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -213,16 +213,16 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 925,
+   "ttft_ms": 732,
    "reference_ttft_ms": 914,
-   "lenteur": 1.01,
+   "lenteur": 0.8,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 96.0,
-    "7j": 98.895,
-    "30j": 98.601
+    "7j": 98.897,
+    "30j": 98.602
    },
    "incidents_30j": [
     {
@@ -298,9 +298,9 @@
     },
     {
      "heure": "2026-12-09T21:00+00:00",
-     "etat": "inconnu",
-     "ttft_ms": null,
-     "taux_erreur": null,
+     "etat": "soleil",
+     "ttft_ms": 732,
+     "taux_erreur": 0.0,
      "nature": "mesure"
     },
     {
@@ -322,7 +322,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-09T20:50:38+00:00",
+   "derniere_mesure": "2026-12-09T21:10:39+00:00",
    "modele_veille": "mistral-small-3.2",
    "limites_de_debit_30j": 354,
    "acces_impossible": false,
@@ -340,9 +340,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 525,
+   "ttft_ms": 440,
    "reference_ttft_ms": 510,
-   "lenteur": 1.03,
+   "lenteur": 0.86,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -398,7 +398,7 @@
     {
      "heure": "2026-12-09T21:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 556,
+     "ttft_ms": 494,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -421,7 +421,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-09T21:01:16+00:00",
+   "derniere_mesure": "2026-12-09T21:10:39+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
