@@ -1983,16 +1983,7 @@ function ligueMercato(tous, jour = new Date()) {
   const AUX = { usa: "aux États-Unis", europe: "à l'Europe", chine: "à la Chine" };
   if (AUX[issue]) recit.push(`Au tournoi des géants, ${NOMS_MOIS[journee - 1]} revient ${AUX[issue]}.`);
   else if (issue === "egal") recit.push(`Au tournoi des géants, ${NOMS_MOIS[journee - 1]} se termine sur un ex æquo.`);
-  // Les tuiles : le transfert du mois, la plus longue série en cours, la meilleure défense.
-  const dernier = t[t.length - 1];
-  const serie = (r) => { let n = 0; for (let i = r.matchs.length - 1; i >= 0 && r.matchs[i].r === "V"; i--) n++; return n; };
-  // Trois tuiles, trois fournisseurs différents quand c'est possible.
-  const pris = new Set(dernier ? arriveesDe(dernier).slice(0, 1) : []);
-  const premier = (l) => { const o = l.find((x) => !pris.has(x.nom || x.r.nom)) || l[0]; if (o) pris.add(o.nom || o.r.nom); return o; };
-  const enSerie = premier(lignes.map((r) => ({ r, n: serie(r) })).filter((o) => o.n >= 2)
-    .sort((a, b) => b.n - a.n || ordreChrono(b.r.matchs[b.r.matchs.length - 1].x, a.r.matchs[a.r.matchs.length - 1].x)));
-  const defense = premier(lignes.filter((r) => r.dep === 0 && r.arr >= 2).sort((a, b) => b.arr - a.arr || a.rang - b.rang));
-  return { annee, journee, t, lignes, recit, score, gagnes, mois, dernier, enSerie, defense };
+  return { annee, journee, t, lignes, recit, score, gagnes, mois };
 }
 /* ---------- Mon équipe (La Ligue IA) ----------
    Le lecteur choisit, dans son profil, le fournisseur ou le camp qu'il supporte (gardé sur cet appareil :
@@ -2089,7 +2080,6 @@ function rendreFavori(L, surLigue = false) {
   const pts = (n) => `${n < 0 ? "−" + -n : n} pt${Math.abs(n) > 1 ? "s" : ""}`;
   const rond = (v) => `<i class="fav-${v ? "V" : "D"}">${v ? "✓" : "✕"}</i>`;
   const CAMP = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
-  const VERS = { usa: "aux États-Unis", europe: "à l'Europe", chine: "à la Chine" };
   const lien = surLigue ? `<span class="fav-lien">Changer</span>` : choisie ? `<span class="fav-lien">Voir la Ligue IA →</span>` : `<span class="fav-lien">Choisir mon équipe →</span>`;
   const href = surLigue || !choisie ? "#profil" : "#ligue";
   if (e.genre === "camp") {
@@ -2163,7 +2153,7 @@ function rendreLigue(L) {
     <section class="lg-continents" aria-label="Le tournoi des géants"><div class="lg-roi" aria-hidden="true"></div>
       <p class="lg-sur">Le tournoi des géants</p>
       <h3 class="lg-ct-titre">La course des régions pour attirer les entreprises</h3>
-      <p class="lg-ct-sous">Modèles américains, européens ou chinois : qui attire le plus d'entreprises, mois après mois ?</p>
+      <p class="lg-ct-sous">Modèles américains, européens ou chinois : qui attire le plus d'entreprises, mois après mois&nbsp;?</p>
       <div class="lg-score">
         ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}">${drapeau(k)}<span class="lg-eq-txt"><span>${ORIG[k][0]}${moi && moi.genre === "camp" && moi.nom === k ? " <small>· ma région</small>" : ""}</span><small>${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></span><b>${L.score[k]}</b></div>`).join("")}
       </div>
@@ -2214,7 +2204,7 @@ function rendreMercato(d, complet = false) {
   return `<div class="mxc-filigrane" aria-hidden="true"></div>
     <div class="mx-corps lg" data-diapo-source>
     <p class="lg-sur">Le mercato de l'IA${L ? ` · Saison ${L.annee} · Classement de ${NOMS_MOIS[L.journee - 1]}` : ""}</p>
-    <p class="cf-titre lg-titre" id="mxc-titre">${L ? "La Ligue IA" : "Le mercato de l'IA"}</p>
+    <p class="cf-titre lg-titre" id="ligue-titre">${L ? "La Ligue IA" : "Le mercato de l'IA"}</p>
     ${L ? `<p class="lg-intro">Le championnat des fournisseurs d'IA : chaque entreprise qui en choisit un lui rapporte <b>3 points</b>, chaque entreprise qui le quitte lui en fait perdre <b>3</b>. <mark>Que des transferts publics et sourcés.</mark></p>` : ""}
     ${L ? `<div class="lg-equipe">${lireEquipe() ? `<div class="fav-clair">${rendreFavori(L, true)}</div>` : `<a class="lg-lien-equipe" href="#profil">Choisissez votre équipe dans votre profil →</a>`}</div>` : ""}
     <div class="lg-onglets" role="tablist">${onglets.map(([id, nom]) => `<button type="button" role="tab" data-onglet="${id}" aria-selected="${id === ouvert}">${nom}</button>`).join("")}</div>
@@ -2623,7 +2613,6 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
 
 (function mercato() {
   const el = document.querySelector("[data-mercato]");
-  const ecran = document.getElementById("mercato-complet");
   if (!el) return;
   let donnees = null;
   // Le tableau complet ne montre que le mercato (Côté fournisseurs a sa propre rubrique dans IRIS raconte).
@@ -2641,7 +2630,7 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
     ecranPoint.querySelector("[data-fermer-point]").focus();
   };
   const fermer = () => {
-    [ecran, ecranPoint].forEach((x) => { if (x) x.hidden = true; });
+    if (ecranPoint) ecranPoint.hidden = true;
     document.body.style.overflow = "";
   };
   async function partager(bouton) {
@@ -2680,9 +2669,9 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
     if (carte) { e.preventDefault(); partager(carte); return; }
     if (e.target.closest("[data-ouvrir-point]")) { e.preventDefault(); ouvrirPoint(); }
     else if (e.target.closest("[data-ouvrir-mercato]")) { e.preventDefault(); ouvrir(); }
-    else if (e.target.closest("[data-fermer-mercato], [data-fermer-point]") || e.target === ecran || e.target === ecranPoint) fermer();
+    else if (e.target.closest("[data-fermer-point]") || e.target === ecranPoint) fermer();
   });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && ((ecran && !ecran.hidden) || (ecranPoint && !ecranPoint.hidden))) fermer(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && ecranPoint && !ecranPoint.hidden) fermer(); });
   frais("mercato.json").then((r) => (r.ok ? r.json() : null)).then((d) => {
     const page = document.getElementById("lg-vue");
     const favori = document.createElement("div");
