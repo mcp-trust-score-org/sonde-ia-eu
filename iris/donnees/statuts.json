@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-09T15:21:58+00:00",
+ "genere_le": "2026-12-09T15:23:58+00:00",
  "fournisseurs": {
   "mistral": {
    "type": "lien",
@@ -13,26 +13,18 @@
   "ovhcloud": {
    "type": "statuspage",
    "url": "https://public-cloud.status-ovhcloud.com",
-   "etat_officiel": "Tout fonctionne",
-   "gravite": 0,
-   "incident_en_cours": null,
-   "incidents_30j": [
-    {
-     "titre": "[Global][AI & Machine Learning] - AI Endpoint Incident Notification",
-     "debut": "2026-11-20T06:53+00:00",
-     "fin": "2026-11-20T12:19+00:00",
-     "impact": "major",
-     "lien": "https://stspg.io/vlkf6x66jncd"
-    }
-   ],
-   "composants_suivis": [
-    "AI & Machine Learning || AI Endpoint"
-   ]
+   "erreur": "page de statut illisible (ReadTimeout)"
   },
   "ionos": {
    "type": "statuspage",
    "url": "https://status.ionos.cloud",
-   "erreur": "page de statut illisible (ReadTimeout)"
+   "etat_officiel": "Tout fonctionne",
+   "gravite": 0,
+   "incident_en_cours": null,
+   "incidents_30j": [],
+   "composants_suivis": [
+    "AI Model Hub"
+   ]
   }
  }
 }
