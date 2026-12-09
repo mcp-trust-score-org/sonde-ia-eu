@@ -427,9 +427,9 @@ setPlan(savedPlan);
 // « Sur qui compter ? » est retiré du site le 8/12/2026 (choix de la rédaction). Données et code restent :
 // pour le remettre, passer COMPARATEUR_ACTIF à true (le lien du menu et la page reviennent).
 const COMPARATEUR_ACTIF = false;
-const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "fournisseurs", ...(COMPARATEUR_ACTIF ? ["comparateur"] : []), "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide", "mentions"];
+const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "fournisseurs", "ligue", ...(COMPARATEUR_ACTIF ? ["comparateur"] : []), "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide", "mentions"];
 // Les trois familles d'Iris (et le compte) : sert au menu du téléphone, qui ne montre que la famille ouverte.
-const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte", fournisseurs: "raconte", comparateur: "raconte",
+const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte", fournisseurs: "raconte", ligue: "raconte", comparateur: "raconte",
   meteo: "anticipe", alertes: "anticipe", indicateurs: "anticipe", rapports: "anticipe", talk: "anticipe",
   profil: "compte", methode: "compte", aide: "compte" };
 // Compte une lecture d'article pour le tableau de pilotage (une fois par article et par visite, sans rien
@@ -1777,7 +1777,7 @@ function ligneMercato(x, complet) {
         ? `<span class="mx-from">${htmlSur(x.quitte.join(", "))}</span><span class="mx-arrow" aria-label="vers">→</span>`
         : `<span class="mx-signe">Signe avec</span>`}<span class="mx-to">${htmlSur(x.pour)}</span></div>
       ${x.en_partie || complet ? `<p class="mx-how">${complet ? htmlSur(x.comment) : ""}${x.en_partie ? ' <em class="mx-partie">en partie</em>' : ""}</p>` : ""}
-      ${complet ? `<div class="mx-dit"><p><b>Ce qu'elle dit.</b> ${htmlSur(x.dit)}</p>${x.source && /^https:\/\//.test(x.source.url || "") ? `<a href="${htmlSur(x.source.url)}" target="_blank" rel="noopener">Source : ${htmlSur(x.source.media)} ↗</a>` : ""}${partagerCarte(x)}</div>` : ""}
+      ${complet ? `<div class="mx-dit">${x.dit ? `<p><b>Ce qu'elle dit.</b> ${htmlSur(x.dit)}</p>` : ""}${x.source && /^https:\/\//.test(x.source.url || "") ? `<a href="${htmlSur(x.source.url)}" target="_blank" rel="noopener">Source : ${htmlSur(x.source.media)} ↗</a>` : ""}${partagerCarte(x)}</div>` : ""}
     </li>`;
 }
 function constatMercato(t) {
@@ -1872,21 +1872,206 @@ function bilanMercato(tous, jour = new Date()) {
       <p class="mbi-leg">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n}</span>`).join("")}</p></div>
   </section>`;
 }
+/* ---------- La Ligue IA (tableau complet du mercato, onglet « Classement ») ----------
+   Le championnat des fournisseurs d'IA : +3 points par entreprise qui en choisit un, −3 par entreprise qui le quitte.
+   Tout est calculé à partir de mercato.json : aucun point sans transfert public et sourcé. */
+const NOMS_MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+const ORIGINE_FOURNISSEUR = {
+  Mistral: "europe", OVHcloud: "europe", Scaleway: "europe", "Aleph Alpha": "europe",
+  Anthropic: "usa", OpenAI: "usa", Google: "usa", Meta: "usa", Microsoft: "usa", Nvidia: "usa", xAI: "usa",
+  Amazon: "usa", IBM: "usa", Perplexity: "usa",
+  Alibaba: "chine", DeepSeek: "chine", Moonshot: "chine", "Z.ai": "chine",
+};
+const LIGUE_PAS_UN_FOURNISSEUR = /^(modèles? loués?|ses? propres? modèles?)$/i;
+const moisDe = (x) => String(x.date || dateMouvement(x)).slice(0, 7);
+const ordreChrono = (a, b) => moisDe(a).localeCompare(moisDe(b)) || dateMouvement(a).localeCompare(dateMouvement(b));
+function arriveesDe(x) {
+  return fournisseursDuPour(x).filter((f) => f && !/mod[eè]les lou[eé]s/i.test(f) && !LIGUE_PAS_UN_FOURNISSEUR.test(f.trim()));
+}
+function departsDe(x) {
+  return (x.quitte || []).map((q) => String(q).trim().replace(/^Mistral AI$/, "Mistral"))
+    .filter((q) => q && !/mod[eè]les lou[eé]s/i.test(q) && !LIGUE_PAS_UN_FOURNISSEUR.test(q));
+}
+// Le classement d'une liste de mouvements (dans l'ordre chronologique).
+function classementLigue(mouvements) {
+  const s = {};
+  const note = (n, r, x) => {
+    s[n] = s[n] || { nom: n, arr: 0, dep: 0, matchs: [] };
+    s[n][r === "V" ? "arr" : "dep"]++;
+    s[n].matchs.push({ r, x });
+  };
+  mouvements.forEach((x) => { arriveesDe(x).forEach((f) => note(f, "V", x)); departsDe(x).forEach((f) => note(f, "D", x)); });
+  const l = Object.values(s).map((v) => ({ ...v, pts: 3 * (v.arr - v.dep), mj: v.arr + v.dep }));
+  const devant = (a, b) => a.pts > b.pts || (a.pts === b.pts && (a.arr > b.arr || (a.arr === b.arr && a.dep < b.dep)));
+  const pareil = (a, b) => a.pts === b.pts && a.arr === b.arr && a.dep === b.dep;
+  l.forEach((r) => {
+    r.rang = 1 + l.filter((o) => devant(o, r)).length;
+    r.egalite = l.some((o) => o !== r && pareil(o, r));
+  });
+  return l.sort((a, b) => a.rang - b.rang || a.nom.localeCompare(b.nom, "fr"));
+}
+// La saison (l'année en cours, ou l'année d'avant en janvier tant qu'elle est vide), son classement et ce qui l'entoure.
+function ligueMercato(tous, jour = new Date()) {
+  let annee = jour.getFullYear();
+  const deLAnnee = (a) => tous.filter((x) => moisDe(x).startsWith(String(a)));
+  if (deLAnnee(annee).length < 3 && deLAnnee(annee - 1).length >= 3) annee -= 1;
+  const t = deLAnnee(annee).sort(ordreChrono);
+  if (t.length < 3) return null;
+  const dernierMois = moisDe(t[t.length - 1]);
+  const journee = Number(dernierMois.slice(5, 7));
+  const lignes = classementLigue(t);
+  const avant = classementLigue(t.filter((x) => moisDe(x) !== dernierMois));
+  const rangAvant = Object.fromEntries(avant.map((r) => [r.nom, r.rang]));
+  lignes.forEach((r) => {
+    r.ev = r.nom in rangAvant ? rangAvant[r.nom] - r.rang : null;
+    r.origine = ORIGINE_FOURNISSEUR[r.nom] || null;
+    r.forme = r.matchs.slice(-5);
+  });
+  // Le récit de la journée : la plus forte montée, la plus forte baisse, les nouveaux venus.
+  const duMois = t.filter((x) => moisDe(x) === dernierMois);
+  const ordinal = (n) => (n === 1 ? "1<sup>re</sup>" : `${n}<sup>e</sup>`);
+  const recit = [];
+  const monte = lignes.filter((r) => r.ev > 0).sort((a, b) => b.ev - a.ev || a.rang - b.rang)[0];
+  if (monte) {
+    const par = duMois.filter((x) => arriveesDe(x).includes(monte.nom));
+    recit.push(`${htmlSur(monte.nom)} ${monte.rang === 1 ? "prend la tête" : `monte à la ${ordinal(monte.rang)} place`}${par.length === 1 ? ` grâce à ${htmlSur(par[0].entreprise)}` : ""}.`);
+  }
+  const baisse = lignes.filter((r) => r.ev < 0).sort((a, b) => a.ev - b.ev || a.rang - b.rang)[0];
+  if (baisse) recit.push(`${htmlSur(baisse.nom)} recule ${baisse.ev === -1 ? "d'un rang" : `de ${-baisse.ev} rangs`}.`);
+  const nouveaux = lignes.filter((r) => r.ev === null);
+  if (nouveaux.length) recit.push(`${nouveaux.map((r) => htmlSur(r.nom)).join(", ")} ${nouveaux.length > 1 ? "entrent" : "entre"} dans la Ligue.`);
+  if (!monte && lignes[0]) recit.push(`${htmlSur(lignes[0].nom)} reste en tête.`);
+  // Le tournoi des géants (modèles américains, européens, chinois) : où partent les entreprises, mois après mois (origine du modèle choisi).
+  const CONT = ["usa", "europe", "chine"];
+  const score = { usa: 0, europe: 0, chine: 0 }, gagnes = { usa: 0, europe: 0, chine: 0 };
+  const mois = [];
+  for (let m = 1; m <= journee; m++) {
+    const cle = `${annee}-${String(m).padStart(2, "0")}`;
+    const c = { usa: 0, europe: 0, chine: 0 };
+    t.filter((x) => moisDe(x) === cle && CONT.includes(x.pour_origine)).forEach((x) => { c[x.pour_origine]++; score[x.pour_origine]++; });
+    const max = Math.max(...CONT.map((k) => c[k]));
+    const tete = CONT.filter((k) => c[k] === max);
+    const issue = max === 0 ? "vide" : tete.length > 1 ? "egal" : tete[0];
+    if (CONT.includes(issue)) gagnes[issue]++;
+    mois.push({ m, issue });
+  }
+  // Les tuiles : le transfert du mois, la plus longue série en cours, la meilleure défense.
+  const dernier = t[t.length - 1];
+  const serie = (r) => { let n = 0; for (let i = r.matchs.length - 1; i >= 0 && r.matchs[i].r === "V"; i--) n++; return n; };
+  // Trois tuiles, trois fournisseurs différents quand c'est possible.
+  const pris = new Set(dernier ? arriveesDe(dernier).slice(0, 1) : []);
+  const premier = (l) => { const o = l.find((x) => !pris.has(x.nom || x.r.nom)) || l[0]; if (o) pris.add(o.nom || o.r.nom); return o; };
+  const enSerie = premier(lignes.map((r) => ({ r, n: serie(r) })).filter((o) => o.n >= 2)
+    .sort((a, b) => b.n - a.n || ordreChrono(b.r.matchs[b.r.matchs.length - 1].x, a.r.matchs[a.r.matchs.length - 1].x)));
+  const defense = premier(lignes.filter((r) => r.dep === 0 && r.arr >= 2).sort((a, b) => b.arr - a.arr || a.rang - b.rang));
+  return { annee, journee, t, lignes, recit, score, gagnes, mois, dernier, enSerie, defense };
+}
+function rendreLigue(L) {
+  const ORIG = { usa: ["États-Unis", "or-us"], europe: ["Europe", "or-eu"], chine: ["Chine", "or-cn"] };
+  const signe = (n) => (n < 0 ? "−" + -n : String(n));
+  const forme = (r) => '<i class="lg-f lg-vide"></i>'.repeat(5 - r.forme.length) + r.forme.map((f) =>
+    `<i class="lg-f lg-${f.r}" title="${htmlSur(f.x.entreprise)} (${f.r === "V" ? "arrivée" : "départ"})">${f.r === "V" ? "✓" : "✕"}</i>`).join("");
+  const ev = (r) => (r.ev === null ? '<span class="lg-ev lg-new">nouveau</span>'
+    : r.ev > 0 ? `<span class="lg-ev lg-up" title="${r.ev} rang(s) gagné(s)">▲${r.ev}</span>`
+    : r.ev < 0 ? `<span class="lg-ev lg-dn" title="${-r.ev} rang(s) perdu(s)">▼${-r.ev}</span>` : '<span class="lg-ev">–</span>');
+  const badge = (o) => (o ? `<em class="lg-o ${ORIG[o][1]}">${ORIG[o][0]}</em>` : "");
+  const dernierRang = L.lignes.length ? L.lignes[L.lignes.length - 1].rang : 0;
+  const ligne = (r) => `<div class="lg-l${r.rang === 1 ? " lg-tete" : ""}${r.rang === dernierRang && r.pts < 0 ? " lg-rouge" : ""}">
+      <span class="lg-r">${r.rang}${r.egalite ? "=" : ""}</span>${ev(r)}
+      <span class="lg-n">${htmlSur(r.nom)}${badge(r.origine)}</span>
+      <span class="lg-c lg-mj">${r.mj}</span><span class="lg-c">${r.arr}</span><span class="lg-c">${r.dep}</span>
+      <span class="lg-c lg-p">${signe(r.pts)}</span><span class="lg-forme">${forme(r)}</span></div>`;
+  // Les « promus » (un seul transfert, une arrivée) : regroupés sur une ligne dès qu'ils sont trois.
+  const promus = L.lignes.filter((r) => r.arr === 1 && r.dep === 0);
+  const groupe = promus.length >= 3;
+  let corps = "", place = false;
+  L.lignes.forEach((r) => {
+    if (groupe && promus.includes(r)) {
+      if (place) return;
+      place = true;
+      corps += `<details class="lg-promus"><summary>
+        <span class="lg-r">${r.rang}=</span><span class="lg-ev">–</span>
+        <span class="lg-n">Les promus <small>${promus.length} fournisseurs · 1 transfert chacun</small></span>
+        <span class="lg-c lg-mj">1</span><span class="lg-c">1</span><span class="lg-c">0</span><span class="lg-c lg-p">3</span>
+        <span class="lg-noms">${promus.map((p) => htmlSur(p.nom)).join(", ")} <b>Voir</b></span></summary>${promus.map(ligne).join("")}</details>`;
+      return;
+    }
+    corps += ligne(r);
+  });
+  const CONT = ["usa", "europe", "chine"].sort((a, b) => L.score[b] - L.score[a]);
+  const egaux = L.mois.filter((m) => m.issue === "egal").length;
+  const vides = L.mois.filter((m) => m.issue === "vide").map((m) => NOMS_MOIS[m.m - 1]);
+  const tuiles = [
+    L.dernier && arriveesDe(L.dernier)[0] ? `<div><span>Transfert du mois</span><b>${htmlSur(arriveesDe(L.dernier)[0])}</b><p>${htmlSur(L.dernier.entreprise)} choisit ${htmlSur(String(L.dernier.pour || "").replace(/\s*\([^)]*\)\s*$/, ""))}${dateMouvement(L.dernier).length === 10 ? ` (${new Date(dateMouvement(L.dernier) + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" })})` : ""}.</p></div>` : "",
+    L.enSerie ? `<div><span>Série en cours</span><b>${htmlSur(L.enSerie.r.nom)}</b><p>${L.enSerie.n} arrivées de suite : ${L.enSerie.r.matchs.slice(-Math.min(L.enSerie.n, 3)).map((m) => htmlSur(m.x.entreprise)).join(", ")}.</p></div>` : "",
+    L.defense ? `<div><span>Défense de fer</span><b>${htmlSur(L.defense.nom)}</b><p>${L.defense.arr} arrivées, aucun départ cette saison.</p></div>` : "",
+  ].join("");
+  return `<div class="lg-t">
+      <div class="lg-l lg-h"><span>#</span><span></span><span>Fournisseur</span><span class="lg-c" title="Matchs joués : arrivées + départs">MJ</span><span class="lg-c">Arr.</span><span class="lg-c">Dép.</span><span class="lg-c">Pts</span><span>Forme <small class="lg-sens">ancien → récent</small></span></div>
+      ${corps}</div>
+    ${L.recit.length ? `<p class="lg-recit"><b>Cette journée :</b> ${L.recit.join(" ")}</p>` : ""}
+    <section class="lg-continents" aria-label="Le tournoi des géants">
+      <p class="lg-sur">Le tournoi des géants</p>
+      <p class="lg-ct-sous">Modèles américains, européens ou chinois : qui attire le plus d'entreprises, mois après mois ? Un mois est « gagné » par le camp qui en a attiré le plus.</p>
+      <div class="lg-score" style="grid-template-columns:${CONT.map((k) => `minmax(140px,${Math.max(1, L.score[k])}fr)`).join(" ")}">
+        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}"><span>${ORIG[k][0]}</span><b>${L.score[k]}</b><small>${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></div>`).join("")}
+      </div>
+      <p class="lg-ct-note">${egaux ? `${egaux} mois ex æquo. ` : ""}${vides.length ? `Sans transfert : ${vides.join(", ")}. ` : ""}<button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
+    </section>
+    ${tuiles ? `<div class="lg-tuiles">${tuiles}</div>` : ""}
+    <p class="cft-pied lg-pied"><span>Méthode : +3 points par arrivée, −3 par départ. MJ : matchs joués (arrivées + départs). Une entreprise qui choisit plusieurs fournisseurs compte pour chacun. « = » : à égalité de points, d'arrivées et de départs. Les flèches comparent avec le classement d'avant la journée.</span><span>${L.t.length} mouvements en ${L.annee}</span></p>`;
+}
+// Les transferts rangés par journée (un mois = une journée), du plus récent au plus ancien.
+function journeesMercato(t) {
+  const parMois = {};
+  t.forEach((x) => { const m = moisDe(x); (parMois[m] = parMois[m] || []).push(x); });
+  const cles = Object.keys(parMois).filter((m) => /^\d{4}-\d{2}$/.test(m)).sort().reverse();
+  let h = "";
+  cles.forEach((m, i) => {
+    const [a, n] = m.split("-").map(Number);
+    const nb = parMois[m].length;
+    h += `<li class="mx-journee"><b>Journée ${n}</b> · ${NOMS_MOIS[n - 1]} ${a}<span>${nb} transfert${nb > 1 ? "s" : ""}</span></li>`;
+    h += parMois[m].map((x) => ligneMercato(x, true)).join("");
+    const suivante = cles[i + 1];
+    if (suivante && suivante.slice(0, 4) === String(a)) {
+      for (let v = n - 1; v > Number(suivante.slice(5, 7)); v--) h += `<li class="mx-journee mx-j-vide"><b>Journée ${v}</b> · ${NOMS_MOIS[v - 1]} ${a}<span>Pas de transfert ce mois-là</span></li>`;
+    }
+  });
+  const sansMois = t.filter((x) => !/^\d{4}-\d{2}$/.test(moisDe(x)));
+  return h + sansMois.map((x) => ligneMercato(x, true)).join("");
+}
 function rendreMercato(d, complet = false) {
   // Du plus récent au plus ancien : mois du mouvement, puis date de l'annonce (l'ordre du fichier ne compte pas).
   const t = [...((d && d.transferts) || [])].sort((a, b) =>
     String(b.date || "").localeCompare(String(a.date || "")) || dateMouvement(b).localeCompare(dateMouvement(a)));
   if (!t.length) return "";
   const maj = d.mis_a_jour ? new Date(d.mis_a_jour + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : "";
-  return `${complet ? '<div class="mxc-filigrane" aria-hidden="true"></div>' : `<div class="mx-image" role="img" aria-label="Une main robotique déplace un pion sur un échiquier"></div>`}
+  if (!complet) return `<div class="mx-image" role="img" aria-label="Une main robotique déplace un pion sur un échiquier"></div>
     <div class="mx-corps">
-    <p class="mx-titre"${complet ? ' id="mxc-titre"' : ""}>Le mercato de l'IA</p>
-    ${complet ? bilanMercato(t) : constatMercato(t)}
+    <p class="mx-titre">Le mercato de l'IA</p>
+    ${constatMercato(t)}
     <p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
-    <ol class="mx-list">${(complet ? t : t.slice(0, 4)).map((x) => ligneMercato(x, complet)).join("")}</ol>
-    ${complet ? `<p class="mx-pied">Une entreprise, c'est une anecdote. Plusieurs, une tendance. Chaque transfert a sa source : un changement annoncé publiquement ou rapporté par un média reconnu. « Ce qu'elle dit » est ce que l'entreprise affirme, pas un fait vérifié par Iris.${maj ? ` <span>Mis à jour le ${maj}.</span>` : ""}</p>`
-      : `<button type="button" class="mx-tout" data-ouvrir-mercato>Voir le tableau complet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></button>
-        ${deLaSemaine(d).length ? `<button type="button" class="mx-point" data-ouvrir-point>Le point de la semaine · votez</button>` : ""}`}
+    <ol class="mx-list">${t.slice(0, 4).map((x) => ligneMercato(x, false)).join("")}</ol>
+    <button type="button" class="mx-tout" data-ouvrir-mercato>Voir le tableau complet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></button>
+        ${deLaSemaine(d).length ? `<button type="button" class="mx-point" data-ouvrir-point>Le point de la semaine · votez</button>` : ""}
+    </div>`;
+  // Le tableau complet : la Ligue IA (classement), les journées (tous les transferts) et les stats (le bilan en graphiques).
+  const L = ligueMercato(t);
+  const stats = bilanMercato(t);
+  const onglets = [L && ["classement", "Classement"], ["journees", "Journées"], stats && ["stats", "Stats"]].filter(Boolean);
+  const ouvert = onglets[0][0];
+  const panneau = (id, html) => `<div class="lg-panneau" data-panneau="${id}" role="tabpanel"${id === ouvert ? "" : " hidden"}>${html}</div>`;
+  return `<div class="mxc-filigrane" aria-hidden="true"></div>
+    <div class="mx-corps lg" data-diapo-source>
+    <p class="lg-sur">Le mercato de l'IA${L ? ` · Saison ${L.annee} · Journée ${L.journee} (${NOMS_MOIS[L.journee - 1]})` : ""}</p>
+    <p class="cf-titre lg-titre" id="mxc-titre">${L ? "La Ligue IA" : "Le mercato de l'IA"}</p>
+    ${L ? `<p class="lg-intro">Le championnat des fournisseurs d'IA : chaque entreprise qui en choisit un lui rapporte <b>3 points</b>, chaque entreprise qui le quitte lui en fait perdre <b>3</b>. <mark>Que des transferts publics et sourcés.</mark></p>` : ""}
+    <div class="lg-onglets" role="tablist">${onglets.map(([id, nom]) => `<button type="button" role="tab" data-onglet="${id}" aria-selected="${id === ouvert}">${nom}</button>`).join("")}${L ? '<span class="lg-bientot" aria-disabled="true">Cartes de joueur <small>bientôt</small></span><span class="lg-bientot" aria-disabled="true">Le prono du mois <small>bientôt</small></span>' : ""}</div>
+    ${L ? panneau("classement", rendreLigue(L) + BOUTON_DIAPO("ligue-ia", "Partager le classement")) : ""}
+    ${panneau("journees", `<p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
+      <ol class="mx-list">${journeesMercato(t)}</ol>
+      <p class="mx-pied">Une entreprise, c'est une anecdote. Plusieurs, une tendance. Chaque transfert a sa source : un changement annoncé publiquement ou rapporté par un média reconnu. « Ce qu'elle dit » est ce que l'entreprise affirme, pas un fait vérifié par Iris.${maj ? ` <span>Mis à jour le ${maj}.</span>` : ""}</p>`)}
+    ${stats ? panneau("stats", stats + BOUTON_DIAPO("mercato-stats", "Exporter pour une présentation")) : ""}
     </div>`;
 }
 /* ---------- La barre du mercato, en haut de l'accueil ----------
@@ -2092,7 +2277,7 @@ document.addEventListener("click", (e) => {
    On copie la rubrique telle qu'elle est à l'écran (filtres compris), sans les boutons, dans un cadre 16:9 avec
    le pied IRIS (date, adresse du site), puis on en fait une image. La bibliothèque (html-to-image, licence MIT)
    est servie par le site lui-même et chargée seulement au clic. */
-function BOUTON_DIAPO(nom) { return `<div class="diapo-barre"><button type="button" class="diapo-bouton" data-diapo="${nom}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 16.5h12"/></svg>Télécharger pour une présentation</button></div>`; }
+function BOUTON_DIAPO(nom, texte = "Télécharger pour une présentation") { return `<div class="diapo-barre"><button type="button" class="diapo-bouton" data-diapo="${nom}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5.5 8.5 10 13l4.5-4.5M4 16.5h12"/></svg>${texte}</button></div>`; }
 let H2I = null;
 const chargerH2I = () => H2I || (H2I = new Promise((ok, ko) => {
   if (window.htmlToImage) return ok(window.htmlToImage);
@@ -2106,9 +2291,10 @@ function cadreDiapo(source) {
   const W = 1920, H = 1080, MARGE = 70, PIED = 86;
   const cadre = document.createElement("div");
   cadre.className = "diapo";
-  cadre.style.background = getComputedStyle(source).backgroundColor || "#F6F1E7";
+  const fond = getComputedStyle(source).backgroundColor;
+  cadre.style.background = !fond || fond === "transparent" || fond === "rgba(0, 0, 0, 0)" ? "#F6F1E7" : fond;
   const copie = source.cloneNode(true);
-  copie.querySelectorAll('[data-acces="sans-plus"], .cf-filtres, .cp-choix, .cp-sources, .diapo-barre, .cf-vide, [hidden]').forEach((n) => n.remove());
+  copie.querySelectorAll('[data-acces="sans-plus"], .cf-filtres, .cp-choix, .cp-sources, .diapo-barre, .cf-vide, .lg-onglets, .lg-vers, [hidden]').forEach((n) => n.remove());
   copie.classList.add("diapo-rubrique");
   cadre.appendChild(copie);
   const jour = new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
@@ -2132,7 +2318,7 @@ function cadreDiapo(source) {
 document.addEventListener("click", async (ev) => {
   const b = ev.target.closest("[data-diapo]");
   if (!b || b.disabled) return;
-  const source = b.closest(".cf-tableau, .cp-rapport");
+  const source = b.closest(".cf-tableau, .cp-rapport, [data-diapo-source]");
   if (!source) return;
   const texte = b.lastChild.textContent;
   b.disabled = true; b.lastChild.textContent = "Préparation de l'image…";
@@ -2290,12 +2476,8 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
   if (!el) return;
   let donnees = null;
   // Le tableau complet ne montre que le mercato (Côté fournisseurs a sa propre rubrique dans IRIS raconte).
-  const ouvrir = () => {
-    if (!ecran || !donnees) return;
-    document.getElementById("mxc-contenu").innerHTML = rendreMercato(donnees, true);
-    ecran.hidden = false; document.body.style.overflow = "hidden";
-    ecran.querySelector("[data-fermer-mercato]").focus();
-  };
+  // « Voir le tableau complet » mène à la page de La Ligue IA (IRIS raconte) : classement, journées et stats.
+  const ouvrir = () => { if (location.hash === "#ligue") show("ligue"); else location.hash = "ligue"; };
   const ecranPoint = document.getElementById("point-mercato");
   const resultats = async (ids) => {
     try { const r = await fetch("/api/vote?ids=" + ids.join(","), { cache: "no-store" }); return r.ok ? await r.json() : {}; } catch (e) { return {}; }
@@ -2335,6 +2517,14 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
       fetch("/api/vote", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, choix, votant: votant() }) }).catch(() => {});
       return;
     }
+    const onglet = e.target.closest(".lg [data-onglet]");
+    if (onglet) {
+      const lg = onglet.closest(".lg"), id = onglet.dataset.onglet;
+      lg.querySelectorAll(".lg-onglets [data-onglet]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.onglet === id)));
+      lg.querySelectorAll("[data-panneau]").forEach((p) => { p.hidden = p.dataset.panneau !== id; });
+      if (!onglet.closest(".lg-onglets")) lg.querySelector(".lg-onglets").scrollIntoView({ block: "start", behavior: "smooth" });
+      return;
+    }
     const carte = e.target.closest("[data-partager-carte]");
     if (carte) { e.preventDefault(); partager(carte); return; }
     if (e.target.closest("[data-ouvrir-point]")) { e.preventDefault(); ouvrirPoint(); }
@@ -2343,6 +2533,8 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && ((ecran && !ecran.hidden) || (ecranPoint && !ecranPoint.hidden))) fermer(); });
   frais("mercato.json").then((r) => (r.ok ? r.json() : null)).then((d) => {
+    const page = document.getElementById("lg-vue");
+    if (page && d) page.innerHTML = `<div class="mxc-cadre lg-carte">${rendreMercato(d, true)}</div>`;
     const h = rendreBarre(d);
     if (!h) return;
     donnees = d; el.innerHTML = h; el.hidden = false;
