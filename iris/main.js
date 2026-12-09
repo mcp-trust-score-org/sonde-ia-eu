@@ -2089,9 +2089,6 @@ function drapeau(k) {
   return `<span class="drap" aria-hidden="true"><svg viewBox="0 0 32 32">${d}</svg></span>`;
 }
 const ICONES_LIGUE = {
-  fleche: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9"/></svg>',
-  serie: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-5l-2 2M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2M20 20v-4h-4"/></svg>',
-  bouclier: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/></svg>',
   barres: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-9"/></svg>',
 };
 // La ligne « favoris » de l'À la une, façon Flashscore : l'équipe du lecteur d'un coup d'œil ; sans équipe, Team Europe.
@@ -2171,11 +2168,6 @@ function rendreLigue(L) {
   const CONT = ["usa", "europe", "chine"].sort((a, b) => L.score[b] - L.score[a]);
   const egaux = L.mois.filter((m) => m.issue === "egal").length;
   const vides = L.mois.filter((m) => m.issue === "vide").map((m) => NOMS_MOIS[m.m - 1]);
-  const tuiles = [
-    L.dernier && arriveesDe(L.dernier)[0] ? `<div><i class="lg-ico">${ICONES_LIGUE.fleche}</i><div><span>Transfert du mois</span><b>${htmlSur(arriveesDe(L.dernier)[0])}</b><p>${htmlSur(L.dernier.entreprise)} choisit ${htmlSur(String(L.dernier.pour || "").replace(/\s*\([^)]*\)\s*$/, ""))}${dateMouvement(L.dernier).length === 10 ? ` (${new Date(dateMouvement(L.dernier) + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" })})` : ""}.</p></div></div>` : "",
-    L.enSerie ? `<div><i class="lg-ico">${ICONES_LIGUE.serie}</i><div><span>Série en cours</span><b>${htmlSur(L.enSerie.r.nom)}</b><p>${L.enSerie.n} arrivées de suite : ${L.enSerie.r.matchs.slice(-Math.min(L.enSerie.n, 3)).map((m) => htmlSur(m.x.entreprise)).join(", ")}.</p></div></div>` : "",
-    L.defense ? `<div><i class="lg-ico">${ICONES_LIGUE.bouclier}</i><div><span>Défense de fer</span><b>${htmlSur(L.defense.nom)}</b><p>${L.defense.arr} arrivées, aucun départ cette saison.</p></div></div>` : "",
-  ].join("");
   return `<div class="lg-t">
       <div class="lg-l lg-h"><span>#</span><span></span><span>Fournisseur</span><span class="lg-c" title="Matchs joués : arrivées + départs">MJ</span><span class="lg-c">Arr.</span><span class="lg-c">Dép.</span><span class="lg-c">Pts</span><span>Forme <small class="lg-sens">ancien → récent</small></span></div>
       ${corps}</div>
@@ -2189,7 +2181,6 @@ function rendreLigue(L) {
       </div>
       <p class="lg-ct-note">Un mois est « gagné » par la région qui a attiré le plus d'entreprises. ${egaux ? `${egaux} mois ex æquo. ` : ""}${vides.length ? `Sans transfert : ${vides.join(", ")}. ` : ""}<button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
     </section>
-    ${tuiles ? `<div class="lg-tuiles">${tuiles}</div>` : ""}
     <p class="cft-pied lg-pied"><span>Méthode : +3 points par arrivée, −3 par départ. MJ : matchs joués (arrivées + départs). Une entreprise qui choisit plusieurs fournisseurs compte pour chacun. « = » : à égalité de points, d'arrivées et de départs. Les flèches comparent avec le classement d'avant la journée.</span><span>${L.t.length} mouvements en ${L.annee}</span></p>`;
 }
 // Les transferts rangés par journée (un mois = une journée), du plus récent au plus ancien.
