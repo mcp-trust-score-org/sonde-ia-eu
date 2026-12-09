@@ -37,7 +37,9 @@ from .flux import ecrire_flux
 PARIS = ZoneInfo("Europe/Paris")
 RUBRIQUES = {"une": "une", "a la une": "une", "à la une": "une", "tous_connectes": "tous_connectes",
              "tous connectes": "tous_connectes", "tous connectés": "tous_connectes", "detour": "detour",
-             "le detour": "detour", "le détour": "detour", "détour": "detour"}
+             "le detour": "detour", "le détour": "detour", "détour": "detour",
+             "meteo_semaine": "meteo_semaine", "meteo": "meteo_semaine", "météo": "meteo_semaine",
+             "la météo de la semaine": "meteo_semaine"}
 # Catégorie du lien (écrite librement par le rédacteur) → image de la banque iris/assets/photos.
 # On compare sans accents ni majuscules ; si la catégorie est inconnue, on cherche aussi dans le titre.
 IMAGES_DETOUR = [
@@ -200,6 +202,8 @@ def publier(racine: Path, rubrique: str, date: str | None = None, numero: int = 
     if not 1 <= numero <= len(candidats):
         raise RefusPublication(f"Il n'y a que {len(candidats)} brouillon(s) « {rub} » le {date}.")
     p = candidats[numero - 1]
+    if rub == "meteo_semaine":
+        return _publier_meteo(racine, p, props, chemin, date, forcer, maintenant)
     article = vers_le_site(p, date, liens)
     if not forcer and "À VÉRIFIER" in _texte_brut(article).upper():
         raise RefusPublication("Le brouillon contient encore des [À VÉRIFIER]. Corrigez-les, ou cochez « forcer ».")
@@ -254,6 +258,28 @@ def publier(racine: Path, rubrique: str, date: str | None = None, numero: int = 
                               if isinstance(q, str) and q.strip().endswith("?")), ""),
             "archive": date < maintenant.astimezone(PARIS).date().isoformat(),
             "titre": re.sub(r"<[^>]+>", " ", article.get("title") or f"{len(article.get('liens', []))} lien(s)")}
+
+
+def _publier_meteo(racine: Path, p: dict, props: dict, chemin: Path, date: str, forcer: bool,
+                   maintenant: datetime) -> dict:
+    """La météo de la semaine : en tête de iris/plus.json (même identifiant : remplacée). Les abonnés du Récit de
+    la semaine sont prévenus par publier.yml (python -m sonde plus-notifier)."""
+    e = dict(p.get("entree") or {})
+    if not e.get("titre") or not e.get("id"):
+        raise RefusPublication("Brouillon de météo vide : rien à publier.")
+    if not forcer and "À VÉRIFIER" in json.dumps({k: v for k, v in e.items() if k != "mesures"}, ensure_ascii=False).upper():
+        raise RefusPublication("La météo contient encore des [À VÉRIFIER]. Corrigez-les, ou cochez « forcer ».")
+    e["publie_le"] = maintenant.astimezone(PARIS).date().isoformat()
+    chemin_plus = racine / "iris" / "plus.json"
+    plus = json.loads(chemin_plus.read_text(encoding="utf-8")) if chemin_plus.exists() else {}
+    plus["meteo_semaine"] = [e] + [x for x in plus.get("meteo_semaine") or [] if x.get("id") != e["id"]]
+    chemin_plus.write_text(json.dumps(plus, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    p["statut"] = "publie"
+    p["publie_le"] = maintenant.isoformat(timespec="seconds")
+    chemin.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {"id": e["id"], "rubrique": "meteo_semaine", "date": date, "alertes": p.get("alertes_charte") or [],
+            "nouveaux": 1, "url": f"/#plus-meteo", "texte": e.get("chapo") or "", "premier": "", "source": "",
+            "question": "", "archive": False, "titre": e["titre"]}
 
 
 def retirer(racine: Path, quoi: str) -> int:

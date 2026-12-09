@@ -56,7 +56,7 @@ def attendus(jour: date, rythme: dict) -> list[dict]:
     if j == 0 and jour.day <= 7:
         sortie.append({"rubrique": "et_si", "quoi": "Nouveau Plan B"})
     if j == 6:
-        sortie.append({"rubrique": "meteo_semaine", "quoi": "Météo de la semaine (à écrire et déposer)"})
+        sortie.append({"rubrique": "meteo_semaine", "quoi": "Météo de la semaine (brouillon du dimanche : relire, puis Publier un brouillon → La météo de la semaine)"})
     return sortie
 
 

@@ -191,6 +191,88 @@ def passages_recopies(article: dict, textes: list[str], n: int = 12) -> list[str
     return trouves
 
 
+def placer_hors_panne(propositions: list, p: dict) -> None:
+    """Le sujet hors panne passe en n° 1 de À la une si la sonde n'a rien de mesuré à raconter (aucune anomalie,
+    ou rien du tout) et s'il est écrit ; sinon il vient après le sujet de la sonde."""
+    une = [i for i, x in enumerate(propositions) if x.get("rubrique") == "une"]
+    fort = bool(une) and propositions[une[0]].get("tag_interne") in ("Confirmé", "Probable", "Possible")
+    if p.get("article") and not fort:
+        propositions.insert(une[0] if une else 0, p)
+    else:
+        propositions.append(p)
+
+
+def _sujet_hors_panne(redacteur, client, tend, deja, jour, maintenant, images, lecture, en_ligne, conf_sujet,
+                      mots_tech) -> dict | None:
+    """À la une, hors panne : le sujet tech le plus repris par la presse (sonde/sujet_du_jour.py), choisi puis écrit
+    par le rédacteur. None s'il n'y a aucun sujet assez repris ; une fiche à la main si le rédacteur ne répond pas."""
+    from .sujet_du_jour import candidats
+    # Ce qui est déjà en une ces 7 derniers jours (l'identifiant commence par la date : 20261209-…). Au-delà, un
+    # nouveau chapitre d'une même histoire peut revenir.
+    depuis = (jour.date() - timedelta(days=7)).strftime("%Y%m%d")
+    titres_une = [x["titre"] for x in en_ligne or [] if not re.match(r"\d{8}-", x.get("id") or "") or x["id"][:8] >= depuis]
+    sujets = candidats(tend, maintenant, deja.get("sujet_du_jour", set()), titres_une, mots_tech,
+                       heures=conf_sujet.get("heures", 36), min_medias=conf_sujet.get("min_medias", 3))
+    if not sujets:
+        return None
+    fiche = {"sujets_repris_par_la_presse": sujets, "deja_en_ligne": titres_une[:15]}
+    base = {"rubrique": "une", "format": "a_chaud", "origine": "hors_panne", "tag_interne": "Non mesuré"}
+    if not redacteur.actif:
+        return {**base, "auteur": "fiche", "article": {}, "fiche": fiche,
+                "alertes_charte": ["Sujet du jour hors panne : pas de rédacteur configuré, choisir un sujet dans la fiche."]}
+    aujourd_hui = date_en_toutes_lettres(jour)
+    # 1) Choisir
+    try:
+        choix = redacteur.ecrire(
+            f"Nous sommes le {aujourd_hui}. Rubrique : À la une (édition entreprises), sujet du jour HORS PANNE. "
+            "La fiche liste les sujets technologiques les plus repris par la presse ces dernières heures. Choisis LE sujet "
+            "qui révèle le mieux une dépendance à la technologie, des gens ou des entreprises : un service dont on ne "
+            "pourra plus se passer, l'accès à nos données, des règles qui changent, un fournisseur qui devient "
+            "incontournable. Un lancement de produit n'est retenu que s'il change cette dépendance. Écarte la vie "
+            "privée, les affaires judiciaires ou politiques qui visent une personne nommée, la politique, la Bourse, "
+            "les faits divers, et tout sujet de la liste « deja_en_ligne ». Mieux vaut aucun sujet qu'un sujet hors charte. "
+            "Réponds : {\"sujet\": \"…\", \"dependance\": \"la dépendance révélée, en une phrase\", "
+            "\"urls\": [\"3 liens d'articles de la fiche sur CE sujet, de médias différents si possible\"]} "
+            "ou {\"aucun\": true, \"raison\": \"…\"}.", fiche, "une")
+    except RuntimeError as e:
+        return {**base, "auteur": "fiche", "article": {}, "fiche": fiche,
+                "alertes_charte": [f"Sujet du jour hors panne : le rédacteur n'a pas répondu ({e}), choisir dans la fiche."]}
+    if choix.get("aucun"):
+        return {**base, "auteur": redacteur.modele, "article": {}, "fiche": fiche,
+                "alertes_charte": [f"Sujet du jour hors panne : aucun sujet retenu ({choix.get('raison', 'sans raison')})."]}
+    connus = {a["url"]: a for s_ in sujets for a in s_["articles"]}
+    urls = [u for u in choix.get("urls") or [] if u in connus]   # jamais un lien inventé
+    alertes = []
+    if len({connus[u].get("media") for u in urls}) < 2:
+        alertes.append("Sujet du jour hors panne : moins de deux médias différents parmi les sources choisies.")
+    # 2) Lire
+    lus = _lire_sources(client, [connus[u] for u in urls], lecture) if lecture.get("actif", True) else \
+        [{**connus[u], "etat": "lecture désactivée"} for u in urls]
+    fiche_sujet = {"sujet": choix.get("sujet"), "dependance": choix.get("dependance"), "articles_de_presse": lus,
+                   "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde."}
+    # 3) Écrire
+    art, auteur, alertes_art = _brouillon(redacteur, (
+        f"Nous sommes le {aujourd_hui}. Si l'événement a déjà eu lieu, dis-le au passé.\n"
+        "Rubrique : À la une (édition entreprises). Format : À chaud. Ce sujet vient de la presse, pas de notre sonde : "
+        "ne parle d'aucune mesure. Écris l'article à partir des articles de presse de la fiche, reformulés avec tes mots, "
+        "et cite-les en sources. Quand deux articles se contredisent, attribue chaque version à son média. Titre "
+        "factuel, sans « vous », en deux phrases courtes qui finissent par un point (90 caractères au plus). "
+        "Étape 3 : « La dépendance révélée »."), fiche_sujet, "une", "a_chaud",
+        contexte={"date": jour.date(), "en_ligne": en_ligne})
+    alertes += alertes_art
+    if art:
+        alertes += _alertes_lecture(lus, art)
+    if not urls:
+        alertes.append("Le rédacteur n'a indiqué aucun article de la fiche : sujet sans source vérifiable.")
+    if choix.get("sujet"):
+        deja.setdefault("sujet_du_jour", set()).update(
+            f"{n['nom']}|{jour.date().isoformat()}" for n in sujets if any(a["url"] in urls for a in n["articles"]))
+    from .themes import image_du_theme, theme_de
+    theme = theme_de(art.get("tag"), art.get("title"), art.get("chapo"), choix.get("sujet"))
+    return {**base, "auteur": auteur, "theme": theme, "image": f"assets/photos/{image_du_theme(theme)}",
+            "article": art, "fiche": {**fiche_sujet, "sujets": fiche}, "alertes_charte": alertes}
+
+
 def _lire_sources(client, sources: list[dict], conf: dict) -> list[dict]:
     lus = []
     for src in sources[: conf.get("max_articles", 3)]:
@@ -1012,6 +1094,11 @@ class _Liste(list):
         if self.apres_ajout:
             self.apres_ajout()
 
+    def insert(self, i, x):
+        super().insert(i, x)
+        if self.apres_ajout:
+            self.apres_ajout()
+
 
 # Les sujets « qui font réfléchir » (charte, section 2) : paradoxes et débats sur nos dépendances
 # (souveraineté, modèles ouverts, interdictions, rapatriement…). Repérés chaque jour dans les articles lus,
@@ -1138,6 +1225,15 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
         reserve_une[:] = [{"titre": c["evenement"].get("titre"), "tag_interne": TAGS_INTERNES.get(c["niveau"]), "score": c["score"]}
                           for c in candidats[1: 1 + rythme.get("candidats_affiches", 10)]]
 
+        # ---- À la une : le sujet du jour hors panne (le plus repris par la presse tech). Il passe en n° 1 quand
+        # la sonde n'a rien de mesuré à raconter (aucune anomalie, ou rien du tout) ; sinon il vient après.
+        sj = rythme.get("sujet_du_jour") or {}
+        if sj.get("actif", True):
+            p = _sujet_hors_panne(redacteur, client, tend, deja, jour, maintenant, images, lecture,
+                                  titres_en_ligne(racine, "une"), sj, (conf.get("detour") or {}).get("mots"))
+            if p:
+                placer_hors_panne(propositions, p)
+
         # ---- À la une : le bilan du lundi
         if jour.weekday() == (rythme.get("une") or {}).get("bilan_le", 0):
             fiche = fiche_bilan(actus, croisement, maintenant)
@@ -1163,6 +1259,11 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
         dt = rythme.get("detour") or {}
         if jour.weekday() in dt.get("jours", [4]):
             propositions.append(_detour(redacteur, client, tend, deja, dt, lecture, lire_panier(racine)))
+
+        # ---- La météo de la semaine (Le Récit de la semaine) : le dimanche, d'après les mesures de la sonde
+        if jour.weekday() == (rythme.get("meteo_semaine") or {}).get("jour", 6):
+            from .meteo_brouillon import preparer as preparer_meteo
+            propositions.append(preparer_meteo(redacteur, racine, jour))
 
         # ---- Les sujets qui font réfléchir : des pistes, pas des brouillons
         etat["pistes"] = pistes_reflexion(tend, maintenant, deja.get("pistes", set()), sujets=lire_sujets(racine))
@@ -1238,6 +1339,7 @@ def enregistrer(etat: dict, statut: str) -> dict:
 # ---------------------------------------------------------------- lecture humaine
 
 NOMS = {"une": "À la une", "tous_connectes": "Tous connectés", "detour": "Le Détour",
+        "meteo_semaine": "La météo de la semaine (Le Récit de la semaine)",
         "et_si": "Plan B (Le Récit de la semaine)", "et_si_verif": "Plan B · revérification à six mois"}
 FORMATS = {"a_chaud": "À chaud", "bilan": "Bilan"}
 
@@ -1252,6 +1354,8 @@ def en_markdown(s: dict) -> str:
         l += ["> ⚠ **Erreur pendant la rédaction** (détail en bas de page).", ""]
     for p in s["propositions"]:
         entete = f"## {NOMS[p['rubrique']]}" + (f" · {FORMATS.get(p.get('format'), '')}" if p.get("format") else "")
+        if p.get("origine") == "hors_panne":
+            entete += " · Sujet du jour (hors panne, repris par la presse)"
         l += [entete, ""]
         meta = [f"Rédigé par : {p['auteur']}"]
         if p.get("tag_interne"):
@@ -1267,6 +1371,10 @@ def en_markdown(s: dict) -> str:
             l += et_si_md(p)
             l += ["<details><summary>Faits fournis au rédacteur</summary>", "", "```json",
                   json.dumps(p.get("fiche"), ensure_ascii=False, indent=1)[:6000], "```", "</details>", ""]
+            continue
+        if p["rubrique"] == "meteo_semaine":
+            from .meteo_brouillon import en_markdown as meteo_md
+            l += meteo_md(p)
             continue
         if p["rubrique"] == "detour":
             l += ["_Pour publier : Publier un brouillon → Le Détour, et indiquez les numéros à garder (par exemple 1, 3, 4)._", ""]

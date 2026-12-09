@@ -318,6 +318,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  Publié sur le site : {res['titre']} ({res['rubrique']}, brouillon du {res['date']})")
         if res["archive"]:
             print(f"  Article daté du {res['date']} : ajouté aux archives, sans notification.")
+        elif res["rubrique"] == "meteo_semaine":   # publier.yml prévient avec plus-notifier
+            pass
         elif res["rubrique"] != "detour":   # pour la notification envoyée par GitHub (publier.yml)
             (RACINE / "notification.json").write_text(json.dumps(
                 notification_article(res), ensure_ascii=False), encoding="utf-8")
