@@ -1320,7 +1320,7 @@ frais("publies.json")
   const club = Array.from(document.querySelectorAll("[data-club]"));
   const lireClub = () => { try { return JSON.parse(localStorage.getItem("iris-fournisseurs") || "[]"); } catch (e) { return []; } };
   async function envoyerAbonnement(abo, sujets) {
-    // Mon équipe (La Ligue IA) : ses matchs arrivent en notification si le lecteur l'a demandé dans son profil.
+    // Mon équipe (La Ligue IA) : ses transferts arrivent en notification si le lecteur l'a demandé dans son profil.
     let equipe = null;
     try { if (JSON.parse(localStorage.getItem("iris-equipe-notif") || "false")) equipe = cleEquipe(lireEquipe()); } catch (e) { /* navigation privée */ }
     return fetch("/api/abonner", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...abo.toJSON(), sujets, fournisseurs: lireClub(), equipe }) });
@@ -2050,24 +2050,10 @@ function situationEquipe(L, e) {
   if (m) {
     const quand = NOMS_MOIS[Number(moisDe(m.x).slice(5, 7)) - 1] || "";
     const chez = arriveesDe(m.x).filter((f) => f !== r.nom);
-    suite += m.r === "V" ? ` Dernier match : une victoire, ${htmlSur(m.x.entreprise)} l'a choisi${quand ? ` en ${quand}` : ""}.`
-      : ` Dernier match : une défaite, ${htmlSur(m.x.entreprise)} est passé${chez.length ? ` chez ${et(chez.map(htmlSur))}` : " ailleurs"}${quand ? ` en ${quand}` : ""}.`;
+    suite += m.r === "V" ? ` Dernier transfert : ${htmlSur(m.x.entreprise)} l'a choisi${quand ? ` en ${quand}` : ""}.`
+      : ` Dernier transfert : ${htmlSur(m.x.entreprise)} est passé${chez.length ? ` chez ${et(chez.map(htmlSur))}` : " ailleurs"}${quand ? ` en ${quand}` : ""}.`;
   }
   return { titre, suite, ligne: r };
-}
-function encadreEquipe(L) {
-  const e = lireEquipe();
-  if (!e) return `<a class="lg-lien-equipe" href="#profil">Choisissez votre équipe dans votre profil →</a>`;
-  const s = situationEquipe(L, e);
-  const ORIG = { usa: ["États-Unis", "or-us"], europe: ["Europe", "or-eu"], chine: ["Chine", "or-cn"] };
-  const r = s && s.ligne;
-  const origine = e.genre === "f" ? (r ? r.origine : ORIGINE_FOURNISSEUR[e.nom]) : null;
-  const membre = (document.body.dataset.plan || "standard") !== "standard";
-  return `<div class="me">
-      <div class="me-tete"><p class="me-sur">${e.genre === "camp" ? "Ma région" : "Mon équipe"}</p><b class="me-nom">${htmlSur(nomEquipe(e))}</b>${origine ? `<em class="lg-o ${ORIG[origine][1]}">${ORIG[origine][0]}</em>` : ""}<a class="me-changer" href="#profil">Changer</a></div>
-      ${s ? `<p class="me-phrase"><b>${s.titre}</b> ${s.suite}</p>` : ""}
-      <div class="me-bas"><a class="me-alerte" href="#profil">Être prévenu quand ${e.genre === "camp" ? htmlSur(nomEquipe(e)) : htmlSur(e.nom)} joue${membre ? "" : " <small>Membre</small>"}</a>${r && r.forme.length ? `<span class="me-forme">5 derniers transferts : ${r.forme.map((f) => `<i class="lg-f lg-${f.r}">${f.r === "V" ? "✓" : "✕"}</i>`).join("")}</span>` : ""}</div>
-    </div>`;
 }
 // Les drapeaux ronds des trois régions (dessinés ici : les drapeaux en emoji ne s'affichent pas sous Windows).
 function drapeau(k) {
@@ -2095,7 +2081,7 @@ const ICONES_LIGUE = {
   barres: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-9"/></svg>',
 };
 // La ligne « favoris » de l'À la une, façon Flashscore : l'équipe du lecteur d'un coup d'œil ; sans équipe, Team Europe.
-function rendreFavori(L) {
+function rendreFavori(L, surLigue = false) {
   if (!L) return "";
   const choisie = lireEquipe();
   const e = choisie || { genre: "camp", nom: "europe" };
@@ -2104,8 +2090,8 @@ function rendreFavori(L) {
   const rond = (v) => `<i class="fav-${v ? "V" : "D"}">${v ? "✓" : "✕"}</i>`;
   const CAMP = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
   const VERS = { usa: "aux États-Unis", europe: "à l'Europe", chine: "à la Chine" };
-  const lien = choisie ? `<span class="fav-lien">Voir la Ligue IA →</span>` : `<span class="fav-lien">Choisir mon équipe →</span>`;
-  const href = choisie ? "#ligue" : "#profil";
+  const lien = surLigue ? `<span class="fav-lien">Changer</span>` : choisie ? `<span class="fav-lien">Voir la Ligue IA →</span>` : `<span class="fav-lien">Choisir mon équipe →</span>`;
+  const href = surLigue || !choisie ? "#profil" : "#ligue";
   if (e.genre === "camp") {
     const s = L.score;
     const rival = Object.keys(s).filter((k) => k !== e.nom).sort((a, b) => s[b] - s[a])[0];
@@ -2123,13 +2109,13 @@ function rendreFavori(L) {
   const ORIG = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
   const origine = r ? r.origine : ORIGINE_FOURNISSEUR[e.nom];
   const tete = `<span class="fav-sur">Mon équipe</span><span class="fav-nom">${htmlSur(e.nom)}</span>${origine ? `<em class="fav-o fav-${origine}">${ORIG[origine]}</em>` : ""}`;
-  if (!r) return `<a class="fav" href="${href}">${tete}<span class="fav-petit">Pas encore de match cette saison.</span>${lien}</a>`;
+  if (!r) return `<a class="fav" href="${href}">${tete}<span class="fav-petit">Aucun transfert cette saison.</span>${lien}</a>`;
   const suivant = L.lignes.find((x) => x.rang > r.rang);
   const ecart = r.rang === 1 && suivant ? `${r.pts - suivant.pts} d'avance sur ${htmlSur(suivant.nom)}`
     : r.rang > 1 ? `${L.lignes[0].pts - r.pts} de retard sur ${htmlSur(L.lignes[0].nom)}` : "";
   const m = r.matchs[r.matchs.length - 1];
   const chez = m ? arriveesDe(m.x).filter((f) => f !== r.nom) : [];
-  const dm = m ? `<span class="fav-dm">Dernier match ${rond(m.r === "V")} ${htmlSur(m.x.entreprise)} ${m.r === "V" ? "l'a choisi" : chez.length ? `est passé chez ${chez.map(htmlSur).join(", ")}` : "est parti"}</span>` : "";
+  const dm = m ? `<span class="fav-dm">Dernier transfert ${rond(m.r === "V")} ${htmlSur(m.x.entreprise)} ${m.r === "V" ? "l'a choisi" : chez.length ? `→ ${chez.map(htmlSur).join(", ")}` : "est parti"}</span>` : "";
   return `<a class="fav" href="${href}">${tete}
     <span class="fav-score"><b>${ord(r.rang)}</b><small>${pts(r.pts)}${ecart ? ` · ${ecart}` : ""}</small></span>${dm ? `<span class="fav-sep"></span>${dm}` : ""}${lien}</a>`;
 }
@@ -2230,7 +2216,7 @@ function rendreMercato(d, complet = false) {
     <p class="lg-sur">Le mercato de l'IA${L ? ` · Saison ${L.annee} · Classement de ${NOMS_MOIS[L.journee - 1]}` : ""}</p>
     <p class="cf-titre lg-titre" id="mxc-titre">${L ? "La Ligue IA" : "Le mercato de l'IA"}</p>
     ${L ? `<p class="lg-intro">Le championnat des fournisseurs d'IA : chaque entreprise qui en choisit un lui rapporte <b>3 points</b>, chaque entreprise qui le quitte lui en fait perdre <b>3</b>. <mark>Que des transferts publics et sourcés.</mark></p>` : ""}
-    ${L ? `<div class="lg-equipe">${encadreEquipe(L)}</div>` : ""}
+    ${L ? `<div class="lg-equipe">${lireEquipe() ? `<div class="fav-clair">${rendreFavori(L, true)}</div>` : `<a class="lg-lien-equipe" href="#profil">Choisissez votre équipe dans votre profil →</a>`}</div>` : ""}
     <div class="lg-onglets" role="tablist">${onglets.map(([id, nom]) => `<button type="button" role="tab" data-onglet="${id}" aria-selected="${id === ouvert}">${nom}</button>`).join("")}</div>
     ${L ? panneau("classement", rendreLigue(L) + BOUTON_DIAPO("ligue-ia", "Partager le classement")) : ""}
     ${panneau("journees", `<p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
@@ -2799,7 +2785,7 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       <div class="pf-bloc">
         ${interrupteur("data-pf-activer", "1", "Les nouveaux articles", "À la une, Tous connectés, le Détour, le mercato.", notifs)}
         ${interrupteur("data-pf-sujet", "plus", "Le Récit de la semaine", "La météo du dimanche, les « Et si… ? ».", notifs && sujets.includes("plus"), !abonne)}
-        ${interrupteur("data-pf-equipe-notif", "1", "Les matchs de mon équipe", lireEquipe() ? `Quand un transfert touche ${esc(nomEquipe(lireEquipe()))} : arrivée, départ, et ce que ça change à la Ligue IA.` : "Choisissez d'abord votre équipe, plus haut.", notifs && !!lireEquipe() && lire("iris-equipe-notif", false), !abonne)}
+        ${interrupteur("data-pf-equipe-notif", "1", "Les transferts de mon équipe", lireEquipe() ? `Quand un transfert touche ${esc(nomEquipe(lireEquipe()))} : arrivée, départ, et ce que ça change à la Ligue IA.` : "Choisissez d'abord votre équipe, plus haut.", notifs && !!lireEquipe() && lire("iris-equipe-notif", false), !abonne)}
         ${interrupteur("data-pf-sujet", "alertes", "Les alertes de la sonde", "Une panne ou un ralentissement, dès que la sonde le voit.", notifs && sujets.includes("alertes"), !premium)}
       </div>
       <p class="pf-note" role="status">${esc(message) || (notifs ? "✓ Activées sur cet appareil." : "Désactivées sur cet appareil.")}</p>
