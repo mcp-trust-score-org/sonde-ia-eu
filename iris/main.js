@@ -1841,7 +1841,7 @@ function bilanMercato(tous, jour = new Date()) {
   // 1. Vers où
   const parOrig = {}; t.forEach((x) => { parOrig[orig(x)] = (parOrig[orig(x)] || 0) + 1; });
   const barre = ORIGINES.filter(([k]) => parOrig[k]).map(([k, nom]) =>
-    `<span class="mbi-seg mbi-${k}" style="flex:${parOrig[k]}"><b>${pc(parOrig[k])}</b> <span class="mbi-seg-nom">${nom}</span>${parOrig[k] / t.length >= 0.2 ? ` <small>(${parOrig[k]})</small>` : ""}</span>`).join("");
+    `<span class="mbi-seg mbi-${k}" style="flex:${parOrig[k]}">${k === "autre" ? "" : drapeau(k)}<b>${pc(parOrig[k])}</b> <span class="mbi-seg-nom">${nom}</span>${parOrig[k] / t.length >= 0.2 ? ` <small>(${parOrig[k]})</small>` : ""}</span>`).join("");
   // 2. Qui gagne, qui perd
   const solde = {};
   const ajoute = (n, cle) => { if (!n || /mod[eè]les lou[eé]s/i.test(n)) return; solde[n] = solde[n] || { gagne: 0, perd: 0 }; solde[n][cle]++; };
@@ -1852,8 +1852,11 @@ function bilanMercato(tous, jour = new Date()) {
     (x.quitte || []).map((q) => String(q).replace(/^Mistral AI$/, "Mistral")).filter((q) => !PAS_UN_FOURNISSEUR.test(q.trim())).forEach((q) => ajoute(q, "perd"));
   });
   // Les 14 fournisseurs les plus concernés (arrivées + départs), du plus choisi au moins choisi.
+  // Dans l'ordre du classement de la Ligue IA, pour faire écho à l'onglet Classement.
+  const L = ligueMercato(t, jour);
+  const rangs = Object.fromEntries((L ? L.lignes : []).map((r) => [r.nom, r.rang]));
   const lignes = Object.entries(solde).sort((a, b) => (b[1].gagne + b[1].perd) - (a[1].gagne + a[1].perd)).slice(0, 14)
-    .sort((a, b) => b[1].gagne - a[1].gagne || a[1].perd - b[1].perd || a[0].localeCompare(b[0], "fr"));
+    .sort((a, b) => (rangs[a[0]] ?? 99) - (rangs[b[0]] ?? 99) || b[1].gagne - a[1].gagne || a[1].perd - b[1].perd || a[0].localeCompare(b[0], "fr"));
   const max = Math.max(1, ...lignes.map(([, v]) => Math.max(v.gagne, v.perd)));
   const qui = lignes.map(([n, v]) => `<div class="mbi-l"><span class="mbi-perd">${v.perd ? `<i style="width:${(v.perd / max) * 100}%"></i><em>−${v.perd}</em>` : ""}</span>
       <span class="mbi-nom">${htmlSur(n)}</span><span class="mbi-gagne">${v.gagne ? `<i style="width:${(v.gagne / max) * 100}%"></i><em>+${v.gagne}</em>` : ""}</span></div>`).join("");
@@ -1873,11 +1876,11 @@ function bilanMercato(tous, jour = new Date()) {
   }).join("");
   return `<section class="mbi" aria-label="Le bilan du mercato en graphiques">
     <p class="mbi-sur">Le bilan ${annee}${depuis} <span aria-hidden="true"></span></p>
-    <div class="mbi-bloc"><h3>Vers où vont les entreprises</h3><p class="mbi-sous">Origine des modèles choisis, sur ${t.length} mouvements (entre parenthèses, leur nombre).</p><div class="mbi-barre">${barre}</div>
-      <p class="mbi-leg mbi-leg-barre">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n} (${parOrig[k]})</span>`).join("")}</p></div>
-    <div class="mbi-bloc"><h3>Qui gagne, qui perd</h3><p class="mbi-sous">Entreprises arrivées <span class="mbi-pt mbi-pt-g"></span> et parties <span class="mbi-pt mbi-pt-p"></span>, par fournisseur. Une entreprise qui en choisit plusieurs compte pour chacun.</p><div class="mbi-qui">${qui}</div></div>
-    <div class="mbi-bloc"><h3>Mois par mois</h3><p class="mbi-sous">Nombre de mouvements par mois en ${annee}, par origine du modèle choisi.</p><div class="mbi-mois">${colonnes}</div>
-      <p class="mbi-leg">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n}</span>`).join("")}</p></div>
+    <div class="mbi-bloc"><h3>La course des régions</h3><p class="mbi-sous">Le tournoi des géants en parts : vers des modèles américains, européens ou chinois, sur ${t.length} transferts (entre parenthèses, leur nombre).</p><div class="mbi-barre">${barre}</div>
+      <p class="mbi-leg mbi-leg-barre">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span>${k === "autre" ? `<i class="mbi-${k}"></i>` : drapeau(k)}${n} (${parOrig[k]})</span>`).join("")}</p></div>
+    <div class="mbi-bloc"><h3>Arrivées et départs</h3><p class="mbi-sous">Dans l'ordre du classement de la Ligue IA. Entreprises arrivées <span class="mbi-pt mbi-pt-g"></span> et parties <span class="mbi-pt mbi-pt-p"></span>, par fournisseur. Une entreprise qui en choisit plusieurs compte pour chacun.</p><div class="mbi-qui">${qui}</div></div>
+    <div class="mbi-bloc"><h3>Mois par mois</h3><p class="mbi-sous">Transferts par mois en ${annee}, selon la région du modèle choisi.</p><div class="mbi-mois">${colonnes}</div>
+      <p class="mbi-leg">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span>${k === "autre" ? `<i class="mbi-${k}"></i>` : drapeau(k)}${n}</span>`).join("")}</p></div>
   </section>`;
 }
 /* ---------- La Ligue IA (tableau complet du mercato, onglet « Classement ») ----------
