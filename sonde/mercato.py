@@ -45,9 +45,101 @@ def court(pour: str) -> str:
     return re.sub(r"\(([^,()]+),[^()]*\)", r"(\1)", str(pour or ""))
 
 
-def notification(ajouts: list[dict]) -> dict | None:
+# ---------- La Ligue IA : le même classement que le site (iris/main.js, classementLigue) ----------
+# +3 points par entreprise qui choisit un fournisseur, −3 par entreprise qui le quitte, sur la saison en cours.
+_PAS_UN_FOURNISSEUR = re.compile(r"^(mod[eè]les? lou[eé]s?|ses? propres? mod[eè]les?)$", re.I)
+
+
+def _mois(x: dict) -> str:
+    return str(x.get("date") or (x.get("source") or {}).get("date") or "")[:7]
+
+
+def _garde(noms) -> list[str]:
+    vus = []
+    for n in noms:
+        n = re.sub(r"^Mistral AI$", "Mistral", str(n).strip())
+        if n and not re.search(r"mod[eè]les lou[eé]s", n, re.I) and not _PAS_UN_FOURNISSEUR.match(n) and n not in vus:
+            vus.append(n)
+    return vus
+
+
+def arrivees_ligue(x: dict) -> list[str]:
+    """Les fournisseurs qu'un mouvement rejoint (« pour_fournisseurs », rempli pour chaque mouvement)."""
+    if x.get("pour_fournisseurs"):
+        return _garde(x["pour_fournisseurs"])
+    pour = str(x.get("pour") or "")
+    m = re.search(r"\(([^)]*)\)", pour)
+    return _garde([m.group(1).split(",")[0] if m and "," in m.group(1) else re.sub(r"\s*\(.*$", "", pour)])
+
+
+def classement_ligue(donnees: dict | None, jour: date) -> dict[str, int]:
+    """Le rang de chaque fournisseur dans la Ligue (la saison de l'année, ou de l'année d'avant en janvier)."""
+    tous = (donnees or {}).get("transferts") or []
+    annee = jour.year
+    de_l_annee = lambda a: [x for x in tous if _mois(x).startswith(str(a))]
+    if len(de_l_annee(annee)) < 3 and len(de_l_annee(annee - 1)) >= 3:
+        annee -= 1
+    scores: dict[str, list[int]] = {}
+    for x in de_l_annee(annee):
+        for f in arrivees_ligue(x):
+            scores.setdefault(f, [0, 0])[0] += 1
+        for f in _garde(x.get("quitte") or []):
+            scores.setdefault(f, [0, 0])[1] += 1
+    cle = {n: (3 * (a - d), a, -d) for n, (a, d) in scores.items()}
+    return {n: 1 + sum(1 for o in cle.values() if o > c) for n, c in cle.items()}
+
+
+def changement_podium(ancien: dict | None, nouveau: dict, jour: date) -> str | None:
+    """Une phrase quand le dépôt change le haut de la Ligue : un nouveau leader, ou un fournisseur qui monte sur le podium."""
+    avant, apres = classement_ligue(ancien, jour), classement_ligue(nouveau, jour)
+    if not avant or not apres:
+        return None
+    tetes_avant = {n for n, r in avant.items() if r == 1}
+    tetes = [n for n, r in apres.items() if r == 1]
+    if len(tetes) == 1 and tetes[0] not in tetes_avant:
+        return f"Ligue IA : {tetes[0]} prend la tête du classement."
+    montent = sorted((n for n, r in apres.items() if r <= 3 and avant.get(n, 99) > 3), key=lambda n: (apres[n], n))
+    if montent:
+        noms = montent[0] if len(montent) == 1 else ", ".join(montent[:-1]) + " et " + montent[-1]
+        return f"Ligue IA : {noms} {'monte' if len(montent) == 1 else 'montent'} sur le podium."
+    return None
+
+
+# Le camp de chaque fournisseur (comme ORIGINE_FOURNISSEUR dans iris/main.js), pour « Mon équipe » en camp.
+ORIGINE_FOURNISSEUR = {
+    "Mistral": "europe", "OVHcloud": "europe", "Scaleway": "europe", "Aleph Alpha": "europe",
+    "Anthropic": "usa", "OpenAI": "usa", "Google": "usa", "Meta": "usa", "Microsoft": "usa", "Nvidia": "usa", "xAI": "usa",
+    "Amazon": "usa", "IBM": "usa", "Perplexity": "usa",
+    "Alibaba": "chine", "DeepSeek": "chine", "Moonshot": "chine", "Z.ai": "chine",
+}
+
+
+def equipes_de(ajouts: list[dict]) -> list[str]:
+    """Les équipes de la Ligue IA qui jouent ces mouvements (Mon équipe) : les fournisseurs rejoints ou quittés,
+    en minuscules (« mistral », « z.ai »), et les camps (« camp:europe ») : celui du modèle choisi, ceux des fournisseurs quittés."""
+    noms, camps = set(), set()
+    for x in ajouts:
+        arrivees, departs = arrivees_ligue(x), _garde(x.get("quitte") or [])
+        noms.update(n.lower() for n in arrivees + departs)
+        if x.get("pour_origine") in ("usa", "europe", "chine"):
+            camps.add(x["pour_origine"])
+        camps.update(ORIGINE_FOURNISSEUR[n] for n in arrivees + departs if n in ORIGINE_FOURNISSEUR)
+    return sorted(noms) + sorted("camp:" + c for c in camps)
+
+
+def notification(ajouts: list[dict], ligue: str | None = None) -> dict | None:
     """La notification d'un ou plusieurs mouvements, avec la signature d'Iris « C'est signé ». `cle` et `type` servent
-    à la file de validation (une même cle n'est jamais proposée deux fois)."""
+    à la file de validation (une même cle n'est jamais proposée deux fois). `ligue` : la phrase de changement_podium,
+    ajoutée en tête du texte quand le haut du classement bouge."""
+    n = _notification(ajouts)
+    if n:
+        n["equipes"] = equipes_de(ajouts)
+    if n and ligue:
+        n["texte"] = f"{ligue} {n['texte']}"
+    return n
+
+
+def _notification(ajouts: list[dict]) -> dict | None:
     if not ajouts:
         return None
     from .cartes import identifiant
@@ -102,6 +194,7 @@ if __name__ == "__main__":
     if sys.argv[1] == "--point":                     # python -m sonde.mercato --point iris/mercato.json
         n = point_du_vendredi(_lire(sys.argv[2]) or {}, date.today())
     else:
-        n = notification(nouveaux(_lire(sys.argv[1]), _lire(sys.argv[2]) or {}))
+        ancien, nouveau = _lire(sys.argv[1]), _lire(sys.argv[2]) or {}
+        n = notification(nouveaux(ancien, nouveau), changement_podium(ancien, nouveau, date.today()))
     if n:
         print(json.dumps(n, ensure_ascii=False))
