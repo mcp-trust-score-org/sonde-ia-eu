@@ -164,7 +164,7 @@ def test_la_ligne_favoris_de_l_a_la_une():
       const mistral = nu(rendreFavori(L));
       console.log(JSON.stringify({ defaut, mistral }));
     """, str(RACINE / "iris" / "mercato.json"))
-    assert r["defaut"].startswith("Team Europe Europe 11 – 13 États-Unis · Chine 4 · 2e du tournoi des géants")
-    assert "Décembre : ✕ revient aux États-Unis" in r["defaut"] and r["defaut"].endswith("Choisir mon équipe →")
+    assert r["defaut"] == ("Team Europe Europe 11 – 13 États-Unis Chine 4 "
+                           "46 % vers des modèles américains Choisir mon équipe →")
     assert r["mistral"].startswith("Mon équipe Mistral Europe 1re 24 pts · 15 d'avance sur Google")
     assert "Dernier match ✕ Qwant est passé chez OVHcloud" in r["mistral"] and r["mistral"].endswith("Voir la Ligue IA →")
