@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-09T11:24:41Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-09T11:10:00Z
+Généré le 2026-12-09T12:24:27Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-09T12:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -12,6 +12,7 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 | **Aucune anomalie** | Mistral | Cloudflare : Network Performance Issues in Helsinki | 2026-12-04T00:18:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Issues with Sending Email on recent workers paid accounts | 2026-12-03T20:51:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Network Performance Issues in Dallas and Amsterdam | 2026-12-03T18:25:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
+| **Aucune anomalie** | Scaleway | [Generative APIs] - Instabilities on GLM 5.3 model | 2026-12-09T11:21:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] - [GLOBAL] - Increased error rate for model DeepSeek v4.1 Flash 1017 | 2026-11-17T14:43:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative API] - [global] - GLM-5.3 timeouts | 2026-11-16T14:06:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
@@ -50,6 +51,13 @@ _1 événement(s) tombent hors de la période mesurée par la sonde : non crois�
 - Tag : **Aucune anomalie**
 - Mesures dans la fenêtre : 50
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+
+### [Generative APIs] - Instabilities on GLM 5.3 model — Scaleway
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 5
+- Incident officiel : [Generative APIs] - Instabilities on GLM 5.3 model (2026-12-09T11:21+00:00 → 2026-12-09T11:29+00:00, impact minor)
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+- ⚠️ Le fournisseur a déclaré un incident, mais la sonde n'a rien vu (modèle ou région non mesurés ?).
 
 ### [GENERATIVE API] GPT-OSS-120B model downtime — Scaleway
 - Tag : **Aucune anomalie**
