@@ -4,6 +4,32 @@
   "type": "vigilance",
   "niveau": "orange",
   "titre": "Vigilance orange sur OVHcloud",
+  "texte": "OVHcloud AI Endpoints : 33 % d'échecs sur les dernières minutes.",
+  "horodatage": "2026-12-09T14:01:37+00:00",
+  "id": "ovhcloud-vigilance-202612091401",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
+  "fournisseur": "scaleway",
+  "type": "vigilance",
+  "niveau": "orange",
+  "titre": "Vigilance orange sur Scaleway",
+  "texte": "Scaleway Generative APIs : Temps de réponse 2,8 fois plus long que d'habitude.",
+  "horodatage": "2026-12-09T14:01:37+00:00",
+  "id": "scaleway-vigilance-202612091401",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
+  "fournisseur": "ovhcloud",
+  "type": "vigilance",
+  "niveau": "orange",
+  "titre": "Vigilance orange sur OVHcloud",
   "texte": "OVHcloud AI Endpoints : Temps de réponse 2,0 fois plus long que d'habitude.",
   "horodatage": "2026-12-09T12:40:45+00:00",
   "id": "ovhcloud-vigilance-202612091240",
@@ -1263,29 +1289,6 @@
   "texte": "OVHcloud AI Endpoints : Temps de réponse 52,4 fois plus long que d'habitude.",
   "horodatage": "2026-11-17T11:06:14+00:00",
   "id": "ovhcloud-vigilance-202611171106",
-  "canaux": [
-   "ntfy"
-  ]
- },
- {
-  "fournisseur": "scaleway",
-  "type": "vigilance",
-  "niveau": "orange",
-  "titre": "Vigilance orange sur Scaleway",
-  "texte": "Scaleway Generative APIs : Temps de réponse 3,0 fois plus long que d'habitude.",
-  "horodatage": "2026-11-17T09:17:30+00:00",
-  "id": "scaleway-vigilance-202611170917",
-  "canaux": [
-   "ntfy"
-  ]
- },
- {
-  "fournisseur": "ovhcloud",
-  "type": "fin_orage",
-  "niveau": "vert",
-  "titre": "Fin de l'orage sur OVHcloud",
-  "texte": "OVHcloud AI Endpoints fonctionne de nouveau, après 57 minutes de panne. Pensez à la réclamation : le dossier se prépare avec `python -m sonde avoirs`.",
-  "horodatage": "2026-11-16T11:32:17+00:00",
   "canaux": [
    "ntfy"
   ]
