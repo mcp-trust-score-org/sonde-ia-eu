@@ -102,3 +102,13 @@ def test_seuls_les_titres_en_une_des_7_derniers_jours_ecartent_un_sujet():
     assert _sujet_hors_panne(r, None, TEND, {}, MAINTENANT, MAINTENANT, {}, {"actif": False}, vieux, {}, MOTS) is not None
     recent = [{"id": "20261207-muse", "titre": "Muse et Meta, encore"}]
     assert _sujet_hors_panne(r, None, TEND, {}, MAINTENANT, MAINTENANT, {}, {"actif": False}, recent, {}, MOTS) is None
+
+
+def test_un_incident_sans_effet_ne_devient_plus_un_brouillon():
+    from sonde.redaction import vaut_un_brouillon
+    mineur = {"niveau": "non_concerne", "evenement": {"gravite": "minor", "presse": {"nb_medias": 0}}}
+    assert not vaut_un_brouillon(mineur)                     # Cloudflare, 0 minute chez Mistral : non
+    assert vaut_un_brouillon({**mineur, "evenement": {"gravite": "major"}})                 # grave : oui
+    assert vaut_un_brouillon({**mineur, "evenement": {"presse": {"nb_medias": 3}}})         # repris : oui
+    assert vaut_un_brouillon({"niveau": "confirme", "evenement": {}})                       # mesuré : oui
+    assert vaut_un_brouillon({"niveau": "non_mesure", "evenement": {}})
