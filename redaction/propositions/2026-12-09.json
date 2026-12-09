@@ -1,0 +1,1046 @@
+{
+ "date": "2026-12-09",
+ "genere_le": "2026-12-09T04:50:35+00:00",
+ "statut": "a_relire",
+ "propositions": [
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "evenement_id": "cloudflare-uyxfli4eltgp",
+   "tag_interne": "Aucune anomalie",
+   "score": 9.0,
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/reseau.jpg",
+   "article": {
+    "tag": "Réseau",
+    "title": "Une mise à jour de configuration d'accès chez Cloudflare.<br/>Mistral n'a enregistré aucune anomalie <mark>0 minute</mark>.",
+    "chapo": "Le 8 décembre, Cloudflare a signalé un retard de mise à jour de sa configuration d'accès, affectant le trafic réseau. Mistral, qui passe par Cloudflare, n'a pourtant enregistré aucune perturbation selon notre sonde. Cette situation montre la difficulté d'évaluer la dépendance réelle aux fournisseurs intermédiaires.",
+    "fait": [
+     "Le 8 décembre, entre 18 h 20 et 18 h 57, Cloudflare a indiqué un retard dans la mise à jour de sa configuration d'accès.",
+     "Cet incident a concerné le chemin réseau utilisé par le modèle d'IA Mistral."
+    ],
+    "consequence": [
+     "Notre sonde n'a détecté aucune anomalie chez Mistral pendant cet intervalle.",
+     "Cela suggère que, malgré la dépendance au service de Cloudflare, l'impact réel peut rester invisible."
+    ],
+    "lien": [
+     "Pour les entreprises, la question reste de savoir comment mesurer l'effet réel des incidents de fournisseurs intermédiaires.",
+     "Comment garantir la résilience quand les perturbations ne se traduisent pas en mesures visibles ?"
+    ],
+    "une_mini": {
+     "fait": "Cloudflare signale un retard de mise à jour d'accès le 8 décembre.",
+     "consequence": "Mistral n'a enregistré aucune anomalie détectée.",
+     "dependance": "La dépendance à un intermédiaire reste difficile à quantifier."
+    },
+    "sources": [
+     {
+      "label": "Access Configuration Update Delays",
+      "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp"
+     }
+    ],
+    "a_verifier": [
+     "Vérifier si d'autres fournisseurs que Mistral utilisent le même chemin Cloudflare et pourraient être impactés"
+    ]
+   },
+   "fiche": {
+    "evenement": "Cloudflare : Access Configuration Update Delays",
+    "type": "incident_amont",
+    "debut": "mardi 8 décembre, 18 h 20",
+    "fin": "mardi 8 décembre, 18 h 57",
+    "fournisseurs_concernes": [
+     "Mistral"
+    ],
+    "pourquoi_ce_fournisseur": "mistral passe(nt) par Cloudflare (chemin réseau relevé)",
+    "mesures_de_la_sonde": [
+     {
+      "fournisseur": "Mistral",
+      "ce_que_la_sonde_a_vu": "Aucune anomalie mesurée chez vos fournisseurs",
+      "anomalies": [],
+      "nombre_de_mesures_pendant_l_evenement": 8,
+      "incident_officiel": false
+     }
+    ],
+    "presse": null,
+    "sources": [
+     {
+      "label": "Access Configuration Update Delays",
+      "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp"
+     }
+    ]
+   },
+   "alertes_charte": [
+    "Titre long (plus de 90 caractères) : deux phrases courtes.",
+    "Trop de chiffres dans le texte (6) : en garder 3 au plus, le détail va dans l'encadré Premium.",
+    "Le rédacteur signale 1 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
+  },
+  {
+   "rubrique": "tous_connectes",
+   "auteur": "openai/gpt-oss-120b",
+   "article": {},
+   "fiche": {
+    "tendances_wikipedia": [
+     {
+      "sujet": "David Lisnard",
+      "langue": "fr",
+      "rang_wikipedia": 1,
+      "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "langue": "fr",
+      "rang_wikipedia": 2,
+      "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Sylvain Durif",
+      "langue": "fr",
+      "rang_wikipedia": 3,
+      "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Sarah Knafo",
+      "langue": "fr",
+      "rang_wikipedia": 4,
+      "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Francis Heaulme",
+      "langue": "fr",
+      "rang_wikipedia": 5,
+      "page": "https://fr.wikipedia.org/wiki/Francis_Heaulme",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Vincent Bolloré",
+      "langue": "fr",
+      "rang_wikipedia": 7,
+      "page": "https://fr.wikipedia.org/wiki/Vincent_Bollor%C3%A9",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "General Sherman (arbre)",
+      "langue": "fr",
+      "rang_wikipedia": 8,
+      "page": "https://fr.wikipedia.org/wiki/General_Sherman_%28arbre%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Leïla Bekhti",
+      "langue": "fr",
+      "rang_wikipedia": 9,
+      "page": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Frank Miller",
+      "langue": "fr",
+      "rang_wikipedia": 10,
+      "page": "https://fr.wikipedia.org/wiki/Frank_Miller",
+      "titres_de_presse": [
+       {
+        "titre": "L'auteur de bandes dessinées américain Frank Miller, notamment connu pour \"Batman : The Dark Knight\" et \"Sin City\", est mort à l'âge de 69 ans",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html"
+       },
+       {
+        "titre": "Frank Miller, légende des comics, s'est éteint à 69 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/frank-miller-legende-des-comics-s-est-eteint-a-69-ans_8320581.html"
+       },
+       {
+        "titre": "L'auteur de bandes dessinées américain Frank Miller, notamment connu pour \"Batman: The Dark Knight\" et \"Sin City\", est mort à l'âge de 69 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html"
+       },
+       {
+        "titre": "Mort de Frank Miller : Le génie contestable du comics qui a noirci Batman",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/arts-stars/culture/4268744-20261208-mort-frank-miller-genie-contestable-comics-noirci-batman"
+       }
+      ]
+     },
+     {
+      "sujet": "Raphaël Arnault",
+      "langue": "fr",
+      "rang_wikipedia": 11,
+      "page": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Arnault",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Zendaya",
+      "langue": "fr",
+      "rang_wikipedia": 12,
+      "page": "https://fr.wikipedia.org/wiki/Zendaya",
+      "titres_de_presse": [
+       {
+        "titre": "\"Dune, troisième partie\" : \"C'est incroyable d'avoir pu grandir dans cet univers\", se réjouit Zendaya, à l'affiche de l'épilogue de la saga",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/dune-troisieme-partie-c-est-incroyable-d-avoir-pu-grandir-dans-cet-univers-se-rejouit-zendaya-a-l-affiche-de-la-conclusion-de-la-saga_8320809.html"
+       }
+      ]
+     },
+     {
+      "sujet": "Michel Rocard",
+      "langue": "fr",
+      "rang_wikipedia": 13,
+      "page": "https://fr.wikipedia.org/wiki/Michel_Rocard",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Michel-Ange",
+      "langue": "fr",
+      "rang_wikipedia": 14,
+      "page": "https://fr.wikipedia.org/wiki/Michel-Ange",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Aston Villa Football Club",
+      "langue": "fr",
+      "rang_wikipedia": 15,
+      "page": "https://fr.wikipedia.org/wiki/Aston_Villa_Football_Club",
+      "titres_de_presse": [
+       {
+        "titre": "Le PSG évite la défaite de justesse contre Aston Villa et reste invaincu en Ligue des champions",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-psg-evite-la-defaite-de-justesse-contre-aston-villa-et-reste-invaincu-en-ligue-des-champions_8320821.html"
+       },
+       {
+        "titre": "Aston Villa - PSG : Paris arrache le nul grâce à un but tardif de Pacho... Revivez le match avec nous",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/sport/football/ligue_des_champions/4268660-20261208-direct-aston-villa-psg-paris-jardin-anglais-repartir-assaut-1re-place-suivez-match-20h45"
+       },
+       {
+        "titre": "Ligue des champions : le PSG arrache un match nul inespéré face à Aston Villa, après avoir été largement dominé",
+        "media": "Le Monde",
+        "url": "https://www.lemonde.fr/sport/article/2026/12/09/ligue-des-champions-le-psg-arrache-un-match-nul-inespere-face-a-aston-villa-apres-avoir-ete-largement-domine_6819653_3242.html"
+       },
+       {
+        "titre": "Ligue des champions : le PSG en petite forme à Aston Villa, le Barça gagne le choc contre City",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/sports/20261208-ligue-des-champions-le-psg-en-petite-forme-%C3%A0-aston-villa-le-bar%C3%A7a-gagne-le-choc-contre-city"
+       }
+      ]
+     },
+     {
+      "sujet": "Soudan du Sud",
+      "langue": "fr",
+      "rang_wikipedia": 16,
+      "page": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Nouvelle Énergie",
+      "langue": "fr",
+      "rang_wikipedia": 17,
+      "page": "https://fr.wikipedia.org/wiki/Nouvelle_%C3%89nergie",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Le Quai des brumes (film)",
+      "langue": "fr",
+      "rang_wikipedia": 18,
+      "page": "https://fr.wikipedia.org/wiki/Le_Quai_des_brumes_%28film%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Le Choix des armes",
+      "langue": "fr",
+      "rang_wikipedia": 19,
+      "page": "https://fr.wikipedia.org/wiki/Le_Choix_des_armes",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Éric Zemmour",
+      "langue": "fr",
+      "rang_wikipedia": 20,
+      "page": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Raphaël Glucksmann",
+      "langue": "fr",
+      "rang_wikipedia": 21,
+      "page": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Tahar Rahim",
+      "langue": "fr",
+      "rang_wikipedia": 22,
+      "page": "https://fr.wikipedia.org/wiki/Tahar_Rahim",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Les Cadeaux",
+      "langue": "fr",
+      "rang_wikipedia": 23,
+      "page": "https://fr.wikipedia.org/wiki/Les_Cadeaux",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Saxe-Anhalt",
+      "langue": "fr",
+      "rang_wikipedia": 24,
+      "page": "https://fr.wikipedia.org/wiki/Saxe-Anhalt",
+      "titres_de_presse": [
+       {
+        "titre": "\"On avait dit 'plus jamais ça' et maintenant, ils sont là\" : en Allemagne, l'extrême droite accède au pouvoir en Saxe-Anhalt pour la première fois depuis 1945",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-accede-au-pouvoir-en-saxe-anhalt-pour-la-premiere-fois-depuis-1945_8320689.html"
+       },
+       {
+        "titre": "Famille traditionnelle, programmes scolaires, audiovisuel public… Que compte faire le futur gouvernement d'extrême droite en Saxe-Anhalt ?",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/monde/europe/allemagne/famille-traditionnelle-programmes-scolaires-audiovisuel-public-quel-programme-pour-le-futur-gouvernement-d-extreme-droite-en-saxe-anhalt_8318043.html"
+       },
+       {
+        "titre": "En Allemagne, le candidat de l'AfD Ulrich Siegmund élu à la tête de la Saxe-Anhalt, l'extrême droite dirigera une région pour la première fois depuis 1945",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-le-candidat-de-l-afd-ulrich-siegmund-elu-a-la-tete-de-la-saxe-anhalt-l-extreme-droite-dirigera-une-region-pour-la-premiere-fois-depuis-1945_8320014.html"
+       },
+       {
+        "titre": "Allemagne : pour son nouveau gouvernement d’extrême droite en Saxe-Anhalt, le dirigeant de l’AfD, Ulrich Siegmund, choisit exclusivement des hommes",
+        "media": "Le Monde",
+        "url": "https://www.lemonde.fr/international/article/2026/12/08/allemagne-pour-son-nouveau-gouvernement-d-extreme-droite-en-saxe-anhalt-le-dirigeant-de-l-afd-ulrich-siegmund-choisit-exclusivement-des-hommes_6819556_3210.html"
+       }
+      ]
+     },
+     {
+      "sujet": "Thomas Brodie-Sangster",
+      "langue": "fr",
+      "rang_wikipedia": 25,
+      "page": "https://fr.wikipedia.org/wiki/Thomas_Brodie-Sangster",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Alex Vizorek",
+      "langue": "fr",
+      "rang_wikipedia": 26,
+      "page": "https://fr.wikipedia.org/wiki/Alex_Vizorek",
+      "titres_de_presse": []
+     }
+    ],
+    "presse_grand_public": [
+     {
+      "titre": "\"On avait dit 'plus jamais ça' et maintenant, ils sont là\" : en Allemagne, l'extrême droite accède au pouvoir en Saxe-Anhalt pour la première fois depuis 1945",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-accede-au-pouvoir-en-saxe-anhalt-pour-la-premiere-fois-depuis-1945_8320689.html"
+     },
+     {
+      "titre": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html"
+     },
+     {
+      "titre": "\"La machine redémarre et me prend le crâne\" : enquête sur les accidents du travail mortels chez Paprec, le géant du recyclage",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/enquetes-franceinfo/la-machine-redemarre-et-me-prend-le-crane-enquete-sur-les-accidents-du-travail-mortels-chez-paprec-le-geant-du-recyclage_8320755.html"
+     },
+     {
+      "titre": "Le PSG évite la défaite de justesse contre Aston Villa et reste invaincu en Ligue des champions",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-psg-evite-la-defaite-de-justesse-contre-aston-villa-et-reste-invaincu-en-ligue-des-champions_8320821.html"
+     },
+     {
+      "titre": "La banquise arctique a atteint son plus bas niveau en hiver pour la deuxième année consécutive, pointe un rapport scientifique attaqué par Donald Trump",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-banquise-arctique-a-atteint-son-plus-bas-niveau-en-hiver-pour-la-deuxieme-annee-consecutive-pointe-un-rapport-scientifique-attaque-par-donald-trump_8320818.html"
+     },
+     {
+      "titre": "BeIN Sports remporte l'appel d'offres pour les droits TV de la Ligue 1 pour la période 2027-2032",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html"
+     },
+     {
+      "titre": "L'Afghanistan annonce avoir lancé des frappes aériennes sur le Pakistan en représailles à une attaque menée la veille sur son sol",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/afghanistan/l-afghanistan-annonce-avoir-lance-des-frappes-aeriennes-sur-le-pakistan-en-represailles-a-une-attaque-menee-la-veille-sur-son-sol_8320863.html"
+     },
+     {
+      "titre": "\"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-c-est-degueulasse-d-en-faire-tomber-un-ou-deux-au-hasard-rassemblement-a-marseille-contre-des-exclusions-de-lyceens-decidees-en-conseil-de-discipline_8320611.html"
+     },
+     {
+      "titre": "Le maire de New York Zohran Mamdani propose de taxer les plus riches pour permettre à la ville de récupérer 8 milliards de dollars",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/usa/le-maire-de-new-york-zohran-mamdani-propose-de-taxer-les-plus-riches-pour-permettre-a-la-ville-de-recuperer-8-milliards-de-dollars_8320857.html"
+     },
+     {
+      "titre": "La Meurthe-et-Moselle, la Haute-Marne, la Haute-Saône et les Vosges placées en vigilance orange \"neige-verglas\" à partir de 7 heures mercredi matin",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/meteo/la-meurthe-et-moselle-la-haute-marne-la-haute-saone-et-les-vosges-placees-en-vigilance-orange-neige-verglas-a-partir-de-7-heures-demain-matin_8320275.html"
+     },
+     {
+      "titre": "La société américaine Anthropic bride son IA face aux craintes pour le chiffrement sur internet",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/la-societe-americaine-anthropic-bride-son-ia-face-aux-craintes-pour-le-chiffrement-sur-internet_8320803.html"
+     },
+     {
+      "titre": "Incendie dans une résidence pour seniors : un mort et 85 personnes évacuées, les pompiers ont pris en charge 5 résidents et 7 policiers intoxiqués par les fumées",
+      "media": "franceinfo",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/pyrenees-orientales/perpignan/incendie-dans-une-residence-pour-seniors-un-mort-et-85-personnes-evacuees-les-pompiers-ont-pris-en-charge-5-residents-et-7-policiers-intoxiques-par-les-fumees-3463202.html"
+     },
+     {
+      "titre": "Gadi Eisenkot annonce qu'il créera une commission d'enquête sur le 7-Octobre dès sa prise de fonction comme Premier ministre d'Israël",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/israel/des-sa-prise-de-fonction-comme-premier-ministre-israelien-gadi-eisenkot-creera-une-commission-d-enquete-sur-le-7-octobre_8320650.html"
+     },
+     {
+      "titre": "Deux jeunes hommes kidnappés à Angoulême et torturés dans un bois, près de Bordeaux, sur fond de trafic de cocaïne",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/societe/drogue/deux-jeunes-hommes-kidnappes-a-angouleme-et-tortures-dans-un-bois-pres-de-bordeaux-sur-fond-de-trafic-de-cocaine_8320716.html"
+     },
+     {
+      "titre": "\"Les rennes ont signalé une surcharge\" : un maire de Savoie prend un arrêté municipal pour \"rappeler à l'ordre\" le père Noël",
+      "media": "franceinfo",
+      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/savoie/les-rennes-ont-signale-une-surcharge-un-maire-de-savoie-prend-un-arrete-municipal-pour-rappeler-a-l-ordre-le-pere-noel-3463154.html"
+     },
+     {
+      "titre": "\"Dune, troisième partie\" : \"C'est incroyable d'avoir pu grandir dans cet univers\", se réjouit Zendaya, à l'affiche de l'épilogue de la saga",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/dune-troisieme-partie-c-est-incroyable-d-avoir-pu-grandir-dans-cet-univers-se-rejouit-zendaya-a-l-affiche-de-la-conclusion-de-la-saga_8320809.html"
+     },
+     {
+      "titre": "L'auteur de bandes dessinées américain Frank Miller, notamment connu pour \"Batman : The Dark Knight\" et \"Sin City\", est mort à l'âge de 69 ans",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html"
+     },
+     {
+      "titre": "Ligue 1 : en difficulté financière, Le Havre rétrogradé à titre conservatoire par la DNCG",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/foot/ligue-1/ligue-1-en-difficulte-financiere-le-havre-retrograde-a-titre-conservatoire-par-la-dncg_8320680.html"
+     },
+     {
+      "titre": "Famille traditionnelle, programmes scolaires, audiovisuel public… Que compte faire le futur gouvernement d'extrême droite en Saxe-Anhalt ?",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/famille-traditionnelle-programmes-scolaires-audiovisuel-public-quel-programme-pour-le-futur-gouvernement-d-extreme-droite-en-saxe-anhalt_8318043.html"
+     },
+     {
+      "titre": "\"Je suis sous le choc\" : la victoire d'Ulrich Siegmund, candidat Afd, est un coup de massue pour certains Allemands",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/je-suis-sous-le-choc-la-victoire-d-ulrich-siegmund-candidat-afd-est-un-coup-de-massue-pour-certains-allemands_8320578.html"
+     },
+     {
+      "titre": "En Allemagne, le candidat de l'AfD Ulrich Siegmund élu à la tête de la Saxe-Anhalt, l'extrême droite dirigera une région pour la première fois depuis 1945",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-le-candidat-de-l-afd-ulrich-siegmund-elu-a-la-tete-de-la-saxe-anhalt-l-extreme-droite-dirigera-une-region-pour-la-premiere-fois-depuis-1945_8320014.html"
+     },
+     {
+      "titre": "Budget 2027 : Marine Le Pen annonce que le RN déposera \"deux amendements\", dont un pour \"rétablir totalement\" l'abattement fiscal des retraités",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html"
+     },
+     {
+      "titre": "Sébastien Lecornu déclenche le 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale, les groupes de gauche ont déposé deux motions de censure",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-premiere-partie-du-projet-de-loi-de-financement-de-la-securite-sociale-les-groupes-de-gauche-vont-deposer-deux-motions-de-censure_8320377.html"
+     },
+     {
+      "titre": "\"Dune\", une saga qui fascine",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/dune-une-saga-qui-fascine_8320770.html"
+     },
+     {
+      "titre": "Frank Miller, légende des comics, s'est éteint à 69 ans",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/frank-miller-legende-des-comics-s-est-eteint-a-69-ans_8320581.html"
+     },
+     {
+      "titre": "Série \"Harry Potter\" sur HBO Max : que révèle la première bande-annonce de \"L'Ecole des sorciers\" ?",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/series/serie-harry-potter-sur-hbo-max-que-revele-la-premiere-bande-annonce-de-l-ecole-des-sorciers_8320443.html"
+     },
+     {
+      "titre": "\"Je suis à 1 000% sûr de mon choix\" : Denis Villeneuve se dit \"très excité\" après la désignation de l'acteur Robert Pattinson comme prochain James Bond",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/james-bond/je-suis-a-1-000-sur-de-mon-choix-denis-villeneuve-se-dit-tres-excite-apres-la-designation-de-l-acteur-robert-pattinson-comme-prochain-james-bond_8320479.html"
+     },
+     {
+      "titre": "L'auteur de bandes dessinées américain Frank Miller, notamment connu pour \"Batman: The Dark Knight\" et \"Sin City\", est mort à l'âge de 69 ans",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/l-auteur-de-bandes-dessinees-americain-frank-miller-notamment-connu-pour-batman-the-dark-knight-et-sin-city-est-mort-a-l-age-de-69-ans_8320428.html"
+     },
+     {
+      "titre": "\"Dune\" : la troisième et ultime partie de la saga de science-fiction portée par Timothée Chalamet fait un sans-faute pour les premiers spectateurs",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/dune-la-troisieme-et-ultime-partie-de-la-saga-de-science-fiction-portee-par-timothee-chalamet-fait-un-sans-faute-pour-les-premiers-spectateurs_8320392.html"
+     },
+     {
+      "titre": "Tatouages, ballon et tenue Adidas… Lionel Messi a désormais le droit à une \"Barbie\" à son effigie",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/sports/foot/lionel-messi/lionel-messi-a-desormais-le-droit-a-une-barbie-a-son-effigie_8320344.html"
+     },
+     {
+      "titre": "L'homme à l'origine du fond d'écran le plus célèbre du monde est mort",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/internet/microsoft/l-homme-a-l-origine-du-fond-d-ecran-le-plus-celebre-du-monde-est-mort_8320146.html"
+     },
+     {
+      "titre": "Les jouets de Noël ne connaissent pas la crise",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/les-jouets-de-noel-ne-connaissent-pas-la-crise_8319474.html"
+     },
+     {
+      "titre": "\"Wildwood, la prophétie de la forêt\" ou le pari fou d'un film d'animation fabriqué pendant 16 ans à la main",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/wildwood-la-prophetie-de-la-foret-ou-le-pari-fou-d-un-film-d-animation-fabrique-pendant-16-ans-a-la-main_8319834.html"
+     },
+     {
+      "titre": "Restitution de biens coloniaux : Paris a reçu des demandes du Bénin, de Côte d'Ivoire et de Guinée",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/patrimoine/restitution-de-biens-coloniaux-paris-a-recu-des-demandes-du-benin-de-cote-d-ivoire-et-de-guinee_8320074.html"
+     },
+     {
+      "titre": "Joss Stone explore la magie de Noël sur scène : \"C'est un moment de partage\"",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/joss-stone-explore-la-magie-de-noel-sur-scene-c-est-un-moment-de-partage_8296947.html"
+     },
+     {
+      "titre": "REPORTAGE. \"Ce type de communication renforce notre marque\" : en Ukraine, les brigades armées reprennent les codes des jeux vidéo et des réseaux sociaux pour recruter",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-ce-type-de-communication-renforce-notre-marque-en-ukraine-les-brigades-armees-reprennent-les-codes-des-jeux-video-et-des-reseaux-sociaux-pour-recruter_8319519.html"
+     },
+     {
+      "titre": "Avec neuf nominations, \"GTA VI\" vise un braquage aux Game Awards, qui récompensent les meilleurs jeux vidéo de l'année",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/avec-9-nominations-gta-vi-vise-un-braquage-aux-game-awards-qui-recompensent-les-meilleurs-jeux-video-de-l-annee_8319597.html"
+     },
+     {
+      "titre": "La playlist franceinfo : l'album collaboratif entre La Rumeur et Chilly Gonzales",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/la-playlist-franceinfo/la-playlist-franceinfo-l-album-collaboratif-entre-la-rumeur-et-chilly-gonzales_8283434.html"
+     },
+     {
+      "titre": "Un graffiti au centre de Londres : le clin d'œil de Banksy à Michael Caine",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/un-graffiti-au-centre-de-londres-le-clin-d-il-de-banksy-a-michael-caine_8319636.html"
+     },
+     {
+      "titre": "\"Mariage au goût d'orange\", le film choral bouleversant de Christophe Honoré",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/mariage-au-gout-d-orange-le-film-choral-bouleversant-de-christophe-honore_8301069.html"
+     }
+    ],
+    "ecartes_hors_ligne": 19,
+    "deja_en_ligne": [
+     "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
+     "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
+     "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
+     "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+     "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+     "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+     "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+     "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+     "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+     "Une peluche affole la planète. Les robots achètent avant vous.",
+     "Gardez un peu d'argent liquide chez vous."
+    ],
+    "rendez_vous_du_calendrier": [
+     {
+      "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+      "phase": "pendant",
+      "dates": "du 2026-12-01 au 2026-12-24",
+      "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+      "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+      "titres_de_presse": [],
+      "etudes_du_panier": [
+       {
+        "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+        "media": "Journal du Geek",
+        "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+        "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+       },
+       {
+        "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+        "media": "CNIL",
+        "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+        "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+       },
+       {
+        "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+        "media": "Leptidigital",
+        "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+        "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+       }
+      ]
+     }
+    ],
+    "themes_suivis_par_la_redaction": [
+     {
+      "theme": "IA et travail",
+      "articles": [
+       {
+        "titre": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
+        "media": "Next",
+        "url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
+        "date": "2026-12-08",
+        "langue": "français"
+       },
+       {
+        "titre": "« L’IA empêchera de prédire les métiers de demain, et c’est une bonne nouvelle »",
+        "media": "Pixels (Le Monde)",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/08/l-ia-empechera-de-predire-les-metiers-de-demain-et-c-est-une-bonne-nouvelle_6819516_3232.html",
+        "date": "2026-12-08",
+        "langue": "français"
+       },
+       {
+        "titre": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
+        "media": "Le Monde Informatique",
+        "url": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
+        "date": "2026-12-08",
+        "langue": "français"
+       },
+       {
+        "titre": "Comment l’IA chamboule le métier d’avocat",
+        "media": "Le Monde Emploi",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/08/comment-l-ia-chamboule-le-metier-d-avocat_6819461_3234.html",
+        "date": "2026-12-08",
+        "langue": "français"
+       },
+       {
+        "titre": "Google préparerait des publicités dans Gemini et un ciblage par les conversations, selon une offre d'emploi de DeepMind",
+        "media": "Clubic",
+        "url": "https://www.clubic.com/actualite-643285-google-preparerait-des-publicites-dans-gemini-et-un-ciblage-par-les-conversations-selon-une-offre-d-emploi-de-deepmind.html",
+        "date": "2026-12-08",
+        "langue": "français"
+       },
+       {
+        "titre": "Tech workers say AI means more work, more stress",
+        "media": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+        "date": "2026-12-07",
+        "langue": "anglais"
+       }
+      ]
+     }
+    ]
+   },
+   "alertes_charte": [
+    "Aucun sujet retenu : Les articles de presse présents concernent politique, sport ou environnement, ou l'IA dans le travail, mais aucune technologie du quotidien (appli, compte, réseau, panne, écran…) n'est décrite comme vécue par le public cette semaine. Le seul sujet « achats de Noël et cadeaux connectés » est déjà couvert dans les articles déjà en ligne (doudou IA). Aucun autre sujet ne satisfait les trois questions de la rubrique Tous connectés."
+   ]
+  }
+ ],
+ "reserve_une": [],
+ "sources_tendances": {
+  "Wikipédia": {
+   "etat": "ok",
+   "nombre": 60
+  },
+  "Presse grand public (flux RSS)": {
+   "etat": "ok",
+   "nombre": 166
+  },
+  "Détour (flux RSS)": {
+   "etat": "ok",
+   "nombre": 236
+  },
+  "Thème : IA et travail": {
+   "etat": "ok",
+   "nombre": 136
+  },
+  "À suivre (pages d'articles)": {
+   "etat": "ok",
+   "nombre": 12
+  }
+ },
+ "journal_redacteur": [
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  }
+ ],
+ "pistes_reflexion": [
+  {
+   "titre": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
+   "url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
+   "media": "Next",
+   "date": "2026-12-08T16:01+00:00",
+   "themes": [
+    "changer de fournisseur",
+    "stratégies"
+   ]
+  }
+ ],
+ "marches_publics": [
+  {
+   "id": "ted:855134-2026",
+   "base": "TED",
+   "pays": "FRA",
+   "type": "appel_offres",
+   "date": "2026-12-09",
+   "acheteur": "Numih France -GIP Mipih",
+   "objet": "France – Services de conseil en matériel informatique – Système d’acquisition dynamique pour l’acquisition de solutions d’intelligence artificielle et prestations associées pour les besoins de Numih France",
+   "fournisseurs": [],
+   "titulaire": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/855134-2026",
+   "vu_le": "2026-12-09"
+  }
+ ],
+ "mercato_candidats": [],
+ "fournisseurs_veille": {
+  "candidats": [
+   {
+    "source": "presse",
+    "media": "TechCrunch (IA)",
+    "titre": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "date": "2026-12-05T20:22+00:00",
+    "langue": "anglais",
+    "etiquette": "confiance",
+    "fournisseurs": [
+     "OpenAI",
+     "Anthropic"
+    ],
+    "score": 3,
+    "alertes": [],
+    "deja": null,
+    "nouveau": false,
+    "vu_le": "2026-12-08T06:23+00:00"
+   },
+   {
+    "source": "presse",
+    "media": "ZDNet France",
+    "titre": "ZDNET Morning 08/12/2026 : Gemini double ses tarifs, Malaise pour les datacenters IA en Europe, Meta Muse débarque en France,...",
+    "url": "https://www.zdnet.fr/actualites/zdnet-morning-08-12-2026-gemini-double-ses-tarifs-malaise-pour-les-datacenters-ia-en-europe-meta-muse-debarque-en-france-509475.htm",
+    "date": "2026-12-08T10:12+00:00",
+    "langue": "français",
+    "etiquette": "prix",
+    "fournisseurs": [
+     "Google"
+    ],
+    "score": 3,
+    "alertes": [],
+    "deja": "Google (2026-12-15)",
+    "nouveau": false,
+    "vu_le": "2026-12-08T11:23+00:00"
+   },
+   {
+    "source": "presse",
+    "media": "ZDNet France",
+    "titre": "Google double les tarifs de Gemini : la facture de l'IA s’alourdit pour les développeurs",
+    "url": "https://www.zdnet.fr/actualites/google-double-les-tarifs-de-gemini-la-facture-de-lia-salourdit-pour-les-developpeurs-509464.htm",
+    "date": "2026-12-08T10:12+00:00",
+    "langue": "français",
+    "etiquette": "prix",
+    "fournisseurs": [
+     "Google"
+    ],
+    "score": 3,
+    "alertes": [],
+    "deja": "Google (2026-12-15)",
+    "nouveau": false,
+    "vu_le": "2026-12-08T11:23+00:00"
+   },
+   {
+    "source": "presse",
+    "media": "The Register",
+    "titre": "Google doubles API prices for Gemini coding models",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+    "date": "2026-12-07T15:31+00:00",
+    "langue": "anglais",
+    "etiquette": "prix",
+    "fournisseurs": [
+     "Google"
+    ],
+    "score": 3,
+    "alertes": [],
+    "deja": "Google (2026-12-15)",
+    "nouveau": false,
+    "vu_le": "2026-12-08T06:23+00:00"
+   }
+  ],
+  "comparateur": {
+   "pistes": [],
+   "derniere_relecture": "2026-12-08T06:23+00:00",
+   "a_reverifier": [],
+   "illisibles": [
+    {
+     "fournisseur": "Google",
+     "titre": "Google, compatibilité OpenAI",
+     "url": "https://ai.google.dev/gemini-api/docs/openai",
+     "etat": "page vide pour un robot (contenu chargé par JavaScript ?)"
+    },
+    {
+     "fournisseur": "Qwen",
+     "titre": "eWeek, Qwen3.8-27B sous Apache 2.0",
+     "url": "https://www.eweek.com/news/alibaba-qwen3-8-27b-license-apac-china/",
+     "etat": "HTTP 403"
+    },
+    {
+     "fournisseur": "Scaleway",
+     "titre": "Scaleway, Generative APIs",
+     "url": "https://www.scaleway.com/fr/generative-apis/",
+     "etat": "HTTP 403"
+    },
+    {
+     "fournisseur": "Cloud Temple",
+     "titre": "Cloud Temple, architecture LLMaaS",
+     "url": "https://cloud-temple.github.io/docs/en/llmaas/concepts",
+     "etat": "HTTP 404"
+    }
+   ]
+  }
+ },
+ "serie_24h_candidats": [
+  {
+   "media": "AI Engineer (conférences)",
+   "titre": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+   "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+   "date": "2026-12-05T20:00+00:00",
+   "resume": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matte",
+   "langue": "anglais",
+   "video": true,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 3,
+   "alertes": [],
+   "nouveau": false,
+   "vu_le": "2026-12-06T04:51+00:00"
+  }
+ ],
+ "serie_24h_pannes": [],
+ "themes_suivis": [
+  {
+   "id": "ia-travail",
+   "nom": "IA et travail",
+   "rubriques": [
+    "tous_connectes",
+    "une"
+   ],
+   "articles": [
+    {
+     "titre": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
+     "media": "Next",
+     "url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
+     "date": "2026-12-08",
+     "langue": "français"
+    },
+    {
+     "titre": "« L’IA empêchera de prédire les métiers de demain, et c’est une bonne nouvelle »",
+     "media": "Pixels (Le Monde)",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/08/l-ia-empechera-de-predire-les-metiers-de-demain-et-c-est-une-bonne-nouvelle_6819516_3232.html",
+     "date": "2026-12-08",
+     "langue": "français"
+    },
+    {
+     "titre": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
+     "date": "2026-12-08",
+     "langue": "français"
+    },
+    {
+     "titre": "Comment l’IA chamboule le métier d’avocat",
+     "media": "Le Monde Emploi",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/08/comment-l-ia-chamboule-le-metier-d-avocat_6819461_3234.html",
+     "date": "2026-12-08",
+     "langue": "français"
+    },
+    {
+     "titre": "Google préparerait des publicités dans Gemini et un ciblage par les conversations, selon une offre d'emploi de DeepMind",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-643285-google-preparerait-des-publicites-dans-gemini-et-un-ciblage-par-les-conversations-selon-une-offre-d-emploi-de-deepmind.html",
+     "date": "2026-12-08",
+     "langue": "français"
+    },
+    {
+     "titre": "Tech workers say AI means more work, more stress",
+     "media": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+     "date": "2026-12-07",
+     "langue": "anglais"
+    },
+    {
+     "titre": "\"Une estimation très prudente\" : l'IA menace plus de 40 % des emplois, selon l'ex-patron de Google en Chine",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-estimation-tres-prudente-l-ia-menace-plus-de-40-des-emplois-selon-l-ex-patron-de-google-en-chine-n269297.html",
+     "date": "2026-12-07",
+     "langue": "français"
+    },
+    {
+     "titre": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+     "media": "The Register",
+     "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+     "date": "2026-12-07",
+     "langue": "anglais"
+    },
+    {
+     "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
+     "date": "2026-12-04",
+     "langue": "français"
+    },
+    {
+     "titre": "A Suzhou, l’essor des « One Person Companies », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+     "media": "Le Monde Emploi",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+     "date": "2026-12-03",
+     "langue": "français"
+    }
+   ]
+  }
+ ],
+ "a_suivre": [
+  {
+   "media": "Artificial Analysis",
+   "titre": "Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per Task",
+   "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-09",
+   "nouveau": true
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Browser-based office work for AI agents is solved",
+   "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+   "langue": "anglais",
+   "vu_le": "2026-12-08",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1",
+   "url": "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-08",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parameters",
+   "url": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+   "langue": "anglais",
+   "vu_le": "2026-12-04",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Toward a safer future: the Artificial Analysis Safety Index",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1",
+   "url": "https://artificialanalysis.ai/articles/aa-robotics-sim",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
+   "url": "https://artificialanalysis.ai/articles/inkling-2-mini",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Google continues to accelerate its release cadence with Gemini 4 Neon",
+   "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol",
+   "url": "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual files",
+   "url": "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverage",
+   "url": "https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence Index",
+   "url": "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index",
+   "langue": "anglais",
+   "vu_le": "2026-12-03",
+   "nouveau": false
+  }
+ ],
+ "rendez_vous": [
+  {
+   "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+   "phase": "pendant",
+   "dates": "du 2026-12-01 au 2026-12-24",
+   "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+   "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+   "titres_de_presse": [],
+   "etudes_du_panier": [
+    {
+     "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+     "media": "Journal du Geek",
+     "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+     "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+    },
+    {
+     "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+     "media": "CNIL",
+     "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+     "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+    },
+    {
+     "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+     "media": "Leptidigital",
+     "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+     "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+    }
+   ]
+  },
+  {
+   "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+   "phase": "avant",
+   "dans_jours": 8,
+   "dates": "du 2026-12-17 au 2026-12-20",
+   "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+   "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
+   "phase": "avant",
+   "dans_jours": 16,
+   "dates": "du 2026-12-25 au 2026-12-31",
+   "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
+   "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  }
+ ]
+}
