@@ -1,6 +1,19 @@
 [
  {
   "fournisseur": "ovhcloud",
+  "type": "fin_orage",
+  "niveau": "vert",
+  "titre": "Fin de l'orage sur OVHcloud",
+  "texte": "OVHcloud AI Endpoints fonctionne de nouveau, après environ 30 minutes de panne (durée entre deux passages de la sonde). Pensez à la réclamation : le calcul d'avoir est dans Indicateurs.",
+  "horodatage": "2026-12-09T15:40:50+00:00",
+  "id": "ovhcloud-fin-orage-202612091540",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
+  "fournisseur": "ovhcloud",
   "type": "orage",
   "niveau": "rouge",
   "titre": "Orage sur OVHcloud",
@@ -1280,18 +1293,6 @@
   "texte": "Mistral AI : Temps de réponse 2,9 fois plus long que d'habitude.",
   "horodatage": "2026-11-21T21:45:01+00:00",
   "id": "mistral-vigilance-202611212145",
-  "canaux": [
-   "ntfy"
-  ]
- },
- {
-  "fournisseur": "ovhcloud",
-  "type": "vigilance",
-  "niveau": "orange",
-  "titre": "Vigilance orange sur OVHcloud",
-  "texte": "OVHcloud AI Endpoints : Temps de réponse 13,1 fois plus long que d'habitude.",
-  "horodatage": "2026-11-20T00:42:53+00:00",
-  "id": "ovhcloud-vigilance-202611200042",
   "canaux": [
    "ntfy"
   ]
