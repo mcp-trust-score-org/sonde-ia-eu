@@ -110,7 +110,7 @@ def test_mon_equipe_situation():
       }));
     """, str(RACINE / "iris" / "mercato.json"))
     assert r["mistral"].startswith("1re place, 24 points. 15 points d'avance sur Google")
-    assert "Dernier match : une défaite, Qwant est passé chez OVHcloud en novembre." in r["mistral"]
+    assert "Dernier transfert : Qwant est passé chez OVHcloud en novembre." in r["mistral"]
     assert r["openai"].startswith("12e place, −3 points. 27 points derrière Mistral")
     assert r["europe"].startswith("2e du tournoi des géants, 11 entreprises. 2 de moins que les États-Unis (13) et 7 de plus que la Chine (4). Mois gagnés : 2. Vos équipes : Mistral (1re) et OVHcloud (6e).")
     assert r["cles"] == ["z.ai", "camp:europe"]
@@ -167,4 +167,4 @@ def test_la_ligne_favoris_de_l_a_la_une():
     assert r["defaut"] == ("Team Europe Europe 11 – 13 États-Unis Chine 4 "
                            "46 % vers des modèles américains Choisir mon équipe →")
     assert r["mistral"].startswith("Mon équipe Mistral Europe 1re 24 pts · 15 d'avance sur Google")
-    assert "Dernier match ✕ Qwant est passé chez OVHcloud" in r["mistral"] and r["mistral"].endswith("Voir la Ligue IA →")
+    assert "Dernier transfert ✕ Qwant → OVHcloud" in r["mistral"] and r["mistral"].endswith("Voir la Ligue IA →")
