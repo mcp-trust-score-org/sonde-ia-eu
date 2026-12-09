@@ -3,8 +3,8 @@
     {
       "modele": "gpt-oss-120b",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 138,
-      "disponibilite_pct": 89.9,
+      "appels": 139,
+      "disponibilite_pct": 89.2,
       "ttft_p50_ms": 741,
       "ttft_p95_ms": 1171,
       "duree_p50_ms": 2049,
@@ -13,24 +13,24 @@
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {
         "réponse vide": 12,
-        "HTTP 504: ": 1,
-        "HTTP 500: {\"error\":{\"code\":null,\"message\":\"Something happene": 1
+        "HTTP 500: {\"error\":{\"code\":null,\"message\":\"Something happene": 2,
+        "HTTP 504: ": 1
       }
     },
     {
       "modele": "llama-3.3-70b",
       "fournisseur": "ovhcloud (anonyme)",
       "appels": 136,
-      "disponibilite_pct": 97.8,
+      "disponibilite_pct": 97.1,
       "ttft_p50_ms": 701,
       "ttft_p95_ms": 1147,
-      "duree_p50_ms": 932,
-      "jetons_par_s_median": 52.1,
-      "qualite_pct": 91.0,
+      "duree_p50_ms": 935,
+      "jetons_par_s_median": 52.0,
+      "qualite_pct": 90.9,
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {
-        "réponse vide": 2,
-        "HTTP 500: {\"error\":{\"code\":null,\"message\":\"Something happene": 1
+        "HTTP 500: {\"error\":{\"code\":null,\"message\":\"Something happene": 2,
+        "réponse vide": 2
       }
     },
     {
@@ -38,11 +38,11 @@
       "fournisseur": "ovhcloud (anonyme)",
       "appels": 144,
       "disponibilite_pct": 100.0,
-      "ttft_p50_ms": 283,
-      "ttft_p95_ms": 2718,
-      "duree_p50_ms": 647,
+      "ttft_p50_ms": 284,
+      "ttft_p95_ms": 3868,
+      "duree_p50_ms": 654,
       "jetons_par_s_median": 61.5,
-      "qualite_pct": 79.9,
+      "qualite_pct": 79.2,
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {}
     }
@@ -56,8 +56,8 @@
   ],
   "incidents_catalogue": {},
   "periode_jours": 7,
-  "genere_le": "2026-12-09T13:22:16+00:00",
-  "total_mesures": 685,
+  "genere_le": "2026-12-09T14:26:11+00:00",
+  "total_mesures": 689,
   "premiere_mesure": "2026-11-15T19:39:19+00:00",
   "fournisseurs_mesures": [
     "ovhcloud"
