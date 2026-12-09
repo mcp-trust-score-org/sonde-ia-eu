@@ -18,6 +18,12 @@ rythme:
   detour:
     jours: [1, 4]               # le mardi et le vendredi : le Détour bouge tous les 3 ou 4 jours
     liens: 5                    # 5 propositions ; la rédaction garde celles qu'elle veut (« liens à garder »)
+  meteo_semaine:
+    jour: 6                     # le dimanche : la météo de la semaine (lundi → samedi), à publier le jour même
+  sujet_du_jour:                # À la une hors panne : le sujet tech le plus repris par la presse (9/12/2026)
+    actif: true
+    heures: 36                  # articles des 36 dernières heures
+    min_medias: 3               # repris par au moins 3 médias différents
   candidats_affiches: 10        # sujets en réserve listés sous chaque proposition
 
 # Le tableau de pilotage (iris/pilotage.html) ne compte les ratés qu'à partir de cette date :
