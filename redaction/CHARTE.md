@@ -97,6 +97,10 @@ Elles viennent de la banque de photos par catégorie (`iris/assets/photos/`) : l
 | Retour sur | Une histoire plus ancienne qui éclaire une dépendance d'aujourd'hui | « Retour sur · catégorie · mois année » |
 | Bilan | Une semaine ou un mois résumé en une histoire | « Bilan · catégorie · semaine N » |
 
+### Les liens d'intérêts
+
+- Un membre de la rédaction ne traite pas un sujet où il a un intérêt personnel ou professionnel (employeur, client, partenaire). S'il le fait, l'article le signale en une ligne.
+
 ## 2. À la une : l'édition pour les entreprises
 
 **Pour qui** : les dirigeants, DSI et responsables conformité qui dépendent de fournisseurs de cloud et d'IA.
