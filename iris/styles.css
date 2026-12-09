@@ -2035,3 +2035,5 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .fav-clair .fav-sep { background: #DDD4C4; }
 .fav-clair .fav-part { background: #F0ECE4; } .fav-clair .fav-part b { color: #0A0A0A; } .fav-clair .fav-part svg { stroke: #0A0A0A; }
 .fav-clair .fav-lien { color: #0A0A0A; text-decoration: underline; }
+/* Les grands titres mis en avant (À la une, Tous connectés, la série du Détour, le « Et si… ? » du Récit) : tous en capitales. */
+.series-body .display-sm, .ph-texte .plus-titre { text-transform: uppercase; font-weight: 800; line-height: .95; letter-spacing: -.01em; }
