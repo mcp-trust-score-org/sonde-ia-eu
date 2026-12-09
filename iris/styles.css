@@ -1793,17 +1793,18 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .mbi-seg { display: flex; align-items: center; padding: 0 10px; font-size: 13px; white-space: nowrap; overflow: hidden; }
 .mbi-seg b { font-size: 17px; margin-right: 5px; }
 .mbi-qui { display: grid; gap: 5px; }
-.mbi-l { display: grid; grid-template-columns: 1fr 150px 1fr; align-items: center; gap: 8px; font-size: 13px; }
+.mbi-qui { grid-template-columns: 1fr max-content 1fr; column-gap: 10px; }
+.mbi-l { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; font-size: 13px; }
 .mbi-nom { text-align: center; font-family: "Times New Roman", Times, "Liberation Serif", serif; font-weight: 700; font-size: 15px; line-height: 1.15; }
 .mbi-perd, .mbi-gagne { position: relative; display: flex; align-items: center; height: 20px; }
 .mbi-perd { justify-content: flex-end; }
 .mbi-perd i, .mbi-gagne i { display: block; height: 100%; border-radius: 3px; }
-.mbi-perd i { background: #F2A39C; }
-.mbi-gagne i { background: #FFCC00; }
+.mbi-perd i { background: #B3261E; }
+.mbi-gagne i { background: #1E7A3C; }
 .mbi-perd em, .mbi-gagne em { font-style: normal; font-weight: 700; font-size: 12.5px; padding: 0 6px; }
 .mbi-perd em { order: -1; }
 .mbi-pt { display: inline-block; width: 10px; height: 10px; border-radius: 2px; vertical-align: -1px; }
-.mbi-pt-g { background: #FFCC00; } .mbi-pt-p { background: #F2A39C; }
+.mbi-pt-g { background: #1E7A3C; } .mbi-pt-p { background: #B3261E; }
 .mbi-mois { display: flex; align-items: flex-end; gap: 14px; height: 120px; padding-top: 18px; }
 .mbi-col { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; font-size: 12px; }
 .mbi-col b { font-size: 13px; }
@@ -1813,7 +1814,7 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .mbi-vide b { color: #B9B0A2; font-weight: 500; }
 .mbi-leg { display: flex; gap: 14px; margin: 8px 0 0; font-size: 12px; color: #5E574D; }
 .mbi-leg i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
-@media (max-width: 520px) { .mbi-l { grid-template-columns: 1fr 110px 1fr; } .mbi-seg { padding: 0 6px; font-size: 12px; } }
+@media (max-width: 520px) { .mbi-seg { padding: 0 6px; font-size: 12px; } }
 /* Le tableau complet du mercato, comme Côté fournisseurs : le cavalier en filigrane derrière tout. */
 #mercato-complet .mxc-cadre { overflow-x: hidden; }
 .mxc-filigrane { position: absolute; z-index: 0; top: -10px; right: -90px; width: 620px; height: 600px; pointer-events: none;
@@ -1918,8 +1919,8 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .lg-ev{font-family:var(--f-body);font-size:12px;font-weight:700;color:#9A9286}.lg-up{color:#1E7A3C}.lg-dn{color:#B3261E}
 .lg-forme{display:flex;gap:6px}
 .lg-f{width:24px;height:24px;border-radius:50%;display:inline-grid;place-items:center;font-style:normal;font-size:15px;font-weight:700;font-family:var(--f-analyse,"Times New Roman",serif)}
-.lg-V{background:#FFE58A;color:#0A0A0A}.lg-D{background:#F2B8B3;color:#7A1A14}.lg-vide{border:1.5px dashed #D3C9B7}
-.lg-tete{background:rgba(255,204,0,.16)}.lg-rouge{background:rgba(242,184,179,.22)}
+.lg-V{background:#1E7A3C;color:#FFFFFF}.lg-D{background:#B3261E;color:#FFFFFF}.lg-vide{border:1.5px dashed #D3C9B7}
+.lg-tete{box-shadow:inset 3px 0 0 #0A0A0A}
 .lg-tuiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 6px}
 .lg-tuiles>div{background:#fff8dc;border:1px solid #EADFAE;border-radius:14px;padding:14px 16px}
 .lg-tuiles span{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:#6B655C}
@@ -1955,8 +1956,8 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .me-alerte small { font-size: 10px; letter-spacing: .06em; text-transform: uppercase; background: #0A0A0A; color: #FFCC00; border-radius: 4px; padding: 2px 5px; }
 .me-forme { display: flex; gap: 5px; align-items: center; font-size: 12px; color: #6B655C; }
 .lg-lien-equipe { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; padding: 8px 14px; border: 1.5px dashed #0A0A0A; border-radius: 999px; font-weight: 700; font-size: 14px; color: #0A0A0A; text-decoration: none; }
-.lg-l.lg-moi { box-shadow: inset 6px 0 0 #FFCC00; background: #FFF4C2; }
-.lg-l.lg-camp { box-shadow: inset 6px 0 0 #FFCC00; }
+.lg-l.lg-moi { box-shadow: inset 6px 0 0 #0A0A0A; background: #ECE7DE; }
+.lg-l.lg-camp { box-shadow: inset 6px 0 0 #0A0A0A; background: #F0ECE4; }
 .lg-moi-tag { font: 700 10px/1 var(--f-body); letter-spacing: .06em; text-transform: uppercase; border: 1.5px solid #0A0A0A; border-radius: 4px; padding: 3px 6px; }
 .lg-eq.lg-eq-moi { outline: 4px solid #FFCC00; outline-offset: 3px; }
 .lg-eq small { font-weight: 500; font-size: 12px; }
@@ -1981,7 +1982,7 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .fav-sep { width: 1px; height: 22px; background: #3A3632; }
 .fav-dm { display: inline-flex; align-items: center; gap: 7px; }
 .fav-dm i { width: 20px; height: 20px; border-radius: 50%; display: inline-grid; place-items: center; font-style: normal; font-size: 11px; font-weight: 800; }
-.fav-V { background: #FFE58A; color: #0A0A0A; } .fav-D { background: #F2B8B3; color: #7A1A14; } .fav-E { background: #3A3632; color: #F4F1EA; }
+.fav-V { background: #1E7A3C; color: #FFFFFF; } .fav-D { background: #B3261E; color: #FFFFFF; } .fav-E { background: #3A3632; color: #F4F1EA; }
 .fav-lien { margin-left: auto; font-weight: 700; color: #FFCC00; white-space: nowrap; }
 .fav-duel { display: inline-flex; align-items: center; gap: 10px; font-family: var(--f-display); font-size: 20px; font-weight: 700; color: #FFFFFF; }
 .fav-duel b { font-size: 26px; color: #FFCC00; }
@@ -2023,5 +2024,17 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
   .lg-eq b { font-size: 40px; }
 }
 .mbi-seg .drap { width: 22px; height: 22px; margin-right: 8px; box-shadow: 0 0 0 1.5px rgba(255,255,255,.7); }
-.mbi-leg .drap { width: 14px; height: 14px; margin-right: 5px; }
-@media (max-width: 520px) { .mbi-seg .drap { display: none; } }
+/* La barre de « La course des régions » : chaque part garde au moins la place de son texte. */
+.mbi-barre .mbi-seg { flex-basis: 0; min-width: max-content; }
+@media (max-width: 600px) { .mbi-barre .mbi-seg-nom { display: none; } .mbi-seg .drap { width: 18px; height: 18px; margin-right: 6px; } }
+/* Le tournoi s'adapte à la largeur de la carte (et pas seulement de l'écran). */
+.lg { container-type: inline-size; }
+.lg-eq b { font-size: clamp(30px, 4.6cqi, 44px); }
+@container (max-width: 980px) {
+  .lg-continents { padding-right: 24px; }
+  .lg-roi { width: 34%; opacity: .35; }
+}
+@container (max-width: 760px) {
+  .lg-score { grid-template-columns: 1fr !important; }
+  .lg-eq b { font-size: 40px; }
+}

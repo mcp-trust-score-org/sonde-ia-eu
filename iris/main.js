@@ -1841,7 +1841,7 @@ function bilanMercato(tous, jour = new Date()) {
   // 1. Vers où
   const parOrig = {}; t.forEach((x) => { parOrig[orig(x)] = (parOrig[orig(x)] || 0) + 1; });
   const barre = ORIGINES.filter(([k]) => parOrig[k]).map(([k, nom]) =>
-    `<span class="mbi-seg mbi-${k}" style="flex:${parOrig[k]}">${k === "autre" ? "" : drapeau(k)}<b>${pc(parOrig[k])}</b> <span class="mbi-seg-nom">${nom}</span>${parOrig[k] / t.length >= 0.2 ? ` <small>(${parOrig[k]})</small>` : ""}</span>`).join("");
+    `<span class="mbi-seg mbi-${k}" style="flex-grow:${parOrig[k]}" title="${nom} : ${parOrig[k]} transfert${parOrig[k] > 1 ? "s" : ""}">${k === "autre" ? "" : drapeau(k)}<b>${pc(parOrig[k])}</b> <span class="mbi-seg-nom">${nom}</span></span>`).join("");
   // 2. Qui gagne, qui perd
   const solde = {};
   const ajoute = (n, cle) => { if (!n || /mod[eè]les lou[eé]s/i.test(n)) return; solde[n] = solde[n] || { gagne: 0, perd: 0 }; solde[n][cle]++; };
@@ -1876,11 +1876,11 @@ function bilanMercato(tous, jour = new Date()) {
   }).join("");
   return `<section class="mbi" aria-label="Le bilan du mercato en graphiques">
     <p class="mbi-sur">Le bilan ${annee}${depuis} <span aria-hidden="true"></span></p>
-    <div class="mbi-bloc"><h3>La course des régions</h3><p class="mbi-sous">Le tournoi des géants en parts : vers des modèles américains, européens ou chinois, sur ${t.length} transferts (entre parenthèses, leur nombre).</p><div class="mbi-barre">${barre}</div>
-      <p class="mbi-leg mbi-leg-barre">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span>${k === "autre" ? `<i class="mbi-${k}"></i>` : drapeau(k)}${n} (${parOrig[k]})</span>`).join("")}</p></div>
+    <div class="mbi-bloc"><h3>La course des régions</h3><p class="mbi-sous">Le tournoi des géants en parts : vers des modèles américains, européens ou chinois, sur ${t.length} transferts.</p><div class="mbi-barre">${barre}</div>
+</div>
     <div class="mbi-bloc"><h3>Arrivées et départs</h3><p class="mbi-sous">Dans l'ordre du classement de la Ligue IA. Entreprises arrivées <span class="mbi-pt mbi-pt-g"></span> et parties <span class="mbi-pt mbi-pt-p"></span>, par fournisseur. Une entreprise qui en choisit plusieurs compte pour chacun.</p><div class="mbi-qui">${qui}</div></div>
     <div class="mbi-bloc"><h3>Mois par mois</h3><p class="mbi-sous">Transferts par mois en ${annee}, selon la région du modèle choisi.</p><div class="mbi-mois">${colonnes}</div>
-      <p class="mbi-leg">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span>${k === "autre" ? `<i class="mbi-${k}"></i>` : drapeau(k)}${n}</span>`).join("")}</p></div>
+      <p class="mbi-leg">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n}</span>`).join("")}</p></div>
   </section>`;
 }
 /* ---------- La Ligue IA (tableau complet du mercato, onglet « Classement ») ----------
@@ -2169,8 +2169,6 @@ function rendreLigue(L) {
     corps += ligne(r);
   });
   const CONT = ["usa", "europe", "chine"].sort((a, b) => L.score[b] - L.score[a]);
-  const egaux = L.mois.filter((m) => m.issue === "egal").length;
-  const vides = L.mois.filter((m) => m.issue === "vide").map((m) => NOMS_MOIS[m.m - 1]);
   return `<div class="lg-t">
       <div class="lg-l lg-h"><span>#</span><span></span><span>Fournisseur</span><span class="lg-c">Arr.</span><span class="lg-c">Dép.</span><span class="lg-c">Pts</span><span>5 derniers transferts</span></div>
       ${corps}</div>
@@ -2183,7 +2181,7 @@ function rendreLigue(L) {
       <div class="lg-score">
         ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}">${drapeau(k)}<span class="lg-eq-txt"><span>${ORIG[k][0]}${moi && moi.genre === "camp" && moi.nom === k ? " <small>· ma région</small>" : ""}</span><small>${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></span><b>${L.score[k]}</b></div>`).join("")}
       </div>
-      <p class="lg-ct-note">Un mois est « gagné » par la région qui a attiré le plus d'entreprises. ${egaux ? `${egaux} mois ex æquo. ` : ""}${vides.length ? `Sans transfert : ${vides.join(", ")}. ` : ""}<button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
+      <p class="lg-ct-note"><button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
     </section>
     <p class="cft-pied lg-pied"><span>Méthode : +3 points par arrivée, −3 par départ. Une entreprise qui choisit plusieurs fournisseurs compte pour chacun. « = » : à égalité de points, d'arrivées et de départs. Les flèches comparent avec le classement du mois d'avant.</span><span>${L.t.length} mouvements en ${L.annee}</span></p>`;
 }
