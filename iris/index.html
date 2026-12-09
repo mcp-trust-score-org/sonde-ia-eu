@@ -502,10 +502,39 @@
       <section><h3>Le mercato de l'IA</h3><p>Seulement des annonces publiques et sourcées, jamais de rumeur. « Officiel » : annoncé par l'entreprise. « Presse » : rapporté par un média, que l'on nomme.</p></section>
       <section><h3>La fiction est toujours signalée</h3><p>Les Plan B imaginent des scénarios pour réfléchir aux limites de la technologie. Ils sont toujours présentés comme de la fiction.</p></section>
       <section><h3>Ce dont on ne parle pas</h3><p>Pas de politique, pas de faits divers, pas de conseils en Bourse. On n'expose jamais un particulier : ni nom, ni visage, ni compte personnel.</p></section>
-      <section><h3>Une IA aide, la rédaction décide</h3><p>Des brouillons sont préparés avec l'aide d'une intelligence artificielle. Rien n'est publié sans avoir été relu et choisi par la rédaction.</p></section>
+      <section><h3>Une IA aide, la rédaction décide</h3><p>Des brouillons sont préparés avec l'aide d'une intelligence artificielle. Rien n'est publié sans avoir été relu et choisi par la rédaction. <a href="#methode" data-ancre="methode-ia">Tout le détail plus bas</a>.</p></section>
     </div>
+
+    <h2 class="display-sm" id="methode-ia">L'IA chez IRIS</h2>
+    <p class="ia-intro">IRIS parle de notre dépendance à la technologie. Nous vous devons la même franchise sur la nôtre : voici ce que fait l'intelligence artificielle chez nous, et ce qu'elle ne fait pas.</p>
+    <div class="regles regles-ia">
+      <section><h3>Ce que fait l'IA</h3>
+        <ul>
+          <li><strong>La veille.</strong> Plusieurs fois par jour, nos programmes lisent la presse, les pages officielles des fournisseurs et les annonces publiques, et nous signalent ce qui pourrait faire un sujet.</li>
+          <li><strong>Les premiers jets.</strong> Pour un sujet retenu, un modèle d'IA prépare un brouillon à partir des sources, en suivant notre charte. Ce sont surtout des modèles ouverts (gpt-oss, Mistral, Llama), appelés chez Groq ou chez OVHcloud, en France. Certains articles sont préparés avec Claude, d'Anthropic.</li>
+          <li><strong>Les contrôles.</strong> Chaque brouillon passe des vérifications automatiques : titre trop long, trop de chiffres, source manquante, point « à vérifier ». Tant qu'un point reste ouvert, la publication est bloquée.</li>
+        </ul>
+      </section>
+      <section><h3>Ce que fait la rédaction</h3>
+        <ul>
+          <li><strong>Elle choisit.</strong> Les sujets, l'angle, la une : c'est une personne qui décide. Beaucoup de brouillons sont jetés.</li>
+          <li><strong>Elle vérifie.</strong> Chaque fait, chiffre et citation est contrôlé à sa source. Quand deux sources se contredisent, on le dit ou on attribue l'information à celle qui l'avance.</li>
+          <li><strong>Elle publie, à la main.</strong> Aucun article ne part tout seul : chacun est relu, corrigé et publié par la rédaction, qui en porte la responsabilité.</li>
+          <li><strong>Elle corrige en public.</strong> Une erreur publiée est corrigée par un rectificatif visible.</li>
+        </ul>
+      </section>
+      <section><h3>Ce qui ne vient pas de l'IA</h3><p>Les mesures de notre sonde : ce sont de vraies requêtes, chronométrées, envoyées aux services d'IA. Les réponses de « Demander à Iris » sont calculées sur ces mesures, pas inventées par un modèle. Et aucune source n'est jamais créée par l'IA : une source qu'on ne peut pas ouvrir n'est pas citée.</p></section>
+      <section><h3>Notre propre dépendance</h3><p>Nos brouillons dépendent de services d'IA extérieurs, dont certains américains. Si tous tombent en panne, la veille continue, et nous rédigeons à la main à partir des fiches qu'elle prépare. Nous essayons d'appliquer à nous-mêmes ce que nous racontons.</p></section>
+    </div>
+    <p class="rule">Le règlement européen sur l'IA demande de signaler les contenus produits par une IA, sauf s'ils ont été revus et validés par un humain qui en assume la responsabilité. C'est le cas de chaque article d'IRIS.</p>
     <p class="rule">Ces règles viennent de notre charte éditoriale, que la rédaction applique chaque jour.</p>
   </div>
+</section>
+
+<!-- ================= MENTIONS LÉGALES (iris/mentions.json, lu en direct) ================= -->
+<section class="view" id="view-mentions" data-view="mentions">
+  <div class="caption"><span class="cap-label">Mentions légales</span><p>Qui édite IRIS, qui en répond, où il est hébergé.</p></div>
+  <div class="page-texte" id="mentions-contenu"><p class="muted">Chargement…</p></div>
 </section>
 
 <!-- ================= AIDE & CONTACT ================= -->
@@ -559,6 +588,7 @@
 <footer class="foot">
   <span class="brand brand-lg" aria-label="IRIS"><span class="brand-word">IRIS</span><span class="brand-dot" aria-hidden="true"></span></span>
   <span class="foot-tag">Voir venir. Transmettre l'essentiel.</span>
+  <nav class="foot-liens" aria-label="Informations"><a href="#methode">Comment on travaille</a><a href="#aide">Aide &amp; contact</a><a href="#mentions" data-lien-mentions hidden>Mentions légales</a></nav>
 </footer>
 
 <!-- ================= CHERCHER DANS IRIS / DEMANDER À IRIS (un seul tiroir, deux onglets) =================

@@ -1853,3 +1853,15 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .diapo-pied { position: absolute; left: 70px; right: 70px; bottom: 0; height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-top: 1px solid rgba(10,10,10,.18); font-family: var(--f-body); font-size: 19px; color: #4A453E; }
 .diapo-pied .brand-word { color: #0A0A0A; font-size: 34px; }
 .diapo .cf-entete { padding-bottom: 22px; }
+
+/* ---------- Comment on travaille : l'IA chez IRIS ; mentions légales ; liens du pied de page ---------- */
+#methode-ia { margin-top: 42px; scroll-margin-top: 90px; }
+.ia-intro { color: #D6D6D6; font-size: 17px; line-height: 1.55; max-width: 680px; margin: 10px 0 0; }
+.regles-ia ul { margin: 0; padding-left: 18px; color: #D6D6D6; font-size: 15px; line-height: 1.55; }
+.regles-ia li + li { margin-top: 8px; }
+.regles-ia li strong { color: #fff; }
+.regles-mentions p + p { margin-top: 4px; }
+.regles a, .regles-mentions a { color: var(--yellow); }
+.foot-liens { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; font-size: 14px; }
+.foot-liens a { color: #BDBDBD; text-decoration: none; }
+.foot-liens a:hover { color: var(--yellow); text-decoration: underline; }

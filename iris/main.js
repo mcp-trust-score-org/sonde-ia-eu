@@ -427,7 +427,7 @@ setPlan(savedPlan);
 // « Sur qui compter ? » est retiré du site le 8/12/2026 (choix de la rédaction). Données et code restent :
 // pour le remettre, passer COMPARATEUR_ACTIF à true (le lien du menu et la page reviennent).
 const COMPARATEUR_ACTIF = false;
-const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "fournisseurs", ...(COMPARATEUR_ACTIF ? ["comparateur"] : []), "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide"];
+const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "fournisseurs", ...(COMPARATEUR_ACTIF ? ["comparateur"] : []), "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide", "mentions"];
 // Les trois familles d'Iris (et le compte) : sert au menu du téléphone, qui ne montre que la famille ouverte.
 const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte", fournisseurs: "raconte", comparateur: "raconte",
   meteo: "anticipe", alertes: "anticipe", indicateurs: "anticipe", rapports: "anticipe", talk: "anticipe",
@@ -529,6 +529,53 @@ const CONTACT = "";
     const a = contact.querySelector("[data-contact-lien]");
     a.href = "mailto:" + CONTACT; a.textContent = CONTACT; contact.hidden = false;
   }
+})();
+
+/* ---------- Mentions légales (#mentions) : iris/mentions.json, rempli par la rédaction, lu en direct ----------
+   Un champ vide n'est pas affiché. L'adresse de contact sert aussi à la ligne « Écrivez-nous » d'Aide & contact. */
+function rendreMentions(m) {
+  m = m || {};
+  const e = m.editeur || {}, h = m.hebergeur || {};
+  const ligne = (titre, ...valeurs) => {
+    const v = valeurs.filter((x) => x && String(x).trim());
+    return v.length ? `<section><h3>${titre}</h3>${v.map((x) => `<p>${x}</p>`).join("")}</section>` : "";
+  };
+  const lien = (u) => (/^https:\/\//.test(u || "") ? `<a href="${htmlSur(u)}" rel="noopener" target="_blank">${htmlSur(u.replace(/^https:\/\//, ""))}</a>` : "");
+  const mail = (a) => (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(a || "") ? `<a href="mailto:${htmlSur(a)}">${htmlSur(a)}</a>` : "");
+  const t = (x) => (x ? htmlSur(x) : "");
+  return `<div class="regles regles-mentions">
+    ${ligne("Éditeur", t(e.nom) + (e.forme ? `, ${t(e.forme)}` : ""), t(e.adresse), t(e.immatriculation), e.telephone ? "Téléphone : " + t(e.telephone) : "")}
+    ${ligne("Direction de la publication", m.directeur_publication ? "Directrice ou directeur de la publication : " + t(m.directeur_publication) : "", m.responsable_redaction ? "Responsable de la rédaction : " + t(m.responsable_redaction) : "")}
+    ${ligne("Contact", mail(m.contact), m.contact ? "Pour une erreur, un droit de réponse ou le signalement d'un contenu, écrivez à la direction de la publication à cette adresse." : "")}
+    ${ligne("Hébergement", t(h.nom), t(h.adresse), lien(h.site), h.telephone ? "Téléphone : " + t(h.telephone) : "", t(m.donnees))}
+    ${ligne("Enregistrements", m.issn ? "ISSN : " + t(m.issn) : "", m.cppap ? "CPPAP : " + t(m.cppap) : "")}
+    ${ligne("Propriété", "Les textes, graphiques et mesures d'IRIS sont protégés. Vous pouvez les citer en nommant IRIS et en mettant un lien vers l'article ; toute autre reprise demande notre accord.", m.credits_photos ? "Photos : " + t(m.credits_photos) : "")}
+    ${ligne("Vos données", 'Ce que nous gardons, et ce que nous ne gardons pas : voir <a href="#aide">Aide &amp; contact</a>, « Que sait Iris de moi ? ».')}
+    ${ligne("Intelligence artificielle", 'Comment l\'IA est utilisée chez IRIS, et ce que la rédaction vérifie : voir <a href="#methode">Comment on travaille</a>.')}
+  </div>`;
+}
+// Un lien vers une partie de la page en cours (« Tout le détail plus bas ») : on défile, sans changer de vue.
+document.addEventListener("click", (ev) => {
+  const a = ev.target.closest("[data-ancre]");
+  const cible = a && document.getElementById(a.dataset.ancre);
+  if (!cible) return;
+  ev.preventDefault();
+  cible.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+(function mentions() {
+  const zone = document.getElementById("mentions-contenu");
+  if (!zone) return;
+  frais("mentions.json").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((m) => {
+    zone.innerHTML = rendreMentions(m);
+    // Le lien du pied de page n'apparaît qu'une fois l'essentiel rempli (éditeur, direction de la publication, contact).
+    const complet = !!(m && m.editeur && m.editeur.nom && m.editeur.adresse && m.directeur_publication && m.contact);
+    document.querySelectorAll("[data-lien-mentions]").forEach((a) => { a.hidden = !complet; });
+    const contact = document.querySelector("[data-contact]");
+    if (contact && !CONTACT && m && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m.contact || "")) {
+      const a = contact.querySelector("[data-contact-lien]");
+      a.href = "mailto:" + m.contact; a.textContent = m.contact; contact.hidden = false;
+    }
+  });
 })();
 
 /* ---------- Carte météo ----------
