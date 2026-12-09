@@ -987,7 +987,7 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
   const versDemander = document.querySelector("[data-vers-demander]");
   if (!champ) return;
   const FOURNISSEURS = ["Mistral AI", "OVHcloud", "Scaleway", "IONOS", "Cloudflare", "Anthropic", "OpenAI", "Nvidia"];
-  const FORMATS = ["Bilan", "Retour sur", "24 h chez…", "Plan B", "Mercato", "Le Détour"];
+  const FORMATS = ["Bilan", "Retour sur", "24 h chez…", "Et si… ?", "Mercato", "Le Détour"];
   const sansBalises = (t) => String(t || "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
   const plat = (t) => sansBalises(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   let extra = [], charge = false, choix = null;   // choix : { type: "fournisseur" | "theme" | "format", nom }
@@ -1040,8 +1040,8 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
       } catch (e) { /* hors ligne : les articles suffisent */ }
       try {
         const pl = await frais("plus.json").then((r) => (r.ok ? r.json() : null));
-        ((pl && pl.et_si) || []).forEach((es) => extra.push({ titre: sansBalises(es.question), etiquette: "Le Récit de la semaine · Plan B", img: es.image || "assets/photos/et-si-edge.jpg",
-          lien: `#plus-etsi-${es.id}`, date: es.publie_le || "", theme: nomTheme(es.theme), format: "Plan B",
+        ((pl && pl.et_si) || []).forEach((es) => extra.push({ titre: sansBalises(es.question), etiquette: "Le Récit de la semaine · Et si… ?", img: es.image || "assets/photos/et-si-edge.jpg",
+          lien: `#plus-etsi-${es.id}`, date: es.publie_le || "", theme: nomTheme(es.theme), format: "Et si… ?",
           texte: plat([es.question, es.chapo, ...(es.en_bref || []).map((x) => (x && x.texte) || x)].join(" ")) }));
       } catch (e) { /* rien */ }
     }
@@ -1489,7 +1489,7 @@ function plusHero(a) {
   return `
     <div class="ph-haut">
       <div class="ph-texte">
-        <span class="ph-kicker">Plan B${themeCourt(a.theme) ? " · " + echap(themeCourt(a.theme)) : ""}</span>
+        <span class="ph-kicker">Et si… ?${themeCourt(a.theme) ? " · " + echap(themeCourt(a.theme)) : ""}</span>
         <h2 class="plus-titre">${titreSurligne(a)}</h2>
         <p class="ph-chapo">${echap(a.chapo)}</p>
         <p class="ph-temps">${echap(a.temps_lecture)} de lecture</p>
@@ -1511,7 +1511,7 @@ function plusMeteoCarte(e) {
 
 function plusProchains(liste) {
   return `
-    <h4 class="pc-grand">Prochains Plan B</h4>
+    <h4 class="pc-grand">Les prochains « Et si… ? »</h4>
     <ul class="pc-prochains">${(liste || []).map((x) => `<li><span class="pc-date">${dateMini(x.date)}</span><b>${echap(x.question)}</b></li>`).join("") || `<li class="muted">Programme à venir.</li>`}</ul>`;
 }
 
@@ -1571,8 +1571,8 @@ function etSiComplet(a) {
   const source = (s) => { const [nom, ...reste] = String(s.label).split(" : "); return `<li><a href="${echap(s.url)}"${s.url.startsWith("#") ? "" : ' target="_blank" rel="noopener"'}><b>${echap(nom)}</b>${reste.length ? " : " + echap(reste.join(" : ")) : ""}</a></li>`; };
   return `
   <section class="pl-hero pl-hero-etsi" style="--pl-img:url('${echap(a.image_entete || a.image)}')">
-    <nav class="pl-fil"><a href="#plus">← Le Récit de la semaine</a><span>›</span>Plan B</nav>
-    <span class="pl-kicker">Plan B${themeCourt(a.theme) ? " · " + echap(themeCourt(a.theme)) : ""} — ${dateLongue(a.publie_le)}</span>
+    <nav class="pl-fil"><a href="#plus">← Le Récit de la semaine</a><span>›</span>Et si… ?</nav>
+    <span class="pl-kicker">Et si… ?${themeCourt(a.theme) ? " · " + echap(themeCourt(a.theme)) : ""} — ${dateLongue(a.publie_le)}</span>
     <h1 class="pl-titre plus-titre">${titreSurligne(a)}</h1>
     <p class="pl-chapo">${echap(a.chapo)}</p>
     <p class="pl-temps">${echap(a.temps_lecture)} de lecture</p>
@@ -1600,7 +1600,7 @@ function plusLecture(id) {
   const editions = PLUS.meteo_semaine || [];
   if (id === "analyses") {
     boite.innerHTML = `<section class="pl-hero pl-hero-liste"><nav class="pl-fil"><a href="#plus">← Le Récit de la semaine</a><span>›</span>Toutes les analyses</nav>
-      <span class="pl-kicker">Plan B</span><h1 class="pl-titre">Tous les Plan B</h1>
+      <span class="pl-kicker">Et si… ?</span><h1 class="pl-titre">Tous les « Et si… ? »</h1>
       <p class="pl-chapo">Un fait réel, et ses conséquences à explorer. Un nouveau sujet chaque mois.</p></section>
       <div class="plus-cartes plus-cartes-liste">${[...(PLUS.et_si || []).map((a) => `<a class="plus-mini" href="#plus-etsi-${echap(a.id)}"><div class="pm-img" style="background-image:url('${echap(a.image)}')"></div><div class="pm-corps"><b>${echap(a.question)}</b><span>${dateLongue(a.publie_le)} · ${echap(a.temps_lecture)} de lecture</span></div></a>`),
         ...(PLUS.a_venir || []).map((a) => `<div class="plus-mini pm-bientot"><div class="pm-img" style="background-image:url('${echap(a.image)}')"></div><div class="pm-corps"><b>${echap(a.question)}</b><span>Bientôt</span></div></div>`)].join("")}</div>`;
@@ -1614,7 +1614,7 @@ function plusLecture(id) {
   window.scrollTo(0, 0);
 }
 
-// Les thèmes d'IRIS (iris/themes.json) : le nom court s'affiche dans l'étiquette du Plan B.
+// Les thèmes d'IRIS (iris/themes.json) : le nom court s'affiche dans l'étiquette du « Et si… ? ».
 var THEMES_IRIS = [];
 const themeCourt = (cle) => { const t = THEMES_IRIS.find((x) => x.cle === cle); return t ? t.court || t.nom : ""; };
 Promise.all([frais("plus.json").then((r) => (r.ok ? r.json() : null)).catch(() => null), lire("semaine.json"),
@@ -1624,7 +1624,7 @@ Promise.all([frais("plus.json").then((r) => (r.ok ? r.json() : null)).catch(() =
     PLUS = plus || { meteo_semaine: [], et_si: [] };
     SEMAINE = semaine;
     const hero = (PLUS.et_si || [])[0];
-    document.getElementById("plus-hero").innerHTML = hero ? plusHero(hero) : `<p class="muted">Le premier Plan B arrive bientôt.</p>`;
+    document.getElementById("plus-hero").innerHTML = hero ? plusHero(hero) : `<p class="muted">Le premier « Et si… ? » arrive bientôt.</p>`;
     const e = (PLUS.meteo_semaine || [])[0];
     document.getElementById("plus-meteo-carte").innerHTML = e ? plusMeteoCarte(e) : `<p class="muted">La première météo de la semaine arrive dimanche.</p>`;
     document.getElementById("plus-prochains").innerHTML = plusProchains(PLUS.prochains_et_si);
@@ -1679,7 +1679,7 @@ function diapositivesEssentiel() {
   if (ms && String(ms.id || ms.au || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Le Récit de la semaine · La météo", img: ms.image,
     titre: ms.titre, texte: abonne ? ms.chapo : "Réservé aux membres et aux abonnés Premium.", lien: abonne ? "#plus-meteo" : "#plus", libelle: abonne ? "Lire la météo" : "Découvrir Le Récit de la semaine" });
   const es = (P.et_si || [])[0];
-  if (es && String(es.publie_le || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Le Récit de la semaine · Plan B", img: es.image,
+  if (es && String(es.publie_le || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Le Récit de la semaine · Et si… ?", img: es.image,
     titre: es.question, texte: abonne ? (es.en_bref || []).slice(0, 2).map((x) => (x && x.texte) || x).join(" ") : "Réservé aux membres et aux abonnés Premium.", lien: abonne ? `#plus-etsi-${es.id}` : "#plus", libelle: abonne ? "Lire l'analyse" : "Découvrir Le Récit de la semaine" });
   if (d.every((x) => x.type === "meteo")) d.push({ type: "rien", titre: "Rien de neuf depuis votre dernière visite.", texte: "Iris publie quand il y a quelque chose à dire. Revenez demain matin." });
   const rs = [...(pub.tous_connectes || [])].filter((a) => a.reflexe_semaine).sort((x, y) => String(y.date || "").localeCompare(String(x.date || "")))[0];
@@ -2369,7 +2369,7 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
     ["L'Iris Club : suivre mes fournisseurs", "plus"],
     ["Les résultats du vote du point mercato", "plus"],
     ["La météo de la semaine, chaque dimanche", "plus"],
-    ["Chaque Plan B du mois", "plus"],
+    ["Chaque « Et si… ? » du mois", "plus"],
     ["Ma Météo : mes fournisseurs heure par heure", "premium"],
     ["Ce que la sonde a mesuré, dans chaque article", "premium"],
   ];
@@ -2431,7 +2431,7 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       <h2 class="pf-h2">Mes notifications</h2>
       <div class="pf-bloc">
         ${interrupteur("data-pf-activer", "1", "Les nouveaux articles", "À la une, Tous connectés, le Détour, le mercato.", notifs)}
-        ${interrupteur("data-pf-sujet", "plus", "Le Récit de la semaine", "La météo du dimanche, les Plan B.", notifs && sujets.includes("plus"), !abonne)}
+        ${interrupteur("data-pf-sujet", "plus", "Le Récit de la semaine", "La météo du dimanche, les « Et si… ? ».", notifs && sujets.includes("plus"), !abonne)}
         ${interrupteur("data-pf-sujet", "alertes", "Les alertes de la sonde", "Une panne ou un ralentissement, dès que la sonde le voit.", notifs && sujets.includes("alertes"), !premium)}
       </div>
       <p class="pf-note" role="status">${esc(message) || (notifs ? "✓ Activées sur cet appareil." : "Désactivées sur cet appareil.")}</p>
