@@ -115,7 +115,7 @@ ORIGINE_FOURNISSEUR = {
 
 
 def equipes_de(ajouts: list[dict]) -> list[str]:
-    """Les équipes de la Ligue IA qui jouent ces mouvements (Mon équipe) : les fournisseurs rejoints ou quittés,
+    """Les équipes de la Ligue IA concernées par ces mouvements (Mon équipe) : les fournisseurs rejoints ou quittés,
     en minuscules (« mistral », « z.ai »), et les camps (« camp:europe ») : celui du modèle choisi, ceux des fournisseurs quittés."""
     noms, camps = set(), set()
     for x in ajouts:
