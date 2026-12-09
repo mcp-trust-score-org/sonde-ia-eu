@@ -36,7 +36,7 @@ def nouveautes(avant: dict | None, apres: dict | None) -> list[dict]:
     vus = {a.get("id") for a in avant.get("et_si") or []}
     for a in apres.get("et_si") or []:
         if a.get("id") and a["id"] not in vus:
-            sortie.append({"sujet": "plus", "titre": "Le Récit de la semaine · Plan B",
+            sortie.append({"sujet": "plus", "titre": "Le Récit de la semaine · Et si… ?",
                            "texte": a.get("question") or "", "url": f"/#plus-etsi-{a['id']}"})
     return sortie
 

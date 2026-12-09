@@ -1,4 +1,4 @@
-"""Les thèmes d'IRIS (iris/themes.json) : un thème par article, lien du Détour, Plan B ou mouvement du mercato.
+"""Les thèmes d'IRIS (iris/themes.json) : un thème par article, lien du Détour, « Et si… ? » ou mouvement du mercato.
 
 Le thème choisit l'image par défaut et sert de filtre dans la recherche du site. Quand la rédaction ne l'a pas
 écrit, on le devine : le premier thème (dans l'ordre du fichier) dont un mot apparaît dans l'étiquette ; sinon dans
