@@ -2061,11 +2061,39 @@ function encadreEquipe(L) {
   const origine = e.genre === "f" ? (r ? r.origine : ORIGINE_FOURNISSEUR[e.nom]) : null;
   const membre = (document.body.dataset.plan || "standard") !== "standard";
   return `<div class="me">
-      <div class="me-tete"><p class="me-sur">${e.genre === "camp" ? "Mon camp" : "Mon équipe"}</p><b class="me-nom">${htmlSur(nomEquipe(e))}</b>${origine ? `<em class="lg-o ${ORIG[origine][1]}">${ORIG[origine][0]}</em>` : ""}<a class="me-changer" href="#profil">Changer</a></div>
+      <div class="me-tete"><p class="me-sur">${e.genre === "camp" ? "Ma région" : "Mon équipe"}</p><b class="me-nom">${htmlSur(nomEquipe(e))}</b>${origine ? `<em class="lg-o ${ORIG[origine][1]}">${ORIG[origine][0]}</em>` : ""}<a class="me-changer" href="#profil">Changer</a></div>
       ${s ? `<p class="me-phrase"><b>${s.titre}</b> ${s.suite}</p>` : ""}
       <div class="me-bas"><a class="me-alerte" href="#profil">Être prévenu quand ${e.genre === "camp" ? htmlSur(nomEquipe(e)) : htmlSur(e.nom)} joue${membre ? "" : " <small>Membre</small>"}</a>${r && r.forme.length ? `<span class="me-forme">Forme : ${r.forme.map((f) => `<i class="lg-f lg-${f.r}">${f.r === "V" ? "✓" : "✕"}</i>`).join("")}</span>` : ""}</div>
     </div>`;
 }
+// Les drapeaux ronds des trois régions (dessinés ici : les drapeaux en emoji ne s'affichent pas sous Windows).
+function drapeau(k) {
+  const etoile = (cx, cy, r) => Array.from({ length: 10 }, (_, i) => {
+    const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.42 : r;
+    return `${(cx + rr * Math.cos(a)).toFixed(2)},${(cy + rr * Math.sin(a)).toFixed(2)}`;
+  }).join(" ");
+  let d = "";
+  if (k === "europe") {
+    d = `<rect width="32" height="32" fill="#1F3FA8"/>` + Array.from({ length: 12 }, (_, i) => {
+      const a = (i * Math.PI) / 6;
+      return `<polygon points="${etoile(16 + 9 * Math.cos(a), 16 + 9 * Math.sin(a), 2.1)}" fill="#FFCC00"/>`;
+    }).join("");
+  } else if (k === "usa") {
+    d = `<rect width="32" height="32" fill="#FFFFFF"/>` + Array.from({ length: 7 }, (_, i) => `<rect y="${(i * 2 * 32 / 13).toFixed(2)}" width="32" height="${(32 / 13).toFixed(2)}" fill="#C8102E"/>`).join("")
+      + `<rect width="15" height="${(7 * 32 / 13).toFixed(2)}" fill="#1F2A60"/>`
+      + Array.from({ length: 9 }, (_, i) => `<circle cx="${2.5 + (i % 3) * 5}" cy="${3 + Math.floor(i / 3) * 5}" r="0.9" fill="#FFFFFF"/>`).join("");
+  } else if (k === "chine") {
+    d = `<rect width="32" height="32" fill="#DE2910"/><polygon points="${etoile(11, 13, 6)}" fill="#FFDE00"/>`
+      + [[18.5, 6.5], [21, 10.5], [21, 15.5], [18.5, 19.5]].map(([x, y]) => `<polygon points="${etoile(x, y, 1.8)}" fill="#FFDE00"/>`).join("");
+  }
+  return `<span class="drap" aria-hidden="true"><svg viewBox="0 0 32 32">${d}</svg></span>`;
+}
+const ICONES_LIGUE = {
+  fleche: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9"/></svg>',
+  serie: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-5l-2 2M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2M20 20v-4h-4"/></svg>',
+  bouclier: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/></svg>',
+  barres: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-9"/></svg>',
+};
 // La ligne « favoris » de l'À la une, façon Flashscore : l'équipe du lecteur d'un coup d'œil ; sans équipe, Team Europe.
 function rendreFavori(L) {
   if (!L) return "";
@@ -2082,15 +2110,14 @@ function rendreFavori(L) {
     const s = L.score;
     const rival = Object.keys(s).filter((k) => k !== e.nom).sort((a, b) => s[b] - s[a])[0];
     const troisieme = Object.keys(s).find((k) => k !== e.nom && k !== rival);
-    const rang = 1 + Object.values(s).filter((v) => v > s[e.nom]).length;
-    const dernier = L.mois[L.mois.length - 1];
-    const mois = dernier ? NOMS_MOIS[dernier.m - 1] : "";
-    const dm = !dernier || dernier.issue === "vide" ? ""
-      : dernier.issue === "egal" ? `<span class="fav-dm">${mois[0].toUpperCase() + mois.slice(1)} : <i class="fav-E">=</i> ex æquo</span>`
-      : `<span class="fav-dm">${mois[0].toUpperCase() + mois.slice(1)} : ${rond(dernier.issue === e.nom)} ${dernier.issue === e.nom ? "gagné" : "revient " + VERS[dernier.issue]}</span>`;
-    return `<a class="fav" href="${href}"><span class="fav-sur">${choisie ? "Mon camp" : "Team Europe"}</span>
-      <span class="fav-duel">${CAMP[e.nom]} <b>${s[e.nom]}</b> <span class="fav-tiret">–</span> <b>${s[rival]}</b> ${CAMP[rival]}</span>
-      <small class="fav-petit">· ${CAMP[troisieme]} ${s[troisieme]} · ${ord(rang)} du tournoi des géants</small>${dm ? `<span class="fav-sep"></span>${dm}` : ""}${lien}</a>`;
+    // Un chiffre réel du mercato : la part des transferts de la saison vers la région en tête.
+    const tete = Object.keys(s).sort((a, b) => s[b] - s[a])[0];
+    const part = L.t.length ? Math.round((s[tete] / L.t.length) * 100) : 0;
+    return `<a class="fav" href="${href}"><span class="fav-sur">${choisie ? "Ma région" : "Team Europe"}</span><span class="fav-sep"></span>
+      <span class="fav-duel">${CAMP[e.nom]} ${drapeau(e.nom)} <b>${s[e.nom]}</b> <span class="fav-tiret">–</span> <b>${s[rival]}</b> ${drapeau(rival)} ${CAMP[rival]}</span><span class="fav-sep"></span>
+      <small class="fav-petit">${CAMP[troisieme]} ${s[troisieme]}</small>
+      ${part ? `<span class="fav-part">${ICONES_LIGUE.barres}<span><b>${part} %</b> vers des modèles ${{ usa: "américains", europe: "européens", chine: "chinois" }[tete]}</span></span>` : ""}
+      ${lien}</a>`;
   }
   const r = L.lignes.find((x) => x.nom === e.nom);
   const ORIG = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
@@ -2145,21 +2172,22 @@ function rendreLigue(L) {
   const egaux = L.mois.filter((m) => m.issue === "egal").length;
   const vides = L.mois.filter((m) => m.issue === "vide").map((m) => NOMS_MOIS[m.m - 1]);
   const tuiles = [
-    L.dernier && arriveesDe(L.dernier)[0] ? `<div><span>Transfert du mois</span><b>${htmlSur(arriveesDe(L.dernier)[0])}</b><p>${htmlSur(L.dernier.entreprise)} choisit ${htmlSur(String(L.dernier.pour || "").replace(/\s*\([^)]*\)\s*$/, ""))}${dateMouvement(L.dernier).length === 10 ? ` (${new Date(dateMouvement(L.dernier) + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" })})` : ""}.</p></div>` : "",
-    L.enSerie ? `<div><span>Série en cours</span><b>${htmlSur(L.enSerie.r.nom)}</b><p>${L.enSerie.n} arrivées de suite : ${L.enSerie.r.matchs.slice(-Math.min(L.enSerie.n, 3)).map((m) => htmlSur(m.x.entreprise)).join(", ")}.</p></div>` : "",
-    L.defense ? `<div><span>Défense de fer</span><b>${htmlSur(L.defense.nom)}</b><p>${L.defense.arr} arrivées, aucun départ cette saison.</p></div>` : "",
+    L.dernier && arriveesDe(L.dernier)[0] ? `<div><i class="lg-ico">${ICONES_LIGUE.fleche}</i><div><span>Transfert du mois</span><b>${htmlSur(arriveesDe(L.dernier)[0])}</b><p>${htmlSur(L.dernier.entreprise)} choisit ${htmlSur(String(L.dernier.pour || "").replace(/\s*\([^)]*\)\s*$/, ""))}${dateMouvement(L.dernier).length === 10 ? ` (${new Date(dateMouvement(L.dernier) + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" })})` : ""}.</p></div></div>` : "",
+    L.enSerie ? `<div><i class="lg-ico">${ICONES_LIGUE.serie}</i><div><span>Série en cours</span><b>${htmlSur(L.enSerie.r.nom)}</b><p>${L.enSerie.n} arrivées de suite : ${L.enSerie.r.matchs.slice(-Math.min(L.enSerie.n, 3)).map((m) => htmlSur(m.x.entreprise)).join(", ")}.</p></div></div>` : "",
+    L.defense ? `<div><i class="lg-ico">${ICONES_LIGUE.bouclier}</i><div><span>Défense de fer</span><b>${htmlSur(L.defense.nom)}</b><p>${L.defense.arr} arrivées, aucun départ cette saison.</p></div></div>` : "",
   ].join("");
   return `<div class="lg-t">
       <div class="lg-l lg-h"><span>#</span><span></span><span>Fournisseur</span><span class="lg-c" title="Matchs joués : arrivées + départs">MJ</span><span class="lg-c">Arr.</span><span class="lg-c">Dép.</span><span class="lg-c">Pts</span><span>Forme <small class="lg-sens">ancien → récent</small></span></div>
       ${corps}</div>
     ${L.recit.length ? `<p class="lg-recit"><b>Cette journée :</b> ${L.recit.join(" ")}</p>` : ""}
-    <section class="lg-continents" aria-label="Le tournoi des géants">
+    <section class="lg-continents" aria-label="Le tournoi des géants"><div class="lg-roi" aria-hidden="true"></div>
       <p class="lg-sur">Le tournoi des géants</p>
-      <p class="lg-ct-sous">Modèles américains, européens ou chinois : qui attire le plus d'entreprises, mois après mois ? Un mois est « gagné » par le camp qui en a attiré le plus.</p>
-      <div class="lg-score" style="grid-template-columns:${CONT.map((k) => `minmax(140px,${Math.max(1, L.score[k])}fr)`).join(" ")}">
-        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}"><span>${ORIG[k][0]}${moi && moi.genre === "camp" && moi.nom === k ? " <small>· mon camp</small>" : ""}</span><b>${L.score[k]}</b><small>${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></div>`).join("")}
+      <h3 class="lg-ct-titre">La course des régions pour attirer les entreprises</h3>
+      <p class="lg-ct-sous">Modèles américains, européens ou chinois : qui attire le plus d'entreprises, mois après mois ?</p>
+      <div class="lg-score">
+        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}">${drapeau(k)}<span class="lg-eq-txt"><span>${ORIG[k][0]}${moi && moi.genre === "camp" && moi.nom === k ? " <small>· ma région</small>" : ""}</span><small>${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></span><b>${L.score[k]}</b></div>`).join("")}
       </div>
-      <p class="lg-ct-note">${egaux ? `${egaux} mois ex æquo. ` : ""}${vides.length ? `Sans transfert : ${vides.join(", ")}. ` : ""}<button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
+      <p class="lg-ct-note">Un mois est « gagné » par la région qui a attiré le plus d'entreprises. ${egaux ? `${egaux} mois ex æquo. ` : ""}${vides.length ? `Sans transfert : ${vides.join(", ")}. ` : ""}<button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
     </section>
     ${tuiles ? `<div class="lg-tuiles">${tuiles}</div>` : ""}
     <p class="cft-pied lg-pied"><span>Méthode : +3 points par arrivée, −3 par départ. MJ : matchs joués (arrivées + départs). Une entreprise qui choisit plusieurs fournisseurs compte pour chacun. « = » : à égalité de points, d'arrivées et de départs. Les flèches comparent avec le classement d'avant la journée.</span><span>${L.t.length} mouvements en ${L.annee}</span></p>`;
@@ -2805,7 +2833,7 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
     const s = situationEquipe(L, e);
     return `<h2 class="pf-h2">Mon équipe · La Ligue IA</h2>
       <p class="pf-note pf-equipe-sous">Le camp ou le fournisseur que vous supportez. Iris vous dit où il en est, dès l'À la une.</p>
-      <p class="pf-equipe-g">Un camp</p><div class="pf-club">${p.camps.map(([k, n]) => puce("camp", k, n)).join("")}</div>
+      <p class="pf-equipe-g">Une région</p><div class="pf-club">${p.camps.map(([k, n]) => puce("camp", k, n)).join("")}</div>
       <p class="pf-equipe-g">Ou un fournisseur, pour les plus mordus</p><div class="pf-club">${p.fournisseurs.map((n) => puce("f", n, n)).join("")}</div>
       ${e ? `<p class="pf-equipe-res">${s ? `<b>${esc(nomEquipe(e))} : ${s.titre}</b> ` : ""}<a href="#ligue">Voir la Ligue IA →</a></p>` : ""}`;
   }
