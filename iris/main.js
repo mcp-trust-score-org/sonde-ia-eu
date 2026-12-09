@@ -2066,7 +2066,7 @@ function rendreMercato(d, complet = false) {
     <p class="lg-sur">Le mercato de l'IA${L ? ` · Saison ${L.annee} · Journée ${L.journee} (${NOMS_MOIS[L.journee - 1]})` : ""}</p>
     <p class="cf-titre lg-titre" id="mxc-titre">${L ? "La Ligue IA" : "Le mercato de l'IA"}</p>
     ${L ? `<p class="lg-intro">Le championnat des fournisseurs d'IA : chaque entreprise qui en choisit un lui rapporte <b>3 points</b>, chaque entreprise qui le quitte lui en fait perdre <b>3</b>. <mark>Que des transferts publics et sourcés.</mark></p>` : ""}
-    <div class="lg-onglets" role="tablist">${onglets.map(([id, nom]) => `<button type="button" role="tab" data-onglet="${id}" aria-selected="${id === ouvert}">${nom}</button>`).join("")}${L ? '<span class="lg-bientot" aria-disabled="true">Cartes de joueur <small>bientôt</small></span><span class="lg-bientot" aria-disabled="true">Le prono du mois <small>bientôt</small></span>' : ""}</div>
+    <div class="lg-onglets" role="tablist">${onglets.map(([id, nom]) => `<button type="button" role="tab" data-onglet="${id}" aria-selected="${id === ouvert}">${nom}</button>`).join("")}</div>
     ${L ? panneau("classement", rendreLigue(L) + BOUTON_DIAPO("ligue-ia", "Partager le classement")) : ""}
     ${panneau("journees", `<p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
       <ol class="mx-list">${journeesMercato(t)}</ol>
