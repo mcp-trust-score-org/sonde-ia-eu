@@ -620,6 +620,18 @@ def modele_non_suivi(titre: str, suivis: list[str]) -> str | None:
     return " ".join(cite.group(0).split()[:3])
 
 
+def vaut_un_brouillon(c: dict) -> bool:
+    """Un incident devient un brouillon À la une s'il a eu un effet mesuré, ou s'il fait parler de lui.
+    Un incident mineur sans aucun effet chez nos fournisseurs (« aucune anomalie ») n'est pas un sujet : il reste
+    dans la réserve, et le sujet du jour hors panne prend la place (décision du 9/12/2026)."""
+    if c.get("niveau") != "non_concerne":
+        return True
+    e = c.get("evenement") or {}
+    grave = (e.get("gravite") or "") in ("major", "critical", "rouge")
+    repris = ((e.get("presse") or {}).get("nb_medias") or 0) >= 2
+    return grave or repris
+
+
 def candidats_une(actus: dict, croisement: dict, maintenant: datetime, deja: set, suivis: list[str] | None = None) -> list[dict]:
     """Événements de la semaine, classés : niveau de corrélation, cause extérieure, reprise presse, fraîcheur."""
     par_id: dict[str, dict] = {}
@@ -1199,7 +1211,8 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
         except (OSError, ValueError, ImportError):
             pass
         candidats = candidats_une(actus, croisement, maintenant, deja.get("une", set()), suivis)
-        for c in candidats[: (rythme.get("une") or {}).get("par_jour", 1)]:
+        retenus = [c for c in candidats if vaut_un_brouillon(c)]
+        for c in retenus[: (rythme.get("une") or {}).get("par_jour", 1)]:
             fiche = fiche_une(c)
             presse = [{"titre": x.get("titre"), "url": x.get("url")} for x in c["evenement"].get("sources") or []
                       if x.get("type") == "presse"]
@@ -1222,8 +1235,9 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
                                  "auteur": auteur, "image": f"assets/photos/{images.get(cle_img, images.get('autre', 'innovation.jpg'))}",
                                  "article": art, "fiche": fiche, "alertes_charte": alertes})
             deja.setdefault("une", set()).add(c["id"])
+        rediges = {c["id"] for c in retenus[: (rythme.get("une") or {}).get("par_jour", 1)]}
         reserve_une[:] = [{"titre": c["evenement"].get("titre"), "tag_interne": TAGS_INTERNES.get(c["niveau"]), "score": c["score"]}
-                          for c in candidats[1: 1 + rythme.get("candidats_affiches", 10)]]
+                          for c in candidats if c["id"] not in rediges][: rythme.get("candidats_affiches", 10)]
 
         # ---- À la une : le sujet du jour hors panne (le plus repris par la presse tech). Il passe en n° 1 quand
         # la sonde n'a rien de mesuré à raconter (aucune anomalie, ou rien du tout) ; sinon il vient après.
