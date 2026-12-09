@@ -1938,6 +1938,53 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .lg-eq small{font-size:12px;opacity:.8}
 .lg-continents .or-us{background:#F4F1EA;color:#0A0A0A}
 .lg-continents .or-eu,.lg-continents .or-cn{color:#0A0A0A}
+/* Mon équipe (La Ligue IA) : l'encadré de la page, le surlignage, le choix dans le profil */
+.lg-equipe { position: relative; z-index: 1; }
+.me { margin: 0 0 18px; padding: 16px 18px; border: 2px solid #0A0A0A; border-radius: 14px; background: #FFFFFF; }
+.me-sur { display: inline-flex; align-items: center; gap: 8px; margin: 0; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
+.me-sur::before, .lg-lien-equipe::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #FFCC00; box-shadow: 0 0 0 2px #0A0A0A; }
+.me-tete { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.me-nom { font-family: var(--f-analyse); font-size: 26px; }
+.me-changer { margin-left: auto; font-weight: 600; font-size: 13px; color: #0A0A0A; text-decoration: underline; }
+.me-phrase { margin: 8px 0 12px; font-size: 16px; line-height: 1.45; color: #2A2622; }
+.me-phrase b { color: #0A0A0A; }
+.me-bas { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.me-alerte { display: inline-flex; gap: 8px; align-items: center; border-radius: 999px; padding: 9px 16px; background: #FFCC00; color: #0A0A0A; font-weight: 700; font-size: 14px; text-decoration: none; }
+.me-alerte small { font-size: 10px; letter-spacing: .06em; text-transform: uppercase; background: #0A0A0A; color: #FFCC00; border-radius: 4px; padding: 2px 5px; }
+.me-forme { display: flex; gap: 5px; align-items: center; font-size: 12px; color: #6B655C; }
+.lg-lien-equipe { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; padding: 8px 14px; border: 1.5px dashed #0A0A0A; border-radius: 999px; font-weight: 700; font-size: 14px; color: #0A0A0A; text-decoration: none; }
+.lg-l.lg-moi { box-shadow: inset 6px 0 0 #FFCC00; background: #FFF4C2; }
+.lg-l.lg-camp { box-shadow: inset 6px 0 0 #FFCC00; }
+.lg-moi-tag { font: 700 10px/1 var(--f-body); letter-spacing: .06em; text-transform: uppercase; border: 1.5px solid #0A0A0A; border-radius: 4px; padding: 3px 6px; }
+.lg-eq.lg-eq-moi { outline: 4px solid #FFCC00; outline-offset: 3px; }
+.lg-eq small { font-weight: 500; font-size: 12px; }
+.pf-equipe-sous { margin-top: -4px; }
+.pf-equipe-g { margin: 12px 0 6px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #8A8276; font-weight: 600; }
+.pf-equipe-res { margin: 12px 0 0; padding: 12px 14px; border: 1px solid #3A3632; border-radius: 12px; color: #E8E2D6; font-size: 14px; line-height: 1.45; }
+.pf-equipe-res b { color: #FFCC00; }
+.pf-equipe-res a { color: #F4F1EA; font-weight: 700; }
+.diapo .lg-equipe { display: none; }
+/* La ligne « favoris » de l'À la une (main.js, rendreFavori) */
+.fav { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 12px 0 18px; padding: 11px 16px; border: 1px solid #3A3632; border-radius: 14px; background: #141210; color: #E8E2D6; font-size: 14.5px; text-decoration: none; }
+.fav:hover { border-color: #FFCC00; }
+.fav-sur { display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: #F4F1EA; white-space: nowrap; }
+.fav-sur::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #FFCC00; }
+.fav-nom { font-family: var(--f-display); font-weight: 800; font-size: 22px; color: #FFFFFF; }
+.fav-o { font-style: normal; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #FFCC00; color: #0A0A0A; }
+.fav-o.fav-usa { background: #F4F1EA; } .fav-o.fav-chine { background: #F2B8B3; }
+.fav-score { display: inline-flex; align-items: baseline; gap: 8px; }
+.fav-score b { font-family: var(--f-display); font-size: 26px; color: #FFCC00; line-height: 1; }
+.fav-score sup { font-size: .5em; }
+.fav-score small, .fav-petit { color: #BDB6A9; font-size: 13px; }
+.fav-sep { width: 1px; height: 22px; background: #3A3632; }
+.fav-dm { display: inline-flex; align-items: center; gap: 7px; }
+.fav-dm i { width: 20px; height: 20px; border-radius: 50%; display: inline-grid; place-items: center; font-style: normal; font-size: 11px; font-weight: 800; }
+.fav-V { background: #FFE58A; color: #0A0A0A; } .fav-D { background: #F2B8B3; color: #7A1A14; } .fav-E { background: #3A3632; color: #F4F1EA; }
+.fav-lien { margin-left: auto; font-weight: 700; color: #FFCC00; white-space: nowrap; }
+.fav-duel { display: inline-flex; align-items: center; gap: 10px; font-family: var(--f-display); font-size: 20px; font-weight: 700; color: #FFFFFF; }
+.fav-duel b { font-size: 26px; color: #FFCC00; }
+.fav-tiret { color: #BDB6A9; }
+@media (max-width: 700px) { .fav { gap: 8px 12px; padding: 12px 14px; } .fav-sep { display: none; } .fav-lien { margin-left: 0; width: 100%; } }
 @media (max-width: 600px) {
   #mercato-complet .lg, .lg-vue .lg { padding: 22px 15px 18px; }
   .lg-l, .lg-promus summary { grid-template-columns: 30px 28px 1fr 36px 40px; font-size: 15px; }
@@ -1950,3 +1997,7 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
   .lg-score { grid-template-columns: 1fr !important; }
 }
 .diapo .lg-noms b { display: none; }
+@media (max-width: 600px) {
+  .me-nom { font-size: 22px; }
+  .me-phrase { font-size: 15px; }
+}

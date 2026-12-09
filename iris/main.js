@@ -1320,8 +1320,16 @@ frais("publies.json")
   const club = Array.from(document.querySelectorAll("[data-club]"));
   const lireClub = () => { try { return JSON.parse(localStorage.getItem("iris-fournisseurs") || "[]"); } catch (e) { return []; } };
   async function envoyerAbonnement(abo, sujets) {
-    return fetch("/api/abonner", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...abo.toJSON(), sujets, fournisseurs: lireClub() }) });
+    // Mon équipe (La Ligue IA) : ses matchs arrivent en notification si le lecteur l'a demandé dans son profil.
+    let equipe = null;
+    try { if (JSON.parse(localStorage.getItem("iris-equipe-notif") || "false")) equipe = cleEquipe(lireEquipe()); } catch (e) { /* navigation privée */ }
+    return fetch("/api/abonner", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...abo.toJSON(), sujets, fournisseurs: lireClub(), equipe }) });
   }
+  // Le profil redit au site ce que ce téléphone veut recevoir (après un changement d'équipe).
+  window.irisReabonner = async () => {
+    const abo = enregistrement && await enregistrement.pushManager.getSubscription();
+    return abo ? envoyerAbonnement(abo, lireSujets()) : null;
+  };
   function afficher(abonne, message) {
     bouton.classList.toggle("on", abonne);
     const sujets = lireSujets();
@@ -1927,20 +1935,33 @@ function ligueMercato(tous, jour = new Date()) {
     r.origine = ORIGINE_FOURNISSEUR[r.nom] || null;
     r.forme = r.matchs.slice(-5);
   });
-  // Le récit de la journée : la plus forte montée, la plus forte baisse, les nouveaux venus.
+  // Le récit de la journée, façon commentateur sportif mais toujours factuel : le leader, la plus forte montée,
+  // la plus forte baisse, les nouveaux venus. Les tournures changent d'un mois à l'autre (v).
   const duMois = t.filter((x) => moisDe(x) === dernierMois);
   const ordinal = (n) => (n === 1 ? "1<sup>re</sup>" : `${n}<sup>e</sup>`);
+  const v = (l) => l[journee % l.length];
+  const nom = (r) => htmlSur(r.nom);
   const recit = [];
-  const monte = lignes.filter((r) => r.ev > 0).sort((a, b) => b.ev - a.ev || a.rang - b.rang)[0];
+  const tetes = lignes.filter((r) => r.rang === 1);
+  const anciennesTetes = avant.filter((r) => r.rang === 1).map((r) => r.nom);
+  const nouveauLeader = avant.length && tetes.length === 1 && !anciennesTetes.includes(tetes[0].nom) ? tetes[0] : null;
+  if (nouveauLeader) recit.push(v([`Coup de tonnerre : ${nom(nouveauLeader)} prend la tête de la Ligue !`, `Changement de leader : ${nom(nouveauLeader)} passe en tête !`]));
+  else if (tetes.length === 1 && avant.length) recit.push(v([`${nom(tetes[0])} garde son trône.`, `Rien ne bouge en haut : ${nom(tetes[0])} reste en tête.`, `${nom(tetes[0])} tient bon en tête du classement.`]));
+  const monte = lignes.filter((r) => r.ev > 0 && r !== nouveauLeader).sort((a, b) => b.ev - a.ev || a.rang - b.rang)[0];
   if (monte) {
     const par = duMois.filter((x) => arriveesDe(x).includes(monte.nom));
-    recit.push(`${htmlSur(monte.nom)} ${monte.rang === 1 ? "prend la tête" : `monte à la ${ordinal(monte.rang)} place`}${par.length === 1 ? ` grâce à ${htmlSur(par[0].entreprise)}` : ""}.`);
+    const grace = par.length === 1 ? ` grâce à ${htmlSur(par[0].entreprise)}` : "";
+    recit.push(v([`${nom(monte)} arrache la ${ordinal(monte.rang)} place${grace}.`, `Belle remontée de ${nom(monte)}, désormais ${ordinal(monte.rang)}${grace}.`, `${nom(monte)} grimpe à la ${ordinal(monte.rang)} place${grace}.`]));
   }
   const baisse = lignes.filter((r) => r.ev < 0).sort((a, b) => a.ev - b.ev || a.rang - b.rang)[0];
-  if (baisse) recit.push(`${htmlSur(baisse.nom)} recule ${baisse.ev === -1 ? "d'un rang" : `de ${-baisse.ev} rangs`}.`);
+  if (baisse) {
+    const rangs = baisse.ev === -1 ? "d'un rang" : `de ${-baisse.ev} rangs`;
+    recit.push(v([`Coup dur pour ${nom(baisse)}, qui recule ${rangs}.`, `${nom(baisse)} glisse à la ${ordinal(baisse.rang)} place.`, `${nom(baisse)} perd du terrain et recule ${rangs}.`]));
+  }
   const nouveaux = lignes.filter((r) => r.ev === null);
-  if (nouveaux.length) recit.push(`${nouveaux.map((r) => htmlSur(r.nom)).join(", ")} ${nouveaux.length > 1 ? "entrent" : "entre"} dans la Ligue.`);
-  if (!monte && lignes[0]) recit.push(`${htmlSur(lignes[0].nom)} reste en tête.`);
+  if (nouveaux.length) recit.push(nouveaux.length > 1
+    ? `${nouveaux.slice(0, -1).map(nom).join(", ")} et ${nom(nouveaux[nouveaux.length - 1])} font leur entrée dans la Ligue.`
+    : v([`Bienvenue à ${nom(nouveaux[0])} dans la Ligue !`, `${nom(nouveaux[0])} fait son entrée dans la Ligue.`]));
   // Le tournoi des géants (modèles américains, européens, chinois) : où partent les entreprises, mois après mois (origine du modèle choisi).
   const CONT = ["usa", "europe", "chine"];
   const score = { usa: 0, europe: 0, chine: 0 }, gagnes = { usa: 0, europe: 0, chine: 0 };
@@ -1955,6 +1976,10 @@ function ligueMercato(tous, jour = new Date()) {
     if (CONT.includes(issue)) gagnes[issue]++;
     mois.push({ m, issue });
   }
+  const issue = mois.length ? mois[mois.length - 1].issue : "vide";
+  const AUX = { usa: "aux États-Unis", europe: "à l'Europe", chine: "à la Chine" };
+  if (AUX[issue]) recit.push(`Au tournoi des géants, ${NOMS_MOIS[journee - 1]} revient ${AUX[issue]}.`);
+  else if (issue === "egal") recit.push(`Au tournoi des géants, ${NOMS_MOIS[journee - 1]} se termine sur un ex æquo.`);
   // Les tuiles : le transfert du mois, la plus longue série en cours, la meilleure défense.
   const dernier = t[t.length - 1];
   const serie = (r) => { let n = 0; for (let i = r.matchs.length - 1; i >= 0 && r.matchs[i].r === "V"; i--) n++; return n; };
@@ -1966,6 +1991,121 @@ function ligueMercato(tous, jour = new Date()) {
   const defense = premier(lignes.filter((r) => r.dep === 0 && r.arr >= 2).sort((a, b) => b.arr - a.arr || a.rang - b.rang));
   return { annee, journee, t, lignes, recit, score, gagnes, mois, dernier, enSerie, defense };
 }
+/* ---------- Mon équipe (La Ligue IA) ----------
+   Le lecteur choisit, dans son profil, le fournisseur ou le camp qu'il supporte (gardé sur cet appareil :
+   localStorage « iris-equipe »). La Ligue le surligne et dit où il en est ; les Membres peuvent être prévenus de ses matchs. */
+function equipesPossibles() {
+  return {
+    fournisseurs: ["Mistral", "OVHcloud", "Google", "Anthropic", "OpenAI", "Meta", "Microsoft", "Nvidia", "Alibaba", "DeepSeek", "Moonshot", "Z.ai"],
+    camps: [["europe", "Europe"], ["usa", "États-Unis"], ["chine", "Chine"]],
+  };
+}
+function lireEquipe() {
+  try {
+    const e = JSON.parse(localStorage.getItem("iris-equipe") || "null");
+    const p = equipesPossibles();
+    if (e && e.genre === "f" && p.fournisseurs.includes(e.nom)) return e;
+    if (e && e.genre === "camp" && p.camps.some(([k]) => k === e.nom)) return e;
+  } catch (err) { /* navigation privée */ }
+  return null;
+}
+// La clé envoyée au site pour les notifications : « mistral », « z.ai », « camp:europe »…
+function cleEquipe(e) { return e ? (e.genre === "camp" ? "camp:" + e.nom : e.nom.toLowerCase()) : null; }
+function nomEquipe(e) { return e ? (e.genre === "camp" ? (equipesPossibles().camps.find(([k]) => k === e.nom) || [])[1] : e.nom) : ""; }
+// Où en est l'équipe : { titre, suite } en HTML, à partir du classement (ligueMercato).
+function situationEquipe(L, e) {
+  if (!L || !e) return null;
+  const ord = (n) => (n === 1 ? "1<sup>re</sup>" : `${n}<sup>e</sup>`);
+  const pts = (n) => `${n < 0 ? "−" + -n : n} point${Math.abs(n) > 1 ? "s" : ""}`;
+  const et = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} et ${l[l.length - 1]}` : l[0] || "");
+  if (e.genre === "camp") {
+    const CAMPS = { usa: "les États-Unis", europe: "l'Europe", chine: "la Chine" };
+    const s = L.score[e.nom];
+    const rang = 1 + Object.values(L.score).filter((v) => v > s).length;
+    const autres = Object.keys(L.score).filter((k) => k !== e.nom).sort((a, b) => L.score[b] - L.score[a]).map((k) => {
+      const d = s - L.score[k];
+      return d > 0 ? `${d} de plus que ${CAMPS[k]} (${L.score[k]})` : d < 0 ? `${-d} de moins que ${CAMPS[k]} (${L.score[k]})` : `à égalité avec ${CAMPS[k]}`;
+    });
+    const miens = L.lignes.filter((r) => r.origine === e.nom).slice(0, 3).map((r) => `${htmlSur(r.nom)} (${ord(r.rang)})`);
+    return { titre: `${ord(rang)} du tournoi des géants, ${s} entreprise${s > 1 ? "s" : ""}.`,
+      suite: `${et(autres)}. Mois gagnés : ${L.gagnes[e.nom]}.${miens.length ? ` Vos équipes : ${et(miens)}.` : ""}` };
+  }
+  const r = L.lignes.find((x) => x.nom === e.nom);
+  if (!r) return { titre: `${htmlSur(e.nom)} n'a pas encore joué cette saison.`, suite: "Aucun transfert public et sourcé ne le concerne depuis janvier." };
+  const titre = `${ord(r.rang)} place${r.egalite ? " ex æquo" : ""}, ${pts(r.pts)}.`;
+  let suite;
+  if (r.rang === 1) {
+    const autresTetes = L.lignes.filter((x) => x.rang === 1 && x !== r).map((x) => htmlSur(x.nom));
+    const suivant = L.lignes.find((x) => x.rang > 1);
+    suite = autresTetes.length ? `À égalité en tête avec ${et(autresTetes)}.`
+      : suivant ? `${pts(r.pts - suivant.pts)} d'avance sur ${et(L.lignes.filter((x) => x.rang === suivant.rang).slice(0, 3).map((x) => htmlSur(x.nom)))}, ${L.lignes.filter((x) => x.rang === suivant.rang).length > 1 ? "vos premiers poursuivants" : "votre premier poursuivant"}.` : "";
+  } else {
+    const tete = L.lignes[0];
+    suite = `${pts(tete.pts - r.pts)} derrière ${htmlSur(tete.nom)}, en tête.`;
+  }
+  const m = r.matchs[r.matchs.length - 1];
+  if (m) {
+    const quand = NOMS_MOIS[Number(moisDe(m.x).slice(5, 7)) - 1] || "";
+    const chez = arriveesDe(m.x).filter((f) => f !== r.nom);
+    suite += m.r === "V" ? ` Dernier match : une victoire, ${htmlSur(m.x.entreprise)} l'a choisi${quand ? ` en ${quand}` : ""}.`
+      : ` Dernier match : une défaite, ${htmlSur(m.x.entreprise)} est passé${chez.length ? ` chez ${et(chez.map(htmlSur))}` : " ailleurs"}${quand ? ` en ${quand}` : ""}.`;
+  }
+  return { titre, suite, ligne: r };
+}
+function encadreEquipe(L) {
+  const e = lireEquipe();
+  if (!e) return `<a class="lg-lien-equipe" href="#profil">Choisissez votre équipe dans votre profil →</a>`;
+  const s = situationEquipe(L, e);
+  const ORIG = { usa: ["États-Unis", "or-us"], europe: ["Europe", "or-eu"], chine: ["Chine", "or-cn"] };
+  const r = s && s.ligne;
+  const origine = e.genre === "f" ? (r ? r.origine : ORIGINE_FOURNISSEUR[e.nom]) : null;
+  const membre = (document.body.dataset.plan || "standard") !== "standard";
+  return `<div class="me">
+      <div class="me-tete"><p class="me-sur">${e.genre === "camp" ? "Mon camp" : "Mon équipe"}</p><b class="me-nom">${htmlSur(nomEquipe(e))}</b>${origine ? `<em class="lg-o ${ORIG[origine][1]}">${ORIG[origine][0]}</em>` : ""}<a class="me-changer" href="#profil">Changer</a></div>
+      ${s ? `<p class="me-phrase"><b>${s.titre}</b> ${s.suite}</p>` : ""}
+      <div class="me-bas"><a class="me-alerte" href="#profil">Être prévenu quand ${e.genre === "camp" ? htmlSur(nomEquipe(e)) : htmlSur(e.nom)} joue${membre ? "" : " <small>Membre</small>"}</a>${r && r.forme.length ? `<span class="me-forme">Forme : ${r.forme.map((f) => `<i class="lg-f lg-${f.r}">${f.r === "V" ? "✓" : "✕"}</i>`).join("")}</span>` : ""}</div>
+    </div>`;
+}
+// La ligne « favoris » de l'À la une, façon Flashscore : l'équipe du lecteur d'un coup d'œil ; sans équipe, Team Europe.
+function rendreFavori(L) {
+  if (!L) return "";
+  const choisie = lireEquipe();
+  const e = choisie || { genre: "camp", nom: "europe" };
+  const ord = (n) => (n === 1 ? "1<sup>re</sup>" : `${n}<sup>e</sup>`);
+  const pts = (n) => `${n < 0 ? "−" + -n : n} pt${Math.abs(n) > 1 ? "s" : ""}`;
+  const rond = (v) => `<i class="fav-${v ? "V" : "D"}">${v ? "✓" : "✕"}</i>`;
+  const CAMP = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
+  const VERS = { usa: "aux États-Unis", europe: "à l'Europe", chine: "à la Chine" };
+  const lien = choisie ? `<span class="fav-lien">Voir la Ligue IA →</span>` : `<span class="fav-lien">Choisir mon équipe →</span>`;
+  const href = choisie ? "#ligue" : "#profil";
+  if (e.genre === "camp") {
+    const s = L.score;
+    const rival = Object.keys(s).filter((k) => k !== e.nom).sort((a, b) => s[b] - s[a])[0];
+    const troisieme = Object.keys(s).find((k) => k !== e.nom && k !== rival);
+    const rang = 1 + Object.values(s).filter((v) => v > s[e.nom]).length;
+    const dernier = L.mois[L.mois.length - 1];
+    const mois = dernier ? NOMS_MOIS[dernier.m - 1] : "";
+    const dm = !dernier || dernier.issue === "vide" ? ""
+      : dernier.issue === "egal" ? `<span class="fav-dm">${mois[0].toUpperCase() + mois.slice(1)} : <i class="fav-E">=</i> ex æquo</span>`
+      : `<span class="fav-dm">${mois[0].toUpperCase() + mois.slice(1)} : ${rond(dernier.issue === e.nom)} ${dernier.issue === e.nom ? "gagné" : "revient " + VERS[dernier.issue]}</span>`;
+    return `<a class="fav" href="${href}"><span class="fav-sur">${choisie ? "Mon camp" : "Team Europe"}</span>
+      <span class="fav-duel">${CAMP[e.nom]} <b>${s[e.nom]}</b> <span class="fav-tiret">–</span> <b>${s[rival]}</b> ${CAMP[rival]}</span>
+      <small class="fav-petit">· ${CAMP[troisieme]} ${s[troisieme]} · ${ord(rang)} du tournoi des géants</small>${dm ? `<span class="fav-sep"></span>${dm}` : ""}${lien}</a>`;
+  }
+  const r = L.lignes.find((x) => x.nom === e.nom);
+  const ORIG = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
+  const origine = r ? r.origine : ORIGINE_FOURNISSEUR[e.nom];
+  const tete = `<span class="fav-sur">Mon équipe</span><span class="fav-nom">${htmlSur(e.nom)}</span>${origine ? `<em class="fav-o fav-${origine}">${ORIG[origine]}</em>` : ""}`;
+  if (!r) return `<a class="fav" href="${href}">${tete}<span class="fav-petit">Pas encore de match cette saison.</span>${lien}</a>`;
+  const suivant = L.lignes.find((x) => x.rang > r.rang);
+  const ecart = r.rang === 1 && suivant ? `${r.pts - suivant.pts} d'avance sur ${htmlSur(suivant.nom)}`
+    : r.rang > 1 ? `${L.lignes[0].pts - r.pts} de retard sur ${htmlSur(L.lignes[0].nom)}` : "";
+  const m = r.matchs[r.matchs.length - 1];
+  const chez = m ? arriveesDe(m.x).filter((f) => f !== r.nom) : [];
+  const dm = m ? `<span class="fav-dm">Dernier match ${rond(m.r === "V")} ${htmlSur(m.x.entreprise)} ${m.r === "V" ? "l'a choisi" : chez.length ? `est passé chez ${chez.map(htmlSur).join(", ")}` : "est parti"}</span>` : "";
+  return `<a class="fav" href="${href}">${tete}
+    <span class="fav-score"><b>${ord(r.rang)}</b><small>${pts(r.pts)}${ecart ? ` · ${ecart}` : ""}</small></span>${dm ? `<span class="fav-sep"></span>${dm}` : ""}${lien}</a>`;
+}
 function rendreLigue(L) {
   const ORIG = { usa: ["États-Unis", "or-us"], europe: ["Europe", "or-eu"], chine: ["Chine", "or-cn"] };
   const signe = (n) => (n < 0 ? "−" + -n : String(n));
@@ -1976,9 +2116,12 @@ function rendreLigue(L) {
     : r.ev < 0 ? `<span class="lg-ev lg-dn" title="${-r.ev} rang(s) perdu(s)">▼${-r.ev}</span>` : '<span class="lg-ev">–</span>');
   const badge = (o) => (o ? `<em class="lg-o ${ORIG[o][1]}">${ORIG[o][0]}</em>` : "");
   const dernierRang = L.lignes.length ? L.lignes[L.lignes.length - 1].rang : 0;
-  const ligne = (r) => `<div class="lg-l${r.rang === 1 ? " lg-tete" : ""}${r.rang === dernierRang && r.pts < 0 ? " lg-rouge" : ""}">
+  const moi = lireEquipe();
+  const estMoi = (r) => moi && moi.genre === "f" && moi.nom === r.nom;
+  const estCamp = (r) => moi && moi.genre === "camp" && moi.nom === r.origine;
+  const ligne = (r) => `<div class="lg-l${r.rang === 1 ? " lg-tete" : ""}${r.rang === dernierRang && r.pts < 0 ? " lg-rouge" : ""}${estMoi(r) ? " lg-moi" : ""}${estCamp(r) ? " lg-camp" : ""}">
       <span class="lg-r">${r.rang}${r.egalite ? "=" : ""}</span>${ev(r)}
-      <span class="lg-n">${htmlSur(r.nom)}${badge(r.origine)}</span>
+      <span class="lg-n">${htmlSur(r.nom)}${badge(r.origine)}${estMoi(r) ? '<span class="lg-moi-tag">Mon équipe</span>' : ""}</span>
       <span class="lg-c lg-mj">${r.mj}</span><span class="lg-c">${r.arr}</span><span class="lg-c">${r.dep}</span>
       <span class="lg-c lg-p">${signe(r.pts)}</span><span class="lg-forme">${forme(r)}</span></div>`;
   // Les « promus » (un seul transfert, une arrivée) : regroupés sur une ligne dès qu'ils sont trois.
@@ -1989,7 +2132,7 @@ function rendreLigue(L) {
     if (groupe && promus.includes(r)) {
       if (place) return;
       place = true;
-      corps += `<details class="lg-promus"><summary>
+      corps += `<details class="lg-promus"${promus.some(estMoi) ? " open" : ""}><summary>
         <span class="lg-r">${r.rang}=</span><span class="lg-ev">–</span>
         <span class="lg-n">Les promus <small>${promus.length} fournisseurs · 1 transfert chacun</small></span>
         <span class="lg-c lg-mj">1</span><span class="lg-c">1</span><span class="lg-c">0</span><span class="lg-c lg-p">3</span>
@@ -2014,7 +2157,7 @@ function rendreLigue(L) {
       <p class="lg-sur">Le tournoi des géants</p>
       <p class="lg-ct-sous">Modèles américains, européens ou chinois : qui attire le plus d'entreprises, mois après mois ? Un mois est « gagné » par le camp qui en a attiré le plus.</p>
       <div class="lg-score" style="grid-template-columns:${CONT.map((k) => `minmax(140px,${Math.max(1, L.score[k])}fr)`).join(" ")}">
-        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}"><span>${ORIG[k][0]}</span><b>${L.score[k]}</b><small>${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></div>`).join("")}
+        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}"><span>${ORIG[k][0]}${moi && moi.genre === "camp" && moi.nom === k ? " <small>· mon camp</small>" : ""}</span><b>${L.score[k]}</b><small>${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></div>`).join("")}
       </div>
       <p class="lg-ct-note">${egaux ? `${egaux} mois ex æquo. ` : ""}${vides.length ? `Sans transfert : ${vides.join(", ")}. ` : ""}<button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
     </section>
@@ -2066,6 +2209,7 @@ function rendreMercato(d, complet = false) {
     <p class="lg-sur">Le mercato de l'IA${L ? ` · Saison ${L.annee} · Journée ${L.journee} (${NOMS_MOIS[L.journee - 1]})` : ""}</p>
     <p class="cf-titre lg-titre" id="mxc-titre">${L ? "La Ligue IA" : "Le mercato de l'IA"}</p>
     ${L ? `<p class="lg-intro">Le championnat des fournisseurs d'IA : chaque entreprise qui en choisit un lui rapporte <b>3 points</b>, chaque entreprise qui le quitte lui en fait perdre <b>3</b>. <mark>Que des transferts publics et sourcés.</mark></p>` : ""}
+    ${L ? `<div class="lg-equipe">${encadreEquipe(L)}</div>` : ""}
     <div class="lg-onglets" role="tablist">${onglets.map(([id, nom]) => `<button type="button" role="tab" data-onglet="${id}" aria-selected="${id === ouvert}">${nom}</button>`).join("")}</div>
     ${L ? panneau("classement", rendreLigue(L) + BOUTON_DIAPO("ligue-ia", "Partager le classement")) : ""}
     ${panneau("journees", `<p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
@@ -2294,7 +2438,7 @@ function cadreDiapo(source) {
   const fond = getComputedStyle(source).backgroundColor;
   cadre.style.background = !fond || fond === "transparent" || fond === "rgba(0, 0, 0, 0)" ? "#F6F1E7" : fond;
   const copie = source.cloneNode(true);
-  copie.querySelectorAll('[data-acces="sans-plus"], .cf-filtres, .cp-choix, .cp-sources, .diapo-barre, .cf-vide, .lg-onglets, .lg-vers, [hidden]').forEach((n) => n.remove());
+  copie.querySelectorAll('[data-acces="sans-plus"], .cf-filtres, .cp-choix, .cp-sources, .diapo-barre, .cf-vide, .lg-onglets, .lg-vers, .lg-equipe, [hidden]').forEach((n) => n.remove());
   copie.classList.add("diapo-rubrique");
   cadre.appendChild(copie);
   const jour = new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
@@ -2534,7 +2678,15 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && ((ecran && !ecran.hidden) || (ecranPoint && !ecranPoint.hidden))) fermer(); });
   frais("mercato.json").then((r) => (r.ok ? r.json() : null)).then((d) => {
     const page = document.getElementById("lg-vue");
-    if (page && d) page.innerHTML = `<div class="mxc-cadre lg-carte">${rendreMercato(d, true)}</div>`;
+    const favori = document.createElement("div");
+    favori.className = "fav-place";
+    el.after(favori);
+    const rendrePage = () => {
+      if (page && d) page.innerHTML = `<div class="mxc-cadre lg-carte">${rendreMercato(d, true)}</div>`;
+      favori.innerHTML = d ? rendreFavori(ligueMercato(d.transferts || [])) : "";
+    };
+    rendrePage();
+    window.addEventListener("iris-equipe", rendrePage);
     const h = rendreBarre(d);
     if (!h) return;
     donnees = d; el.innerHTML = h; el.hidden = false;
@@ -2620,10 +2772,13 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       <p class="pf-note">${notifs ? (mvt ? `Dernier mouvement chez vos fournisseurs : <b>${esc(mvt.entreprise)}</b> ${(mvt.quitte || []).length ? "passe à" : "signe avec"} ${esc(mvt.pour)}.` : "Vous êtes prévenu dès qu'une entreprise les rejoint ou les quitte.") : "Activez les notifications pour suivre vos fournisseurs."}</p>
       ${premium ? `<a class="pf-carte" href="#meteo"><span><b>Ma Météo</b><small>L'état de mes fournisseurs, heure par heure.</small></span><i aria-hidden="true">›</i></a>` : ""}` : ""}
 
+      ${blocEquipe(notifs)}
+
       <h2 class="pf-h2">Mes notifications</h2>
       <div class="pf-bloc">
         ${interrupteur("data-pf-activer", "1", "Les nouveaux articles", "À la une, Tous connectés, le Détour, le mercato.", notifs)}
         ${interrupteur("data-pf-sujet", "plus", "Le Récit de la semaine", "La météo du dimanche, les « Et si… ? ».", notifs && sujets.includes("plus"), !abonne)}
+        ${interrupteur("data-pf-equipe-notif", "1", "Les matchs de mon équipe", lireEquipe() ? `Quand un transfert touche ${esc(nomEquipe(lireEquipe()))} : arrivée, départ, et ce que ça change à la Ligue IA.` : "Choisissez d'abord votre équipe, plus haut.", notifs && !!lireEquipe() && lire("iris-equipe-notif", false), !abonne)}
         ${interrupteur("data-pf-sujet", "alertes", "Les alertes de la sonde", "Une panne ou un ralentissement, dès que la sonde le voit.", notifs && sujets.includes("alertes"), !premium)}
       </div>
       <p class="pf-note" role="status">${esc(message) || (notifs ? "✓ Activées sur cet appareil." : "Désactivées sur cet appareil.")}</p>
@@ -2638,12 +2793,49 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       <p class="pf-pied">Iris n'est jamais financé par les fournisseurs qu'il mesure. Vos choix de fournisseurs restent privés.</p>`;
   }
 
+  // Mon équipe · La Ligue IA : ouvert à tous (le jeu est gratuit) ; ses notifications sont réservées aux Membres.
+  function blocEquipe() {
+    const e = lireEquipe();
+    const p = equipesPossibles();
+    const puce = (genre, cle, nom) => {
+      const on = !!(e && e.genre === genre && e.nom === cle);
+      return `<button type="button" class="pf-chip${on ? " on" : ""}" data-pf-equipe="${genre}:${esc(cle)}" aria-pressed="${on}">${esc(nom)}</button>`;
+    };
+    const L = mercato ? ligueMercato(mercato.transferts || []) : null;
+    const s = situationEquipe(L, e);
+    return `<h2 class="pf-h2">Mon équipe · La Ligue IA</h2>
+      <p class="pf-note pf-equipe-sous">Le camp ou le fournisseur que vous supportez. Iris vous dit où il en est, dès l'À la une.</p>
+      <p class="pf-equipe-g">Un camp</p><div class="pf-club">${p.camps.map(([k, n]) => puce("camp", k, n)).join("")}</div>
+      <p class="pf-equipe-g">Ou un fournisseur, pour les plus mordus</p><div class="pf-club">${p.fournisseurs.map((n) => puce("f", n, n)).join("")}</div>
+      ${e ? `<p class="pf-equipe-res">${s ? `<b>${esc(nomEquipe(e))} : ${s.titre}</b> ` : ""}<a href="#ligue">Voir la Ligue IA →</a></p>` : ""}`;
+  }
+
   const plusTard = () => { rendre(); setTimeout(rendre, 800); setTimeout(rendre, 2500); };
   el.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
     message = "";
     const notifs = !!document.querySelector("[data-cloche].on");
+    if (b.dataset.pfEquipe) {
+      const [genre, nom] = b.dataset.pfEquipe.split(/:(.*)/s);
+      const e = lireEquipe();
+      const meme = e && e.genre === genre && e.nom === nom;
+      try { if (meme) localStorage.removeItem("iris-equipe"); else localStorage.setItem("iris-equipe", JSON.stringify({ genre, nom })); } catch (err) { /* navigation privée */ }
+      window.dispatchEvent(new Event("iris-equipe"));
+      if (window.irisReabonner) window.irisReabonner().catch(() => {});
+      rendre();
+      return;
+    }
+    if (b.hasAttribute("data-pf-equipe-notif")) {
+      if (!notifs) message = "Activez d'abord les nouveaux articles : c'est ce qui permet à Iris de vous prévenir.";
+      else if (!lireEquipe()) message = "Choisissez d'abord votre équipe.";
+      else {
+        ecrire("iris-equipe-notif", !lire("iris-equipe-notif", false));
+        if (window.irisReabonner) window.irisReabonner().catch(() => { message = "Ça n'a pas marché. Réessayez dans un instant."; });
+      }
+      plusTard();
+      return;
+    }
     if (b.dataset.pfPlan) {
       const moi = lire("iris-profil", {});
       if (!moi.depuis) ecrire("iris-profil", { ...moi, depuis: `${MOIS_PROFIL[new Date().getMonth()]} ${new Date().getFullYear()}` });

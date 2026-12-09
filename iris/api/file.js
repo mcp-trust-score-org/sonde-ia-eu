@@ -44,7 +44,7 @@ const lire = async () => {
 const garder = (it) => stockage.commande("HSET", FILE, it.id, JSON.stringify(it));
 
 async function partir(it) {
-  const r = await envoyer({ titre: it.titre, texte: it.texte, url: it.url, sujet: it.sujet, fournisseurs: it.fournisseurs },
+  const r = await envoyer({ titre: it.titre, texte: it.texte, url: it.url, sujet: it.sujet, fournisseurs: it.fournisseurs, equipes: it.equipes },
     { type: TYPES[it.type] || "Notification" });
   Object.assign(it, { etat: "envoye", envoye_le: new Date().toISOString(), recus: r.envoyes });
   await garder(it);
@@ -126,6 +126,7 @@ module.exports = async (req, res) => {
       if (await stockage.commande("HEXISTS", FILE, id)) return res.status(200).json({ ok: true, deja: true });
       const it = { id, type: TYPES[x.type] ? x.type : "autre", titre: String(x.titre || "").slice(0, 120), texte: String(x.texte || "").slice(0, 240),
         url: x.url || "/", sujet: x.sujet || "articles", fournisseurs: Array.isArray(x.fournisseurs) ? x.fournisseurs : [],
+        equipes: Array.isArray(x.equipes) ? x.equipes.slice(0, 20).map((e) => String(e).slice(0, 40)) : [],
         details: x.details || null, etat: "a_valider", cree_le: new Date().toISOString() };
       await garder(it);
       // La rédaction est prévenue sur son téléphone (rappels de pilotage activés).

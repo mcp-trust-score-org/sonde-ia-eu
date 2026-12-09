@@ -7,6 +7,8 @@
 const stockage = require("./_stockage");
 // Iris Club : les fournisseurs que ce lecteur suit (il reçoit leur mercato, même sans les autres articles).
 const FOURNISSEURS = ["mistral", "ovhcloud", "scaleway", "ionos", "anthropic", "openai", "google", "meta"];
+// Mon équipe : un fournisseur de la Ligue IA, ou un camp (modèles américains, européens, chinois).
+const EQUIPE = /^(camp:(usa|europe|chine)|mistral|ovhcloud|google|anthropic|openai|meta|microsoft|nvidia|alibaba|deepseek|moonshot|z\.ai)$/;
 
 function valide(abo) {
   return abo && typeof abo.endpoint === "string" && /^https:\/\//.test(abo.endpoint) && abo.endpoint.length < 1000
@@ -34,7 +36,11 @@ module.exports = async (req, res) => {
       }
       const fournisseurs = Array.isArray(abo.fournisseurs) ? abo.fournisseurs.filter((f) => FOURNISSEURS.includes(f))
         : ((avant && avant.fournisseurs) || []);
-      await stockage.ajouter({ endpoint: abo.endpoint, keys: { p256dh: abo.keys.p256dh, auth: abo.keys.auth }, sujets, fournisseurs });
+      // Mon équipe (La Ligue IA) : « mistral », « z.ai », « camp:europe »… ; null l'enlève ; absent, on garde l'ancienne.
+      const equipe = abo.equipe === null ? null
+        : typeof abo.equipe === "string" && EQUIPE.test(abo.equipe) ? abo.equipe
+        : ((avant && avant.equipe) || null);
+      await stockage.ajouter({ endpoint: abo.endpoint, keys: { p256dh: abo.keys.p256dh, auth: abo.keys.auth }, sujets, fournisseurs, ...(equipe ? { equipe } : {}) });
       return res.status(201).json({ ok: true });
     }
     if (req.method === "DELETE") {

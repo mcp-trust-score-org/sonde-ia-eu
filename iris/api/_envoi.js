@@ -12,7 +12,7 @@ function pret() {
   webpush.setVapidDetails(VAPID_SUBJECT || "mailto:contact@iris.example", VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY);
 }
 
-// corps : { titre, texte, url, sujet, deux_modes, fournisseurs } ; type : pour l'historique (« Article », « Mercato »…)
+// corps : { titre, texte, url, sujet, deux_modes, fournisseurs, equipes } ; type : pour l'historique (« Article », « Mercato »…)
 async function envoyer(corps, { type = null, journal = true } = {}) {
   pret();
   const sujet = SUJETS.includes(corps.sujet) ? corps.sujet : "articles";
@@ -25,9 +25,12 @@ async function envoyer(corps, { type = null, journal = true } = {}) {
   });
   // Un appareil abonné avant les sujets ne reçoit que les articles. Un mouvement du mercato va aussi à ceux qui
   // suivent les fournisseurs concernés (Iris Club).
+  // Et à ceux dont l'équipe de la Ligue IA joue ce match (Mon équipe, réservé aux Membres).
   const concernes = Array.isArray(corps.fournisseurs) ? corps.fournisseurs : [];
+  const equipes = Array.isArray(corps.equipes) ? corps.equipes : [];
   const abos = (await stockage.tous()).filter((a) => (Array.isArray(a.sujets) ? a.sujets : ["articles"]).includes(sujet)
-    || (sujet !== "redaction" && concernes.length && (a.fournisseurs || []).some((f) => concernes.includes(f))));
+    || (sujet !== "redaction" && concernes.length && (a.fournisseurs || []).some((f) => concernes.includes(f)))
+    || (sujet !== "redaction" && a.equipe && equipes.includes(a.equipe)));
   let envoyes = 0, retires = 0, echecs = 0;
   await Promise.all(abos.map(async (abo) => {
     try {
