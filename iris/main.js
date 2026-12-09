@@ -1935,7 +1935,7 @@ function ligueMercato(tous, jour = new Date()) {
     r.origine = ORIGINE_FOURNISSEUR[r.nom] || null;
     r.forme = r.matchs.slice(-5);
   });
-  // Le récit de la journée, façon commentateur sportif mais toujours factuel : le leader, la plus forte montée,
+  // Le récit du mois, façon commentateur sportif mais toujours factuel : le leader, la plus forte montée,
   // la plus forte baisse, les nouveaux venus. Les tournures changent d'un mois à l'autre (v).
   const duMois = t.filter((x) => moisDe(x) === dernierMois);
   const ordinal = (n) => (n === 1 ? "1<sup>re</sup>" : `${n}<sup>e</sup>`);
@@ -2063,7 +2063,7 @@ function encadreEquipe(L) {
   return `<div class="me">
       <div class="me-tete"><p class="me-sur">${e.genre === "camp" ? "Ma région" : "Mon équipe"}</p><b class="me-nom">${htmlSur(nomEquipe(e))}</b>${origine ? `<em class="lg-o ${ORIG[origine][1]}">${ORIG[origine][0]}</em>` : ""}<a class="me-changer" href="#profil">Changer</a></div>
       ${s ? `<p class="me-phrase"><b>${s.titre}</b> ${s.suite}</p>` : ""}
-      <div class="me-bas"><a class="me-alerte" href="#profil">Être prévenu quand ${e.genre === "camp" ? htmlSur(nomEquipe(e)) : htmlSur(e.nom)} joue${membre ? "" : " <small>Membre</small>"}</a>${r && r.forme.length ? `<span class="me-forme">Forme : ${r.forme.map((f) => `<i class="lg-f lg-${f.r}">${f.r === "V" ? "✓" : "✕"}</i>`).join("")}</span>` : ""}</div>
+      <div class="me-bas"><a class="me-alerte" href="#profil">Être prévenu quand ${e.genre === "camp" ? htmlSur(nomEquipe(e)) : htmlSur(e.nom)} joue${membre ? "" : " <small>Membre</small>"}</a>${r && r.forme.length ? `<span class="me-forme">5 derniers transferts : ${r.forme.map((f) => `<i class="lg-f lg-${f.r}">${f.r === "V" ? "✓" : "✕"}</i>`).join("")}</span>` : ""}</div>
     </div>`;
 }
 // Les drapeaux ronds des trois régions (dessinés ici : les drapeaux en emoji ne s'affichent pas sous Windows).
@@ -2146,7 +2146,7 @@ function rendreLigue(L) {
   const ligne = (r) => `<div class="lg-l${r.rang === 1 ? " lg-tete" : ""}${r.rang === dernierRang && r.pts < 0 ? " lg-rouge" : ""}${estMoi(r) ? " lg-moi" : ""}${estCamp(r) ? " lg-camp" : ""}">
       <span class="lg-r">${r.rang}${r.egalite ? "=" : ""}</span>${ev(r)}
       <span class="lg-n">${htmlSur(r.nom)}${badge(r.origine)}${estMoi(r) ? '<span class="lg-moi-tag">Mon équipe</span>' : ""}</span>
-      <span class="lg-c lg-mj">${r.mj}</span><span class="lg-c">${r.arr}</span><span class="lg-c">${r.dep}</span>
+      <span class="lg-c">${r.arr}</span><span class="lg-c">${r.dep}</span>
       <span class="lg-c lg-p">${signe(r.pts)}</span><span class="lg-forme">${forme(r)}</span></div>`;
   // Les « promus » (un seul transfert, une arrivée) : regroupés sur une ligne dès qu'ils sont trois.
   const promus = L.lignes.filter((r) => r.arr === 1 && r.dep === 0);
@@ -2159,7 +2159,7 @@ function rendreLigue(L) {
       corps += `<details class="lg-promus"${promus.some(estMoi) ? " open" : ""}><summary>
         <span class="lg-r">${r.rang}=</span><span class="lg-ev">–</span>
         <span class="lg-n">Les promus <small>${promus.length} fournisseurs · 1 transfert chacun</small></span>
-        <span class="lg-c lg-mj">1</span><span class="lg-c">1</span><span class="lg-c">0</span><span class="lg-c lg-p">3</span>
+        <span class="lg-c">1</span><span class="lg-c">0</span><span class="lg-c lg-p">3</span>
         <span class="lg-noms">${promus.map((p) => htmlSur(p.nom)).join(", ")} <b>Voir</b></span></summary>${promus.map(ligne).join("")}</details>`;
       return;
     }
@@ -2169,9 +2169,10 @@ function rendreLigue(L) {
   const egaux = L.mois.filter((m) => m.issue === "egal").length;
   const vides = L.mois.filter((m) => m.issue === "vide").map((m) => NOMS_MOIS[m.m - 1]);
   return `<div class="lg-t">
-      <div class="lg-l lg-h"><span>#</span><span></span><span>Fournisseur</span><span class="lg-c" title="Matchs joués : arrivées + départs">MJ</span><span class="lg-c">Arr.</span><span class="lg-c">Dép.</span><span class="lg-c">Pts</span><span>Forme <small class="lg-sens">ancien → récent</small></span></div>
+      <div class="lg-l lg-h"><span>#</span><span></span><span>Fournisseur</span><span class="lg-c">Arr.</span><span class="lg-c">Dép.</span><span class="lg-c">Pts</span><span>5 derniers transferts</span></div>
       ${corps}</div>
-    ${L.recit.length ? `<p class="lg-recit"><b>Cette journée :</b> ${L.recit.join(" ")}</p>` : ""}
+    <p class="lg-legende-forme"><span><i class="lg-f lg-V">✓</i> une entreprise arrive</span><span><i class="lg-f lg-D">✕</i> une entreprise part</span><span>5 derniers transferts, du plus ancien au plus récent</span></p>
+    ${L.recit.length ? `<p class="lg-recit"><b>En ${NOMS_MOIS[L.journee - 1]} :</b> ${L.recit.join(" ")}</p>` : ""}
     <section class="lg-continents" aria-label="Le tournoi des géants"><div class="lg-roi" aria-hidden="true"></div>
       <p class="lg-sur">Le tournoi des géants</p>
       <h3 class="lg-ct-titre">La course des régions pour attirer les entreprises</h3>
@@ -2181,9 +2182,9 @@ function rendreLigue(L) {
       </div>
       <p class="lg-ct-note">Un mois est « gagné » par la région qui a attiré le plus d'entreprises. ${egaux ? `${egaux} mois ex æquo. ` : ""}${vides.length ? `Sans transfert : ${vides.join(", ")}. ` : ""}<button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
     </section>
-    <p class="cft-pied lg-pied"><span>Méthode : +3 points par arrivée, −3 par départ. MJ : matchs joués (arrivées + départs). Une entreprise qui choisit plusieurs fournisseurs compte pour chacun. « = » : à égalité de points, d'arrivées et de départs. Les flèches comparent avec le classement d'avant la journée.</span><span>${L.t.length} mouvements en ${L.annee}</span></p>`;
+    <p class="cft-pied lg-pied"><span>Méthode : +3 points par arrivée, −3 par départ. Une entreprise qui choisit plusieurs fournisseurs compte pour chacun. « = » : à égalité de points, d'arrivées et de départs. Les flèches comparent avec le classement du mois d'avant.</span><span>${L.t.length} mouvements en ${L.annee}</span></p>`;
 }
-// Les transferts rangés par journée (un mois = une journée), du plus récent au plus ancien.
+// Les transferts rangés par mois, du plus récent au plus ancien.
 function journeesMercato(t) {
   const parMois = {};
   t.forEach((x) => { const m = moisDe(x); (parMois[m] = parMois[m] || []).push(x); });
@@ -2192,11 +2193,11 @@ function journeesMercato(t) {
   cles.forEach((m, i) => {
     const [a, n] = m.split("-").map(Number);
     const nb = parMois[m].length;
-    h += `<li class="mx-journee"><b>Journée ${n}</b> · ${NOMS_MOIS[n - 1]} ${a}<span>${nb} transfert${nb > 1 ? "s" : ""}</span></li>`;
+    h += `<li class="mx-journee"><b>${NOMS_MOIS[n - 1]} ${a}</b><span>${nb} transfert${nb > 1 ? "s" : ""}</span></li>`;
     h += parMois[m].map((x) => ligneMercato(x, true)).join("");
     const suivante = cles[i + 1];
     if (suivante && suivante.slice(0, 4) === String(a)) {
-      for (let v = n - 1; v > Number(suivante.slice(5, 7)); v--) h += `<li class="mx-journee mx-j-vide"><b>Journée ${v}</b> · ${NOMS_MOIS[v - 1]} ${a}<span>Pas de transfert ce mois-là</span></li>`;
+      for (let v = n - 1; v > Number(suivante.slice(5, 7)); v--) h += `<li class="mx-journee mx-j-vide"><b>${NOMS_MOIS[v - 1]} ${a}</b><span>Pas de transfert ce mois-là</span></li>`;
     }
   });
   const sansMois = t.filter((x) => !/^\d{4}-\d{2}$/.test(moisDe(x)));
@@ -2217,15 +2218,15 @@ function rendreMercato(d, complet = false) {
     <button type="button" class="mx-tout" data-ouvrir-mercato>Voir le tableau complet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></button>
         ${deLaSemaine(d).length ? `<button type="button" class="mx-point" data-ouvrir-point>Le point de la semaine · votez</button>` : ""}
     </div>`;
-  // Le tableau complet : la Ligue IA (classement), les journées (tous les transferts) et les stats (le bilan en graphiques).
+  // Le tableau complet : la Ligue IA (classement), les transferts mois par mois et les stats (le bilan en graphiques).
   const L = ligueMercato(t);
   const stats = bilanMercato(t);
-  const onglets = [L && ["classement", "Classement"], ["journees", "Journées"], stats && ["stats", "Stats"]].filter(Boolean);
+  const onglets = [L && ["classement", "Classement"], ["journees", "Transferts"], stats && ["stats", "Stats"]].filter(Boolean);
   const ouvert = onglets[0][0];
   const panneau = (id, html) => `<div class="lg-panneau" data-panneau="${id}" role="tabpanel"${id === ouvert ? "" : " hidden"}>${html}</div>`;
   return `<div class="mxc-filigrane" aria-hidden="true"></div>
     <div class="mx-corps lg" data-diapo-source>
-    <p class="lg-sur">Le mercato de l'IA${L ? ` · Saison ${L.annee} · Journée ${L.journee} (${NOMS_MOIS[L.journee - 1]})` : ""}</p>
+    <p class="lg-sur">Le mercato de l'IA${L ? ` · Saison ${L.annee} · Classement de ${NOMS_MOIS[L.journee - 1]}` : ""}</p>
     <p class="cf-titre lg-titre" id="mxc-titre">${L ? "La Ligue IA" : "Le mercato de l'IA"}</p>
     ${L ? `<p class="lg-intro">Le championnat des fournisseurs d'IA : chaque entreprise qui en choisit un lui rapporte <b>3 points</b>, chaque entreprise qui le quitte lui en fait perdre <b>3</b>. <mark>Que des transferts publics et sourcés.</mark></p>` : ""}
     ${L ? `<div class="lg-equipe">${encadreEquipe(L)}</div>` : ""}
@@ -2639,7 +2640,7 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
   if (!el) return;
   let donnees = null;
   // Le tableau complet ne montre que le mercato (Côté fournisseurs a sa propre rubrique dans IRIS raconte).
-  // « Voir le tableau complet » mène à la page de La Ligue IA (IRIS raconte) : classement, journées et stats.
+  // « Voir le tableau complet » mène à la page de La Ligue IA (IRIS raconte) : classement, transferts et stats.
   const ouvrir = () => { if (location.hash === "#ligue") show("ligue"); else location.hash = "ligue"; };
   const ecranPoint = document.getElementById("point-mercato");
   const resultats = async (ids) => {
