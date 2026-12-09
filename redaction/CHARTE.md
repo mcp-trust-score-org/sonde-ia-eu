@@ -9,7 +9,7 @@ Ce document est la référence de la rédaction. GitHub s'en sert aussi, chaque 
 | Famille | Signe (icône d'Iris) | Objectif | Public | Rubriques |
 |---|---|---|---|---|
 | **IRIS informe** | le i | Informer et captiver | Grand public | À la une, Tous connectés, Le Détour (et le mercato de l'IA) |
-| **IRIS raconte** | la bulle | Raconter et prendre du recul | Curieux, professionnels | Le Récit de la semaine (la météo de la semaine, les Plan B) |
+| **IRIS raconte** | la bulle | Raconter et prendre du recul | Curieux, professionnels | Le Récit de la semaine (la météo de la semaine, les « Et si… ? ») |
 | **IRIS anticipe** | le rond jaune | Comprendre les risques à venir | Décideurs, abonnés Premium | Ma Météo, Alertes, Indicateurs, Rapports |
 
 Les formules suivent les familles : **Standard** (gratuit) lit IRIS informe ; **Membre** ouvre Le Récit de la semaine et l'Iris Club ; **Premium** ajoute IRIS anticipe. (Le Récit de la semaine s'est appelé IRIS Plus, puis Le Récit de la semaine, avant le 29 novembre 2026.)
@@ -73,7 +73,7 @@ Iris cherche en priorité les sujets où l'évidence se retourne : ceux où « p
 
 **Le panier d'idées.** Les idées de sujets sont notées dans `redaction/panier.yaml` (rubrique `sujets` : la question, l'angle, la preuve à trouver, des mots pour les reconnaître). Quand l'actualité s'en approche, le brouillon du jour le signale (« rejoint l'idée : … ») et le rappel de midi prévient la rédaction. Une idée n'est jamais rédigée automatiquement. En priorité, celles que seule la sonde peut prouver : ce sont nos exclusivités.
 
-**Où.** D'abord dans Le Récit de la semaine (les Plan B), qui est fait pour ça. Une version courte peut aller dans Tous connectés ou À la une quand l'actualité s'y prête.
+**Où.** D'abord dans Le Récit de la semaine (les « Et si… ? »), qui est fait pour ça. Une version courte peut aller dans Tous connectés ou À la une quand l'actualité s'y prête.
 
 **La notification.** Une question, jamais une réponse ni un avis : « Plus souverain, un modèle chinois chez soi ? », pas « Les modèles chinois sont plus souverains ».
 
@@ -226,9 +226,9 @@ Chaque brouillon est vérifié avant d'arriver en relecture. Les écarts sont si
 - points « à vérifier » laissés par le rédacteur : publication refusée sauf « forcer » ;
 - **ligne éditoriale** : les articles de faits divers, de justice et de politique sont retirés de la liste avant le choix du sujet ; le rédacteur doit nommer la technologie en jeu et citer la phrase de l'article qui la montre ; un mot technologique du texte absent des articles lus est signalé. Une alerte « Ligne éditoriale » bloque la publication sauf « forcer ».
 
-## 6. Plan B : et si votre fournisseur lâchait ? (Le Récit de la semaine, ex-« Et si… ? »)
+## 6. Et si… ? : et si votre fournisseur lâchait ? (Le Récit de la semaine)
 
-**Le nom** : la série s'appelle Plan B depuis le 5 décembre 2026. Chaque épisode garde une question en « Et si… ? » comme titre ; la partie 5 (« Votre plan B ») dit quoi tester ou faire pour être prêt.
+**Le nom** : la série s'appelle « Et si… ? ». Elle s'est appelée Plan B du 5 au 9 décembre 2026 ; on est revenu à « Et si… ? » parce que « Plan B » est déjà pris par d'autres médias (une série de TF1, des émissions de radio), alors qu'une tournure de phrase n'appartient à personne. Chaque épisode a pour titre une question en « Et si… ? » ; la partie 5 (« Votre plan B », au sens courant : votre solution de secours) dit quoi tester ou faire pour être prêt.
 
 **Pour qui** : les membres et les abonnés Premium, qui veulent prendre du recul.
 
