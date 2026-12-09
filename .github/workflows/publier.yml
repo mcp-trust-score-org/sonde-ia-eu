@@ -2,6 +2,7 @@ name: Publier un brouillon
 
 # Actions → « Publier un brouillon » → Run workflow : un petit formulaire s'ouvre.
 # Le brouillon choisi (redaction/propositions/<date>.md) passe sur le site Iris
+# (la météo de la semaine, le dimanche : dans Le Récit de la semaine, iris/plus.json)
 # en une à deux minutes (Vercel republie le site après l'enregistrement).
 
 on:
@@ -10,7 +11,7 @@ on:
       rubrique:
         description: "Rubrique du brouillon à publier"
         type: choice
-        options: ["À la une", "Tous connectés", "Le Détour"]
+        options: ["À la une", "Tous connectés", "Le Détour", "La météo de la semaine"]
         default: "À la une"
       date:
         description: "Date du brouillon (AAAA-MM-JJ). Vide = aujourd'hui"
@@ -69,8 +70,14 @@ jobs:
           case "$RUBRIQUE" in
             "À la une") R=une ;;
             "Tous connectés") R=tous_connectes ;;
+            "La météo de la semaine") R=meteo_semaine ;;
             *) R=detour ;;
           esac
+          # La météo va dans iris/plus.json : on garde la version d'avant pour prévenir les abonnés ensuite.
+          if [ "$R" = "meteo_semaine" ]; then cp iris/plus.json /tmp/plus-avant.json; touch prevenir-plus; fi
+          if [ "$R" = "meteo_semaine" ] && [ "${{ inputs.retirer }}" = "true" ]; then
+            echo "::error::Pour retirer une météo, modifiez iris/plus.json à la main."; exit 1
+          fi
           if [ "${{ inputs.retirer }}" = "true" ]; then
             python -m sonde publier --retirer "dernier-$R"
           else
@@ -83,8 +90,8 @@ jobs:
         run: |
           git config user.name "sonde-ia-eu"
           git config user.email "sonde-ia-eu@users.noreply.github.com"
-          git add iris/publies.json iris/flux.xml redaction/propositions iris/donnees/pilotage.json
-          if git diff --cached --quiet; then rm -f notification.json; exit 0; fi
+          git add iris/publies.json iris/flux.xml iris/plus.json redaction/propositions iris/donnees/pilotage.json
+          if git diff --cached --quiet; then rm -f notification.json prevenir-plus; exit 0; fi
           git commit -m "Publication : ${{ inputs.rubrique }} ${{ inputs.date }}"
           for essai in 1 2 3 4 5; do
             git pull --rebase -X theirs --quiet && git push && exit 0
@@ -101,6 +108,11 @@ jobs:
         run: |
           if [ -z "$NOTIF_SECRET" ] || [ -z "$SITE_URL" ]; then
             echo "Notifications pas encore configurées (SITE_URL ou NOTIF_SECRET absent) : rien envoyé."; exit 0
+          fi
+          if [ -f prevenir-plus ]; then   # la météo de la semaine : les abonnés du Récit de la semaine
+            sleep 90
+            python -m sonde plus-notifier --avant /tmp/plus-avant.json
+            exit 0
           fi
           if [ ! -f notification.json ]; then echo "Rien de nouveau publié : pas de notification."; exit 0; fi
           sleep 90   # le temps que Vercel mette l'article en ligne avant que les abonnés cliquent
