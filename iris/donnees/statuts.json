@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-09T11:20:40+00:00",
+ "genere_le": "2026-12-09T11:24:42+00:00",
  "fournisseurs": {
   "mistral": {
    "type": "lien",
@@ -8,10 +8,23 @@
   "scaleway": {
    "type": "statuspage",
    "url": "https://status.scaleway.com",
-   "etat_officiel": "Tout fonctionne",
-   "gravite": 0,
-   "incident_en_cours": null,
+   "etat_officiel": "Performances dégradées",
+   "gravite": 2,
+   "incident_en_cours": {
+    "titre": "[Generative APIs] - Instabilities on GLM 5.3 model",
+    "debut": "2026-12-09T11:21+00:00",
+    "fin": null,
+    "impact": "minor",
+    "lien": "https://stspg.io/nw3r6tgpvwcn"
+   },
    "incidents_30j": [
+    {
+     "titre": "[Generative APIs] - Instabilities on GLM 5.3 model",
+     "debut": "2026-12-09T11:21+00:00",
+     "fin": null,
+     "impact": "minor",
+     "lien": "https://stspg.io/nw3r6tgpvwcn"
+    },
     {
      "titre": "[GENERATIVE API] GPT-OSS-120B model downtime",
      "debut": "2026-12-01T12:30+00:00",
