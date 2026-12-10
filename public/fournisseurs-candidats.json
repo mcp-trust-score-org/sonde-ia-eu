@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-09T16:23:39+00:00",
+ "genere_le": "2026-12-10T06:23:46+00:00",
  "pages": {
   "OpenAI · arrêts de modèles": "ok",
   "Anthropic · arrêts de modèles": "ok",
@@ -9,21 +9,28 @@
  },
  "candidats": [
   {
-   "source": "presse",
-   "media": "TechCrunch (IA)",
-   "titre": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "date": "2026-12-08T19:45+00:00",
-   "langue": "anglais",
-   "etiquette": "confiance",
+   "source": "page officielle",
+   "media": "Microsoft Azure · retraits de modèles",
+   "titre": "Microsoft Azure · retraits de modèles : la page a changé",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "date": "2026-12-10T06:23+00:00",
+   "etiquette": "fin",
    "fournisseurs": [
-    "Anthropic"
+    "Microsoft"
    ],
-   "score": 2,
+   "lignes": [
+    "gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+    "gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+    "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
+    "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+    "Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)",
+    "gpt-live-1.1"
+   ],
+   "score": 4,
    "alertes": [],
    "deja": null,
-   "nouveau": false,
-   "vu_le": "2026-12-09T06:23+00:00"
+   "nouveau": true,
+   "vu_le": "2026-12-10T06:23+00:00"
   },
   {
    "source": "presse",
@@ -58,23 +65,6 @@
    "deja": "Google (2026-12-15)",
    "nouveau": false,
    "vu_le": "2026-12-08T11:23+00:00"
-  },
-  {
-   "source": "presse",
-   "media": "The Register",
-   "titre": "Google doubles API prices for Gemini coding models",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
-   "date": "2026-12-07T15:31+00:00",
-   "langue": "anglais",
-   "etiquette": "prix",
-   "fournisseurs": [
-    "Google"
-   ],
-   "score": 3,
-   "alertes": [],
-   "deja": "Google (2026-12-15)",
-   "nouveau": false,
-   "vu_le": "2026-12-08T06:23+00:00"
   }
  ],
  "comparateur": {
