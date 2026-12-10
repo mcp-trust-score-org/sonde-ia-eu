@@ -1,5 +1,31 @@
 [
  {
+  "fournisseur": "ovhcloud",
+  "type": "vigilance",
+  "niveau": "orange",
+  "titre": "Vigilance orange sur OVHcloud",
+  "texte": "OVHcloud AI Endpoints : Temps de réponse 4,7 fois plus long que d'habitude.",
+  "horodatage": "2026-12-10T16:20:49+00:00",
+  "id": "ovhcloud-vigilance-202612101620",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
+  "fournisseur": "scaleway",
+  "type": "vigilance",
+  "niveau": "orange",
+  "titre": "Vigilance orange sur Scaleway",
+  "texte": "Scaleway Generative APIs : Temps de réponse 2,0 fois plus long que d'habitude.",
+  "horodatage": "2026-12-10T16:20:49+00:00",
+  "id": "scaleway-vigilance-202612101620",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
   "fournisseur": "scaleway",
   "type": "vigilance",
   "niveau": "orange",
@@ -1268,32 +1294,6 @@
   "texte": "Mistral AI : Temps de réponse 2,7 fois plus long que d'habitude.",
   "horodatage": "2026-12-02T04:50:40+00:00",
   "id": "mistral-vigilance-202612020450",
-  "canaux": [
-   "ntfy",
-   "site"
-  ]
- },
- {
-  "fournisseur": "mistral",
-  "type": "vigilance",
-  "niveau": "orange",
-  "titre": "Vigilance orange sur Mistral",
-  "texte": "Mistral AI : Temps de réponse 3,2 fois plus long que d'habitude.",
-  "horodatage": "2026-12-01T17:20:44+00:00",
-  "id": "mistral-vigilance-202612011720",
-  "canaux": [
-   "ntfy",
-   "site"
-  ]
- },
- {
-  "fournisseur": "ovhcloud",
-  "type": "vigilance",
-  "niveau": "orange",
-  "titre": "Vigilance orange sur OVHcloud",
-  "texte": "OVHcloud AI Endpoints : Temps de réponse 2,4 fois plus long que d'habitude.",
-  "horodatage": "2026-12-01T16:30:59+00:00",
-  "id": "ovhcloud-vigilance-202612011630",
   "canaux": [
    "ntfy",
    "site"
