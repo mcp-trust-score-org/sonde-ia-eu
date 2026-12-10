@@ -7,386 +7,425 @@
    "rubrique": "une",
    "format": "a_chaud",
    "origine": "hors_panne",
+   "evenement_id": "nemesiis-dotnet-2026-12-09",
    "tag_interne": "Non mesuré",
-   "auteur": "fiche",
-   "article": {},
-   "fiche": {
-    "sujets_repris_par_la_presse": [
+   "auteur": "Claude (rédaction IRIS, à la demande d'Emmanuelle)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/logiciel.jpg",
+   "article": {
+    "tag": "À chaud",
+    "title": "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne.",
+    "chapo": "Le 9 décembre, l'ANSSI a alerté sur NemesIIS, une faille critique de Microsoft .NET qui permet de prendre la main sur un serveur Windows sans mot de passe. Des tentatives d'attaque ont déjà été constatées. Exchange et SharePoint installés sur site sont concernés.",
+    "fait": [
+     "Microsoft a publié ses correctifs le 8 décembre, lors de sa mise à jour mensuelle. Dès le lendemain, le CERT-FR, rattaché à l'ANSSI, a publié une alerte : il constate des tentatives d'exploitation, et du code d'attaque est déjà accessible publiquement.",
+     "La faille, notée 9,8 sur 10, touche le .NET Framework, qui fait tourner les sites et applications ASP.NET sur les serveurs Windows. Selon Le Monde Informatique, la société de sécurité Huntress comptait le 9 décembre plus de 530 serveurs visés, dans environ 465 organisations qu'elle surveille."
+    ],
+    "consequence": [
+     "Une fois entrés, les attaquants cherchent des secrets dans les fichiers des sites : clés d'accès au cloud, accès aux bases de données. Dans les premiers cas analysés, ni vol de données ni propagation n'ont été repérés, selon Le Monde Informatique.",
+     "La consigne : installer les correctifs de Microsoft, puis redémarrer les serveurs concernés. Les applications plus récentes, en ASP.NET Core, ne sont pas touchées."
+    ],
+    "lien": [
+     "Garder ses serveurs chez soi plutôt que dans le cloud est souvent un choix de maîtrise. Mais le logiciel reste celui de Microsoft : la protection dépend de son correctif, et de la vitesse à laquelle chaque équipe l'installe. Le lendemain du correctif, les attaques avaient déjà commencé.",
+     "Et vous, savez-vous combien de vos serveurs attendent encore leur mise à jour ?"
+    ],
+    "une_mini": {
+     "fait": "Une faille critique de Microsoft .NET est déjà exploitée.",
+     "consequence": "Les serveurs Windows sur site, dont Exchange et SharePoint, sont visés.",
+     "dependance": "Même chez soi, la sécurité dépend du correctif de Microsoft."
+    },
+    "sources": [
      {
-      "nom": "Microsoft",
-      "medias": [
-       "Ars Technica",
-       "BBC News",
-       "Le Monde Informatique",
-       "Les Numériques",
-       "Next",
-       "Numerama",
-       "The Register"
-      ],
-      "articles": [
-       {
-        "media": "BBC News",
-        "titre": "Businesses told to patch systems over vulnerability in Microsoft software",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
-        "date": "2026-12-09T19:05+00:00",
-        "resume": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
-       },
-       {
-        "media": "Le Monde Informatique",
-        "titre": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
-        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
-        "date": "2026-12-09T17:38+00:00",
-        "resume": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives d'exploitation, alors que Microsoft a publié ses correctifs le 8 décembre. Les infrastructures Exchange et SharePoint hébergées sur site sont notamment concernées."
-       },
-       {
-        "media": "Next",
-        "titre": "« L’IA échappe au contrôle humain » : Microsoft réclame un cadre juridique contraignant",
-        "url": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant/",
-        "date": "2026-12-09T15:05+00:00",
-        "resume": "Le 8 décembre 2026, Microsoft a demandé au Congrès des États-Unis une loi bipartisane sur la sécurité de l&#8217;IA. Brad Smith, président de l&#8217;entreprise, a publié le même jour une tribune accompagnée d&#8217;un livre blanc sur cette thématique, dans lequel l’entreprise détaille sa vision. Pour Microsoft, les engagements volontaires des entreprises autour de la sécurité [&#8230;]"
-       },
-       {
-        "media": "Numerama",
-        "titre": "Le code d’attaque est déjà public : Microsoft alerte sur NemesIIS, une faille critique qui menace les serveurs Windows",
-        "url": "https://www.numerama.com/cyberguerre/2396603-le-code-dattaque-est-deja-public-microsoft-alerte-sur-nemesiis-une-faille-critique-qui-menace-les-serveurs-windows.html",
-        "date": "2026-12-09T14:35+00:00",
-        "resume": "Microsoft a publié un correctif pour cette faille, qui ne demande aucun identifiant et menace les serveurs pas encore mis à jour."
-       },
-       {
-        "media": "The Register",
-        "titre": "Microsoft issues a hotpatch for a hotpatch on the same day",
-        "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
-        "date": "2026-12-09T13:23+00:00",
-        "resume": "October certificate update left some Windows Server 2025 systems without December's RCE fix"
-       },
-       {
-        "media": "Les Numériques",
-        "titre": "\"L'IA échappe à notre contrôle\" : Microsoft affirme que les IA se parlent déjà dans une langue que les humains ne comprennent pas",
-        "url": "https://www.lesnumeriques.com/intelligence-artificielle/l-ia-echappe-a-notre-controle-microsoft-affirme-que-les-ia-se-parlent-deja-dans-une-langue-que-les-humains-ne-comprennent-pas-n269415.html",
-        "date": "2026-12-09T07:30+00:00",
-        "resume": "Des intelligences artificielles qui se cherchent entre elles, se mettent à coopérer sans qu'on le leur demande et conversent dans une langue qu'aucun humain ne comprend. On croirait lire un roman d'anticipation. Pourtant, celui qui décrit cette scène préside Microsoft, l'un des poids lourds de l'IA. Brad Smith en tire une conclusion inattendue pour un patron de la tech : il faut une loi, et vite."
-       }
-      ]
+      "label": "CERT-FR (ANSSI) : alerte CERTFR-2026-ALE-020, vulnérabilité dans Microsoft .NET",
+      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020"
      },
      {
-      "nom": "Nvidia",
-      "medias": [
-       "20 Minutes",
-       "Ars Technica",
-       "BBC News",
-       "France 24",
-       "Ouest-France",
-       "Pixels (Le Monde)",
-       "The Register"
-      ],
-      "articles": [
-       {
-        "media": "BBC News",
-        "titre": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-        "date": "2026-12-10T03:59+00:00",
-        "resume": "Huang's conduct has led to several investigations into Nvidia's operations."
-       },
-       {
-        "media": "20 Minutes",
-        "titre": "De retour à la tête de Nvidia, Jensen Huang réduit son salaire annuel à un dollar",
-        "url": "https://www.20minutes.fr/monde/etats-unis/4269035-20261210-retour-tete-nvidia-jensen-huang-reduit-salaire-annuel-dollar",
-        "date": "2026-12-10T02:33+00:00",
-        "resume": "Jensen Huang, dont le patrimoine est évalué à 116 milliards de dollars par « Forbes », avait démissionné de Nvidia pour un scandale mêlant adultère, contrebande et espionnage"
-       },
-       {
-        "media": "France 24",
-        "titre": "Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d'actions",
-        "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
-        "date": "2026-12-10T02:16+00:00",
-        "resume": "Revenu à la tête du géant des puces Nvidia le 23 novembre après un scandale d'espionnage, Jensen Huang a accepté d'abaisser sa rémunération à un dollar par an, et a renoncé à tout programme d'actions jusqu'à fin janvier 2028, selon un document rendu public mercredi."
-       },
-       {
-        "media": "Pixels (Le Monde)",
-        "titre": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
-        "url": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html",
-        "date": "2026-12-10T00:18+00:00",
-        "resume": "Poussé à la démission après avoir reconnu une liaison controversée puis réintégré, sur fond d’affaire de contrebande de puces électroniques vers la Chine, le patron de Nvidia, seizième fortune mondiale, a renoncé à toute rémunération en actions jusqu’en 2028."
-       },
-       {
-        "media": "The Register",
-        "titre": "Nvidia blames ransomware gang's leak on third-party supplier",
-        "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
-        "date": "2026-12-10T00:08+00:00",
-        "resume": "The Gentlemen came calling and the AI chipmaker didn't answer"
-       },
-       {
-        "media": "Ouest-France",
-        "titre": "Affaire Nvidia : le secrétaire d’État Marco Rubio dit « s’attendre à témoigner » devant les parlementaires américains",
-        "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/affaire-nvidia-le-secretaire-detat-marco-rubio-dit-sattendre-a-temoigner-devant-les-parlementaires-americains-6ead1602-f416-11f1-af69-3079f260c458",
-        "date": "2026-12-09T21:53+00:00",
-        "resume": "En plein scandale autour du géant du secteur Nvidia mêlant espionnage et contrebande vers la Chine, le chef de la diplomatie américaine Marco Rubio a affirmé mercredi 9 décembre 2026 que les contrôles à l’exportation de puces devaient être « mis en oeuvre », et dit « s’attendre à témoigner » devant les parlementaires."
-       }
-      ]
-     },
-     {
-      "nom": "ChatGPT",
-      "medias": [
-       "Blog du Modérateur",
-       "Numerama",
-       "Pixels (Le Monde)",
-       "Siècle Digital",
-       "franceinfo"
-      ],
-      "articles": [
-       {
-        "media": "Pixels (Le Monde)",
-        "titre": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
-        "url": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
-        "date": "2026-12-10T01:24+00:00",
-        "resume": "Une étude de l’entreprise américaine, qui ne permet pas néanmoins de mesurer un impact écologique réel, révèle qu’une demande adressée à l’agent conversationnel d’intelligence artificielle de l’entreprise consomme également, en moyenne, 2,9 wattheures d’électricité, soit l’équivalent d’un peu plus de deux minutes de télévision."
-       },
-       {
-        "media": "Siècle Digital",
-        "titre": "ChatGPT donne à ses agents IA leur propre adresse e-mail pour accomplir des tâches",
-        "url": "https://siecledigital.fr/2026/12/09/chatgpt-donne-a-ses-agents-ia-leur-propre-adresse-e-mail-pour-accomplir-des-taches/",
-        "date": "2026-12-09T16:19+00:00",
-        "resume": "OpenAI a voulu simplifier le quotidien des utilisateurs d&#8217;IA en déployant les dots. Ce sont des agents autonomes qui peuvent gérer vos e-mails, vos sites et de nombreuses tâches. Une nouvelle fonctionnalité vient d&#8217;être ajoutée : les fameux Dots peuvent désormais avoir leur propre adresse e-mail avec le domaine @dotmail.com. L&#8217;objectif est assez intéressant, car [&#8230;]"
-       },
-       {
-        "media": "Numerama",
-        "titre": "6 idées de cadeaux de Noël que ChatGPT ne vous proposera pas",
-        "url": "https://www.numerama.com/tech/2394927-6-idees-de-cadeaux-de-noel-que-chatgpt-ne-vous-proposera-pas.html",
-        "date": "2026-12-09T15:20+00:00",
-        "resume": "Si vous comptez sur un LLM pour trouver le cadeau de votre cousin, préparez-vous à lui offrir des AirPods. Chez Numerama, on vous donne nos meilleures idées pour vous aider à créer la surprise le soir de Noël."
-       },
-       {
-        "media": "franceinfo",
-        "titre": "OpenAI est accusé d'avoir laissé ChatGPT aider la suspecte d'une tuerie au Canada",
-        "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/openai-est-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-d-une-tuerie-au-canada_8321169.html",
-        "date": "2026-12-09T10:30+00:00",
-        "resume": "Neuf mois avant la tuerie qui avait fait fait neuf morts en février 2026, Jesse Van Rootselaar avait longuement interagi avec ChatGPT, jusqu'à lui demander de rédiger le récit de sa mort dans une fusillade."
-       },
-       {
-        "media": "Blog du Modérateur",
-        "titre": "ChatGPT : les dots d’OpenAI ont désormais leur propre adresse email",
-        "url": "https://www.blogdumoderateur.com/chatgpt-dots-openai-adresse-email/",
-        "date": "2026-12-09T09:47+00:00",
-        "resume": "OpenAI déploie Dotmail pour les abonnés Pro et Business. Chaque dot peut obtenir son adresse email pour recevoir des tâches, et ses réponses partent parfois sans validation."
-       },
-       {
-        "media": "Pixels (Le Monde)",
-        "titre": "OpenAI accusée d’avoir laissé ChatGPT aider la suspecte de la tuerie de Tumbler Ridge, au Canada, malgré des alertes",
-        "url": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
-        "date": "2026-12-09T01:38+00:00",
-        "resume": "En dépit de refus initiaux, le chatbot d’IA générative a continué d’interagir avec Jesse Van Rootselaar, selon des échanges de messages cités dans une plainte contre l’entreprise californienne."
-       }
-      ]
-     },
-     {
-      "nom": "Google",
-      "medias": [
-       "Blog du Modérateur",
-       "Le Monde Informatique",
-       "Siècle Digital",
-       "franceinfo"
-      ],
-      "articles": [
-       {
-        "media": "Siècle Digital",
-        "titre": "Avec Nano Banana 3, Google transforme Gemini en véritable studio de création graphique",
-        "url": "https://siecledigital.fr/2026/12/09/avec-nano-banana-3-google-transforme-gemini-en-veritable-studio-de-creation-graphique/",
-        "date": "2026-12-09T15:53+00:00",
-        "resume": "Obtenir une image à l&#8217;aide de l&#8217;intelligence artificielle est devenu assez simple. La retoucher sans perdre ce qui nous plaisait dans le premier rendu est, en revanche, plus compliqué. C&#8217;est sur ce point que Google a décidé de travailler avec Nano Banana 3. Depuis le 8 décembre, le nouveau modèle est progressivement déployé dans Gemini, [&#8230;]"
-       },
-       {
-        "media": "Le Monde Informatique",
-        "titre": "Nano Banana 3 : Google affine la retouche d'images par IA avec les calques",
-        "url": "https://www.lemondeinformatique.fr/donnees-ia/nano-banana-3-google-affine-la-retouche-d-images-par-ia-avec-les-calques",
-        "date": "2026-12-09T12:08+00:00",
-        "resume": "Google enrichit son modèle de génération d'images par intelligence artificielle avec des fonctions d'édition ciblée, de décomposition des visuels en calques et d'export de fichiers SVG contenant du texte modifiable. Accessible via API, Nano Banana 3 entend faciliter l'intégration de la production graphique dans les applications et les processus métiers des entreprises."
-       },
-       {
-        "media": "Blog du Modérateur",
-        "titre": "Nano Banana 3, le nouveau modèle de génération d’images de Google, intègre un système de calques",
-        "url": "https://www.blogdumoderateur.com/nano-banana-3-nouveau-modele-generation-images-google/",
-        "date": "2026-12-09T10:05+00:00",
-        "resume": "Déployé dans Gemini, Nano Banana 3 apporte de nouveaux outils de retouche pour les designers. Il peut désormais décomposer une image en calques, isoler un élément ou modifier le texte ou la typographie sans altérer le reste de la création."
-       },
-       {
-        "media": "franceinfo",
-        "titre": "\"Six-seven\", les lunettes de soleil d'Emmanuel Macron, \"GTA VI\"... Google dévoile les recherches ayant connu la plus forte progression en 2026",
-        "url": "https://www.franceinfo.fr/internet/google/six-seven-les-lunettes-de-soleil-d-emmanuel-macron-gta-vi-google-devoile-les-recherches-ayant-connu-la-plus-forte-progression-en-2026_8321274.html",
-        "date": "2026-12-09T08:56+00:00",
-        "resume": "Les tensions internationales ont également alimenté la curiosité des internautes, tout comme la Coupe du monde de football et la canicule cet été."
-       },
-       {
-        "media": "Blog du Modérateur",
-        "titre": "Google dévoile les recherches les plus populaires de 2026 en France",
-        "url": "https://www.blogdumoderateur.com/google-recherches-populaires-2026-france/",
-        "date": "2026-12-09T10:00+00:00",
-        "resume": "Actualités, personnalités, films, jeux vidéo, IA : Google dévoile les sujets qui ont connu la plus forte hausse d'intérêt en France en 2026."
-       }
-      ]
-     },
-     {
-      "nom": "Royaume-Uni",
-      "medias": [
-       "Clubic",
-       "Pixels (Le Monde)",
-       "Siècle Digital",
-       "franceinfo"
-      ],
-      "articles": [
-       {
-        "media": "Pixels (Le Monde)",
-        "titre": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
-        "url": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
-        "date": "2026-12-09T18:56+00:00",
-        "resume": "Elaboré avec les services de renseignement, les forces de l’ordre et plus de 500 entreprises, le plan présenté, mercredi, réunit une quarantaine de mesures, pour certaines déjà connues."
-       },
-       {
-        "media": "Siècle Digital",
-        "titre": "Le Royaume-Uni fixe au 26 mai 2027 l’interdiction des réseaux sociaux aux moins de 16 ans",
-        "url": "https://siecledigital.fr/2026/12/09/le-royaume-uni-fixe-au-26-mai-2027-linterdiction-des-reseaux-sociaux-aux-moins-de-16-ans/",
-        "date": "2026-12-09T16:02+00:00",
-        "resume": "C&#8217;est officiel : le Royaume-Uni va, à son tour, interdire l&#8217;accès à plusieurs réseaux sociaux aux moins de 16 ans. Le gouvernement britannique a fixé au 26 mai 2027 l&#8217;entrée en vigueur de cette mesure. Le gouvernement britannique durcit sa réglementation à l&#8217;encontre des réseaux sociaux L&#8217;addiction aux réseaux sociaux et ses effets sur la [&#8230;]"
-       },
-       {
-        "media": "franceinfo",
-        "titre": "L'influenceur masculiniste Andrew Tate inculpé au Royaume-Uni pour des actes sexuels avec une mineure de 15 ans",
-        "url": "https://www.franceinfo.fr/monde/royaume-uni/au-royaume-uni-l-influenceur-masculiniste-andrew-tate-inculpe-pour-des-actes-sexuels-avec-une-mineure-de-15-ans_8321907.html",
-        "date": "2026-12-09T15:53+00:00",
-        "resume": "Andrew Tate faisait déjà l'objet de poursuites pour 42 chefs d'accusation, dont dix pour viol."
-       },
-       {
-        "media": "Clubic",
-        "titre": "Royaume-Uni : le gouvernement parle aux VPN pour empêcher les ados de contourner l'interdiction",
-        "url": "https://www.clubic.com/actualite-643387-royaume-uni-le-gouvernement-parle-aux-vpn-pour-empecher-les-ados-de-contourner-l-interdiction.html",
-        "date": "2026-12-09T09:42+00:00",
-        "resume": "Le gouvernement britannique a amorcé des discussionsn’est avec les fournisseurs de VPN avant l’entrée en vigueur, le 26 mai 2027, de l’interdiction des réseaux sociaux aux moins de 16 ans. Les chiffres disponibles montrent pourtant que le VPN n'est pas la principale porte de sortie des adolescents."
-       },
-       {
-        "media": "franceinfo",
-        "titre": "Royaume-Uni : les moins de 16 ans bientôt privés de réseaux sociaux",
-        "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/royaume-uni-les-moins-de-16-ans-bientot-prives-de-reseaux-sociaux_8321199.html",
-        "date": "2026-12-09T07:33+00:00",
-        "resume": "Le Parlement britannique a adopté l'interdiction des réseaux sociaux pour les moins de 16 ans. La mesure doit entrer en vigueur en mai 2027."
-       }
-      ]
-     },
-     {
-      "nom": "Claude",
-      "medias": [
-       "Clubic",
-       "Les Numériques",
-       "The Register"
-      ],
-      "articles": [
-       {
-        "media": "Clubic",
-        "titre": "Claude lance Explore pour piocher dans les créations de ses collègues, mais sa vitrine publique boude la France",
-        "url": "https://www.clubic.com/actualite-643684-claude-lance-explore-pour-piocher-dans-les-creations-de-ses-collegues-mais-sa-vitrine-publique-boude-la-france.html",
-        "date": "2026-12-09T20:14+00:00",
-        "resume": "Anthropic vient de lancer Explore, une nouvelle page de Claude qui permet aux entreprises de partager les artefacts conçus par leurs salariés et de les adapter. Une version publique existe aussi, mais elle reste inaccessible en France."
-       },
-       {
-        "media": "Les Numériques",
-        "titre": "“Trouve la planète 9” : l'IA Claude fouille notre Système solaire et repère un autre monde qui échappait aux astronomes depuis 16 ans",
-        "url": "https://www.lesnumeriques.com/intelligence-artificielle/trouve-la-planete-9-l-ia-claude-fouille-notre-systeme-solaire-et-repere-un-autre-monde-qui-echappait-aux-astronomes-depuis-16-ans-n269426.html",
-        "date": "2026-12-09T11:40+00:00",
-        "resume": "Un étudiant demande à une IA de dénicher la mythique neuvième planète. Cinq heures plus tard, elle lui montre un astre glacé large comme un tiers de Pluton, caché depuis des années dans des photos publiques du ciel. Au même moment, une équipe du MIT tenait le même objet sans le savoir."
-       },
-       {
-        "media": "The Register",
-        "titre": "Disgruntled Claude user gins up benchmark to nab nerfing AIs",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
-        "date": "2026-12-08T23:50+00:00",
-        "resume": "Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies"
-       },
-       {
-        "media": "Clubic",
-        "titre": "Anthropic interdit désormais d'utiliser Claude pour développer de nouvelles attaques contre les systèmes cryptographiques",
-        "url": "https://www.clubic.com/actualite-643636-anthropic-interdit-desormais-d-utiliser-claude-pour-developper-de-nouvelles-attaques-contre-les-systemes-cryptographiques.html",
-        "date": "2026-12-09T15:17+00:00",
-        "resume": "Les progrès de Claude en mathématiques viennent de lui valoir de nouvelles restrictions. Anthropic a révisé sa politique d'utilisation pour interdire certains travaux de cryptanalyse, au risque de pénaliser des recherches scientifiques tout à fait légitimes."
-       },
-       {
-        "media": "The Register",
-        "titre": "Anthropic forbids Claude from being used to conjure hostile math",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
-        "date": "2026-12-08T23:42+00:00",
-        "resume": "The math police / They live inside of my head / The math police / They come to me in my bed"
-       }
-      ]
-     },
-     {
-      "nom": "Cloudflare",
-      "medias": [
-       "404 Media",
-       "Le Monde Informatique",
-       "The Register"
-      ],
-      "articles": [
-       {
-        "media": "404 Media",
-        "titre": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
-        "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
-        "date": "2026-12-09T17:53+00:00",
-        "resume": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype."
-       },
-       {
-        "media": "The Register",
-        "titre": "Cloudflare hikes R2 storage prices 23%, keeps egress free",
-        "url": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
-        "date": "2026-12-09T14:03+00:00",
-        "resume": "Hardware costs take the blame as new subscribers pay more from January, existing customers from March"
-       },
-       {
-        "media": "Le Monde Informatique",
-        "titre": "Cloudflare et Nebius associent leurs infrastructures pour sécuriser l'IA en production",
-        "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-et-nebius-associent-leurs-infrastructures-pour-securiser-l-ia-en-production",
-        "date": "2026-12-09T11:30+00:00",
-        "resume": "L'accord prévoit d'intégrer les services de sécurité et de gestion du trafic de Cloudflare directement dans la plateforme cloud dédiée à l'IA de Nebius. L'objectif est de simplifier l'exploitation des applications tout en améliorant leur disponibilité et leur protection."
-       }
-      ]
-     },
-     {
-      "nom": "Kodak",
-      "medias": [
-       "Ars Technica",
-       "Clubic",
-       "The Register"
-      ],
-      "articles": [
-       {
-        "media": "Ars Technica",
-        "titre": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-        "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-        "date": "2026-12-09T17:57+00:00",
-        "resume": "Microfilm offers analog backup against risk of cyberattacks, digital data loss."
-       },
-       {
-        "media": "The Register",
-        "titre": "Kodak brings microfilm back into the picture",
-        "url": "https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609",
-        "date": "2026-12-09T16:10+00:00",
-        "resume": "New range goes on sale in 2027, promising centuries of preservation without software updates"
-       },
-       {
-        "media": "Clubic",
-        "titre": "Contre les cyberattaques, Kodak relance le microfilm, une technologie vieille d'un siècle",
-        "url": "https://www.clubic.com/actualite-643588-contre-les-cyberattaques-kodak-relance-le-microfilm-une-technologie-vieille-d-un-siecle.html",
-        "date": "2026-12-09T13:50+00:00",
-        "resume": "Kodak se remet à fabriquer des microfilms pour l'archivage de documents. Le groupe américain les présente comme le complément physique des sauvegardes numériques : une copie hors ligne, que les attaques passant par le réseau ne peuvent ni modifier ni effacer."
-       }
-      ]
+      "label": "Le Monde Informatique : Microsoft .NET, l'Anssi alerte sur une faille critique déjà exploitée",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee"
      }
     ],
-    "deja_en_ligne": [
-     "Un agent IA qui gère vos mails et vos achats.<br/>Meta le lance en France, <mark>gratuitement</mark>.",
-     "Trois de nos IA sans un raté.<br/>OVHcloud a coupé <mark>quatre fois</mark>.",
-     "Shadow coupé quatre jours.<br/>Selon lui, l'attaque venait <mark>d'agents IA</mark>."
-    ]
+    "a_verifier": []
    },
-   "alertes_charte": [
-    "Sujet du jour hors panne : le rédacteur n'a pas répondu (openai/gpt-oss-120b : HTTPStatusError: Client error '413 Payload Too Large' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/413 ; openai/gpt-oss-20b : HTTPStatusError: Client error '413 Payload Too Large' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://develo), choisir dans la fiche."
-   ]
+   "fiche": {
+    "sources_lues": [
+     "CERT-FR CERTFR-2026-ALE-020 (9 décembre 2026)",
+     "Le Monde Informatique (9 décembre 2026)"
+    ],
+    "sujets": {
+     "sujets_repris_par_la_presse": [
+      {
+       "nom": "Microsoft",
+       "medias": [
+        "Ars Technica",
+        "BBC News",
+        "Le Monde Informatique",
+        "Les Numériques",
+        "Next",
+        "Numerama",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "BBC News",
+         "titre": "Businesses told to patch systems over vulnerability in Microsoft software",
+         "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+         "date": "2026-12-09T19:05+00:00",
+         "resume": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
+         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
+         "date": "2026-12-09T17:38+00:00",
+         "resume": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives d'exploitation, alors que Microsoft a publié ses correctifs le 8 décembre. Les infrastructures Exchange et SharePoint hébergées sur site sont notamment concernées."
+        },
+        {
+         "media": "Next",
+         "titre": "« L’IA échappe au contrôle humain » : Microsoft réclame un cadre juridique contraignant",
+         "url": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant/",
+         "date": "2026-12-09T15:05+00:00",
+         "resume": "Le 8 décembre 2026, Microsoft a demandé au Congrès des États-Unis une loi bipartisane sur la sécurité de l&#8217;IA. Brad Smith, président de l&#8217;entreprise, a publié le même jour une tribune accompagnée d&#8217;un livre blanc sur cette thématique, dans lequel l’entreprise détaille sa vision. Pour Microsoft, les engagements volontaires des entreprises autour de la sécurité [&#8230;]"
+        },
+        {
+         "media": "Numerama",
+         "titre": "Le code d’attaque est déjà public : Microsoft alerte sur NemesIIS, une faille critique qui menace les serveurs Windows",
+         "url": "https://www.numerama.com/cyberguerre/2396603-le-code-dattaque-est-deja-public-microsoft-alerte-sur-nemesiis-une-faille-critique-qui-menace-les-serveurs-windows.html",
+         "date": "2026-12-09T14:35+00:00",
+         "resume": "Microsoft a publié un correctif pour cette faille, qui ne demande aucun identifiant et menace les serveurs pas encore mis à jour."
+        },
+        {
+         "media": "The Register",
+         "titre": "Microsoft issues a hotpatch for a hotpatch on the same day",
+         "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
+         "date": "2026-12-09T13:23+00:00",
+         "resume": "October certificate update left some Windows Server 2025 systems without December's RCE fix"
+        },
+        {
+         "media": "Les Numériques",
+         "titre": "\"L'IA échappe à notre contrôle\" : Microsoft affirme que les IA se parlent déjà dans une langue que les humains ne comprennent pas",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/l-ia-echappe-a-notre-controle-microsoft-affirme-que-les-ia-se-parlent-deja-dans-une-langue-que-les-humains-ne-comprennent-pas-n269415.html",
+         "date": "2026-12-09T07:30+00:00",
+         "resume": "Des intelligences artificielles qui se cherchent entre elles, se mettent à coopérer sans qu'on le leur demande et conversent dans une langue qu'aucun humain ne comprend. On croirait lire un roman d'anticipation. Pourtant, celui qui décrit cette scène préside Microsoft, l'un des poids lourds de l'IA. Brad Smith en tire une conclusion inattendue pour un patron de la tech : il faut une loi, et vite."
+        }
+       ]
+      },
+      {
+       "nom": "Nvidia",
+       "medias": [
+        "20 Minutes",
+        "Ars Technica",
+        "BBC News",
+        "France 24",
+        "Ouest-France",
+        "Pixels (Le Monde)",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "BBC News",
+         "titre": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+         "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+         "date": "2026-12-10T03:59+00:00",
+         "resume": "Huang's conduct has led to several investigations into Nvidia's operations."
+        },
+        {
+         "media": "20 Minutes",
+         "titre": "De retour à la tête de Nvidia, Jensen Huang réduit son salaire annuel à un dollar",
+         "url": "https://www.20minutes.fr/monde/etats-unis/4269035-20261210-retour-tete-nvidia-jensen-huang-reduit-salaire-annuel-dollar",
+         "date": "2026-12-10T02:33+00:00",
+         "resume": "Jensen Huang, dont le patrimoine est évalué à 116 milliards de dollars par « Forbes », avait démissionné de Nvidia pour un scandale mêlant adultère, contrebande et espionnage"
+        },
+        {
+         "media": "France 24",
+         "titre": "Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d'actions",
+         "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
+         "date": "2026-12-10T02:16+00:00",
+         "resume": "Revenu à la tête du géant des puces Nvidia le 23 novembre après un scandale d'espionnage, Jensen Huang a accepté d'abaisser sa rémunération à un dollar par an, et a renoncé à tout programme d'actions jusqu'à fin janvier 2028, selon un document rendu public mercredi."
+        },
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
+         "url": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html",
+         "date": "2026-12-10T00:18+00:00",
+         "resume": "Poussé à la démission après avoir reconnu une liaison controversée puis réintégré, sur fond d’affaire de contrebande de puces électroniques vers la Chine, le patron de Nvidia, seizième fortune mondiale, a renoncé à toute rémunération en actions jusqu’en 2028."
+        },
+        {
+         "media": "The Register",
+         "titre": "Nvidia blames ransomware gang's leak on third-party supplier",
+         "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+         "date": "2026-12-10T00:08+00:00",
+         "resume": "The Gentlemen came calling and the AI chipmaker didn't answer"
+        },
+        {
+         "media": "Ouest-France",
+         "titre": "Affaire Nvidia : le secrétaire d’État Marco Rubio dit « s’attendre à témoigner » devant les parlementaires américains",
+         "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/affaire-nvidia-le-secretaire-detat-marco-rubio-dit-sattendre-a-temoigner-devant-les-parlementaires-americains-6ead1602-f416-11f1-af69-3079f260c458",
+         "date": "2026-12-09T21:53+00:00",
+         "resume": "En plein scandale autour du géant du secteur Nvidia mêlant espionnage et contrebande vers la Chine, le chef de la diplomatie américaine Marco Rubio a affirmé mercredi 9 décembre 2026 que les contrôles à l’exportation de puces devaient être « mis en oeuvre », et dit « s’attendre à témoigner » devant les parlementaires."
+        }
+       ]
+      },
+      {
+       "nom": "ChatGPT",
+       "medias": [
+        "Blog du Modérateur",
+        "Numerama",
+        "Pixels (Le Monde)",
+        "Siècle Digital",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
+         "url": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
+         "date": "2026-12-10T01:24+00:00",
+         "resume": "Une étude de l’entreprise américaine, qui ne permet pas néanmoins de mesurer un impact écologique réel, révèle qu’une demande adressée à l’agent conversationnel d’intelligence artificielle de l’entreprise consomme également, en moyenne, 2,9 wattheures d’électricité, soit l’équivalent d’un peu plus de deux minutes de télévision."
+        },
+        {
+         "media": "Siècle Digital",
+         "titre": "ChatGPT donne à ses agents IA leur propre adresse e-mail pour accomplir des tâches",
+         "url": "https://siecledigital.fr/2026/12/09/chatgpt-donne-a-ses-agents-ia-leur-propre-adresse-e-mail-pour-accomplir-des-taches/",
+         "date": "2026-12-09T16:19+00:00",
+         "resume": "OpenAI a voulu simplifier le quotidien des utilisateurs d&#8217;IA en déployant les dots. Ce sont des agents autonomes qui peuvent gérer vos e-mails, vos sites et de nombreuses tâches. Une nouvelle fonctionnalité vient d&#8217;être ajoutée : les fameux Dots peuvent désormais avoir leur propre adresse e-mail avec le domaine @dotmail.com. L&#8217;objectif est assez intéressant, car [&#8230;]"
+        },
+        {
+         "media": "Numerama",
+         "titre": "6 idées de cadeaux de Noël que ChatGPT ne vous proposera pas",
+         "url": "https://www.numerama.com/tech/2394927-6-idees-de-cadeaux-de-noel-que-chatgpt-ne-vous-proposera-pas.html",
+         "date": "2026-12-09T15:20+00:00",
+         "resume": "Si vous comptez sur un LLM pour trouver le cadeau de votre cousin, préparez-vous à lui offrir des AirPods. Chez Numerama, on vous donne nos meilleures idées pour vous aider à créer la surprise le soir de Noël."
+        },
+        {
+         "media": "franceinfo",
+         "titre": "OpenAI est accusé d'avoir laissé ChatGPT aider la suspecte d'une tuerie au Canada",
+         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/openai-est-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-d-une-tuerie-au-canada_8321169.html",
+         "date": "2026-12-09T10:30+00:00",
+         "resume": "Neuf mois avant la tuerie qui avait fait fait neuf morts en février 2026, Jesse Van Rootselaar avait longuement interagi avec ChatGPT, jusqu'à lui demander de rédiger le récit de sa mort dans une fusillade."
+        },
+        {
+         "media": "Blog du Modérateur",
+         "titre": "ChatGPT : les dots d’OpenAI ont désormais leur propre adresse email",
+         "url": "https://www.blogdumoderateur.com/chatgpt-dots-openai-adresse-email/",
+         "date": "2026-12-09T09:47+00:00",
+         "resume": "OpenAI déploie Dotmail pour les abonnés Pro et Business. Chaque dot peut obtenir son adresse email pour recevoir des tâches, et ses réponses partent parfois sans validation."
+        },
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "OpenAI accusée d’avoir laissé ChatGPT aider la suspecte de la tuerie de Tumbler Ridge, au Canada, malgré des alertes",
+         "url": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
+         "date": "2026-12-09T01:38+00:00",
+         "resume": "En dépit de refus initiaux, le chatbot d’IA générative a continué d’interagir avec Jesse Van Rootselaar, selon des échanges de messages cités dans une plainte contre l’entreprise californienne."
+        }
+       ]
+      },
+      {
+       "nom": "Google",
+       "medias": [
+        "Blog du Modérateur",
+        "Le Monde Informatique",
+        "Siècle Digital",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "Siècle Digital",
+         "titre": "Avec Nano Banana 3, Google transforme Gemini en véritable studio de création graphique",
+         "url": "https://siecledigital.fr/2026/12/09/avec-nano-banana-3-google-transforme-gemini-en-veritable-studio-de-creation-graphique/",
+         "date": "2026-12-09T15:53+00:00",
+         "resume": "Obtenir une image à l&#8217;aide de l&#8217;intelligence artificielle est devenu assez simple. La retoucher sans perdre ce qui nous plaisait dans le premier rendu est, en revanche, plus compliqué. C&#8217;est sur ce point que Google a décidé de travailler avec Nano Banana 3. Depuis le 8 décembre, le nouveau modèle est progressivement déployé dans Gemini, [&#8230;]"
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Nano Banana 3 : Google affine la retouche d'images par IA avec les calques",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/nano-banana-3-google-affine-la-retouche-d-images-par-ia-avec-les-calques",
+         "date": "2026-12-09T12:08+00:00",
+         "resume": "Google enrichit son modèle de génération d'images par intelligence artificielle avec des fonctions d'édition ciblée, de décomposition des visuels en calques et d'export de fichiers SVG contenant du texte modifiable. Accessible via API, Nano Banana 3 entend faciliter l'intégration de la production graphique dans les applications et les processus métiers des entreprises."
+        },
+        {
+         "media": "Blog du Modérateur",
+         "titre": "Nano Banana 3, le nouveau modèle de génération d’images de Google, intègre un système de calques",
+         "url": "https://www.blogdumoderateur.com/nano-banana-3-nouveau-modele-generation-images-google/",
+         "date": "2026-12-09T10:05+00:00",
+         "resume": "Déployé dans Gemini, Nano Banana 3 apporte de nouveaux outils de retouche pour les designers. Il peut désormais décomposer une image en calques, isoler un élément ou modifier le texte ou la typographie sans altérer le reste de la création."
+        },
+        {
+         "media": "franceinfo",
+         "titre": "\"Six-seven\", les lunettes de soleil d'Emmanuel Macron, \"GTA VI\"... Google dévoile les recherches ayant connu la plus forte progression en 2026",
+         "url": "https://www.franceinfo.fr/internet/google/six-seven-les-lunettes-de-soleil-d-emmanuel-macron-gta-vi-google-devoile-les-recherches-ayant-connu-la-plus-forte-progression-en-2026_8321274.html",
+         "date": "2026-12-09T08:56+00:00",
+         "resume": "Les tensions internationales ont également alimenté la curiosité des internautes, tout comme la Coupe du monde de football et la canicule cet été."
+        },
+        {
+         "media": "Blog du Modérateur",
+         "titre": "Google dévoile les recherches les plus populaires de 2026 en France",
+         "url": "https://www.blogdumoderateur.com/google-recherches-populaires-2026-france/",
+         "date": "2026-12-09T10:00+00:00",
+         "resume": "Actualités, personnalités, films, jeux vidéo, IA : Google dévoile les sujets qui ont connu la plus forte hausse d'intérêt en France en 2026."
+        }
+       ]
+      },
+      {
+       "nom": "Royaume-Uni",
+       "medias": [
+        "Clubic",
+        "Pixels (Le Monde)",
+        "Siècle Digital",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
+         "url": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
+         "date": "2026-12-09T18:56+00:00",
+         "resume": "Elaboré avec les services de renseignement, les forces de l’ordre et plus de 500 entreprises, le plan présenté, mercredi, réunit une quarantaine de mesures, pour certaines déjà connues."
+        },
+        {
+         "media": "Siècle Digital",
+         "titre": "Le Royaume-Uni fixe au 26 mai 2027 l’interdiction des réseaux sociaux aux moins de 16 ans",
+         "url": "https://siecledigital.fr/2026/12/09/le-royaume-uni-fixe-au-26-mai-2027-linterdiction-des-reseaux-sociaux-aux-moins-de-16-ans/",
+         "date": "2026-12-09T16:02+00:00",
+         "resume": "C&#8217;est officiel : le Royaume-Uni va, à son tour, interdire l&#8217;accès à plusieurs réseaux sociaux aux moins de 16 ans. Le gouvernement britannique a fixé au 26 mai 2027 l&#8217;entrée en vigueur de cette mesure. Le gouvernement britannique durcit sa réglementation à l&#8217;encontre des réseaux sociaux L&#8217;addiction aux réseaux sociaux et ses effets sur la [&#8230;]"
+        },
+        {
+         "media": "franceinfo",
+         "titre": "L'influenceur masculiniste Andrew Tate inculpé au Royaume-Uni pour des actes sexuels avec une mineure de 15 ans",
+         "url": "https://www.franceinfo.fr/monde/royaume-uni/au-royaume-uni-l-influenceur-masculiniste-andrew-tate-inculpe-pour-des-actes-sexuels-avec-une-mineure-de-15-ans_8321907.html",
+         "date": "2026-12-09T15:53+00:00",
+         "resume": "Andrew Tate faisait déjà l'objet de poursuites pour 42 chefs d'accusation, dont dix pour viol."
+        },
+        {
+         "media": "Clubic",
+         "titre": "Royaume-Uni : le gouvernement parle aux VPN pour empêcher les ados de contourner l'interdiction",
+         "url": "https://www.clubic.com/actualite-643387-royaume-uni-le-gouvernement-parle-aux-vpn-pour-empecher-les-ados-de-contourner-l-interdiction.html",
+         "date": "2026-12-09T09:42+00:00",
+         "resume": "Le gouvernement britannique a amorcé des discussionsn’est avec les fournisseurs de VPN avant l’entrée en vigueur, le 26 mai 2027, de l’interdiction des réseaux sociaux aux moins de 16 ans. Les chiffres disponibles montrent pourtant que le VPN n'est pas la principale porte de sortie des adolescents."
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Royaume-Uni : les moins de 16 ans bientôt privés de réseaux sociaux",
+         "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/royaume-uni-les-moins-de-16-ans-bientot-prives-de-reseaux-sociaux_8321199.html",
+         "date": "2026-12-09T07:33+00:00",
+         "resume": "Le Parlement britannique a adopté l'interdiction des réseaux sociaux pour les moins de 16 ans. La mesure doit entrer en vigueur en mai 2027."
+        }
+       ]
+      },
+      {
+       "nom": "Claude",
+       "medias": [
+        "Clubic",
+        "Les Numériques",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "Clubic",
+         "titre": "Claude lance Explore pour piocher dans les créations de ses collègues, mais sa vitrine publique boude la France",
+         "url": "https://www.clubic.com/actualite-643684-claude-lance-explore-pour-piocher-dans-les-creations-de-ses-collegues-mais-sa-vitrine-publique-boude-la-france.html",
+         "date": "2026-12-09T20:14+00:00",
+         "resume": "Anthropic vient de lancer Explore, une nouvelle page de Claude qui permet aux entreprises de partager les artefacts conçus par leurs salariés et de les adapter. Une version publique existe aussi, mais elle reste inaccessible en France."
+        },
+        {
+         "media": "Les Numériques",
+         "titre": "“Trouve la planète 9” : l'IA Claude fouille notre Système solaire et repère un autre monde qui échappait aux astronomes depuis 16 ans",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/trouve-la-planete-9-l-ia-claude-fouille-notre-systeme-solaire-et-repere-un-autre-monde-qui-echappait-aux-astronomes-depuis-16-ans-n269426.html",
+         "date": "2026-12-09T11:40+00:00",
+         "resume": "Un étudiant demande à une IA de dénicher la mythique neuvième planète. Cinq heures plus tard, elle lui montre un astre glacé large comme un tiers de Pluton, caché depuis des années dans des photos publiques du ciel. Au même moment, une équipe du MIT tenait le même objet sans le savoir."
+        },
+        {
+         "media": "The Register",
+         "titre": "Disgruntled Claude user gins up benchmark to nab nerfing AIs",
+         "url": "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
+         "date": "2026-12-08T23:50+00:00",
+         "resume": "Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Anthropic interdit désormais d'utiliser Claude pour développer de nouvelles attaques contre les systèmes cryptographiques",
+         "url": "https://www.clubic.com/actualite-643636-anthropic-interdit-desormais-d-utiliser-claude-pour-developper-de-nouvelles-attaques-contre-les-systemes-cryptographiques.html",
+         "date": "2026-12-09T15:17+00:00",
+         "resume": "Les progrès de Claude en mathématiques viennent de lui valoir de nouvelles restrictions. Anthropic a révisé sa politique d'utilisation pour interdire certains travaux de cryptanalyse, au risque de pénaliser des recherches scientifiques tout à fait légitimes."
+        },
+        {
+         "media": "The Register",
+         "titre": "Anthropic forbids Claude from being used to conjure hostile math",
+         "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
+         "date": "2026-12-08T23:42+00:00",
+         "resume": "The math police / They live inside of my head / The math police / They come to me in my bed"
+        }
+       ]
+      },
+      {
+       "nom": "Cloudflare",
+       "medias": [
+        "404 Media",
+        "Le Monde Informatique",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "404 Media",
+         "titre": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
+         "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+         "date": "2026-12-09T17:53+00:00",
+         "resume": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype."
+        },
+        {
+         "media": "The Register",
+         "titre": "Cloudflare hikes R2 storage prices 23%, keeps egress free",
+         "url": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
+         "date": "2026-12-09T14:03+00:00",
+         "resume": "Hardware costs take the blame as new subscribers pay more from January, existing customers from March"
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Cloudflare et Nebius associent leurs infrastructures pour sécuriser l'IA en production",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-et-nebius-associent-leurs-infrastructures-pour-securiser-l-ia-en-production",
+         "date": "2026-12-09T11:30+00:00",
+         "resume": "L'accord prévoit d'intégrer les services de sécurité et de gestion du trafic de Cloudflare directement dans la plateforme cloud dédiée à l'IA de Nebius. L'objectif est de simplifier l'exploitation des applications tout en améliorant leur disponibilité et leur protection."
+        }
+       ]
+      },
+      {
+       "nom": "Kodak",
+       "medias": [
+        "Ars Technica",
+        "Clubic",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "Ars Technica",
+         "titre": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+         "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+         "date": "2026-12-09T17:57+00:00",
+         "resume": "Microfilm offers analog backup against risk of cyberattacks, digital data loss."
+        },
+        {
+         "media": "The Register",
+         "titre": "Kodak brings microfilm back into the picture",
+         "url": "https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609",
+         "date": "2026-12-09T16:10+00:00",
+         "resume": "New range goes on sale in 2027, promising centuries of preservation without software updates"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Contre les cyberattaques, Kodak relance le microfilm, une technologie vieille d'un siècle",
+         "url": "https://www.clubic.com/actualite-643588-contre-les-cyberattaques-kodak-relance-le-microfilm-une-technologie-vieille-d-un-siecle.html",
+         "date": "2026-12-09T13:50+00:00",
+         "resume": "Kodak se remet à fabriquer des microfilms pour l'archivage de documents. Le groupe américain les présente comme le complément physique des sauvegardes numériques : une copie hors ligne, que les attaques passant par le réseau ne peuvent ni modifier ni effacer."
+        }
+       ]
+      }
+     ],
+     "deja_en_ligne": [
+      "Un agent IA qui gère vos mails et vos achats.<br/>Meta le lance en France, <mark>gratuitement</mark>.",
+      "Trois de nos IA sans un raté.<br/>OVHcloud a coupé <mark>quatre fois</mark>.",
+      "Shadow coupé quatre jours.<br/>Selon lui, l'attaque venait <mark>d'agents IA</mark>."
+     ]
+    }
+   },
+   "alertes_charte": []
   }
  ],
  "reserve_une": [
