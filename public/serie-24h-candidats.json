@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-09T17:34:29+00:00",
+ "genere_le": "2026-12-10T04:51:52+00:00",
  "chaines": {
   "@aiDotEngineer": "UCLKPca3kwwd-B59HNr-_lvA",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg",
@@ -17,7 +17,7 @@
   "Mistral AI": "ok (0)",
   "Le Monde Informatique": "ok (50)",
   "Silicon.fr": "erreur (HTTPStatusError)",
-  "LeMagIT": "ok (19)",
+  "LeMagIT": "ok (20)",
   "Journal du Net (IA)": "ok (60)",
   "ZDNet France": "erreur (HTTPStatusError)",
   "Maddyness": "ok (10)",
@@ -28,8 +28,8 @@
   "Unite.AI": "ok (25)",
   "Computer Weekly": "ok (20)",
   "Sifted": "ok (24)",
-  "OpenAI": "ok (21)",
-  "Google (blog IA)": "ok (9)",
+  "OpenAI": "ok (23)",
+  "Google (blog IA)": "ok (10)",
   "Next": "ok (50)",
   "Numerama": "ok (15)",
   "Usbek & Rica": "ok (14)",
@@ -40,20 +40,20 @@
   "404 Media": "ok (15)",
   "Ars Technica": "ok (20)",
   "The Register": "ok (50)",
-  "franceinfo": "ok (30)",
+  "franceinfo": "ok (29)",
   "IT for Business": "ok (10)",
   "Ouest-France": "ok (10)",
   "Le Monde du Droit": "erreur (ParseError)",
   "CNIL": "ok (6)",
   "Clubic": "ok (50)",
   "ActuIA": "ok (10)",
-  "Les Numériques": "ok (9)",
+  "Les Numériques": "ok (10)",
   "CNRS Le journal": "ok (6)",
-  "franceinfo Culture": "ok (18)",
+  "franceinfo Culture": "ok (19)",
   "20 Minutes": "ok (30)",
-  "Le Monde": "ok (14)",
+  "Le Monde": "ok (15)",
   "France 24": "ok (24)",
-  "BBC News": "ok (33)"
+  "BBC News": "ok (34)"
  },
  "noms_chaines": [
   "AI Engineer (conférences)",
@@ -64,6 +64,21 @@
   "Mistral AI"
  ],
  "candidats": [
+  {
+   "media": "AWS Events",
+   "titre": "Your Agent Is in Production. Can You Explain What It Did? (sponsored by Datadog)",
+   "url": "https://www.youtube.com/watch?v=nHTMb8Dt0mo",
+   "date": "2026-12-10T00:21+00:00",
+   "resume": "Your team shipped an agent to production last quarter. It works, mostly. When it doesn't, nobody can explain why. This session covers what changes when non-deterministic systems enter your stack: which signals actually matter for agentic workloads, how to trace a multi-step agent across tools and models, and where AI agents can safely take action in your own operations. Live examples from Datadog ",
+   "langue": "anglais",
+   "video": true,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 3,
+   "alertes": [],
+   "nouveau": true,
+   "vu_le": "2026-12-10T04:51+00:00"
+  },
   {
    "media": "AI Engineer (conférences)",
    "titre": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
@@ -81,20 +96,37 @@
   },
   {
    "media": "Unite.AI",
-   "titre": "LogicMonitor Buys Openlayer to Track How AI Agents Behave in Production",
-   "url": "https://www.unite.ai/logicmonitor-acquires-openlayer-ai-observability-evaluations/",
-   "date": "2026-12-09T15:46+00:00",
-   "resume": "LogicMonitor plans to connect Openlayer’s evaluations and production traces with service health data. The acquisition closed December 4, but no integration date was announced.",
+   "titre": "Inside Production AI Agents: State, Control Loops, and Runtime Architecture",
+   "url": "https://www.unite.ai/inside-production-ai-agents-state-control-loops-and-runtime-architecture/",
+   "date": "2026-12-10T01:14+00:00",
+   "resume": "AI agents are everywhere from a simple browser extension to enterprise workflows, changing how we interact with language models. But an AI agent is more than a large language model (LLM) with tools. It is an architectural runtime designed to run an autonomous execution loop with persistent state and dynamic decision-making on what to do next to pursue goals. The below diagram highlights characteri",
    "langue": "anglais",
    "video": false,
-   "type": "récit d'entreprise",
+   "type": "une journée",
    "suivie": null,
-   "score": 1,
+   "score": 2,
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
    "nouveau": true,
-   "vu_le": "2026-12-09T17:34+00:00"
+   "vu_le": "2026-12-10T04:51+00:00"
+  },
+  {
+   "media": "TechCrunch (IA)",
+   "titre": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "date": "2026-12-09T21:17+00:00",
+   "resume": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "langue": "anglais",
+   "video": false,
+   "type": "une journée",
+   "suivie": null,
+   "score": 2,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": true,
+   "vu_le": "2026-12-10T04:51+00:00"
   }
  ]
 }
