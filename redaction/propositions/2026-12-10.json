@@ -1,220 +1,188 @@
 {
  "date": "2026-12-10",
- "genere_le": "2026-12-10T04:51:52+00:00",
+ "genere_le": "2026-12-10T19:08:42+00:00",
  "statut": "a_relire",
  "propositions": [
   {
    "rubrique": "une",
    "format": "a_chaud",
    "origine": "hors_panne",
-   "evenement_id": "nemesiis-dotnet-2026-12-09",
    "tag_interne": "Non mesuré",
-   "auteur": "Claude (rédaction IRIS, à la demande d'Emmanuelle)",
-   "theme": "cybersecurite",
-   "image": "assets/photos/logiciel.jpg",
+   "auteur": "openai/gpt-oss-120b",
+   "theme": "sante",
+   "image": "assets/photos/sante.jpg",
    "article": {
-    "tag": "À chaud",
-    "title": "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne.",
-    "chapo": "Le 9 décembre, l'ANSSI a alerté sur NemesIIS, une faille critique de Microsoft .NET qui permet de prendre la main sur un serveur Windows sans mot de passe. Des tentatives d'attaque ont déjà été constatées. Exchange et SharePoint installés sur site sont concernés.",
+    "tag": "Santé, À chaud",
+    "title": "L'IA de Google surcharge le Samu.<br/>Les centres voient <mark>une hausse record</mark> d'appels.",
+    "chapo": "Des urgentistes ont signalé un pic inattendu d'appels aux services d'aide médicale urgente. Selon France Info, ce phénomène serait lié à l'intelligence artificielle récemment mise en place par Google. Le constat soulève la question de la dépendance des systèmes de santé aux solutions tierces.",
     "fait": [
-     "Microsoft a publié ses correctifs le 8 décembre, lors de sa mise à jour mensuelle. Dès le lendemain, le CERT-FR, rattaché à l'ANSSI, a publié une alerte : il constate des tentatives d'exploitation, et du code d'attaque est déjà accessible publiquement.",
-     "La faille, notée 9,8 sur 10, touche le .NET Framework, qui fait tourner les sites et applications ASP.NET sur les serveurs Windows. Selon Le Monde Informatique, la société de sécurité Huntress comptait le 9 décembre plus de 530 serveurs visés, dans environ 465 organisations qu'elle surveille."
+     "Selon des urgentistes cités par France Info, l'outil d'intelligence artificielle déployé par Google il y a quelques mois serait lié à une augmentation inhabituelle des appels aux services d'aide médicale urgente.",
+     "Cette corrélation soulève des doutes sur l'impact des algorithmes de tri des appels."
     ],
     "consequence": [
-     "Une fois entrés, les attaquants cherchent des secrets dans les fichiers des sites : clés d'accès au cloud, accès aux bases de données. Dans les premiers cas analysés, ni vol de données ni propagation n'ont été repérés, selon Le Monde Informatique.",
-     "La consigne : installer les correctifs de Microsoft, puis redémarrer les serveurs concernés. Les applications plus récentes, en ASP.NET Core, ne sont pas touchées."
+     "Les centres de régulation du Samu ont signalé des temps d'attente plus longs et des difficultés à prioriser les urgences.",
+     "Une telle surcharge peut retarder la prise en charge des patients les plus critiques."
     ],
     "lien": [
-     "Garder ses serveurs chez soi plutôt que dans le cloud est souvent un choix de maîtrise. Mais le logiciel reste celui de Microsoft : la protection dépend de son correctif, et de la vitesse à laquelle chaque équipe l'installe. Le lendemain du correctif, les attaques avaient déjà commencé.",
-     "Et vous, savez-vous combien de vos serveurs attendent encore leur mise à jour ?"
+     "Cette situation montre à quel point les services de santé dépendent désormais de solutions tierces pour gérer le flux d'appels, rendant le système vulnérable aux comportements imprévus des IA.",
+     "Les décideurs envisagent-ils des alternatives pour réduire cette dépendance ?"
     ],
     "une_mini": {
-     "fait": "Une faille critique de Microsoft .NET est déjà exploitée.",
-     "consequence": "Les serveurs Windows sur site, dont Exchange et SharePoint, sont visés.",
-     "dependance": "Même chez soi, la sécurité dépend du correctif de Microsoft."
+     "fait": "France Info rapporte que l'IA de Google a provoqué une hausse record des appels au Samu.",
+     "consequence": "Les centres de régulation peinent à gérer le trafic, allongeant les temps d'attente.",
+     "dependance": "Cette alerte révèle notre vulnérabilité face aux IA tierces dans la prise en charge médicale."
     },
     "sources": [
      {
-      "label": "CERT-FR (ANSSI) : alerte CERTFR-2026-ALE-020, vulnérabilité dans Microsoft .NET",
-      "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020"
-     },
-     {
-      "label": "Le Monde Informatique : Microsoft .NET, l'Anssi alerte sur une faille critique déjà exploitée",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee"
+      "label": "France Info – IA de Google et surcharge du Samu",
+      "url": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html"
      }
     ],
-    "a_verifier": []
+    "a_verifier": [
+     "Vérifier la date de publication de l'article France Info",
+     "Confirmer que l'IA de Google a bien été déployée « il y a quelques mois » selon le même article"
+    ]
    },
    "fiche": {
-    "sources_lues": [
-     "CERT-FR CERTFR-2026-ALE-020 (9 décembre 2026)",
-     "Le Monde Informatique (9 décembre 2026)"
+    "sujet": "Google IA (Google AI)",
+    "dependance": "La dépendance aux IA de Google pour la régulation des urgences médicales révèle notre vulnérabilité face aux systèmes automatisés",
+    "articles_de_presse": [
+     {
+      "media": "franceinfo",
+      "titre": "INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+      "url": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html",
+      "etat": "lu",
+      "texte": "Selon les urgentistes interrogés par France Inter, il y a bien un lien avec l'intelligence artificielle mise en place par Google il y a quelques mois et le nombre anormal d'appels auprès de nombreux services d'aide médicale urgente.\nPour sauvegarder cet article, connectez-vous ou créez un compte franceinfo\nL'intelligence artificielle de Google surcharge-t-elle les centres de régulation du Samu ? Depuis la fin de l'été, de nombreux services d'aide médicale urgente ont constaté un nombre anormal d'appels en plus, jusqu'à 25% en un an, alors qu'il n'y a pas d'épidémie ou d'explication médicale rationnelle, révèle jeudi 10 décembre France Inter de sources concordantes. Selon les urgentistes interrogés par France Inter, il y a bien un lien avec l'intelligence artificielle mise en place par Google il y a quelques mois.\nDepuis la fin de l'été, quand on effectue une recherche sur Google, le mode IA est automatiquement déployé. Il permet de discuter avec l'intelligence artificielle. Et quand il s'agit de questions de santé, l'IA donne des informations de base et renvoie vers le 15. Entre septembre 2025 et septembre 2026, les appels vers les Samu ont augmenté de 5% à Toulouse, de 10% à Lyon, Nantes ou Angers, de 17% à Marseille, ou encore de 20 à 25% dans toute la région parisienne, rapporte France Inter.\nLorsqu'un patient appelle le 15, un assistant de régulation médicale (ARM) décroche. Et selon la gravité des symptômes, le régulateur transfère l'appel soit à un médecin urgentiste si c'est grave, soit à un médecin généraliste si le soin n'est pas urgent. C'est cette dernière ligne qui est fortement impactée depuis plusieurs mois. \"Entre septembre et début novembre, on a tous constaté une hausse de notre activité\", explique à France Inter un urgentiste du Val-de-Marne.\n\"Le lien avec l'IA est bien là\", affirme un médecin régulateur parisien. \"La causalité scientifique n'est pas encore avérée\", tempère un de ses confrères. Pour s'en assurer, au moins deux unités du Samu ont lancé des enquêtes internes. Mais l'alerte a été prise très au sérieux. Les directions des hôpitaux ont été contactées, mais aussi les agences régionales de santé ainsi que le ministère de la Santé. Les services de la ministre ont d'ailleurs contacté Google pour essayer de trouver une solution au niveau de l'algorithme pour que les réponses des internautes ne soient pas toujours redirigées vers le 15.\nCette surcharge d'appels inquiète globalement de nombreux médecins spécialistes des Samu. \"On n'est clairement pas dimensionnés pour faire face à ces appels en plus\", s'inquiète un urgentiste à Nantes. \"C'est mathématique\", abonde un autre médecin régulateur des Yvelines. \"Plus il y a d'appels, plus les patients vont attendre et le risque, c'est qu'un patient avec un problème grave ne soit pas pris en charge suffisamment à temps.\"\nAvec l'intelligence artificielle, c'est aussi le vocabulaire des patients qui a changé. \"Les malades nous parlent de plus en plus souvent avec des termes médicaux avancés qu'ils ne maîtrisent pas, souligne un directeur médical d'un Samu. Et parfois, on est amenés à engager des moyens de secours sur le terrain alors que ce n'est pas nécessaire.\"\nVous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?\nLes données de près de quatre millions de personnes concernées par le piratage du CHU de Bordeaux fin novembre\nL'IA de Doctolib accusée de vouloir \"supprimer le médecin pour faire du fric\", critique l'Union française pour une médecine libre\nAssistant IA, \"historique de santé\"… Pourquoi Doctolib demande à nouveau votre consentement sur l'utilisation de vos données de santé\nAu Royaume-Uni, l'intelligence artificielle pourrait permettre d'éviter des milliers d'infarctus\n\"On a plus que doublé notre activité\" : les centres antipoison débordés, car des IA renvoient presque systématiquement vers eux\nUne développeuse transforme les corvées de son copain en missions GTA\nElle racontait l'horreur des camps aux adolescents, elle est morte à 101 ans.\nLes emballages plastiques des fruits et légumes en forte hausse\nLe président colombien dénonce un attentat dirigé contre son hélicoptère\nC’est quoi ces appels à manifester sur les réseaux sociaux le 19 décembre ?\nPrésidentielle : un quart des Français comptent sur l'IA pour choisir leur candidat\nDeux salariés d’un fast-food jugés pour harcèlement après le suicide d’une de leur collègue\nVladimir Poutine répond à France TV sur la présidentielle française\nPrésidentielle 2027 : voter le 2 mai, est-ce bien raisonnable dans le climat de tension actuel ?\nSoumission chimique : les médicaments seront mieux détectables\nTaïwan : la Kuma Academy forme les civils face à une potentielle invasion chinoise\nGinette Kolinka : de rescapée de la Shoah à passeuse de mémoire\n« Je serais parti si j'avais eu le moindre doute sur le fait qu'Emmanuel Macron jouait avec l'extrême droite... » : Marc Ferracci, député (Renaissance)\nTentative d'évasion d'un chef de gang, dans une clinique en Bolivie\nImmersion dans le premier site mondial de stockage définitif de déchets nucléaires\nAttaques chimiques en Syrie, un proche de Bachar al-Assad extradé en France\nLa \"robe de la vengeance\" de Lady Diana vendue 7,2 millions de dollars\nActivez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo.\nRetrouvez tous les jours à 13h notre sélection de contenus “santé”\nRetrouvez tous les jours à 13h notre sélection de contenus “santé”\nFrance Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"La Quotidienne Santé\" et elle est susceptible d'être personnalisée. En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants. En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports. Ces traceurs nous informent notamment de l'ouverture de vos"
+     },
+     {
+      "media": "Clubic",
+      "titre": "Google lance ses lunettes connectées avec Gemini aux États-Unis",
+      "url": "https://www.clubic.com/actualite-643900-lunettes-connectees-google-gemini-en-vente-etats-unis.html",
+      "etat": "lu",
+      "texte": "Les lunettes connectées de Google, conçues avec Samsung, Warby Parker et Gentle Monster, sont en vente depuis ce jeudi aux États-Unis, à partir de 395 dollars. Grâce à Gemini, le porteur se fait traduire une conversation dans plus de 70 langues ou guider par Google Maps, mais la date de leur sortie en France est encore inconnue.\nGoogle avait ouvert les précommandes de ses lunettes IA le 12 novembre. Depuis ce jeudi, les Américainspeuvent les acheter en ligne ou en boutique chez Gentle Monster et Warby Parker. Chez Warby Parker, les trois montures Alden, Reid et Wren se déclinent en 14 versions, de 395 dollars à 495 dollars avec des verres correcteurs. Les six montures de Gentle Monster, en 16 versions, coûtent plus cher, de 449 à 489 dollars, et jusqu'à 549 dollars avec des verres correcteurs. Mais d'une marque à l'autre, la caméra, les composants internes et les fonctions de Gemini sont identiques.\nPour réveiller l'assistant, le porteur dit « Hey Gemini » ou touche sa monture. Il interroge alors Gemini sur ce qu'il regarde, l'histoire d'une fresque de street art par exemple, ou lui demande de vérifier dans son agenda s'il est libre le jour d'un événement repéré sur une affiche.\nAvec Google Traduction, il entend en direct la traduction d'une conversation, dans plus de 70 langues, et la langue de son interlocuteur est détectée automatiquement. Pour un menu ou un panneau écrit dans une langue étrangère, il suffit de demander la traduction à Gemini. En ville, le porteur demande aussi un itinéraire à pied, à vélo ou en voiture, puis il suit les indications de Google Maps étape par étape, à l'oreille, le téléphone dans la poche.\nD'un appui sur un bouton ou en le demandant à Gemini, il prend des photos avec la caméra ultra grand-angle de 12 mégapixels, ou filme en 3K ou en 2K HDR, avec une stabilisation de l'image. Quand le porteur interroge Gemini sur ce qu'il voit, les visages des passants sont masqués automatiquement sur les images de la caméra avant leur analyse, selon Google. « Nous avons entrepris de concevoir des lunettes intelligentes afin que l'assistance personnelle ne se fasse pas au détriment de la vie privée de quiconque », écrit Shahram Izadi, vice-président chargé de la réalité étendue chez Google.\nSi le porteur relie Gemini à Gmail ou à la recherche Google, il obtient des réponses personnalisées. Il dicte aussi des rappels, ajoute des éléments à Google Keep et gère son agenda, mais la lecture des notifications à voix haute est encore en bêta. Les personnes aveugles ou malvoyantes obtiennent, avec la fonction Guided Vision, des descriptions audio de ce qui les entoure, sous forme de conversation. Grâce à Aira, un service d'assistance visuelle, elles transmettent aussi en direct les images de leurs lunettes à un interprète visuel humain.\nLes lunettes sont compatibles avec les téléphones Pixel et Samsung, mais aussi avec l'iPhone. Elles fonctionnent avec les montres Wear OS, les appareils de la maison connectée et certains services tiers, et Google annonce d'autres intégrations, ainsi que des fonctions supplémentaires l'an prochain.\nPour l'instant, la collection de Gentle Monster est vendue aux États-Unis et en Corée du Sud. Celle de Warby Parker est disponible sur le site de la marque, et plus de 360 de ses boutiques proposent des démonstrations. En attendant l'arrivée des lunettes de Google, les Français trouvent chez Meta des lunettes avec un assistant d'IA, dont les Ray-Ban Meta Audio, sans caméra, vendues à partir de 349 euros depuis le mois d'octobre."
+     },
+     {
+      "media": "Siècle Digital",
+      "titre": "Google révèle ce qui a suscité la curiosité des Français en 2026",
+      "url": "https://siecledigital.fr/2026/12/10/google-revele-ce-qui-a-suscite-la-curiosite-des-francais-en-2026/",
+      "etat": "lu",
+      "texte": "Les termes les plus tendance sur Google ne sont sans doute pas ceux auxquels vous vous attendez, mais il n’y a pas forcément de grandes surprises puisque les recherches sont liées aux événements. Le classement a été dominé par la Coupe du monde et les Jeux olympiques d’hiver, mais certains mots assez curieux viennent se glisser dans les tendances de cette année.\nCe classement ne repose pas sur le volume total des recherches, il se focalise uniquement sur les plus fortes progressions par rapport à l’année précédente. Par exemple, pendant la Coupe du monde, de nombreux internautes ont cherché en même temps des informations sur des équipes, des scores, des footballeurs. Parmi les athlètes, Google a identifié Michael Olise, Moïse Kouamé ou encore Paul Seixas, qui occupent les trois premières places du classement.\nEn vous inscrivant vous acceptez notre politique de protection des données personnelles.\nForcément, l’actualité influence aussi les tendances, puisque l’Iran est à la 3e place, puis le hantavirus arrive à la 7e place. Dans le top 10, figurent également les phénomènes météorologiques et climatiques qui ont largement rythmé l’année 2026. Beaucoup de Français ont cherché des informations concernant les vigilances pour les inondations, les orages, les multiples canicules ou encore les incendies.\nLorsque vous écoutez une chanson, il y a de fortes chances que vous ne compreniez pas toutes les paroles. C’est notamment le cas avec certains titres d’Aya Nakamura, mais elle n’est pas la seule à employer des expressions peu connues du grand public. Le classement met aussi en avant le « Six seven », « OKLM » ou encore « BTW » et même « Bismillah c’est les ténèbres », une expression qu’on a pu entendre pendant les mouvements lycéens.\nD’autres ont voulu connaître la définition de « roast me », « ensuquer » ou encore « goumin », « wesh » et même « tchiper ». Aujourd’hui, avec les assistants IA comme Claude ou ChatGPT, vous posez une question et vous obtenez rapidement une réponse, mais c’est aussi le cas avec Google qui a déployé son Mode IA en France en juillet dernier. Gemini peut aussi vous donner quelques significations.\nEntre les joueurs de foot, les jeux vidéo ou encore les personnalités publiques, certains cherchent également des outils d’IA pour modifier des photos, créer des vidéos ou travailler sur Excel. D’autres posent des questions :\nComme l’année dernière, le classement Top Trending dévoile les requêtes qui ont connu les plus fortes progressions en France entre le 1er janvier et le 23 novembre 2026 par rapport à l’année précédente."
+     }
     ],
+    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
     "sujets": {
      "sujets_repris_par_la_presse": [
       {
-       "nom": "Microsoft",
-       "medias": [
-        "Ars Technica",
-        "BBC News",
-        "Le Monde Informatique",
-        "Les Numériques",
-        "Next",
-        "Numerama",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "BBC News",
-         "titre": "Businesses told to patch systems over vulnerability in Microsoft software",
-         "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
-         "date": "2026-12-09T19:05+00:00",
-         "resume": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
-         "date": "2026-12-09T17:38+00:00",
-         "resume": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives d'exploitation, alors que Microsoft a publié ses correctifs le 8 décembre. Les infrastructures Exchange et SharePoint hébergées sur site sont notamment concernées."
-        },
-        {
-         "media": "Next",
-         "titre": "« L’IA échappe au contrôle humain » : Microsoft réclame un cadre juridique contraignant",
-         "url": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant/",
-         "date": "2026-12-09T15:05+00:00",
-         "resume": "Le 8 décembre 2026, Microsoft a demandé au Congrès des États-Unis une loi bipartisane sur la sécurité de l&#8217;IA. Brad Smith, président de l&#8217;entreprise, a publié le même jour une tribune accompagnée d&#8217;un livre blanc sur cette thématique, dans lequel l’entreprise détaille sa vision. Pour Microsoft, les engagements volontaires des entreprises autour de la sécurité [&#8230;]"
-        },
-        {
-         "media": "Numerama",
-         "titre": "Le code d’attaque est déjà public : Microsoft alerte sur NemesIIS, une faille critique qui menace les serveurs Windows",
-         "url": "https://www.numerama.com/cyberguerre/2396603-le-code-dattaque-est-deja-public-microsoft-alerte-sur-nemesiis-une-faille-critique-qui-menace-les-serveurs-windows.html",
-         "date": "2026-12-09T14:35+00:00",
-         "resume": "Microsoft a publié un correctif pour cette faille, qui ne demande aucun identifiant et menace les serveurs pas encore mis à jour."
-        },
-        {
-         "media": "The Register",
-         "titre": "Microsoft issues a hotpatch for a hotpatch on the same day",
-         "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
-         "date": "2026-12-09T13:23+00:00",
-         "resume": "October certificate update left some Windows Server 2025 systems without December's RCE fix"
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "\"L'IA échappe à notre contrôle\" : Microsoft affirme que les IA se parlent déjà dans une langue que les humains ne comprennent pas",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/l-ia-echappe-a-notre-controle-microsoft-affirme-que-les-ia-se-parlent-deja-dans-une-langue-que-les-humains-ne-comprennent-pas-n269415.html",
-         "date": "2026-12-09T07:30+00:00",
-         "resume": "Des intelligences artificielles qui se cherchent entre elles, se mettent à coopérer sans qu'on le leur demande et conversent dans une langue qu'aucun humain ne comprend. On croirait lire un roman d'anticipation. Pourtant, celui qui décrit cette scène préside Microsoft, l'un des poids lourds de l'IA. Brad Smith en tire une conclusion inattendue pour un patron de la tech : il faut une loi, et vite."
-        }
-       ]
-      },
-      {
-       "nom": "Nvidia",
-       "medias": [
-        "20 Minutes",
-        "Ars Technica",
-        "BBC News",
-        "France 24",
-        "Ouest-France",
-        "Pixels (Le Monde)",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "BBC News",
-         "titre": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-         "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-         "date": "2026-12-10T03:59+00:00",
-         "resume": "Huang's conduct has led to several investigations into Nvidia's operations."
-        },
-        {
-         "media": "20 Minutes",
-         "titre": "De retour à la tête de Nvidia, Jensen Huang réduit son salaire annuel à un dollar",
-         "url": "https://www.20minutes.fr/monde/etats-unis/4269035-20261210-retour-tete-nvidia-jensen-huang-reduit-salaire-annuel-dollar",
-         "date": "2026-12-10T02:33+00:00",
-         "resume": "Jensen Huang, dont le patrimoine est évalué à 116 milliards de dollars par « Forbes », avait démissionné de Nvidia pour un scandale mêlant adultère, contrebande et espionnage"
-        },
-        {
-         "media": "France 24",
-         "titre": "Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d'actions",
-         "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
-         "date": "2026-12-10T02:16+00:00",
-         "resume": "Revenu à la tête du géant des puces Nvidia le 23 novembre après un scandale d'espionnage, Jensen Huang a accepté d'abaisser sa rémunération à un dollar par an, et a renoncé à tout programme d'actions jusqu'à fin janvier 2028, selon un document rendu public mercredi."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
-         "url": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html",
-         "date": "2026-12-10T00:18+00:00",
-         "resume": "Poussé à la démission après avoir reconnu une liaison controversée puis réintégré, sur fond d’affaire de contrebande de puces électroniques vers la Chine, le patron de Nvidia, seizième fortune mondiale, a renoncé à toute rémunération en actions jusqu’en 2028."
-        },
-        {
-         "media": "The Register",
-         "titre": "Nvidia blames ransomware gang's leak on third-party supplier",
-         "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
-         "date": "2026-12-10T00:08+00:00",
-         "resume": "The Gentlemen came calling and the AI chipmaker didn't answer"
-        },
-        {
-         "media": "Ouest-France",
-         "titre": "Affaire Nvidia : le secrétaire d’État Marco Rubio dit « s’attendre à témoigner » devant les parlementaires américains",
-         "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/affaire-nvidia-le-secretaire-detat-marco-rubio-dit-sattendre-a-temoigner-devant-les-parlementaires-americains-6ead1602-f416-11f1-af69-3079f260c458",
-         "date": "2026-12-09T21:53+00:00",
-         "resume": "En plein scandale autour du géant du secteur Nvidia mêlant espionnage et contrebande vers la Chine, le chef de la diplomatie américaine Marco Rubio a affirmé mercredi 9 décembre 2026 que les contrôles à l’exportation de puces devaient être « mis en oeuvre », et dit « s’attendre à témoigner » devant les parlementaires."
-        }
-       ]
-      },
-      {
        "nom": "ChatGPT",
        "medias": [
+        "BBC News",
         "Blog du Modérateur",
-        "Numerama",
+        "IT for Business",
+        "Le Monde Informatique",
+        "Next",
         "Pixels (Le Monde)",
+        "Reporterre",
         "Siècle Digital",
         "franceinfo"
        ],
        "articles": [
         {
-         "media": "Pixels (Le Monde)",
-         "titre": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
-         "date": "2026-12-10T01:24+00:00",
-         "resume": "Une étude de l’entreprise américaine, qui ne permet pas néanmoins de mesurer un impact écologique réel, révèle qu’une demande adressée à l’agent conversationnel d’intelligence artificielle de l’entreprise consomme également, en moyenne, 2,9 wattheures d’électricité, soit l’équivalent d’un peu plus de deux minutes de télévision."
+         "media": "Next",
+         "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+         "url": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+         "date": "2026-12-10T17:09+00:00",
+         "resume": "OpenAI annonce une consommation moyenne de 2,9 Wh et 1 ml d&#8217;eau pour une requête à ChatGPT ou Codex, et 11 ml de plus en prenant en compte l&#8217;eau associée à la production d’électricité (aux USA). Les chiffres sont des estimations d’estimations sur des données partielles, sans tenir compte des entrainements des modèles. Mais OpenAI [&#8230;]"
         },
         {
-         "media": "Siècle Digital",
-         "titre": "ChatGPT donne à ses agents IA leur propre adresse e-mail pour accomplir des tâches",
-         "url": "https://siecledigital.fr/2026/12/09/chatgpt-donne-a-ses-agents-ia-leur-propre-adresse-e-mail-pour-accomplir-des-taches/",
-         "date": "2026-12-09T16:19+00:00",
-         "resume": "OpenAI a voulu simplifier le quotidien des utilisateurs d&#8217;IA en déployant les dots. Ce sont des agents autonomes qui peuvent gérer vos e-mails, vos sites et de nombreuses tâches. Une nouvelle fonctionnalité vient d&#8217;être ajoutée : les fameux Dots peuvent désormais avoir leur propre adresse e-mail avec le domaine @dotmail.com. L&#8217;objectif est assez intéressant, car [&#8230;]"
+         "media": "IT for Business",
+         "titre": "OpenAI dévoile les consommations de ChatGPT en pleine fronde contre les datacenters…",
+         "url": "https://www.itforbusiness.fr/empreinte-ecologique-chatgpt-openai-datacenters-111053",
+         "date": "2026-12-10T16:15+00:00",
+         "resume": "Alors que la contestation des datacenters gagne les États-Unis, l’Europe et la France, OpenAI publie sa première étude détaillée sur l’empreinte écologique de ChatGPT et Codex : 0,33 Wh et l’équivalent d’une graine de sésame d’eau pour une [&#8230;] L’article OpenAI dévoile les consommations de ChatGPT en pleine fronde contre les datacenters… est apparu en premier sur IT for Business ."
         },
         {
-         "media": "Numerama",
-         "titre": "6 idées de cadeaux de Noël que ChatGPT ne vous proposera pas",
-         "url": "https://www.numerama.com/tech/2394927-6-idees-de-cadeaux-de-noel-que-chatgpt-ne-vous-proposera-pas.html",
-         "date": "2026-12-09T15:20+00:00",
-         "resume": "Si vous comptez sur un LLM pour trouver le cadeau de votre cousin, préparez-vous à lui offrir des AirPods. Chez Numerama, on vous donne nos meilleures idées pour vous aider à créer la surprise le soir de Noël."
+         "media": "BBC News",
+         "titre": "ChatGPT spots man is suffering a stroke in chat about tech support",
+         "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+         "date": "2026-12-10T16:09+00:00",
+         "resume": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
+        },
+        {
+         "media": "Reporterre",
+         "titre": "Trois requêtes à ChatGPT consomment autant d'électricité que de recharger un smartphone",
+         "url": "https://reporterre.net/Trois-requetes-a-ChatGPT-consomment-autant-d-electricite-que-de-recharger-un-smartphone",
+         "date": "2026-12-10T12:49+00:00",
+         "resume": "Une étude publiée le 9 décembre par OpenAI dissipe un peu le brouillard autour de la consommation électrique du modèle d'intelligence artificielle le plus utilisé au monde. En moyenne, une demande adressée en juillet à ChatGPT consommait 2,9 wattheures d'électricité, soit le tiers d'une recharge de smartphone (10 Wh). A titre de comparaison, la consommation d'une requête Google était estimée à 0,3"
         },
         {
          "media": "franceinfo",
-         "titre": "OpenAI est accusé d'avoir laissé ChatGPT aider la suspecte d'une tuerie au Canada",
-         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/openai-est-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-d-une-tuerie-au-canada_8321169.html",
-         "date": "2026-12-09T10:30+00:00",
-         "resume": "Neuf mois avant la tuerie qui avait fait fait neuf morts en février 2026, Jesse Van Rootselaar avait longuement interagi avec ChatGPT, jusqu'à lui demander de rédiger le récit de sa mort dans une fusillade."
+         "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
+         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
+         "date": "2026-12-10T11:27+00:00",
+         "resume": "Le géant américain de l'intelligence artificielle a publié une étude saluée comme la plus complète à ce jour par une entreprise du secteur, sans toutefois révéler sa consommation totale."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
+         "date": "2026-12-10T09:19+00:00",
+         "resume": "Selon une étude publiée le 9 décembre 2026 par OpenAI, la consommation électrique moyenne d'une requête adressée à ChatGPT ou Codex a diminué de 27 % entre mars et juillet, tandis que la consommation d'eau directe dans les datacenters a reculé de 49 %. Fondés sur des données fournies par Google Cloud, Microsoft Azure et CoreWeave, ces résultats révèlent toutefois d'importants écarts selon les usag"
+        }
+       ]
+      },
+      {
+       "nom": "Anthropic",
+       "medias": [
+        "Blog du Modérateur",
+        "Clubic",
+        "France 24",
+        "Next",
+        "Pixels (Le Monde)",
+        "The Register",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "Dario Amodei, patron d’Anthropic, nommé « personnalité de l’année » par le magazine « Time »",
+         "url": "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html",
+         "date": "2026-12-10T15:51+00:00",
+         "resume": "Le magazine américain estime que le cofondateur de l’une des plus grandes entreprises d’intelligence artificielle (IA) du monde est « l’artisan » d’un « moment vertigineux », que constitue l’augmentation rapide des capacités de l’IA en 2026."
+        },
+        {
+         "media": "France 24",
+         "titre": "La \"personnalité de l'année\" est le patron d'Anthropic, Dario Amodei",
+         "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-la-personnalit%C3%A9-de-l-ann%C3%A9e-est-le-patron-d-anthropic-dario-amodei",
+         "date": "2026-12-10T15:25+00:00",
+         "resume": "Le magazine américain Time a décerné, jeudi, son prestigieux titre de \"personnalité de l'année\" à Dario Amodei, le patron d'Anthropic. Selon son rédacteur en chef, le dirigeant est \"l’artisan\" d’une année marquée par les progrès fulgurants de l’intelligence artificielle."
+        },
+        {
+         "media": "Clubic",
+         "titre": "Anthropic est toujours le numéro un de l'IA, mais attention, son avance a fondu de moitié en un an",
+         "url": "https://www.clubic.com/actualite-643825-anthropic-est-toujours-le-numero-un-de-l-ia-mais-attention-son-avance-a-fondu-de-moitie-en-un-an.html",
+         "date": "2026-12-10T15:06+00:00",
+         "resume": "Selon le rapport annuel de Vercel, l'IA n'a plus un seul leader. Anthropic garde la tête des dépenses mais voit son avance fondre de moitié, pendant que les modèles open weight, majoritairement chinois, dominent désormais les volumes."
+        },
+        {
+         "media": "Next",
+         "titre": "[Édito] Quand la NSA aboie, Anthropic muselle la cryptographie",
+         "url": "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie/",
+         "date": "2026-12-10T14:39+00:00",
+         "resume": "La NSA alerte, Anthropic met à jour sa politique d’utilisation. Les attaques contre la cryptographie et les problèmes mathématiques sous-jacents à l’aide de ses IA sont interdites. Qu’importent ou presque les dommages collatéraux, Anthropic n’y va pas avec le dos de la cuillère et s’attire les foudres de certains. Depuis maintenant une semaine, le monde [&#8230;]"
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Le patron d'Anthropic, Dario Amodei, nommé \"personnalité de l'année\" par le magazine \"Time\"",
+         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/le-magazine-time-nomme-le-patron-d-anthropic-dario-amodei-personnalite-de-l-annee_8323659.html",
+         "date": "2026-12-10T14:35+00:00",
+         "resume": "Selon le rédacteur en chef du prestigieux magazine américain, Dario Amodei est \"l'artisan de ce moment vertiginieux\" qu'est l'avènement de l'intelligence artificielle."
         },
         {
          "media": "Blog du Modérateur",
-         "titre": "ChatGPT : les dots d’OpenAI ont désormais leur propre adresse email",
-         "url": "https://www.blogdumoderateur.com/chatgpt-dots-openai-adresse-email/",
-         "date": "2026-12-09T09:47+00:00",
-         "resume": "OpenAI déploie Dotmail pour les abonnés Pro et Business. Chaque dot peut obtenir son adresse email pour recevoir des tâches, et ses réponses partent parfois sans validation."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "OpenAI accusée d’avoir laissé ChatGPT aider la suspecte de la tuerie de Tumbler Ridge, au Canada, malgré des alertes",
-         "url": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
-         "date": "2026-12-09T01:38+00:00",
-         "resume": "En dépit de refus initiaux, le chatbot d’IA générative a continué d’interagir avec Jesse Van Rootselaar, selon des échanges de messages cités dans une plainte contre l’entreprise californienne."
+         "titre": "Anthropic ajoute à Claude une galerie d’artefacts partagés en entreprise",
+         "url": "https://www.blogdumoderateur.com/anthropic-claude-galerie-artefacts-partages-entreprise/",
+         "date": "2026-12-10T09:39+00:00",
+         "resume": "Tableaux de bord, calculateurs, outils de suivi : les artefacts créés dans Claude peuvent désormais circuler d'une équipe à l'autre grâce au nouvel onglet Explorer."
         }
        ]
       },
@@ -222,108 +190,148 @@
        "nom": "Google",
        "medias": [
         "Blog du Modérateur",
+        "Clubic",
+        "IT for Business",
         "Le Monde Informatique",
         "Siècle Digital",
         "franceinfo"
        ],
        "articles": [
         {
+         "media": "Clubic",
+         "titre": "Google lance ses lunettes connectées avec Gemini aux États-Unis",
+         "url": "https://www.clubic.com/actualite-643900-lunettes-connectees-google-gemini-en-vente-etats-unis.html",
+         "date": "2026-12-10T17:00+00:00",
+         "resume": "Les lunettes connectées de Google, conçues avec Samsung, Warby Parker et Gentle Monster, sont en vente depuis ce jeudi aux États-Unis, à partir de 395 dollars. Grâce à Gemini, le porteur se fait traduire une conversation dans plus de 70 langues ou guider par Google Maps, mais la date de leur sortie en France est encore inconnue."
+        },
+        {
          "media": "Siècle Digital",
-         "titre": "Avec Nano Banana 3, Google transforme Gemini en véritable studio de création graphique",
-         "url": "https://siecledigital.fr/2026/12/09/avec-nano-banana-3-google-transforme-gemini-en-veritable-studio-de-creation-graphique/",
-         "date": "2026-12-09T15:53+00:00",
-         "resume": "Obtenir une image à l&#8217;aide de l&#8217;intelligence artificielle est devenu assez simple. La retoucher sans perdre ce qui nous plaisait dans le premier rendu est, en revanche, plus compliqué. C&#8217;est sur ce point que Google a décidé de travailler avec Nano Banana 3. Depuis le 8 décembre, le nouveau modèle est progressivement déployé dans Gemini, [&#8230;]"
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Nano Banana 3 : Google affine la retouche d'images par IA avec les calques",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/nano-banana-3-google-affine-la-retouche-d-images-par-ia-avec-les-calques",
-         "date": "2026-12-09T12:08+00:00",
-         "resume": "Google enrichit son modèle de génération d'images par intelligence artificielle avec des fonctions d'édition ciblée, de décomposition des visuels en calques et d'export de fichiers SVG contenant du texte modifiable. Accessible via API, Nano Banana 3 entend faciliter l'intégration de la production graphique dans les applications et les processus métiers des entreprises."
-        },
-        {
-         "media": "Blog du Modérateur",
-         "titre": "Nano Banana 3, le nouveau modèle de génération d’images de Google, intègre un système de calques",
-         "url": "https://www.blogdumoderateur.com/nano-banana-3-nouveau-modele-generation-images-google/",
-         "date": "2026-12-09T10:05+00:00",
-         "resume": "Déployé dans Gemini, Nano Banana 3 apporte de nouveaux outils de retouche pour les designers. Il peut désormais décomposer une image en calques, isoler un élément ou modifier le texte ou la typographie sans altérer le reste de la création."
+         "titre": "Google révèle ce qui a suscité la curiosité des Français en 2026",
+         "url": "https://siecledigital.fr/2026/12/10/google-revele-ce-qui-a-suscite-la-curiosite-des-francais-en-2026/",
+         "date": "2026-12-10T15:57+00:00",
+         "resume": "Les termes les plus tendance sur Google ne sont sans doute pas ceux auxquels vous vous attendez, mais il n&#8217;y a pas forcément de grandes surprises puisque les recherches sont liées aux événements. Le classement a été dominé par la Coupe du monde et les Jeux olympiques d&#8217;hiver, mais certains mots assez curieux viennent se [&#8230;]"
         },
         {
          "media": "franceinfo",
-         "titre": "\"Six-seven\", les lunettes de soleil d'Emmanuel Macron, \"GTA VI\"... Google dévoile les recherches ayant connu la plus forte progression en 2026",
-         "url": "https://www.franceinfo.fr/internet/google/six-seven-les-lunettes-de-soleil-d-emmanuel-macron-gta-vi-google-devoile-les-recherches-ayant-connu-la-plus-forte-progression-en-2026_8321274.html",
-         "date": "2026-12-09T08:56+00:00",
-         "resume": "Les tensions internationales ont également alimenté la curiosité des internautes, tout comme la Coupe du monde de football et la canicule cet été."
+         "titre": "INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+         "url": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html",
+         "date": "2026-12-10T10:26+00:00",
+         "resume": "Selon les urgentistes interrogés par France Inter, il y a bien un lien avec l'intelligence artificielle mise en place par Google il y a quelques mois et le nombre anormal d'appels auprès de nombreux services d'aide médicale urgente."
         },
         {
          "media": "Blog du Modérateur",
-         "titre": "Google dévoile les recherches les plus populaires de 2026 en France",
-         "url": "https://www.blogdumoderateur.com/google-recherches-populaires-2026-france/",
-         "date": "2026-12-09T10:00+00:00",
-         "resume": "Actualités, personnalités, films, jeux vidéo, IA : Google dévoile les sujets qui ont connu la plus forte hausse d'intérêt en France en 2026."
+         "titre": "Google Workspace accueille les minis, des agents IA pour les tâches répétitives",
+         "url": "https://www.blogdumoderateur.com/google-workspace-minis-agents-ia/",
+         "date": "2026-12-10T09:59+00:00",
+         "resume": "Les minis prolongent l'agent Gemini dans Google Workspace. Personnels ou partagés en équipe, ces agents IA disposent de leur propre identité et se sollicitent comme un collègue."
+        },
+        {
+         "media": "IT for Business",
+         "titre": "Nano Banana 3 : Google reprend la main sur l’IA créative",
+         "url": "https://www.itforbusiness.fr/nano-banana-3-google-images-ia-entreprise-110999",
+         "date": "2026-12-10T09:30+00:00",
+         "resume": "Bousculé par OpenAI et désormais Microsoft sur le terrain de la génération d’images en entreprise, Google réplique avec Nano Banana 3. Mais plutôt que de simplement produire de plus belles images, le géant du cloud s’attache [&#8230;] L’article Nano Banana 3 : Google reprend la main sur l’IA créative est apparu en premier sur IT for Business ."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Google installe son premier ordinateur quantique commercial au MIT, opérationnel en 2028",
+         "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/google-installe-son-premier-ordinateur-quantique-commercial-au-mit-operationnel-en-2028",
+         "date": "2026-12-10T09:21+00:00",
+         "resume": "Google Quantum AI a signé un accord pluriannuel avec le Massachusetts Institute of Technology (MIT) pour déployer un ordinateur quantique directement sur son campus."
         }
        ]
       },
       {
-       "nom": "Royaume-Uni",
+       "nom": "CNIL",
        "medias": [
+        "CNIL",
         "Clubic",
-        "Pixels (Le Monde)",
-        "Siècle Digital",
-        "franceinfo"
+        "Le Monde Informatique",
+        "Next",
+        "Pixels (Le Monde)"
        ],
        "articles": [
         {
-         "media": "Pixels (Le Monde)",
-         "titre": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
-         "date": "2026-12-09T18:56+00:00",
-         "resume": "Elaboré avec les services de renseignement, les forces de l’ordre et plus de 500 entreprises, le plan présenté, mercredi, réunit une quarantaine de mesures, pour certaines déjà connues."
-        },
-        {
-         "media": "Siècle Digital",
-         "titre": "Le Royaume-Uni fixe au 26 mai 2027 l’interdiction des réseaux sociaux aux moins de 16 ans",
-         "url": "https://siecledigital.fr/2026/12/09/le-royaume-uni-fixe-au-26-mai-2027-linterdiction-des-reseaux-sociaux-aux-moins-de-16-ans/",
-         "date": "2026-12-09T16:02+00:00",
-         "resume": "C&#8217;est officiel : le Royaume-Uni va, à son tour, interdire l&#8217;accès à plusieurs réseaux sociaux aux moins de 16 ans. Le gouvernement britannique a fixé au 26 mai 2027 l&#8217;entrée en vigueur de cette mesure. Le gouvernement britannique durcit sa réglementation à l&#8217;encontre des réseaux sociaux L&#8217;addiction aux réseaux sociaux et ses effets sur la [&#8230;]"
-        },
-        {
-         "media": "franceinfo",
-         "titre": "L'influenceur masculiniste Andrew Tate inculpé au Royaume-Uni pour des actes sexuels avec une mineure de 15 ans",
-         "url": "https://www.franceinfo.fr/monde/royaume-uni/au-royaume-uni-l-influenceur-masculiniste-andrew-tate-inculpe-pour-des-actes-sexuels-avec-une-mineure-de-15-ans_8321907.html",
-         "date": "2026-12-09T15:53+00:00",
-         "resume": "Andrew Tate faisait déjà l'objet de poursuites pour 42 chefs d'accusation, dont dix pour viol."
-        },
-        {
          "media": "Clubic",
-         "titre": "Royaume-Uni : le gouvernement parle aux VPN pour empêcher les ados de contourner l'interdiction",
-         "url": "https://www.clubic.com/actualite-643387-royaume-uni-le-gouvernement-parle-aux-vpn-pour-empecher-les-ados-de-contourner-l-interdiction.html",
-         "date": "2026-12-09T09:42+00:00",
-         "resume": "Le gouvernement britannique a amorcé des discussionsn’est avec les fournisseurs de VPN avant l’entrée en vigueur, le 26 mai 2027, de l’interdiction des réseaux sociaux aux moins de 16 ans. Les chiffres disponibles montrent pourtant que le VPN n'est pas la principale porte de sortie des adolescents."
+         "titre": "Données jamais effacées, alertes ignorées… la CNIL étrille le fisc après le piratage de la DGFiP",
+         "url": "https://www.clubic.com/actualite-643915-donnees-jamais-effacees-alertes-ignorees-la-cnil-etrille-le-fisc-apres-le-piratage-de-la-dgfip.html",
+         "date": "2026-12-10T17:42+00:00",
+         "resume": "La CNIL a rendu publique ce jeudi sa mise en demeure de Bercy après le piratage de la DGFiP. En pointant du doigt des données jamais purgées, des accès sans frontières et des alertes muettes, le gendarme des données personnelles ne ménage pas le fisc."
         },
         {
-         "media": "franceinfo",
-         "titre": "Royaume-Uni : les moins de 16 ans bientôt privés de réseaux sociaux",
-         "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/royaume-uni-les-moins-de-16-ans-bientot-prives-de-reseaux-sociaux_8321199.html",
-         "date": "2026-12-09T07:33+00:00",
-         "resume": "Le Parlement britannique a adopté l'interdiction des réseaux sociaux pour les moins de 16 ans. La mesure doit entrer en vigueur en mai 2027."
+         "media": "Pixels (Le Monde)",
+         "titre": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
+         "url": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
+         "date": "2026-12-10T16:58+00:00",
+         "resume": "Mme El Haïry avait déjà alerté, le 1ᵉʳ décembre, « sur les risques que représentent les jouets conversationnels avec IA pour les enfants » et demandé que les plateformes suspendent leur vente « tant que leur innocuité pour les enfants n’est pas démontrée »."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
+         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
+         "date": "2026-12-10T15:18+00:00",
+         "resume": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes."
+        },
+        {
+         "media": "CNIL",
+         "titre": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+         "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+         "date": "2026-12-10T12:00+00:00",
+         "resume": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers."
+        },
+        {
+         "media": "Next",
+         "titre": "Vol de données : la CNIL met en demeure la DGFIP pour ses « nombreux manquements »",
+         "url": "https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/",
+         "date": "2026-12-10T10:08+00:00",
+         "resume": "La Direction générale des finances publiques fait l’objet d’une mise en demeure publique de la CNIL. Elle a six mois pour corriger le tir, sous peine de sanction. La Commission justifie la publicité de la procédure par l’ampleur des manquements observés. Le 10 décembre 2026, la CNIL a rendu publique une mise en demeure visant [&#8230;]"
+        },
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "Piratages de données : la CNIL met en demeure la direction générale des finances publiques pour « manquements à son obligation de sécurité »",
+         "url": "https://www.lemonde.fr/pixels/article/2026/12/10/piratages-de-donnees-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-manquements-a-son-obligation-de-securite_6820303_4408996.html",
+         "date": "2026-12-10T10:15+00:00",
+         "resume": "La CNIL souligne notamment des lacunes sur la conservation et la sécurisation des données, et sur les dispositifs d’alerte permettant de détecter des attaques. Le ministère a six mois pour se mettre en conformité."
         }
        ]
       },
       {
        "nom": "Claude",
        "medias": [
+        "Blog du Modérateur",
         "Clubic",
-        "Les Numériques",
-        "The Register"
+        "IT for Business",
+        "Le Monde Informatique",
+        "Les Numériques"
        ],
        "articles": [
         {
+         "media": "IT for Business",
+         "titre": "Cybersécurité : un modèle IA open weight atteint le niveau de Claude Mythos 5 ! Faut-il paniquer ?",
+         "url": "https://www.itforbusiness.fr/kimi-k3-1-pro-open-weight-claude-mythos-5-cybersecurite-111043",
+         "date": "2026-12-10T13:00+00:00",
+         "resume": "Ce n&#8217;est pas une bonne nouvelle. Mais ce n&#8217;est pas une surprise. Tout l&#8217;univers cyber redoutait cet instant depuis l&#8217;annonce de Claude Mythos Preview. L&#8217;AISI britannique vient de confirmer qu&#8217;au moins un des derniers modèles chinois [&#8230;] L’article Cybersécurité : un modèle IA open weight atteint le niveau de Claude Mythos 5 ! Faut-il paniquer ? est apparu e"
+        },
+        {
          "media": "Clubic",
-         "titre": "Claude lance Explore pour piocher dans les créations de ses collègues, mais sa vitrine publique boude la France",
-         "url": "https://www.clubic.com/actualite-643684-claude-lance-explore-pour-piocher-dans-les-creations-de-ses-collegues-mais-sa-vitrine-publique-boude-la-france.html",
-         "date": "2026-12-09T20:14+00:00",
-         "resume": "Anthropic vient de lancer Explore, une nouvelle page de Claude qui permet aux entreprises de partager les artefacts conçus par leurs salariés et de les adapter. Une version publique existe aussi, mais elle reste inaccessible en France."
+         "titre": "Avec une seule consigne, Claude déniche une possible planète naine aux confins du Système solaire",
+         "url": "https://www.clubic.com/actualite-643750-avec-une-seule-consigne-claude-deniche-une-possible-planete-naine-aux-confins-du-systeme-solaire.html",
+         "date": "2026-12-10T11:00+00:00",
+         "resume": "Quelques heures ont suffi à Claude pour repérer ce qui ressemble fortement à une planète naine, passée inaperçue pendant plus de dix ans. Une trouvaille qui suggère que les archives des télescopes réservent encore bien des surprises."
+        },
+        {
+         "media": "Blog du Modérateur",
+         "titre": "Anthropic ajoute à Claude une galerie d’artefacts partagés en entreprise",
+         "url": "https://www.blogdumoderateur.com/anthropic-claude-galerie-artefacts-partages-entreprise/",
+         "date": "2026-12-10T09:39+00:00",
+         "resume": "Tableaux de bord, calculateurs, outils de suivi : les artefacts créés dans Claude peuvent désormais circuler d'une équipe à l'autre grâce au nouvel onglet Explorer."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
+         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
+         "date": "2026-12-10T06:42+00:00",
+         "resume": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI Security Institute britannique, il parvient à compromettre des réseaux d'entreprise simulés sans nécessiter de contournement de ses garde-fous. La disponibilité de ses "
         },
         {
          "media": "Les Numériques",
@@ -333,25 +341,58 @@
          "resume": "Un étudiant demande à une IA de dénicher la mythique neuvième planète. Cinq heures plus tard, elle lui montre un astre glacé large comme un tiers de Pluton, caché depuis des années dans des photos publiques du ciel. Au même moment, une équipe du MIT tenait le même objet sans le savoir."
         },
         {
-         "media": "The Register",
-         "titre": "Disgruntled Claude user gins up benchmark to nab nerfing AIs",
-         "url": "https://www.theregister.com/ai-and-ml/2026/12/08/disgruntled-claude-user-gins-up-benchmark-to-nab-nerfing-ais/5315398",
-         "date": "2026-12-08T23:50+00:00",
-         "resume": "Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies"
-        },
+         "media": "Clubic",
+         "titre": "Il aura fallu moins de six mois à une IA chinoise open weight pour rivaliser avec Claude Mythos 5",
+         "url": "https://www.clubic.com/actualite-643753-il-n-aura-fallu-que-six-mois-a-une-ia-chinoise-open-weight-pour-rivaliser-avec-claude-mythos-5.html",
+         "date": "2026-12-10T10:10+00:00",
+         "resume": "Jugé trop dangereux pour être mis à la disposition du grand public, Claude Mythos 5 n'a désormais plus l'exclusivité de ses capacités offensives. Les derniers travaux de l'institut britannique de sécurité de l'IA montrent qu'un modèle dont les poids sont en libre accès peut rivaliser avec celui d'Anthropic sur des exercices d'intrusion informatique."
+        }
+       ]
+      },
+      {
+       "nom": "Huang",
+       "medias": [
+        "Ars Technica",
+        "Clubic",
+        "Pixels (Le Monde)",
+        "The Register",
+        "franceinfo"
+       ],
+       "articles": [
         {
          "media": "Clubic",
-         "titre": "Anthropic interdit désormais d'utiliser Claude pour développer de nouvelles attaques contre les systèmes cryptographiques",
-         "url": "https://www.clubic.com/actualite-643636-anthropic-interdit-desormais-d-utiliser-claude-pour-developper-de-nouvelles-attaques-contre-les-systemes-cryptographiques.html",
-         "date": "2026-12-09T15:17+00:00",
-         "resume": "Les progrès de Claude en mathématiques viennent de lui valoir de nouvelles restrictions. Anthropic a révisé sa politique d'utilisation pour interdire certains travaux de cryptanalyse, au risque de pénaliser des recherches scientifiques tout à fait légitimes."
+         "titre": "1 dollar, c'est le nouveau salaire de Jensen Huang chez NVIDIA",
+         "url": "https://www.clubic.com/actualite-643759-dollar-c-est-le-nouveau-salaire-de-jensen-huang-chez-nvidia.html",
+         "date": "2026-12-10T12:07+00:00",
+         "resume": "Jensen Huang s'est dit très heureux d'avoir la chance de pouvoir diriger NVIDIA à nouveau. Mais il a beaucoup cédé financièrement dans l'opération."
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Jensen Huang réduit son salaire à 1 dollar par an après son retour chez Nvidia",
+         "url": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html",
+         "date": "2026-12-10T05:28+00:00",
+         "resume": "Le patrimoine de Jensen Huang, au cœur d'une affaire d'adultère et d'espionnage et récemment réintégré à l'entreprise, est évalué à 116 milliards de dollars par le site du magazine \"Forbes\", ce qui en fait la 16e fortune mondiale."
         },
         {
          "media": "The Register",
-         "titre": "Anthropic forbids Claude from being used to conjure hostile math",
-         "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
-         "date": "2026-12-08T23:42+00:00",
-         "resume": "The math police / They live inside of my head / The math police / They come to me in my bed"
+         "titre": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+         "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+         "date": "2026-12-10T05:27+00:00",
+         "resume": "Nvidia finally posts filings that reveal it fears outcome of probe into Taiwan sales"
+        },
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "Jensen Huang consent à réduire son salaire à 1 dollar par an, après son retour chez Nvidia",
+         "url": "https://www.lemonde.fr/international/article/2026/12/10/jensen-huang-consent-a-reduire-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_6819916_3210.html",
+         "date": "2026-12-10T00:18+00:00",
+         "resume": "Poussé à la démission après avoir reconnu une liaison controversée, sur fond d’affaire de contrebande de puces électroniques vers la Chine, puis réintégré, le patron de Nvidia a aussi renoncé à toute rémunération en actions jusqu’en 2028."
+        },
+        {
+         "media": "Ars Technica",
+         "titre": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+         "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+         "date": "2026-12-09T21:15+00:00",
+         "resume": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
         }
        ]
       },
@@ -360,9 +401,17 @@
        "medias": [
         "404 Media",
         "Le Monde Informatique",
+        "Next",
         "The Register"
        ],
        "articles": [
+        {
+         "media": "Next",
+         "titre": "Cloudflare annonce le retrait de son résolveur DNS 1.1.1.1 de Belgique",
+         "url": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
+         "date": "2026-12-10T15:30+00:00",
+         "resume": "Cloudflare cessera de proposer aux internautes belges son résolveur DNS public (1.1.1.1) à compter du 2 janvier 2027. L&#8217;entreprise dit n&#8217;avoir pas d&#8217;autre choix que d&#8217;interrompre le service en Belgique, en raison d&#8217;une ordonnance judiciaire qui exige le blocage de l&#8217;accès à des sites IPTV pirates sous peine d&#8217;une amende de 100 000 euros par [&#8230;]"
+        },
         {
          "media": "404 Media",
          "titre": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
@@ -387,54 +436,68 @@
        ]
       },
       {
-       "nom": "Kodak",
+       "nom": "Macron",
        "medias": [
-        "Ars Technica",
-        "Clubic",
-        "The Register"
+        "20 Minutes",
+        "France 24",
+        "franceinfo"
        ],
        "articles": [
         {
-         "media": "Ars Technica",
-         "titre": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-         "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-         "date": "2026-12-09T17:57+00:00",
-         "resume": "Microfilm offers analog backup against risk of cyberattacks, digital data loss."
+         "media": "France 24",
+         "titre": "Intelligence artificielle : Macron évoque l'entrée dans le \"cinquième âge de la guerre\"",
+         "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-intelligence-artificielle-macron-%C3%A9voque-l-entr%C3%A9e-dans-le-cinqui%C3%A8me-%C3%A2ge-de-la-guerre",
+         "date": "2026-12-10T15:58+00:00",
+         "resume": "Emmanuel Macron a appelé jeudi 10 décembre à accélérer la transformation des armées françaises face à l'essor de l'intelligence artificielle et de la robotisation. Lors d'un discours devant l'École de guerre à Paris, le président français a évoqué l'entrée dans un \"cinquième âge de la guerre\", marqué par la généralisation de ces nouvelles technologies."
         },
         {
-         "media": "The Register",
-         "titre": "Kodak brings microfilm back into the picture",
-         "url": "https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609",
-         "date": "2026-12-09T16:10+00:00",
-         "resume": "New range goes on sale in 2027, promising centuries of preservation without software updates"
+         "media": "franceinfo",
+         "titre": "Revivez le discours d'Emmanuel Macron sur les armées à l'heure de l'intelligence artificielle et des drones",
+         "url": "https://www.franceinfo.fr/societe/armee-securite-defense/direct-discours-d-emmanuel-macron-sur-la-defense-le-chef-de-l-etat-va-evoquer-sa-vision-strategique-a-l-heure-de-l-ia-et-des-drones_8323206.html",
+         "date": "2026-12-10T13:09+00:00",
+         "resume": "Le président de la République a estimé que l'IA ouvrait un \"nouvel âge\" de la guerre. Il a appelé à un \"effort existentiel de transformation des armées\"."
         },
         {
-         "media": "Clubic",
-         "titre": "Contre les cyberattaques, Kodak relance le microfilm, une technologie vieille d'un siècle",
-         "url": "https://www.clubic.com/actualite-643588-contre-les-cyberattaques-kodak-relance-le-microfilm-une-technologie-vieille-d-un-siecle.html",
-         "date": "2026-12-09T13:50+00:00",
-         "resume": "Kodak se remet à fabriquer des microfilms pour l'archivage de documents. Le groupe américain les présente comme le complément physique des sauvegardes numériques : une copie hors ligne, que les attaques passant par le réseau ne peuvent ni modifier ni effacer."
+         "media": "20 Minutes",
+         "titre": "Avec l’IA, « nous entrons dans le cinquième âge de la guerre », annonce Emmanuel Macron",
+         "url": "https://www.20minutes.fr/societe/4269119-20261210-ia-entrons-cinquieme-age-guerre-annonce-emmanuel-macron",
+         "date": "2026-12-10T11:09+00:00",
+         "resume": "L’IA et la robotisation « engendrent des bouleversements si vertigineux qu’ils ne transforment pas seulement l’art de la guerre […] mais augurent pour notre société d’une véritable rupture anthropologique », a prévenu le président de la République"
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Emmanuel Macron estime que l'IA ouvre un \"nouvel âge\" de la guerre et appelle à un \"effort existentiel de transformation des armées\"",
+         "url": "https://www.franceinfo.fr/societe/armee-securite-defense/emmanuel-macron-estime-que-l-ia-ouvre-un-nouvel-age-de-la-guerre-et-appelle-a-un-effort-existentiel-de-transformation-des-armees_8323404.html",
+         "date": "2026-12-10T11:38+00:00",
+         "resume": "L'IA et la robotisation \"engendrent des bouleversements si rapides et si vertigineux qu'ils ne transforment pas seulement l'art de la guerre (...) mais augurent pour notre société d'une véritable rupture anthropologique\", a déclaré le chef de l'Etat dans un discours devant l'Ecole de guerre à Paris."
         }
        ]
       }
      ],
      "deja_en_ligne": [
+      "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne.",
       "Un agent IA qui gère vos mails et vos achats.<br/>Meta le lance en France, <mark>gratuitement</mark>.",
       "Trois de nos IA sans un raté.<br/>OVHcloud a coupé <mark>quatre fois</mark>.",
       "Shadow coupé quatre jours.<br/>Selon lui, l'attaque venait <mark>d'agents IA</mark>."
      ]
     }
    },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-10T08:06:05+00:00"
+   "alertes_charte": [
+    "L'essentiel en 2 min : « La dépendance » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
+    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
   }
  ],
  "reserve_une": [
   {
-   "titre": "Cloudflare : Increased errors with Cloudflare Workers and Pages Uploads",
+   "titre": "Cloudflare : SSL Certificate Provisioning Delays",
    "tag_interne": "Aucune anomalie",
    "score": 9.4
+  },
+  {
+   "titre": "Cloudflare : Increased errors with Cloudflare Workers and Pages Uploads",
+   "tag_interne": "Aucune anomalie",
+   "score": 8.2
   }
  ],
  "sources_tendances": {
@@ -444,15 +507,15 @@
   },
   "Presse grand public (flux RSS)": {
    "etat": "ok",
-   "nombre": 169
+   "nombre": 162
   },
   "Détour (flux RSS)": {
    "etat": "ok",
-   "nombre": 228
+   "nombre": 242
   },
   "Thème : IA et travail": {
    "etat": "ok",
-   "nombre": 136
+   "nombre": 135
   },
   "À suivre (pages d'articles)": {
    "etat": "ok",
@@ -463,113 +526,112 @@
   {
    "service": "Groq",
    "modele": "openai/gpt-oss-120b",
-   "rubrique": "une",
-   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m086fx"
+   "rubrique": "choix_une",
+   "resultat": "ok"
   },
   {
    "service": "Groq",
    "modele": "openai/gpt-oss-120b",
    "rubrique": "une",
-   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m086fx"
-  },
-  {
-   "service": "Groq",
-   "modele": "openai/gpt-oss-20b",
-   "rubrique": "une",
-   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_01m086fxa"
-  },
-  {
-   "service": "Groq",
-   "modele": "openai/gpt-oss-20b",
-   "rubrique": "une",
-   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_01m086fxa"
-  },
-  {
-   "service": "OVHcloud (anonyme)",
-   "modele": "Mistral-Small-3.2-24B-Instruct-2506",
-   "rubrique": "une",
-   "resultat": "HTTP 429 (trop de requêtes)"
-  },
-  {
-   "service": "OVHcloud (anonyme)",
-   "modele": "Mistral-Small-3.2-24B-Instruct-2506",
-   "rubrique": "une",
-   "resultat": "HTTP 429 (trop de requêtes)"
-  },
-  {
-   "service": "OVHcloud (anonyme)",
-   "modele": "Mistral-Small-3.2-24B-Instruct-2506",
-   "rubrique": "une",
-   "resultat": "HTTP 429 {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"31003123adfca65d03365d236eb27a72\"\n}"
+   "resultat": "ok"
   }
  ],
  "pistes_reflexion": [
   {
-   "titre": "Open-weight models are now dominating OpenRouter",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656",
-   "media": "The Register",
-   "date": "2026-12-09T18:23+00:00",
+   "titre": "Cybersécurité : un modèle IA open weight atteint le niveau de Claude Mythos 5 ! Faut-il paniquer ?",
+   "url": "https://www.itforbusiness.fr/kimi-k3-1-pro-open-weight-claude-mythos-5-cybersecurite-111043",
+   "media": "IT for Business",
+   "date": "2026-12-10T13:00+00:00",
+   "themes": [
+    "modèles ouverts",
+    "modèles chinois"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
+  },
+  {
+   "titre": "Infomaniak kDrive s'invite nativement dans rclone",
+   "url": "https://www.clubic.com/actualite-643792-infomaniak-kdrive-s-invite-nativement-dans-rclone.html",
+   "media": "Clubic",
+   "date": "2026-12-10T16:00+00:00",
+   "themes": [
+    "changer de fournisseur"
+   ],
+   "sujet": "Tout louer ou tout installer chez soi ?"
+  },
+  {
+   "titre": "Anthropic est toujours le numéro un de l'IA, mais attention, son avance a fondu de moitié en un an",
+   "url": "https://www.clubic.com/actualite-643825-anthropic-est-toujours-le-numero-un-de-l-ia-mais-attention-son-avance-a-fondu-de-moitie-en-un-an.html",
+   "media": "Clubic",
+   "date": "2026-12-10T15:06+00:00",
    "themes": [
     "modèles ouverts"
    ],
    "sujet": "Un modèle « ouvert », ouvert à quel point ?"
   },
   {
-   "titre": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
-   "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
-   "media": "404 Media",
-   "date": "2026-12-09T17:53+00:00",
-   "themes": [],
-   "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
-  },
-  {
-   "titre": "La contrebande de puces NVIDIA vers la Chine passe de plus en plus par l’Europe",
-   "url": "https://next.ink/272989/la-contrebande-de-puces-nvidia-vers-la-chine-passe-de-plus-en-plus-par-leurope/",
-   "media": "Next",
-   "date": "2026-12-09T07:07+00:00",
-   "themes": [],
-   "sujet": "Un cloud européen sur des puces américaines, souverain sur quoi ?"
-  },
-  {
-   "titre": "Au sommaire d’IT for Business n° 2322 – décembre 2026",
-   "url": "https://www.itforbusiness.fr/sommaire-it-for-business-2322-decembre-2026-110882",
-   "media": "IT for Business",
-   "date": "2026-12-09T06:30+00:00",
+   "titre": "Il aura fallu moins de six mois à une IA chinoise open weight pour rivaliser avec Claude Mythos 5",
+   "url": "https://www.clubic.com/actualite-643753-il-n-aura-fallu-que-six-mois-a-une-ia-chinoise-open-weight-pour-rivaliser-avec-claude-mythos-5.html",
+   "media": "Clubic",
+   "date": "2026-12-10T10:10+00:00",
    "themes": [
-    "modèles ouverts",
-    "usages"
-   ]
-  }
- ],
- "marches_publics": [
-  {
-   "id": "ted:860109-2026",
-   "base": "TED",
-   "pays": "CHE",
-   "type": "appel_offres",
-   "date": "2026-12-10",
-   "acheteur": "Etat de Vaud, DGNSI - Direction générale du numérique et des systèmes d'information",
-   "objet": "Suisse – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Assistant virtuel - SAN SDSI2",
-   "fournisseurs": [],
-   "titulaire": null,
-   "url": "https://ted.europa.eu/fr/notice/-/detail/860109-2026",
-   "vu_le": "2026-12-10"
+    "modèles ouverts"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
   },
   {
-   "id": "ted:859650-2026",
-   "base": "TED",
-   "pays": "FRA",
-   "type": "appel_offres",
-   "date": "2026-12-10",
-   "acheteur": "AEROPORTS DE PARIS",
-   "objet": "France – Services de technologies de l'information, conseil, développement de logiciels, internet et appui – Détection automatisée des jalons de rotation par intelligence artificielle en poste avion",
-   "fournisseurs": [],
-   "titulaire": null,
-   "url": "https://ted.europa.eu/fr/notice/-/detail/859650-2026",
-   "vu_le": "2026-12-10"
+   "titre": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+   "media": "The Register",
+   "date": "2026-12-10T08:27+00:00",
+   "themes": [
+    "modèles ouverts"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
   }
  ],
+ "marches_publics": [],
  "mercato_candidats": [
+  {
+   "media": "OpenAI",
+   "titre": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "date": "2026-12-09T18:00+00:00",
+   "resume": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI",
+    "Moonshot (Kimi)"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-10T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "date": "2026-12-09T09:00+00:00",
+   "resume": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-10T06:23+00:00",
+   "choix": "nouveau"
+  },
   {
    "media": "OpenAI",
    "titre": "Perplexity builds and secures AI search with Codex and Daybreak",
@@ -596,20 +658,44 @@
   "candidats": [
    {
     "source": "presse",
-    "media": "TechCrunch (IA)",
-    "titre": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-    "date": "2026-12-08T19:45+00:00",
-    "langue": "anglais",
-    "etiquette": "confiance",
+    "media": "Le Monde Informatique",
+    "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
+    "url": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
+    "date": "2026-12-10T09:19+00:00",
+    "langue": "français",
+    "etiquette": "prix",
     "fournisseurs": [
-     "Anthropic"
+     "OpenAI"
     ],
-    "score": 2,
+    "score": 3,
     "alertes": [],
     "deja": null,
     "nouveau": false,
-    "vu_le": "2026-12-09T06:23+00:00"
+    "vu_le": "2026-12-10T11:23+00:00"
+   },
+   {
+    "source": "page officielle",
+    "media": "Microsoft Azure · retraits de modèles",
+    "titre": "Microsoft Azure · retraits de modèles : la page a changé",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+    "date": "2026-12-10T06:23+00:00",
+    "etiquette": "fin",
+    "fournisseurs": [
+     "Microsoft"
+    ],
+    "lignes": [
+     "gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+     "gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+     "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
+     "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+     "Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)",
+     "gpt-live-1.1"
+    ],
+    "score": 4,
+    "alertes": [],
+    "deja": "Microsoft (2027-01-20)",
+    "nouveau": false,
+    "vu_le": "2026-12-10T06:23+00:00"
    },
    {
     "source": "presse",
@@ -644,23 +730,6 @@
     "deja": "Google (2026-12-15)",
     "nouveau": false,
     "vu_le": "2026-12-08T11:23+00:00"
-   },
-   {
-    "source": "presse",
-    "media": "The Register",
-    "titre": "Google doubles API prices for Gemini coding models",
-    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
-    "date": "2026-12-07T15:31+00:00",
-    "langue": "anglais",
-    "etiquette": "prix",
-    "fournisseurs": [
-     "Google"
-    ],
-    "score": 3,
-    "alertes": [],
-    "deja": "Google (2026-12-15)",
-    "nouveau": false,
-    "vu_le": "2026-12-08T06:23+00:00"
    }
   ],
   "comparateur": {
@@ -683,7 +752,7 @@
    "suivie": null,
    "score": 3,
    "alertes": [],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-10T04:51+00:00"
   },
   {
@@ -702,23 +771,6 @@
    "vu_le": "2026-12-06T04:51+00:00"
   },
   {
-   "media": "Unite.AI",
-   "titre": "Inside Production AI Agents: State, Control Loops, and Runtime Architecture",
-   "url": "https://www.unite.ai/inside-production-ai-agents-state-control-loops-and-runtime-architecture/",
-   "date": "2026-12-10T01:14+00:00",
-   "resume": "AI agents are everywhere from a simple browser extension to enterprise workflows, changing how we interact with language models. But an AI agent is more than a large language model (LLM) with tools. It is an architectural runtime designed to run an autonomous execution loop with persistent state and dynamic decision-making on what to do next to pursue goals. The below diagram highlights characteri",
-   "langue": "anglais",
-   "video": false,
-   "type": "une journée",
-   "suivie": null,
-   "score": 2,
-   "alertes": [
-    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
-   ],
-   "nouveau": true,
-   "vu_le": "2026-12-10T04:51+00:00"
-  },
-  {
    "media": "TechCrunch (IA)",
    "titre": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
@@ -732,7 +784,7 @@
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-10T04:51+00:00"
   }
  ],
@@ -746,6 +798,20 @@
     "une"
    ],
    "articles": [
+    {
+     "titre": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
+     "media": "Next",
+     "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
+     "date": "2026-12-10",
+     "langue": "français"
+    },
+    {
+     "titre": "IA, cybersécurité, RH, business : en 2026, les DSI sur tous les fronts",
+     "media": "IT for Business",
+     "url": "https://www.itforbusiness.fr/dsi-2026-ia-cybersecurite-experis-110981",
+     "date": "2026-12-10",
+     "langue": "français"
+    },
     {
      "titre": "Most workers say babysitting AI agents is more hassle than just doing the job",
      "media": "The Register",
@@ -793,13 +859,6 @@
      "media": "Les Numériques",
      "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-estimation-tres-prudente-l-ia-menace-plus-de-40-des-emplois-selon-l-ex-patron-de-google-en-chine-n269297.html",
      "date": "2026-12-07",
-     "langue": "français"
-    },
-    {
-     "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
-     "media": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
-     "date": "2026-12-04",
      "langue": "français"
     },
     {

@@ -1,13 +1,13 @@
 {
- "genere_le": "2026-12-10T18:22:14+00:00",
+ "genere_le": "2026-12-10T19:06:00+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
    "etat": "ok"
   },
   "Meteoalarm": {
-   "etat": "partiel",
-   "raison": "FR : HTTPStatusError"
+   "etat": "erreur",
+   "raison": "ValueError: flux injoignables : FR : HTTPStatusError, DE : HTTPStatusError"
   },
   "CERT-FR": {
    "etat": "ok"
@@ -179,26 +179,6 @@
      "type": "statut_fournisseur",
      "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
      "titre": "Issues with Sending Email on recent workers paid accounts"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-ocom6bohjq7l",
-   "titre": "Cloudflare : Network Performance Issues in Dallas and Amsterdam",
-   "type": "incident_amont",
-   "debut": "2026-12-03T18:25+00:00",
-   "fin": "2026-12-04T01:56+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
-     "titre": "Network Performance Issues in Dallas and Amsterdam"
     }
    ],
    "source_auto": "cloudflare",
