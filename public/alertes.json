@@ -1,5 +1,18 @@
 [
  {
+  "fournisseur": "ovhcloud",
+  "type": "vigilance",
+  "niveau": "orange",
+  "titre": "Vigilance orange sur OVHcloud",
+  "texte": "OVHcloud AI Endpoints : Temps de réponse 20,1 fois plus long que d'habitude.",
+  "horodatage": "2026-12-10T05:11:58+00:00",
+  "id": "ovhcloud-vigilance-202612100511",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
   "fournisseur": "mistral",
   "type": "vigilance",
   "niveau": "orange",
@@ -1280,19 +1293,6 @@
   "texte": "OVHcloud AI Endpoints fonctionne de nouveau, après environ 285 minutes de panne (durée entre deux passages de la sonde). Pensez à la réclamation : le calcul d'avoir est dans Indicateurs.",
   "horodatage": "2026-11-27T03:12:44+00:00",
   "id": "ovhcloud-fin-orage-202611270312",
-  "canaux": [
-   "ntfy",
-   "site"
-  ]
- },
- {
-  "fournisseur": "ovhcloud",
-  "type": "orage",
-  "niveau": "rouge",
-  "titre": "Orage sur OVHcloud",
-  "texte": "OVHcloud AI Endpoints est en panne (50 % d'échecs). La panne vient du fournisseur, pas de chez vous. Itinéraire bis : Mistral, Scaleway, IONOS fonctionne normalement.",
-  "horodatage": "2026-11-26T22:27:42+00:00",
-  "id": "ovhcloud-orage-202611262227",
   "canaux": [
    "ntfy",
    "site"
