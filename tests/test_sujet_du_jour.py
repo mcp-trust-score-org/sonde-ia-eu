@@ -112,3 +112,35 @@ def test_un_incident_sans_effet_ne_devient_plus_un_brouillon():
     assert vaut_un_brouillon({**mineur, "evenement": {"presse": {"nb_medias": 3}}})         # repris : oui
     assert vaut_un_brouillon({"niveau": "confirme", "evenement": {}})                       # mesuré : oui
     assert vaut_un_brouillon({"niveau": "non_mesure", "evenement": {}})
+
+
+def test_le_choix_du_sujet_tient_dans_la_limite_de_groq():
+    """10 et 11 décembre 2026 : la fiche entière (8 sujets, tous leurs articles) dépassait la limite de Groq (413).
+    Le choix part maintenant avec une fiche courte, qui tient dans la même limite que les autres requêtes."""
+    import json
+    import httpx
+    from pathlib import Path
+    import yaml
+    from sonde.redaction import Redacteur, consigne_du_choix, fiche_du_choix
+    racine = Path(__file__).resolve().parents[1]
+    conf = yaml.safe_load((racine / "config" / "redaction.yaml").read_text(encoding="utf-8"))
+    envoyes = []
+
+    def repondre(req):
+        envoyes.append(json.loads(req.content))
+        return httpx.Response(200, json={"choices": [{"message": {"content": '{"aucun": true, "raison": "test"}'}}]})
+    client = httpx.Client(transport=httpx.MockTransport(repondre))
+    charte = (racine / "redaction" / "CHARTE.md").read_text(encoding="utf-8")
+    r = Redacteur(conf["redacteur"], charte, client, {"GROQ_API_KEY": "cle"}, attendre=lambda s: None)
+    sujets = [{"nom": f"Entreprise {i}", "medias": {f"Média {k}" for k in range(9)},
+               "articles": [{"media": f"Média {k}", "titre": "Un titre d'article assez long " * 4,
+                             "url": f"https://exemple.fr/{i}/{k}", "date": "2026-12-10T08:00+00:00",
+                             "resume": "Un résumé détaillé de l'article, avec des chiffres et des noms. " * 8 + "[&#8230;]"}
+                            for k in range(10)]} for i in range(8)]
+    fiche = fiche_du_choix(sujets, ["Un titre déjà en une " * 3] * 15)
+    assert len(fiche["sujets_repris_par_la_presse"]) == 6
+    assert all(len(s["articles"]) == 3 for s in fiche["sujets_repris_par_la_presse"])
+    assert "&#8230;" not in json.dumps(fiche, ensure_ascii=False)
+    r.ecrire(consigne_du_choix("jeudi 10 décembre 2026"), fiche, "choix_une")
+    assert "À la une : l'édition pour les entreprises" in envoyes[0]["messages"][0]["content"]
+    assert sum(len(m["content"]) for m in envoyes[0]["messages"]) <= 17000
