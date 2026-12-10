@@ -1,12 +1,12 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-10 à 11:23 UTC.
+Dernier passage : 2026-12-10 à 16:23 UTC.
 
 ## Côté fournisseurs : à valider
 
 _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sans lecture de la source. Jamais un lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Pour en ajouter un, donnez son numéro à Claude. 🆕 = apparu depuis le passage précédent._
 
-1. 🆕 2026-12-10 · **prix** · OpenAI · Le Monde Informatique : [ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête](https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete)
+1. 2026-12-10 · **prix** · OpenAI · Le Monde Informatique : [ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête](https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete)
 2. 2026-12-10 · **fin de service** · Microsoft · Microsoft Azure · retraits de modèles : [Microsoft Azure · retraits de modèles : la page a changé](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule)
    ↳ nouveau sur la page : « gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 »
    ↳ nouveau sur la page : « gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 »
