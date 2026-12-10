@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T11:10:38+00:00",
+ "genere_le": "2026-12-10T11:20:38+00:00",
  "fournisseurs": {
   "mistral": {
    "type": "lien",
@@ -8,42 +8,7 @@
   "scaleway": {
    "type": "statuspage",
    "url": "https://status.scaleway.com",
-   "etat_officiel": "Tout fonctionne",
-   "gravite": 0,
-   "incident_en_cours": null,
-   "incidents_30j": [
-    {
-     "titre": "[Generative APIs] - Instabilities on GLM 5.3 model",
-     "debut": "2026-12-09T11:21+00:00",
-     "fin": "2026-12-09T11:29+00:00",
-     "impact": "minor",
-     "lien": "https://stspg.io/nw3r6tgpvwcn"
-    },
-    {
-     "titre": "[GENERATIVE API] GPT-OSS-120B model downtime",
-     "debut": "2026-12-01T12:30+00:00",
-     "fin": "2026-12-02T10:35+00:00",
-     "impact": "none",
-     "lien": "https://stspg.io/r1357smbg5j9"
-    },
-    {
-     "titre": "[GENERATIVE API] - [GLOBAL] - Increased error rate for model DeepSeek v4.1 Flash 1017",
-     "debut": "2026-11-17T14:43+00:00",
-     "fin": "2026-11-19T13:20+00:00",
-     "impact": "minor",
-     "lien": "https://stspg.io/psyhyg4czq4q"
-    },
-    {
-     "titre": "[Generative API] - [global] - GLM-5.3 timeouts",
-     "debut": "2026-11-16T14:06+00:00",
-     "fin": "2026-11-18T09:09+00:00",
-     "impact": "minor",
-     "lien": "https://stspg.io/1dp6578twk7b"
-    }
-   ],
-   "composants_suivis": [
-    "Generative API"
-   ]
+   "erreur": "page de statut illisible (ReadTimeout)"
   },
   "ovhcloud": {
    "type": "statuspage",
@@ -67,13 +32,7 @@
   "ionos": {
    "type": "statuspage",
    "url": "https://status.ionos.cloud",
-   "etat_officiel": "Tout fonctionne",
-   "gravite": 0,
-   "incident_en_cours": null,
-   "incidents_30j": [],
-   "composants_suivis": [
-    "AI Model Hub"
-   ]
+   "erreur": "page de statut illisible (ReadTimeout)"
   }
  }
 }
