@@ -1253,6 +1253,7 @@ button.mxb-cadre:hover { box-shadow: 0 0 0 3px var(--yellow); }
 .regles { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 18px; }
 .regles section { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
 .regles h3 { margin: 0 0 6px; font-family: var(--f-display); font-weight: 800; font-size: 22px; text-transform: uppercase; color: var(--yellow); }
+.page-texte .regles + h2 { margin-top: 44px; }
 .regles p, .faq p { margin: 0; color: #D6D6D6; font-size: 15px; line-height: 1.55; }
 .faq { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
 .faq details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 0 18px; }
