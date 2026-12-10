@@ -26,7 +26,7 @@ jobs:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       ALERTE_WEBHOOK_URL: ${{ secrets.ALERTE_WEBHOOK_URL }}
       NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}   # alertes Premium envoyées aux appareils abonnés du site
-      SITE_URL: https://sonde-ia-eu-iris.vercel.app
+      SITE_URL: https://www.iris-club-media.com
       POINT_DE_MESURE: "GitHub Actions (région non garantie)"
     steps:
       - uses: actions/checkout@v4

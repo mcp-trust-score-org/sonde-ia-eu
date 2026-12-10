@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 5
     env:
       NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
-      SITE_URL: https://sonde-ia-eu-iris.vercel.app
+      SITE_URL: https://www.iris-club-media.com
     steps:
       - uses: actions/checkout@v4
         with:

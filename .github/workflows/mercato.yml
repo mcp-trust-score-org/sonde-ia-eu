@@ -38,7 +38,7 @@ jobs:
           if [ -s notification.json ]; then echo "À envoyer :"; cat notification.json; else rm notification.json; echo "Aucun nouveau transfert (ou premier dépôt) : pas de notification."; fi
       - name: Proposer la notification à la rédaction (pilotage → À valider)
         env:
-          SITE_URL: https://sonde-ia-eu-iris.vercel.app
+          SITE_URL: https://www.iris-club-media.com
           NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
         run: |
           # Rien ne part vers les lecteurs : la notification attend le feu vert de la rédaction, qui est prévenue sur son téléphone.

@@ -65,7 +65,7 @@ jobs:
           DATE_BROUILLON: ${{ inputs.date }}
           NUMERO: ${{ inputs.numero }}
           LIENS: ${{ inputs.liens }}
-          SITE_URL: https://sonde-ia-eu-iris.vercel.app   # en dur, comme veille, mesure et plus (la variable GitHub renvoyait vers une redirection)
+          SITE_URL: https://www.iris-club-media.com   # en dur, comme veille, mesure et plus (la variable GitHub renvoyait vers une redirection)
         run: |
           case "$RUBRIQUE" in
             "À la une") R=une ;;
@@ -103,7 +103,7 @@ jobs:
       - name: Prévenir les abonnés (notification sur leur appareil)
         if: ${{ !inputs.retirer }}
         env:
-          SITE_URL: https://sonde-ia-eu-iris.vercel.app   # en dur, comme veille, mesure et plus (la variable GitHub renvoyait vers une redirection)
+          SITE_URL: https://www.iris-club-media.com   # en dur, comme veille, mesure et plus (la variable GitHub renvoyait vers une redirection)
           NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
         run: |
           if [ -z "$NOTIF_SECRET" ] || [ -z "$SITE_URL" ]; then

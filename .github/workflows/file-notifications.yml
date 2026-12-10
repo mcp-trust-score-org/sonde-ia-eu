@@ -16,7 +16,7 @@ jobs:
     steps:
       - name: Envoyer ce qui est dû
         env:
-          SITE_URL: https://sonde-ia-eu-iris.vercel.app
+          SITE_URL: https://www.iris-club-media.com
           NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
         run: |
           if [ -z "$NOTIF_SECRET" ]; then echo "NOTIF_SECRET absent."; exit 0; fi

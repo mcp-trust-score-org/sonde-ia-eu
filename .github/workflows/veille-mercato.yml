@@ -31,7 +31,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Relire les choix de la rédaction (pilotage → Veille)
         env:
-          SITE_URL: https://sonde-ia-eu-iris.vercel.app
+          SITE_URL: https://www.iris-club-media.com
           NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
         run: |
           mkdir -p public
@@ -42,7 +42,7 @@ jobs:
         run: python -m sonde veille-mercato
       - name: Prévenir la rédaction s'il y a du nouveau
         env:
-          SITE_URL: https://sonde-ia-eu-iris.vercel.app
+          SITE_URL: https://www.iris-club-media.com
           NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
         run: |
           if [ -z "$NOTIF_SECRET" ]; then echo "NOTIF_SECRET absent : pas de notification."; exit 0; fi
