@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-10T10:20:38+00:00",
- "phrase": "Temps calme sur 2 fournisseurs, nuages sur Scaleway et OVHcloud.",
+ "genere_le": "2026-12-10T10:24:37+00:00",
+ "phrase": "Temps calme sur 1 fournisseur, nuages sur Mistral et Scaleway, orage sur OVHcloud.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -11,15 +11,15 @@
    "categorie": "fournisseur",
    "offre": "porte",
    "source": "veille",
-   "etat": "soleil",
-   "ciel": "Soleil",
-   "libelle": "Tout va bien",
+   "etat": "eclaircie",
+   "ciel": "Éclaircies",
+   "libelle": "Ça marche, un peu lent",
    "taux_erreur": 0.0,
-   "ttft_ms": 245,
+   "ttft_ms": 455,
    "reference_ttft_ms": 230,
-   "lenteur": 1.06,
-   "vigilance": "vert",
-   "raison": null,
+   "lenteur": 1.98,
+   "vigilance": "jaune",
+   "raison": "Temps de réponse 2,0 fois plus long que d'habitude",
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 100.0,
@@ -72,8 +72,8 @@
     },
     {
      "heure": "2026-12-10T10:00+00:00",
-     "etat": "soleil",
-     "ttft_ms": 245,
+     "etat": "eclaircie",
+     "ttft_ms": 455,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-10T10:20:37+00:00",
+   "derniere_mesure": "2026-12-10T10:24:36+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-10T10:20:37+00:00",
+   "derniere_mesure": "2026-12-10T10:24:36+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -209,15 +209,15 @@
    "categorie": "fournisseur",
    "offre": "anonyme",
    "source": "veille",
-   "etat": "nuage",
-   "ciel": "Nuageux",
-   "libelle": "Ça ralentit",
-   "taux_erreur": 0.333,
-   "ttft_ms": 824,
-   "reference_ttft_ms": 917,
-   "lenteur": 0.9,
-   "vigilance": "orange",
-   "raison": "33 % d'échecs sur les dernières minutes",
+   "etat": "orage",
+   "ciel": "Orage",
+   "libelle": "En panne",
+   "taux_erreur": 0.667,
+   "ttft_ms": 780,
+   "reference_ttft_ms": 916,
+   "lenteur": 0.85,
+   "vigilance": "rouge",
+   "raison": "Panne en cours",
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 93.0,
@@ -333,7 +333,7 @@
    ],
    "derniere_mesure": "2026-12-10T10:20:37+00:00",
    "modele_veille": "mistral-small-3.2",
-   "limites_de_debit_30j": 380,
+   "limites_de_debit_30j": 381,
    "acces_impossible": false,
    "derniere_erreur": "délai dépassé"
   },
@@ -349,9 +349,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 560,
+   "ttft_ms": 442,
    "reference_ttft_ms": 510,
-   "lenteur": 1.1,
+   "lenteur": 0.87,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -407,7 +407,7 @@
     {
      "heure": "2026-12-10T10:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 560,
+     "ttft_ms": 442,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -430,7 +430,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-10T10:20:37+00:00",
+   "derniere_mesure": "2026-12-10T10:24:36+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
