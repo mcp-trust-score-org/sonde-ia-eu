@@ -2437,7 +2437,7 @@ function cadreDiapo(source) {
   copie.classList.add("diapo-rubrique");
   cadre.appendChild(copie);
   const jour = new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
-  cadre.insertAdjacentHTML("beforeend", `<div class="diapo-pied"><span class="brand"><span class="brand-word">IRIS</span><span class="brand-dot"></span></span><span>Faits vérifiés à leur source par la rédaction d'IRIS · ${jour}</span><span>sonde-ia-eu-iris.vercel.app</span></div>`);
+  cadre.insertAdjacentHTML("beforeend", `<div class="diapo-pied"><span class="brand"><span class="brand-word">IRIS</span><span class="brand-dot"></span></span><span>Faits vérifiés à leur source par la rédaction d'IRIS · ${jour}</span><span>iris-club-media.com</span></div>`);
   // Le cadre reste dans la page (sinon l'image sort blanche), mais caché derrière une fenêtre de taille nulle.
   const cache = document.createElement("div");
   cache.className = "diapo-cache";
