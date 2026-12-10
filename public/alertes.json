@@ -4,6 +4,32 @@
   "type": "fin_orage",
   "niveau": "vert",
   "titre": "Fin de l'orage sur OVHcloud",
+  "texte": "OVHcloud AI Endpoints fonctionne de nouveau, après environ 29 minutes de panne (durée entre deux passages de la sonde). Pensez à la réclamation : le calcul d'avoir est dans Indicateurs.",
+  "horodatage": "2026-12-10T10:30:58+00:00",
+  "id": "ovhcloud-fin-orage-202612101030",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
+  "fournisseur": "scaleway",
+  "type": "vigilance",
+  "niveau": "orange",
+  "titre": "Vigilance orange sur Scaleway",
+  "texte": "Scaleway Generative APIs : Temps de réponse 3,6 fois plus long que d'habitude.",
+  "horodatage": "2026-12-10T10:30:58+00:00",
+  "id": "scaleway-vigilance-202612101030",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
+  "fournisseur": "ovhcloud",
+  "type": "fin_orage",
+  "niveau": "vert",
+  "titre": "Fin de l'orage sur OVHcloud",
   "texte": "OVHcloud AI Endpoints fonctionne de nouveau, après environ 19 minutes de panne (durée entre deux passages de la sonde). Pensez à la réclamation : le calcul d'avoir est dans Indicateurs.",
   "horodatage": "2026-12-10T10:20:38+00:00",
   "id": "ovhcloud-fin-orage-202612101020",
@@ -1269,32 +1295,6 @@
   "horodatage": "2026-11-30T03:33:25+00:00",
   "id": "ovhcloud-vigilance-202611300333",
   "canaux": [
-   "site"
-  ]
- },
- {
-  "fournisseur": "ovhcloud",
-  "type": "vigilance",
-  "niveau": "orange",
-  "titre": "Vigilance orange sur OVHcloud",
-  "texte": "OVHcloud AI Endpoints : Temps de réponse 2,9 fois plus long que d'habitude.",
-  "horodatage": "2026-11-29T21:52:21+00:00",
-  "id": "ovhcloud-vigilance-202611292152",
-  "canaux": [
-   "ntfy",
-   "site"
-  ]
- },
- {
-  "fournisseur": "ovhcloud",
-  "type": "vigilance",
-  "niveau": "orange",
-  "titre": "Vigilance orange sur OVHcloud",
-  "texte": "OVHcloud AI Endpoints : Temps de réponse 10,7 fois plus long que d'habitude.",
-  "horodatage": "2026-11-29T08:05:47+00:00",
-  "id": "ovhcloud-vigilance-202611290805",
-  "canaux": [
-   "ntfy",
    "site"
   ]
  }
