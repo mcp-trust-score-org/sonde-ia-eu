@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T11:22:28+00:00",
+ "genere_le": "2026-12-10T12:22:45+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -25,6 +25,26 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-xgmf2gi54roi",
+   "titre": "Cloudflare : SSL Certificate Provisioning Delays",
+   "type": "incident_amont",
+   "debut": "2026-12-10T11:53+00:00",
+   "fin": null,
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
+     "titre": "SSL Certificate Provisioning Delays"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-1nr1elmmgf2x",
    "titre": "Cloudflare : Temporary Audit logs ingestion issues",
