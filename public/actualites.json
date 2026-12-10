@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T20:22:12+00:00",
+ "genere_le": "2026-12-10T21:22:11+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -158,26 +157,6 @@
      "type": "statut_fournisseur",
      "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
      "titre": "Network Performance Issues in Helsinki"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-d9zakjmbx6h6",
-   "titre": "Cloudflare : Issues with Sending Email on recent workers paid accounts",
-   "type": "incident_amont",
-   "debut": "2026-12-03T20:51+00:00",
-   "fin": "2026-12-03T20:58+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
-     "titre": "Issues with Sending Email on recent workers paid accounts"
     }
    ],
    "source_auto": "cloudflare",
@@ -358,5 +337,14 @@
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
