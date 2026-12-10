@@ -1,6 +1,68 @@
 {
  "une": [
   {
+   "id": "20261210-une-faille-de-microsoft-deja-exploitee-les-serveur",
+   "rubrique": "une",
+   "date": "2026-12-10",
+   "tag": "À chaud · Cybersécurité",
+   "tagClass": "flag-red",
+   "img": "assets/photos/logiciel.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne.",
+   "chapo": "Le 9 décembre, l'ANSSI a alerté sur NemesIIS, une faille critique de Microsoft .NET qui permet de prendre la main sur un serveur Windows sans mot de passe. Des tentatives d'attaque ont déjà été constatées. Exchange et SharePoint installés sur site sont concernés.",
+   "fait": [
+    "Microsoft a publié ses correctifs le 8 décembre, lors de sa mise à jour mensuelle. Dès le lendemain, le CERT-FR, rattaché à l'ANSSI, a publié une alerte : il constate des tentatives d'exploitation, et du code d'attaque est déjà accessible publiquement.",
+    "La faille, notée 9,8 sur 10, touche le .NET Framework, qui fait tourner les sites et applications ASP.NET sur les serveurs Windows. Selon Le Monde Informatique, la société de sécurité Huntress comptait le 9 décembre plus de 530 serveurs visés, dans environ 465 organisations qu'elle surveille."
+   ],
+   "consequence": [
+    "Une fois entrés, les attaquants cherchent des secrets dans les fichiers des sites : clés d'accès au cloud, accès aux bases de données. Dans les premiers cas analysés, ni vol de données ni propagation n'ont été repérés, selon Le Monde Informatique.",
+    "La consigne : installer les correctifs de Microsoft, puis redémarrer les serveurs concernés. Les applications plus récentes, en ASP.NET Core, ne sont pas touchées."
+   ],
+   "lien": [
+    "Garder ses serveurs chez soi plutôt que dans le cloud est souvent un choix de maîtrise. Mais le logiciel reste celui de Microsoft : la protection dépend de son correctif, et de la vitesse à laquelle chaque équipe l'installe. Le lendemain du correctif, les attaques avaient déjà commencé.",
+    "Et vous, savez-vous combien de vos serveurs attendent encore leur mise à jour ?"
+   ],
+   "sources": [
+    {
+     "label": "CERT-FR (ANSSI) : alerte CERTFR-2026-ALE-020, vulnérabilité dans Microsoft .NET",
+     "url": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020"
+    },
+    {
+     "label": "Le Monde Informatique : Microsoft .NET, l'Anssi alerte sur une faille critique déjà exploitée",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee"
+    }
+   ],
+   "mini": {
+    "fait": "Une faille critique de Microsoft .NET est déjà exploitée.",
+    "consequence": "Les serveurs Windows sur site, dont Exchange et SharePoint, sont visés.",
+    "dependance": "Même chez soi, la sécurité dépend du correctif de Microsoft."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Notre sonde n'a pas mesuré cet événement"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-10T08:06:05+00:00"
+  },
+  {
    "id": "20261209-un-agent-ia-qui-gere-vos-mails-et-vos-achats-meta-",
    "rubrique": "une",
    "date": "2026-12-09",
@@ -928,5 +990,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-09T09:03:32+00:00"
+ "mis_a_jour": "2026-12-10T08:06:05+00:00"
 }
