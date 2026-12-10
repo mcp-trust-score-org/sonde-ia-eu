@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T16:22:19+00:00",
+ "genere_le": "2026-12-10T17:22:13+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -31,7 +30,7 @@
    "titre": "Cloudflare : SSL Certificate Provisioning Delays",
    "type": "incident_amont",
    "debut": "2026-12-10T11:53+00:00",
-   "fin": null,
+   "fin": "2026-12-10T16:33+00:00",
    "gravite": "minor",
    "sources": [
     {
@@ -243,7 +242,7 @@
  ],
  "ecartes_pages_de_statut": [
   {
-   "titre": "Cloudflare : Increased HTTP Errors in Beirut, Lebanon and Luanda, Angola",
+   "titre": "Cloudflare : Increased HTTP Errors in a few locations in the Middle East and Africa",
    "debut": "2026-12-10T14:57+00:00",
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
@@ -356,5 +355,14 @@
    "raison": "sans impact déclaré",
    "url": "https://www.cloudflarestatus.com/incidents/pjdo8v7olx8x"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
