@@ -1931,8 +1931,6 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .lg-continents .or-us{background:#F4F1EA;color:#0A0A0A}
 .lg-continents .or-eu,.lg-continents .or-cn{color:#0A0A0A}
 /* Mon équipe (La Ligue IA) : l'encadré de la page, le surlignage, le choix dans le profil */
-.lg-equipe { position: relative; z-index: 1; }
-.lg-lien-equipe { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; padding: 8px 14px; border: 1.5px dashed #0A0A0A; border-radius: 999px; font-weight: 700; font-size: 14px; color: #0A0A0A; text-decoration: none; }
 .lg-l.lg-moi { box-shadow: inset 6px 0 0 #0A0A0A; background: #ECE7DE; }
 .lg-l.lg-camp { box-shadow: inset 6px 0 0 #0A0A0A; background: #F0ECE4; }
 .lg-moi-tag { font: 700 10px/1 var(--f-body); letter-spacing: .06em; text-transform: uppercase; border: 1.5px solid #0A0A0A; border-radius: 4px; padding: 3px 6px; }
@@ -1943,8 +1941,7 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .pf-equipe-res { margin: 12px 0 0; padding: 12px 14px; border: 1px solid #3A3632; border-radius: 12px; color: #E8E2D6; font-size: 14px; line-height: 1.45; }
 .pf-equipe-res b { color: #FFCC00; }
 .pf-equipe-res a { color: #F4F1EA; font-weight: 700; }
-.diapo .lg-equipe { display: none; }
-/* La ligne « favoris » de l'À la une (main.js, rendreFavori) */
+.diapo /* La ligne « favoris » de l'À la une (main.js, rendreFavori) */
 .fav { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 12px 0 18px; padding: 11px 16px; border: 1px solid #3A3632; border-radius: 14px; background: #141210; color: #E8E2D6; font-size: 14.5px; text-decoration: none; }
 .fav:hover { border-color: #FFCC00; }
 .fav-sur { display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: #F4F1EA; white-space: nowrap; }
@@ -2013,15 +2010,5 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
   .lg-score { grid-template-columns: 1fr !important; }
   .lg-eq b { font-size: 40px; }
 }
-.lg-lien-equipe::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #FFCC00; box-shadow: 0 0 0 2px #0A0A0A; }
-/* Sur la page de la Ligue, l'équipe du lecteur tient sur une ligne claire (la même que sur l'À la une). */
-.fav-clair .fav { margin: 0 0 16px; background: #FFFFFF; border: 1.5px solid #0A0A0A; color: #2A2622; }
-.fav-clair .fav:hover { border-color: #0A0A0A; }
-.fav-clair .fav-sur, .fav-clair .fav-nom, .fav-clair .fav-duel, .fav-clair .fav-score b, .fav-clair .fav-duel b { color: #0A0A0A; }
-.fav-clair .fav-sur::before { box-shadow: 0 0 0 2px #0A0A0A; }
-.fav-clair .fav-petit, .fav-clair .fav-score small, .fav-clair .fav-tiret { color: #6B655C; }
-.fav-clair .fav-sep { background: #DDD4C4; }
-.fav-clair .fav-part { background: #F0ECE4; } .fav-clair .fav-part b { color: #0A0A0A; } .fav-clair .fav-part svg { stroke: #0A0A0A; }
-.fav-clair .fav-lien { color: #0A0A0A; text-decoration: underline; }
 /* Les grands titres mis en avant (À la une, Tous connectés, la série du Détour, le « Et si… ? » du Récit) : tous en capitales. */
 .series-body .display-sm, .ph-texte .plus-titre { text-transform: uppercase; font-weight: 800; line-height: .95; letter-spacing: -.01em; }

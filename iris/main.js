@@ -2072,7 +2072,7 @@ const ICONES_LIGUE = {
   barres: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-9"/></svg>',
 };
 // La ligne « favoris » de l'À la une, façon Flashscore : l'équipe du lecteur d'un coup d'œil ; sans équipe, Team Europe.
-function rendreFavori(L, surLigue = false) {
+function rendreFavori(L) {
   if (!L) return "";
   const choisie = lireEquipe();
   const e = choisie || { genre: "camp", nom: "europe" };
@@ -2080,8 +2080,8 @@ function rendreFavori(L, surLigue = false) {
   const pts = (n) => `${n < 0 ? "−" + -n : n} pt${Math.abs(n) > 1 ? "s" : ""}`;
   const rond = (v) => `<i class="fav-${v ? "V" : "D"}">${v ? "✓" : "✕"}</i>`;
   const CAMP = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
-  const lien = surLigue ? `<span class="fav-lien">Changer</span>` : choisie ? `<span class="fav-lien">Voir la Ligue IA →</span>` : `<span class="fav-lien">Choisir mon équipe →</span>`;
-  const href = surLigue || !choisie ? "#profil" : "#ligue";
+  const lien = choisie ? `<span class="fav-lien">Voir la Ligue IA →</span>` : `<span class="fav-lien">Choisir mon équipe →</span>`;
+  const href = choisie ? "#ligue" : "#profil";
   if (e.genre === "camp") {
     const s = L.score;
     const rival = Object.keys(s).filter((k) => k !== e.nom).sort((a, b) => s[b] - s[a])[0];
@@ -2206,7 +2206,6 @@ function rendreMercato(d, complet = false) {
     <p class="lg-sur">Le mercato de l'IA${L ? ` · Saison ${L.annee} · Classement de ${NOMS_MOIS[L.journee - 1]}` : ""}</p>
     <p class="cf-titre lg-titre" id="ligue-titre">${L ? "La Ligue IA" : "Le mercato de l'IA"}</p>
     ${L ? `<p class="lg-intro">Le championnat des fournisseurs d'IA : chaque entreprise qui en choisit un lui rapporte <b>3 points</b>, chaque entreprise qui le quitte lui en fait perdre <b>3</b>. <mark>Que des transferts publics et sourcés.</mark></p>` : ""}
-    ${L ? `<div class="lg-equipe">${lireEquipe() ? `<div class="fav-clair">${rendreFavori(L, true)}</div>` : `<a class="lg-lien-equipe" href="#profil">Choisissez votre équipe dans votre profil →</a>`}</div>` : ""}
     <div class="lg-onglets" role="tablist">${onglets.map(([id, nom]) => `<button type="button" role="tab" data-onglet="${id}" aria-selected="${id === ouvert}">${nom}</button>`).join("")}</div>
     ${L ? panneau("classement", rendreLigue(L) + BOUTON_DIAPO("ligue-ia", "Partager le classement")) : ""}
     ${panneau("journees", `<p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
@@ -2435,7 +2434,7 @@ function cadreDiapo(source) {
   const fond = getComputedStyle(source).backgroundColor;
   cadre.style.background = !fond || fond === "transparent" || fond === "rgba(0, 0, 0, 0)" ? "#F6F1E7" : fond;
   const copie = source.cloneNode(true);
-  copie.querySelectorAll('[data-acces="sans-plus"], .cf-filtres, .cp-choix, .cp-sources, .diapo-barre, .cf-vide, .lg-onglets, .lg-vers, .lg-equipe, [hidden]').forEach((n) => n.remove());
+  copie.querySelectorAll('[data-acces="sans-plus"], .cf-filtres, .cp-choix, .cp-sources, .diapo-barre, .cf-vide, .lg-onglets, .lg-vers, [hidden]').forEach((n) => n.remove());
   copie.classList.add("diapo-rubrique");
   cadre.appendChild(copie);
   const jour = new Date().toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
