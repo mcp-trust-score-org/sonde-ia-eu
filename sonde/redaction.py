@@ -202,6 +202,36 @@ def placer_hors_panne(propositions: list, p: dict) -> None:
         propositions.append(p)
 
 
+# Le choix du sujet du jour hors panne : une fiche courte, pour tenir dans la limite de Groq (8 000 jetons par
+# minute en offre gratuite). Les 10 et 11 décembre 2026, la fiche entière (8 sujets, tous leurs articles et résumés)
+# dépassait cette limite (erreur 413) et aucun brouillon n'était écrit.
+def fiche_du_choix(sujets: list[dict], titres_une: list[str], n: int = 6, par_sujet: int = 3, resume: int = 140) -> dict:
+    import html as _html
+    court = []
+    for s_ in sujets[:n]:
+        arts = []
+        for a in s_.get("articles", [])[:par_sujet]:
+            r = re.sub(r"\s*\[(…|&#8230;|\.\.\.)\]\s*$", "", _html.unescape(str(a.get("resume") or ""))).strip()
+            arts.append({"media": a.get("media"), "titre": _html.unescape(str(a.get("titre") or ""))[:160], "url": a.get("url"),
+                         **({"resume": r[:resume] + ("…" if len(r) > resume else "")} if r else {})})
+        court.append({"nom": s_.get("nom"), "medias": sorted(s_.get("medias") or [])[:8], "articles": arts})
+    return {"sujets_repris_par_la_presse": court, "deja_en_ligne": [t[:120] for t in titres_une[:10]]}
+
+
+def consigne_du_choix(aujourd_hui: str) -> str:
+    return (
+        f"Nous sommes le {aujourd_hui}. Rubrique : À la une (édition entreprises), sujet du jour HORS PANNE. "
+        "La fiche liste les sujets technologiques les plus repris par la presse ces dernières heures. Choisis LE sujet "
+        "qui révèle le mieux une dépendance à la technologie, des gens ou des entreprises : un service dont on ne "
+        "pourra plus se passer, l'accès à nos données, des règles qui changent, un fournisseur qui devient "
+        "incontournable. Un lancement de produit n'est retenu que s'il change cette dépendance. Écarte la vie "
+        "privée, les affaires judiciaires ou politiques qui visent une personne nommée, la politique, la Bourse, "
+        "les faits divers, et tout sujet de la liste « deja_en_ligne ». Mieux vaut aucun sujet qu'un sujet hors charte. "
+        "Réponds : {\"sujet\": \"…\", \"dependance\": \"la dépendance révélée, en une phrase\", "
+        "\"urls\": [\"3 liens d'articles de la fiche sur CE sujet, de médias différents si possible\"]} "
+        "ou {\"aucun\": true, \"raison\": \"…\"}.")
+
+
 def _sujet_hors_panne(redacteur, client, tend, deja, jour, maintenant, images, lecture, en_ligne, conf_sujet,
                       mots_tech) -> dict | None:
     """À la une, hors panne : le sujet tech le plus repris par la presse (sonde/sujet_du_jour.py), choisi puis écrit
@@ -216,6 +246,7 @@ def _sujet_hors_panne(redacteur, client, tend, deja, jour, maintenant, images, l
     if not sujets:
         return None
     fiche = {"sujets_repris_par_la_presse": sujets, "deja_en_ligne": titres_une[:15]}
+    fiche_choix = fiche_du_choix(sujets, titres_une)   # la version courte, envoyée au rédacteur pour choisir
     base = {"rubrique": "une", "format": "a_chaud", "origine": "hors_panne", "tag_interne": "Non mesuré"}
     if not redacteur.actif:
         return {**base, "auteur": "fiche", "article": {}, "fiche": fiche,
@@ -223,17 +254,7 @@ def _sujet_hors_panne(redacteur, client, tend, deja, jour, maintenant, images, l
     aujourd_hui = date_en_toutes_lettres(jour)
     # 1) Choisir
     try:
-        choix = redacteur.ecrire(
-            f"Nous sommes le {aujourd_hui}. Rubrique : À la une (édition entreprises), sujet du jour HORS PANNE. "
-            "La fiche liste les sujets technologiques les plus repris par la presse ces dernières heures. Choisis LE sujet "
-            "qui révèle le mieux une dépendance à la technologie, des gens ou des entreprises : un service dont on ne "
-            "pourra plus se passer, l'accès à nos données, des règles qui changent, un fournisseur qui devient "
-            "incontournable. Un lancement de produit n'est retenu que s'il change cette dépendance. Écarte la vie "
-            "privée, les affaires judiciaires ou politiques qui visent une personne nommée, la politique, la Bourse, "
-            "les faits divers, et tout sujet de la liste « deja_en_ligne ». Mieux vaut aucun sujet qu'un sujet hors charte. "
-            "Réponds : {\"sujet\": \"…\", \"dependance\": \"la dépendance révélée, en une phrase\", "
-            "\"urls\": [\"3 liens d'articles de la fiche sur CE sujet, de médias différents si possible\"]} "
-            "ou {\"aucun\": true, \"raison\": \"…\"}.", fiche, "une")
+        choix = redacteur.ecrire(consigne_du_choix(aujourd_hui), fiche_choix, "choix_une")
     except RuntimeError as e:
         return {**base, "auteur": "fiche", "article": {}, "fiche": fiche,
                 "alertes_charte": [f"Sujet du jour hors panne : le rédacteur n'a pas répondu ({e}), choisir dans la fiche."]}
@@ -427,8 +448,12 @@ class Redacteur:
         """Les règles communes et la section de la rubrique : une consigne plus courte."""
         if not rubrique:
             return self.charte
-        garde = {"une": "## 2.", "tous_connectes": "## 3.", "detour": "## 4.", "et_si": "## 6."}[rubrique]
         morceaux = re.split(r"(?m)^(?=## )", self.charte)
+        if rubrique == "choix_une":
+            # Choisir le sujet du jour (pas l'écrire) : la section À la une suffit ; les règles d'écriture viendront
+            # avec la consigne de rédaction. Sans cela, la requête dépasse la limite de Groq.
+            return "".join(m for m in morceaux if not m.startswith("## ") or m.startswith(("## 0.", "## 2.")))
+        garde = {"une": "## 2.", "tous_connectes": "## 3.", "detour": "## 4.", "et_si": "## 6."}[rubrique]
         return "".join(m for m in morceaux if not m.startswith("## ") or m.startswith(("## 0.", "## 1.", "## 5.", garde)))
 
     def ecrire(self, consigne: str, fiche: dict, rubrique: str | None = None) -> dict:
