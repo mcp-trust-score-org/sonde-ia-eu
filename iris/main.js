@@ -2121,8 +2121,7 @@ function rendreLigue(L) {
   const dernierRang = L.lignes.length ? L.lignes[L.lignes.length - 1].rang : 0;
   const moi = lireEquipe();
   const estMoi = (r) => moi && moi.genre === "f" && moi.nom === r.nom;
-  const estCamp = (r) => moi && moi.genre === "camp" && moi.nom === r.origine;
-  const ligne = (r) => `<div class="lg-l${r.rang === 1 ? " lg-tete" : ""}${r.rang === dernierRang && r.pts < 0 ? " lg-rouge" : ""}${estMoi(r) ? " lg-moi" : ""}${estCamp(r) ? " lg-camp" : ""}">
+  const ligne = (r) => `<div class="lg-l${r.rang === 1 ? " lg-tete" : ""}${r.rang === dernierRang && r.pts < 0 ? " lg-rouge" : ""}${estMoi(r) ? " lg-moi" : ""}">
       <span class="lg-r">${r.rang}${r.egalite ? "=" : ""}</span>${ev(r)}
       <span class="lg-n">${htmlSur(r.nom)}${badge(r.origine)}${estMoi(r) ? '<span class="lg-moi-tag">Mon équipe</span>' : ""}</span>
       <span class="lg-c">${r.arr}</span><span class="lg-c">${r.dep}</span>
@@ -2155,7 +2154,7 @@ function rendreLigue(L) {
       <h3 class="lg-ct-titre">La course des régions pour attirer les entreprises</h3>
       <p class="lg-ct-sous">Modèles américains, européens ou chinois : qui attire le plus d'entreprises, mois après mois&nbsp;?</p>
       <div class="lg-score">
-        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}">${drapeau(k)}<span class="lg-eq-txt"><span>${ORIG[k][0]}${moi && moi.genre === "camp" && moi.nom === k ? " <small>· ma région</small>" : ""}</span><small>${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></span><b>${L.score[k]}</b></div>`).join("")}
+        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}">${drapeau(k)}<span class="lg-eq-txt"><span>${ORIG[k][0]}</span><small>${moi && moi.genre === "camp" && moi.nom === k ? "<span class=\"lg-eq-mien\">Ma région</span> · " : ""}${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></span><b>${L.score[k]}</b></div>`).join("")}
       </div>
       <p class="lg-ct-note"><button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
     </section>
