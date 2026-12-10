@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T19:22:10+00:00",
+ "genere_le": "2026-12-10T20:22:12+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -238,6 +239,12 @@
  ],
  "ecartes_pages_de_statut": [
   {
+   "titre": "Cloudflare : Delayed Domain Registration",
+   "debut": "2026-12-10T19:39+00:00",
+   "raison": "service non utilisé par nos fournisseurs",
+   "url": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3"
+  },
+  {
    "titre": "Cloudflare : Increased HTTP Errors in a few locations in the Middle East and Africa",
    "debut": "2026-12-10T14:57+00:00",
    "raison": "localisé hors de nos zones",
@@ -350,21 +357,6 @@
    "debut": "2026-12-04T12:27+00:00",
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3"
-  },
-  {
-   "titre": "Cloudflare : Elevated R2 and Stream Error Rates in Tel Aviv",
-   "debut": "2026-12-03T19:46+00:00",
-   "raison": "sans impact déclaré",
-   "url": "https://www.cloudflarestatus.com/incidents/pjdo8v7olx8x"
   }
- ],
- "tri_presse": {
-  "articles": 0,
-  "sans_acteur": 0,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
