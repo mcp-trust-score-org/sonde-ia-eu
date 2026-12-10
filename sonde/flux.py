@@ -18,7 +18,7 @@ from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
 PARIS = ZoneInfo("Europe/Paris")
-SITE_PAR_DEFAUT = "https://sonde-ia-eu-iris.vercel.app"
+SITE_PAR_DEFAUT = "https://www.iris-club-media.com"
 RUBRIQUES = {"une": "À la une", "tous_connectes": "Tous connectés"}
 
 

@@ -48,7 +48,7 @@ def notifier_nouveautes(f_avant: Path, f_apres: Path, env: dict | None = None,
     secret = env.get("NOTIF_SECRET")
     if not a_envoyer or not secret:
         return []
-    site = (env.get("SITE_URL") or "https://sonde-ia-eu-iris.vercel.app").rstrip("/")
+    site = (env.get("SITE_URL") or "https://www.iris-club-media.com").rstrip("/")
     propre = client is None
     client = client or httpx.Client(timeout=20)
     faits = []

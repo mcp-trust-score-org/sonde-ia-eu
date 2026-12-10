@@ -134,7 +134,7 @@ def envoyer(alerte: dict, env: dict | None = None, client: httpx.Client | None =
                 pass
         secret = env.get("NOTIF_SECRET")
         if secret:
-            site = (env.get("SITE_URL") or "https://sonde-ia-eu-iris.vercel.app").rstrip("/")
+            site = (env.get("SITE_URL") or "https://www.iris-club-media.com").rstrip("/")
             try:
                 r = client.post(f"{site}/api/notifier", headers={"Authorization": f"Bearer {secret}"},
                                 json={"sujet": "alertes", "titre": f"Iris · {alerte['titre']}",
