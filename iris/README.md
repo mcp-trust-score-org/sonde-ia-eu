@@ -1,6 +1,6 @@
 # IRIS — le média
 
-> Voir venir. Transmettre l'essentiel.
+> Les tendances passent. La dépendance reste.
 
 Site public du média Iris : HTML, CSS et JavaScript simples, **sans build ni dépendance**.
 Il se déploie tel quel sur Vercel.
