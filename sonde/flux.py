@@ -60,7 +60,7 @@ def ecrire_flux(racine: Path, site: str | None = None, n: int = 20) -> Path:
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
  <channel>
-  <title>Iris · Voir venir. Transmettre l'essentiel.</title>
+  <title>Iris · Les tendances passent. La dépendance reste.</title>
   <link>{escape(site)}/</link>
   <description>Les événements inattendus qui révèlent notre dépendance à la technologie.</description>
   <language>fr</language>
