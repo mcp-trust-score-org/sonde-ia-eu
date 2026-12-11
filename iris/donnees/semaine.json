@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T01:24:38+00:00",
+ "genere_le": "2026-12-11T01:30:57+00:00",
  "suivis": {
   "mistral": "Mistral",
   "scaleway": "Scaleway",
@@ -347,26 +347,26 @@
   },
   {
    "date": "2026-12-11",
-   "etat": "averse",
+   "etat": "soleil",
    "fournisseurs": {
     "mistral": {
      "etat": "soleil",
-     "mesures": 15,
+     "mesures": 16,
      "echecs": 0
     },
     "scaleway": {
      "etat": "soleil",
-     "mesures": 15,
+     "mesures": 16,
      "echecs": 0
     },
     "ovhcloud": {
-     "etat": "averse",
+     "etat": "soleil",
      "mesures": 11,
-     "echecs": 1
+     "echecs": 0
     },
     "ionos": {
      "etat": "soleil",
-     "mesures": 15,
+     "mesures": 16,
      "echecs": 0
     }
    }
@@ -482,15 +482,6 @@
    "jour": "2026-12-10",
    "de": "21 h 50",
    "a": "22 h 01"
-  },
-  {
-   "fournisseur": "ovhcloud",
-   "nom": "OVHcloud",
-   "debut": "2026-12-11T01:20:36+00:00",
-   "mesures_en_echec": 1,
-   "en_cours": true,
-   "jour": "2026-12-11",
-   "de": "2 h 20"
   }
  ],
  "methode": "Veille de la sonde Iris, environ une mesure toutes les dix minutes par fournisseur. Une coupure va de la première mesure en échec à la première mesure réussie : elle a pu être plus courte."
