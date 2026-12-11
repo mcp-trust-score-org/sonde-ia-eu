@@ -63,7 +63,7 @@ IMAGES_DETOUR = [
     (("sante", "hopital", "medecin", "medical"), "sante"),
     (("politique", "election", "gouvernement", "souverainete"), "politique"),
     (("media", "medias", "presse", "television", "journalisme"), "medias-tv"),
-    (("cybersecurite", "securite", "piratage", "cyberattaque", "donnees", "vie privee"), "savoir"),
+    (("cybersecurite", "securite", "piratage", "cyberattaque", "donnees", "vie privee"), "cyber"),
     (("savoir", "science", "sciences", "mathematiques", "recherche", "education", "ecole"), "savoir"),
     (("societe", "consommation", "vie quotidienne"), "societe"),
     (("espace", "innovation", "futur", "prospective"), "innovation"),

@@ -32,7 +32,7 @@ from pathlib import Path
 
 import httpx
 
-ENTETES = {"User-Agent": "sonde-ia-eu (veille d'incidents ; https://github.com/mcp-trust-score-org/sonde-ia-eu)"}
+ENTETES = {"User-Agent": "sonde-ia-eu (veille d'incidents ; https://www.iris-club-media.com)"}
 
 
 # ---------------------------------------------------------------- utilitaires
