@@ -1,6 +1,6 @@
 {
  "_regles": "Côté fournisseurs : ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises. Jamais un lancement de produit. Cinq étiquettes : prix, fin (fin de service), donnees, alliance, confiance. date = le jour où le changement s'applique (ou de l'annonce, pour une alliance). Source officielle ou média reconnu, vérifiée par la rédaction. Lu en direct par le site : pas de redéploiement.",
- "mis_a_jour": "2026-12-10",
+ "mis_a_jour": "2026-12-11",
  "annonces": [
   {
    "date": "2027-01-20",
@@ -12,6 +12,18 @@
     "media": "Microsoft Learn, calendrier des retraits de modèles",
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "date": "2026-11-24"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "etiquette": "fin",
+   "qui": "OpenAI",
+   "fait": "OpenAI avance au 15 décembre l'arrêt du fine-tuning en libre-service, prévu jusqu'ici le 6 janvier 2027. Ce jour-là, plus aucun nouvel entraînement n'est accepté, l'onglet Fine-tuning disparaît, et l'historique des entraînements passés ne sera plus consultable. Les modèles déjà personnalisés restent utilisables jusqu'à l'arrêt de leur modèle de base.",
+   "pour": "Les équipes qui personnalisent des modèles chez OpenAI ont quelques jours pour lancer leurs derniers entraînements et sauvegarder leurs résultats. Après, il faudra un autre fournisseur pour en créer de nouveaux.",
+   "source": {
+    "media": "OpenAI, page des arrêts de modèles",
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "date": "2026-12-11"
    }
   },
   {
