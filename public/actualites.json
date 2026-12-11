@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T00:22:09+00:00",
+ "genere_le": "2026-12-11T01:22:22+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -179,22 +178,6 @@
     }
    ],
    "source_auto": "github"
-  },
-  {
-   "id": "github-v78mpshn6902",
-   "titre": "GitHub : Incident with Actions",
-   "type": "incident_amont",
-   "debut": "2026-12-04T01:00+00:00",
-   "fin": "2026-12-04T02:30+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://stspg.io/ty2lj8g7ps5q",
-     "titre": "Incident with Actions"
-    }
-   ],
-   "source_auto": "github"
   }
  ],
  "ecartes_pages_de_statut": [
@@ -318,5 +301,14 @@
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
