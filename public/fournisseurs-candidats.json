@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T06:23:41+00:00",
+ "genere_le": "2026-12-11T11:23:34+00:00",
  "pages": {
   "OpenAI · arrêts de modèles": "ok",
   "Anthropic · arrêts de modèles": "ok",
@@ -30,23 +30,19 @@
    "media": "OpenAI · arrêts de modèles",
    "titre": "OpenAI · arrêts de modèles : la page a changé",
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "date": "2026-12-11T06:23+00:00",
+   "date": "2026-12-11T11:23+00:00",
    "etiquette": "fin",
    "fournisseurs": [
     "OpenAI"
    ],
    "lignes": [
-    "On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.",
-    "Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you’ll need. After the shutdown, you won’t be able to check job status or history in the dashboard or through the API.",
-    "The following endpoints under /v1/fine_tuning will shut down on December 15.",
-    "Use GET /v1/models to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.",
-    "Security and Guardrails",
-    "Self-serve fine-tuning API and dashboard"
+    "These lifecycle states describe a model’s availability through the OpenAI API. A retirement notice that covers only ChatGPT or Codex doesn’t set an API shutdown date.",
+    "In Upcoming deprecations , look for your model ID in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row."
    ],
    "score": 4,
    "alertes": [],
-   "deja": "OpenAI (2026-12-11)",
-   "nouveau": true,
+   "deja": "OpenAI (2026-12-15)",
+   "nouveau": false,
    "vu_le": "2026-12-11T06:23+00:00"
   },
   {
