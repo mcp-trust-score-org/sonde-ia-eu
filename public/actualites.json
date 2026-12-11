@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T22:22:10+00:00",
+ "genere_le": "2026-12-11T23:22:12+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -17,7 +17,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -283,21 +284,6 @@
    "debut": "2026-12-05T15:58+00:00",
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg"
-  },
-  {
-   "titre": "Cloudflare : Workers for Platforms deploy errors in Wrangler",
-   "debut": "2026-12-04T22:39+00:00",
-   "raison": "localisé hors de nos zones",
-   "url": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j"
   }
- ],
- "tri_presse": {
-  "articles": 0,
-  "sans_acteur": 0,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
