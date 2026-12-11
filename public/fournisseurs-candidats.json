@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-10T16:23:45+00:00",
+ "genere_le": "2026-12-11T06:23:41+00:00",
  "pages": {
   "OpenAI · arrêts de modèles": "ok",
   "Anthropic · arrêts de modèles": "ok",
@@ -27,6 +27,30 @@
   },
   {
    "source": "page officielle",
+   "media": "OpenAI · arrêts de modèles",
+   "titre": "OpenAI · arrêts de modèles : la page a changé",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "date": "2026-12-11T06:23+00:00",
+   "etiquette": "fin",
+   "fournisseurs": [
+    "OpenAI"
+   ],
+   "lignes": [
+    "On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.",
+    "Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you’ll need. After the shutdown, you won’t be able to check job status or history in the dashboard or through the API.",
+    "The following endpoints under /v1/fine_tuning will shut down on December 15.",
+    "Use GET /v1/models to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.",
+    "Security and Guardrails",
+    "Self-serve fine-tuning API and dashboard"
+   ],
+   "score": 4,
+   "alertes": [],
+   "deja": "OpenAI (2026-12-11)",
+   "nouveau": true,
+   "vu_le": "2026-12-11T06:23+00:00"
+  },
+  {
+   "source": "page officielle",
    "media": "Microsoft Azure · retraits de modèles",
    "titre": "Microsoft Azure · retraits de modèles : la page a changé",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
@@ -48,40 +72,6 @@
    "deja": "Microsoft (2027-01-20)",
    "nouveau": false,
    "vu_le": "2026-12-10T06:23+00:00"
-  },
-  {
-   "source": "presse",
-   "media": "ZDNet France",
-   "titre": "ZDNET Morning 08/12/2026 : Gemini double ses tarifs, Malaise pour les datacenters IA en Europe, Meta Muse débarque en France,...",
-   "url": "https://www.zdnet.fr/actualites/zdnet-morning-08-12-2026-gemini-double-ses-tarifs-malaise-pour-les-datacenters-ia-en-europe-meta-muse-debarque-en-france-509475.htm",
-   "date": "2026-12-08T10:12+00:00",
-   "langue": "français",
-   "etiquette": "prix",
-   "fournisseurs": [
-    "Google"
-   ],
-   "score": 3,
-   "alertes": [],
-   "deja": "Google (2026-12-15)",
-   "nouveau": false,
-   "vu_le": "2026-12-08T11:23+00:00"
-  },
-  {
-   "source": "presse",
-   "media": "ZDNet France",
-   "titre": "Google double les tarifs de Gemini : la facture de l'IA s’alourdit pour les développeurs",
-   "url": "https://www.zdnet.fr/actualites/google-double-les-tarifs-de-gemini-la-facture-de-lia-salourdit-pour-les-developpeurs-509464.htm",
-   "date": "2026-12-08T10:12+00:00",
-   "langue": "français",
-   "etiquette": "prix",
-   "fournisseurs": [
-    "Google"
-   ],
-   "score": 3,
-   "alertes": [],
-   "deja": "Google (2026-12-15)",
-   "nouveau": false,
-   "vu_le": "2026-12-08T11:23+00:00"
   }
  ],
  "comparateur": {
