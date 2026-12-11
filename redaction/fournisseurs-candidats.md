@@ -1,17 +1,18 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-11 à 11:23 UTC.
+Dernier passage : 2026-12-11 à 16:23 UTC.
 
 ## Côté fournisseurs : à valider
 
 _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sans lecture de la source. Jamais un lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Pour en ajouter un, donnez son numéro à Claude. 🆕 = apparu depuis le passage précédent._
 
-1. 2026-12-10 · **prix** · OpenAI · Le Monde Informatique : [ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête](https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete)
-2. 2026-12-11 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
+1. 🆕 2026-12-11 · **prix** · IONOS · ZDNet France : [Hébergement Web : IONOS Plus passe à 1,20 €/mois, mais à quel prix ensuite ?](https://www.zdnet.fr/publicite/hebergement-web-ionos-plus-passe-a-120-e-mois-mais-a-quel-prix-ensuite-509850.htm)
+2. 2026-12-10 · **prix** · OpenAI · Le Monde Informatique : [ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête](https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete)
+3. 2026-12-11 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
    ↳ nouveau sur la page : « These lifecycle states describe a model’s availability through the OpenAI API. A retirement notice that covers only ChatGPT or Codex doesn’t set an API shutdown date. »
    ↳ nouveau sur la page : « In Upcoming deprecations , look for your model ID in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row. »
    ↳ déjà dans Côté fournisseurs : OpenAI (2026-12-15). Vérifier s'il y a du nouveau.
-3. 2026-12-10 · **fin de service** · Microsoft · Microsoft Azure · retraits de modèles : [Microsoft Azure · retraits de modèles : la page a changé](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule)
+4. 2026-12-10 · **fin de service** · Microsoft · Microsoft Azure · retraits de modèles : [Microsoft Azure · retraits de modèles : la page a changé](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule)
    ↳ nouveau sur la page : « gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 »
    ↳ nouveau sur la page : « gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 »
    ↳ nouveau sur la page : « Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8 »
