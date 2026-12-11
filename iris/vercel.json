@@ -12,32 +12,6 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
-    },
-    {
-      "source": "/d/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=0, s-maxage=60"
-        },
-        {
-          "key": "Content-Type",
-          "value": "application/json; charset=utf-8"
-        }
-      ]
-    },
-    {
-      "source": "/d/cartes/(.*)",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "image/jpeg"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600, s-maxage=3600"
-        }
-      ]
     }
   ],
   "crons": [
@@ -61,35 +35,23 @@
   "rewrites": [
     {
       "source": "/d/donnees/:fichier",
-      "destination": "https://raw.githubusercontent.com/mcp-trust-score-org/sonde-ia-eu/main/iris/donnees/:fichier"
-    },
-    {
-      "source": "/d/publies.json",
-      "destination": "https://raw.githubusercontent.com/mcp-trust-score-org/sonde-ia-eu/main/iris/publies.json"
-    },
-    {
-      "source": "/d/plus.json",
-      "destination": "https://raw.githubusercontent.com/mcp-trust-score-org/sonde-ia-eu/main/iris/plus.json"
-    },
-    {
-      "source": "/d/mercato.json",
-      "destination": "https://raw.githubusercontent.com/mcp-trust-score-org/sonde-ia-eu/main/iris/mercato.json"
-    },
-    {
-      "source": "/d/comparateur.json",
-      "destination": "https://raw.githubusercontent.com/mcp-trust-score-org/sonde-ia-eu/main/iris/comparateur.json"
-    },
-    {
-      "source": "/d/fournisseurs.json",
-      "destination": "https://raw.githubusercontent.com/mcp-trust-score-org/sonde-ia-eu/main/iris/fournisseurs.json"
+      "destination": "/api/d?chemin=donnees/:fichier"
     },
     {
       "source": "/d/cartes/:fichier",
-      "destination": "https://raw.githubusercontent.com/mcp-trust-score-org/sonde-ia-eu/main/iris/cartes/:fichier"
+      "destination": "/api/d?chemin=cartes/:fichier"
     },
     {
-      "source": "/d/marches.json",
-      "destination": "https://raw.githubusercontent.com/mcp-trust-score-org/sonde-ia-eu/main/public/marches.json"
+      "source": "/d/dossiers/:fichier",
+      "destination": "/api/d?chemin=dossiers/:fichier"
+    },
+    {
+      "source": "/d/preuves/:fichier",
+      "destination": "/api/d?chemin=preuves/:fichier"
+    },
+    {
+      "source": "/d/:fichier",
+      "destination": "/api/d?chemin=:fichier"
     }
   ]
 }

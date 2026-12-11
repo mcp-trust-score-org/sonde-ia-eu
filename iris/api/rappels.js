@@ -5,7 +5,7 @@
 //   midi (11 h-12 h) : des brouillons attendent une relecture, ou un article prévu n'a pas de brouillon ?
 //   soir (18 h-19 h) : un article prévu aujourd'hui n'est toujours pas publié ? (dimanche : la météo de la semaine)
 // Rien à signaler : aucune notification. Le rythme reprend celui de config/redaction.yaml (rubrique « rythme »).
-const DEPOT = "https://raw.githubusercontent.com/mcp-trust-score-org/sonde-ia-eu/main";
+const { lireDepot } = require("./_depot");   // dépôt public ou privé
 const NOMS = { une: "À la une", tous_connectes: "Tous connectés", detour: "Le Détour", et_si: "Et si… ?" };
 
 // Même rythme que config/redaction.yaml (0 = lundi … 6 = dimanche). À changer aux deux endroits.
@@ -67,8 +67,8 @@ function message(moment, jour, propositions, plus) {
   return morceaux.length ? morceaux.join(" ") : null;
 }
 
-async function lireJson(url) {
-  const r = await fetch(url, { cache: "no-store" });
+async function lireJson(chemin) {
+  const { r } = await lireDepot(chemin);
   if (r.status === 404) return null;
   if (!r.ok) throw new Error(`GitHub a répondu ${r.status}`);
   return r.json();
@@ -81,7 +81,7 @@ module.exports = async (req, res) => {
   const moment = ["matin", "midi", "soir"].includes((req.query || {}).moment) ? req.query.moment
     : jour.heure < 10 ? "matin" : jour.heure < 15 ? "midi" : "soir";
   try {
-    const [props, plus] = await Promise.all([lireJson(`${DEPOT}/redaction/propositions/${jour.iso}.json`), lireJson(`${DEPOT}/iris/plus.json`)]);
+    const [props, plus] = await Promise.all([lireJson(`redaction/propositions/${jour.iso}.json`), lireJson("iris/plus.json")]);
     const texte = message(moment, jour, props, plus);
     if (!texte) return res.status(200).json({ moment, rappel: null });
     const site = (process.env.SITE_URL || `https://${req.headers.host}`).replace(/\/$/, "");

@@ -869,17 +869,16 @@ Promise.all([lire("meteo.json"), lire("alertes.json"), lire("contrats.json"), li
     // --- Rapports
     const rl = document.getElementById("rapports-liste");
     if (rl) {
-      const depot = (rapports && rapports.depot) || "https://github.com/mcp-trust-score-org/sonde-ia-eu";
       const doc = `<svg class="doc" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z M15 2v5h5 M9 12h8M9 15h8M9 18h5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`;
       const jourCourt = (iso) => iso ? new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" }) : "";
       const items = [];
       ((rapports && rapports.dossiers) || []).forEach((d) => items.push({ cat: "dossier", quand: d.genere_le,
-        html: `${doc}<div><h3>Dossier de surveillance — ${d.nom}</h3><p>Disponibilité, pannes, chemin réseau, stabilité du modèle, fournisseurs de repli. Période du ${jourCourt(d.periode && d.periode.debut)} au ${jourCourt(d.periode && d.periode.fin)}.</p></div><span class="chip chip-yellow">DORA · NIS2</span><time>${jourCourt(d.genere_le)}</time><a class="dl" href="${depot}/blob/main/${d.fichier}" target="_blank" rel="noopener" aria-label="Ouvrir le dossier">↗</a>` }));
+        html: `${doc}<div><h3>Dossier de surveillance — ${d.nom}</h3><p>Disponibilité, pannes, chemin réseau, stabilité du modèle, fournisseurs de repli. Période du ${jourCourt(d.periode && d.periode.debut)} au ${jourCourt(d.periode && d.periode.fin)}.</p></div><span class="chip chip-yellow">DORA · NIS2</span><time>${jourCourt(d.genere_le)}</time><a class="dl" href="/d/${d.fichier}" target="_blank" rel="noopener" aria-label="Ouvrir le dossier">↗</a>` }));
       const mois = Object.keys(avoirs || {}).sort().pop();
       ((avoirs && avoirs[mois]) || []).filter((l) => l.engagement_tenu === false).forEach((l) => items.push({ cat: "avoir", quand: m && m.genere_le,
         html: `${doc}<div><h3>Calcul d'avoir — ${nomCourt(m, l.fournisseur)}, ${new Date(mois + "-15").toLocaleDateString("fr-FR", { month: "long", year: "numeric" })}</h3><p>Engagement ${pct1(l.engagement_pct)}, mesuré ${pct1(l.disponibilite_pct)} sur ${l.fenetres_mesurees} fenêtres. Avoir indicatif : ${l.avoir_pct} % de la facture, à réclamer avant le ${new Date(l.echeance + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" })}.</p></div><span class="chip">Avoir SLA</span><time>${jourCourt(m && m.genere_le)}</time><a class="dl" href="#indicateurs" aria-label="Voir le calcul">→</a>` }));
       ((rapports && rapports.preuves) || []).forEach((p) => items.push({ cat: "preuve", quand: p.genere_le,
-        html: `${doc}<div><h3>Preuves horodatées — ${new Date(p.jour + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })}</h3><p>Empreintes de ${p.fichiers} fichier${p.fichiers > 1 ? "s" : ""} de mesures${p.horodatage ? ", scellées avec OpenTimestamps : personne ne peut les modifier après coup sans que ça se voie" : ""}.</p></div><span class="chip chip-grey">Preuve</span><time>${jourCourt(p.genere_le)}</time><a class="dl" href="${depot}/blob/main/${p.fichier}" target="_blank" rel="noopener" aria-label="Ouvrir la preuve">↗</a>` }));
+        html: `${doc}<div><h3>Preuves horodatées — ${new Date(p.jour + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })}</h3><p>Empreintes de ${p.fichiers} fichier${p.fichiers > 1 ? "s" : ""} de mesures${p.horodatage ? ", scellées avec OpenTimestamps : personne ne peut les modifier après coup sans que ça se voie" : ""}.</p></div><span class="chip chip-grey">Preuve</span><time>${jourCourt(p.genere_le)}</time><a class="dl" href="/d/${p.fichier}" target="_blank" rel="noopener" aria-label="Ouvrir la preuve">↗</a>` }));
       rl.innerHTML = items.length ? items.map((x) => `<div class="report-row" data-cat="${x.cat}">${x.html}</div>`).join("") : `<p class="muted">Aucun rapport pour l'instant.</p>`;
     }
   });
