@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-11T13:24:34Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-11T13:10:00Z
+Généré le 2026-12-11T14:22:40Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-11T14:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
