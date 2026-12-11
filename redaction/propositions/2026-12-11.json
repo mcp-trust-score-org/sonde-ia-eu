@@ -1,927 +1,1552 @@
 {
- "date": "2026-12-11",
- "genere_le": "2026-12-11T04:50:28+00:00",
- "statut": "a_relire",
- "propositions": [
-  {
-   "rubrique": "une",
-   "format": "a_chaud",
-   "origine": "hors_panne",
-   "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
-   "theme": "ia",
-   "image": "assets/photos/ia.jpg",
-   "article": {
-    "tag": "IA, À chaud",
-    "title": "Nvidia ne vendra plus ses machines à certains clouds.<br/>Il les gardera et saura <mark>qui s'en sert</mark>.",
-    "chapo": "Devant une commission du Congrès américain, jeudi 10 décembre, le patron de Nvidia, Jensen Huang, a annoncé un changement de modèle. Pour les fournisseurs de cloud régionaux installés hors des États-Unis, Nvidia restera propriétaire des systèmes d'IA complets qu'il leur fournit, pendant toute leur durée de vie. L'objectif affiché : empêcher que ses puces soient détournées vers la Chine.",
-    "fait": [
-     "Selon la BBC, Jensen Huang a reconnu que des puces Nvidia avaient été détournées vers la Chine, en passant par des intermédiaires.",
-     "Nvidia fournira désormais à ces clouds des systèmes complets et en gardera la propriété. Cela lui donnera, selon ses mots, une « visibilité » sur l'endroit où se trouve chaque machine et sur qui l'utilise."
-    ],
-    "consequence": [
-     "Les fournisseurs concernés devront déclarer à Nvidia leurs utilisateurs finaux, et Nvidia prévoit des inspections sur place, selon Le Monde.",
-     "Nvidia partagera aussi des informations avec le gouvernement américain pour repérer les usages non autorisés, selon la BBC."
-    ],
-    "lien": [
-     "Pour un cloud concerné, la relation change de nature : il n'achète plus ses machines, il utilise celles d'un fournisseur qui garde un œil sur ses clients.",
-     "Les annonces ne précisent pas encore quels pays sont visés, ni si des clouds européens en font partie."
-    ],
-    "une_mini": {
-     "fait": "Nvidia restera propriétaire des systèmes d'IA fournis aux clouds régionaux hors des États-Unis.",
-     "consequence": "Ces clouds devront déclarer leurs clients à Nvidia, qui prévoit des inspections.",
-     "dependance": "Le fournisseur garde la main sur la machine, et voit qui s'en sert."
+  "date": "2026-12-11",
+  "genere_le": "2026-12-11T04:50:28+00:00",
+  "statut": "a_relire",
+  "propositions": [
+    {
+      "rubrique": "une",
+      "format": "a_chaud",
+      "origine": "hors_panne",
+      "tag_interne": "Non mesuré",
+      "auteur": "openai/gpt-oss-120b",
+      "theme": "ia",
+      "image": "assets/photos/ia.jpg",
+      "article": {
+        "tag": "IA, À chaud",
+        "title": "Nvidia ne vendra plus ses machines à certains clouds.<br/>Il les gardera et saura <mark>qui s'en sert</mark>.",
+        "chapo": "Devant une commission du Congrès américain, jeudi 10 décembre, le patron de Nvidia, Jensen Huang, a annoncé un changement de modèle. Pour les fournisseurs de cloud régionaux installés hors des États-Unis, Nvidia restera propriétaire des systèmes d'IA complets qu'il leur fournit, pendant toute leur durée de vie. L'objectif affiché : empêcher que ses puces soient détournées vers la Chine.",
+        "fait": [
+          "Selon la BBC, Jensen Huang a reconnu que des puces Nvidia avaient été détournées vers la Chine, en passant par des intermédiaires.",
+          "Nvidia fournira désormais à ces clouds des systèmes complets et en gardera la propriété. Cela lui donnera, selon ses mots, une « visibilité » sur l'endroit où se trouve chaque machine et sur qui l'utilise."
+        ],
+        "consequence": [
+          "Les fournisseurs concernés devront déclarer à Nvidia leurs utilisateurs finaux, et Nvidia prévoit des inspections sur place, selon Le Monde.",
+          "Nvidia partagera aussi des informations avec le gouvernement américain pour repérer les usages non autorisés, selon la BBC."
+        ],
+        "lien": [
+          "Pour un cloud concerné, la relation change de nature : il n'achète plus ses machines, il utilise celles d'un fournisseur qui garde un œil sur ses clients.",
+          "Les annonces ne précisent pas encore quels pays sont visés, ni si des clouds européens en font partie."
+        ],
+        "une_mini": {
+          "fait": "Nvidia restera propriétaire des systèmes d'IA fournis aux clouds régionaux hors des États-Unis.",
+          "consequence": "Ces clouds devront déclarer leurs clients à Nvidia, qui prévoit des inspections.",
+          "dependance": "Le fournisseur garde la main sur la machine, et voit qui s'en sert."
+        },
+        "sources": [
+          {
+            "label": "BBC News : Nvidia va revoir son modèle de vente face aux soupçons de contrebande",
+            "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+          },
+          {
+            "label": "Le Monde : auditionné par le Congrès, Jensen Huang promet de meilleurs contrôles pour éviter le détournement de puces",
+            "url": "https://www.lemonde.fr/international/article/2026/12/11/nvidia-auditionne-par-le-congres-jensen-huang-promet-de-meilleurs-controles-pour-eviter-le-detournement-de-puces_6820477_3210.html"
+          }
+        ],
+        "a_verifier": []
+      },
+      "fiche": {
+        "sujet": "Huang",
+        "dependance": "Les entreprises sont dépendantes des puces Nvidia pour leurs IA, rendant les contrôles d’exportation critiques",
+        "articles_de_presse": [
+          {
+            "media": "BBC News",
+            "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+            "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+            "etat": "lu",
+            "texte": "Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, chief executive Jensen Huang has told US lawmakers.\n\"We are making a significant change in how we do business, to stop diversion and better protect our national security,\" Huang told the House Intelligence Committee on Thursday in prepared remarks before the closed-door classified hearing.\nThe statement came just days after he admitted in a public hearing that the firm's AI chips were smuggled into China, fuelling concerns over national security.\nIn his prepared opening remarks, Huang also apologised for his affair with a woman suspected of being a Chinese spy, and for leaving his devices unmonitored with her in China.\nThe biggest revelations of Jensen Huang's week in Washington\nNvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal\nHuang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.\nAppearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia \"does not do business with bad actors\" and shared his plans to reduce Beijing's access to his company's chips.\n\"Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,\" Huang told members of the House Select Committee on Intelligence.\nHe answered questions from lawmakers for several hours behind closed doors before leaving Capitol Hill.\nAfter the hearing, lawmakers on both sides of the political aisle did not appear reassured by Huang's testimony.\nRepublican Congressman Pat Fallon told reporters that he was questioning whether there was \"criminal activity or just incredible negligence.\"\nHe added, \"There are days in this job where you get sick to your stomach, and this was one of those days.\"\nDemocratic congressman Ami Bera, who also sat in for Huang's hearing, told the BBC he believes the testimony \"raises more questions than answers\".\nHe added that Huang will be back on Capitol Hill for more testimony.\n\"I think you will [see] others from Nvidia coming in, because we do have to get to the bottom of what was compromised, how was it compromised, and how do we make sure this doesn't happen again,\" Bera said.\nNvidia is at the centre of the AI revolution, with its microchips used to power the technology. The US government has barred the sale of the firm's most advanced chips to entities in China, but Nvidia does sell its chips to legitimate customers, who in some cases appear to have sold them on.\nThe overhaul plans shared by Huang are designed to address concerns that Nvidia chips have been redirected to China through intermediary companies.\n\"Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China,\" Huang said in the statement. \"The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it.\"\nNvidia will also in future share intelligence with the US government \"to detect unauthorised end use\", he told lawmakers.\nUS authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China.\nHe previously said Nvidia employees had carried out site visits in Malaysia, where Megaspeed had data centre operations, and had found no evidence of chips being rerouted.\nNevertheless reports have suggested, and Huang has conceded, that Nvidia chips have made their way to China.\nIn addition to his comments about chips, Huang also apologised for what he described as his \"poor judgement\" in taking electronic devices to China in a potential security breach.\n\"I did not protect them the way the leader of a company like NVIDIA must,\" the tech billionaire said of his electronic devices. \"I have seen no evidence that they were compromised, but that is not the standard.\"\n\"The standard is that it should never have been a question. I should have been more careful,\" he went on to say.\nIt is the first time Huang has apologised for the potential security breach that came to light last week when he was on Capitol Hill publicly testifying about chip smuggling and his extramarital affairs.\nCongressional scrutiny of the Nvidia scandal is set to intesify in the coming weeks.\nNext week, Commerce Secretary Howard Lutnick, whose handling of Nvidia export licences has drawn scrutiny, is scheduled to testify before the Senate Banking Committee.\nLawmakers are also considering issuing subpoenas to the company's board next year.\nHuang's Nvidia comeback sends troubling message to women, tech leaders say"
+          },
+          {
+            "media": "Ouest-France",
+            "titre": "Affaire Nvidia : Jensen Huang, le patron de Nvidia promet de meilleurs contrôles des puces face à des parlementaires en colère",
+            "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/affaire-nvidia-jensen-huang-le-patron-de-nvidia-promet-de-meilleurs-controles-des-puces-face-a-des-parlementaires-en-colere-a13c06d0-f4fe-11f1-af69-3079f260c458",
+            "etat": "illisible (HTTP 403)"
+          },
+          {
+            "media": "Pixels (Le Monde)",
+            "titre": "Nvidia : auditionné par le Congrès, Jensen Huang promet de meilleurs contrôles pour éviter le détournement de puces",
+            "url": "https://www.lemonde.fr/international/article/2026/12/11/nvidia-auditionne-par-le-congres-jensen-huang-promet-de-meilleurs-controles-pour-eviter-le-detournement-de-puces_6820477_3210.html",
+            "etat": "illisible (HTTP 402)"
+          }
+        ],
+        "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
+        "sujets": {
+          "sujets_repris_par_la_presse": [
+            {
+              "nom": "Huang",
+              "medias": [
+                "Ars Technica",
+                "BBC News",
+                "Clubic",
+                "Ouest-France",
+                "Pixels (Le Monde)",
+                "The Register",
+                "franceinfo"
+              ],
+              "articles": [
+                {
+                  "media": "BBC News",
+                  "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+                  "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+                  "date": "2026-12-11T02:42+00:00",
+                  "resume": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+                },
+                {
+                  "media": "Ouest-France",
+                  "titre": "Affaire Nvidia : Jensen Huang, le patron de Nvidia promet de meilleurs contrôles des puces face à des parlementaires en colère",
+                  "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/affaire-nvidia-jensen-huang-le-patron-de-nvidia-promet-de-meilleurs-controles-des-puces-face-a-des-parlementaires-en-colere-a13c06d0-f4fe-11f1-af69-3079f260c458",
+                  "date": "2026-12-11T02:18+00:00",
+                  "resume": "Jensen Huang, le patron du géant américain des puces Nvidia, a promis jeudi 10 décembre 2026 de mieux contrôler ses systèmes d’intelligence artificielle pour empêcher leur détournement vers la Chine. Le groupe prévoit des inspections."
+                },
+                {
+                  "media": "Pixels (Le Monde)",
+                  "titre": "Nvidia : auditionné par le Congrès, Jensen Huang promet de meilleurs contrôles pour éviter le détournement de puces",
+                  "url": "https://www.lemonde.fr/international/article/2026/12/11/nvidia-auditionne-par-le-congres-jensen-huang-promet-de-meilleurs-controles-pour-eviter-le-detournement-de-puces_6820477_3210.html",
+                  "date": "2026-12-11T00:27+00:00",
+                  "resume": "Selon le patron du géant américain des puces, impliqué dans une possible affaire d’espionnage, Nvidia restera dorénavant propriétaire des systèmes de dernière génération fournis aux prestataires régionaux d’informatique à distance, qui devront déclarer leurs utilisateurs finaux. Le groupe prévoit des inspections."
+                },
+                {
+                  "media": "Clubic",
+                  "titre": "1 dollar, c'est le nouveau salaire de Jensen Huang chez NVIDIA",
+                  "url": "https://www.clubic.com/actualite-643759-dollar-c-est-le-nouveau-salaire-de-jensen-huang-chez-nvidia.html",
+                  "date": "2026-12-10T12:07+00:00",
+                  "resume": "Jensen Huang s'est dit très heureux d'avoir la chance de pouvoir diriger NVIDIA à nouveau. Mais il a beaucoup cédé financièrement dans l'opération."
+                },
+                {
+                  "media": "franceinfo",
+                  "titre": "Jensen Huang réduit son salaire à 1 dollar par an après son retour chez Nvidia",
+                  "url": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html",
+                  "date": "2026-12-10T05:28+00:00",
+                  "resume": "Le patrimoine de Jensen Huang, au cœur d'une affaire d'adultère et d'espionnage et récemment réintégré à l'entreprise, est évalué à 116 milliards de dollars par le site du magazine \"Forbes\", ce qui en fait la 16e fortune mondiale."
+                },
+                {
+                  "media": "The Register",
+                  "titre": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+                  "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+                  "date": "2026-12-10T05:27+00:00",
+                  "resume": "Nvidia finally posts filings that reveal it fears outcome of probe into Taiwan sales"
+                }
+              ]
+            },
+            {
+              "nom": "OpenAI",
+              "medias": [
+                "Blog du Modérateur",
+                "IT for Business",
+                "Le Monde Informatique",
+                "Les Numériques",
+                "Next",
+                "Pixels (Le Monde)",
+                "franceinfo"
+              ],
+              "articles": [
+                {
+                  "media": "Next",
+                  "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+                  "url": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+                  "date": "2026-12-10T17:09+00:00",
+                  "resume": "OpenAI annonce une consommation moyenne de 2,9 Wh et 1 ml d&#8217;eau pour une requête à ChatGPT ou Codex, et 11 ml de plus en prenant en compte l&#8217;eau associée à la production d’électricité (aux USA). Les chiffres sont des estimations d’estimations sur des données partielles, sans tenir compte des entrainements des modèles. Mais OpenAI [&#8230;]"
+                },
+                {
+                  "media": "IT for Business",
+                  "titre": "OpenAI dévoile les consommations de ChatGPT en pleine fronde contre les datacenters…",
+                  "url": "https://www.itforbusiness.fr/empreinte-ecologique-chatgpt-openai-datacenters-111053",
+                  "date": "2026-12-10T16:15+00:00",
+                  "resume": "Alors que la contestation des datacenters gagne les États-Unis, l’Europe et la France, OpenAI publie sa première étude détaillée sur l’empreinte écologique de ChatGPT et Codex : 0,33 Wh et l’équivalent d’une graine de sésame d’eau pour une [&#8230;] L’article OpenAI dévoile les consommations de ChatGPT en pleine fronde contre les datacenters… est apparu en premier sur IT for Business ."
+                },
+                {
+                  "media": "franceinfo",
+                  "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
+                  "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
+                  "date": "2026-12-10T11:27+00:00",
+                  "resume": "Le géant américain de l'intelligence artificielle a publié une étude saluée comme la plus complète à ce jour par une entreprise du secteur, sans toutefois révéler sa consommation totale."
+                },
+                {
+                  "media": "Le Monde Informatique",
+                  "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
+                  "url": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
+                  "date": "2026-12-10T09:19+00:00",
+                  "resume": "Selon une étude publiée le 9 décembre 2026 par OpenAI, la consommation électrique moyenne d'une requête adressée à ChatGPT ou Codex a diminué de 27 % entre mars et juillet, tandis que la consommation d'eau directe dans les datacenters a reculé de 49 %. Fondés sur des données fournies par Google Cloud, Microsoft Azure et CoreWeave, ces résultats révèlent toutefois d'importants écarts selon les usag"
+                },
+                {
+                  "media": "Les Numériques",
+                  "titre": "Muse et Dots : Meta et OpenAI lâchent en France des IA qui font vos courses à votre place",
+                  "url": "https://www.lesnumeriques.com/intelligence-artificielle/muse-ou-dots-les-agents-ia-qui-font-vos-courses-a-votre-place-debarquent-en-france-et-un-seul-est-gratuit-n269458.html",
+                  "date": "2026-12-10T06:30+00:00",
+                  "resume": "Remplir un panier Carrefour, dénicher une affaire sur leboncoin, trier vos e-mails pendant votre sommeil : Meta et OpenAI viennent d'ouvrir aux Français des assistants qui agissent à votre place. Sur le papier, ils se ressemblent comme des jumeaux. Leur prix, et la liberté qu'ils prennent avec votre argent, les séparent nettement."
+                },
+                {
+                  "media": "Blog du Modérateur",
+                  "titre": "IA : les modèles ouverts vont-ils battre OpenAI et Anthropic ?",
+                  "url": "https://www.blogdumoderateur.com/ia-modeles-ouverts-battre-openai-anthropic/",
+                  "date": "2026-12-10T06:00+00:00",
+                  "resume": "En un an, les modèles d'IA ouverts, que chacun peut télécharger, sont devenus majoritaires en volume chez les développeurs. Mais l'argent, la mise en production et l'origine de ces modèles racontent une histoire plus nuancée."
+                }
+              ]
+            },
+            {
+              "nom": "Anthropic",
+              "medias": [
+                "Blog du Modérateur",
+                "Clubic",
+                "Next",
+                "Pixels (Le Monde)",
+                "The Register",
+                "franceinfo"
+              ],
+              "articles": [
+                {
+                  "media": "Pixels (Le Monde)",
+                  "titre": "Dario Amodei, patron d’Anthropic, nommé « personnalité de l’année » par le magazine « Time »",
+                  "url": "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html",
+                  "date": "2026-12-10T15:51+00:00",
+                  "resume": "Le magazine américain estime que le cofondateur de l’une des plus grandes entreprises d’intelligence artificielle (IA) du monde est « l’artisan » d’un « moment vertigineux », que constitue l’augmentation rapide des capacités de l’IA en 2026."
+                },
+                {
+                  "media": "Clubic",
+                  "titre": "Anthropic est toujours le numéro un de l'IA, mais attention, son avance a fondu de moitié en un an",
+                  "url": "https://www.clubic.com/actualite-643825-anthropic-est-toujours-le-numero-un-de-l-ia-mais-attention-son-avance-a-fondu-de-moitie-en-un-an.html",
+                  "date": "2026-12-10T15:06+00:00",
+                  "resume": "Selon le rapport annuel de Vercel, l'IA n'a plus un seul leader. Anthropic garde la tête des dépenses mais voit son avance fondre de moitié, pendant que les modèles open weight, majoritairement chinois, dominent désormais les volumes."
+                },
+                {
+                  "media": "Next",
+                  "titre": "[Édito] Quand la NSA aboie, Anthropic muselle la cryptographie",
+                  "url": "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie/",
+                  "date": "2026-12-10T14:39+00:00",
+                  "resume": "La NSA alerte, Anthropic met à jour sa politique d’utilisation. Les attaques contre la cryptographie et les problèmes mathématiques sous-jacents à l’aide de ses IA sont interdites. Qu’importent ou presque les dommages collatéraux, Anthropic n’y va pas avec le dos de la cuillère et s’attire les foudres de certains. Depuis maintenant une semaine, le monde [&#8230;]"
+                },
+                {
+                  "media": "franceinfo",
+                  "titre": "Le patron d'Anthropic, Dario Amodei, nommé \"personnalité de l'année\" par le magazine \"Time\"",
+                  "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/le-magazine-time-nomme-le-patron-d-anthropic-dario-amodei-personnalite-de-l-annee_8323659.html",
+                  "date": "2026-12-10T14:35+00:00",
+                  "resume": "Selon le rédacteur en chef du prestigieux magazine américain, Dario Amodei est \"l'artisan de ce moment vertiginieux\" qu'est l'avènement de l'intelligence artificielle."
+                },
+                {
+                  "media": "Blog du Modérateur",
+                  "titre": "Anthropic ajoute à Claude une galerie d’artefacts partagés en entreprise",
+                  "url": "https://www.blogdumoderateur.com/anthropic-claude-galerie-artefacts-partages-entreprise/",
+                  "date": "2026-12-10T09:39+00:00",
+                  "resume": "Tableaux de bord, calculateurs, outils de suivi : les artefacts créés dans Claude peuvent désormais circuler d'une équipe à l'autre grâce au nouvel onglet Explorer."
+                },
+                {
+                  "media": "The Register",
+                  "titre": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+                  "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+                  "date": "2026-12-10T08:27+00:00",
+                  "resume": "Hackpocalypse when?"
+                }
+              ]
+            },
+            {
+              "nom": "CNIL",
+              "medias": [
+                "CNIL",
+                "Clubic",
+                "Le Monde Informatique",
+                "Next",
+                "Pixels (Le Monde)"
+              ],
+              "articles": [
+                {
+                  "media": "Clubic",
+                  "titre": "Données jamais effacées, alertes ignorées… la CNIL étrille le fisc après le piratage de la DGFiP",
+                  "url": "https://www.clubic.com/actualite-643915-donnees-jamais-effacees-alertes-ignorees-la-cnil-etrille-le-fisc-apres-le-piratage-de-la-dgfip.html",
+                  "date": "2026-12-10T17:42+00:00",
+                  "resume": "La CNIL a rendu publique ce jeudi sa mise en demeure de Bercy après le piratage de la DGFiP. En pointant du doigt des données jamais purgées, des accès sans frontières et des alertes muettes, le gendarme des données personnelles ne ménage pas le fisc."
+                },
+                {
+                  "media": "Pixels (Le Monde)",
+                  "titre": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
+                  "url": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
+                  "date": "2026-12-10T16:58+00:00",
+                  "resume": "Mme El Haïry avait déjà alerté, le 1ᵉʳ décembre, « sur les risques que représentent les jouets conversationnels avec IA pour les enfants » et demandé que les plateformes suspendent leur vente « tant que leur innocuité pour les enfants n’est pas démontrée »."
+                },
+                {
+                  "media": "Le Monde Informatique",
+                  "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
+                  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
+                  "date": "2026-12-10T15:18+00:00",
+                  "resume": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes."
+                },
+                {
+                  "media": "CNIL",
+                  "titre": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+                  "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+                  "date": "2026-12-10T12:00+00:00",
+                  "resume": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers."
+                },
+                {
+                  "media": "Next",
+                  "titre": "Vol de données : la CNIL met en demeure la DGFIP pour ses « nombreux manquements »",
+                  "url": "https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/",
+                  "date": "2026-12-10T10:08+00:00",
+                  "resume": "La Direction générale des finances publiques fait l’objet d’une mise en demeure publique de la CNIL. Elle a six mois pour corriger le tir, sous peine de sanction. La Commission justifie la publicité de la procédure par l’ampleur des manquements observés. Le 10 décembre 2026, la CNIL a rendu publique une mise en demeure visant [&#8230;]"
+                },
+                {
+                  "media": "Pixels (Le Monde)",
+                  "titre": "Piratages de données : la CNIL met en demeure la direction générale des finances publiques pour « manquements à son obligation de sécurité »",
+                  "url": "https://www.lemonde.fr/pixels/article/2026/12/10/piratages-de-donnees-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-manquements-a-son-obligation-de-securite_6820303_4408996.html",
+                  "date": "2026-12-10T10:15+00:00",
+                  "resume": "La CNIL souligne notamment des lacunes sur la conservation et la sécurisation des données, et sur les dispositifs d’alerte permettant de détecter des attaques. Le ministère a six mois pour se mettre en conformité."
+                }
+              ]
+            },
+            {
+              "nom": "Claude",
+              "medias": [
+                "Blog du Modérateur",
+                "Clubic",
+                "IT for Business",
+                "Le Monde Informatique"
+              ],
+              "articles": [
+                {
+                  "media": "IT for Business",
+                  "titre": "Cybersécurité : un modèle IA open weight atteint le niveau de Claude Mythos 5 ! Faut-il paniquer ?",
+                  "url": "https://www.itforbusiness.fr/kimi-k3-1-pro-open-weight-claude-mythos-5-cybersecurite-111043",
+                  "date": "2026-12-10T13:00+00:00",
+                  "resume": "Ce n&#8217;est pas une bonne nouvelle. Mais ce n&#8217;est pas une surprise. Tout l&#8217;univers cyber redoutait cet instant depuis l&#8217;annonce de Claude Mythos Preview. L&#8217;AISI britannique vient de confirmer qu&#8217;au moins un des derniers modèles chinois [&#8230;] L’article Cybersécurité : un modèle IA open weight atteint le niveau de Claude Mythos 5 ! Faut-il paniquer ? est apparu e"
+                },
+                {
+                  "media": "Clubic",
+                  "titre": "Avec une seule consigne, Claude déniche une possible planète naine aux confins du Système solaire",
+                  "url": "https://www.clubic.com/actualite-643750-avec-une-seule-consigne-claude-deniche-une-possible-planete-naine-aux-confins-du-systeme-solaire.html",
+                  "date": "2026-12-10T11:00+00:00",
+                  "resume": "Quelques heures ont suffi à Claude pour repérer ce qui ressemble fortement à une planète naine, passée inaperçue pendant plus de dix ans. Une trouvaille qui suggère que les archives des télescopes réservent encore bien des surprises."
+                },
+                {
+                  "media": "Blog du Modérateur",
+                  "titre": "Anthropic ajoute à Claude une galerie d’artefacts partagés en entreprise",
+                  "url": "https://www.blogdumoderateur.com/anthropic-claude-galerie-artefacts-partages-entreprise/",
+                  "date": "2026-12-10T09:39+00:00",
+                  "resume": "Tableaux de bord, calculateurs, outils de suivi : les artefacts créés dans Claude peuvent désormais circuler d'une équipe à l'autre grâce au nouvel onglet Explorer."
+                },
+                {
+                  "media": "Le Monde Informatique",
+                  "titre": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
+                  "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
+                  "date": "2026-12-10T06:42+00:00",
+                  "resume": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI Security Institute britannique, il parvient à compromettre des réseaux d'entreprise simulés sans nécessiter de contournement de ses garde-fous. La disponibilité de ses "
+                },
+                {
+                  "media": "Clubic",
+                  "titre": "Il aura fallu moins de six mois à une IA chinoise open weight pour rivaliser avec Claude Mythos 5",
+                  "url": "https://www.clubic.com/actualite-643753-il-n-aura-fallu-que-six-mois-a-une-ia-chinoise-open-weight-pour-rivaliser-avec-claude-mythos-5.html",
+                  "date": "2026-12-10T10:10+00:00",
+                  "resume": "Jugé trop dangereux pour être mis à la disposition du grand public, Claude Mythos 5 n'a désormais plus l'exclusivité de ses capacités offensives. Les derniers travaux de l'institut britannique de sécurité de l'IA montrent qu'un modèle dont les poids sont en libre accès peut rivaliser avec celui d'Anthropic sur des exercices d'intrusion informatique."
+                }
+              ]
+            },
+            {
+              "nom": "Macron",
+              "medias": [
+                "20 Minutes",
+                "France 24",
+                "franceinfo"
+              ],
+              "articles": [
+                {
+                  "media": "France 24",
+                  "titre": "Intelligence artificielle : Macron évoque l'entrée dans le \"cinquième âge de la guerre\"",
+                  "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-intelligence-artificielle-macron-%C3%A9voque-l-entr%C3%A9e-dans-le-cinqui%C3%A8me-%C3%A2ge-de-la-guerre",
+                  "date": "2026-12-10T15:58+00:00",
+                  "resume": "Emmanuel Macron a appelé jeudi 10 décembre à accélérer la transformation des armées françaises face à l'essor de l'intelligence artificielle et de la robotisation. Lors d'un discours devant l'École de guerre à Paris, le président français a évoqué l'entrée dans un \"cinquième âge de la guerre\", marqué par la généralisation de ces nouvelles technologies."
+                },
+                {
+                  "media": "franceinfo",
+                  "titre": "Revivez le discours d'Emmanuel Macron sur les armées à l'heure de l'intelligence artificielle et des drones",
+                  "url": "https://www.franceinfo.fr/societe/armee-securite-defense/direct-discours-d-emmanuel-macron-sur-la-defense-le-chef-de-l-etat-va-evoquer-sa-vision-strategique-a-l-heure-de-l-ia-et-des-drones_8323206.html",
+                  "date": "2026-12-10T13:09+00:00",
+                  "resume": "Le président de la République a estimé que l'IA ouvrait un \"nouvel âge\" de la guerre. Il a appelé à un \"effort existentiel de transformation des armées\"."
+                },
+                {
+                  "media": "20 Minutes",
+                  "titre": "Avec l’IA, « nous entrons dans le cinquième âge de la guerre », annonce Emmanuel Macron",
+                  "url": "https://www.20minutes.fr/societe/4269119-20261210-ia-entrons-cinquieme-age-guerre-annonce-emmanuel-macron",
+                  "date": "2026-12-10T11:09+00:00",
+                  "resume": "L’IA et la robotisation « engendrent des bouleversements si vertigineux qu’ils ne transforment pas seulement l’art de la guerre […] mais augurent pour notre société d’une véritable rupture anthropologique », a prévenu le président de la République"
+                },
+                {
+                  "media": "franceinfo",
+                  "titre": "Emmanuel Macron estime que l'IA ouvre un \"nouvel âge\" de la guerre et appelle à un \"effort existentiel de transformation des armées\"",
+                  "url": "https://www.franceinfo.fr/societe/armee-securite-defense/emmanuel-macron-estime-que-l-ia-ouvre-un-nouvel-age-de-la-guerre-et-appelle-a-un-effort-existentiel-de-transformation-des-armees_8323404.html",
+                  "date": "2026-12-10T11:38+00:00",
+                  "resume": "L'IA et la robotisation \"engendrent des bouleversements si rapides et si vertigineux qu'ils ne transforment pas seulement l'art de la guerre (...) mais augurent pour notre société d'une véritable rupture anthropologique\", a déclaré le chef de l'Etat dans un discours devant l'Ecole de guerre à Paris."
+                }
+              ]
+            },
+            {
+              "nom": "Cloudflare",
+              "medias": [
+                "404 Media",
+                "Next",
+                "The Register"
+              ],
+              "articles": [
+                {
+                  "media": "The Register",
+                  "titre": "Cloudflare to ditch Belgian DNS service rather than play copyright cop",
+                  "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913",
+                  "date": "2026-12-10T21:20+00:00",
+                  "resume": "Users relying on 1.1.1.1 in Belgium face disruption from January"
+                },
+                {
+                  "media": "Next",
+                  "titre": "Cloudflare annonce le retrait de son résolveur DNS 1.1.1.1 de Belgique",
+                  "url": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
+                  "date": "2026-12-10T15:30+00:00",
+                  "resume": "Cloudflare cessera de proposer aux internautes belges son résolveur DNS public (1.1.1.1) à compter du 2 janvier 2027. L&#8217;entreprise dit n&#8217;avoir pas d&#8217;autre choix que d&#8217;interrompre le service en Belgique, en raison d&#8217;une ordonnance judiciaire qui exige le blocage de l&#8217;accès à des sites IPTV pirates sous peine d&#8217;une amende de 100 000 euros par [&#8230;]"
+                },
+                {
+                  "media": "404 Media",
+                  "titre": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
+                  "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+                  "date": "2026-12-09T17:53+00:00",
+                  "resume": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype."
+                }
+              ]
+            },
+            {
+              "nom": "Code",
+              "medias": [
+                "404 Media",
+                "Clubic",
+                "franceinfo Économie"
+              ],
+              "articles": [
+                {
+                  "media": "franceinfo Économie",
+                  "titre": "La France possède-t-elle le Code du travail le plus volumineux au monde ?",
+                  "url": "https://www.franceinfo.fr/economie/emploi/reforme-du-code-du-travail/la-france-possede-t-elle-le-code-du-travail-le-plus-volumineux-au-monde_8324169.html",
+                  "date": "2026-12-10T19:52+00:00",
+                  "resume": "Avec ses quelque 4 000 pages, le Code du travail français est régulièrement comparé à celui de la Suisse, qui en compterait moins de 100, selon David Lisnard. La cellule \"Vrai ou Faux\" de franceinfo s'est penchée sur cette comparaison."
+                },
+                {
+                  "media": "404 Media",
+                  "titre": "PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock",
+                  "url": "https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/",
+                  "date": "2026-12-10T16:44+00:00",
+                  "resume": "Get yer merch here!"
+                },
+                {
+                  "media": "Clubic",
+                  "titre": "Proton lance Lumo Code, un agent de programmation open source, et une API",
+                  "url": "https://www.clubic.com/actualite-643822-lumo-code.html",
+                  "date": "2026-12-10T15:00+00:00",
+                  "resume": "Quelques semaines après Lumo Desktop, Proton publie Lumo Code, un agent de programmation qui travaille directement dans vos projets, ainsi qu’une API compatible avec celle d’OpenAI. Les deux outils sont open source et s’appuient sur des serveurs européens."
+                }
+              ]
+            }
+          ],
+          "deja_en_ligne": [
+            "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne.",
+            "Un agent IA qui gère vos mails et vos achats.<br/>Meta le lance en France, <mark>gratuitement</mark>.",
+            "Trois de nos IA sans un raté.<br/>OVHcloud a coupé <mark>quatre fois</mark>.",
+            "Shadow coupé quatre jours.<br/>Selon lui, l'attaque venait <mark>d'agents IA</mark>."
+          ]
+        }
+      },
+      "alertes_charte": []
     },
-    "sources": [
-     {
-      "label": "BBC News : Nvidia va revoir son modèle de vente face aux soupçons de contrebande",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
-     },
-     {
-      "label": "Le Monde : auditionné par le Congrès, Jensen Huang promet de meilleurs contrôles pour éviter le détournement de puces",
-      "url": "https://www.lemonde.fr/international/article/2026/12/11/nvidia-auditionne-par-le-congres-jensen-huang-promet-de-meilleurs-controles-pour-eviter-le-detournement-de-puces_6820477_3210.html"
-     }
-    ],
-    "a_verifier": []
-   },
-   "fiche": {
-    "sujet": "Huang",
-    "dependance": "Les entreprises sont dépendantes des puces Nvidia pour leurs IA, rendant les contrôles d’exportation critiques",
-    "articles_de_presse": [
-     {
-      "media": "BBC News",
-      "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-      "etat": "lu",
-      "texte": "Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, chief executive Jensen Huang has told US lawmakers.\n\"We are making a significant change in how we do business, to stop diversion and better protect our national security,\" Huang told the House Intelligence Committee on Thursday in prepared remarks before the closed-door classified hearing.\nThe statement came just days after he admitted in a public hearing that the firm's AI chips were smuggled into China, fuelling concerns over national security.\nIn his prepared opening remarks, Huang also apologised for his affair with a woman suspected of being a Chinese spy, and for leaving his devices unmonitored with her in China.\nThe biggest revelations of Jensen Huang's week in Washington\nNvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal\nHuang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.\nAppearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia \"does not do business with bad actors\" and shared his plans to reduce Beijing's access to his company's chips.\n\"Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,\" Huang told members of the House Select Committee on Intelligence.\nHe answered questions from lawmakers for several hours behind closed doors before leaving Capitol Hill.\nAfter the hearing, lawmakers on both sides of the political aisle did not appear reassured by Huang's testimony.\nRepublican Congressman Pat Fallon told reporters that he was questioning whether there was \"criminal activity or just incredible negligence.\"\nHe added, \"There are days in this job where you get sick to your stomach, and this was one of those days.\"\nDemocratic congressman Ami Bera, who also sat in for Huang's hearing, told the BBC he believes the testimony \"raises more questions than answers\".\nHe added that Huang will be back on Capitol Hill for more testimony.\n\"I think you will [see] others from Nvidia coming in, because we do have to get to the bottom of what was compromised, how was it compromised, and how do we make sure this doesn't happen again,\" Bera said.\nNvidia is at the centre of the AI revolution, with its microchips used to power the technology. The US government has barred the sale of the firm's most advanced chips to entities in China, but Nvidia does sell its chips to legitimate customers, who in some cases appear to have sold them on.\nThe overhaul plans shared by Huang are designed to address concerns that Nvidia chips have been redirected to China through intermediary companies.\n\"Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China,\" Huang said in the statement. \"The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it.\"\nNvidia will also in future share intelligence with the US government \"to detect unauthorised end use\", he told lawmakers.\nUS authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China.\nHe previously said Nvidia employees had carried out site visits in Malaysia, where Megaspeed had data centre operations, and had found no evidence of chips being rerouted.\nNevertheless reports have suggested, and Huang has conceded, that Nvidia chips have made their way to China.\nIn addition to his comments about chips, Huang also apologised for what he described as his \"poor judgement\" in taking electronic devices to China in a potential security breach.\n\"I did not protect them the way the leader of a company like NVIDIA must,\" the tech billionaire said of his electronic devices. \"I have seen no evidence that they were compromised, but that is not the standard.\"\n\"The standard is that it should never have been a question. I should have been more careful,\" he went on to say.\nIt is the first time Huang has apologised for the potential security breach that came to light last week when he was on Capitol Hill publicly testifying about chip smuggling and his extramarital affairs.\nCongressional scrutiny of the Nvidia scandal is set to intesify in the coming weeks.\nNext week, Commerce Secretary Howard Lutnick, whose handling of Nvidia export licences has drawn scrutiny, is scheduled to testify before the Senate Banking Committee.\nLawmakers are also considering issuing subpoenas to the company's board next year.\nHuang's Nvidia comeback sends troubling message to women, tech leaders say"
-     },
-     {
-      "media": "Ouest-France",
-      "titre": "Affaire Nvidia : Jensen Huang, le patron de Nvidia promet de meilleurs contrôles des puces face à des parlementaires en colère",
-      "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/affaire-nvidia-jensen-huang-le-patron-de-nvidia-promet-de-meilleurs-controles-des-puces-face-a-des-parlementaires-en-colere-a13c06d0-f4fe-11f1-af69-3079f260c458",
-      "etat": "illisible (HTTP 403)"
-     },
-     {
-      "media": "Pixels (Le Monde)",
-      "titre": "Nvidia : auditionné par le Congrès, Jensen Huang promet de meilleurs contrôles pour éviter le détournement de puces",
-      "url": "https://www.lemonde.fr/international/article/2026/12/11/nvidia-auditionne-par-le-congres-jensen-huang-promet-de-meilleurs-controles-pour-eviter-le-detournement-de-puces_6820477_3210.html",
-      "etat": "illisible (HTTP 402)"
-     }
-    ],
-    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
-    "sujets": {
-     "sujets_repris_par_la_presse": [
-      {
-       "nom": "Huang",
-       "medias": [
-        "Ars Technica",
-        "BBC News",
-        "Clubic",
-        "Ouest-France",
-        "Pixels (Le Monde)",
-        "The Register",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "BBC News",
-         "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-         "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-         "date": "2026-12-11T02:42+00:00",
-         "resume": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
-        },
-        {
-         "media": "Ouest-France",
-         "titre": "Affaire Nvidia : Jensen Huang, le patron de Nvidia promet de meilleurs contrôles des puces face à des parlementaires en colère",
-         "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/affaire-nvidia-jensen-huang-le-patron-de-nvidia-promet-de-meilleurs-controles-des-puces-face-a-des-parlementaires-en-colere-a13c06d0-f4fe-11f1-af69-3079f260c458",
-         "date": "2026-12-11T02:18+00:00",
-         "resume": "Jensen Huang, le patron du géant américain des puces Nvidia, a promis jeudi 10 décembre 2026 de mieux contrôler ses systèmes d’intelligence artificielle pour empêcher leur détournement vers la Chine. Le groupe prévoit des inspections."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Nvidia : auditionné par le Congrès, Jensen Huang promet de meilleurs contrôles pour éviter le détournement de puces",
-         "url": "https://www.lemonde.fr/international/article/2026/12/11/nvidia-auditionne-par-le-congres-jensen-huang-promet-de-meilleurs-controles-pour-eviter-le-detournement-de-puces_6820477_3210.html",
-         "date": "2026-12-11T00:27+00:00",
-         "resume": "Selon le patron du géant américain des puces, impliqué dans une possible affaire d’espionnage, Nvidia restera dorénavant propriétaire des systèmes de dernière génération fournis aux prestataires régionaux d’informatique à distance, qui devront déclarer leurs utilisateurs finaux. Le groupe prévoit des inspections."
-        },
-        {
-         "media": "Clubic",
-         "titre": "1 dollar, c'est le nouveau salaire de Jensen Huang chez NVIDIA",
-         "url": "https://www.clubic.com/actualite-643759-dollar-c-est-le-nouveau-salaire-de-jensen-huang-chez-nvidia.html",
-         "date": "2026-12-10T12:07+00:00",
-         "resume": "Jensen Huang s'est dit très heureux d'avoir la chance de pouvoir diriger NVIDIA à nouveau. Mais il a beaucoup cédé financièrement dans l'opération."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Jensen Huang réduit son salaire à 1 dollar par an après son retour chez Nvidia",
-         "url": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html",
-         "date": "2026-12-10T05:28+00:00",
-         "resume": "Le patrimoine de Jensen Huang, au cœur d'une affaire d'adultère et d'espionnage et récemment réintégré à l'entreprise, est évalué à 116 milliards de dollars par le site du magazine \"Forbes\", ce qui en fait la 16e fortune mondiale."
-        },
-        {
-         "media": "The Register",
-         "titre": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
-         "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
-         "date": "2026-12-10T05:27+00:00",
-         "resume": "Nvidia finally posts filings that reveal it fears outcome of probe into Taiwan sales"
-        }
-       ]
+    {
+      "rubrique": "tous_connectes",
+      "auteur": "openai/gpt-oss-120b",
+      "article": {},
+      "fiche": {
+        "tendances_wikipedia": [
+          {
+            "sujet": "David Lisnard",
+            "langue": "fr",
+            "rang_wikipedia": 1,
+            "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+            "titres_de_presse": [
+              {
+                "titre": "Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard sur les réseaux sociaux ?",
+                "media": "franceinfo Internet",
+                "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html"
+              },
+              {
+                "titre": "Présidentielle en France : David Lisnard se pose en \"meilleur antidote\" contre les extrêmes\"",
+                "media": "France 24",
+                "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes"
+              }
+            ]
+          },
+          {
+            "sujet": "Ginette Kolinka",
+            "langue": "fr",
+            "rang_wikipedia": 2,
+            "page": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
+            "titres_de_presse": [
+              {
+                "titre": "Le message de tolérance de Ginette Kolinka",
+                "media": "franceinfo Culture",
+                "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/le-message-de-tolerance-de-ginette-kolinka_8323569.html"
+              },
+              {
+                "titre": "PODCAST. Ginette Kolinka est morte, les labos contre la soumission chimique et V2 bloqué : ça dit quoi ce 10 décembre ?",
+                "media": "franceinfo Internet",
+                "url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-ginette-kolinka-est-morte-les-labos-contre-la-soumission-chimique-et-v2-bloque-ca-dit-quoi-ce-10-decembre_8313351.html"
+              },
+              {
+                "titre": "Ginette Kolinka, survivante d'Auschwitz, témoigne",
+                "media": "France 24",
+                "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-ginnette-kolinka-survivante-d-auschwitz-t%C3%A9moigne"
+              }
+            ]
+          },
+          {
+            "sujet": "Richard Kolinka",
+            "langue": "fr",
+            "rang_wikipedia": 3,
+            "page": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+            "langue": "fr",
+            "rang_wikipedia": 4,
+            "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Sarah Knafo",
+            "langue": "fr",
+            "rang_wikipedia": 5,
+            "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Roman Kolinka",
+            "langue": "fr",
+            "rang_wikipedia": 6,
+            "page": "https://fr.wikipedia.org/wiki/Roman_Kolinka",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Gadi Eisenkot",
+            "langue": "fr",
+            "rang_wikipedia": 7,
+            "page": "https://fr.wikipedia.org/wiki/Gadi_Eisenkot",
+            "titres_de_presse": [
+              {
+                "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
+                "media": "franceinfo",
+                "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html"
+              },
+              {
+                "titre": "Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot, l'Autorité palestinienne espère qu'il sera un \"véritable partenaire\"",
+                "media": "franceinfo",
+                "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html"
+              },
+              {
+                "titre": "Israël : Gadi Eisenkot succède à Benyamin Netanyahou comme Premier ministre",
+                "media": "20 Minutes",
+                "url": "https://www.20minutes.fr/monde/israel/4269281-20261210-israel-gadi-eisenkot-succede-benyamin-netanyahou-comme-premier-ministre"
+              },
+              {
+                "titre": "« Nous ne pouvons pas changer le passé, ni effacer la douleur de la guerre. Mais nous pouvons écrire l’avenir » : la mission réparation de Gadi Eisenkot, quinzième premier ministre d’Israël",
+                "media": "Le Monde",
+                "url": "https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas-changer-le-passe-ni-effacer-la-douleur-de-la-guerre-mais-nous-pouvons-ecrire-l-avenir-la-mission-reparation-de-gadi-eisenkot-quinzieme-premier-ministre-d-israel_6820444_3210.html"
+              }
+            ]
+          },
+          {
+            "sujet": "Sylvain Durif",
+            "langue": "fr",
+            "rang_wikipedia": 8,
+            "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Éric Zemmour",
+            "langue": "fr",
+            "rang_wikipedia": 9,
+            "page": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Michèle Cotta",
+            "langue": "fr",
+            "rang_wikipedia": 10,
+            "page": "https://fr.wikipedia.org/wiki/Mich%C3%A8le_Cotta",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Marine Le Pen",
+            "langue": "fr",
+            "rang_wikipedia": 11,
+            "page": "https://fr.wikipedia.org/wiki/Marine_Le_Pen",
+            "titres_de_presse": [
+              {
+                "titre": "Sept tonnes de cocaïne saisies lors d'une opération de la marine nationale dans l'océan Atlantique, un record",
+                "media": "franceinfo",
+                "url": "https://www.franceinfo.fr/societe/drogue/sept-tonnes-de-cocaine-saisies-lors-d-une-operation-de-la-marine-nationale-dans-l-ocean-atlantique-un-record_8324106.html"
+              }
+            ]
+          },
+          {
+            "sujet": "Leïla Bekhti",
+            "langue": "fr",
+            "rang_wikipedia": 12,
+            "page": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Michel-Ange",
+            "langue": "fr",
+            "rang_wikipedia": 13,
+            "page": "https://fr.wikipedia.org/wiki/Michel-Ange",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Denis Lisnard",
+            "langue": "fr",
+            "rang_wikipedia": 14,
+            "page": "https://fr.wikipedia.org/wiki/Denis_Lisnard",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Benjamin Duhamel",
+            "langue": "fr",
+            "rang_wikipedia": 15,
+            "page": "https://fr.wikipedia.org/wiki/Benjamin_Duhamel",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "General Sherman (arbre)",
+            "langue": "fr",
+            "rang_wikipedia": 16,
+            "page": "https://fr.wikipedia.org/wiki/General_Sherman_%28arbre%29",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Soudan du Sud",
+            "langue": "fr",
+            "rang_wikipedia": 17,
+            "page": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Benyamin Netanyahou",
+            "langue": "fr",
+            "rang_wikipedia": 18,
+            "page": "https://fr.wikipedia.org/wiki/Benyamin_Netanyahou",
+            "titres_de_presse": [
+              {
+                "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
+                "media": "franceinfo",
+                "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html"
+              },
+              {
+                "titre": "Israël : Gadi Eisenkot succède à Benyamin Netanyahou comme Premier ministre",
+                "media": "20 Minutes",
+                "url": "https://www.20minutes.fr/monde/israel/4269281-20261210-israel-gadi-eisenkot-succede-benyamin-netanyahou-comme-premier-ministre"
+              }
+            ]
+          },
+          {
+            "sujet": "Tom Leeb",
+            "langue": "fr",
+            "rang_wikipedia": 19,
+            "page": "https://fr.wikipedia.org/wiki/Tom_Leeb",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Kylian Mbappé",
+            "langue": "fr",
+            "rang_wikipedia": 20,
+            "page": "https://fr.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "La bola negra",
+            "langue": "fr",
+            "rang_wikipedia": 21,
+            "page": "https://fr.wikipedia.org/wiki/La_bola_negra",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "JonBenét Ramsey",
+            "langue": "fr",
+            "rang_wikipedia": 22,
+            "page": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Galerie des drapeaux des pays du monde",
+            "langue": "fr",
+            "rang_wikipedia": 23,
+            "page": "https://fr.wikipedia.org/wiki/Galerie_des_drapeaux_des_pays_du_monde",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Marie Trintignant",
+            "langue": "fr",
+            "rang_wikipedia": 24,
+            "page": "https://fr.wikipedia.org/wiki/Marie_Trintignant",
+            "titres_de_presse": []
+          },
+          {
+            "sujet": "Esther Senot",
+            "langue": "fr",
+            "rang_wikipedia": 25,
+            "page": "https://fr.wikipedia.org/wiki/Esther_Senot",
+            "titres_de_presse": [
+              {
+                "titre": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+                "media": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo"
+              }
+            ]
+          }
+        ],
+        "presse_grand_public": [
+          {
+            "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html"
+          },
+          {
+            "titre": "A Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html"
+          },
+          {
+            "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html"
+          },
+          {
+            "titre": "\"Une femme SDF, au bout de 8 heures, elle est violée\" : Anne Lorient, ancienne sans-abri raconte le quotidien des sans domicile dans la rue",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/temoignage-une-femme-sdf-au-bout-de-8-heures-elle-est-violee-anne-lorient-ancienne-sans-abri-raconte-le-quotidien-des-sans-domicile-dans-la-rue_8323983.html"
+          },
+          {
+            "titre": "Rennes retrouve la victoire en Ligue Europa, l'OM et l'OL plafonnent",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/sports/foot/ligue-europa/rennes-retrouve-la-victoire-en-ligue-europa-l-om-plafonne_8324160.html"
+          },
+          {
+            "titre": "\"Je vais aller au lit dans un vrai matelas\" : le témoignage de Dominique, passée de l'errance à un camping-car suite à la diffusion d'un reportage",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/je-vais-aller-au-lit-dans-un-vrai-matelas-le-temoignage-de-dominique-passee-de-l-errance-a-un-camping-car-suite-a-la-diffusion-d-un-reportage_8324151.html"
+          },
+          {
+            "titre": "Budget : \"En tant que candidat à la présidentielle\", Raphaël Glucksmann annonce qu'il n'est pas favorable à la censure du gouvernement",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html"
+          },
+          {
+            "titre": "Sept tonnes de cocaïne saisies lors d'une opération de la marine nationale dans l'océan Atlantique, un record",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/societe/drogue/sept-tonnes-de-cocaine-saisies-lors-d-une-operation-de-la-marine-nationale-dans-l-ocean-atlantique-un-record_8324106.html"
+          },
+          {
+            "titre": "Face aux pénuries d'énergie, l'Iran rationne l'électricité et ferme temporairement ses établissements scolaires",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/iran/face-aux-penuries-d-energie-l-iran-rationne-l-electricite-et-ferme-temporairement-ses-etablissements-scolaires_8323638.html"
+          },
+          {
+            "titre": "Age, sexe, situation familiale... Qui sont les 343 000 personnes sans domicile fixe dans l'Hexagone ?",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html"
+          },
+          {
+            "titre": "Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html"
+          },
+          {
+            "titre": "Affaire Grasset : pas d'accord entre les éditeurs sur la création d'une clause de confiance ouverte aux auteurs en cas de changement d'actionnaire ou de ligne éditoriale",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/culture/livres/affaire-grasset-pas-d-accord-entre-les-editeurs-sur-la-creation-d-une-clause-de-confiance-ouverte-aux-auteurs-en-cas-de-changement-d-actionnaire-ou-de-ligne-editoriale_8323965.html"
+          },
+          {
+            "titre": "La Haute autorité de santé propose au gouvernement le remboursement d'un médicament préventif contre le VIH",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/sante/sida/la-haute-autorite-de-sante-propose-au-gouvernement-le-remboursement-d-un-medicament-preventif-contre-le-vih_8323923.html"
+          },
+          {
+            "titre": "On vous explique l'affaire des \"barbouzeries\" du PSG, pour laquelle le club est mis en examen en tant que personne morale",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/sports/foot/psg/on-vous-explique-l-affaire-des-barbouzeries-du-psg-pour-laquelle-le-club-est-mis-en-examen-en-tant-que-personne-morale_8323338.html"
+          },
+          {
+            "titre": "Un couple d'agents pénitentiaires de la prison de Lille-Annœullin ciblé par un incendie criminel à son domicile",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/societe/prisons/un-couple-d-agents-penitentiaires-de-la-prison-de-lille-ann-ullin-cible-par-un-incendie-criminel-a-leur-domicile_8323683.html"
+          },
+          {
+            "titre": "\"Dans mon esprit, personne n'a fait quoi que ce soit de mal\" : jugé pour corruption, Vincent Bolloré nie les faits qui lui sont reprochés",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/economie/vincent-bollore/dans-mon-esprit-personne-n-a-fait-quoi-que-ce-soit-de-mal-juge-pour-corruption-vincent-bollore-nie-les-faits-qui-lui-sont-reproches_8323704.html"
+          },
+          {
+            "titre": "Le Parlement adopte une proposition de loi pour soutenir la filière cinématographique française réformant notamment l'encadrement des cartes d'accès illimité",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/culture/cinema/le-parlement-adopte-une-proposition-de-loi-pour-soutenir-la-filiere-cinematographique-francaise-reformant-notamment-l-encadrement-des-cartes-d-acces-illimite_8323728.html"
+          },
+          {
+            "titre": "Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot, l'Autorité palestinienne espère qu'il sera un \"véritable partenaire\"",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html"
+          },
+          {
+            "titre": "Israël accuse la lauréate du prix Nobel de la paix, Navi Pillay, de \"diaboliser l'Etat juif\"",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/prix-nobel/israel-accuse-la-laureate-du-nobel-de-la-paix-navi-pillay-de-diaboliser-l-etat-juif_8323824.html"
+          },
+          {
+            "titre": "Un pont touché dans des frappes russes en cours sur la capitale ukrainienne, annonce le maire de Kiev",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-pont-touche-dans-des-frappes-russes-en-cours-sur-la-capitale-ukrainienne-annonce-le-maire-de-kiev_8324241.html"
+          },
+          {
+            "titre": "\"Prête\" à la reprise des négociations de paix en Ukraine, la France \"regrette que la Russie continue de se dérober\", selon Emmanuel Macron",
+            "media": "franceinfo",
+            "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html"
+          },
+          {
+            "titre": "Orelsan fait salle comble pour sa première date à l'Accor Arena",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/musique/orelsan-fait-salle-comble-pour-sa-premiere-date-a-l-accor-arena_8324277.html"
+          },
+          {
+            "titre": "\"Ça nous fait du bien\" : des distributions de cadeaux pour les familles les plus pauvres",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/ca-nous-fait-du-bien-des-distributions-de-cadeaux-pour-les-familles-les-plus-pauvres_8323695.html"
+          },
+          {
+            "titre": "Une développeuse transforme les corvées de son copain en missions GTA",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/une-developpeuse-transforme-les-corvees-de-son-copain-en-missions-gta_8323959.html"
+          },
+          {
+            "titre": "New York célèbre l'héritage du styliste Virgil Abloh cinq ans après son décès",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/mode/cinq-ans-apres-son-deces-new-york-celebre-l-heritage-du-styliste-virgil-abloh_8323725.html"
+          },
+          {
+            "titre": "INFO RADIO FRANCE. Le jeu vidéo français \"Road 96\" va devenir un film d'animation, réalisé par un studio français",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/jeux-video/info-radio-france-le-jeu-video-francais-road-96-va-devenir-un-film-d-animation-realise-par-un-studio-francais_8323851.html"
+          },
+          {
+            "titre": "Bouteilles, arrosoir, chaises… L'orchestre des Fo'Plafonds joue les plus grands tubes avec des objets de récup",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/societe/bouteilles-arrosoir-chaises-l-orchestre-des-fo-plafonds-joue-les-plus-grands-tubes-avec-des-objets-de-recup_8323782.html"
+          },
+          {
+            "titre": "Le Musée national d'Irak rouvre ses portes à Bagdad avec la fameuse \"tablette de Gilgamesh\" dans ses collections",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/patrimoine/archeologie/le-musee-national-d-irak-rouvre-ses-portes-a-bagdad-avec-la-fameuse-tablette-de-gilgamesh-dans-ses-collections_8323653.html"
+          },
+          {
+            "titre": "\"Nourrices\" : une mini-série au suspense trépidant et à l'esthétique raffinée dans le Paris des années 1880",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/series/nourrices-une-mini-serie-au-suspense-trepidant-et-a-l-esthetique-raffinee-dans-le-paris-des-annees-1880_8323383.html"
+          },
+          {
+            "titre": "Menu de fêtes : comment dénicher les bons produits au juste prix ?",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/menu-de-fetes-comment-denicher-les-bons-produits-au-juste-prix_8323668.html"
+          },
+          {
+            "titre": "Le sabre porté par Napoléon à la bataille de Marengo vendu aux enchères",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/le-sabre-porte-par-napoleon-a-la-bataille-de-marengo-vendu-aux-encheres_8323719.html"
+          },
+          {
+            "titre": "Le combat du comédien américain Matt Damon pour l'accès universel à l'eau potable",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/cinema/le-combat-du-comedien-americain-matt-damon-pour-l-acces-universel-a-l-eau-potable_8323614.html"
+          },
+          {
+            "titre": "Le festival du film indépendant de Sundance déménage et annonce un défilé de stars : Keira Knightley, Dustin Hoffman, Robert Pattinson et... les Teletubbies !",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/cinema/le-festival-du-film-independant-de-sundance-demenage-et-annonce-un-defile-de-stars-pour-sa-prochaine-edition-keira-knightley-dustin-hoffman-robert-pattinson-et-les-teletubbies_8323494.html"
+          },
+          {
+            "titre": "Le message de tolérance de Ginette Kolinka",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/le-message-de-tolerance-de-ginette-kolinka_8323569.html"
+          },
+          {
+            "titre": "Procès Kamel Daoud : Saâda Arbane accuse l'auteur du roman \"Houris\" d'avoir pillé son histoire",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/livres/proces-kamel-daoud-saada-arbane-accuse-l-auteur-du-roman-houris-d-avoir-pille-son-histoire_8323332.html"
+          },
+          {
+            "titre": "La famille Douglas vend aux enchères à Los Angeles les souvenirs d'une dynastie du cinéma",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/cinema/la-famille-douglas-vend-aux-encheres-a-los-angeles-les-souvenirs-d-une-dynastie-du-cinema_8323200.html"
+          },
+          {
+            "titre": "Romain Sardou nous plonge dans l'Église du XIIIe siècle : \"C'est vraiment un siècle d'innovation en termes d'idées\"",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/romain-sardou-nous-plonge-dans-l-eglise-du-xiiie-siecle-c-est-vraiment-un-siecle-d-innovation-en-termes-d-idees_8300535.html"
+          },
+          {
+            "titre": "Chassé d'un aéroport pour racisme, John Wayne reçoit une forêt de Donald Trump",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/chasse-d-un-aeroport-pour-racisme-john-wayne-recoit-une-foret-de-donald-trump_8300520.html"
+          },
+          {
+            "titre": "Un \"Penseur\" inédit du sculpteur Auguste Rodin vendu aux enchères 7,2 millions d'euros à Genève",
+            "media": "franceinfo Culture",
+            "url": "https://www.franceinfo.fr/culture/arts-expos/sculpture/vente-aux-encheres-un-penseur-inedit-du-sculpteur-auguste-rodin-vendu-7-2-millions-d-euros-a-geneve_8323152.html"
+          },
+          {
+            "titre": "Piratages, faut-il ouvrir deux comptes bancaires ?",
+            "media": "franceinfo Internet",
+            "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratages-faut-il-ouvrir-deux-comptes-bancaires_8323917.html"
+          }
+        ],
+        "ecartes_hors_ligne": 24,
+        "deja_en_ligne": [
+          "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
+          "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
+          "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
+          "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+          "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+          "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+          "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+          "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+          "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+          "Une peluche affole la planète. Les robots achètent avant vous.",
+          "Gardez un peu d'argent liquide chez vous."
+        ],
+        "rendez_vous_du_calendrier": [
+          {
+            "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+            "phase": "pendant",
+            "dates": "du 2026-12-01 au 2026-12-24",
+            "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+            "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+            "titres_de_presse": [],
+            "etudes_du_panier": [
+              {
+                "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+                "media": "Journal du Geek",
+                "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+                "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+              },
+              {
+                "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+                "media": "CNIL",
+                "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+                "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+              },
+              {
+                "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+                "media": "Leptidigital",
+                "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+                "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+              }
+            ]
+          }
+        ],
+        "themes_suivis_par_la_redaction": [
+          {
+            "theme": "IA et travail",
+            "articles": [
+              {
+                "titre": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
+                "media": "Next",
+                "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
+                "date": "2026-12-10",
+                "langue": "français"
+              },
+              {
+                "titre": "IA, cybersécurité, RH, business : en 2026, les DSI sur tous les fronts",
+                "media": "IT for Business",
+                "url": "https://www.itforbusiness.fr/dsi-2026-ia-cybersecurite-experis-110981",
+                "date": "2026-12-10",
+                "langue": "français"
+              },
+              {
+                "titre": "Most workers say babysitting AI agents is more hassle than just doing the job",
+                "media": "The Register",
+                "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+                "date": "2026-12-09",
+                "langue": "anglais"
+              },
+              {
+                "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
+                "media": "Le Monde Informatique",
+                "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+                "date": "2026-12-09",
+                "langue": "français"
+              },
+              {
+                "titre": "L’Observatoire Numeum-Xerfi : productivité, marges et emploi à l’heure de l’IA",
+                "media": "Le Monde Informatique",
+                "url": "https://www.lemondeinformatique.fr/it-direction/l-observatoire-numeum-xerfi-productivite-marges-et-emploi-a-l-heure-de-l-ia",
+                "date": "2026-12-09",
+                "langue": "français"
+              },
+              {
+                "titre": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
+                "media": "Next",
+                "url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
+                "date": "2026-12-08",
+                "langue": "français"
+              }
+            ]
+          }
+        ]
       },
-      {
-       "nom": "OpenAI",
-       "medias": [
-        "Blog du Modérateur",
-        "IT for Business",
-        "Le Monde Informatique",
-        "Les Numériques",
-        "Next",
-        "Pixels (Le Monde)",
-        "franceinfo"
-       ],
-       "articles": [
+      "alertes_charte": [
+        "Aucun sujet retenu : Aucun article de presse de la fiche ne mentionne une technologie concrète (appli, compte, réseau, panne, etc.) qui n’est pas déjà couverte dans la liste «deja_en_ligne». Le seul sujet technologique présent (la peluche à IA pour Noël) figure déjà parmi les articles déjà en ligne, donc il ne peut pas être choisi."
+      ]
+    },
+    {
+      "rubrique": "detour",
+      "auteur": "openai/gpt-oss-120b",
+      "liens": [
         {
-         "media": "Next",
-         "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
-         "url": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
-         "date": "2026-12-10T17:09+00:00",
-         "resume": "OpenAI annonce une consommation moyenne de 2,9 Wh et 1 ml d&#8217;eau pour une requête à ChatGPT ou Codex, et 11 ml de plus en prenant en compte l&#8217;eau associée à la production d’électricité (aux USA). Les chiffres sont des estimations d’estimations sur des données partielles, sans tenir compte des entrainements des modèles. Mais OpenAI [&#8230;]"
+          "media": "Next",
+          "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+          "url": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+          "date": "2026-12-10T17:09+00:00",
+          "resume": "OpenAI annonce une consommation moyenne de 2,9 Wh et 1 ml d&#8217;eau pour une requête à ChatGPT ou Codex, et 11 ml de plus en prenant en compte l&#8217;eau associée à la production d’électricité (aux USA). Les chiffres sont des estimations d’estimations sur des données partielles, sans tenir compte des entrainements des modèles. Mais OpenAI [&#8230;]",
+          "langue": "français",
+          "etat_lecture": "lu",
+          "categorie": "IA",
+          "pourquoi": "L’article montre combien chaque requête à ChatGPT consomme d’énergie et d’eau, révélant la dépendance énergétique des services d’IA."
         },
         {
-         "media": "IT for Business",
-         "titre": "OpenAI dévoile les consommations de ChatGPT en pleine fronde contre les datacenters…",
-         "url": "https://www.itforbusiness.fr/empreinte-ecologique-chatgpt-openai-datacenters-111053",
-         "date": "2026-12-10T16:15+00:00",
-         "resume": "Alors que la contestation des datacenters gagne les États-Unis, l’Europe et la France, OpenAI publie sa première étude détaillée sur l’empreinte écologique de ChatGPT et Codex : 0,33 Wh et l’équivalent d’une graine de sésame d’eau pour une [&#8230;] L’article OpenAI dévoile les consommations de ChatGPT en pleine fronde contre les datacenters… est apparu en premier sur IT for Business ."
+          "media": "Next",
+          "titre": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
+          "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
+          "date": "2026-12-10T15:48+00:00",
+          "resume": "Personne ne devrait être viré par une IA. C&#8217;est du moins une des propositions du règlement sur les emplois de qualité (Quality Jobs Act), actuellement élaboré au sein de la Commission européenne. Une communication devrait avoir lieu le 15 décembre ; en cas d&#8217;adoption, le règlement étendra les protections prévues pour les travailleurs des plateformes [&#8230;]",
+          "langue": "français",
+          "etat_lecture": "lu",
+          "categorie": "Régulation du travail",
+          "pourquoi": "Il explique que la Commission européenne veut empêcher que des algorithmes décident des licenciements, soulignant notre dépendance croissante aux IA dans la gestion du travail."
         },
         {
-         "media": "franceinfo",
-         "titre": "OpenAI dévoile des chiffres inédits sur la consommation d'eau et d'électricité de ChatGPT",
-         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
-         "date": "2026-12-10T11:27+00:00",
-         "resume": "Le géant américain de l'intelligence artificielle a publié une étude saluée comme la plus complète à ce jour par une entreprise du secteur, sans toutefois révéler sa consommation totale."
+          "media": "Numerama",
+          "titre": "Le réalisateur d’Amélie Poulain, Jean-Pierre Jeunet, défend l’IA au cinéma",
+          "url": "https://www.numerama.com/pop-culture/2398107-le-realisateur-damelie-poulain-jean-pierre-jeunet-defend-lia-au-cinema.html",
+          "date": "2026-12-10T16:47+00:00",
+          "resume": "Alors que son nouveau long-métrage Changer l’eau des fleurs vient de sortir au cinéma ce mercredi 9 décembre, Jean-Pierre Jeunet était l’invité de l’émission Clique sur Canal+. Interrogé sur la révolution de l’intelligence artificielle dans l’industrie du film, le réalisateur du Fabuleux Destin d’Amélie Poulain a livré un discours sans filtre à destination des jeunes créateurs.",
+          "langue": "français",
+          "etat_lecture": "lu",
+          "categorie": "Cinéma",
+          "pourquoi": "Le réalisateur Jean‑Pierre Jeunet défend l’usage de l’IA au cinéma, illustrant comment l’industrie du film devient dépendante de ces outils pour la création."
         },
         {
-         "media": "Le Monde Informatique",
-         "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
-         "date": "2026-12-10T09:19+00:00",
-         "resume": "Selon une étude publiée le 9 décembre 2026 par OpenAI, la consommation électrique moyenne d'une requête adressée à ChatGPT ou Codex a diminué de 27 % entre mars et juillet, tandis que la consommation d'eau directe dans les datacenters a reculé de 49 %. Fondés sur des données fournies par Google Cloud, Microsoft Azure et CoreWeave, ces résultats révèlent toutefois d'importants écarts selon les usag"
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "Muse et Dots : Meta et OpenAI lâchent en France des IA qui font vos courses à votre place",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/muse-ou-dots-les-agents-ia-qui-font-vos-courses-a-votre-place-debarquent-en-france-et-un-seul-est-gratuit-n269458.html",
-         "date": "2026-12-10T06:30+00:00",
-         "resume": "Remplir un panier Carrefour, dénicher une affaire sur leboncoin, trier vos e-mails pendant votre sommeil : Meta et OpenAI viennent d'ouvrir aux Français des assistants qui agissent à votre place. Sur le papier, ils se ressemblent comme des jumeaux. Leur prix, et la liberté qu'ils prennent avec votre argent, les séparent nettement."
-        },
-        {
-         "media": "Blog du Modérateur",
-         "titre": "IA : les modèles ouverts vont-ils battre OpenAI et Anthropic ?",
-         "url": "https://www.blogdumoderateur.com/ia-modeles-ouverts-battre-openai-anthropic/",
-         "date": "2026-12-10T06:00+00:00",
-         "resume": "En un an, les modèles d'IA ouverts, que chacun peut télécharger, sont devenus majoritaires en volume chez les développeurs. Mais l'argent, la mise en production et l'origine de ces modèles racontent une histoire plus nuancée."
+          "media": "Usbek & Rica",
+          "titre": "Les réseaux sociaux bientôt interdits aux adolescents britanniques ?",
+          "url": "https://usbeketrica.com/fr/article/les-reseaux-sociaux-bientot-interdits-aux-adolescents-britanniques",
+          "date": "2026-12-10T10:37+00:00",
+          "resume": "Le premier ministre britannique Andy Burnham a déposé ce mardi 8 décembre un projet de loi à la Chambre des Communes pour rendre inaccessibles aux adolescents de moins de 16 ans près de 200 sites internet et réseaux sociaux.",
+          "langue": "français",
+          "etat_lecture": "lu",
+          "categorie": "Réseaux sociaux",
+          "pourquoi": "Le projet de loi britannique visant à bloquer les réseaux sociaux aux moins de 16 ans met en lumière la dépendance des jeunes aux plateformes numériques."
         }
-       ]
-      },
-      {
-       "nom": "Anthropic",
-       "medias": [
-        "Blog du Modérateur",
-        "Clubic",
-        "Next",
-        "Pixels (Le Monde)",
-        "The Register",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Dario Amodei, patron d’Anthropic, nommé « personnalité de l’année » par le magazine « Time »",
-         "url": "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html",
-         "date": "2026-12-10T15:51+00:00",
-         "resume": "Le magazine américain estime que le cofondateur de l’une des plus grandes entreprises d’intelligence artificielle (IA) du monde est « l’artisan » d’un « moment vertigineux », que constitue l’augmentation rapide des capacités de l’IA en 2026."
-        },
-        {
-         "media": "Clubic",
-         "titre": "Anthropic est toujours le numéro un de l'IA, mais attention, son avance a fondu de moitié en un an",
-         "url": "https://www.clubic.com/actualite-643825-anthropic-est-toujours-le-numero-un-de-l-ia-mais-attention-son-avance-a-fondu-de-moitie-en-un-an.html",
-         "date": "2026-12-10T15:06+00:00",
-         "resume": "Selon le rapport annuel de Vercel, l'IA n'a plus un seul leader. Anthropic garde la tête des dépenses mais voit son avance fondre de moitié, pendant que les modèles open weight, majoritairement chinois, dominent désormais les volumes."
-        },
-        {
-         "media": "Next",
-         "titre": "[Édito] Quand la NSA aboie, Anthropic muselle la cryptographie",
-         "url": "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie/",
-         "date": "2026-12-10T14:39+00:00",
-         "resume": "La NSA alerte, Anthropic met à jour sa politique d’utilisation. Les attaques contre la cryptographie et les problèmes mathématiques sous-jacents à l’aide de ses IA sont interdites. Qu’importent ou presque les dommages collatéraux, Anthropic n’y va pas avec le dos de la cuillère et s’attire les foudres de certains. Depuis maintenant une semaine, le monde [&#8230;]"
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Le patron d'Anthropic, Dario Amodei, nommé \"personnalité de l'année\" par le magazine \"Time\"",
-         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/le-magazine-time-nomme-le-patron-d-anthropic-dario-amodei-personnalite-de-l-annee_8323659.html",
-         "date": "2026-12-10T14:35+00:00",
-         "resume": "Selon le rédacteur en chef du prestigieux magazine américain, Dario Amodei est \"l'artisan de ce moment vertiginieux\" qu'est l'avènement de l'intelligence artificielle."
-        },
-        {
-         "media": "Blog du Modérateur",
-         "titre": "Anthropic ajoute à Claude une galerie d’artefacts partagés en entreprise",
-         "url": "https://www.blogdumoderateur.com/anthropic-claude-galerie-artefacts-partages-entreprise/",
-         "date": "2026-12-10T09:39+00:00",
-         "resume": "Tableaux de bord, calculateurs, outils de suivi : les artefacts créés dans Claude peuvent désormais circuler d'une équipe à l'autre grâce au nouvel onglet Explorer."
-        },
-        {
-         "media": "The Register",
-         "titre": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
-         "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
-         "date": "2026-12-10T08:27+00:00",
-         "resume": "Hackpocalypse when?"
-        }
-       ]
-      },
-      {
-       "nom": "CNIL",
-       "medias": [
-        "CNIL",
-        "Clubic",
-        "Le Monde Informatique",
-        "Next",
-        "Pixels (Le Monde)"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Données jamais effacées, alertes ignorées… la CNIL étrille le fisc après le piratage de la DGFiP",
-         "url": "https://www.clubic.com/actualite-643915-donnees-jamais-effacees-alertes-ignorees-la-cnil-etrille-le-fisc-apres-le-piratage-de-la-dgfip.html",
-         "date": "2026-12-10T17:42+00:00",
-         "resume": "La CNIL a rendu publique ce jeudi sa mise en demeure de Bercy après le piratage de la DGFiP. En pointant du doigt des données jamais purgées, des accès sans frontières et des alertes muettes, le gendarme des données personnelles ne ménage pas le fisc."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
-         "date": "2026-12-10T16:58+00:00",
-         "resume": "Mme El Haïry avait déjà alerté, le 1ᵉʳ décembre, « sur les risques que représentent les jouets conversationnels avec IA pour les enfants » et demandé que les plateformes suspendent leur vente « tant que leur innocuité pour les enfants n’est pas démontrée »."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
-         "date": "2026-12-10T15:18+00:00",
-         "resume": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes."
-        },
-        {
-         "media": "CNIL",
-         "titre": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
-         "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
-         "date": "2026-12-10T12:00+00:00",
-         "resume": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers."
-        },
-        {
-         "media": "Next",
-         "titre": "Vol de données : la CNIL met en demeure la DGFIP pour ses « nombreux manquements »",
-         "url": "https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/",
-         "date": "2026-12-10T10:08+00:00",
-         "resume": "La Direction générale des finances publiques fait l’objet d’une mise en demeure publique de la CNIL. Elle a six mois pour corriger le tir, sous peine de sanction. La Commission justifie la publicité de la procédure par l’ampleur des manquements observés. Le 10 décembre 2026, la CNIL a rendu publique une mise en demeure visant [&#8230;]"
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Piratages de données : la CNIL met en demeure la direction générale des finances publiques pour « manquements à son obligation de sécurité »",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/10/piratages-de-donnees-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-manquements-a-son-obligation-de-securite_6820303_4408996.html",
-         "date": "2026-12-10T10:15+00:00",
-         "resume": "La CNIL souligne notamment des lacunes sur la conservation et la sécurisation des données, et sur les dispositifs d’alerte permettant de détecter des attaques. Le ministère a six mois pour se mettre en conformité."
-        }
-       ]
-      },
-      {
-       "nom": "Claude",
-       "medias": [
-        "Blog du Modérateur",
-        "Clubic",
-        "IT for Business",
-        "Le Monde Informatique"
-       ],
-       "articles": [
-        {
-         "media": "IT for Business",
-         "titre": "Cybersécurité : un modèle IA open weight atteint le niveau de Claude Mythos 5 ! Faut-il paniquer ?",
-         "url": "https://www.itforbusiness.fr/kimi-k3-1-pro-open-weight-claude-mythos-5-cybersecurite-111043",
-         "date": "2026-12-10T13:00+00:00",
-         "resume": "Ce n&#8217;est pas une bonne nouvelle. Mais ce n&#8217;est pas une surprise. Tout l&#8217;univers cyber redoutait cet instant depuis l&#8217;annonce de Claude Mythos Preview. L&#8217;AISI britannique vient de confirmer qu&#8217;au moins un des derniers modèles chinois [&#8230;] L’article Cybersécurité : un modèle IA open weight atteint le niveau de Claude Mythos 5 ! Faut-il paniquer ? est apparu e"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Avec une seule consigne, Claude déniche une possible planète naine aux confins du Système solaire",
-         "url": "https://www.clubic.com/actualite-643750-avec-une-seule-consigne-claude-deniche-une-possible-planete-naine-aux-confins-du-systeme-solaire.html",
-         "date": "2026-12-10T11:00+00:00",
-         "resume": "Quelques heures ont suffi à Claude pour repérer ce qui ressemble fortement à une planète naine, passée inaperçue pendant plus de dix ans. Une trouvaille qui suggère que les archives des télescopes réservent encore bien des surprises."
-        },
-        {
-         "media": "Blog du Modérateur",
-         "titre": "Anthropic ajoute à Claude une galerie d’artefacts partagés en entreprise",
-         "url": "https://www.blogdumoderateur.com/anthropic-claude-galerie-artefacts-partages-entreprise/",
-         "date": "2026-12-10T09:39+00:00",
-         "resume": "Tableaux de bord, calculateurs, outils de suivi : les artefacts créés dans Claude peuvent désormais circuler d'une équipe à l'autre grâce au nouvel onglet Explorer."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
-         "date": "2026-12-10T06:42+00:00",
-         "resume": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI Security Institute britannique, il parvient à compromettre des réseaux d'entreprise simulés sans nécessiter de contournement de ses garde-fous. La disponibilité de ses "
-        },
-        {
-         "media": "Clubic",
-         "titre": "Il aura fallu moins de six mois à une IA chinoise open weight pour rivaliser avec Claude Mythos 5",
-         "url": "https://www.clubic.com/actualite-643753-il-n-aura-fallu-que-six-mois-a-une-ia-chinoise-open-weight-pour-rivaliser-avec-claude-mythos-5.html",
-         "date": "2026-12-10T10:10+00:00",
-         "resume": "Jugé trop dangereux pour être mis à la disposition du grand public, Claude Mythos 5 n'a désormais plus l'exclusivité de ses capacités offensives. Les derniers travaux de l'institut britannique de sécurité de l'IA montrent qu'un modèle dont les poids sont en libre accès peut rivaliser avec celui d'Anthropic sur des exercices d'intrusion informatique."
-        }
-       ]
-      },
-      {
-       "nom": "Macron",
-       "medias": [
-        "20 Minutes",
-        "France 24",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "France 24",
-         "titre": "Intelligence artificielle : Macron évoque l'entrée dans le \"cinquième âge de la guerre\"",
-         "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-intelligence-artificielle-macron-%C3%A9voque-l-entr%C3%A9e-dans-le-cinqui%C3%A8me-%C3%A2ge-de-la-guerre",
-         "date": "2026-12-10T15:58+00:00",
-         "resume": "Emmanuel Macron a appelé jeudi 10 décembre à accélérer la transformation des armées françaises face à l'essor de l'intelligence artificielle et de la robotisation. Lors d'un discours devant l'École de guerre à Paris, le président français a évoqué l'entrée dans un \"cinquième âge de la guerre\", marqué par la généralisation de ces nouvelles technologies."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Revivez le discours d'Emmanuel Macron sur les armées à l'heure de l'intelligence artificielle et des drones",
-         "url": "https://www.franceinfo.fr/societe/armee-securite-defense/direct-discours-d-emmanuel-macron-sur-la-defense-le-chef-de-l-etat-va-evoquer-sa-vision-strategique-a-l-heure-de-l-ia-et-des-drones_8323206.html",
-         "date": "2026-12-10T13:09+00:00",
-         "resume": "Le président de la République a estimé que l'IA ouvrait un \"nouvel âge\" de la guerre. Il a appelé à un \"effort existentiel de transformation des armées\"."
-        },
-        {
-         "media": "20 Minutes",
-         "titre": "Avec l’IA, « nous entrons dans le cinquième âge de la guerre », annonce Emmanuel Macron",
-         "url": "https://www.20minutes.fr/societe/4269119-20261210-ia-entrons-cinquieme-age-guerre-annonce-emmanuel-macron",
-         "date": "2026-12-10T11:09+00:00",
-         "resume": "L’IA et la robotisation « engendrent des bouleversements si vertigineux qu’ils ne transforment pas seulement l’art de la guerre […] mais augurent pour notre société d’une véritable rupture anthropologique », a prévenu le président de la République"
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Emmanuel Macron estime que l'IA ouvre un \"nouvel âge\" de la guerre et appelle à un \"effort existentiel de transformation des armées\"",
-         "url": "https://www.franceinfo.fr/societe/armee-securite-defense/emmanuel-macron-estime-que-l-ia-ouvre-un-nouvel-age-de-la-guerre-et-appelle-a-un-effort-existentiel-de-transformation-des-armees_8323404.html",
-         "date": "2026-12-10T11:38+00:00",
-         "resume": "L'IA et la robotisation \"engendrent des bouleversements si rapides et si vertigineux qu'ils ne transforment pas seulement l'art de la guerre (...) mais augurent pour notre société d'une véritable rupture anthropologique\", a déclaré le chef de l'Etat dans un discours devant l'Ecole de guerre à Paris."
-        }
-       ]
-      },
-      {
-       "nom": "Cloudflare",
-       "medias": [
-        "404 Media",
-        "Next",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "The Register",
-         "titre": "Cloudflare to ditch Belgian DNS service rather than play copyright cop",
-         "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913",
-         "date": "2026-12-10T21:20+00:00",
-         "resume": "Users relying on 1.1.1.1 in Belgium face disruption from January"
-        },
-        {
-         "media": "Next",
-         "titre": "Cloudflare annonce le retrait de son résolveur DNS 1.1.1.1 de Belgique",
-         "url": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
-         "date": "2026-12-10T15:30+00:00",
-         "resume": "Cloudflare cessera de proposer aux internautes belges son résolveur DNS public (1.1.1.1) à compter du 2 janvier 2027. L&#8217;entreprise dit n&#8217;avoir pas d&#8217;autre choix que d&#8217;interrompre le service en Belgique, en raison d&#8217;une ordonnance judiciaire qui exige le blocage de l&#8217;accès à des sites IPTV pirates sous peine d&#8217;une amende de 100 000 euros par [&#8230;]"
-        },
-        {
-         "media": "404 Media",
-         "titre": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
-         "url": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
-         "date": "2026-12-09T17:53+00:00",
-         "resume": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype."
-        }
-       ]
-      },
-      {
-       "nom": "Code",
-       "medias": [
-        "404 Media",
-        "Clubic",
-        "franceinfo Économie"
-       ],
-       "articles": [
-        {
-         "media": "franceinfo Économie",
-         "titre": "La France possède-t-elle le Code du travail le plus volumineux au monde ?",
-         "url": "https://www.franceinfo.fr/economie/emploi/reforme-du-code-du-travail/la-france-possede-t-elle-le-code-du-travail-le-plus-volumineux-au-monde_8324169.html",
-         "date": "2026-12-10T19:52+00:00",
-         "resume": "Avec ses quelque 4 000 pages, le Code du travail français est régulièrement comparé à celui de la Suisse, qui en compterait moins de 100, selon David Lisnard. La cellule \"Vrai ou Faux\" de franceinfo s'est penchée sur cette comparaison."
-        },
-        {
-         "media": "404 Media",
-         "titre": "PSA: 404 Media Hoodies & DOOM Code Shirts Back in Stock",
-         "url": "https://www.404media.co/psa-404-media-hoodies-doom-code-shirts-back-in-stock/",
-         "date": "2026-12-10T16:44+00:00",
-         "resume": "Get yer merch here!"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Proton lance Lumo Code, un agent de programmation open source, et une API",
-         "url": "https://www.clubic.com/actualite-643822-lumo-code.html",
-         "date": "2026-12-10T15:00+00:00",
-         "resume": "Quelques semaines après Lumo Desktop, Proton publie Lumo Code, un agent de programmation qui travaille directement dans vos projets, ainsi qu’une API compatible avec celle d’OpenAI. Les deux outils sont open source et s’appuient sur des serveurs européens."
-        }
-       ]
-      }
-     ],
-     "deja_en_ligne": [
-      "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne.",
-      "Un agent IA qui gère vos mails et vos achats.<br/>Meta le lance en France, <mark>gratuitement</mark>.",
-      "Trois de nos IA sans un raté.<br/>OVHcloud a coupé <mark>quatre fois</mark>.",
-      "Shadow coupé quatre jours.<br/>Selon lui, l'attaque venait <mark>d'agents IA</mark>."
-     ]
+      ],
+      "alertes_charte": []
     }
-   },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-11T08:46:55+00:00"
+  ],
+  "reserve_une": [
+    {
+      "titre": "Cloudflare : SSL Certificate Provisioning Delays",
+      "tag_interne": "Aucune anomalie",
+      "score": 8.6
+    },
+    {
+      "titre": "Cloudflare : Increased errors with Cloudflare Workers and Pages Uploads",
+      "tag_interne": "Aucune anomalie",
+      "score": 7.4
+    }
+  ],
+  "sources_tendances": {
+    "Wikipédia": {
+      "etat": "ok",
+      "nombre": 60
+    },
+    "Presse grand public (flux RSS)": {
+      "etat": "ok",
+      "nombre": 166
+    },
+    "Détour (flux RSS)": {
+      "etat": "ok",
+      "nombre": 245
+    },
+    "Thème : IA et travail": {
+      "etat": "ok",
+      "nombre": 135
+    },
+    "À suivre (pages d'articles)": {
+      "etat": "ok",
+      "nombre": 12
+    }
   },
-  {
-   "rubrique": "tous_connectes",
-   "auteur": "openai/gpt-oss-120b",
-   "article": {},
-   "fiche": {
-    "tendances_wikipedia": [
-     {
-      "sujet": "David Lisnard",
-      "langue": "fr",
-      "rang_wikipedia": 1,
-      "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
-      "titres_de_presse": [
-       {
-        "titre": "Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard sur les réseaux sociaux ?",
-        "media": "franceinfo Internet",
-        "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html"
-       },
-       {
-        "titre": "Présidentielle en France : David Lisnard se pose en \"meilleur antidote\" contre les extrêmes\"",
-        "media": "France 24",
-        "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes"
-       }
-      ]
-     },
-     {
-      "sujet": "Ginette Kolinka",
-      "langue": "fr",
-      "rang_wikipedia": 2,
-      "page": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
-      "titres_de_presse": [
-       {
-        "titre": "Le message de tolérance de Ginette Kolinka",
-        "media": "franceinfo Culture",
-        "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/le-message-de-tolerance-de-ginette-kolinka_8323569.html"
-       },
-       {
-        "titre": "PODCAST. Ginette Kolinka est morte, les labos contre la soumission chimique et V2 bloqué : ça dit quoi ce 10 décembre ?",
-        "media": "franceinfo Internet",
-        "url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-ginette-kolinka-est-morte-les-labos-contre-la-soumission-chimique-et-v2-bloque-ca-dit-quoi-ce-10-decembre_8313351.html"
-       },
-       {
-        "titre": "Ginette Kolinka, survivante d'Auschwitz, témoigne",
-        "media": "France 24",
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-ginnette-kolinka-survivante-d-auschwitz-t%C3%A9moigne"
-       }
-      ]
-     },
-     {
-      "sujet": "Richard Kolinka",
-      "langue": "fr",
-      "rang_wikipedia": 3,
-      "page": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "langue": "fr",
-      "rang_wikipedia": 4,
-      "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Sarah Knafo",
-      "langue": "fr",
-      "rang_wikipedia": 5,
-      "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Roman Kolinka",
-      "langue": "fr",
-      "rang_wikipedia": 6,
-      "page": "https://fr.wikipedia.org/wiki/Roman_Kolinka",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Gadi Eisenkot",
-      "langue": "fr",
-      "rang_wikipedia": 7,
-      "page": "https://fr.wikipedia.org/wiki/Gadi_Eisenkot",
-      "titres_de_presse": [
-       {
-        "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
-        "media": "franceinfo",
-        "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html"
-       },
-       {
-        "titre": "Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot, l'Autorité palestinienne espère qu'il sera un \"véritable partenaire\"",
-        "media": "franceinfo",
-        "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html"
-       },
-       {
-        "titre": "Israël : Gadi Eisenkot succède à Benyamin Netanyahou comme Premier ministre",
-        "media": "20 Minutes",
-        "url": "https://www.20minutes.fr/monde/israel/4269281-20261210-israel-gadi-eisenkot-succede-benyamin-netanyahou-comme-premier-ministre"
-       },
-       {
-        "titre": "« Nous ne pouvons pas changer le passé, ni effacer la douleur de la guerre. Mais nous pouvons écrire l’avenir » : la mission réparation de Gadi Eisenkot, quinzième premier ministre d’Israël",
-        "media": "Le Monde",
-        "url": "https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas-changer-le-passe-ni-effacer-la-douleur-de-la-guerre-mais-nous-pouvons-ecrire-l-avenir-la-mission-reparation-de-gadi-eisenkot-quinzieme-premier-ministre-d-israel_6820444_3210.html"
-       }
-      ]
-     },
-     {
-      "sujet": "Sylvain Durif",
-      "langue": "fr",
-      "rang_wikipedia": 8,
-      "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Éric Zemmour",
-      "langue": "fr",
-      "rang_wikipedia": 9,
-      "page": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Michèle Cotta",
-      "langue": "fr",
-      "rang_wikipedia": 10,
-      "page": "https://fr.wikipedia.org/wiki/Mich%C3%A8le_Cotta",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Marine Le Pen",
-      "langue": "fr",
-      "rang_wikipedia": 11,
-      "page": "https://fr.wikipedia.org/wiki/Marine_Le_Pen",
-      "titres_de_presse": [
-       {
-        "titre": "Sept tonnes de cocaïne saisies lors d'une opération de la marine nationale dans l'océan Atlantique, un record",
-        "media": "franceinfo",
-        "url": "https://www.franceinfo.fr/societe/drogue/sept-tonnes-de-cocaine-saisies-lors-d-une-operation-de-la-marine-nationale-dans-l-ocean-atlantique-un-record_8324106.html"
-       }
-      ]
-     },
-     {
-      "sujet": "Leïla Bekhti",
-      "langue": "fr",
-      "rang_wikipedia": 12,
-      "page": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Michel-Ange",
-      "langue": "fr",
-      "rang_wikipedia": 13,
-      "page": "https://fr.wikipedia.org/wiki/Michel-Ange",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Denis Lisnard",
-      "langue": "fr",
-      "rang_wikipedia": 14,
-      "page": "https://fr.wikipedia.org/wiki/Denis_Lisnard",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Benjamin Duhamel",
-      "langue": "fr",
-      "rang_wikipedia": 15,
-      "page": "https://fr.wikipedia.org/wiki/Benjamin_Duhamel",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "General Sherman (arbre)",
-      "langue": "fr",
-      "rang_wikipedia": 16,
-      "page": "https://fr.wikipedia.org/wiki/General_Sherman_%28arbre%29",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Soudan du Sud",
-      "langue": "fr",
-      "rang_wikipedia": 17,
-      "page": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Benyamin Netanyahou",
-      "langue": "fr",
-      "rang_wikipedia": 18,
-      "page": "https://fr.wikipedia.org/wiki/Benyamin_Netanyahou",
-      "titres_de_presse": [
-       {
-        "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
-        "media": "franceinfo",
-        "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html"
-       },
-       {
-        "titre": "Israël : Gadi Eisenkot succède à Benyamin Netanyahou comme Premier ministre",
-        "media": "20 Minutes",
-        "url": "https://www.20minutes.fr/monde/israel/4269281-20261210-israel-gadi-eisenkot-succede-benyamin-netanyahou-comme-premier-ministre"
-       }
-      ]
-     },
-     {
-      "sujet": "Tom Leeb",
-      "langue": "fr",
-      "rang_wikipedia": 19,
-      "page": "https://fr.wikipedia.org/wiki/Tom_Leeb",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Kylian Mbappé",
-      "langue": "fr",
-      "rang_wikipedia": 20,
-      "page": "https://fr.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "La bola negra",
-      "langue": "fr",
-      "rang_wikipedia": 21,
-      "page": "https://fr.wikipedia.org/wiki/La_bola_negra",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "JonBenét Ramsey",
-      "langue": "fr",
-      "rang_wikipedia": 22,
-      "page": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Galerie des drapeaux des pays du monde",
-      "langue": "fr",
-      "rang_wikipedia": 23,
-      "page": "https://fr.wikipedia.org/wiki/Galerie_des_drapeaux_des_pays_du_monde",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Marie Trintignant",
-      "langue": "fr",
-      "rang_wikipedia": 24,
-      "page": "https://fr.wikipedia.org/wiki/Marie_Trintignant",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Esther Senot",
-      "langue": "fr",
-      "rang_wikipedia": 25,
-      "page": "https://fr.wikipedia.org/wiki/Esther_Senot",
-      "titres_de_presse": [
-       {
-        "titre": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-        "media": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo"
-       }
-      ]
-     }
+  "journal_redacteur": [
+    {
+      "service": "Groq",
+      "modele": "openai/gpt-oss-120b",
+      "rubrique": "choix_une",
+      "resultat": "ok"
+    },
+    {
+      "service": "Groq",
+      "modele": "openai/gpt-oss-120b",
+      "rubrique": "une",
+      "resultat": "ok"
+    },
+    {
+      "service": "Groq",
+      "modele": "openai/gpt-oss-120b",
+      "rubrique": "tous_connectes",
+      "resultat": "ok"
+    },
+    {
+      "service": "Groq",
+      "modele": "openai/gpt-oss-120b",
+      "rubrique": "detour",
+      "resultat": "ok"
+    }
+  ],
+  "pistes_reflexion": [
+    {
+      "titre": "L'IA au service d'une tuerie de masse ?",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-au-service-d-une-tuerie-de-masse_8323011.html",
+      "media": "franceinfo",
+      "date": "2026-12-10T06:44+00:00",
+      "themes": [
+        "stratégies"
+      ],
+      "sujet": "Remplacer par l'IA… puis réembaucher ?"
+    },
+    {
+      "titre": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+      "media": "The Register",
+      "date": "2026-12-10T23:26+00:00",
+      "themes": [],
+      "sujet": "Même chez soi, de qui dépend-on encore ?"
+    },
+    {
+      "titre": "Cloudflare to ditch Belgian DNS service rather than play copyright cop",
+      "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913",
+      "media": "The Register",
+      "date": "2026-12-10T21:20+00:00",
+      "themes": [],
+      "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
+    },
+    {
+      "titre": "Cloudflare annonce le retrait de son résolveur DNS 1.1.1.1 de Belgique",
+      "url": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
+      "media": "Next",
+      "date": "2026-12-10T15:30+00:00",
+      "themes": [],
+      "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
+    },
+    {
+      "titre": "“Tout le monde y perd” : ChatGPT a tué la lettre de motivation, le piston fait son grand retour",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/tout-le-monde-y-perd-chatgpt-a-tue-la-lettre-de-motivation-le-piston-fait-son-grand-retour-n269488.html",
+      "media": "Les Numériques",
+      "date": "2026-12-10T15:11+00:00",
+      "themes": [],
+      "sujet": "Qui quitte qui ? Le mercato de l'IA"
+    }
+  ],
+  "marches_publics": [],
+  "mercato_candidats": [
+    {
+      "media": "OpenAI",
+      "titre": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "date": "2026-12-09T18:00+00:00",
+      "resume": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "langue": "anglais",
+      "fournisseurs": [
+        "OpenAI",
+        "Moonshot (Kimi)"
+      ],
+      "type": "annonce du fournisseur",
+      "score": 1,
+      "alertes": [
+        "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+      ],
+      "deja_au_mercato": null,
+      "nouveau": false,
+      "vu_le": "2026-12-10T06:23+00:00",
+      "choix": "nouveau"
+    },
+    {
+      "media": "OpenAI",
+      "titre": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "date": "2026-12-09T09:00+00:00",
+      "resume": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "langue": "anglais",
+      "fournisseurs": [
+        "OpenAI"
+      ],
+      "type": "annonce du fournisseur",
+      "score": 1,
+      "alertes": [
+        "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+      ],
+      "deja_au_mercato": null,
+      "nouveau": false,
+      "vu_le": "2026-12-10T06:23+00:00",
+      "choix": "nouveau"
+    },
+    {
+      "media": "OpenAI",
+      "titre": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-08T08:00+00:00",
+      "resume": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "langue": "anglais",
+      "fournisseurs": [
+        "OpenAI",
+        "Perplexity"
+      ],
+      "type": "annonce du fournisseur",
+      "score": 1,
+      "alertes": [
+        "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+      ],
+      "deja_au_mercato": null,
+      "nouveau": false,
+      "vu_le": "2026-12-09T06:23+00:00",
+      "choix": "nouveau"
+    }
+  ],
+  "fournisseurs_veille": {
+    "candidats": [
+      {
+        "source": "presse",
+        "media": "Le Monde Informatique",
+        "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
+        "date": "2026-12-10T09:19+00:00",
+        "langue": "français",
+        "etiquette": "prix",
+        "fournisseurs": [
+          "OpenAI"
+        ],
+        "score": 3,
+        "alertes": [],
+        "deja": null,
+        "nouveau": false,
+        "vu_le": "2026-12-10T11:23+00:00"
+      },
+      {
+        "source": "page officielle",
+        "media": "Microsoft Azure · retraits de modèles",
+        "titre": "Microsoft Azure · retraits de modèles : la page a changé",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+        "date": "2026-12-10T06:23+00:00",
+        "etiquette": "fin",
+        "fournisseurs": [
+          "Microsoft"
+        ],
+        "lignes": [
+          "gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+          "gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+          "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
+          "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+          "Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)",
+          "gpt-live-1.1"
+        ],
+        "score": 4,
+        "alertes": [],
+        "deja": "Microsoft (2027-01-20)",
+        "nouveau": false,
+        "vu_le": "2026-12-10T06:23+00:00"
+      },
+      {
+        "source": "presse",
+        "media": "ZDNet France",
+        "titre": "ZDNET Morning 08/12/2026 : Gemini double ses tarifs, Malaise pour les datacenters IA en Europe, Meta Muse débarque en France,...",
+        "url": "https://www.zdnet.fr/actualites/zdnet-morning-08-12-2026-gemini-double-ses-tarifs-malaise-pour-les-datacenters-ia-en-europe-meta-muse-debarque-en-france-509475.htm",
+        "date": "2026-12-08T10:12+00:00",
+        "langue": "français",
+        "etiquette": "prix",
+        "fournisseurs": [
+          "Google"
+        ],
+        "score": 3,
+        "alertes": [],
+        "deja": "Google (2026-12-15)",
+        "nouveau": false,
+        "vu_le": "2026-12-08T11:23+00:00"
+      },
+      {
+        "source": "presse",
+        "media": "ZDNet France",
+        "titre": "Google double les tarifs de Gemini : la facture de l'IA s’alourdit pour les développeurs",
+        "url": "https://www.zdnet.fr/actualites/google-double-les-tarifs-de-gemini-la-facture-de-lia-salourdit-pour-les-developpeurs-509464.htm",
+        "date": "2026-12-08T10:12+00:00",
+        "langue": "français",
+        "etiquette": "prix",
+        "fournisseurs": [
+          "Google"
+        ],
+        "score": 3,
+        "alertes": [],
+        "deja": "Google (2026-12-15)",
+        "nouveau": false,
+        "vu_le": "2026-12-08T11:23+00:00"
+      }
     ],
-    "presse_grand_public": [
-     {
-      "titre": "Gadi Eisenkot devient officiellement Premier ministre d'Israël : comment ce novice en politique a réussi à obtenir la confiance des députés pour écarter Benyamin Nétanyahou",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html"
-     },
-     {
-      "titre": "A Kiev, la peur quotidienne des familles qui vivent sous la menace des frappes",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/a-kiev-la-peur-quotidienne-des-familles-qui-vivent-au-rythme-des-frappes_8324175.html"
-     },
-     {
-      "titre": "Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html"
-     },
-     {
-      "titre": "\"Une femme SDF, au bout de 8 heures, elle est violée\" : Anne Lorient, ancienne sans-abri raconte le quotidien des sans domicile dans la rue",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/temoignage-une-femme-sdf-au-bout-de-8-heures-elle-est-violee-anne-lorient-ancienne-sans-abri-raconte-le-quotidien-des-sans-domicile-dans-la-rue_8323983.html"
-     },
-     {
-      "titre": "Rennes retrouve la victoire en Ligue Europa, l'OM et l'OL plafonnent",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/foot/ligue-europa/rennes-retrouve-la-victoire-en-ligue-europa-l-om-plafonne_8324160.html"
-     },
-     {
-      "titre": "\"Je vais aller au lit dans un vrai matelas\" : le témoignage de Dominique, passée de l'errance à un camping-car suite à la diffusion d'un reportage",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/je-vais-aller-au-lit-dans-un-vrai-matelas-le-temoignage-de-dominique-passee-de-l-errance-a-un-camping-car-suite-a-la-diffusion-d-un-reportage_8324151.html"
-     },
-     {
-      "titre": "Budget : \"En tant que candidat à la présidentielle\", Raphaël Glucksmann annonce qu'il n'est pas favorable à la censure du gouvernement",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html"
-     },
-     {
-      "titre": "Sept tonnes de cocaïne saisies lors d'une opération de la marine nationale dans l'océan Atlantique, un record",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/societe/drogue/sept-tonnes-de-cocaine-saisies-lors-d-une-operation-de-la-marine-nationale-dans-l-ocean-atlantique-un-record_8324106.html"
-     },
-     {
-      "titre": "Face aux pénuries d'énergie, l'Iran rationne l'électricité et ferme temporairement ses établissements scolaires",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/iran/face-aux-penuries-d-energie-l-iran-rationne-l-electricite-et-ferme-temporairement-ses-etablissements-scolaires_8323638.html"
-     },
-     {
-      "titre": "Age, sexe, situation familiale... Qui sont les 343 000 personnes sans domicile fixe dans l'Hexagone ?",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html"
-     },
-     {
-      "titre": "Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html"
-     },
-     {
-      "titre": "Affaire Grasset : pas d'accord entre les éditeurs sur la création d'une clause de confiance ouverte aux auteurs en cas de changement d'actionnaire ou de ligne éditoriale",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/culture/livres/affaire-grasset-pas-d-accord-entre-les-editeurs-sur-la-creation-d-une-clause-de-confiance-ouverte-aux-auteurs-en-cas-de-changement-d-actionnaire-ou-de-ligne-editoriale_8323965.html"
-     },
-     {
-      "titre": "La Haute autorité de santé propose au gouvernement le remboursement d'un médicament préventif contre le VIH",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sante/sida/la-haute-autorite-de-sante-propose-au-gouvernement-le-remboursement-d-un-medicament-preventif-contre-le-vih_8323923.html"
-     },
-     {
-      "titre": "On vous explique l'affaire des \"barbouzeries\" du PSG, pour laquelle le club est mis en examen en tant que personne morale",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/foot/psg/on-vous-explique-l-affaire-des-barbouzeries-du-psg-pour-laquelle-le-club-est-mis-en-examen-en-tant-que-personne-morale_8323338.html"
-     },
-     {
-      "titre": "Un couple d'agents pénitentiaires de la prison de Lille-Annœullin ciblé par un incendie criminel à son domicile",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/societe/prisons/un-couple-d-agents-penitentiaires-de-la-prison-de-lille-ann-ullin-cible-par-un-incendie-criminel-a-leur-domicile_8323683.html"
-     },
-     {
-      "titre": "\"Dans mon esprit, personne n'a fait quoi que ce soit de mal\" : jugé pour corruption, Vincent Bolloré nie les faits qui lui sont reprochés",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/vincent-bollore/dans-mon-esprit-personne-n-a-fait-quoi-que-ce-soit-de-mal-juge-pour-corruption-vincent-bollore-nie-les-faits-qui-lui-sont-reproches_8323704.html"
-     },
-     {
-      "titre": "Le Parlement adopte une proposition de loi pour soutenir la filière cinématographique française réformant notamment l'encadrement des cartes d'accès illimité",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/culture/cinema/le-parlement-adopte-une-proposition-de-loi-pour-soutenir-la-filiere-cinematographique-francaise-reformant-notamment-l-encadrement-des-cartes-d-acces-illimite_8323728.html"
-     },
-     {
-      "titre": "Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot, l'Autorité palestinienne espère qu'il sera un \"véritable partenaire\"",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html"
-     },
-     {
-      "titre": "Israël accuse la lauréate du prix Nobel de la paix, Navi Pillay, de \"diaboliser l'Etat juif\"",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/prix-nobel/israel-accuse-la-laureate-du-nobel-de-la-paix-navi-pillay-de-diaboliser-l-etat-juif_8323824.html"
-     },
-     {
-      "titre": "Un pont touché dans des frappes russes en cours sur la capitale ukrainienne, annonce le maire de Kiev",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-pont-touche-dans-des-frappes-russes-en-cours-sur-la-capitale-ukrainienne-annonce-le-maire-de-kiev_8324241.html"
-     },
-     {
-      "titre": "\"Prête\" à la reprise des négociations de paix en Ukraine, la France \"regrette que la Russie continue de se dérober\", selon Emmanuel Macron",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html"
-     },
-     {
-      "titre": "Orelsan fait salle comble pour sa première date à l'Accor Arena",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/musique/orelsan-fait-salle-comble-pour-sa-premiere-date-a-l-accor-arena_8324277.html"
-     },
-     {
-      "titre": "\"Ça nous fait du bien\" : des distributions de cadeaux pour les familles les plus pauvres",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/ca-nous-fait-du-bien-des-distributions-de-cadeaux-pour-les-familles-les-plus-pauvres_8323695.html"
-     },
-     {
-      "titre": "Une développeuse transforme les corvées de son copain en missions GTA",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/une-developpeuse-transforme-les-corvees-de-son-copain-en-missions-gta_8323959.html"
-     },
-     {
-      "titre": "New York célèbre l'héritage du styliste Virgil Abloh cinq ans après son décès",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/mode/cinq-ans-apres-son-deces-new-york-celebre-l-heritage-du-styliste-virgil-abloh_8323725.html"
-     },
-     {
-      "titre": "INFO RADIO FRANCE. Le jeu vidéo français \"Road 96\" va devenir un film d'animation, réalisé par un studio français",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/jeux-video/info-radio-france-le-jeu-video-francais-road-96-va-devenir-un-film-d-animation-realise-par-un-studio-francais_8323851.html"
-     },
-     {
-      "titre": "Bouteilles, arrosoir, chaises… L'orchestre des Fo'Plafonds joue les plus grands tubes avec des objets de récup",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/societe/bouteilles-arrosoir-chaises-l-orchestre-des-fo-plafonds-joue-les-plus-grands-tubes-avec-des-objets-de-recup_8323782.html"
-     },
-     {
-      "titre": "Le Musée national d'Irak rouvre ses portes à Bagdad avec la fameuse \"tablette de Gilgamesh\" dans ses collections",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/patrimoine/archeologie/le-musee-national-d-irak-rouvre-ses-portes-a-bagdad-avec-la-fameuse-tablette-de-gilgamesh-dans-ses-collections_8323653.html"
-     },
-     {
-      "titre": "\"Nourrices\" : une mini-série au suspense trépidant et à l'esthétique raffinée dans le Paris des années 1880",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/series/nourrices-une-mini-serie-au-suspense-trepidant-et-a-l-esthetique-raffinee-dans-le-paris-des-annees-1880_8323383.html"
-     },
-     {
-      "titre": "Menu de fêtes : comment dénicher les bons produits au juste prix ?",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/menu-de-fetes-comment-denicher-les-bons-produits-au-juste-prix_8323668.html"
-     },
-     {
-      "titre": "Le sabre porté par Napoléon à la bataille de Marengo vendu aux enchères",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/le-sabre-porte-par-napoleon-a-la-bataille-de-marengo-vendu-aux-encheres_8323719.html"
-     },
-     {
-      "titre": "Le combat du comédien américain Matt Damon pour l'accès universel à l'eau potable",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/cinema/le-combat-du-comedien-americain-matt-damon-pour-l-acces-universel-a-l-eau-potable_8323614.html"
-     },
-     {
-      "titre": "Le festival du film indépendant de Sundance déménage et annonce un défilé de stars : Keira Knightley, Dustin Hoffman, Robert Pattinson et... les Teletubbies !",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/cinema/le-festival-du-film-independant-de-sundance-demenage-et-annonce-un-defile-de-stars-pour-sa-prochaine-edition-keira-knightley-dustin-hoffman-robert-pattinson-et-les-teletubbies_8323494.html"
-     },
-     {
-      "titre": "Le message de tolérance de Ginette Kolinka",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/patrimoine/histoire/le-message-de-tolerance-de-ginette-kolinka_8323569.html"
-     },
-     {
-      "titre": "Procès Kamel Daoud : Saâda Arbane accuse l'auteur du roman \"Houris\" d'avoir pillé son histoire",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/livres/proces-kamel-daoud-saada-arbane-accuse-l-auteur-du-roman-houris-d-avoir-pille-son-histoire_8323332.html"
-     },
-     {
-      "titre": "La famille Douglas vend aux enchères à Los Angeles les souvenirs d'une dynastie du cinéma",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/cinema/la-famille-douglas-vend-aux-encheres-a-los-angeles-les-souvenirs-d-une-dynastie-du-cinema_8323200.html"
-     },
-     {
-      "titre": "Romain Sardou nous plonge dans l'Église du XIIIe siècle : \"C'est vraiment un siècle d'innovation en termes d'idées\"",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/romain-sardou-nous-plonge-dans-l-eglise-du-xiiie-siecle-c-est-vraiment-un-siecle-d-innovation-en-termes-d-idees_8300535.html"
-     },
-     {
-      "titre": "Chassé d'un aéroport pour racisme, John Wayne reçoit une forêt de Donald Trump",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/l-il-de-constance/chasse-d-un-aeroport-pour-racisme-john-wayne-recoit-une-foret-de-donald-trump_8300520.html"
-     },
-     {
-      "titre": "Un \"Penseur\" inédit du sculpteur Auguste Rodin vendu aux enchères 7,2 millions d'euros à Genève",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/arts-expos/sculpture/vente-aux-encheres-un-penseur-inedit-du-sculpteur-auguste-rodin-vendu-7-2-millions-d-euros-a-geneve_8323152.html"
-     },
-     {
-      "titre": "Piratages, faut-il ouvrir deux comptes bancaires ?",
-      "media": "franceinfo Internet",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratages-faut-il-ouvrir-deux-comptes-bancaires_8323917.html"
-     }
-    ],
-    "ecartes_hors_ligne": 24,
-    "deja_en_ligne": [
-     "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
-     "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
-     "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
-     "On laisse l'IA comparer les prix. Pas acheter à notre place.",
-     "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
-     "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
-     "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
-     "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
-     "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
-     "Une peluche affole la planète. Les robots achètent avant vous.",
-     "Gardez un peu d'argent liquide chez vous."
-    ],
-    "rendez_vous_du_calendrier": [
-     {
+    "comparateur": {
+      "pistes": [],
+      "derniere_relecture": "2026-12-08T06:23+00:00",
+      "a_reverifier": [],
+      "illisibles": []
+    }
+  },
+  "serie_24h_candidats": [
+    {
+      "media": "AWS Events",
+      "titre": "Build, run, and improve: inside a production AI inference platform (sponsored by Baseten)",
+      "url": "https://www.youtube.com/watch?v=P7nkxPR_WLo",
+      "date": "2026-12-10T23:09+00:00",
+      "resume": "Getting a model to work is the easy part. Keeping it fast, cheap, and reliable in production is the hard part. Sai Maddali, Product Manager at Baseten, walks through the platform behind some of the highest-volume inference workloads running today: how GPU capacity is sourced and managed across clouds, how runtimes are tuned per workload, and how dedicated inference, model APIs, and training sit on",
+      "langue": "anglais",
+      "video": true,
+      "type": "une journée",
+      "suivie": null,
+      "score": 4,
+      "alertes": [],
+      "nouveau": true,
+      "vu_le": "2026-12-11T04:50+00:00"
+    },
+    {
+      "media": "AWS Events",
+      "titre": "Benchmarking Bedrock knowledge bases for agents in production (sponsored by Braintrust)",
+      "url": "https://www.youtube.com/watch?v=FWoBgT2Jbzs",
+      "date": "2026-12-10T23:14+00:00",
+      "resume": "In this talk, we’ll walk through an independent eval of Amazon Bedrock Knowledge Bases, which manages the ingestion, parsing, and retrieval steps in a RAG application. In the first half, we’ll cover our methodology, including how we developed a dataset that queries documents such as tickets, wiki pages, and product docs, and what we decided to score: latency, cost, relevance, and citation support.",
+      "langue": "anglais",
+      "video": true,
+      "type": "récit d'entreprise",
+      "suivie": null,
+      "score": 3,
+      "alertes": [],
+      "nouveau": true,
+      "vu_le": "2026-12-11T04:50+00:00"
+    },
+    {
+      "media": "AWS Events",
+      "titre": "Your Agent Is in Production. Can You Explain What It Did? (sponsored by Datadog)",
+      "url": "https://www.youtube.com/watch?v=nHTMb8Dt0mo",
+      "date": "2026-12-10T00:21+00:00",
+      "resume": "Your team shipped an agent to production last quarter. It works, mostly. When it doesn't, nobody can explain why. This session covers what changes when non-deterministic systems enter your stack: which signals actually matter for agentic workloads, how to trace a multi-step agent across tools and models, and where AI agents can safely take action in your own operations. Live examples from Datadog ",
+      "langue": "anglais",
+      "video": true,
+      "type": "récit d'entreprise",
+      "suivie": null,
+      "score": 3,
+      "alertes": [],
+      "nouveau": false,
+      "vu_le": "2026-12-10T04:51+00:00"
+    },
+    {
+      "media": "AI Engineer (conférences)",
+      "titre": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+      "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+      "date": "2026-12-05T20:00+00:00",
+      "resume": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matte",
+      "langue": "anglais",
+      "video": true,
+      "type": "récit d'entreprise",
+      "suivie": null,
+      "score": 3,
+      "alertes": [],
+      "nouveau": false,
+      "vu_le": "2026-12-06T04:51+00:00"
+    },
+    {
+      "media": "Google Cloud Tech",
+      "titre": "Do LLMs actually run Python inside their neural weights?",
+      "url": "https://www.youtube.com/shorts/lKa0VVGJrFM",
+      "date": "2026-12-10T20:00+00:00",
+      "resume": "Watch next: Function calling with the Gemini API → https://g.dev/youtube/function-calling",
+      "langue": "anglais",
+      "video": false,
+      "type": "une journée",
+      "suivie": null,
+      "score": 2,
+      "alertes": [
+        "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+      ],
+      "nouveau": true,
+      "vu_le": "2026-12-11T04:50+00:00"
+    },
+    {
+      "media": "TechCrunch (IA)",
+      "titre": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "date": "2026-12-09T21:17+00:00",
+      "resume": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "langue": "anglais",
+      "video": false,
+      "type": "une journée",
+      "suivie": null,
+      "score": 2,
+      "alertes": [
+        "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+      ],
+      "nouveau": false,
+      "vu_le": "2026-12-10T04:51+00:00"
+    }
+  ],
+  "serie_24h_pannes": [],
+  "themes_suivis": [
+    {
+      "id": "ia-travail",
+      "nom": "IA et travail",
+      "rubriques": [
+        "tous_connectes",
+        "une"
+      ],
+      "articles": [
+        {
+          "titre": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
+          "media": "Next",
+          "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
+          "date": "2026-12-10",
+          "langue": "français"
+        },
+        {
+          "titre": "IA, cybersécurité, RH, business : en 2026, les DSI sur tous les fronts",
+          "media": "IT for Business",
+          "url": "https://www.itforbusiness.fr/dsi-2026-ia-cybersecurite-experis-110981",
+          "date": "2026-12-10",
+          "langue": "français"
+        },
+        {
+          "titre": "Most workers say babysitting AI agents is more hassle than just doing the job",
+          "media": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+          "date": "2026-12-09",
+          "langue": "anglais"
+        },
+        {
+          "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
+          "media": "Le Monde Informatique",
+          "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+          "date": "2026-12-09",
+          "langue": "français"
+        },
+        {
+          "titre": "L’Observatoire Numeum-Xerfi : productivité, marges et emploi à l’heure de l’IA",
+          "media": "Le Monde Informatique",
+          "url": "https://www.lemondeinformatique.fr/it-direction/l-observatoire-numeum-xerfi-productivite-marges-et-emploi-a-l-heure-de-l-ia",
+          "date": "2026-12-09",
+          "langue": "français"
+        },
+        {
+          "titre": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
+          "media": "Next",
+          "url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
+          "date": "2026-12-08",
+          "langue": "français"
+        },
+        {
+          "titre": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
+          "media": "Le Monde Informatique",
+          "url": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
+          "date": "2026-12-08",
+          "langue": "français"
+        },
+        {
+          "titre": "Comment l’IA chamboule le métier d’avocat",
+          "media": "Le Monde Emploi",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/08/comment-l-ia-chamboule-le-metier-d-avocat_6819461_3234.html",
+          "date": "2026-12-08",
+          "langue": "français"
+        },
+        {
+          "titre": "\"Une estimation très prudente\" : l'IA menace plus de 40 % des emplois, selon l'ex-patron de Google en Chine",
+          "media": "Les Numériques",
+          "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-estimation-tres-prudente-l-ia-menace-plus-de-40-des-emplois-selon-l-ex-patron-de-google-en-chine-n269297.html",
+          "date": "2026-12-07",
+          "langue": "français"
+        },
+        {
+          "titre": "A Suzhou, l’essor des « One Person Companies », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
+          "media": "Le Monde Emploi",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+          "date": "2026-12-03",
+          "langue": "français"
+        }
+      ]
+    }
+  ],
+  "a_suivre": [
+    {
+      "media": "Artificial Analysis",
+      "titre": "The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each word",
+      "url": "https://artificialanalysis.ai/articles/artificial-analysis-diarization-index",
+      "langue": "anglais",
+      "vu_le": "2026-12-11",
+      "nouveau": true
+    },
+    {
+      "media": "Artificial Analysis",
+      "titre": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
+      "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+      "langue": "anglais",
+      "vu_le": "2026-12-11",
+      "nouveau": true
+    },
+    {
+      "media": "Artificial Analysis",
+      "titre": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters",
+      "url": "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters",
+      "langue": "anglais",
+      "vu_le": "2026-12-09",
+      "nouveau": false
+    },
+    {
+      "media": "Artificial Analysis",
+      "titre": "Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per Task",
+      "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+      "langue": "anglais",
+      "vu_le": "2026-12-09",
+      "nouveau": false
+    },
+    {
+      "media": "Artificial Analysis",
+      "titre": "Browser-based office work for AI agents is solved",
+      "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+      "langue": "anglais",
+      "vu_le": "2026-12-08",
+      "nouveau": false
+    },
+    {
+      "media": "Artificial Analysis",
+      "titre": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1",
+      "url": "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
+      "langue": "anglais",
+      "vu_le": "2026-12-08",
+      "nouveau": false
+    },
+    {
+      "media": "Artificial Analysis",
+      "titre": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parameters",
+      "url": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+      "langue": "anglais",
+      "vu_le": "2026-12-04",
+      "nouveau": false
+    }
+  ],
+  "rendez_vous": [
+    {
       "rendez_vous": "Les achats de Noël et les cadeaux connectés",
       "phase": "pendant",
       "dates": "du 2026-12-01 au 2026-12-24",
@@ -929,689 +1554,55 @@
       "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
       "titres_de_presse": [],
       "etudes_du_panier": [
-       {
-        "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
-        "media": "Journal du Geek",
-        "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
-        "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
-       },
-       {
-        "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
-        "media": "CNIL",
-        "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
-        "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
-       },
-       {
-        "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
-        "media": "Leptidigital",
-        "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
-        "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
-       }
+        {
+          "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+          "media": "Journal du Geek",
+          "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+          "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+        },
+        {
+          "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+          "media": "CNIL",
+          "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+          "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+        },
+        {
+          "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+          "media": "Leptidigital",
+          "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+          "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+        }
       ]
-     }
-    ],
-    "themes_suivis_par_la_redaction": [
-     {
-      "theme": "IA et travail",
-      "articles": [
-       {
-        "titre": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
-        "media": "Next",
-        "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
-        "date": "2026-12-10",
-        "langue": "français"
-       },
-       {
-        "titre": "IA, cybersécurité, RH, business : en 2026, les DSI sur tous les fronts",
-        "media": "IT for Business",
-        "url": "https://www.itforbusiness.fr/dsi-2026-ia-cybersecurite-experis-110981",
-        "date": "2026-12-10",
-        "langue": "français"
-       },
-       {
-        "titre": "Most workers say babysitting AI agents is more hassle than just doing the job",
-        "media": "The Register",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-        "date": "2026-12-09",
-        "langue": "anglais"
-       },
-       {
-        "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
-        "media": "Le Monde Informatique",
-        "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
-        "date": "2026-12-09",
-        "langue": "français"
-       },
-       {
-        "titre": "L’Observatoire Numeum-Xerfi : productivité, marges et emploi à l’heure de l’IA",
-        "media": "Le Monde Informatique",
-        "url": "https://www.lemondeinformatique.fr/it-direction/l-observatoire-numeum-xerfi-productivite-marges-et-emploi-a-l-heure-de-l-ia",
-        "date": "2026-12-09",
-        "langue": "français"
-       },
-       {
-        "titre": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
-        "media": "Next",
-        "url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
-        "date": "2026-12-08",
-        "langue": "français"
-       }
-      ]
-     }
-    ]
-   },
-   "alertes_charte": [
-    "Aucun sujet retenu : Aucun article de presse de la fiche ne mentionne une technologie concrète (appli, compte, réseau, panne, etc.) qui n’est pas déjà couverte dans la liste «deja_en_ligne». Le seul sujet technologique présent (la peluche à IA pour Noël) figure déjà parmi les articles déjà en ligne, donc il ne peut pas être choisi."
-   ]
-  },
-  {
-   "rubrique": "detour",
-   "auteur": "openai/gpt-oss-120b",
-   "liens": [
-    {
-     "media": "Next",
-     "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
-     "url": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
-     "date": "2026-12-10T17:09+00:00",
-     "resume": "OpenAI annonce une consommation moyenne de 2,9 Wh et 1 ml d&#8217;eau pour une requête à ChatGPT ou Codex, et 11 ml de plus en prenant en compte l&#8217;eau associée à la production d’électricité (aux USA). Les chiffres sont des estimations d’estimations sur des données partielles, sans tenir compte des entrainements des modèles. Mais OpenAI [&#8230;]",
-     "langue": "français",
-     "etat_lecture": "lu",
-     "categorie": "IA",
-     "pourquoi": "L’article montre combien chaque requête à ChatGPT consomme d’énergie et d’eau, révélant la dépendance énergétique des services d’IA."
     },
     {
-     "media": "Next",
-     "titre": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
-     "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
-     "date": "2026-12-10T15:48+00:00",
-     "resume": "Personne ne devrait être viré par une IA. C&#8217;est du moins une des propositions du règlement sur les emplois de qualité (Quality Jobs Act), actuellement élaboré au sein de la Commission européenne. Une communication devrait avoir lieu le 15 décembre ; en cas d&#8217;adoption, le règlement étendra les protections prévues pour les travailleurs des plateformes [&#8230;]",
-     "langue": "français",
-     "etat_lecture": "lu",
-     "categorie": "Régulation du travail",
-     "pourquoi": "Il explique que la Commission européenne veut empêcher que des algorithmes décident des licenciements, soulignant notre dépendance croissante aux IA dans la gestion du travail."
+      "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+      "phase": "avant",
+      "dans_jours": 6,
+      "dates": "du 2026-12-17 au 2026-12-20",
+      "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+      "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+      "titres_de_presse": [],
+      "etudes_du_panier": []
     },
     {
-     "media": "Numerama",
-     "titre": "Le réalisateur d’Amélie Poulain, Jean-Pierre Jeunet, défend l’IA au cinéma",
-     "url": "https://www.numerama.com/pop-culture/2398107-le-realisateur-damelie-poulain-jean-pierre-jeunet-defend-lia-au-cinema.html",
-     "date": "2026-12-10T16:47+00:00",
-     "resume": "Alors que son nouveau long-métrage Changer l’eau des fleurs vient de sortir au cinéma ce mercredi 9 décembre, Jean-Pierre Jeunet était l’invité de l’émission Clique sur Canal+. Interrogé sur la révolution de l’intelligence artificielle dans l’industrie du film, le réalisateur du Fabuleux Destin d’Amélie Poulain a livré un discours sans filtre à destination des jeunes créateurs.",
-     "langue": "français",
-     "etat_lecture": "lu",
-     "categorie": "Cinéma",
-     "pourquoi": "Le réalisateur Jean‑Pierre Jeunet défend l’usage de l’IA au cinéma, illustrant comment l’industrie du film devient dépendante de ces outils pour la création."
+      "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
+      "phase": "avant",
+      "dans_jours": 14,
+      "dates": "du 2026-12-25 au 2026-12-31",
+      "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
+      "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
+      "titres_de_presse": [],
+      "etudes_du_panier": []
     },
     {
-     "media": "Usbek & Rica",
-     "titre": "Les réseaux sociaux bientôt interdits aux adolescents britanniques ?",
-     "url": "https://usbeketrica.com/fr/article/les-reseaux-sociaux-bientot-interdits-aux-adolescents-britanniques",
-     "date": "2026-12-10T10:37+00:00",
-     "resume": "Le premier ministre britannique Andy Burnham a déposé ce mardi 8 décembre un projet de loi à la Chambre des Communes pour rendre inaccessibles aux adolescents de moins de 16 ans près de 200 sites internet et réseaux sociaux.",
-     "langue": "français",
-     "etat_lecture": "lu",
-     "categorie": "Réseaux sociaux",
-     "pourquoi": "Le projet de loi britannique visant à bloquer les réseaux sociaux aux moins de 16 ans met en lumière la dépendance des jeunes aux plateformes numériques."
+      "rendez_vous": "Minuit du Nouvel An : les réseaux mobiles à l'épreuve",
+      "phase": "avant",
+      "dans_jours": 20,
+      "dates": "du 2026-12-31 au 2027-01-02",
+      "angle": "Tout le monde envoie ses vœux à la même minute : ce que les opérateurs prévoient, et ce qui sature.",
+      "ou_chercher": "Communiqués des opérateurs (Orange, SFR, Bouygues Telecom, Free) sur le trafic du réveillon.",
+      "titres_de_presse": [],
+      "etudes_du_panier": []
     }
-   ],
-   "alertes_charte": [],
-   "liens_gardes": [
-    "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
-    "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
-    "https://usbeketrica.com/fr/article/les-reseaux-sociaux-bientot-interdits-aux-adolescents-britanniques"
-   ],
-   "statut": "publie",
-   "publie_le": "2026-12-11T08:49:20+00:00"
-  }
- ],
- "reserve_une": [
-  {
-   "titre": "Cloudflare : SSL Certificate Provisioning Delays",
-   "tag_interne": "Aucune anomalie",
-   "score": 8.6
-  },
-  {
-   "titre": "Cloudflare : Increased errors with Cloudflare Workers and Pages Uploads",
-   "tag_interne": "Aucune anomalie",
-   "score": 7.4
-  }
- ],
- "sources_tendances": {
-  "Wikipédia": {
-   "etat": "ok",
-   "nombre": 60
-  },
-  "Presse grand public (flux RSS)": {
-   "etat": "ok",
-   "nombre": 166
-  },
-  "Détour (flux RSS)": {
-   "etat": "ok",
-   "nombre": 245
-  },
-  "Thème : IA et travail": {
-   "etat": "ok",
-   "nombre": 135
-  },
-  "À suivre (pages d'articles)": {
-   "etat": "ok",
-   "nombre": 12
-  }
- },
- "journal_redacteur": [
-  {
-   "service": "Groq",
-   "modele": "openai/gpt-oss-120b",
-   "rubrique": "choix_une",
-   "resultat": "ok"
-  },
-  {
-   "service": "Groq",
-   "modele": "openai/gpt-oss-120b",
-   "rubrique": "une",
-   "resultat": "ok"
-  },
-  {
-   "service": "Groq",
-   "modele": "openai/gpt-oss-120b",
-   "rubrique": "tous_connectes",
-   "resultat": "ok"
-  },
-  {
-   "service": "Groq",
-   "modele": "openai/gpt-oss-120b",
-   "rubrique": "detour",
-   "resultat": "ok"
-  }
- ],
- "pistes_reflexion": [
-  {
-   "titre": "L'IA au service d'une tuerie de masse ?",
-   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-au-service-d-une-tuerie-de-masse_8323011.html",
-   "media": "franceinfo",
-   "date": "2026-12-10T06:44+00:00",
-   "themes": [
-    "stratégies"
-   ],
-   "sujet": "Remplacer par l'IA… puis réembaucher ?"
-  },
-  {
-   "titre": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
-   "media": "The Register",
-   "date": "2026-12-10T23:26+00:00",
-   "themes": [],
-   "sujet": "Même chez soi, de qui dépend-on encore ?"
-  },
-  {
-   "titre": "Cloudflare to ditch Belgian DNS service rather than play copyright cop",
-   "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913",
-   "media": "The Register",
-   "date": "2026-12-10T21:20+00:00",
-   "themes": [],
-   "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
-  },
-  {
-   "titre": "Cloudflare annonce le retrait de son résolveur DNS 1.1.1.1 de Belgique",
-   "url": "https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/",
-   "media": "Next",
-   "date": "2026-12-10T15:30+00:00",
-   "themes": [],
-   "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
-  },
-  {
-   "titre": "“Tout le monde y perd” : ChatGPT a tué la lettre de motivation, le piston fait son grand retour",
-   "url": "https://www.lesnumeriques.com/intelligence-artificielle/tout-le-monde-y-perd-chatgpt-a-tue-la-lettre-de-motivation-le-piston-fait-son-grand-retour-n269488.html",
-   "media": "Les Numériques",
-   "date": "2026-12-10T15:11+00:00",
-   "themes": [],
-   "sujet": "Qui quitte qui ? Le mercato de l'IA"
-  }
- ],
- "marches_publics": [],
- "mercato_candidats": [
-  {
-   "media": "OpenAI",
-   "titre": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "date": "2026-12-09T18:00+00:00",
-   "resume": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "langue": "anglais",
-   "fournisseurs": [
-    "OpenAI",
-    "Moonshot (Kimi)"
-   ],
-   "type": "annonce du fournisseur",
-   "score": 1,
-   "alertes": [
-    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
-   ],
-   "deja_au_mercato": null,
-   "nouveau": false,
-   "vu_le": "2026-12-10T06:23+00:00",
-   "choix": "nouveau"
-  },
-  {
-   "media": "OpenAI",
-   "titre": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "date": "2026-12-09T09:00+00:00",
-   "resume": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-   "langue": "anglais",
-   "fournisseurs": [
-    "OpenAI"
-   ],
-   "type": "annonce du fournisseur",
-   "score": 1,
-   "alertes": [
-    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
-   ],
-   "deja_au_mercato": null,
-   "nouveau": false,
-   "vu_le": "2026-12-10T06:23+00:00",
-   "choix": "nouveau"
-  },
-  {
-   "media": "OpenAI",
-   "titre": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "date": "2026-12-08T08:00+00:00",
-   "resume": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "langue": "anglais",
-   "fournisseurs": [
-    "OpenAI",
-    "Perplexity"
-   ],
-   "type": "annonce du fournisseur",
-   "score": 1,
-   "alertes": [
-    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
-   ],
-   "deja_au_mercato": null,
-   "nouveau": false,
-   "vu_le": "2026-12-09T06:23+00:00",
-   "choix": "nouveau"
-  }
- ],
- "fournisseurs_veille": {
-  "candidats": [
-   {
-    "source": "presse",
-    "media": "Le Monde Informatique",
-    "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
-    "url": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
-    "date": "2026-12-10T09:19+00:00",
-    "langue": "français",
-    "etiquette": "prix",
-    "fournisseurs": [
-     "OpenAI"
-    ],
-    "score": 3,
-    "alertes": [],
-    "deja": null,
-    "nouveau": false,
-    "vu_le": "2026-12-10T11:23+00:00"
-   },
-   {
-    "source": "page officielle",
-    "media": "Microsoft Azure · retraits de modèles",
-    "titre": "Microsoft Azure · retraits de modèles : la page a changé",
-    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "date": "2026-12-10T06:23+00:00",
-    "etiquette": "fin",
-    "fournisseurs": [
-     "Microsoft"
-    ],
-    "lignes": [
-     "gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
-     "gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
-     "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
-     "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
-     "Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)",
-     "gpt-live-1.1"
-    ],
-    "score": 4,
-    "alertes": [],
-    "deja": "Microsoft (2027-01-20)",
-    "nouveau": false,
-    "vu_le": "2026-12-10T06:23+00:00"
-   },
-   {
-    "source": "presse",
-    "media": "ZDNet France",
-    "titre": "ZDNET Morning 08/12/2026 : Gemini double ses tarifs, Malaise pour les datacenters IA en Europe, Meta Muse débarque en France,...",
-    "url": "https://www.zdnet.fr/actualites/zdnet-morning-08-12-2026-gemini-double-ses-tarifs-malaise-pour-les-datacenters-ia-en-europe-meta-muse-debarque-en-france-509475.htm",
-    "date": "2026-12-08T10:12+00:00",
-    "langue": "français",
-    "etiquette": "prix",
-    "fournisseurs": [
-     "Google"
-    ],
-    "score": 3,
-    "alertes": [],
-    "deja": "Google (2026-12-15)",
-    "nouveau": false,
-    "vu_le": "2026-12-08T11:23+00:00"
-   },
-   {
-    "source": "presse",
-    "media": "ZDNet France",
-    "titre": "Google double les tarifs de Gemini : la facture de l'IA s’alourdit pour les développeurs",
-    "url": "https://www.zdnet.fr/actualites/google-double-les-tarifs-de-gemini-la-facture-de-lia-salourdit-pour-les-developpeurs-509464.htm",
-    "date": "2026-12-08T10:12+00:00",
-    "langue": "français",
-    "etiquette": "prix",
-    "fournisseurs": [
-     "Google"
-    ],
-    "score": 3,
-    "alertes": [],
-    "deja": "Google (2026-12-15)",
-    "nouveau": false,
-    "vu_le": "2026-12-08T11:23+00:00"
-   }
-  ],
-  "comparateur": {
-   "pistes": [],
-   "derniere_relecture": "2026-12-08T06:23+00:00",
-   "a_reverifier": [],
-   "illisibles": []
-  }
- },
- "serie_24h_candidats": [
-  {
-   "media": "AWS Events",
-   "titre": "Build, run, and improve: inside a production AI inference platform (sponsored by Baseten)",
-   "url": "https://www.youtube.com/watch?v=P7nkxPR_WLo",
-   "date": "2026-12-10T23:09+00:00",
-   "resume": "Getting a model to work is the easy part. Keeping it fast, cheap, and reliable in production is the hard part. Sai Maddali, Product Manager at Baseten, walks through the platform behind some of the highest-volume inference workloads running today: how GPU capacity is sourced and managed across clouds, how runtimes are tuned per workload, and how dedicated inference, model APIs, and training sit on",
-   "langue": "anglais",
-   "video": true,
-   "type": "une journée",
-   "suivie": null,
-   "score": 4,
-   "alertes": [],
-   "nouveau": true,
-   "vu_le": "2026-12-11T04:50+00:00"
-  },
-  {
-   "media": "AWS Events",
-   "titre": "Benchmarking Bedrock knowledge bases for agents in production (sponsored by Braintrust)",
-   "url": "https://www.youtube.com/watch?v=FWoBgT2Jbzs",
-   "date": "2026-12-10T23:14+00:00",
-   "resume": "In this talk, we’ll walk through an independent eval of Amazon Bedrock Knowledge Bases, which manages the ingestion, parsing, and retrieval steps in a RAG application. In the first half, we’ll cover our methodology, including how we developed a dataset that queries documents such as tickets, wiki pages, and product docs, and what we decided to score: latency, cost, relevance, and citation support.",
-   "langue": "anglais",
-   "video": true,
-   "type": "récit d'entreprise",
-   "suivie": null,
-   "score": 3,
-   "alertes": [],
-   "nouveau": true,
-   "vu_le": "2026-12-11T04:50+00:00"
-  },
-  {
-   "media": "AWS Events",
-   "titre": "Your Agent Is in Production. Can You Explain What It Did? (sponsored by Datadog)",
-   "url": "https://www.youtube.com/watch?v=nHTMb8Dt0mo",
-   "date": "2026-12-10T00:21+00:00",
-   "resume": "Your team shipped an agent to production last quarter. It works, mostly. When it doesn't, nobody can explain why. This session covers what changes when non-deterministic systems enter your stack: which signals actually matter for agentic workloads, how to trace a multi-step agent across tools and models, and where AI agents can safely take action in your own operations. Live examples from Datadog ",
-   "langue": "anglais",
-   "video": true,
-   "type": "récit d'entreprise",
-   "suivie": null,
-   "score": 3,
-   "alertes": [],
-   "nouveau": false,
-   "vu_le": "2026-12-10T04:51+00:00"
-  },
-  {
-   "media": "AI Engineer (conférences)",
-   "titre": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
-   "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
-   "date": "2026-12-05T20:00+00:00",
-   "resume": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces matte",
-   "langue": "anglais",
-   "video": true,
-   "type": "récit d'entreprise",
-   "suivie": null,
-   "score": 3,
-   "alertes": [],
-   "nouveau": false,
-   "vu_le": "2026-12-06T04:51+00:00"
-  },
-  {
-   "media": "Google Cloud Tech",
-   "titre": "Do LLMs actually run Python inside their neural weights?",
-   "url": "https://www.youtube.com/shorts/lKa0VVGJrFM",
-   "date": "2026-12-10T20:00+00:00",
-   "resume": "Watch next: Function calling with the Gemini API → https://g.dev/youtube/function-calling",
-   "langue": "anglais",
-   "video": false,
-   "type": "une journée",
-   "suivie": null,
-   "score": 2,
-   "alertes": [
-    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
-   ],
-   "nouveau": true,
-   "vu_le": "2026-12-11T04:50+00:00"
-  },
-  {
-   "media": "TechCrunch (IA)",
-   "titre": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "date": "2026-12-09T21:17+00:00",
-   "resume": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-   "langue": "anglais",
-   "video": false,
-   "type": "une journée",
-   "suivie": null,
-   "score": 2,
-   "alertes": [
-    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
-   ],
-   "nouveau": false,
-   "vu_le": "2026-12-10T04:51+00:00"
-  }
- ],
- "serie_24h_pannes": [],
- "themes_suivis": [
-  {
-   "id": "ia-travail",
-   "nom": "IA et travail",
-   "rubriques": [
-    "tous_connectes",
-    "une"
-   ],
-   "articles": [
-    {
-     "titre": "☕️ La Commission européenne ne veut pas d’une IA qui vire les travailleurs",
-     "media": "Next",
-     "url": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs/",
-     "date": "2026-12-10",
-     "langue": "français"
-    },
-    {
-     "titre": "IA, cybersécurité, RH, business : en 2026, les DSI sur tous les fronts",
-     "media": "IT for Business",
-     "url": "https://www.itforbusiness.fr/dsi-2026-ia-cybersecurite-experis-110981",
-     "date": "2026-12-10",
-     "langue": "français"
-    },
-    {
-     "titre": "Most workers say babysitting AI agents is more hassle than just doing the job",
-     "media": "The Register",
-     "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
-     "date": "2026-12-09",
-     "langue": "anglais"
-    },
-    {
-     "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
-     "media": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
-     "date": "2026-12-09",
-     "langue": "français"
-    },
-    {
-     "titre": "L’Observatoire Numeum-Xerfi : productivité, marges et emploi à l’heure de l’IA",
-     "media": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/it-direction/l-observatoire-numeum-xerfi-productivite-marges-et-emploi-a-l-heure-de-l-ia",
-     "date": "2026-12-09",
-     "langue": "français"
-    },
-    {
-     "titre": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
-     "media": "Next",
-     "url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
-     "date": "2026-12-08",
-     "langue": "français"
-    },
-    {
-     "titre": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
-     "media": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
-     "date": "2026-12-08",
-     "langue": "français"
-    },
-    {
-     "titre": "Comment l’IA chamboule le métier d’avocat",
-     "media": "Le Monde Emploi",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/08/comment-l-ia-chamboule-le-metier-d-avocat_6819461_3234.html",
-     "date": "2026-12-08",
-     "langue": "français"
-    },
-    {
-     "titre": "\"Une estimation très prudente\" : l'IA menace plus de 40 % des emplois, selon l'ex-patron de Google en Chine",
-     "media": "Les Numériques",
-     "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-estimation-tres-prudente-l-ia-menace-plus-de-40-des-emplois-selon-l-ex-patron-de-google-en-chine-n269297.html",
-     "date": "2026-12-07",
-     "langue": "français"
-    },
-    {
-     "titre": "A Suzhou, l’essor des « One Person Companies », des autoentrepreneurs s’appuyant sur l’IA, masque le chômage préoccupant des jeunes",
-     "media": "Le Monde Emploi",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
-     "date": "2026-12-03",
-     "langue": "français"
-    }
-   ]
-  }
- ],
- "a_suivre": [
-  {
-   "media": "Artificial Analysis",
-   "titre": "The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each word",
-   "url": "https://artificialanalysis.ai/articles/artificial-analysis-diarization-index",
-   "langue": "anglais",
-   "vu_le": "2026-12-11",
-   "nouveau": true
-  },
-  {
-   "media": "Artificial Analysis",
-   "titre": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
-   "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
-   "langue": "anglais",
-   "vu_le": "2026-12-11",
-   "nouveau": true
-  },
-  {
-   "media": "Artificial Analysis",
-   "titre": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters",
-   "url": "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters",
-   "langue": "anglais",
-   "vu_le": "2026-12-09",
-   "nouveau": false
-  },
-  {
-   "media": "Artificial Analysis",
-   "titre": "Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per Task",
-   "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
-   "langue": "anglais",
-   "vu_le": "2026-12-09",
-   "nouveau": false
-  },
-  {
-   "media": "Artificial Analysis",
-   "titre": "Browser-based office work for AI agents is solved",
-   "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
-   "langue": "anglais",
-   "vu_le": "2026-12-08",
-   "nouveau": false
-  },
-  {
-   "media": "Artificial Analysis",
-   "titre": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1",
-   "url": "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
-   "langue": "anglais",
-   "vu_le": "2026-12-08",
-   "nouveau": false
-  },
-  {
-   "media": "Artificial Analysis",
-   "titre": "MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parameters",
-   "url": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
-   "langue": "anglais",
-   "vu_le": "2026-12-04",
-   "nouveau": false
-  }
- ],
- "rendez_vous": [
-  {
-   "rendez_vous": "Les achats de Noël et les cadeaux connectés",
-   "phase": "pendant",
-   "dates": "du 2026-12-01 au 2026-12-24",
-   "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
-   "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
-   "titres_de_presse": [],
-   "etudes_du_panier": [
-    {
-     "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
-     "media": "Journal du Geek",
-     "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
-     "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
-    },
-    {
-     "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
-     "media": "CNIL",
-     "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
-     "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
-    },
-    {
-     "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
-     "media": "Leptidigital",
-     "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
-     "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
-    }
-   ]
-  },
-  {
-   "rendez_vous": "Parcoursup : ouverture de la carte des formations",
-   "phase": "avant",
-   "dans_jours": 6,
-   "dates": "du 2026-12-17 au 2026-12-20",
-   "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
-   "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
-   "titres_de_presse": [],
-   "etudes_du_panier": []
-  },
-  {
-   "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
-   "phase": "avant",
-   "dans_jours": 14,
-   "dates": "du 2026-12-25 au 2026-12-31",
-   "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
-   "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
-   "titres_de_presse": [],
-   "etudes_du_panier": []
-  },
-  {
-   "rendez_vous": "Minuit du Nouvel An : les réseaux mobiles à l'épreuve",
-   "phase": "avant",
-   "dans_jours": 20,
-   "dates": "du 2026-12-31 au 2027-01-02",
-   "angle": "Tout le monde envoie ses vœux à la même minute : ce que les opérateurs prévoient, et ce qui sature.",
-   "ou_chercher": "Communiqués des opérateurs (Orange, SFR, Bouygues Telecom, Free) sur le trafic du réveillon.",
-   "titres_de_presse": [],
-   "etudes_du_panier": []
-  }
- ]
+  ]
 }
