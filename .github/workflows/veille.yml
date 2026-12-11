@@ -38,6 +38,13 @@ jobs:
         run: |
           python -m sonde veille
           python -m sonde direct
+      - name: Faire partir les notifications programmées dont l'heure est passée
+        # Remplace l'ancien réveil « Notifications programmées » (toutes les 15 min) : même travail, sans minute GitHub en plus.
+        run: |
+          [ -z "$NOTIF_SECRET" ] && exit 0
+          curl -sS -L --post301 --post302 --post303 --max-time 20 -X POST "${SITE_URL%/}/api/file" \
+            -H "Authorization: Bearer $NOTIF_SECRET" -H "Content-Type: application/json" --data '{"action":"tic"}' || true
+        continue-on-error: true
       - name: Enregistrer
         run: |
           git config user.name "sonde-ia-eu"

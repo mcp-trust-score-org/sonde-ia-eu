@@ -4,8 +4,8 @@ name: Notifications programmées
 # (« À venir ») et dont l'heure est passée. Ouvrir le pilotage le fait aussi. GitHub saute parfois un passage :
 # pour l'heure près, un réveil externe (cron-job.org) peut appeler la même adresse.
 on:
-  schedule:
-    - cron: "*/15 * * * *"
+  # Plus d'horaire ici : la veille (toutes les 10 à 20 min) fait déjà partir ce qui est dû, et ouvrir le pilotage aussi.
+  # Ce bouton reste pour un envoi à la main.
   workflow_dispatch: {}
 
 permissions: {}

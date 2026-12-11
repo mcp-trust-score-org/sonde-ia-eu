@@ -1,0 +1,29 @@
+name: Essai du petit robot (ubuntu-slim)
+
+# Un essai, sans rien enregistrer : vérifie que le robot léger « ubuntu-slim » (3 fois moins cher en dépôt privé)
+# sait faire tourner la sonde. À lancer une fois à la main : Actions → « Essai du petit robot » → Run workflow.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  essai:
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Outils présents
+        run: |
+          git --version
+          curl --version | head -1
+          python --version
+          git config user.name "essai" && git config user.email "essai@example.invalid" && git status --short | head -5
+      - name: La sonde démarre
+        run: python -m sonde --help | head -20

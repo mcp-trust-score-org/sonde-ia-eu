@@ -1,0 +1,64 @@
+name: Proposer une alerte
+
+# Une alerte rédigée par la rédaction (par exemple un changement urgent dans Côté fournisseurs).
+# Rien ne part tout seul : l'alerte arrive dans le pilotage, « À valider ».
+# La rédaction l'envoie, la programme ou l'annule depuis là.
+on:
+  workflow_dispatch:
+    inputs:
+      titre:
+        description: "Titre de l'alerte (120 caractères au plus)"
+        required: true
+      texte:
+        description: "Texte de l'alerte (240 caractères au plus)"
+        required: true
+      lien:
+        description: "Page ouverte au clic"
+        required: false
+        default: "/#fournisseurs"
+      destinataires:
+        description: "Qui la reçoit"
+        type: choice
+        options: ["Tous les abonnés", "Alertes Premium seulement"]
+        default: "Tous les abonnés"
+      fournisseurs:
+        description: "Fournisseurs concernés, séparés par des virgules (ex. openai, mistral). Ceux qui les suivent la reçoivent aussi."
+        required: false
+        default: ""
+
+permissions: {}
+
+jobs:
+  proposer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Envoyer l'alerte dans le pilotage (À valider)
+        env:
+          SITE_URL: https://www.iris-club-media.com
+          NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
+          TITRE: ${{ inputs.titre }}
+          TEXTE: ${{ inputs.texte }}
+          LIEN: ${{ inputs.lien }}
+          DESTINATAIRES: ${{ inputs.destinataires }}
+          FOURNISSEURS: ${{ inputs.fournisseurs }}
+        run: |
+          if [ -z "$NOTIF_SECRET" ]; then echo "::error::NOTIF_SECRET absent."; exit 1; fi
+          python3 - <<'PY' > alerte.json
+          import json, os, re, datetime
+          titre = os.environ["TITRE"].strip()[:120]
+          texte = os.environ["TEXTE"].strip()[:240]
+          lien = os.environ.get("LIEN", "").strip() or "/#fournisseurs"
+          sujet = "alertes" if os.environ.get("DESTINATAIRES", "").startswith("Alertes") else "articles"
+          fournisseurs = [f.strip().lower() for f in os.environ.get("FOURNISSEURS", "").split(",") if f.strip()]
+          jour = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d-%H%M")
+          cle = "alerte-" + jour + "-" + re.sub(r"[^a-z0-9]+", "-", titre.lower())[:50].strip("-")
+          print(json.dumps({"action": "proposer", "item": {"cle": cle, "type": "autre", "titre": titre, "texte": texte,
+                            "url": lien, "sujet": sujet, "fournisseurs": fournisseurs}}, ensure_ascii=False))
+          PY
+          cat alerte.json
+          REPONSE=$(curl -sS -L --post301 --post302 --post303 --fail-with-body -X POST "${SITE_URL%/}/api/file" \
+            -H "Authorization: Bearer $NOTIF_SECRET" -H "Content-Type: application/json" \
+            --data @alerte.json) || { echo "::error::Le site n'a pas accepté l'alerte : $REPONSE"; exit 1; }
+          echo "Réponse du site : $REPONSE"
+          echo "L'alerte attend dans le pilotage, « À valider »."
