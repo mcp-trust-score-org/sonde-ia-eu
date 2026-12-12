@@ -1,12 +1,13 @@
 {
- "genere_le": "2026-12-12T07:22:14+00:00",
+ "genere_le": "2026-12-12T08:22:17+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
    "etat": "ok"
   },
   "Meteoalarm": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: flux injoignables : FR : HTTPStatusError, DE : HTTPStatusError"
   },
   "CERT-FR": {
    "etat": "ok"
