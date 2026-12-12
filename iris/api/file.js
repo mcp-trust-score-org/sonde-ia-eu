@@ -7,6 +7,7 @@
 //   POST { action: "signaler", titre, texte, url, elements? } → prévient SEULEMENT la rédaction sur ses appareils
 //        (sujet « redaction »). Avec `elements` (la veille du mercato a trouvé des candidats), ils sont rangés dans la
 //        boîte « Veille » du pilotage, où ils restent jusqu'à ce que la rédaction les retienne ou les écarte.
+//   (« proposer » marche aussi avec la clé de pilotage : le formulaire « Nouvelle alerte » du pilotage.)
 //   GET ?boite=1 → { boite } : les choix de la rédaction, relus par la veille du mercato à chaque passage.
 //   POST { action: "tic" } → envoie ce qui était programmé et dont l'heure est passée (appelé toutes les 15 min).
 // Depuis le pilotage (clé PILOTAGE_CLE) :
@@ -120,7 +121,7 @@ module.exports = async (req, res) => {
     }
 
     if (c.action === "proposer") {
-      if (!github) return res.status(401).json({ erreur: "Réservé à GitHub." });
+      // GitHub (mercato, point du vendredi, « Proposer une alerte ») ou la rédaction elle-même (« Nouvelle alerte » du pilotage).
       const x = c.item || {};
       const id = String(x.cle || crypto.randomUUID()).replace(/[^a-z0-9-]/gi, "-").slice(0, 100);
       if (await stockage.commande("HEXISTS", FILE, id)) return res.status(200).json({ ok: true, deja: true });
@@ -129,6 +130,7 @@ module.exports = async (req, res) => {
         equipes: Array.isArray(x.equipes) ? x.equipes.slice(0, 20).map((e) => String(e).slice(0, 40)) : [],
         details: x.details || null, etat: "a_valider", cree_le: new Date().toISOString() };
       await garder(it);
+      if (!github) return res.status(200).json({ ok: true, id });   // écrite depuis le pilotage : inutile de la prévenir
       // La rédaction est prévenue sur son téléphone (rappels de pilotage activés).
       const court = it.titre.replace(/^Le mercato de l'IA · /, "");
       await envoyer({ titre: `À valider · ${TYPES[it.type]}`, texte: `${court}. Envoyer, programmer ou annuler dans le pilotage.`,
