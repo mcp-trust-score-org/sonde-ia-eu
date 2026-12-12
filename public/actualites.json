@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-12T09:22:19+00:00",
+ "genere_le": "2026-12-12T10:22:09+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -7,7 +7,7 @@
   },
   "Meteoalarm": {
    "etat": "erreur",
-   "raison": "ValueError: flux injoignables : FR : ConnectTimeout, DE : ConnectTimeout"
+   "raison": "ValueError: flux injoignables : FR : HTTPStatusError, DE : HTTPStatusError"
   },
   "CERT-FR": {
    "etat": "ok"
@@ -17,7 +17,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -284,14 +285,5 @@
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg"
   }
- ],
- "tri_presse": {
-  "articles": 0,
-  "sans_acteur": 0,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
