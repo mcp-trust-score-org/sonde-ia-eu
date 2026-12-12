@@ -388,7 +388,7 @@ def controler(article: dict, rubrique: str, fiche: dict | None = None, contexte:
         alertes.append("Le texte doit se terminer par une question au lecteur.")
     chiffres = re.findall(r"\d+(?:[.,]\d+)?", re.sub(r"\b(19|20)\d{2}\b", "", corps))
     if len(chiffres) > 3:
-        alertes.append(f"Trop de chiffres dans le texte ({len(chiffres)}) : en garder 3 au plus, le détail va dans l'encadré Premium.")
+        alertes.append(f"Trop de chiffres dans le texte ({len(chiffres)}) : en garder 3 au plus, le détail va dans l'encadré Pro.")
     if not [s for s in article.get("sources") or [] if s.get("url")]:
         alertes.append("Aucune source avec un lien.")
     alertes += controler_essentiel(article.get("une_mini") or {})
