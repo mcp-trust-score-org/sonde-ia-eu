@@ -28,22 +28,22 @@ Chaque `git push` redéploie le site.
 | À la une | `/#une` | Tous | Les événements inattendus qui révèlent notre dépendance à la technologie. Deux éditions (Jeu. / Ven.) |
 | Tous connectés | `/#vies` | Tous | L'édition grand public |
 | Le Détour | `/#detour` | Tous | Sélection d'articles d'autres médias + série « 24 h chez… » |
-| Ma Météo | `/#meteo` | Premium | Carte des fournisseurs, piliers, dispo vs SLA, signaux |
-| Alertes | `/#alertes` | Premium | Un fait, une conséquence, un bouton |
-| Indicateurs | `/#indicateurs` | Premium | Performance · Conformité · Avoirs |
-| Rapports | `/#rapports` | Premium | Dossiers DORA, NIS2, réclamation SLA |
-| Talk to my data | bouton de la barre | Premium | Démo de questions en langage naturel |
+| Ma Météo | `/#meteo` | Pro | Carte des fournisseurs, piliers, dispo vs SLA, signaux |
+| Alertes | `/#alertes` | Pro | Un fait, une conséquence, un bouton |
+| Indicateurs | `/#indicateurs` | Pro | Performance · Conformité · Avoirs |
+| Rapports | `/#rapports` | Pro | Dossiers DORA, NIS2, réclamation SLA |
+| Talk to my data | bouton de la barre | Pro | Démo de questions en langage naturel |
 | Articles | `/#article-<id>` | Tous | Le fait inattendu → La conséquence technologique → La dépendance révélée (ou « Et vous ? ») |
 
 Les encarts « Les articles les plus lus » sont sur À la une et Tous connectés.
 
-### Standard / Premium
+### Standard / Pro
 
-Un sélecteur **Standard / Premium** dans la barre sert à la démo.
-- **Standard** : aucune donnée sur les fournisseurs du lecteur. La une parle de « La dépendance » et l'encadré d'impact invite à passer Premium.
-- **Premium** : la une affiche « Chez vous » et l'encadré « Quel impact chez moi ? » montre les vrais chiffres.
+Un sélecteur **Standard / Pro** dans la barre sert à la démo.
+- **Standard** : aucune donnée sur les fournisseurs du lecteur. La une parle de « La dépendance » et l'encadré d'impact invite à passer Pro.
+- **Pro** : la une affiche « Chez vous » et l'encadré « Quel impact chez moi ? » montre les vrais chiffres.
 
-Dans le vrai produit, ce sélecteur disparaît : c'est le compte connecté qui décide, et les onglets Premium sont protégés par une connexion.
+Dans le vrai produit, ce sélecteur disparaît : c'est le compte connecté qui décide, et les onglets Pro sont protégés par une connexion.
 
 ## Structure
 

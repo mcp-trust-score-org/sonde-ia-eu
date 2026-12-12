@@ -118,8 +118,8 @@ const ARTICLES = {
 const TAG_LABELS = { confirme: "Confirmé", probable: "Probable", possible: "Possible", non: "Aucune anomalie" };
 
 /* ---------- En bas d'un article : les fournisseurs suivis par Iris qu'il mentionne ----------
-   Premium : leur état mesuré et un accès direct à Ma Météo, Alertes et Indicateurs.
-   Standard : la même proposition, avec l'invitation à passer en Premium. */
+   Pro : leur état mesuré et un accès direct à Ma Météo, Alertes et Indicateurs.
+   Standard : la même proposition, avec l'invitation à passer en Pro. */
 const RAPPEL = "À titre indicatif : mesures externes et automatisées, à vérifier avec votre équipe informatique et vos fournisseurs.";
 const LIENS_PREMIUM = `<a href="#meteo" class="btn btn-yellow">Ma Météo →</a><a href="#alertes" class="btn btn-outline">Alertes</a><a href="#indicateurs" class="btn btn-outline">Indicateurs</a>`;
 const SUIVIS = [
@@ -151,8 +151,8 @@ function suiviFournisseurs(a) {
     standard: `<section class="impact impact-teaser" data-plan="standard">
         <p class="impact-kicker">Suivre ${noms}</p>
         <h2>${cites.length > 1 ? "Ces fournisseurs sont suivis" : "Ce fournisseur est suivi"} heure par heure par Iris</h2>
-        <p class="teaser-txt">Avec Iris Premium : ${cites.length > 1 ? "leur" : "sa"} météo en direct, ${cites.length > 1 ? "leurs" : "ses"} alertes de panne et de lenteur, ${cites.length > 1 ? "leurs" : "ses"} engagements de disponibilité tenus ou non, et les preuves.</p>
-        <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="premium">★ Passer en Premium</button></div>
+        <p class="teaser-txt">Avec Iris Pro : ${cites.length > 1 ? "leur" : "sa"} météo en direct, ${cites.length > 1 ? "leurs" : "ses"} alertes de panne et de lenteur, ${cites.length > 1 ? "leurs" : "ses"} engagements de disponibilité tenus ou non, et les preuves.</p>
+        <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="premium">★ Passer en Pro</button></div>
       </section>`,
   };
 }
@@ -268,8 +268,8 @@ function renderArticle(id) {
       ${suivi ? suivi.standard : `<section class="impact impact-teaser" data-plan="standard">
         <p class="impact-kicker">Ce que la sonde a mesuré</p>
         <h2>Les fournisseurs d'IA étaient-ils touchés ?</h2>
-        <p class="teaser-txt">Avec Iris Premium, vous suivez heure par heure les fournisseurs d'IA européens mesurés par notre sonde : pannes, lenteurs, engagements tenus ou non, avec les preuves.</p>
-        <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="premium">★ Passer en Premium</button></div>
+        <p class="teaser-txt">Avec Iris Pro, vous suivez heure par heure les fournisseurs d'IA européens mesurés par notre sonde : pannes, lenteurs, engagements tenus ou non, avec les preuves.</p>
+        <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="premium">★ Passer en Pro</button></div>
       </section>`}
       ${suivi ? suivi.premium : ""}
       ${srcHtml}`;
@@ -398,11 +398,11 @@ renderExternal();
 
 /* ---------- Type de compte (démo) ----------
    Standard : pas de données fournisseurs, donc aucune affirmation « chez vous ».
-   Premium : Ma Météo activée, le lecteur voit l'impact chez lui. */
+   Pro : Ma Météo activée, le lecteur voit l'impact chez lui. */
 function setPlan(plan) {
   document.body.dataset.plan = plan;
   document.querySelectorAll("[data-set-plan]").forEach((b) => b.classList.toggle("on", b.dataset.setPlan === plan && b.closest(".plan-switch")));
-  document.querySelectorAll("[data-offre-nom]").forEach((n) => { n.textContent = { standard: "Standard", plus: "Membre", premium: "Premium" }[plan] || plan; });
+  document.querySelectorAll("[data-offre-nom]").forEach((n) => { n.textContent = { standard: "Standard", plus: "Membre", premium: "Pro" }[plan] || plan; });
   try { localStorage.setItem("iris-plan", plan); } catch (e) {}
 }
 // « Mon offre » : un menu qui s'ouvre sous le bouton (version démo, en attendant le vrai abonnement).
@@ -910,7 +910,7 @@ document.addEventListener("click", (e) => {
   if (t) toast(t.dataset.toast);
 });
 
-/* ---------- Le tiroir : « Chercher » (gratuit) et « Demander à Iris » (Talk to IRIS' data, Premium) ---------- */
+/* ---------- Le tiroir : « Chercher » (gratuit) et « Demander à Iris » (Talk to IRIS' data, Pro) ---------- */
 const drawer = document.getElementById("drawer");
 const scrim = document.querySelector(".scrim");
 function onglet(nom) {
@@ -1296,7 +1296,7 @@ frais("publies.json")
   const installe = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone;
 
   const test = panneau.querySelector("[data-push-test]");
-  const options = [...panneau.querySelectorAll("[data-push-sujet]")];   // « plus » (Le Récit de la semaine, abonnement Membre), « alertes » (Premium)
+  const options = [...panneau.querySelectorAll("[data-push-sujet]")];   // « plus » (Le Récit de la semaine, abonnement Membre), « alertes » (Pro)
   bouton.addEventListener("click", (e) => {
     e.stopPropagation();
     panneau.hidden = !panneau.hidden;
@@ -1393,7 +1393,7 @@ frais("publies.json")
     }
   });
 
-  const NOMS_SUJETS = { plus: "Le Récit de la semaine", alertes: "alertes Premium", redaction: "rappels de rédaction" };
+  const NOMS_SUJETS = { plus: "Le Récit de la semaine", alertes: "alertes Pro", redaction: "rappels de rédaction" };
   // « M'envoyer un test » : le site envoie une notification à ce téléphone seul et dit ce qu'il a enregistré.
   if (test) test.addEventListener("click", async () => {
     const abo = enregistrement && await enregistrement.pushManager.getSubscription();
@@ -1666,7 +1666,7 @@ function diapositivesEssentiel() {
   const nouveau = (x) => String(x.publie_le || (x.date ? x.date + "T23:59:59" : "")) > depuis;
   const d = [];
   const m = IRIS_METEO;
-  if (m && (m.fournisseurs || []).length && document.body.dataset.plan === "premium") {   // Ma Météo est réservée à Premium
+  if (m && (m.fournisseurs || []).length && document.body.dataset.plan === "premium") {   // Ma Météo est réservée à Pro
     const recente = Date.now() - new Date(m.genere_le) < 3 * 3600e3;
     d.push({ type: "meteo", kicker: "La météo des IA", titre: recente ? (m.phrase || "La météo du jour") : "Pas de mesure récente",
       lignes: m.fournisseurs.map((f) => [f.nom_court || f.nom, recente ? (METEO_MOT[f.etat] || "Pas de mesure.").replace(/\.$/, "") : "pas de mesure récente"]),
@@ -1684,10 +1684,10 @@ function diapositivesEssentiel() {
   const abonne = document.body.dataset.plan !== "standard";
   const ms = (P.meteo_semaine || [])[0];
   if (ms && String(ms.id || ms.au || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Le Récit de la semaine · La météo", img: ms.image,
-    titre: ms.titre, texte: abonne ? ms.chapo : "Réservé aux membres et aux abonnés Premium.", lien: abonne ? "#plus-meteo" : "#plus", libelle: abonne ? "Lire la météo" : "Découvrir Le Récit de la semaine" });
+    titre: ms.titre, texte: abonne ? ms.chapo : "Réservé aux membres et aux abonnés Pro.", lien: abonne ? "#plus-meteo" : "#plus", libelle: abonne ? "Lire la météo" : "Découvrir Le Récit de la semaine" });
   const es = (P.et_si || [])[0];
   if (es && String(es.publie_le || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Le Récit de la semaine · Et si… ?", img: es.image,
-    titre: es.question, texte: abonne ? (es.en_bref || []).slice(0, 2).map((x) => (x && x.texte) || x).join(" ") : "Réservé aux membres et aux abonnés Premium.", lien: abonne ? `#plus-etsi-${es.id}` : "#plus", libelle: abonne ? "Lire l'analyse" : "Découvrir Le Récit de la semaine" });
+    titre: es.question, texte: abonne ? (es.en_bref || []).slice(0, 2).map((x) => (x && x.texte) || x).join(" ") : "Réservé aux membres et aux abonnés Pro.", lien: abonne ? `#plus-etsi-${es.id}` : "#plus", libelle: abonne ? "Lire l'analyse" : "Découvrir Le Récit de la semaine" });
   if (d.every((x) => x.type === "meteo")) d.push({ type: "rien", titre: "Rien de neuf depuis votre dernière visite.", texte: "Iris publie quand il y a quelque chose à dire. Revenez demain matin." });
   const rs = [...(pub.tous_connectes || [])].filter((a) => a.reflexe_semaine).sort((x, y) => String(y.date || "").localeCompare(String(x.date || "")))[0];
   d.push({ type: "fin", titre: "Vous êtes à jour.", texte: rs ? `Le réflexe de la semaine : <b>${echapE(rs.reflexe_semaine.titre)}.</b> ${echapE(rs.reflexe_semaine.texte)}` : "L'essentiel d'Iris en 2 minutes, chaque jour." });
@@ -2263,7 +2263,7 @@ function rendreBarre(d, jour = new Date()) {
 
 /* ---------- Le point mercato du vendredi et le vote des lecteurs ----------
    « Vous auriez fait le même choix ? » : Oui / Non, un vote par appareil (on peut changer d'avis).
-   Les résultats (en pour cent, sans nombre de votes ni dates) sont réservés à l'Iris Club (Membre, Premium)
+   Les résultats (en pour cent, sans nombre de votes ni dates) sont réservés à l'Iris Club (Membre, Pro)
    et n'apparaissent qu'une fois assez de votes réunis (seuil côté serveur, /api/vote). */
 function deLaSemaine(d, jour = new Date()) {
   const fin = jour.toISOString().slice(0, 10);
@@ -2309,7 +2309,7 @@ function rendrePoint(d, resultats) {
           <div class="pv-resultats" data-acces="plus">${barreResultat(resultats[id])}</div>
           <div class="pv-verrou" data-acces="sans-plus">
             <div class="pv-flou" aria-hidden="true"><div class="pv-chiffres"><b>00 %</b><b>00 %</b></div><div class="pv-barre"><i style="width:58%"></i></div></div>
-            <p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Les résultats sont réservés à l'Iris Club (Membre et Premium).</p>
+            <p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Les résultats sont réservés à l'Iris Club (Membre et Pro).</p>
           </div>
         </div>
         ${partagerCarte(x)}
@@ -2746,14 +2746,14 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       <div class="pf-tete">
         <div class="pf-initiales" aria-hidden="true">${esc(initiales)}</div>
         <div>
-          <span class="pf-badge">${abonne ? `Iris Club · ${premium ? "Premium" : "Membre"}` : "Lecteur Standard"}</span>
+          <span class="pf-badge">${abonne ? `Iris Club · ${premium ? "Pro" : "Membre"}` : "Lecteur Standard"}</span>
           <h1 class="pf-nom">${esc(moi.nom || "Mon profil")}</h1>
           <p class="pf-depuis">${abonne && moi.depuis ? `Membre depuis ${esc(moi.depuis)}` : "Version de démonstration : le compte et le paiement arrivent bientôt."}</p>
         </div>
       </div>
 
       <h2 class="pf-h2">Ma formule</h2>
-      <div class="pf-formules">${formule("plus", "Membre", "Le Récit de la semaine")}${formule("premium", "Premium", "La version pro")}</div>
+      <div class="pf-formules">${formule("plus", "Membre", "Le Récit de la semaine")}${formule("premium", "Pro", "Le bon rapport, au bon moment")}</div>
       <ul class="pf-inclus">${INCLUS.map(([t, niveau]) => {
         const ok = abonne && (niveau === "plus" || premium);
         return `<li class="${ok ? "ok" : ""}"><i aria-hidden="true">${ok ? "✓" : "—"}</i>${t}</li>`;
@@ -2858,7 +2858,7 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
     rendre();
   });
   el.addEventListener("submit", (e) => e.preventDefault());
-  // S'abonner depuis un bouton « Devenir Membre / Passer en Premium » : on arrive sur son profil, avec un mot d'accueil.
+  // S'abonner depuis un bouton « Devenir Membre / Passer en Pro » : on arrive sur son profil, avec un mot d'accueil.
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-set-plan]");
     if (!b || b.closest(".plan-switch") || b.dataset.setPlan === "standard" || document.body.dataset.plan !== "standard") return;
