@@ -1,6 +1,6 @@
 # Dossier de surveillance – IONOS AI Model Hub
 
-Période : 2026-11-15 → 2026-12-11 · généré le 2026-12-11 20:17 UTC
+Période : 2026-11-15 → 2026-12-12 · généré le 2026-12-12 04:48 UTC
 
 > Ce dossier rassemble des mesures externes indépendantes. Il aide à documenter la surveillance d'un prestataire TIC ; il ne constitue ni une évaluation des risques de l'entité, ni un audit, ni un avis juridique. Les correspondances réglementaires sont indicatives.
 
@@ -30,7 +30,7 @@ Aucune mesure sur la période.
 
 ## 2. Chemin réseau observé
 
-**Constat au 2026-12-11 : Entrées réseau opérées et localisées dans l'UE/EEE**
+**Constat au 2026-12-12 : Entrées réseau opérées et localisées dans l'UE/EEE**
 
 - Toutes les entrées réseau observées sont opérées et localisées dans l'UE/EEE
 

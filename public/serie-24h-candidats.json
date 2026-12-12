@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-11T20:19:38+00:00",
+ "genere_le": "2026-12-12T04:49:31+00:00",
  "chaines": {
   "@aiDotEngineer": "UCLKPca3kwwd-B59HNr-_lvA",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg",
@@ -11,9 +11,9 @@
  "flux": {
   "AI Engineer (conférences)": "ok (15)",
   "Y Combinator": "ok (11)",
-  "AWS Events": "ok (15)",
+  "AWS Events": "erreur (HTTPStatusError)",
   "Google Cloud Tech": "ok (15)",
-  "VivaTech": "ok (0)",
+  "VivaTech": "erreur (HTTPStatusError)",
   "Mistral AI": "ok (0)",
   "Le Monde Informatique": "ok (50)",
   "Silicon.fr": "erreur (HTTPStatusError)",
@@ -40,18 +40,18 @@
   "404 Media": "ok (15)",
   "Ars Technica": "ok (20)",
   "The Register": "ok (50)",
-  "franceinfo": "ok (32)",
+  "franceinfo": "ok (25)",
   "IT for Business": "ok (10)",
   "Ouest-France": "ok (10)",
   "Le Monde du Droit": "erreur (ParseError)",
   "CNIL": "ok (7)",
   "Clubic": "ok (50)",
   "ActuIA": "ok (15)",
-  "Les Numériques": "ok (16)",
+  "Les Numériques": "ok (17)",
   "CNRS Le journal": "ok (7)",
   "franceinfo Culture": "ok (19)",
   "20 Minutes": "ok (29)",
-  "Le Monde": "ok (16)",
+  "Le Monde": "ok (14)",
   "France 24": "ok (24)",
   "BBC News": "ok (30)"
  },
@@ -64,51 +64,6 @@
   "Mistral AI"
  ],
  "candidats": [
-  {
-   "media": "AWS Events",
-   "titre": "Build, run, and improve: inside a production AI inference platform (sponsored by Baseten)",
-   "url": "https://www.youtube.com/watch?v=P7nkxPR_WLo",
-   "date": "2026-12-10T23:09+00:00",
-   "resume": "Getting a model to work is the easy part. Keeping it fast, cheap, and reliable in production is the hard part. Sai Maddali, Product Manager at Baseten, walks through the platform behind some of the highest-volume inference workloads running today: how GPU capacity is sourced and managed across clouds, how runtimes are tuned per workload, and how dedicated inference, model APIs, and training sit on",
-   "langue": "anglais",
-   "video": true,
-   "type": "une journée",
-   "suivie": null,
-   "score": 4,
-   "alertes": [],
-   "nouveau": false,
-   "vu_le": "2026-12-11T04:50+00:00"
-  },
-  {
-   "media": "AWS Events",
-   "titre": "Benchmarking Bedrock knowledge bases for agents in production (sponsored by Braintrust)",
-   "url": "https://www.youtube.com/watch?v=FWoBgT2Jbzs",
-   "date": "2026-12-10T23:14+00:00",
-   "resume": "In this talk, we’ll walk through an independent eval of Amazon Bedrock Knowledge Bases, which manages the ingestion, parsing, and retrieval steps in a RAG application. In the first half, we’ll cover our methodology, including how we developed a dataset that queries documents such as tickets, wiki pages, and product docs, and what we decided to score: latency, cost, relevance, and citation support.",
-   "langue": "anglais",
-   "video": true,
-   "type": "récit d'entreprise",
-   "suivie": null,
-   "score": 3,
-   "alertes": [],
-   "nouveau": false,
-   "vu_le": "2026-12-11T04:50+00:00"
-  },
-  {
-   "media": "AWS Events",
-   "titre": "Your Agent Is in Production. Can You Explain What It Did? (sponsored by Datadog)",
-   "url": "https://www.youtube.com/watch?v=nHTMb8Dt0mo",
-   "date": "2026-12-10T00:21+00:00",
-   "resume": "Your team shipped an agent to production last quarter. It works, mostly. When it doesn't, nobody can explain why. This session covers what changes when non-deterministic systems enter your stack: which signals actually matter for agentic workloads, how to trace a multi-step agent across tools and models, and where AI agents can safely take action in your own operations. Live examples from Datadog ",
-   "langue": "anglais",
-   "video": true,
-   "type": "récit d'entreprise",
-   "suivie": null,
-   "score": 3,
-   "alertes": [],
-   "nouveau": false,
-   "vu_le": "2026-12-10T04:51+00:00"
-  },
   {
    "media": "The Register",
    "titre": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
@@ -123,7 +78,7 @@
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-11T20:19+00:00"
   },
   {
@@ -140,7 +95,7 @@
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-11T20:19+00:00"
   },
   {
@@ -157,7 +112,7 @@
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-11T20:19+00:00"
   },
   {
@@ -178,21 +133,22 @@
    "vu_le": "2026-12-11T04:50+00:00"
   },
   {
-   "media": "TechCrunch (IA)",
-   "titre": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "date": "2026-12-09T21:17+00:00",
-   "resume": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "media": "OpenAI",
+   "titre": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "date": "2026-12-11T00:00+00:00",
+   "resume": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
    "langue": "anglais",
    "video": false,
-   "type": "une journée",
+   "type": "récit d'entreprise",
    "suivie": null,
-   "score": 2,
+   "score": 0,
    "alertes": [
+    "Raconté par OpenAI, le fournisseur lui-même : à recouper avec la presse ou l'entreprise.",
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": false,
-   "vu_le": "2026-12-10T04:51+00:00"
+   "nouveau": true,
+   "vu_le": "2026-12-12T04:49+00:00"
   }
  ]
 }

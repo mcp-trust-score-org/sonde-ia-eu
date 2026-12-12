@@ -1,6 +1,6 @@
 # Les fournisseurs d'IA européens à l'épreuve de DORA
 
-*Brouillon généré automatiquement le 11/12/2026. Période mesurée : 2026-11-15 → 2026-12-11. 823 appels mesurés, 4 hébergeur(s).*
+*Brouillon généré automatiquement le 12/12/2026. Période mesurée : 2026-11-15 → 2026-12-12. 845 appels mesurés, 4 hébergeur(s).*
 
 > À relire avant publication. Les chiffres viennent des mesures ; les passages [À COMMENTER] sont à écrire.
 
@@ -16,9 +16,9 @@ Les entités financières européennes doivent surveiller en continu leurs prest
 
 | Hébergeur | Modèle | Disponibilité | Plus longue série d'échecs | Offre mesurée |
 |---|---|---|---|---|
-| OVHcloud AI Endpoints | gpt-oss-120b | 88.69 % | 1 h | anonyme |
-| OVHcloud AI Endpoints | llama-3.3-70b | 97.77 % | 1 h | anonyme |
-| OVHcloud AI Endpoints | mistral-small-3.2 | 99.29 % | 1 h | anonyme |
+| OVHcloud AI Endpoints | gpt-oss-120b | 88.61 % | 1 h | anonyme |
+| OVHcloud AI Endpoints | llama-3.3-70b | 97.46 % | 1 h | anonyme |
+| OVHcloud AI Endpoints | mistral-small-3.2 | 99.31 % | 1 h | anonyme |
 
 [À COMMENTER]
 
