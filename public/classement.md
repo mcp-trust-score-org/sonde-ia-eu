@@ -12,15 +12,15 @@ Erreurs : ovhcloud (anonyme) – réponse vide (15) ; ovhcloud (anonyme) – HTT
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 132 | 97.7 % | 702 ms / 1153 ms | 947 ms | 58.5 | 90.7 % | – |
+| 1 | ovhcloud (anonyme) | 132 | 97 % | 703 ms / 1154 ms | 958 ms | 58.1 | 90.6 % | – |
 
-Erreurs : ovhcloud (anonyme) – réponse vide (2) ; ovhcloud (anonyme) – HTTP 500: {"error":{"code":null,"message":"Something happene (1)
+Erreurs : ovhcloud (anonyme) – réponse vide (3) ; ovhcloud (anonyme) – HTTP 500: {"error":{"code":null,"message":"Something happene (1)
 
 ## mistral-small-3.2
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 139 | 98.6 % | 312 ms / 34533 ms | 680 ms | 50.5 | 78.8 % | – |
+| 1 | ovhcloud (anonyme) | 139 | 98.6 % | 312 ms / 34533 ms | 680 ms | 50.1 | 78.8 % | – |
 
 Erreurs : ovhcloud (anonyme) – HTTP 500: {"error":{"code":null,"message":"Something happene (1) ; ovhcloud (anonyme) – HTTP 504:  (1)
 
