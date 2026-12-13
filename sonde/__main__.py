@@ -211,6 +211,7 @@ def main(argv: list[str] | None = None) -> int:
 
     pn = sous.add_parser("plus-notifier", help="prévenir les abonnés du Récit de la semaine des nouveautés de iris/plus.json")
     pn.add_argument("--avant", required=True, help="la version précédente de iris/plus.json")
+    pn.add_argument("--renvoyer", action="store_true", help="renvoyer la dernière météo (et le dernier « Et si… ? » s'il est plus récent)")
     r = sous.add_parser("rapport", help="produire le classement")
     r.add_argument("--donnees", type=Path, default=RACINE / "data")
     r.add_argument("--sortie", type=Path, default=RACINE / "public")
@@ -331,9 +332,17 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.commande == "plus-notifier":
         from .plus import notifier_nouveautes
-        envoyes = notifier_nouveautes(Path(args.avant), RACINE / "iris" / "plus.json")
-        print(f"  Le Récit de la semaine : {len(envoyes)} notification(s) envoyée(s). " + " · ".join(envoyes))
-        return 0
+        from .plus import nouveautes, _lire
+        avant = Path(args.avant)
+        if args.renvoyer:   # on fait comme si la dernière météo n'existait pas encore
+            d = _lire(RACINE / "iris" / "plus.json") or {}
+            d = dict(d, meteo_semaine=(d.get("meteo_semaine") or [])[1:])
+            avant = Path("/tmp/plus-sans-derniere.json")
+            avant.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+        attendues = nouveautes(_lire(avant), _lire(RACINE / "iris" / "plus.json"))
+        envoyes = notifier_nouveautes(avant, RACINE / "iris" / "plus.json")
+        print(f"  Le Récit de la semaine : {len(envoyes)} notification(s) envoyée(s) sur {len(attendues)}. " + " · ".join(envoyes))
+        return 1 if len(envoyes) < len(attendues) else 0   # un envoi raté se voit en rouge dans Actions
 
     if args.commande == "marches":
         from .marches import collecter

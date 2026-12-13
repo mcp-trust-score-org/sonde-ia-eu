@@ -50,7 +50,7 @@ def notifier_nouveautes(f_avant: Path, f_apres: Path, env: dict | None = None,
         return []
     site = (env.get("SITE_URL") or "https://www.iris-club-media.com").rstrip("/")
     propre = client is None
-    client = client or httpx.Client(timeout=20)
+    client = client or httpx.Client(timeout=20, follow_redirects=True)   # le domaine peut rediriger (www ↔ sans www)
     faits = []
     try:
         for n in a_envoyer:
@@ -58,8 +58,10 @@ def notifier_nouveautes(f_avant: Path, f_apres: Path, env: dict | None = None,
                 r = client.post(f"{site}/api/notifier", headers={"Authorization": f"Bearer {secret}"}, json=n)
                 if r.status_code < 300:
                     faits.append(n["titre"])
-            except httpx.HTTPError:
-                pass
+                else:
+                    print(f"::error::Notification « {n['titre']} » refusée par le site : HTTP {r.status_code} {r.text[:200]}")
+            except httpx.HTTPError as e:
+                print(f"::error::Notification « {n['titre']} » : le site n'a pas répondu ({e}).")
     finally:
         if propre:
             client.close()
