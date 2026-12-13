@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-13 à 06:23 UTC.
+Dernier passage : 2026-12-13 à 11:23 UTC.
 
 ## Côté fournisseurs : à valider
 
@@ -15,7 +15,7 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
    ↳ nouveau sur la page : « gpt-4.1 , gpt-4.1-2025-04-14 »
    ↳ nouveau sur la page : « gpt-4.1-mini , gpt-4.1-mini-2025-04-14 »
    ↳ nouveau sur la page : « In CI, retrieve each model by its exact ID or list models . Check shutdown_date for both your current model and its proposed replacement. If the field is missing, check Upcoming deprecations and Past deprecations . A val »
-   ↳ déjà dans Côté fournisseurs : OpenAI (2026-12-15). Vérifier s'il y a du nouveau.
+   ↳ déjà dans Côté fournisseurs : OpenAI (2027-01-11). Vérifier s'il y a du nouveau.
 4. 2026-12-10 · **fin de service** · Microsoft · Microsoft Azure · retraits de modèles : [Microsoft Azure · retraits de modèles : la page a changé](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule)
    ↳ nouveau sur la page : « gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 »
    ↳ nouveau sur la page : « gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 »
