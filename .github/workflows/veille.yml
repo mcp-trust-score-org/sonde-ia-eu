@@ -33,11 +33,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt opentimestamps-client
       - name: Veille, météo et alertes
         run: |
           python -m sonde veille
           python -m sonde direct
+      - name: Sceller les pannes dès leur détection
+        # Chaque échec réel est recopié dans preuves/incidents/ et envoyé aussitôt à OpenTimestamps ;
+        # les sceaux encore en attente de leur bloc Bitcoin sont complétés au passage.
+        run: python -m sonde sceller
+        continue-on-error: true
       - name: Faire partir les notifications programmées dont l'heure est passée
         # Remplace l'ancien réveil « Notifications programmées » (toutes les 15 min) : même travail, sans minute GitHub en plus.
         run: |
@@ -50,7 +55,7 @@ jobs:
           git config user.name "sonde-ia-eu"
           git config user.email "sonde-ia-eu@users.noreply.github.com"
           python -m sonde site || true   # données des onglets Premium du site (iris/donnees/)
-          git add data public iris/donnees
+          git add data public iris/donnees preuves
           git diff --cached --quiet || git commit -m "Veille $(date -u +%Y-%m-%dT%H:%MZ)"
           # Plusieurs workflows peuvent publier en même temps : on réessaie,
           # et en cas de conflit sur un fichier régénéré, notre version (la plus récente) l'emporte.
