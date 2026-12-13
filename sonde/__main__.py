@@ -7,6 +7,7 @@
     python -m sonde chemin                  # relevé du chemin réseau réel de chaque API
     python -m sonde empreinte               # empreinte quotidienne des modèles
     python -m sonde horodater               # manifeste du jour + ancrage OpenTimestamps
+    python -m sonde sceller                 # sceau immédiat des échecs récents (lancé par la veille)
     python -m sonde dossiers                # un dossier de surveillance par fournisseur
     python -m sonde rapport-public          # brouillon du rapport public
 
@@ -222,6 +223,7 @@ def main(argv: list[str] | None = None) -> int:
     e = sous.add_parser("empreinte", help="prendre l'empreinte des modèles")
     e.add_argument("--fournisseurs", nargs="*", default=None)
     sous.add_parser("horodater", help="manifeste du jour et ancrage OpenTimestamps")
+    sous.add_parser("sceller", help="sceller tout de suite les échecs récents de la veille (OpenTimestamps)")
     d = sous.add_parser("dossiers", help="dossiers de surveillance par fournisseur")
     d.add_argument("--jours", type=int, default=30)
     rp = sous.add_parser("rapport-public", help="brouillon du rapport public")
@@ -413,6 +415,14 @@ def main(argv: list[str] | None = None) -> int:
         for l in lignes:
             etat = "référence" if l["est_reference"] else f"similarité {l['similarite_reference']}"
             print(f"  - {l['fournisseur']} · {l['modele']} : {etat}" + (" · ALERTE changement probable" if l.get("alerte") else ""))
+        return 0
+
+    if args.commande == "sceller":
+        from .horodatage import ancrer, completer_incidents, sceller_incidents
+        for s_ in completer_incidents(preuves):
+            print("  -", s_)
+        m = sceller_incidents(donnees, preuves)
+        print(f"  - {m.relative_to(preuves)} : {ancrer(m)}" if m else "  - aucun nouvel échec à sceller")
         return 0
 
     if args.commande == "horodater":
