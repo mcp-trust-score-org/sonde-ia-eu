@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-12T16:23:41+00:00",
+ "genere_le": "2026-12-13T06:23:41+00:00",
  "pages": {
   "OpenAI · arrêts de modèles": "ok",
   "Anthropic · arrêts de modèles": "ok",
@@ -47,18 +47,18 @@
    "media": "OpenAI · arrêts de modèles",
    "titre": "OpenAI · arrêts de modèles : la page a changé",
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "date": "2026-12-12T06:23+00:00",
+   "date": "2026-12-13T06:23+00:00",
    "etiquette": "fin",
    "fournisseurs": [
     "OpenAI"
    ],
    "lignes": [
-    "Using GPT-6.3",
-    "Persistent reasoning",
-    "Audio understanding",
-    "Video understanding",
-    "Evaluating and tuning GPT-Live conversations with Audio Understanding",
-    "Save the job and file IDs together so you know which files each job used or produced."
+    "In Upcoming deprecations and Past deprecations , look for the exact model ID from your request in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row. You can also check shutdown dates in CI .",
+    "gpt-4o , gpt-4o-2024-08-06 , gpt-4o-2024-11-20",
+    "gpt-4o-mini , gpt-4o-mini-2024-07-18",
+    "gpt-4.1 , gpt-4.1-2025-04-14",
+    "gpt-4.1-mini , gpt-4.1-mini-2025-04-14",
+    "In CI, retrieve each model by its exact ID or list models . Check shutdown_date for both your current model and its proposed replacement. If the field is missing, check Upcoming deprecations and Past deprecations . A value of null means OpenAI hasn’t announced a shutdown date."
    ],
    "score": 4,
    "alertes": [],
