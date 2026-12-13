@@ -1,6 +1,6 @@
 {
  "_regles": "Côté fournisseurs : ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises. Jamais un lancement de produit. Cinq étiquettes : prix, fin (fin de service), donnees, alliance, confiance. date = le jour où le changement s'applique (ou de l'annonce, pour une alliance). Source officielle ou média reconnu, vérifiée par la rédaction. Lu en direct par le site : pas de redéploiement.",
- "mis_a_jour": "2026-12-11",
+ "mis_a_jour": "2026-12-13",
  "annonces": [
   {
    "date": "2027-01-20",
@@ -12,6 +12,18 @@
     "media": "Microsoft Learn, calendrier des retraits de modèles",
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "date": "2026-11-24"
+   }
+  },
+  {
+   "date": "2027-01-11",
+   "etiquette": "fin",
+   "qui": "OpenAI",
+   "fait": "OpenAI arrête le traitement rapide (« fast » et « priority ») pour les clients qui ont choisi de garder leurs données en Europe, sur GPT-5.2, GPT-5.4 et GPT-5.4 mini. Ces modèles restent disponibles en Europe au rythme normal. Pour garder la vitesse, OpenAI renvoie vers ses modèles GPT-6.2.",
+   "pour": "Les entreprises qui ont choisi l'hébergement européen d'OpenAI et payent pour des réponses plus rapides : à partir du 11 janvier, il faudra accepter des réponses plus lentes ou changer de modèle.",
+   "source": {
+    "media": "OpenAI, page des arrêts de modèles",
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "date": "2026-11-18"
    }
   },
   {

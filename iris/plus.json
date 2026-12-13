@@ -2,6 +2,314 @@
  "_lisez_moi": "Contenu d'IRIS Plus, écrit par la rédaction. « meteo_semaine » : une édition par dimanche, la plus récente en premier ; « essentiel » donne les lignes de la carte « L'essentiel tech en un coup d'œil » (icônes : ia, services, securite, reseau, prevision, geste). Les mesures (jours, coupures) sont figées au moment de la publication ; sans elles, le site prend iris/donnees/semaine.json. « et_si » : les articles publiés, le plus récent en premier (il passe en grand). « prochains_et_si » : le programme annoncé (à garder identique à config/et-si.yaml, réglage « programme »). « a_venir » : sujets de la réserve montrés en « Bientôt ».",
  "meteo_semaine": [
   {
+   "id": "2026-12-13",
+   "publie_le": "2026-12-13",
+   "du": "2026-12-07",
+   "au": "2026-12-12",
+   "titre": "Trois fournisseurs au sec, OVHcloud sous les orages.",
+   "chapo": "Mistral, Scaleway et IONOS n'ont pas connu une seule coupure du 7 au 12 décembre. OVHcloud a eu des passages orageux mercredi et jeudi, toujours brefs. Et lundi soir, un ralentissement chez Cloudflare, à Paris.",
+   "temps": [
+    "Côté intelligence artificielle européenne, Mistral, Scaleway et IONOS sont restés au beau fixe toute la semaine : environ 860 mesures chacun, aucun échec.",
+    "OVHcloud a eu une semaine plus agitée. Lundi vers 18 h, puis vendredi vers 3 h du matin, une seule mesure a échoué : moins de dix minutes, puis tout est revenu. Mercredi après-midi, trois passages orageux entre 15 h et 16 h 30 : notre sonde a attendu une réponse qui n'est pas venue à temps, quatre fois en tout. Le plus long a duré une demi-heure, de 16 h à 16 h 30. Jeudi, rebelote : un échec vers 8 h, une coupure d'une vingtaine de minutes entre 10 h 50 et 11 h 10, puis un dernier échec vers 22 h.",
+    "Au total, 10 mesures sur environ 590 ont échoué chez OVHcloud. Nous n'avons pas trouvé d'incident déclaré par OVHcloud pour ces moments-là. Les refus liés à la limite de l'accès gratuit qu'utilise notre sonde ne sont pas comptés : ce ne sont pas des pannes."
+   ],
+   "touche": [
+    {
+     "titre": "Lundi soir, chez Cloudflare, à Paris.",
+     "texte": "Entre 17 h 12 et 19 h 06, Cloudflare a signalé des ralentissements sur une partie de ses « interconnexions » à Paris : les liaisons directes qui relient le réseau de certaines entreprises au sien. Cloudflare ne dit pas qui a été touché. C'est pourtant un maillon discret de beaucoup de services : l'accès à Mistral, par exemple, passe par Cloudflare. Notre sonde n'a vu aucun échec chez Mistral ce soir-là.",
+     "source": {
+      "label": "Cloudflare : page de l'incident (en anglais)",
+      "url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa"
+     },
+     "marque": "Cloudflare"
+    }
+   ],
+   "prevision": "Nous n'avons pas trouvé de maintenance annoncée par les fournisseurs suivis par Iris pour les prochains jours.",
+   "geste": "Si un de vos outils appelle un service d'IA, demandez qu'il réessaie tout seul une fois, après quelques secondes, quand la réponse ne vient pas. Cette semaine, la plupart des échecs chez OVHcloud n'ont duré qu'une mesure : un deuxième essai aurait souvent suffi.",
+   "essentiel": [
+    {
+     "categorie": "IA",
+     "icone": "reseau",
+     "texte": "Mistral, Scaleway et IONOS au beau fixe toute la semaine."
+    },
+    {
+     "categorie": "IA",
+     "icone": "ia",
+     "texte": "OVHcloud : orages mercredi et jeudi, la plus longue coupure a duré 30 minutes."
+    },
+    {
+     "categorie": "Réseau",
+     "icone": "services",
+     "texte": "Lundi soir, ralentissements chez Cloudflare à Paris."
+    },
+    {
+     "categorie": "Prévision",
+     "icone": "prevision",
+     "texte": "Pas de maintenance annoncée trouvée."
+    }
+   ],
+   "coup_doeil": [
+    {
+     "chiffre": "3",
+     "texte": "fournisseurs européens d'IA sur 4 suivis, sans aucune coupure"
+    },
+    {
+     "chiffre": "10",
+     "texte": "mesures en échec chez OVHcloud, sur environ 590"
+    }
+   ],
+   "image": "assets/photos/meteo-semaine.jpg",
+   "mesures": {
+    "jours": [
+     {
+      "date": "2026-12-07",
+      "etat": "averse",
+      "fournisseurs": {
+       "mistral": {
+        "etat": "soleil",
+        "mesures": 143,
+        "echecs": 0
+       },
+       "scaleway": {
+        "etat": "soleil",
+        "mesures": 143,
+        "echecs": 0
+       },
+       "ovhcloud": {
+        "etat": "averse",
+        "mesures": 100,
+        "echecs": 1
+       },
+       "ionos": {
+        "etat": "soleil",
+        "mesures": 143,
+        "echecs": 0
+       }
+      }
+     },
+     {
+      "date": "2026-12-08",
+      "etat": "soleil",
+      "fournisseurs": {
+       "mistral": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       },
+       "scaleway": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       },
+       "ovhcloud": {
+        "etat": "soleil",
+        "mesures": 102,
+        "echecs": 0
+       },
+       "ionos": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       }
+      }
+     },
+     {
+      "date": "2026-12-09",
+      "etat": "orage",
+      "fournisseurs": {
+       "mistral": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       },
+       "scaleway": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       },
+       "ovhcloud": {
+        "etat": "orage",
+        "mesures": 99,
+        "echecs": 4
+       },
+       "ionos": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       }
+      }
+     },
+     {
+      "date": "2026-12-10",
+      "etat": "orage",
+      "fournisseurs": {
+       "mistral": {
+        "etat": "soleil",
+        "mesures": 143,
+        "echecs": 0
+       },
+       "scaleway": {
+        "etat": "soleil",
+        "mesures": 143,
+        "echecs": 0
+       },
+       "ovhcloud": {
+        "etat": "orage",
+        "mesures": 101,
+        "echecs": 4
+       },
+       "ionos": {
+        "etat": "soleil",
+        "mesures": 143,
+        "echecs": 0
+       }
+      }
+     },
+     {
+      "date": "2026-12-11",
+      "etat": "averse",
+      "fournisseurs": {
+       "mistral": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       },
+       "scaleway": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       },
+       "ovhcloud": {
+        "etat": "averse",
+        "mesures": 97,
+        "echecs": 1
+       },
+       "ionos": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       }
+      }
+     },
+     {
+      "date": "2026-12-12",
+      "etat": "soleil",
+      "fournisseurs": {
+       "mistral": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       },
+       "scaleway": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       },
+       "ovhcloud": {
+        "etat": "soleil",
+        "mesures": 93,
+        "echecs": 0
+       },
+       "ionos": {
+        "etat": "soleil",
+        "mesures": 144,
+        "echecs": 0
+       }
+      }
+     }
+    ],
+    "coupures": [
+     {
+      "fournisseur": "ovhcloud",
+      "nom": "OVHcloud",
+      "debut": "2026-12-07T17:01:10+00:00",
+      "mesures_en_echec": 1,
+      "fin": "2026-12-07T17:10:43+00:00",
+      "jour": "2026-12-07",
+      "de": "18 h 01",
+      "a": "18 h 10"
+     },
+     {
+      "fournisseur": "ovhcloud",
+      "nom": "OVHcloud",
+      "debut": "2026-12-09T14:01:06+00:00",
+      "mesures_en_echec": 1,
+      "fin": "2026-12-09T14:10:40+00:00",
+      "jour": "2026-12-09",
+      "de": "15 h 01",
+      "a": "15 h 10"
+     },
+     {
+      "fournisseur": "ovhcloud",
+      "nom": "OVHcloud",
+      "debut": "2026-12-09T14:30:58+00:00",
+      "mesures_en_echec": 1,
+      "fin": "2026-12-09T14:40:45+00:00",
+      "jour": "2026-12-09",
+      "de": "15 h 30",
+      "a": "15 h 40"
+     },
+     {
+      "fournisseur": "ovhcloud",
+      "nom": "OVHcloud",
+      "debut": "2026-12-09T15:01:07+00:00",
+      "mesures_en_echec": 2,
+      "fin": "2026-12-09T15:30:55+00:00",
+      "jour": "2026-12-09",
+      "de": "16 h 01",
+      "a": "16 h 30"
+     },
+     {
+      "fournisseur": "ovhcloud",
+      "nom": "OVHcloud",
+      "debut": "2026-12-10T07:01:08+00:00",
+      "mesures_en_echec": 1,
+      "fin": "2026-12-10T07:10:37+00:00",
+      "jour": "2026-12-10",
+      "de": "8 h 01",
+      "a": "8 h 10"
+     },
+     {
+      "fournisseur": "ovhcloud",
+      "nom": "OVHcloud",
+      "debut": "2026-12-10T09:50:38+00:00",
+      "mesures_en_echec": 2,
+      "fin": "2026-12-10T10:10:39+00:00",
+      "jour": "2026-12-10",
+      "de": "10 h 50",
+      "a": "11 h 10"
+     },
+     {
+      "fournisseur": "ovhcloud",
+      "nom": "OVHcloud",
+      "debut": "2026-12-10T20:50:38+00:00",
+      "mesures_en_echec": 1,
+      "fin": "2026-12-10T21:01:07+00:00",
+      "jour": "2026-12-10",
+      "de": "21 h 50",
+      "a": "22 h 01"
+     },
+     {
+      "fournisseur": "ovhcloud",
+      "nom": "OVHcloud",
+      "debut": "2026-12-11T01:50:36+00:00",
+      "mesures_en_echec": 1,
+      "fin": "2026-12-11T02:01:02+00:00",
+      "jour": "2026-12-11",
+      "de": "2 h 50",
+      "a": "3 h 01"
+     }
+    ],
+    "suivis": {
+     "mistral": "Mistral",
+     "scaleway": "Scaleway",
+     "ovhcloud": "OVHcloud",
+     "ionos": "IONOS"
+    },
+    "methode": "Veille de la sonde Iris, environ une mesure toutes les dix minutes par fournisseur. Une coupure va de la première mesure en échec à la première mesure réussie : elle a pu être plus courte."
+   }
+  },
+  {
    "id": "2026-12-06",
    "publie_le": "2026-12-08",
    "du": "2026-11-30",
