@@ -239,6 +239,27 @@ themes:
       - { nom: Le Monde Emploi,         url: "https://www.lemonde.fr/emploi/rss_full.xml" }             # à confirmer
       - { nom: Le Monde Informatique,   url: "https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml" }
 
+  # Ajout du 13 décembre 2026 : la cible de l'offre Pro (directions des risques et de la conformité, DSI, directions
+  # générales). Ce qui touche la dépendance aux fournisseurs vue par les métiers du risque : DORA, NIS2, risque tiers
+  # (TPRM), contrôle interne, autorités (ANSSI, ACPR, AMF, CNIL, ABE…). Pour À la une et Côté fournisseurs.
+  - id: risques-conformite
+    nom: Risques et conformité
+    rubriques: [une]
+    jours: 10
+    max: 12
+    # Le lien avec la technologie et ses fournisseurs (titre ou résumé)
+    ia: "\\b(ia|ias|intelligence artificielle|ai|cloud|numerique|informatique|tic|logiciels?|prestataires?|fournisseurs?|sous.traitants?|cyber\\w*|donnees|data|saas|hebergeurs?|chatgpt|openai|mistral|microsoft|google|amazon|aws|azure|ovhcloud)\\b"
+    # Le lien avec le risque et la conformité (dans le TITRE)
+    mots: "\\b(dora|nis ?2|tprm|risques? (tiers|operationnels?|fournisseurs?|cyber|numeriques?)|third.party|conformite|compliance|resilience|continuite|pca|plan de continuite|audit\\w*|controle interne|gestion des risques|cartographie des risques|ifaci|acpr|amf|anssi|eba|abe|eiopa|esma|enisa|cnil|ai act|reglement (europeen )?sur l.ia|secnumcloud|cloud act|souverainete|sanctions?|amendes?|mises? en demeure|regulat\\w*|regulateurs?|superviseurs?|supervision|fines?|cyberattaques?|rancongiciels?|ransomware|fuites? de donnees|data breach)\\b"
+    flux:
+      - { nom: ANSSI,                   url: "https://cyber.gouv.fr/actualites/rss/" }                   # vérifié le 13/12
+      - { nom: LeMagIT,                 url: "https://www.lemagit.fr/rss/ContentSyndication.xml" }       # vérifié le 1/12
+      - { nom: Silicon.fr,              url: "https://www.silicon.fr/feed" }                             # vérifié le 1/12
+      - { nom: Le Monde Informatique,   url: "https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml" }
+    # Sans flux RSS : l'ACPR et l'IFACI sont lus dans « À suivre » (plus bas). L'AMF : à ajouter quand on aura son flux
+    # (page https://www.amf-france.org/fr/abonnements-flux-rss). Les cabinets (Big Four…) restent hors des sources
+    # automatiques (voir la charte) : leurs études passent par le panier.
+
 # ---------------------------------------------------------------------------
 # À suivre : des sites de référence sans flux RSS. Chaque matin, on lit leur page d'articles ; les titres apparus
 # depuis 7 jours vont dans les brouillons (section « À suivre »), 🆕 le jour où ils apparaissent.
@@ -251,6 +272,17 @@ a_suivre:
     langue: anglais
     pourquoi: "Classe les modèles (intelligence, prix) et mesure les fournisseurs toutes les 6 h, Mistral compris. Ne mesure ni OVHcloud, ni Scaleway, ni IONOS."
     max: 12
+  # Ajouts du 13 décembre 2026 : les sources des directions des risques et de la conformité (cible de l'offre Pro).
+  - nom: ACPR
+    url: "https://acpr.banque-france.fr/fr/actualites"
+    motif: "/fr/actualites/[a-z0-9-]+"
+    pourquoi: "Le superviseur des banques et des assurances : DORA, risque tiers, cyber. Ne garder que ce qui touche les fournisseurs de technologie."
+    max: 10
+  - nom: IFACI
+    url: "https://www.ifaci.com/actualites/"
+    motif: "/actualites-institutionnelles/[a-z0-9-]+"
+    pourquoi: "L'association des auditeurs et contrôleurs internes : ce que la profession du risque regarde."
+    max: 6
 
 # ---------------------------------------------------------------------------
 # Images : la catégorie de l'article choisit la photo de la banque (iris/assets/photos/).
