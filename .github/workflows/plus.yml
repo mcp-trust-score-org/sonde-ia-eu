@@ -6,6 +6,7 @@ on:
   push:
     branches: [main]
     paths: ["iris/plus.json"]
+  workflow_dispatch:      # bouton « Run workflow » : renvoie la notification de la dernière météo
 
 permissions:
   contents: read
@@ -27,6 +28,10 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Comparer avec la version précédente et prévenir
         run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python -m sonde plus-notifier --avant /dev/null --renvoyer
+            exit $?
+          fi
           git show HEAD~1:iris/plus.json > /tmp/plus-avant.json 2>/dev/null || echo "{}" > /tmp/plus-avant.json
           sleep 90   # le temps que Vercel mette la page en ligne avant que les abonnés cliquent
           python -m sonde plus-notifier --avant /tmp/plus-avant.json
