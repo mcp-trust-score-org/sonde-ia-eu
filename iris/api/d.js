@@ -14,6 +14,8 @@ const PERMIS = [
   [new RegExp(`^dossiers/${NOM}\\.md$`), (c) => c, "text/plain; charset=utf-8", 300],
   [new RegExp(`^preuves/${NOM}\\.json$`), (c) => c, JSON_, 3600],
   [new RegExp(`^preuves/${NOM}\\.json\\.ots$`), (c) => c, "application/octet-stream", 3600],
+  [new RegExp(`^preuves/incidents/${NOM}\\.json$`), (c) => c, JSON_, 300],
+  [new RegExp(`^preuves/incidents/${NOM}\\.json\\.ots$`), (c) => c, "application/octet-stream", 300],
 ];
 
 function regle(chemin) {
