@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T19:22:15+00:00",
+ "genere_le": "2026-12-14T20:22:11+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -124,26 +124,6 @@
     "mistral"
    ],
    "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-bo4qdywxb4v1",
-   "titre": "Cloudflare : Stream Subscription Update Issue",
-   "type": "incident_amont",
-   "debut": "2026-12-07T20:20+00:00",
-   "fin": "2026-12-07T21:01+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1",
-     "titre": "Stream Subscription Update Issue"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
   }
  ],
  "angles_morts_sonde": [
@@ -159,22 +139,6 @@
      "type": "statut_fournisseur",
      "url": "https://stspg.io/63dlnl09zxzw",
      "titre": "Disruption with some GitHub services"
-    }
-   ],
-   "source_auto": "github"
-  },
-  {
-   "id": "github-53t083fsgv4t",
-   "titre": "GitHub : Disruption with GitHub Actions",
-   "type": "incident_amont",
-   "debut": "2026-12-07T19:29+00:00",
-   "fin": "2026-12-07T20:09+00:00",
-   "gravite": "critical",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://stspg.io/cnznxb68y8n8",
-     "titre": "Disruption with GitHub Actions"
     }
    ],
    "source_auto": "github"
