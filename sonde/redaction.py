@@ -1216,6 +1216,14 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
     except OSError:
         deja_urls = set()
     tend["themes_suivis"] = themes_suivis(tend, conf, deja_urls)
+    # Sujets qui montent : repris par plusieurs médias depuis quelques jours, pas encore traités par IRIS.
+    try:
+        from .montee import sujets_qui_montent
+        tend["sujets_qui_montent"] = sujets_qui_montent(tend, _lire(racine / "iris" / "publies.json", {}),
+                                                         jour.date().isoformat())
+    except Exception as e:   # la liste aide la relecture : elle ne doit jamais bloquer les brouillons
+        print(f"  Sujets qui montent : {type(e).__name__}: {e}")
+        tend["sujets_qui_montent"] = []
 
     propre = client is None
     client = client or httpx.Client(timeout=90)
@@ -1364,7 +1372,8 @@ def enregistrer(etat: dict, statut: str) -> dict:
               "serie_24h_pannes": _pannes_24h(etat.get("serie_24h") or {}),
               "themes_suivis": (etat.get("tend") or {}).get("themes_suivis") or [],
               "a_suivre": a_suivre_recents(etat.get("tend") or {}, etat["jour"].date().isoformat()),
-              "rendez_vous": etat.get("rendez_vous") or []}
+              "rendez_vous": etat.get("rendez_vous") or [],
+              "sujets_qui_montent": (etat.get("tend") or {}).get("sujets_qui_montent") or []}
     if etat.get("erreur"):
         sortie["erreur"] = etat["erreur"]
     dossier = etat["racine"] / "redaction" / "propositions"
@@ -1392,6 +1401,8 @@ def en_markdown(s: dict) -> str:
               "Voici ce qui était prêt.", ""]
     if s.get("erreur"):
         l += ["> ⚠ **Erreur pendant la rédaction** (détail en bas de page).", ""]
+    from .montee import en_markdown as montee_md
+    l += montee_md(s.get("sujets_qui_montent") or [])
     for p in s["propositions"]:
         entete = f"## {NOMS[p['rubrique']]}" + (f" · {FORMATS.get(p.get('format'), '')}" if p.get("format") else "")
         if p.get("origine") == "hors_panne":
