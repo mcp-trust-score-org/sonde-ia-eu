@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T07:22:17+00:00",
+ "genere_le": "2026-12-14T08:22:16+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -203,6 +202,12 @@
  ],
  "ecartes_pages_de_statut": [
   {
+   "titre": "Cloudflare : Network Performance Issues in Luoyang Beijiao, China",
+   "debut": "2026-12-14T08:15+00:00",
+   "raison": "localisé hors de nos zones",
+   "url": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg"
+  },
+  {
    "titre": "Cloudflare : Elevated R2 error rates in Eastern North America region",
    "debut": "2026-12-11T16:15+00:00",
    "raison": "service non utilisé par nos fournisseurs",
@@ -280,5 +285,14 @@
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/wwzyc199f9ae"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
