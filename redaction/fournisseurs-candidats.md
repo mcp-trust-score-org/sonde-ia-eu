@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-13 à 16:23 UTC.
+Dernier passage : 2026-12-14 à 06:23 UTC.
 
 ## Côté fournisseurs : à valider
 
@@ -8,13 +8,10 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
 
 1. 2026-12-11 · **prix** · IONOS · ZDNet France : [Hébergement Web : IONOS Plus passe à 1,20 €/mois, mais à quel prix ensuite ?](https://www.zdnet.fr/publicite/hebergement-web-ionos-plus-passe-a-120-e-mois-mais-a-quel-prix-ensuite-509850.htm)
 2. 2026-12-10 · **prix** · OpenAI · Le Monde Informatique : [ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête](https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete)
-3. 2026-12-13 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
-   ↳ nouveau sur la page : « In Upcoming deprecations and Past deprecations , look for the exact model ID from your request in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in  »
-   ↳ nouveau sur la page : « gpt-4o , gpt-4o-2024-08-06 , gpt-4o-2024-11-20 »
-   ↳ nouveau sur la page : « gpt-4o-mini , gpt-4o-mini-2024-07-18 »
-   ↳ nouveau sur la page : « gpt-4.1 , gpt-4.1-2025-04-14 »
-   ↳ nouveau sur la page : « gpt-4.1-mini , gpt-4.1-mini-2025-04-14 »
-   ↳ nouveau sur la page : « In CI, retrieve each model by its exact ID or list models . Check shutdown_date for both your current model and its proposed replacement. If the field is missing, check Upcoming deprecations and Past deprecations . A val »
+3. 2026-12-14 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
+   ↳ nouveau sur la page : « Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, »
+   ↳ nouveau sur la page : « Look for model IDs in your eval assertions, including nested ones. If you replace a grader, check how often the new grader agrees with human labels . Use the same grader and rubric to score saved and new outputs. »
+   ↳ nouveau sur la page : « If you have no saved results or only scores from a different grader, compare the replacement model against your application’s targets. »
    ↳ déjà dans Côté fournisseurs : OpenAI (2027-01-11). Vérifier s'il y a du nouveau.
 4. 2026-12-10 · **fin de service** · Microsoft · Microsoft Azure · retraits de modèles : [Microsoft Azure · retraits de modèles : la page a changé](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule)
    ↳ nouveau sur la page : « gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 »
