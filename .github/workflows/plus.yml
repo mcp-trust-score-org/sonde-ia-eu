@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   prevenir:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim   # robot léger (1 processeur) : 3 fois moins cher en dépôt privé
     timeout-minutes: 5
     env:
       NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}

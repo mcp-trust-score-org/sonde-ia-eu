@@ -48,7 +48,7 @@ concurrency:
 
 jobs:
   publier:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim   # robot léger (1 processeur) : 3 fois moins cher en dépôt privé
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4

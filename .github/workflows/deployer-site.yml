@@ -25,7 +25,7 @@ concurrency:
 
 jobs:
   deployer:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim   # robot léger (1 processeur) : 3 fois moins cher en dépôt privé
     steps:
       - name: Demander à Vercel de mettre le site en ligne
         env:

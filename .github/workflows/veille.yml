@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   veille:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim   # robot léger (1 processeur) : 3 fois moins cher en dépôt privé
     timeout-minutes: 5
     env:
       MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}

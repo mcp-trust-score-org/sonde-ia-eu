@@ -12,7 +12,7 @@ permissions: {}
 
 jobs:
   tic:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim   # robot léger (1 processeur) : 3 fois moins cher en dépôt privé
     steps:
       - name: Envoyer ce qui est dû
         env:
