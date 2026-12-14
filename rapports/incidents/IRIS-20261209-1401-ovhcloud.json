@@ -1,0 +1,233 @@
+{
+ "identifiant": "IRIS-20261209-1401-ovhcloud",
+ "version": "2026-12-14T20:10:16+00:00",
+ "statut": "terminé",
+ "fournisseur": "ovhcloud",
+ "nom": "OVHcloud AI Endpoints",
+ "page_statut": "https://public-cloud.status-ovhcloud.com",
+ "service": "AI Endpoints (mode Base)",
+ "debut": "2026-12-09T14:01:06+00:00",
+ "dernier_echec": "2026-12-09T15:10:38+00:00",
+ "retour": "2026-12-09T15:30:55+00:00",
+ "retour_duree_ms": 1047.1,
+ "duree_min": 90,
+ "plus_longue_min": 30,
+ "echecs": 4,
+ "mesures_pendant": 8,
+ "seuil_min": 120,
+ "seuil_atteint": false,
+ "erreurs": {
+  "délai dépassé": 4
+ },
+ "attaque": false,
+ "modele": "Mistral-Small-3.2-24B-Instruct-2506",
+ "hote": "oai.endpoints.kepler.ai.cloud.ovh.net",
+ "point": "GitHub Actions (région non garantie)",
+ "intervalle_min": 10,
+ "alternatives": [
+  {
+   "fournisseur": "mistral",
+   "mesures": 10,
+   "reussies": 10
+  },
+  {
+   "fournisseur": "scaleway",
+   "mesures": 10,
+   "reussies": 10
+  },
+  {
+   "fournisseur": "ionos",
+   "mesures": 10,
+   "reussies": 10
+  }
+ ],
+ "recurrence": [
+  "2026-12-02T19:50+00:00",
+  "2026-12-04T20:30+00:00",
+  "2026-12-05T02:40+00:00",
+  "2026-12-06T16:00+00:00",
+  "2026-12-07T17:01+00:00"
+ ],
+ "mesures": [
+  {
+   "h": "2026-12-09T13:01:07+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 9296.0,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T13:10:39+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 780.9,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T13:23:25+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"ec0e1454cc387f5527e26958a13",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-09T13:30:52+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 206.5,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T13:40:43+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 834.6,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T13:50:51+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1096.0,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T14:01:06+00:00",
+   "succes": false,
+   "statut_http": null,
+   "erreur": "délai dépassé",
+   "duree_ms": null,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T14:10:40+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 770.1,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T14:26:37+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"8253ec3748b6fa1b7c228840aed",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-09T14:30:58+00:00",
+   "succes": false,
+   "statut_http": null,
+   "erreur": "délai dépassé",
+   "duree_ms": null,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T14:40:45+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1474.1,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T14:50:41+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1038.1,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T15:01:07+00:00",
+   "succes": false,
+   "statut_http": null,
+   "erreur": "délai dépassé",
+   "duree_ms": null,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T15:10:38+00:00",
+   "succes": false,
+   "statut_http": null,
+   "erreur": "délai dépassé",
+   "duree_ms": null,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T15:23:57+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"4d367f548fa7d55b6a472b247da",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-09T15:30:55+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1047.1,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T15:40:47+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1080.9,
+   "compte": true
+  },
+  {
+   "h": "2026-12-09T15:50:39+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1126.3,
+   "compte": true
+  }
+ ],
+ "preuves": {
+  "immediates": [],
+  "quotidiennes": [
+   {
+    "manifeste": "preuves/2026-12-10.json",
+    "sha256": "37979ea649f5ea3a58e4625b6c211194044f18c3390924aa0e0b22f83d2d5825",
+    "lignes": 576,
+    "fichier": "veille/2026-12-09.jsonl",
+    "ots": "preuves/2026-12-10.json.ots",
+    "bitcoin": true
+   }
+  ]
+ },
+ "contrat": {
+  "engagement_pct": 99.5,
+  "periode": "mois",
+  "paliers": [
+   {
+    "sous_pct": 99.5,
+    "avoir_pct": 10
+   },
+   {
+    "sous_pct": 99.0,
+    "avoir_pct": 20
+   },
+   {
+    "sous_pct": 95.0,
+    "avoir_pct": 30
+   }
+  ]
+ },
+ "avertissement": "Ce document ne déclare rien à votre place. Iris apporte les faits mesurés et leurs preuves ; votre entité apporte son impact et sa décision. Il ne qualifie pas juridiquement l'incident et ne remplace ni votre propre surveillance, ni un avis juridique.",
+ "signale": [
+  "cree"
+ ],
+ "cree_le": "2026-12-14T20:10:16+00:00"
+}
