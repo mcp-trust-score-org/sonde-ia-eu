@@ -16,6 +16,8 @@ const PERMIS = [
   [new RegExp(`^preuves/${NOM}\\.json\\.ots$`), (c) => c, "application/octet-stream", 3600],
   [new RegExp(`^preuves/incidents/${NOM}\\.json$`), (c) => c, JSON_, 300],
   [new RegExp(`^preuves/incidents/${NOM}\\.json\\.ots$`), (c) => c, "application/octet-stream", 300],
+  // Brouillons de déclaration DORA / NIS2 préparés par la veille (page /rapport-incident).
+  [new RegExp(`^incidents/${NOM}\\.json$`), (c) => `rapports/${c}`, JSON_, 60],
 ];
 
 function regle(chemin) {

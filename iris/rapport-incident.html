@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Iris · Rapport d'incident</title>
+<link rel="icon" href="favicon.ico?v=2" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root { --bg: #0A0A0A; --ink: #141414; --paper: #FBF9F4; --line: #DDD7CB; --muted: #6E6A62; --yellow: #FFCC00; --red: #D93A2B; --green: #1F8A55; --blue: #2F5FC4;
+    --f-display: "Barlow Condensed", "Arial Narrow", sans-serif; --f-body: "Barlow", system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
+  .barre { max-width: 900px; margin: 0 auto; padding: 18px 20px 0; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .barre a, .barre button { font: 700 14px var(--f-body); color: #F4F1EA; background: #1B1B1B; border: 1px solid #333; border-radius: 999px; padding: 8px 14px; cursor: pointer; text-decoration: none; }
+  .barre button.principal { background: var(--yellow); color: #111; border-color: var(--yellow); }
+  .barre .note { color: #8E8E8E; font-size: 13px; margin-left: auto; }
+  .feuille { max-width: 900px; margin: 16px auto 60px; background: var(--paper); border-radius: 14px; padding: 40px 48px 48px; }
+  .bandeau { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--muted); border-bottom: 2px solid var(--ink); padding-bottom: 10px; }
+  .bandeau b { color: var(--ink); font-family: var(--f-display); font-size: 18px; letter-spacing: .02em; }
+  .bandeau .etat { font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+  .etat.encours { color: var(--red); } .etat.fini { color: var(--green); }
+  h1 { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 38px; line-height: 1.02; margin: 22px 0 10px; }
+  .chapo { font-size: 17px; margin: 0 0 18px; }
+  .chiffres { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 18px 0; }
+  .chiffre { border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: #fff; }
+  .chiffre b { display: block; font-family: var(--f-display); font-size: 28px; font-weight: 800; line-height: 1.05; }
+  .chiffre span { font-size: 12.5px; color: var(--muted); }
+  .avert { background: #FFF6CC; border-left: 5px solid var(--yellow); padding: 10px 14px; font-size: 13.5px; margin: 14px 0; }
+  h2 { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 24px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+  h2 .n { background: var(--ink); color: var(--yellow); padding: 0 9px; border-radius: 4px; }
+  h3 { font-family: var(--f-display); font-weight: 700; text-transform: uppercase; font-size: 17px; margin: 22px 0 6px; letter-spacing: .03em; }
+  .aide { color: var(--muted); font-size: 13.5px; margin: 0 0 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.8px; background: #fff; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: #F3EFE6; }
+  td.num { white-space: nowrap; font-weight: 700; }
+  .tag { display: inline-block; font: 800 11px var(--f-display); letter-spacing: .06em; padding: 1px 7px; border-radius: 4px; margin: 2px 4px 2px 0; }
+  .tag.iris { background: var(--ink); color: var(--yellow); } .tag.vous { background: #E6E0D3; color: var(--ink); }
+  .verdict { font-weight: 700; } .v-ok { color: var(--green); } .v-ko { color: var(--red); } .v-q { color: var(--blue); }
+  .lecture { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-top: 12px; }
+  .delais { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 8px 0 14px; }
+  .delai { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 13px; }
+  .delai b { display: block; font-family: var(--f-display); text-transform: uppercase; font-size: 15px; }
+  tr.ko td { background: #FDECEA; } tr.hors td { color: var(--muted); }
+  .sceau { background: var(--ink); color: #F4F1EA; border-radius: 10px; padding: 14px 16px; margin-top: 12px; font-size: 13.5px; }
+  .sceau b { color: var(--yellow); }
+  code { font-size: 12px; word-break: break-all; }
+  .limites { font-size: 12.5px; color: var(--muted); margin-top: 26px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .liste a { display: block; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 8px 0; color: var(--ink); text-decoration: none; }
+  .liste a:hover { border-color: var(--ink); }
+  .vide { color: var(--muted); }
+  @media (max-width: 700px) { .champs thead { display: none; } .champs tr { display: block; border-bottom: 1px solid var(--line); padding: 6px 0; } .champs td { display: block; border: 0; padding: 3px 10px; } td.num { white-space: normal; }
+    .feuille { padding: 24px 18px; border-radius: 0; } .chiffres, .delais { grid-template-columns: 1fr 1fr; } h1 { font-size: 30px; } }
+  @media print {
+    body { background: #fff; } .barre { display: none; } .feuille { margin: 0; max-width: none; padding: 0; border-radius: 0; background: #fff; }
+    h2 { break-after: avoid; } table, .sceau, .lecture { break-inside: avoid; }
+    @page { size: A4; margin: 14mm; }
+  }
+</style>
+</head>
+<body>
+<div class="barre" id="barre">
+  <a href="/rapport-incident">← Tous les rapports</a>
+  <button class="principal" id="b-pdf" hidden>Enregistrer en PDF</button>
+  <button id="b-copier" hidden>Copier la description (2.4)</button>
+  <button id="b-json" hidden>Données (JSON)</button>
+  <span class="note" id="note"></span>
+</div>
+<main class="feuille" id="feuille"><p class="vide">Chargement…</p></main>
+
+<script>
+(function () {
+  "use strict";
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const TZ = "Europe/Paris";
+  const heure = (iso) => iso ? new Intl.DateTimeFormat("fr-FR", { timeZone: TZ, hour: "numeric", minute: "2-digit" }).format(new Date(iso)).replace(":", " h ") : "—";
+  const jour = (iso) => iso ? new Intl.DateTimeFormat("fr-FR", { timeZone: TZ, day: "numeric", month: "long", year: "numeric" }).format(new Date(iso)) : "—";
+  const jourCourt = (iso) => new Intl.DateTimeFormat("fr-FR", { timeZone: TZ, weekday: "short", day: "numeric", month: "short" }).format(new Date(iso));
+  const utc = (iso) => iso ? new Date(iso).toISOString().slice(11, 19) + " UTC" : "";
+  const duree = (m) => { m = Math.round(m || 0); const h = Math.floor(m / 60), r = m % 60; return h ? `${h} h ${String(r).padStart(2, "0")}` : `${r} min`; };
+  const NOMS = { mistral: "Mistral", scaleway: "Scaleway", ovhcloud: "OVHcloud", ionos: "IONOS" };
+  const tag = (q) => q === "iris" ? '<span class="tag iris">IRIS</span>' : q === "vous" ? '<span class="tag vous">À VOUS</span>' : '<span class="tag iris">IRIS</span><span class="tag vous">À VOUS</span>';
+  const id = new URLSearchParams(location.search).get("id") || "";
+
+  async function lire(chemin) {
+    const r = await fetch(chemin, { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status === 404 ? "introuvable" : `erreur ${r.status}`);
+    return r.json();
+  }
+
+  if (!id) return liste();
+  if (!/^IRIS-[0-9]{8}-[0-9]{4}-[a-z0-9-]+$/.test(id)) { $("#feuille").innerHTML = '<p class="vide">Identifiant de rapport invalide.</p>'; return; }
+  lire(`/d/incidents/${id}.json`).then(rapport).catch((e) => { $("#feuille").innerHTML = `<p class="vide">Rapport ${esc(id)} ${esc(e.message)}.</p>`; });
+
+  function liste() {
+    document.title = "Iris · Rapports d'incident";
+    lire("/d/incidents/index.json").then((ix) => {
+      const l = ix.rapports || [];
+      $("#feuille").innerHTML = `<div class="bandeau"><b>IRIS PRO · RAPPORTS D'INCIDENT</b><span>Brouillons préparés automatiquement par la sonde</span></div>
+        <h1>Les pannes mesurées, prêtes à déclarer</h1>
+        <p class="chapo">Un brouillon naît dès qu'une panne compte au moins deux échecs mesurés. Il est mis à jour tant qu'elle dure, puis figé.</p>
+        <div class="liste">${l.length ? l.map((r) => `<a href="/rapport-incident?id=${encodeURIComponent(r.identifiant)}">
+          <b>${esc(r.nom)}</b> · ${esc(jour(r.debut))}, ${esc(heure(r.debut))} · ${esc(r.echecs)} échecs · ${r.statut === "en cours" ? '<span class="v-ko verdict">en cours</span>' : "revenu à " + esc(heure(r.retour)) + " (" + esc(duree(r.duree_min)) + ")"}
+          ${r.seuil_atteint ? ' · <span class="v-ko verdict">plus de 2 h</span>' : ""}<br><small class="aide">${esc(r.identifiant)}</small></a>`).join("") : '<p class="vide">Aucune panne n\'a encore donné lieu à un rapport.</p>'}</div>`;
+    }).catch(() => { $("#feuille").innerHTML = '<p class="vide">Aucun rapport pour le moment.</p>'; });
+  }
+
+  function rapport(r) {
+    document.title = `Iris · ${r.identifiant}`;
+    const enCours = r.statut === "en cours";
+    const nomCourt = NOMS[r.fournisseur] || r.nom;
+    const service = r.service ? `${r.service}` : r.nom;
+    const ko = (r.mesures || []).filter((m) => m.compte && m.succes === false);
+    const ref = Math.max(r.plus_longue_min || 0, 0);
+    const alt = (r.alternatives || []).filter((a) => a.reussies === a.mesures).map((a) => NOMS[a.fournisseur] || a.fournisseur);
+    const altKo = (r.alternatives || []).filter((a) => a.reussies < a.mesures).map((a) => NOMS[a.fournisseur] || a.fournisseur);
+    const erreurs = Object.entries(r.erreurs || {}).map(([k, v]) => `${k} (${v})`).join(", ");
+    const delai = /délai|timeout/i.test(erreurs) && !/HTTP/.test(erreurs) ? "sont restées sans réponse dans le délai imparti" : "ont échoué";
+    const fin = enCours ? "La panne est toujours en cours au moment de cette version." : `Retour à la normale constaté à ${heure(r.retour)}.`;
+    const description = `Indisponibilité ${r.echecs > 1 && r.plus_longue_min < r.duree_min ? "intermittente " : ""}du service ${service} de ${nomCourt}` +
+      `${r.modele ? ` (modèle ${r.modele})` : ""}, utilisé par [service concerné]. Entre ${heure(r.debut)} et ${enCours ? "maintenant" : heure(r.retour)}, ` +
+      `${r.echecs} requêtes de surveillance sur ${r.mesures_pendant} ${delai}. ${fin} Communication du fournisseur : à vérifier${r.page_statut ? ` sur ${r.page_statut}` : ""}.`;
+    const recur = (r.recurrence || []);
+    const sceauxJ = (r.preuves && r.preuves.quotidiennes) || [];
+    const sceauxI = (r.preuves && r.preuves.immediates) || [];
+
+    $("#b-pdf").hidden = $("#b-copier").hidden = $("#b-json").hidden = false;
+    $("#b-pdf").onclick = () => window.print();
+    $("#b-copier").onclick = () => navigator.clipboard.writeText(description).then(() => { $("#note").textContent = "Description copiée."; });
+    $("#b-json").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(r, null, 1)], { type: "application/json" })); a.download = `${r.identifiant}.json`; a.click(); };
+    $("#note").textContent = `Version du ${jour(r.version)}, ${heure(r.version)}`;
+
+    const critere = (nom, mesure, qui, verdict, cls, seuil) => `<tr><td><b>${nom}</b>${seuil ? `<br><small class="aide">${seuil}</small>` : ""}</td><td>${mesure}</td><td>${tag(qui)}<br><span class="verdict ${cls}">${verdict}</span></td></tr>`;
+    const champ = (n, nom, txt, qui) => `<tr><td class="num">${n}</td><td><b>${nom}</b></td><td>${txt}</td><td>${tag(qui)}</td></tr>`;
+
+    $("#feuille").innerHTML = `
+      <div class="bandeau"><span><b>IRIS PRO</b> · Brouillon n° ${esc(r.identifiant)}</span>
+        <span>Version du ${esc(jour(r.version))}, ${esc(heure(r.version))} (heure de Paris) · <span class="etat ${enCours ? "encours" : "fini"}">${enCours ? "Panne en cours" : "Panne terminée"}</span></span></div>
+      <h1>Panne chez votre fournisseur d'IA : ${esc(nomCourt)}, ${esc(jour(r.debut))}</h1>
+      <p class="chapo">Le service ${esc(service)} n'a pas répondu à ${esc(r.echecs)} reprises à partir de ${esc(heure(r.debut))}. ${enCours ? "La panne dure encore." : `Tout est revenu à ${esc(heure(r.retour))}.`}
+        Ce brouillon rassemble les faits mesurés par Iris, déjà rangés dans les cases des formulaires officiels, et les preuves qui les rendent opposables.</p>
+      <div class="chiffres">
+        <div class="chiffre"><b>${esc(heure(r.debut))}</b><span>premier échec mesuré</span></div>
+        <div class="chiffre"><b>≈ ${esc(duree(ref))}</b><span>plus longue coupure continue</span></div>
+        <div class="chiffre"><b>${esc(r.echecs)}</b><span>mesures en échec sur ${esc(r.mesures_pendant)}</span></div>
+        <div class="chiffre"><b>${enCours ? "En cours" : esc(duree(r.duree_min))}</b><span>${enCours ? "depuis " + esc(duree(r.duree_min)) : "du premier échec au retour"}</span></div>
+      </div>
+      <div class="avert">${esc(r.avertissement)} Les cases ${tag("iris")} sont remplies par la sonde, les cases ${tag("vous")} par votre entité.</div>
+
+      <h2><span class="n">1</span> Faut-il déclarer ?</h2>
+      <p class="aide">Aide à la classification selon le règlement délégué (UE) 2024/1772. Un incident est majeur s'il touche des services critiques et atteint les seuils d'autres critères : la décision vous revient.</p>
+      <table><thead><tr><th>Critère</th><th>Ce qu'Iris a mesuré</th><th>Seuil</th></tr></thead><tbody>
+        ${critere("Durée et indisponibilité", `Plus longue coupure continue : environ ${esc(duree(ref))}. Du premier échec ${enCours ? "à maintenant" : "au retour à la normale"} : ${esc(duree(r.duree_min))}.`, "iris",
+          r.seuil_atteint ? "Atteint pour un service critique" : "Non atteint", r.seuil_atteint ? "v-ko" : "v-ok", "plus de 24 h, ou plus de 2 h pour un service critique")}
+        ${critere("Services critiques touchés", "Ce service d'IA soutient-il une fonction critique ou importante chez vous ?", "vous", "À évaluer", "v-q")}
+        ${critere("Clients, contreparties, transactions", `Combien de vos clients ou opérations ont été touchés entre ${esc(heure(r.debut))} et ${enCours ? "maintenant" : esc(heure(r.retour))} ?`, "vous", "À évaluer", "v-q")}
+        ${critere("Répartition géographique", "Impact dans d'autres États membres : à vous de le dire.", "vous", "À évaluer", "v-q")}
+        ${critere("Pertes de données", "Aucun signe : les requêtes ont échoué, rien d'anormal n'a été renvoyé.", "iris", "Pas de signe", "v-ok")}
+        ${critere("Réputation, impact économique", "Hors de portée de la sonde.", "vous", "À évaluer", "v-q")}
+        ${critere("Incidents récurrents", recur.length ? `${recur.length} autre(s) coupure(s) chez ${esc(nomCourt)} dans les 7 jours précédents : ${recur.map((h) => esc(jourCourt(h) + " " + heure(h))).join(", ")}. Si elles ont la même cause, le rapport final vous demande de les signaler ensemble.` : "Aucune autre coupure dans les 7 jours précédents.", "iris", recur.length ? "À surveiller" : "Aucune", recur.length ? "v-q" : "v-ok")}
+      </tbody></table>
+      <div class="lecture"><b>Lecture d'Iris.</b> ${r.seuil_atteint
+        ? "Sur la durée mesurée, cette panne dépasse 2 heures : si le service soutient une fonction critique chez vous, elle peut constituer un incident majeur. Les sections 2 et 3 sont prêtes."
+        : "Sur la durée mesurée, cette panne n'atteint pas, à elle seule, le seuil d'un incident majeur. Elle reste à consigner dans votre registre d'incidents. Si vous la classez comme majeure (par exemple pour son impact sur vos clients), les sections 2 et 3 sont prêtes."}</div>
+
+      <h2><span class="n">2</span> DORA : vos trois envois, préremplis</h2>
+      <p class="aide">Champs du modèle européen (règlement d'exécution (UE) 2025/302). Seuls les champs où Iris apporte quelque chose sont montrés.</p>
+      <div class="delais">
+        <div class="delai"><b>Notification initiale</b>4 h après votre classification, 24 h au plus tard après la détection</div>
+        <div class="delai"><b>Rapport intermédiaire</b>72 h après la notification initiale</div>
+        <div class="delai"><b>Rapport final</b>1 mois après le dernier rapport intermédiaire</div>
+      </div>
+      <h3>Notification initiale</h3>
+      <table class="champs"><thead><tr><th>N°</th><th>Champ</th><th>Proposition</th><th></th></tr></thead><tbody>
+        ${champ("2.2", "Date et heure de détection", `${esc(jour(r.debut))}, ${esc(heure(r.debut))} (heure de Paris), soit ${esc(utc(r.debut))} : premier échec mesuré par Iris. Si vos équipes l'ont vu plus tôt, mettez leur heure.`, "iris")}
+        ${champ("2.3", "Date et heure de classification", "L'heure où vous décidez qu'il est majeur.", "vous")}
+        ${champ("2.4", "Description", `« ${esc(description)} »`, "deux")}
+        ${champ("2.7", "Comment l'incident a été détecté", `Surveillance externe du prestataire (Iris), une mesure toutes les ${esc(r.intervalle_min)} minutes.`, "iris")}
+        ${champ("2.8", "Origine : un prestataire tiers ?", `Oui. Prestataire de services TIC : ${esc(nomCourt)}, service ${esc(service)}.`, "iris")}
+        ${champ("2.9", "Plan de continuité activé ?", `Avez-vous basculé vers un autre fournisseur ?${alt.length ? ` Pendant la panne, ${esc(alt.join(", "))} répondaient normalement.` : ""}${altKo.length ? ` ${esc(altKo.join(", "))} a aussi connu des échecs.` : ""}`, "vous")}
+      </tbody></table>
+      <h3>Rapport intermédiaire</h3>
+      <table class="champs"><thead><tr><th>N°</th><th>Champ</th><th>Proposition</th><th></th></tr></thead><tbody>
+        ${champ("3.2", "Survenue de l'incident", `${esc(jour(r.debut))}, ${esc(heure(r.debut))} (heure de Paris).`, "iris")}
+        ${champ("3.3", "Rétablissement des services", enCours ? "Pas encore rétabli à cette version." : `${esc(jour(r.retour))}, ${esc(heure(r.retour))} : première mesure réussie après la coupure${r.retour_duree_ms ? ` (réponse en ${esc((r.retour_duree_ms / 1000).toFixed(2).replace(".", ","))} s)` : ""}.`, "iris")}
+        ${champ("3.15–3.17", "Durée et interruptions", `${esc(duree(r.duree_min))}, du premier échec ${enCours ? "à maintenant" : "au retour à la normale"}. ${esc(r.echecs)} mesures en échec, plus longue coupure continue d'environ ${esc(duree(ref))}. Valeurs mesurées avec une précision de ${esc(r.intervalle_min)} minutes.`, "iris")}
+        ${champ("3.4–3.12", "Clients et transactions touchés", "Vos chiffres.", "vous")}
+        ${champ("3.23", "Type d'incident", "Proposition : incident opérationnel, indisponibilité d'un service tiers. Aucun signe d'attaque.", "iris")}
+        ${champ("3.28", "Composants touchés", `Service d'IA hébergé chez un tiers, appelé par API${r.hote ? ` (point d'accès ${esc(r.hote)})` : ""}.`, "iris")}
+        ${champ("3.31", "Signalé à d'autres autorités ?", "Par exemple l'ANSSI au titre de NIS2 (section 3), ou la CNIL si des données personnelles sont en jeu.", "vous")}
+      </tbody></table>
+      <h3>Rapport final</h3>
+      <table class="champs"><thead><tr><th>N°</th><th>Champ</th><th>Proposition</th><th></th></tr></thead><tbody>
+        ${champ("4.1–4.5", "Cause racine", `Inconnue à ce jour. Vérifiez si ${esc(nomCourt)} a publié un incident${r.page_statut ? ` (${esc(r.page_statut)})` : ""}, et demandez-lui son analyse : votre contrat doit prévoir son assistance en cas d'incident.`, "deux")}
+        ${champ("4.8", "Résolution", enCours ? "À compléter quand le service sera revenu." : `${esc(jour(r.retour))}, ${esc(heure(r.retour))} : retour à la normale mesuré.`, "iris")}
+        ${champ("4.15–4.16", "Incidents récurrents", recur.length ? `Autres coupures chez ${esc(nomCourt)} dans les 7 jours précédents : ${recur.map((h) => esc(jourCourt(h) + " " + heure(h))).join(", ")}.` : "Aucune dans les 7 jours précédents.", "iris")}
+        ${champ("4.13–4.14", "Coûts et sommes récupérées", "Vos coûts : à compléter. Somme récupérable : voir la section 5.", "vous")}
+      </tbody></table>
+
+      <h2><span class="n">3</span> NIS2 : si vous êtes une entité essentielle ou importante</h2>
+      <p class="aide">Mêmes faits, autre destinataire : l'ANSSI. Les décrets de la loi « Résilience » et les formulaires de l'ANSSI restent à publier ; Iris les intégrera dès leur sortie.</p>
+      <div class="delais">
+        <div class="delai"><b>Alerte initiale</b>sous 24 h : réutilisez la description (2.4) et l'heure de détection (2.2)</div>
+        <div class="delai"><b>Notification</b>sous 72 h : réutilisez la section « rapport intermédiaire »</div>
+        <div class="delai"><b>Rapport final</b>1 mois après la notification : réutilisez la section « rapport final »</div>
+      </div>
+
+      <h2><span class="n">4</span> Les preuves</h2>
+      <p class="aide">Les mesures brutes de la sonde, et les sceaux qui prouvent qu'elles n'ont pas été modifiées après coup.</p>
+      <table><thead><tr><th>Heure (Paris)</th><th>Résultat</th><th>Détail</th></tr></thead><tbody>
+        ${(r.mesures || []).map((m) => {
+          const res = !m.compte ? "Refusée" : m.succes ? `Réponse en ${m.duree_ms ? (m.duree_ms / 1000).toFixed(2).replace(".", ",") + " s" : "—"}` : "Échec";
+          const det = !m.compte ? "limite de l'accès gratuit de la sonde : non comptée" : m.succes ? (r.retour && m.h === r.retour ? "retour à la normale" : "") : (m.erreur || "pas de réponse");
+          return `<tr class="${!m.compte ? "hors" : m.succes ? "" : "ko"}"><td class="num">${esc(heure(m.h))}</td><td>${esc(res)}</td><td>${esc(det)}</td></tr>`;
+        }).join("")}
+      </tbody></table>
+      ${sceauxI.length ? `<div class="sceau"><b>SCELLÉ DÈS LA DÉTECTION.</b> ${sceauxI.map((s) => `${esc(s.echecs)} échec(s) dans <code>${esc(s.sceau)}</code> : ${s.bitcoin ? "confirmé dans la blockchain Bitcoin" : "envoyé à OpenTimestamps, en attente de son bloc Bitcoin"}.`).join(" ")}</div>` : ""}
+      ${sceauxJ.map((s) => s.manifeste ? `<div class="sceau"><b>${s.bitcoin ? "SCELLÉ BITCOIN." : "SCEAU EN COURS."}</b>
+        Fichier de mesures : <code>data/${esc(s.fichier)}</code>, ${esc(s.lignes)} lignes. Empreinte SHA-256 : <code>${esc(s.sha256)}</code>.
+        Manifeste : <code>${esc(s.manifeste)}</code>, ${s.bitcoin ? "confirmé dans la blockchain Bitcoin avec OpenTimestamps" : "envoyé au scellement avec OpenTimestamps, en attente de confirmation"}.
+        <br><br>Vérifier soi-même, sans faire confiance à Iris : 1. prendre les ${esc(s.lignes)} premières lignes du fichier et calculer leur empreinte SHA-256 ; 2. vérifier qu'elle figure dans le manifeste ;
+        3. lancer <code>ots verify ${esc(s.ots || s.manifeste + ".ots")}</code> : l'outil libre OpenTimestamps confirme que le manifeste existait à cette date.</div>`
+        : `<div class="sceau"><b>SCEAU QUOTIDIEN À VENIR.</b> Les mesures de <code>data/${esc(s.fichier)}</code> seront scellées par le manifeste de la nuit prochaine.</div>`).join("")}
+
+      ${r.contrat ? `<h2><span class="n">5</span> Récupérer de l'argent</h2>
+        <p>Selon ses conditions publiques, ${esc(nomCourt)} s'engage sur ${esc(String(r.contrat.engagement_pct).replace(".", ","))} % de disponibilité par ${esc(r.contrat.periode || "mois")} pour ${esc(service)}, pour ses clients payants.
+        ${(r.contrat.paliers || []).length ? `En dessous, un avoir de ${esc(Math.min(...r.contrat.paliers.map((p) => p.avoir_pct)))} % à ${esc(Math.max(...r.contrat.paliers.map((p) => p.avoir_pct)))} % de la facture est prévu.` : ""}
+        Vérifiez ces chiffres sur votre contrat. Iris prépare la demande d'avoir du mois le 1er du mois suivant, avec toutes les coupures et leurs preuves.</p>` : ""}
+
+      <p class="limites"><b>Limites de la mesure.</b> La sonde interroge le service depuis l'extérieur${r.point ? ` (point de mesure : ${esc(r.point)})` : ""}, toutes les ${esc(r.intervalle_min)} minutes, avec un accès gratuit et un seul modèle${r.modele ? ` (${esc(r.modele)})` : ""}.
+        Votre expérience de client payant peut différer, et une coupure de moins de ${esc(r.intervalle_min)} minutes peut lui échapper. Ces éléments aident à documenter un incident ; ils ne remplacent ni votre propre surveillance, ni un avis juridique.
+        <br>IRIS · Les tendances passent. La dépendance reste. · iris-club-media.com</p>`;
+  }
+})();
+</script>
+</body>
+</html>

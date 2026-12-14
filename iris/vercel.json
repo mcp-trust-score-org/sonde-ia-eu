@@ -46,6 +46,14 @@
       "destination": "/api/d?chemin=dossiers/:fichier"
     },
     {
+      "source": "/d/incidents/:fichier",
+      "destination": "/api/d?chemin=incidents/:fichier"
+    },
+    {
+      "source": "/d/preuves/incidents/:fichier",
+      "destination": "/api/d?chemin=preuves/incidents/:fichier"
+    },
+    {
       "source": "/d/preuves/:fichier",
       "destination": "/api/d?chemin=preuves/:fichier"
     },
