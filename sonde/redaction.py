@@ -827,11 +827,12 @@ def fiche_tous_connectes(tend: dict, deja: set, n: int = 25, en_ligne: list[str]
     for w in tend.get("wikipedia") or []:
         if w["sujet"].lower() in deja or any(_parle_de(w["sujet"], t) for t in en_ligne):
             continue
-        lies = [p for p in presse if _parle_de(w["sujet"], p["titre"]) and not hors_ligne(p["url"])][:4]
+        # 2 titres par sujet et 25 titres de presse : au-delà, le rédacteur gratuit refuse la fiche (erreur 413, 14 décembre).
+        lies = [p for p in presse if _parle_de(w["sujet"], p["titre"]) and not hors_ligne(p["url"])][:2]
         sujets.append({"sujet": w["sujet"], "langue": w["projet"][:2], "rang_wikipedia": w["rang"], "page": w["url"],
                        "titres_de_presse": [{"titre": p["titre"], "media": p["media"], "url": p["url"]} for p in lies]})
     gardes = [p for p in presse if not hors_ligne(p["url"])]       # faits divers, justice, politique : jamais
-    presse_seule = [{"titre": p["titre"], "media": p["media"], "url": p["url"]} for p in gardes[:40]]
+    presse_seule = [{"titre": p["titre"], "media": p["media"], "url": p["url"]} for p in gardes[:25]]
     fiche = {"tendances_wikipedia": sujets[:n], "presse_grand_public": presse_seule}
     if len(gardes) < len(presse):
         fiche["ecartes_hors_ligne"] = len(presse) - len(gardes)
