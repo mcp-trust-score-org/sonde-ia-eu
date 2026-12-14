@@ -3,7 +3,9 @@
 // Si GitHub n'a pas lancé « Relevés quotidiens » aujourd'hui (il saute parfois ses lancements programmés),
 // on appuie à sa place sur « Run workflow ». Sinon, on ne fait rien : jamais deux rédactions le même jour.
 // Variables Vercel : CRON_SECRET (une phrase secrète) et GH_DISPATCH_TOKEN (clé GitHub, droit « Actions : lecture et écriture »).
-const DEPOT = "mcp-trust-score-org/sonde-ia-eu";
+// Adresse du dépôt : réglage Vercel IRIS_DEPOT (« propriétaire/nom »), sinon l'adresse historique.
+// Ainsi, déménager le dépôt = changer ce réglage, sans toucher au code.
+const DEPOT = /^[A-Za-z0-9-]+\/[A-Za-z0-9._-]+$/.test(process.env.IRIS_DEPOT || "") ? process.env.IRIS_DEPOT : "mcp-trust-score-org/sonde-ia-eu";
 const WORKFLOW = "quotidien.yml";
 
 module.exports = async (req, res) => {

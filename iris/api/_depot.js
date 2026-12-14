@@ -2,7 +2,9 @@
 // 1. Avec une clé (GH_LECTURE_TOKEN, sinon GH_DISPATCH_TOKEN) qui a le droit « Contents : lecture » : l'API GitHub.
 // 2. Sinon, ou si la clé est refusée : l'adresse publique raw.githubusercontent.com (ne marche que si le dépôt est public).
 // Ainsi rien ne casse : tant que le dépôt est public, la 2e voie suffit ; une fois la clé prête, la 1re prend le relais.
-const DEPOT = "mcp-trust-score-org/sonde-ia-eu";
+// Adresse du dépôt : réglage Vercel IRIS_DEPOT (« propriétaire/nom »), sinon l'adresse historique.
+// Ainsi, déménager le dépôt = changer ce réglage, sans toucher au code.
+const DEPOT = /^[A-Za-z0-9-]+\/[A-Za-z0-9._-]+$/.test(process.env.IRIS_DEPOT || "") ? process.env.IRIS_DEPOT : "mcp-trust-score-org/sonde-ia-eu";
 const BRANCHE = "main";
 
 function cle() {
