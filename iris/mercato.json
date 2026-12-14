@@ -1,611 +1,745 @@
 {
-  "_regles": "Le mercato de l'IA (CHARTE, « Les sujets qui font réfléchir »). Une ligne = un changement de fournisseur (ou une « signature » : quitte vide, quand on ne sait pas ce que l'entreprise utilisait avant) ANNONCÉ publiquement ou rapporté par un média reconnu, avec sa source. « dit » = ce que l'entreprise affirme, présenté comme tel. « en_partie » = l'entreprise garde une partie de l'ancien fournisseur. Du plus récent au plus ancien. Ce fichier est lu en direct (/d/mercato.json) : le modifier ne redéploie pas le site. « annonce » : « entreprise » (annoncé par l'entreprise elle-même ou son dirigeant, tampon OFFICIEL) ou « presse » (rapporté par un média, tampon PRESSE). « theme » (facultatif, une clé de iris/themes.json ; sans lui : « ia ») : le thème dans la recherche du site. « enjeu » (facultatif) : une phrase, sourcée, affichée dans l'encadré « L'enjeu » de la carte partageable.",
-  "mis_a_jour": "2026-12-08",
-  "transferts": [
-    {
-      "entreprise": "Tech Mahindra",
-      "secteur": "Services informatiques et conseil",
-      "pays": "Inde",
-      "date": "2026-12",
-      "quitte": [],
-      "pour": "Gemini Enterprise (Google, États-Unis)",
-      "pour_origine": "usa",
-      "comment": "Déploiement pour 50 000 salariés : ingénierie, fonctions support et opérations",
-      "en_partie": false,
-      "dit": "L'entreprise parle d'une approche « Client Zero » : s'en servir d'abord chez elle, pour aider ensuite ses clients à faire de même.",
-      "source": {
-        "media": "Communiqué de Tech Mahindra et Google Cloud (via Zawya)",
-        "date": "2026-12-03",
-        "url": "https://www.zawya.com/en/press-release/companies-news/tech-mahindra-and-google-cloud-expand-strategic-partnership-to-scale-agentic-ai-across-global-enterprises-2735857"
-      },
-      "annonce": "entreprise",
-      "enjeu": "S'entraîner sur ses propres salariés, puis installer des agents d'IA de Google chez ses clients.",
-      "pour_fournisseurs": [
-        "Google"
-      ]
-    },
-    {
-      "entreprise": "Groupement Mousquetaires",
-      "secteur": "Grande distribution (Intermarché, Netto…)",
-      "pays": "France",
-      "date": "2026-11",
-      "quitte": [],
-      "pour": "Claude (Anthropic, États-Unis)",
-      "pour_origine": "usa",
-      "comment": "Via le cloud d'Amazon. Test dans 500 magasins Intermarché, Netto… et pour 300 salariés dès janvier 2027",
-      "en_partie": false,
-      "dit": "Le groupe parle d'un déploiement prudent, d'abord en test, avant de l'étendre à tout le groupe.",
-      "source": {
-        "media": "LSA",
-        "date": "2026-11-25",
-        "url": "https://www.lsa-conso.fr/distributeurs-alimentaires/les-mousquetaires/intermarche/exclusif-les-grandes-annonces-de-thierry-cotillard-au-congres-des-mousquetaires-rachat-de-chronodrive-partenariat-anthropic-retail-media-achats-cybersecurite.55XW52C7DZEM7BHCL4RZDJ5MLM.html"
-      },
-      "annonce": "entreprise",
-      "enjeu": "Déployer l'IA dans les opérations et les services des enseignes du groupe.",
-      "pour_fournisseurs": [
-        "Anthropic"
-      ]
-    },
-    {
-      "entreprise": "Dukhan Bank",
-      "secteur": "Banque",
-      "pays": "Qatar",
-      "quitte": [],
-      "pour": "Claude (Anthropic, États-Unis)",
-      "pour_origine": "usa",
-      "en_partie": false,
-      "date": "2026-11",
-      "annonce": "entreprise",
-      "comment": "Déploiement par étapes, d'abord pour un petit groupe de salariés",
-      "dit": "La banque dit qu'elle n'élargira qu'après avoir vu des résultats et terminé ses contrôles de risques.",
-      "source": {
-        "date": "2026-11-24",
-        "media": "Communiqué de Dukhan Bank (via MENAFN)",
-        "url": "https://menafn.com/1112019332/Dukhan-Bank-signs-an-agreement-with-Anthropic-to-Build-Enterprise-AI-Capability-with-Claude"
-      },
-      "pour_fournisseurs": [
-        "Anthropic"
-      ]
-    },
-    {
-      "entreprise": "Qwant",
-      "secteur": "Moteur de recherche",
-      "pays": "France",
-      "quitte": [
-        "Mistral"
-      ],
-      "pour": "Olala (OVHcloud, France)",
-      "pour_origine": "europe",
-      "en_partie": true,
-      "date": "2026-11",
-      "annonce": "presse",
-      "comment": "Pour les résumés IA de ses réponses",
-      "dit": "D'après Next, le modèle d'OVHcloud consomme environ trois fois moins de ressources et répond 20 % plus vite. Rien n'est dit sur la qualité des réponses. Qwant et OVHcloud font partie de la galaxie d'Octave Klaba.",
-      "source": {
-        "date": "2026-11-19",
-        "media": "Next",
-        "url": "https://next.ink/268119/ovhcloud-des-modeles-et-une-infrastructure-ia-souverains-avec-qwant-shadow-et-staan/"
-      },
-      "pour_fournisseurs": [
-        "OVHcloud"
-      ]
-    },
-    {
-      "entreprise": "Revolut",
-      "secteur": "Banque en ligne",
-      "pays": "Royaume-Uni",
-      "date": "2026-10",
-      "quitte": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "pour": "GLM-5.3 (Z.ai, Chine)",
-      "pour_origine": "chine",
-      "comment": "Modèle ouvert, installé sur ses propres serveurs",
-      "en_partie": true,
-      "dit": "Selon David Abitbol, qui dirige ses opérations d'IA : environ dix fois moins cher, et des livraisons 60 à 70 % plus rapides, pour ses 2 000 ingénieurs.",
-      "source": {
-        "media": "Conférence de David Abitbol (Revolut)",
-        "date": "2026-10-29",
-        "url": "https://www.youtube.com/watch?v=Ok6QdZHCcI8"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Z.ai"
-      ]
-    },
-    {
-      "entreprise": "Rippling",
-      "secteur": "Logiciel RH",
-      "pays": "États-Unis",
-      "quitte": [
-        "Anthropic"
-      ],
-      "pour": "OpenAI (États-Unis)",
-      "pour_origine": "usa",
-      "en_partie": true,
-      "date": "2026-10",
-      "annonce": "presse",
-      "comment": "Pour écrire son code : OpenAI passe de 16 % à 52 %, Anthropic de 57 % à 18 % depuis mai",
-      "dit": "Chiffres donnés par le patron, Parker Conrad, à The Information. Anthropic n'a pas commenté.",
-      "source": {
-        "date": "2026-10-26",
-        "media": "The Next Web, d'après The Information",
-        "url": "https://thenextweb.com/news/openai-discounts-anthropic-customers-replit-rippling"
-      },
-      "pour_fournisseurs": [
-        "OpenAI"
-      ]
-    },
-    {
-      "entreprise": "Crédit Agricole",
-      "secteur": "Banque (LCL, Caisses régionales…)",
-      "pays": "France",
-      "date": "2026-10",
-      "quitte": [],
-      "pour": "Mistral AI (France)",
-      "pour_origine": "europe",
-      "comment": "Mistral construit avec la banque sa plateforme d'IA interne, au-delà de l'accès à ses modèles",
-      "en_partie": false,
-      "dit": "Le groupe parle d'un partenariat sans exclusivité, pour garder son autonomie stratégique.",
-      "source": {
-        "media": "ActuIA, d'après le communiqué du Crédit Agricole",
-        "date": "2026-10-20",
-        "url": "https://www.actuia.com/actualite/pourquoi-le-credit-agricole-associe-mistral-a-sa-plateforme-dia/"
-      },
-      "annonce": "entreprise",
-      "enjeu": "Un agent conversationnel pour les clients des banques de proximité, développé avec Mistral.",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    },
-    {
-      "entreprise": "Replit",
-      "secteur": "Outil pour coder avec l'IA",
-      "pays": "États-Unis",
-      "quitte": [
-        "Anthropic"
-      ],
-      "pour": "OpenAI (États-Unis)",
-      "pour_origine": "usa",
-      "en_partie": true,
-      "date": "2026-10",
-      "annonce": "entreprise",
-      "comment": "Le patron, Amjad Masad, l'a annoncé sur scène : « coût, partenariat et performance »",
-      "dit": "Replit dit rester « agnostique » : Claude reste au choix des utilisateurs. Une source proche dit que le partenariat avec Anthropic continue.",
-      "source": {
-        "date": "2026-10-16",
-        "media": "Magica, d'après TechCrunch",
-        "url": "https://magica.com/news/replit-anthropic-partnership-dispute"
-      },
-      "pour_fournisseurs": [
-        "OpenAI"
-      ]
-    },
-    {
-      "entreprise": "Ecosia",
-      "secteur": "Moteur de recherche",
-      "pays": "Allemagne",
-      "date": "2026-10",
-      "quitte": [
-        "Mistral"
-      ],
-      "pour": "Qwen, GLM, Kimi (Chine)",
-      "pour_origine": "chine",
-      "comment": "Modèles ouverts, via la plateforme Melious",
-      "en_partie": false,
-      "dit": "Son PDG juge Mistral en retard et dit avoir divisé ses coûts par deux environ. Mistral n'a pas répondu.",
-      "source": {
-        "media": "MacGeneration, d'après Politico",
-        "date": "2026-10-08",
-        "url": "https://www.macg.co/intelligence-artificielle/2026/10/ecosia-lache-mistral-pour-des-ia-chinoises-la-souverainete-europeenne-prend-un-coup-de-bambou-311521"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Alibaba",
-        "Z.ai",
-        "Moonshot"
-      ]
-    },
-    {
-      "entreprise": "Ecosia",
-      "secteur": "Moteur de recherche",
-      "pays": "Allemagne",
-      "date": "2026-05",
-      "quitte": [
-        "OpenAI"
-      ],
-      "pour": "Mistral (France)",
-      "pour_origine": "europe",
-      "comment": "Pour ses fonctions d'IA",
-      "en_partie": false,
-      "dit": "Cinq mois plus tard, Ecosia quittait Mistral (voir plus haut).",
-      "source": {
-        "media": "MacGeneration",
-        "date": "2026-10-08",
-        "url": "https://www.macg.co/intelligence-artificielle/2026/10/ecosia-lache-mistral-pour-des-ia-chinoises-la-souverainete-europeenne-prend-un-coup-de-bambou-311521"
-      },
-      "annonce": "presse",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    },
-    {
-      "entreprise": "CBTS",
-      "secteur": "Services informatiques",
-      "pays": "États-Unis",
-      "date": "2026-09",
-      "quitte": [],
-      "pour": "Claude (Anthropic, États-Unis)",
-      "pour_origine": "usa",
-      "comment": "Claude Enterprise pour ses 2 300 salariés",
-      "en_partie": false,
-      "source": {
-        "media": "Communiqué de CBTS (Business Wire)",
-        "date": "2026-09-23",
-        "url": "https://www.cbts.com/client-stories/cbts-secure-enterprise-ai-deployment"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Anthropic"
-      ]
-    },
-    {
-      "entreprise": "Harvey",
-      "secteur": "IA pour avocats",
-      "pays": "États-Unis",
-      "date": "2026-08",
-      "quitte": [
-        "Modèles loués"
-      ],
-      "pour": "Son propre modèle, bâti sur Kimi K3 (Moonshot, Chine)",
-      "pour_origine": "chine",
-      "comment": "Garde Claude Opus d'Anthropic pour les tâches les plus difficiles",
-      "en_partie": true,
-      "dit": "Harvey n'a pas commenté. Selon Bloomberg, ses marges sont redevenues positives après ce changement.",
-      "source": {
-        "media": "The Next Web, d'après Bloomberg",
-        "date": "2026-09-21",
-        "url": "https://thenextweb.com/news/model-costs-startups-open-weights"
-      },
-      "annonce": "presse",
-      "pour_fournisseurs": [
-        "Moonshot"
-      ]
-    },
-    {
-      "entreprise": "État français (Bercy)",
-      "secteur": "Administration (service public)",
-      "pays": "France",
-      "date": "2026-08",
-      "quitte": [],
-      "pour": "Mistral AI (France)",
-      "pour_origine": "europe",
-      "comment": "Après la fuite de données à la DGFiP, l'IA souveraine teste la sécurité des systèmes de l'État ; OpenAI est écarté",
-      "en_partie": false,
-      "source": {
-        "media": "Anadolu (AA)",
-        "date": "2026-08-18",
-        "url": "https://www.aa.com.tr/fr/politique/france-cyberattaque-de-la-dgfip-amiel-pr%C3%A9sente-ses-excuses-et-annonce-un-durcissement-de-la-cybers%C3%A9curit%C3%A9-de-l%C3%A9tat/4030889"
-      },
-      "annonce": "presse",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    },
-    {
-      "entreprise": "AT&T",
-      "secteur": "Télécoms",
-      "pays": "États-Unis",
-      "date": "2026-08",
-      "quitte": [
-        "Anthropic",
-        "OpenAI"
-      ],
-      "pour": "Nemotron, Llama, Gemma",
-      "pour_origine": "usa",
-      "comment": "Modèles ouverts, pour 40 % des requêtes de ses salariés",
-      "en_partie": true,
-      "dit": "Vise 60 à 70 % des requêtes, et veut garder stable sa facture Anthropic et OpenAI.",
-      "source": {
-        "media": "PYMNTS, d'après The Information",
-        "date": "2026-08",
-        "url": "https://pymnts.com/news/artificial-intelligence/2026/att-slashes-ai-costs-by-adopting-model-routers-and-open-source"
-      },
-      "annonce": "presse",
-      "pour_fournisseurs": [
-        "Nvidia",
-        "Meta",
-        "Google"
-      ]
-    },
-    {
-      "entreprise": "Microsoft",
-      "secteur": "Logiciel",
-      "pays": "États-Unis",
-      "date": "2026-07",
-      "quitte": [
-        "OpenAI",
-        "Anthropic"
-      ],
-      "pour": "Ses propres modèles MAI (Microsoft, États-Unis)",
-      "pour_origine": "usa",
-      "comment": "Dans Excel et Outlook, certaines fonctions passent sur les modèles maison, pour réduire les coûts",
-      "en_partie": true,
-      "source": {
-        "media": "SiliconANGLE, d'après Bloomberg",
-        "date": "2026-07-07",
-        "url": "https://siliconangle.com/2026/07/07/microsoft-reportedly-ditching-openais-anthropics-ai-models-favor-cut-costs/"
-      },
-      "annonce": "presse",
-      "pour_fournisseurs": [
-        "Microsoft"
-      ]
-    },
-    {
-      "entreprise": "Lindy",
-      "secteur": "Assistants IA pour le travail",
-      "pays": "États-Unis",
-      "date": "2026-06",
-      "quitte": [
-        "Anthropic"
-      ],
-      "pour": "DeepSeek (Chine)",
-      "pour_origine": "chine",
-      "comment": "Les assistants de Lindy tournent désormais sur les modèles de DeepSeek",
-      "en_partie": false,
-      "dit": "Son fondateur, Flo Crivello, parle de millions de dollars économisés.",
-      "source": {
-        "media": "Rest of World",
-        "date": "2026-06-17",
-        "url": "https://restofworld.org/2026/when-americans-choose-chinese-ai/"
-      },
-      "annonce": "presse",
-      "pour_fournisseurs": [
-        "DeepSeek"
-      ]
-    },
-    {
-      "entreprise": "TCS (Tata Consultancy Services)",
-      "secteur": "Services informatiques et conseil",
-      "pays": "Inde",
-      "date": "2026-06",
-      "quitte": [],
-      "pour": "Claude (Anthropic, États-Unis)",
-      "pour_origine": "usa",
-      "comment": "Claude pour 50 000 salariés dans 56 pays",
-      "en_partie": false,
-      "source": {
-        "media": "Anthropic",
-        "date": "2026-06-12",
-        "url": "https://www.anthropic.com/news/partnerships"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Anthropic"
-      ]
-    },
-    {
-      "entreprise": "Samsung Electronics (division DX)",
-      "secteur": "Électronique",
-      "pays": "Corée du Sud",
-      "date": "2026-06",
-      "quitte": [],
-      "pour": "ChatGPT, Gemini et Claude (États-Unis)",
-      "pour_origine": "usa",
-      "comment": "Fin de l'interdiction de 2023 : trois IA américaines ouvertes aux salariés, après un test avec 2 500 d'entre eux",
-      "en_partie": false,
-      "source": {
-        "media": "The Elec",
-        "date": "2026-06-11",
-        "url": "https://www.thelec.net/news/articleView.html?idxno=11235"
-      },
-      "annonce": "presse",
-      "pour_fournisseurs": [
-        "OpenAI",
-        "Google",
-        "Anthropic"
-      ]
-    },
-    {
-      "entreprise": "CMA CGM",
-      "secteur": "Transport maritime et logistique",
-      "pays": "France",
-      "date": "2026-06",
-      "quitte": [],
-      "pour": "Mistral AI (France)",
-      "pour_origine": "europe",
-      "comment": "MAIA, la plateforme d'agents bâtie avec Mistral, déployée à partir du 1er juin pour 80 000 salariés",
-      "en_partie": false,
-      "source": {
-        "media": "CMA CGM",
-        "date": "2026-06-01",
-        "url": "https://www.cmacgm-group.com/en/news-media/ai-now-summit-ai-deployment-across-cma-cgm-group-operations"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    },
-    {
-      "entreprise": "Airbus",
-      "secteur": "Aéronautique, défense et spatial",
-      "pays": "France",
-      "date": "2026-05",
-      "quitte": [],
-      "pour": "Mistral AI (France)",
-      "pour_origine": "europe",
-      "comment": "Partenariat de cinq ans : ingénierie, hélicoptères, défense et espace",
-      "en_partie": false,
-      "source": {
-        "media": "Maddyness",
-        "date": "2026-05-28",
-        "url": "https://www.maddyness.com/2026/05/28/mistral-ai-souffle-sa-3e-bougie-en-salliant-a-airbus-et-bmw/"
-      },
-      "annonce": "presse",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    },
-    {
-      "entreprise": "BMW",
-      "secteur": "Automobile",
-      "pays": "Allemagne",
-      "date": "2026-05",
-      "quitte": [],
-      "pour": "Mistral AI (France)",
-      "pour_origine": "europe",
-      "comment": "IA pour l'ingénierie, dont la simulation de crash",
-      "en_partie": false,
-      "source": {
-        "media": "AFP (via 24 News)",
-        "date": "2026-05-28",
-        "url": "https://www.24newshd.tv/28-May-2026/french-ai-firm-mistral-announces-deals-bmw-airbus"
-      },
-      "annonce": "presse",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    },
-    {
-      "entreprise": "EDF",
-      "secteur": "Énergie",
-      "pays": "France",
-      "date": "2026-05",
-      "quitte": [],
-      "pour": "Mistral AI (France)",
-      "pour_origine": "europe",
-      "comment": "Partenariat de cinq ans : ingénierie nucléaire, maintenance et chantiers des futurs EPR2 (pas la conduite des centrales)",
-      "en_partie": false,
-      "source": {
-        "media": "Communiqué d'EDF",
-        "date": "2026-05-28",
-        "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-et-mistral-signent-un-accord-de-partenariat-pour-une-ia-au-service-du-nucleaire-et-de-la-souverainete-numerique"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    },
-    {
-      "entreprise": "KPMG",
-      "secteur": "Audit et conseil",
-      "pays": "International",
-      "date": "2026-05",
-      "quitte": [],
-      "pour": "Claude (Anthropic, États-Unis)",
-      "pour_origine": "usa",
-      "comment": "Les 276 000 salariés du réseau ont accès à Claude",
-      "en_partie": false,
-      "source": {
-        "media": "Communiqué de KPMG",
-        "date": "2026-05-19",
-        "url": "https://kpmg.com/xx/en/media/press-releases/2026/05/kpmg-and-anthropic-sign-global-alliance-and-launch-digital-gateway-powered-by-claude.html"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Anthropic"
-      ]
-    },
-    {
-      "entreprise": "PwC",
-      "secteur": "Audit et conseil",
-      "pays": "États-Unis",
-      "date": "2026-05",
-      "quitte": [],
-      "pour": "Claude (Anthropic, États-Unis)",
-      "pour_origine": "usa",
-      "comment": "Claude Code et Cowork, d'abord aux États-Unis puis dans le monde",
-      "en_partie": false,
-      "source": {
-        "media": "Communiqué de PwC",
-        "date": "2026-05-14",
-        "url": "https://www.pwc.com/us/en/about-us/newsroom/press-releases/anthropic-pwc-expand-alliance-agentic-enterprise.html"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Anthropic"
-      ]
-    },
-    {
-      "entreprise": "Caisse des Dépôts",
-      "secteur": "Finance publique (service public)",
-      "pays": "France",
-      "date": "2026-05",
-      "quitte": [],
-      "pour": "Mistral AI (France)",
-      "pour_origine": "europe",
-      "comment": "Accord-cadre pour déployer l'IA générative dans le groupe, avec des capacités de calcul",
-      "en_partie": false,
-      "source": {
-        "media": "Banque des Territoires",
-        "date": "2026-05-04",
-        "url": "https://www.banquedesterritoires.fr/le-groupe-caisse-des-depots-sappuie-sur-mistral-pour-deployer-lia-generative-grande-echelle"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    },
-    {
-      "entreprise": "Accenture",
-      "secteur": "Conseil et services informatiques",
-      "pays": "International",
-      "date": "2026-02",
-      "quitte": [],
-      "pour": "Mistral AI (France)",
-      "pour_origine": "europe",
-      "comment": "Accenture devient client de Mistral et en équipe ses équipes",
-      "en_partie": false,
-      "source": {
-        "media": "Communiqué d'Accenture",
-        "date": "2026-02-26",
-        "url": "https://newsroom.accenture.fr/fr/news/2026/accenture-et-mistral-ai-accelerent-la-reinvention-des-entreprises-grace-a-une-ia-deployable-a-grande-echelle-offrant-a-leurs-clients-une-autonomie-strategique"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    },
-    {
-      "entreprise": "Allianz",
-      "secteur": "Assurance",
-      "pays": "Allemagne",
-      "date": "2026-01",
-      "quitte": [],
-      "pour": "Claude (Anthropic, États-Unis)",
-      "pour_origine": "usa",
-      "comment": "Claude dans la plateforme d'IA interne, ouverte à tous les salariés ; Claude Code pour des milliers de développeurs",
-      "en_partie": false,
-      "source": {
-        "media": "Communiqué d'Allianz",
-        "date": "2026-01-09",
-        "url": "https://allianz.com/en/mediacenter/news/media-releases/260109-allianz-and-anthropic-forge-global-partnership.html"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Anthropic"
-      ]
-    },
-    {
-      "entreprise": "Ministère des Armées",
-      "secteur": "Défense (service public)",
-      "pays": "France",
-      "date": "2026-01",
-      "quitte": [],
-      "pour": "Mistral AI (France)",
-      "pour_origine": "europe",
-      "comment": "Accord-cadre : les armées, le CEA, l'Onera… peuvent utiliser les modèles de Mistral",
-      "en_partie": false,
-      "source": {
-        "media": "Zonebourse (Reuters)",
-        "date": "2026-01-08",
-        "url": "https://www.zonebourse.com/actualite-bourse/le-ministere-des-armees-francais-attribue-un-accord-cadre-a-mistral-ai-ce7e59dddf8dff21"
-      },
-      "annonce": "entreprise",
-      "pour_fournisseurs": [
-        "Mistral"
-      ]
-    }
-  ]
+ "_regles": "Le mercato de l'IA (CHARTE, « Les sujets qui font réfléchir »). Une ligne = un changement de fournisseur (ou une « signature » : quitte vide, quand on ne sait pas ce que l'entreprise utilisait avant) ANNONCÉ publiquement ou rapporté par un média reconnu, avec sa source. « dit » = ce que l'entreprise affirme, présenté comme tel. « en_partie » = l'entreprise garde une partie de l'ancien fournisseur. Du plus récent au plus ancien. Ce fichier est lu en direct (/d/mercato.json) : le modifier ne redéploie pas le site. « annonce » : « entreprise » (annoncé par l'entreprise elle-même ou son dirigeant, tampon OFFICIEL) ou « presse » (rapporté par un média, tampon PRESSE). « theme » (facultatif, une clé de iris/themes.json ; sans lui : « ia ») : le thème dans la recherche du site. « enjeu » (facultatif) : une phrase, sourcée, affichée dans l'encadré « L'enjeu » de la carte partageable.",
+ "mis_a_jour": "2026-12-14",
+ "transferts": [
+  {
+   "entreprise": "Tech Mahindra",
+   "secteur": "Services informatiques et conseil",
+   "pays": "Inde",
+   "date": "2026-12",
+   "quitte": [],
+   "pour": "Gemini Enterprise (Google, États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Déploiement pour 50 000 salariés : ingénierie, fonctions support et opérations",
+   "en_partie": false,
+   "dit": "L'entreprise parle d'une approche « Client Zero » : s'en servir d'abord chez elle, pour aider ensuite ses clients à faire de même.",
+   "source": {
+    "media": "Communiqué de Tech Mahindra et Google Cloud (via Zawya)",
+    "date": "2026-12-03",
+    "url": "https://www.zawya.com/en/press-release/companies-news/tech-mahindra-and-google-cloud-expand-strategic-partnership-to-scale-agentic-ai-across-global-enterprises-2735857"
+   },
+   "annonce": "entreprise",
+   "enjeu": "S'entraîner sur ses propres salariés, puis installer des agents d'IA de Google chez ses clients.",
+   "pour_fournisseurs": [
+    "Google"
+   ]
+  },
+  {
+   "entreprise": "Groupement Mousquetaires",
+   "secteur": "Grande distribution (Intermarché, Netto…)",
+   "pays": "France",
+   "date": "2026-11",
+   "quitte": [],
+   "pour": "Claude (Anthropic, États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Via le cloud d'Amazon. Test dans 500 magasins Intermarché, Netto… et pour 300 salariés dès janvier 2027",
+   "en_partie": false,
+   "dit": "Le groupe parle d'un déploiement prudent, d'abord en test, avant de l'étendre à tout le groupe.",
+   "source": {
+    "media": "LSA",
+    "date": "2026-11-25",
+    "url": "https://www.lsa-conso.fr/distributeurs-alimentaires/les-mousquetaires/intermarche/exclusif-les-grandes-annonces-de-thierry-cotillard-au-congres-des-mousquetaires-rachat-de-chronodrive-partenariat-anthropic-retail-media-achats-cybersecurite.55XW52C7DZEM7BHCL4RZDJ5MLM.html"
+   },
+   "annonce": "entreprise",
+   "enjeu": "Déployer l'IA dans les opérations et les services des enseignes du groupe.",
+   "pour_fournisseurs": [
+    "Anthropic"
+   ]
+  },
+  {
+   "entreprise": "Dukhan Bank",
+   "secteur": "Banque",
+   "pays": "Qatar",
+   "quitte": [],
+   "pour": "Claude (Anthropic, États-Unis)",
+   "pour_origine": "usa",
+   "en_partie": false,
+   "date": "2026-11",
+   "annonce": "entreprise",
+   "comment": "Déploiement par étapes, d'abord pour un petit groupe de salariés",
+   "dit": "La banque dit qu'elle n'élargira qu'après avoir vu des résultats et terminé ses contrôles de risques.",
+   "source": {
+    "date": "2026-11-24",
+    "media": "Communiqué de Dukhan Bank (via MENAFN)",
+    "url": "https://menafn.com/1112019332/Dukhan-Bank-signs-an-agreement-with-Anthropic-to-Build-Enterprise-AI-Capability-with-Claude"
+   },
+   "pour_fournisseurs": [
+    "Anthropic"
+   ]
+  },
+  {
+   "entreprise": "Qwant",
+   "secteur": "Moteur de recherche",
+   "pays": "France",
+   "quitte": [
+    "Mistral"
+   ],
+   "pour": "Olala (OVHcloud, France)",
+   "pour_origine": "europe",
+   "en_partie": true,
+   "date": "2026-11",
+   "annonce": "presse",
+   "comment": "Pour les résumés IA de ses réponses",
+   "dit": "D'après Next, le modèle d'OVHcloud consomme environ trois fois moins de ressources et répond 20 % plus vite. Rien n'est dit sur la qualité des réponses. Qwant et OVHcloud font partie de la galaxie d'Octave Klaba.",
+   "source": {
+    "date": "2026-11-19",
+    "media": "Next",
+    "url": "https://next.ink/268119/ovhcloud-des-modeles-et-une-infrastructure-ia-souverains-avec-qwant-shadow-et-staan/"
+   },
+   "pour_fournisseurs": [
+    "OVHcloud"
+   ]
+  },
+  {
+   "entreprise": "Revolut",
+   "secteur": "Banque en ligne",
+   "pays": "Royaume-Uni",
+   "date": "2026-10",
+   "quitte": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "pour": "GLM-5.3 (Z.ai, Chine)",
+   "pour_origine": "chine",
+   "comment": "Modèle ouvert, installé sur ses propres serveurs",
+   "en_partie": true,
+   "dit": "Selon David Abitbol, qui dirige ses opérations d'IA : environ dix fois moins cher, et des livraisons 60 à 70 % plus rapides, pour ses 2 000 ingénieurs.",
+   "source": {
+    "media": "Conférence de David Abitbol (Revolut)",
+    "date": "2026-10-29",
+    "url": "https://www.youtube.com/watch?v=Ok6QdZHCcI8"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Z.ai"
+   ]
+  },
+  {
+   "entreprise": "Rippling",
+   "secteur": "Logiciel RH",
+   "pays": "États-Unis",
+   "quitte": [
+    "Anthropic"
+   ],
+   "pour": "OpenAI (États-Unis)",
+   "pour_origine": "usa",
+   "en_partie": true,
+   "date": "2026-10",
+   "annonce": "presse",
+   "comment": "Pour écrire son code : OpenAI passe de 16 % à 52 %, Anthropic de 57 % à 18 % depuis mai",
+   "dit": "Chiffres donnés par le patron, Parker Conrad, à The Information. Anthropic n'a pas commenté.",
+   "source": {
+    "date": "2026-10-26",
+    "media": "The Next Web, d'après The Information",
+    "url": "https://thenextweb.com/news/openai-discounts-anthropic-customers-replit-rippling"
+   },
+   "pour_fournisseurs": [
+    "OpenAI"
+   ]
+  },
+  {
+   "entreprise": "Crédit Agricole",
+   "secteur": "Banque (LCL, Caisses régionales…)",
+   "pays": "France",
+   "date": "2026-10",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "comment": "Mistral construit avec la banque sa plateforme d'IA interne, au-delà de l'accès à ses modèles",
+   "en_partie": false,
+   "dit": "Le groupe parle d'un partenariat sans exclusivité, pour garder son autonomie stratégique.",
+   "source": {
+    "media": "ActuIA, d'après le communiqué du Crédit Agricole",
+    "date": "2026-10-20",
+    "url": "https://www.actuia.com/actualite/pourquoi-le-credit-agricole-associe-mistral-a-sa-plateforme-dia/"
+   },
+   "annonce": "entreprise",
+   "enjeu": "Un agent conversationnel pour les clients des banques de proximité, développé avec Mistral.",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "Replit",
+   "secteur": "Outil pour coder avec l'IA",
+   "pays": "États-Unis",
+   "quitte": [
+    "Anthropic"
+   ],
+   "pour": "OpenAI (États-Unis)",
+   "pour_origine": "usa",
+   "en_partie": true,
+   "date": "2026-10",
+   "annonce": "entreprise",
+   "comment": "Le patron, Amjad Masad, l'a annoncé sur scène : « coût, partenariat et performance »",
+   "dit": "Replit dit rester « agnostique » : Claude reste au choix des utilisateurs. Une source proche dit que le partenariat avec Anthropic continue.",
+   "source": {
+    "date": "2026-10-16",
+    "media": "Magica, d'après TechCrunch",
+    "url": "https://magica.com/news/replit-anthropic-partnership-dispute"
+   },
+   "pour_fournisseurs": [
+    "OpenAI"
+   ]
+  },
+  {
+   "entreprise": "Ecosia",
+   "secteur": "Moteur de recherche",
+   "pays": "Allemagne",
+   "date": "2026-10",
+   "quitte": [
+    "Mistral"
+   ],
+   "pour": "Qwen, GLM, Kimi (Chine)",
+   "pour_origine": "chine",
+   "comment": "Modèles ouverts, via la plateforme Melious",
+   "en_partie": false,
+   "dit": "Son PDG juge Mistral en retard et dit avoir divisé ses coûts par deux environ. Mistral n'a pas répondu.",
+   "source": {
+    "media": "MacGeneration, d'après Politico",
+    "date": "2026-10-08",
+    "url": "https://www.macg.co/intelligence-artificielle/2026/10/ecosia-lache-mistral-pour-des-ia-chinoises-la-souverainete-europeenne-prend-un-coup-de-bambou-311521"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Alibaba",
+    "Z.ai",
+    "Moonshot"
+   ]
+  },
+  {
+   "entreprise": "CBTS",
+   "secteur": "Services informatiques",
+   "pays": "États-Unis",
+   "date": "2026-09",
+   "quitte": [],
+   "pour": "Claude (Anthropic, États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Claude Enterprise pour ses 2 300 salariés",
+   "en_partie": false,
+   "source": {
+    "media": "Communiqué de CBTS (Business Wire)",
+    "date": "2026-09-23",
+    "url": "https://www.cbts.com/client-stories/cbts-secure-enterprise-ai-deployment"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Anthropic"
+   ]
+  },
+  {
+   "entreprise": "Harvey",
+   "secteur": "IA pour avocats",
+   "pays": "États-Unis",
+   "date": "2026-08",
+   "quitte": [
+    "Modèles loués"
+   ],
+   "pour": "Son propre modèle, bâti sur Kimi K3 (Moonshot, Chine)",
+   "pour_origine": "chine",
+   "comment": "Garde Claude Opus d'Anthropic pour les tâches les plus difficiles",
+   "en_partie": true,
+   "dit": "Harvey n'a pas commenté. Selon Bloomberg, ses marges sont redevenues positives après ce changement.",
+   "source": {
+    "media": "The Next Web, d'après Bloomberg",
+    "date": "2026-09-21",
+    "url": "https://thenextweb.com/news/model-costs-startups-open-weights"
+   },
+   "annonce": "presse",
+   "pour_fournisseurs": [
+    "Moonshot"
+   ]
+  },
+  {
+   "entreprise": "État français (Bercy)",
+   "secteur": "Administration (service public)",
+   "pays": "France",
+   "date": "2026-08",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "comment": "Après la fuite de données à la DGFiP, l'IA souveraine teste la sécurité des systèmes de l'État ; OpenAI est écarté",
+   "en_partie": false,
+   "source": {
+    "media": "Anadolu (AA)",
+    "date": "2026-08-18",
+    "url": "https://www.aa.com.tr/fr/politique/france-cyberattaque-de-la-dgfip-amiel-pr%C3%A9sente-ses-excuses-et-annonce-un-durcissement-de-la-cybers%C3%A9curit%C3%A9-de-l%C3%A9tat/4030889"
+   },
+   "annonce": "presse",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "AT&T",
+   "secteur": "Télécoms",
+   "pays": "États-Unis",
+   "date": "2026-08",
+   "quitte": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "pour": "Nemotron, Llama, Gemma",
+   "pour_origine": "usa",
+   "comment": "Modèles ouverts, pour 40 % des requêtes de ses salariés",
+   "en_partie": true,
+   "dit": "Vise 60 à 70 % des requêtes, et veut garder stable sa facture Anthropic et OpenAI.",
+   "source": {
+    "media": "PYMNTS, d'après The Information",
+    "date": "2026-08",
+    "url": "https://pymnts.com/news/artificial-intelligence/2026/att-slashes-ai-costs-by-adopting-model-routers-and-open-source"
+   },
+   "annonce": "presse",
+   "pour_fournisseurs": [
+    "Nvidia",
+    "Meta",
+    "Google"
+   ]
+  },
+  {
+   "entreprise": "Microsoft",
+   "secteur": "Logiciel",
+   "pays": "États-Unis",
+   "date": "2026-07",
+   "quitte": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "pour": "Ses propres modèles MAI (Microsoft, États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Dans Excel et Outlook, certaines fonctions passent sur les modèles maison, pour réduire les coûts",
+   "en_partie": true,
+   "source": {
+    "media": "SiliconANGLE, d'après Bloomberg",
+    "date": "2026-07-07",
+    "url": "https://siliconangle.com/2026/07/07/microsoft-reportedly-ditching-openais-anthropics-ai-models-favor-cut-costs/"
+   },
+   "annonce": "presse",
+   "pour_fournisseurs": [
+    "Microsoft"
+   ]
+  },
+  {
+   "entreprise": "Conseil supérieur du notariat",
+   "secteur": "Professions juridiques",
+   "pays": "France",
+   "date": "2026-07",
+   "quitte": [],
+   "pour": "Mistral AI, hébergé chez Scaleway (France)",
+   "pour_origine": "europe",
+   "en_partie": false,
+   "comment": "Partenariat de 18 mois pour mettre l'IA à la disposition des notaires, sur le cloud européen de Scaleway.",
+   "dit": "Le notariat met en avant la souveraineté numérique et la sécurité des données de ses clients.",
+   "source": {
+    "media": "Banque des Territoires",
+    "date": "2026-07-09",
+    "url": "https://www.banquedesterritoires.fr/blog-des-territoires/ia-notaires-profession-acte"
+   },
+   "annonce": "entreprise",
+   "enjeu": "Toute une profession, et les actes de millions de Français, s'appuie sur un fournisseur européen.",
+   "pour_fournisseurs": [
+    "Mistral",
+    "Scaleway"
+   ]
+  },
+  {
+   "entreprise": "Microsoft",
+   "secteur": "Logiciels et cloud",
+   "pays": "États-Unis",
+   "date": "2026-07",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "en_partie": false,
+   "comment": "Accord de plusieurs milliards de dollars : Microsoft utilise les centres de données de Mistral et intègre ses modèles dans ses outils, dont Copilot.",
+   "dit": "Les deux entreprises présentent l'accord comme un moyen de développer l'IA en Europe.",
+   "source": {
+    "media": "AFP (via CB News)",
+    "date": "2026-07-21",
+    "url": "https://www.cbnews.fr/node/102599"
+   },
+   "annonce": "presse",
+   "enjeu": "Le géant américain du logiciel devient client d'un fournisseur européen, pour ses modèles comme pour son calcul.",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "Lindy",
+   "secteur": "Assistants IA pour le travail",
+   "pays": "États-Unis",
+   "date": "2026-06",
+   "quitte": [
+    "Anthropic"
+   ],
+   "pour": "DeepSeek (Chine)",
+   "pour_origine": "chine",
+   "comment": "Les assistants de Lindy tournent désormais sur les modèles de DeepSeek",
+   "en_partie": false,
+   "dit": "Son fondateur, Flo Crivello, parle de millions de dollars économisés.",
+   "source": {
+    "media": "Rest of World",
+    "date": "2026-06-17",
+    "url": "https://restofworld.org/2026/when-americans-choose-chinese-ai/"
+   },
+   "annonce": "presse",
+   "pour_fournisseurs": [
+    "DeepSeek"
+   ]
+  },
+  {
+   "entreprise": "TCS (Tata Consultancy Services)",
+   "secteur": "Services informatiques et conseil",
+   "pays": "Inde",
+   "date": "2026-06",
+   "quitte": [],
+   "pour": "Claude (Anthropic, États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Claude pour 50 000 salariés dans 56 pays",
+   "en_partie": false,
+   "source": {
+    "media": "Anthropic",
+    "date": "2026-06-12",
+    "url": "https://www.anthropic.com/news/partnerships"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Anthropic"
+   ]
+  },
+  {
+   "entreprise": "Samsung Electronics (division DX)",
+   "secteur": "Électronique",
+   "pays": "Corée du Sud",
+   "date": "2026-06",
+   "quitte": [],
+   "pour": "ChatGPT, Gemini et Claude (États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Fin de l'interdiction de 2023 : trois IA américaines ouvertes aux salariés, après un test avec 2 500 d'entre eux",
+   "en_partie": false,
+   "source": {
+    "media": "The Elec",
+    "date": "2026-06-11",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=11235"
+   },
+   "annonce": "presse",
+   "pour_fournisseurs": [
+    "OpenAI",
+    "Google",
+    "Anthropic"
+   ]
+  },
+  {
+   "entreprise": "CMA CGM",
+   "secteur": "Transport maritime et logistique",
+   "pays": "France",
+   "date": "2026-06",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "comment": "MAIA, la plateforme d'agents bâtie avec Mistral, déployée à partir du 1er juin pour 80 000 salariés",
+   "en_partie": false,
+   "source": {
+    "media": "CMA CGM",
+    "date": "2026-06-01",
+    "url": "https://www.cmacgm-group.com/en/news-media/ai-now-summit-ai-deployment-across-cma-cgm-group-operations"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "Ecosia",
+   "secteur": "Moteur de recherche",
+   "pays": "Allemagne",
+   "date": "2026-05",
+   "quitte": [
+    "OpenAI"
+   ],
+   "pour": "Mistral (France)",
+   "pour_origine": "europe",
+   "comment": "Pour ses fonctions d'IA",
+   "en_partie": false,
+   "dit": "Cinq mois plus tard, Ecosia quittait Mistral (voir plus haut).",
+   "source": {
+    "media": "MacGeneration",
+    "date": "2026-10-08",
+    "url": "https://www.macg.co/intelligence-artificielle/2026/10/ecosia-lache-mistral-pour-des-ia-chinoises-la-souverainete-europeenne-prend-un-coup-de-bambou-311521"
+   },
+   "annonce": "presse",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "Airbus",
+   "secteur": "Aéronautique, défense et spatial",
+   "pays": "France",
+   "date": "2026-05",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "comment": "Partenariat de cinq ans : ingénierie, hélicoptères, défense et espace",
+   "en_partie": false,
+   "source": {
+    "media": "Maddyness",
+    "date": "2026-05-28",
+    "url": "https://www.maddyness.com/2026/05/28/mistral-ai-souffle-sa-3e-bougie-en-salliant-a-airbus-et-bmw/"
+   },
+   "annonce": "presse",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "BMW",
+   "secteur": "Automobile",
+   "pays": "Allemagne",
+   "date": "2026-05",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "comment": "IA pour l'ingénierie, dont la simulation de crash",
+   "en_partie": false,
+   "source": {
+    "media": "AFP (via 24 News)",
+    "date": "2026-05-28",
+    "url": "https://www.24newshd.tv/28-May-2026/french-ai-firm-mistral-announces-deals-bmw-airbus"
+   },
+   "annonce": "presse",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "EDF",
+   "secteur": "Énergie",
+   "pays": "France",
+   "date": "2026-05",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "comment": "Partenariat de cinq ans : ingénierie nucléaire, maintenance et chantiers des futurs EPR2 (pas la conduite des centrales)",
+   "en_partie": false,
+   "source": {
+    "media": "Communiqué d'EDF",
+    "date": "2026-05-28",
+    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-et-mistral-signent-un-accord-de-partenariat-pour-une-ia-au-service-du-nucleaire-et-de-la-souverainete-numerique"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "KPMG",
+   "secteur": "Audit et conseil",
+   "pays": "International",
+   "date": "2026-05",
+   "quitte": [],
+   "pour": "Claude (Anthropic, États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Les 276 000 salariés du réseau ont accès à Claude",
+   "en_partie": false,
+   "source": {
+    "media": "Communiqué de KPMG",
+    "date": "2026-05-19",
+    "url": "https://kpmg.com/xx/en/media/press-releases/2026/05/kpmg-and-anthropic-sign-global-alliance-and-launch-digital-gateway-powered-by-claude.html"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Anthropic"
+   ]
+  },
+  {
+   "entreprise": "PwC",
+   "secteur": "Audit et conseil",
+   "pays": "États-Unis",
+   "date": "2026-05",
+   "quitte": [],
+   "pour": "Claude (Anthropic, États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Claude Code et Cowork, d'abord aux États-Unis puis dans le monde",
+   "en_partie": false,
+   "source": {
+    "media": "Communiqué de PwC",
+    "date": "2026-05-14",
+    "url": "https://www.pwc.com/us/en/about-us/newsroom/press-releases/anthropic-pwc-expand-alliance-agentic-enterprise.html"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Anthropic"
+   ]
+  },
+  {
+   "entreprise": "Caisse des Dépôts",
+   "secteur": "Finance publique (service public)",
+   "pays": "France",
+   "date": "2026-05",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "comment": "Accord-cadre pour déployer l'IA générative dans le groupe, avec des capacités de calcul",
+   "en_partie": false,
+   "source": {
+    "media": "Banque des Territoires",
+    "date": "2026-05-04",
+    "url": "https://www.banquedesterritoires.fr/le-groupe-caisse-des-depots-sappuie-sur-mistral-pour-deployer-lia-generative-grande-echelle"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "La Banque Postale",
+   "secteur": "Banque",
+   "pays": "France",
+   "date": "2026-05",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "en_partie": false,
+   "comment": "Partenariat de trois ans : les modèles de Mistral installés sur les serveurs de la banque, et Le Chat pour ses collaborateurs.",
+   "dit": "La banque dit vouloir allier performance économique et souveraineté.",
+   "source": {
+    "media": "Communiqué de La Banque Postale",
+    "date": "2026-05-06",
+    "url": "https://www.lapostegroupe.com/en/news/la-banque-postale-signs-a-strategic-partnership-with-mistral-ai-to-accelerate-progress-in-ai"
+   },
+   "annonce": "entreprise",
+   "enjeu": "Une banque qui fait tourner l'IA dans ses propres centres de données garde la main sur ses données clients.",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "Accenture",
+   "secteur": "Conseil et services informatiques",
+   "pays": "International",
+   "date": "2026-02",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "comment": "Accenture devient client de Mistral et en équipe ses équipes",
+   "en_partie": false,
+   "source": {
+    "media": "Communiqué d'Accenture",
+    "date": "2026-02-26",
+    "url": "https://newsroom.accenture.fr/fr/news/2026/accenture-et-mistral-ai-accelerent-la-reinvention-des-entreprises-grace-a-une-ia-deployable-a-grande-echelle-offrant-a-leurs-clients-une-autonomie-strategique"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "Snowflake",
+   "secteur": "Données et cloud",
+   "pays": "États-Unis",
+   "date": "2026-02",
+   "quitte": [],
+   "pour": "OpenAI (États-Unis)",
+   "pour_origine": "usa",
+   "en_partie": false,
+   "comment": "Accord de 200 millions de dollars sur plusieurs années : les modèles d'OpenAI deviennent l'un des principaux moteurs d'IA de la plateforme, pour ses 12 600 clients.",
+   "dit": "Snowflake présente OpenAI comme l'une des principales capacités de modèles de sa plateforme.",
+   "source": {
+    "media": "Communiqué de Snowflake",
+    "date": "2026-02-02",
+    "url": "https://investors.snowflake.com/news/news-details/2026/Snowflake-and-OpenAI-Forge-200-Million-Partnership-to-Bring-Enterprise-Ready-AI-to-the-Worlds-Most-Trusted-Data-Platform/default.aspx"
+   },
+   "annonce": "entreprise",
+   "enjeu": "Deux mois plus tôt, Snowflake avait signé le même montant avec Anthropic : les plateformes de données jouent sur plusieurs fournisseurs.",
+   "pour_fournisseurs": [
+    "OpenAI"
+   ]
+  },
+  {
+   "entreprise": "Allianz",
+   "secteur": "Assurance",
+   "pays": "Allemagne",
+   "date": "2026-01",
+   "quitte": [],
+   "pour": "Claude (Anthropic, États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Claude dans la plateforme d'IA interne, ouverte à tous les salariés ; Claude Code pour des milliers de développeurs",
+   "en_partie": false,
+   "source": {
+    "media": "Communiqué d'Allianz",
+    "date": "2026-01-09",
+    "url": "https://allianz.com/en/mediacenter/news/media-releases/260109-allianz-and-anthropic-forge-global-partnership.html"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Anthropic"
+   ]
+  },
+  {
+   "entreprise": "Ministère des Armées",
+   "secteur": "Défense (service public)",
+   "pays": "France",
+   "date": "2026-01",
+   "quitte": [],
+   "pour": "Mistral AI (France)",
+   "pour_origine": "europe",
+   "comment": "Accord-cadre : les armées, le CEA, l'Onera… peuvent utiliser les modèles de Mistral",
+   "en_partie": false,
+   "source": {
+    "media": "Zonebourse (Reuters)",
+    "date": "2026-01-08",
+    "url": "https://www.zonebourse.com/actualite-bourse/le-ministere-des-armees-francais-attribue-un-accord-cadre-a-mistral-ai-ce7e59dddf8dff21"
+   },
+   "annonce": "entreprise",
+   "pour_fournisseurs": [
+    "Mistral"
+   ]
+  },
+  {
+   "entreprise": "Apple",
+   "secteur": "Électronique grand public",
+   "pays": "États-Unis",
+   "date": "2026-01",
+   "quitte": [],
+   "pour": "Gemini (Google, États-Unis)",
+   "pour_origine": "usa",
+   "comment": "Les prochains modèles d'Apple, dont le nouveau Siri, reposent sur les modèles Gemini et le cloud de Google. Accord sur plusieurs années.",
+   "en_partie": false,
+   "dit": "Apple et Google affirment qu'après une évaluation approfondie, Apple a jugé la technologie de Google la base la plus solide pour ses propres modèles.",
+   "source": {
+    "media": "Déclaration commune d'Apple et Google (via Axios)",
+    "date": "2026-01-13",
+    "url": "https://www.axios.com/2026/01/13/apple-intelligence-google-gemini-siri"
+   },
+   "annonce": "entreprise",
+   "enjeu": "Le nouveau Siri, lancé en septembre, n'est toujours pas disponible sur iPhone en Europe : Apple invoque le règlement européen sur les marchés numériques.",
+   "pour_fournisseurs": [
+    "Google"
+   ]
+  },
+  {
+   "entreprise": "ServiceNow",
+   "secteur": "Logiciels d'entreprise",
+   "pays": "États-Unis",
+   "date": "2026-01",
+   "quitte": [],
+   "pour": "OpenAI et Claude (États-Unis)",
+   "pour_origine": "usa",
+   "en_partie": false,
+   "comment": "Le 20 janvier, OpenAI devient un moteur privilégié de sa plateforme ; le 28, Claude devient le modèle par défaut de son outil de création d'applications et arrive chez ses 29 000 salariés.",
+   "dit": "ServiceNow dit chercher le meilleur modèle pour chaque usage plutôt qu'un fournisseur unique.",
+   "source": {
+    "media": "Communiqué de ServiceNow",
+    "date": "2026-01-28",
+    "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-and-Anthropic-partner-to-help-customers-build-AI-powered-applications-accelerate-time-to-value-and-apply-trusted-AI-to-critical-industries/default.aspx"
+   },
+   "annonce": "entreprise",
+   "enjeu": "Deux fournisseurs américains en une semaine : la plateforme qui fait tourner les processus de grandes entreprises ne veut dépendre d'aucun.",
+   "pour_fournisseurs": [
+    "OpenAI",
+    "Anthropic"
+   ]
+  }
+ ]
 }
