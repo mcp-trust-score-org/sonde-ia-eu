@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-14T15:23:21Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-14T15:10:00Z
+Généré le 2026-12-14T16:23:31Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-14T16:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -11,7 +11,6 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 | **Aucune anomalie** | Mistral | Cloudflare : Increased errors with Cloudflare Workers and Pages Uploads | 2026-12-09T21:13:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Access Configuration Update Delays | 2026-12-08T17:20:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Stream Subscription Update Issue | 2026-12-07T20:20:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
-| **Aucune anomalie** | Mistral | Cloudflare : Cloudflare Network Interconnect Performance Issues | 2026-12-07T16:12:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative APIs] - Instabilities on GLM 5.3 model | 2026-12-09T11:21:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] - [GLOBAL] - Increased error rate for model DeepSeek v4.1 Flash 1017 | 2026-11-17T14:43:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
@@ -44,11 +43,6 @@ _1 événement(s) tombent hors de la période mesurée par la sonde : non crois�
 ### Cloudflare : Stream Subscription Update Issue — Mistral
 - Tag : **Aucune anomalie**
 - Mesures dans la fenêtre : 9
-- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
-
-### Cloudflare : Cloudflare Network Interconnect Performance Issues — Mistral
-- Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 16
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### [Generative APIs] - Instabilities on GLM 5.3 model — Scaleway
