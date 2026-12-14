@@ -1,0 +1,36 @@
+{
+  "genere_le": "2026-12-14T16:40:39+00:00",
+  "objet": "Échecs mesurés par la sonde Iris, scellés dès leur détection",
+  "methode": "Mesures recopiées telles quelles ; SHA-256 des N premières lignes de chaque fichier de veille",
+  "echecs": [
+    {
+      "cle": "ovhcloud|2026-12-14T16:40:35+00:00",
+      "fichier": "veille/2026-12-14.jsonl",
+      "ligne": 399,
+      "mesure": {
+        "type": "veille",
+        "horodatage": "2026-12-14T16:40:35+00:00",
+        "fournisseur": "ovhcloud",
+        "offre": "anonyme",
+        "point": "GitHub Actions (région non garantie)",
+        "modele": "mistral-small-3.2",
+        "modele_id": "Mistral-Small-3.2-24B-Instruct-2506",
+        "succes": false,
+        "statut_http": 503,
+        "erreur": "HTTP 503: { \"message\":\"failure to get a peer from the ring-balancer\", \"request_id\":\"07205d6305bae33f457f1c7044a13525\" }",
+        "ttft_ms": null,
+        "duree_ms": null,
+        "hote": "oai.endpoints.kepler.ai.cloud.ovh.net",
+        "ip": [
+          "51.68.117.147"
+        ]
+      }
+    }
+  ],
+  "fichiers": {
+    "veille/2026-12-14.jsonl": {
+      "sha256": "c0f24fb9a1fed136d0b33228d23974de46a5f3b042a71eb1f827316804a38e35",
+      "lignes": 400
+    }
+  }
+}
