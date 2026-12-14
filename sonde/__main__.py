@@ -8,6 +8,7 @@
     python -m sonde empreinte               # empreinte quotidienne des modèles
     python -m sonde horodater               # manifeste du jour + ancrage OpenTimestamps
     python -m sonde sceller                 # sceau immédiat des échecs récents (lancé par la veille)
+    python -m sonde rapports-incidents      # brouillons DORA / NIS2 des pannes récentes (lancé par la veille)
     python -m sonde dossiers                # un dossier de surveillance par fournisseur
     python -m sonde rapport-public          # brouillon du rapport public
 
@@ -224,6 +225,7 @@ def main(argv: list[str] | None = None) -> int:
     e.add_argument("--fournisseurs", nargs="*", default=None)
     sous.add_parser("horodater", help="manifeste du jour et ancrage OpenTimestamps")
     sous.add_parser("sceller", help="sceller tout de suite les échecs récents de la veille (OpenTimestamps)")
+    sous.add_parser("rapports-incidents", help="brouillons DORA / NIS2 des pannes récentes (lancé par la veille)")
     d = sous.add_parser("dossiers", help="dossiers de surveillance par fournisseur")
     d.add_argument("--jours", type=int, default=30)
     rp = sous.add_parser("rapport-public", help="brouillon du rapport public")
@@ -415,6 +417,18 @@ def main(argv: list[str] | None = None) -> int:
         for l in lignes:
             etat = "référence" if l["est_reference"] else f"similarité {l['similarite_reference']}"
             print(f"  - {l['fournisseur']} · {l['modele']} : {etat}" + (" · ALERTE changement probable" if l.get("alerte") else ""))
+        return 0
+
+    if args.commande == "rapports-incidents":
+        from .rapport_incident import produire as produire_rapports
+        contrats = charger_yaml(RACINE / "config" / "contrats.yaml") or {}
+        res = produire_rapports(RACINE, charger_yaml(RACINE / "config" / "fournisseurs.yaml"),
+                                contrats.get("contrats", contrats) if isinstance(contrats, dict) else {})
+        for r in res["rapports"]:
+            print("  -", r)
+        if res["signal"]:
+            Path("signal-incident.json").write_text(json.dumps(res["signal"], ensure_ascii=False), encoding="utf-8")
+            print("  - à signaler à la rédaction :", res["signal"]["titre"])
         return 0
 
     if args.commande == "sceller":
