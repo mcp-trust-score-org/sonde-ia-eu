@@ -1,0 +1,2194 @@
+{
+ "date": "2026-12-14",
+ "genere_le": "2026-12-14T04:52:10+00:00",
+ "statut": "a_relire",
+ "propositions": [
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "theme": "regulation",
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/regulation.jpg",
+   "article": {
+    "tag": "Régulation, À chaud",
+    "title": "La loi Résilience touche au but.<br/><mark>Plus de 15 000 organisations</mark> concernées.",
+    "chapo": "Députés et sénateurs se sont mis d'accord le 10 décembre sur la loi qui fait entrer NIS2 et DORA dans le droit français. L'adoption définitive est attendue cette semaine, avec deux ans de retard. Pour les entreprises concernées, surveiller ses fournisseurs numériques devient une obligation.",
+    "fait": [
+     "Réunis en commission mixte paritaire le 10 décembre, députés et sénateurs ont trouvé un texte commun sur le projet de loi « relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité ». Il transpose trois textes européens : la directive NIS2 sur la cybersécurité, le règlement DORA pour la finance et la directive sur la résilience des entités critiques.",
+     "Le projet avait été déposé au Sénat en octobre 2024. Il doit encore être voté une dernière fois par les deux chambres, ce qui est attendu cette semaine."
+    ],
+    "consequence": [
+     "Plus de 15 000 organisations sont concernées selon Le Monde Informatique, environ 18 000 selon Acteurs publics, administrations et collectivités comprises. Elles devront s'enregistrer auprès de l'ANSSI, déclarer leurs incidents importants, prendre des mesures de sécurité adaptées et préparer la gestion de crise.",
+     "Les dirigeants deviennent responsables, et un régime de sanctions est créé."
+    ],
+    "lien": [
+     "NIS2 ne s'arrête pas aux murs de l'entreprise : la directive demande aussi de sécuriser sa chaîne d'approvisionnement, donc ses relations avec ses fournisseurs. Cloud, logiciels, services d'IA : chaque prestataire devient un risque à suivre.",
+     "Savez-vous aujourd'hui lesquels de vos fournisseurs numériques sont indispensables, et ce que vous feriez s'ils tombaient ?"
+    ],
+    "une_mini": {
+     "fait": "Accord au Parlement le 10 décembre sur la loi qui transpose NIS2 et DORA.",
+     "consequence": "Plus de 15 000 organisations devront déclarer leurs incidents et renforcer leur sécurité.",
+     "dependance": "Les fournisseurs numériques entrent dans le périmètre : chacun devient un risque à suivre."
+    },
+    "sources": [
+     {
+      "label": "Le Monde Informatique : NIS 2 et DORA, un accord parlementaire débloque la transposition",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise"
+     },
+     {
+      "label": "LCP : vers l'adoption définitive du projet de loi « cyber résilience »",
+      "url": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624"
+     },
+     {
+      "label": "Acteurs publics : ce que contient la copie finale de la loi",
+      "url": "https://acteurspublics.fr/articles/projet-de-loi-resilience-et-cybersecurite-la-responsabilite-financiere-des-agents-publics-disparait-de-la-copie-finale/"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "semaine": "du lundi 7 décembre au dimanche 13 décembre",
+    "numero_de_semaine": 50,
+    "evenements_collectes": 7,
+    "par_acteur": {
+     "Cloudflare": 7
+    },
+    "par_type": {
+     "incident_amont": 7
+    },
+    "croisements_par_niveau": {
+     "Aucune anomalie": 7
+    },
+    "anomalies_mesurees": [],
+    "non_couverts": 1,
+    "evenements_ecartes_pages_de_statut": 13
+   },
+   "alertes_charte": [],
+   "statut": "publie",
+   "publie_le": "2026-12-14T08:17:01+00:00"
+  },
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "theme": "cybersecurite",
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/cyber.jpg",
+   "article": {
+    "tag": "Cybersécurité",
+    "title": "L'IA fissure le chiffrement.<br/>La finance doit <mark>changer de serrures</mark>.",
+    "chapo": "Début décembre, Anthropic et OpenAI ont révélé que des IA pas encore publiées avaient trouvé des faiblesses dans une partie de la cryptographie qui protège Internet. Pas de menace immédiate, assurent-elles. Mais en France, l'ANSSI et l'AMF demandent d'accélérer.",
+    "fait": [
+     "Le 2 décembre, la NSA, l'agence américaine de cybersécurité CISA et la Maison Blanche ont appelé à passer au plus vite à la cryptographie « post-quantique », après avoir été alertées par des laboratoires d'IA. Le 5 décembre, Anthropic et OpenAI ont confirmé : en testant des modèles pas encore publiés, leurs chercheurs ont trouvé, chacun de leur côté, des faiblesses dans des systèmes de chiffrement utilisés aujourd'hui.",
+     "Elles ne disent pas lesquels et gardent les détails pour elles, après les avoir transmis au gouvernement américain. Les nouvelles normes post-quantiques ne seraient pas touchées. Les deux entreprises avancent leur propre migration au premier semestre 2027, et Anthropic a interdit le 8 décembre certains travaux d'attaque du chiffrement avec Claude."
+    ],
+    "consequence": [
+     "Le 4 décembre, l'ANSSI a jugé qu'il n'y avait pas de menace opérationnelle immédiate, mais elle maintient son objectif : avoir migré les systèmes sensibles vers la cryptographie post-quantique d'ici fin 2030.",
+     "Le même jour, l'AMF a demandé aux acteurs qu'elle supervise de faire l'inventaire de la cryptographie qu'ils utilisent, d'en évaluer les risques, de commencer la migration et de l'inscrire au budget. Elle vérifiera leur préparation lors de ses contrôles."
+    ],
+    "lien": [
+     "Le chiffrement d'une entreprise ne se trouve pas seulement chez elle : il est aussi dans le cloud, les logiciels et les services de ses fournisseurs. L'inventaire demandé par l'AMF passe donc par eux.",
+     "Savez-vous lesquels de vos fournisseurs chiffrent vos données, et avec quoi ?"
+    ],
+    "une_mini": {
+     "fait": "Des IA d'Anthropic et d'OpenAI ont trouvé des failles dans une partie du chiffrement d'Internet.",
+     "consequence": "L'AMF demande aux acteurs financiers d'inventorier leur cryptographie et de migrer ; l'ANSSI vise fin 2030.",
+     "dependance": "Une grande partie du chiffrement est chez les fournisseurs : l'inventaire passe par eux."
+    },
+    "sources": [
+     {
+      "label": "Anthropic et OpenAI : déclaration commune sur les avancées en cryptographie (en anglais)",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+     },
+     {
+      "label": "ANSSI : avis sur les avancées permises par l'IA et leur impact sur la cryptographie",
+      "url": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+     },
+     {
+      "label": "Économie Matin : Anthropic bride son IA, le secteur financier doit accélérer",
+      "url": "https://www.economiematin.fr/ia-chiffrement-finance-transition-cryptographie-post-quantique"
+     },
+     {
+      "label": "Le Monde Informatique : Anthropic et OpenAI accélèrent leur migration post-quantique",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "semaine": "du lundi 7 décembre au dimanche 13 décembre",
+    "numero_de_semaine": 50,
+    "evenements_collectes": 7,
+    "par_acteur": {
+     "Cloudflare": 7
+    },
+    "par_type": {
+     "incident_amont": 7
+    },
+    "croisements_par_niveau": {
+     "Aucune anomalie": 7
+    },
+    "anomalies_mesurees": [],
+    "non_couverts": 1,
+    "evenements_ecartes_pages_de_statut": 13
+   },
+   "alertes_charte": [],
+   "statut": "publie",
+   "publie_le": "2026-12-14T12:30:51+00:00"
+  },
+  {
+   "rubrique": "tous_connectes",
+   "auteur": "rédaction",
+   "article": {
+    "tag": "IA",
+    "title": "Des polices d'écriture pour piéger les IA.<br/>Mais <mark>pas sans dégâts.</mark>",
+    "chapo": "Pour empêcher les robots d'IA d'aspirer leurs textes, des créateurs lancent des polices d'écriture lisibles par les humains et brouillées pour les machines. L'idée séduit les auteurs. Mais le web est lu par bien d'autres machines que les IA.",
+    "fait": [
+     "En Australie, l'université RMIT, l'agence TBWA et la guilde des scénaristes australiens ont lancé Sans AI. Grâce à une extension pour Chrome, chaque lettre est remplacée en coulisses par un code aléatoire : le lecteur voit un texte normal, le robot qui le copie récupère une bouillie de signes.",
+     "Une autre police, ShieldFont, conçue par un studio brésilien et une fonderie danoise, va plus loin : elle glisse dans le code de la page de faux mots, pour que les robots apprennent des phrases subtilement fausses."
+    ],
+    "consequence": [
+     "RMIT le reconnaît : Sans AI freine l'aspiration massive par des robots, pas quelqu'un qui colle lui-même un texte dans une IA.",
+     "Et ces pièges touchent aussi des outils dont dépendent les humains. Les lecteurs d'écran des personnes malvoyantes, les moteurs de recherche, la traduction ou le simple copier-coller lisent le même code : avec ShieldFont, ils récupèrent les faux mots."
+    ],
+    "lien": [
+     "Le web est désormais lu autant par des machines que par des humains. Se protéger des unes sans exclure les autres devient un casse-tête.",
+     "Accepteriez-vous qu'un texte soit moins accessible pour qu'il échappe aux IA ?"
+    ],
+    "une_mini": {
+     "fait": "Sans AI et ShieldFont brouillent les textes pour les robots d'IA, pas pour les lecteurs.",
+     "consequence": "Les lecteurs d'écran et les moteurs de recherche peuvent aussi être trompés.",
+     "dependance": "Le web est lu autant par des machines que par des humains."
+    },
+    "sources": [
+     {
+      "label": "Euronews : RMIT lance Sans AI, une police pour bloquer le scraping des IA",
+      "url": "https://fr.euronews.com/2026/12/11/rmit-lance-sans-ai-une-police-pour-bloquer-le-scraping-des-ia"
+     },
+     {
+      "label": "RTBF : ShieldFont, la police d'écriture qui protège de l'IA",
+      "url": "https://www.rtbf.be/article/shieldfont-c-est-quoi-cette-police-d-ecriture-qui-protege-de-l-intelligence-artificielle-11766238"
+     },
+     {
+      "label": "Fstoppers (en anglais) : les limites de ShieldFont pour l'accessibilité",
+      "url": "https://fstoppers.com/artificial-intelligence/new-font-reads-normally-feeds-ai-scrapers-nonsense-904029"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "tendances_wikipedia": [
+     {
+      "sujet": "Shana Mendes",
+      "langue": "fr",
+      "rang_wikipedia": 1,
+      "page": "https://fr.wikipedia.org/wiki/Shana_Mendes",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       }
+      ]
+     },
+     {
+      "sujet": "David Lisnard",
+      "langue": "fr",
+      "rang_wikipedia": 2,
+      "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "titres_de_presse": [
+       {
+        "titre": "Présidentielle 2027 : \"Pour l'instant David Lisnard a tout intérêt à rester flou\"",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-pr%C3%A9sidentielle-2027-pour-l-instant-david-lisnard-a-tout-int%C3%A9r%C3%AAt-%C3%A0-rester-flou"
+       },
+       {
+        "titre": "\"Il fait du bien\" : à Lyon, le pari libéral de David Lisnard séduit les déçus de LR",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france"
+       },
+       {
+        "titre": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche"
+       },
+       {
+        "titre": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve"
+       }
+      ]
+     },
+     {
+      "sujet": "Miss France 2027",
+      "langue": "fr",
+      "rang_wikipedia": 3,
+      "page": "https://fr.wikipedia.org/wiki/Miss_France_2027",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       },
+       {
+        "titre": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos"
+       },
+       {
+        "titre": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir"
+       }
+      ]
+     },
+     {
+      "sujet": "Lee Majors",
+      "langue": "fr",
+      "rang_wikipedia": 4,
+      "page": "https://fr.wikipedia.org/wiki/Lee_Majors",
+      "titres_de_presse": [
+       {
+        "titre": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html"
+       },
+       {
+        "titre": "Lee Majors, acteur star de « L’Homme qui valait 3 milliards » et de « L’Homme qui tombe à pic », est mort à 87 ans",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/arts-stars/serie/4269698-20261213-lee-majors-acteur-star-homme-valait-3-milliards-homme-tombe-pic-mort-87-ans"
+       },
+       {
+        "titre": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+        "media": "Le Monde",
+        "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html"
+       },
+       {
+        "titre": "TV actor Lee Majors dies aged 87",
+        "media": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o"
+       }
+      ]
+     },
+     {
+      "sujet": "Le Nom de la rose (film)",
+      "langue": "fr",
+      "rang_wikipedia": 5,
+      "page": "https://fr.wikipedia.org/wiki/Le_Nom_de_la_rose_%28film%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Miss France",
+      "langue": "fr",
+      "rang_wikipedia": 6,
+      "page": "https://fr.wikipedia.org/wiki/Miss_France",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       },
+       {
+        "titre": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos"
+       },
+       {
+        "titre": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir"
+       }
+      ]
+     },
+     {
+      "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "langue": "fr",
+      "rang_wikipedia": 7,
+      "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Miss France 2026",
+      "langue": "fr",
+      "rang_wikipedia": 8,
+      "page": "https://fr.wikipedia.org/wiki/Miss_France_2026",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       },
+       {
+        "titre": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos"
+       },
+       {
+        "titre": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir"
+       }
+      ]
+     },
+     {
+      "sujet": "Frères (film, 2024)",
+      "langue": "fr",
+      "rang_wikipedia": 9,
+      "page": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_%28film%2C_2024%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Hinaupoko Devèze",
+      "langue": "fr",
+      "rang_wikipedia": 10,
+      "page": "https://fr.wikipedia.org/wiki/Hinaupoko_Dev%C3%A8ze",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Jean-Christophe Mitterrand",
+      "langue": "fr",
+      "rang_wikipedia": 11,
+      "page": "https://fr.wikipedia.org/wiki/Jean-Christophe_Mitterrand",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Gérard Filoche",
+      "langue": "fr",
+      "rang_wikipedia": 12,
+      "page": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Filoche",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Arnold Schwarzenegger",
+      "langue": "fr",
+      "rang_wikipedia": 13,
+      "page": "https://fr.wikipedia.org/wiki/Arnold_Schwarzenegger",
+      "titres_de_presse": [
+       {
+        "titre": "Survivors to address grooming gangs inquiry as public hearings begin",
+        "media": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo"
+       },
+       {
+        "titre": "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "media": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
+       }
+      ]
+     },
+     {
+      "sujet": "Dwayne Johnson",
+      "langue": "fr",
+      "rang_wikipedia": 14,
+      "page": "https://fr.wikipedia.org/wiki/Dwayne_Johnson",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Dune, deuxième partie",
+      "langue": "fr",
+      "rang_wikipedia": 15,
+      "page": "https://fr.wikipedia.org/wiki/Dune%2C_deuxi%C3%A8me_partie",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "JonBenét Ramsey",
+      "langue": "fr",
+      "rang_wikipedia": 16,
+      "page": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Christian Slater",
+      "langue": "fr",
+      "rang_wikipedia": 17,
+      "page": "https://fr.wikipedia.org/wiki/Christian_Slater",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Miss Nord-Pas-de-Calais",
+      "langue": "fr",
+      "rang_wikipedia": 18,
+      "page": "https://fr.wikipedia.org/wiki/Miss_Nord-Pas-de-Calais",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       }
+      ]
+     },
+     {
+      "sujet": "Iris Mittenaere",
+      "langue": "fr",
+      "rang_wikipedia": 19,
+      "page": "https://fr.wikipedia.org/wiki/Iris_Mittenaere",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Dune (film, 2021)",
+      "langue": "fr",
+      "rang_wikipedia": 20,
+      "page": "https://fr.wikipedia.org/wiki/Dune_%28film%2C_2021%29",
+      "titres_de_presse": [
+       {
+        "titre": "Denis Villeneuve libère les Fremen dans le dernier volet de \"Dune\" et s'affranchit de l'œuvre de Frank Herbert",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/denis-villeneuve-libere-les-fremen-dans-le-dernier-volet-de-dune-et-s-affranchit-de-l-uvre-de-frank-herbert_8321910.html"
+       }
+      ]
+     },
+     {
+      "sujet": "Ginette Kolinka",
+      "langue": "fr",
+      "rang_wikipedia": 21,
+      "page": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
+      "titres_de_presse": [
+       {
+        "titre": "David Teboul : \"Ginette Kolinka n'arrivait plus à pleurer\"",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261213-david-teboul-ginette-kolinka-n-arrivait-plus-%C3%A0-pleurer"
+       }
+      ]
+     },
+     {
+      "sujet": "Yaël Braun-Pivet",
+      "langue": "fr",
+      "rang_wikipedia": 22,
+      "page": "https://fr.wikipedia.org/wiki/Ya%C3%ABl_Braun-Pivet",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Dominique Schnapper",
+      "langue": "fr",
+      "rang_wikipedia": 23,
+      "page": "https://fr.wikipedia.org/wiki/Dominique_Schnapper",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Richard Kolinka",
+      "langue": "fr",
+      "rang_wikipedia": 24,
+      "page": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Valentina Vargas",
+      "langue": "fr",
+      "rang_wikipedia": 25,
+      "page": "https://fr.wikipedia.org/wiki/Valentina_Vargas",
+      "titres_de_presse": []
+     }
+    ],
+    "presse_grand_public": [
+     {
+      "titre": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html"
+     },
+     {
+      "titre": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html"
+     },
+     {
+      "titre": "\"Privilégier le nombre de vies que vous pouvez sauver\" : un médecin raconte l'horreur de Crans-Montana",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html"
+     },
+     {
+      "titre": "L'OM frappe un grand coup en s'imposant à Lyon en Ligue 1 et devient seul dauphin du PSG",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/foot/ligue-1/l-om-frappe-un-grand-coup-en-s-imposant-a-lyon-en-ligue-1-et-devient-seul-dauphin-du-psg_8328081.html"
+     },
+     {
+      "titre": "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/handball/sur-le-fil-l-equipe-de-france-s-incline-contre-l-allemagne-mais-conserve-ses-chances-de-qualification-en-demi-finale-de-l-euro-de-handball_8327997.html"
+     },
+     {
+      "titre": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html"
+     },
+     {
+      "titre": "En Inde, le gouvernement prévient qu'une quarantaine de mineurs sont piégés dans une mine de charbon après une explosion",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html"
+     },
+     {
+      "titre": "Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sante/drogue-addictions/cocaine/un-francais-arrete-en-colombie-soupconne-de-coordonner-des-expeditions-de-cocaine-vers-la-martinique-et-l-europe_8327850.html"
+     },
+     {
+      "titre": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html"
+     },
+     {
+      "titre": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html"
+     },
+     {
+      "titre": "Denis Villeneuve libère les Fremen dans le dernier volet de \"Dune\" et s'affranchit de l'œuvre de Frank Herbert",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/denis-villeneuve-libere-les-fremen-dans-le-dernier-volet-de-dune-et-s-affranchit-de-l-uvre-de-frank-herbert_8321910.html"
+     },
+     {
+      "titre": "Avant le G20, Volodymyr Zelensky appelle à ne \"pas oublier\" que la Russie est l'agresseur en Ukraine",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html"
+     },
+     {
+      "titre": "Le père de Marion Wagon en appelle à Emmanuel Macron \"pour lui demander de débloquer la situation\"",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-pere-de-marion-wagon-en-appelle-a-emmanuel-macron-pour-lui-demander-de-debloquer-la-situation_8327703.html"
+     },
+     {
+      "titre": "Emilien Claude troisième de la mass start du Grand Bornand en Coupe du monde de biathlon après un final serré",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/emilien-claude-troisieme-de-la-mass-start-du-grand-bornand-en-coupe-du-monde-de-biathlon-apres-un-final-serre_8327733.html"
+     },
+     {
+      "titre": "\"Un langage que les humains ne comprennent pas\" : pourquoi le \"neuralese\", utilisé par les intelligences artificielles, inquiète les spécialistes",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-langage-que-les-humains-ne-comprennent-pas-pourquoi-le-neuralese-utilise-par-les-intelligences-artificielles-inquiete-les-specialistes_8324838.html"
+     },
+     {
+      "titre": "\"Un moment unique\" : le musée d'Orsay a fêté ses 40 ans avec une soirée signée Thomas Jolly",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/arts-expos/musee-orsay/un-moment-unique-le-musee-d-orsay-a-fete-ses-40-ans-avec-une-soiree-signee-thomas-joly_8327571.html"
+     },
+     {
+      "titre": "\"Carmen, l'oiseau rebelle\", le film d'animation qui revisite avec éclat l'œuvre de Georges Bizet",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/carmen-l-oiseau-rebelle-le-film-d-animation-qui-revisite-avec-eclat-l-uvre-de-georges-bizet_8301114.html"
+     },
+     {
+      "titre": "Guérir la drépanocytose avant la naissance, le pari ambitieux d'une équipe de chercheurs",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sante/guerir-la-drepanocytose-avant-la-naissance-le-pari-ambitieux-d-une-equipe-de-chercheurs_8326686.html"
+     },
+     {
+      "titre": "\"Chaque caractère est remplacé par un code aléatoire caché\" : cette nouvelle police d'écriture \"incompréhensible\" pour l'IA est-elle vraiment efficace ?",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/chaque-caractere-est-remplace-par-un-code-aleatoire-cache-cette-nouvelle-police-d-ecriture-incomprehensible-pour-l-ia-est-elle-vraiment-efficace_8324928.html"
+     },
+     {
+      "titre": "France Télévisions diffusera \"en intégralité et en exclusivité\" l'ensemble des rencontres des Tournois des six nations 2027 masculin et féminin",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/rugby/six-nations/france-televisions-diffusera-en-integralite-et-en-exclusivite-l-ensemble-des-rencontres-des-tournois-des-six-nations-2027-masculin-et-feminin_8327595.html"
+     },
+     {
+      "titre": "Le Mont-Saint-Michel change officiellement de gouvernance",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/patrimoine/le-mont-saint-michel-change-officiellement-de-gouvernance_8327679.html"
+     },
+     {
+      "titre": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/israel/la-souffrance-humaine-n-est-pas-une-arme-en-israel-le-nouveau-chef-de-la-diplomatie-promet-de-changer-d-approche_8327712.html"
+     },
+     {
+      "titre": "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html"
+     },
+     {
+      "titre": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html"
+     },
+     {
+      "titre": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html"
+     },
+     {
+      "titre": "\"Beforeigners\" : des migrants venus du passé",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/beforeigners-des-migrants-venus-du-passe_8282984.html"
+     },
+     {
+      "titre": "Barbara Carlotti et Clarika ressuscitent une chanson féministe d'Agnès Varda",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/barbara-carlotti-et-clarika-ressuscitent-une-chanson-feministe-d-agnes-varda_8282966.html"
+     },
+     {
+      "titre": "Les dix immanquables polars et thrillers étrangers 2026 à (s')offrir",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/livres/les-dix-immanquables-polars-et-thrillers-etrangers-2026-a-s-offrir_8320038.html"
+     },
+     {
+      "titre": "Cinéma : comment Ahmed Sylla a prêté sa voix au \"Chat Chapeauté\" ?",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/france-info-junior/cinema-comment-ahmed-sylla-a-prete-sa-voix-au-chat-chapeaute_8282990.html"
+     },
+     {
+      "titre": "ENTRETIEN. \"L'opéra de Bizet a toujours fait partie de ma vie\" : Camélia Jordana prête sa voix à l'héroïne du film d'animation \"Carmen, l'oiseau rebelle\"",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/entretien-l-opera-de-bizet-a-toujours-fait-partie-de-ma-vie-camelia-jordana-prete-sa-voix-a-l-heroine-du-film-d-animation-carmen-l-oiseau-rebelle_8312583.html"
+     },
+     {
+      "titre": "Laurent Hopman : \"Friends était atypique et révolutionnaire à sa création\"",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/l-invite-culture/laurent-hopman-friends-etait-atypique-et-revolutionnaire-a-sa-creation_8282960.html"
+     },
+     {
+      "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+     },
+     {
+      "titre": "\"Tire-bouchon\", \"mitraillette\" ou \"coup de cul\" : les pas du french cancan devraient entrer au patrimoine culturel national",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/spectacles/danse/tire-bouchon-mitraillette-ou-coup-de-cul-les-pas-du-french-cancan-devraient-entrer-au-patrimoine-culturel-national_8327469.html"
+     },
+     {
+      "titre": "Dior, Chanel, Chloé, Jean-Charles de Castelbajac... Six beaux livres pour fashionistas à glisser sous le sapin",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/mode/dior-chanel-chloe-jean-charles-de-castelbajac-six-beaux-livres-pour-fashionistas-a-glisser-sous-le-sapin_8253187.html"
+     },
+     {
+      "titre": "ENTRETIEN. \"L'idée, c'était de faire un film d'auteur en grand, dans le style des films qui nous ont fait aimer le cinéma\" : Javier Calvo et Javier Ambrossi racontent la genèse de \"La Bola Negra\"",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/entretien-l-idee-c-etait-de-faire-un-film-d-auteur-en-grand-dans-le-style-des-films-qui-nous-ont-fait-aimer-le-cinema-javier-calvo-et-javier-ambrossi-racontent-la-genese-de-la-bola-negra_8314332.html"
+     },
+     {
+      "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+     },
+     {
+      "titre": "30 ans de Mars Attacks! : un film anti-Trump avant l'heure",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/30-ans-de-mars-attacks-un-film-anti-trump-avant-l-heure_8326701.html"
+     },
+     {
+      "titre": "Robert Pattinson est \"impatient\" d'incarner le prochain James Bond sous la direction de Denis Villeneuve",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/robert-pattinson-est-impatient-d-incarner-le-prochain-james-bond-sous-la-direction-de-denis-villeneuve_8327043.html"
+     },
+     {
+      "titre": "Plus de 40 ans après sa sortie, le père Noël est toujours une ordure",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/plus-de-40-ans-apres-sa-sortie-le-pere-noel-est-toujours-une-ordure_8327091.html"
+     },
+     {
+      "titre": "Au musée du Louvre, le \"Radeau de la Méduse\" livre ses derniers secrets avant sa restauration",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/arts-expos/peinture/au-musee-du-louvre-le-radeau-de-la-meduse-livre-ses-derniers-secrets-avant-sa-restauration_8326827.html"
+     }
+    ],
+    "ecartes_hors_ligne": 15,
+    "deja_en_ligne": [
+     "Les ministères du Travail et de la Santé piratés. Une seule plateforme, plusieurs applications touchées.",
+     "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
+     "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
+     "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
+     "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+     "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+     "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+     "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+     "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+     "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+     "Une peluche affole la planète. Les robots achètent avant vous.",
+     "Gardez un peu d'argent liquide chez vous."
+    ],
+    "rendez_vous_du_calendrier": [
+     {
+      "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+      "phase": "pendant",
+      "dates": "du 2026-12-01 au 2026-12-24",
+      "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+      "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+      "titres_de_presse": [],
+      "etudes_du_panier": [
+       {
+        "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+        "media": "Journal du Geek",
+        "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+        "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+       },
+       {
+        "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+        "media": "CNIL",
+        "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+        "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+       },
+       {
+        "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+        "media": "Leptidigital",
+        "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+        "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+       }
+      ]
+     },
+     {
+      "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+      "phase": "avant",
+      "dans_jours": 3,
+      "dates": "du 2026-12-17 au 2026-12-20",
+      "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+      "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+      "titres_de_presse": [],
+      "etudes_du_panier": []
+     }
+    ],
+    "themes_suivis_par_la_redaction": [
+     {
+      "theme": "IA et travail",
+      "articles": [
+       {
+        "titre": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
+        "media": "Numerama",
+        "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
+        "date": "2026-12-13",
+        "langue": "français"
+       },
+       {
+        "titre": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
+        "media": "Pixels (Le Monde)",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
+        "date": "2026-12-11",
+        "langue": "français"
+       },
+       {
+        "titre": "Databricks décline Genie pour les métiers de la banque et de l’assurance",
+        "media": "Le Monde Informatique",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance",
+        "date": "2026-12-11",
+        "langue": "français"
+       },
+       {
+        "titre": "Stellantis unifie les RH de ses 260 000 salariés avec Workday",
+        "media": "Silicon.fr",
+        "url": "https://www.silicon.fr/workspace-1376/stellantis-unifie-les-rh-de-ses-260-000-salaries-avec-231021",
+        "date": "2026-12-10",
+        "langue": "français"
+       },
+       {
+        "titre": "Most workers say babysitting AI agents is more hassle than just doing the job",
+        "media": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+        "date": "2026-12-09",
+        "langue": "anglais"
+       },
+       {
+        "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
+        "media": "Le Monde Informatique",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+        "date": "2026-12-09",
+        "langue": "français"
+       }
+      ]
+     }
+    ]
+   },
+   "alertes_charte": [],
+   "theme": "ia",
+   "image": "assets/photos/ia.jpg",
+   "format": "a_chaud",
+   "statut": "publie",
+   "publie_le": "2026-12-14T08:21:25+00:00"
+  },
+  {
+   "rubrique": "tous_connectes",
+   "auteur": "rédaction",
+   "article": {
+    "tag": "Régulation",
+    "title": "Siri parle français.<br/><mark>Sauf aux Français.</mark>",
+    "chapo": "Depuis fin octobre, le nouveau Siri, construit avec l'IA Gemini de Google, comprend le français. Mais sur les iPhone en France, il reste éteint. Apple et Bruxelles se renvoient la balle, et aucune date n'est annoncée.",
+    "fait": [
+     "Siri AI est un Siri entièrement refait, qui repose sur les modèles Gemini de Google depuis un accord signé en janvier entre Apple et Google. Sorti en septembre, d'abord en anglais, il a appris le 26 octobre le français, l'espagnol, le portugais, le japonais et le coréen.",
+     "Mais dans l'Union européenne, il reste indisponible sur iPhone, iPad et Apple Watch. Il fonctionne en revanche sur les Mac et le casque Vision Pro, que le règlement européen sur les marchés numériques (DMA) ne vise pas de la même façon."
+    ],
+    "consequence": [
+     "Apple accuse le DMA : pour lancer Siri AI, il devrait ouvrir aux assistants concurrents le même accès aux données et aux applications du téléphone, ce qu'il juge dangereux pour la vie privée. Il dit avoir proposé un accès limité et un déploiement étalé sur 18 mois.",
+     "La Commission européenne répond que le DMA n'interdit rien : Apple peut lancer son service, à condition d'ouvrir les mêmes fonctions aux autres assistants, avec l'accord de l'utilisateur. Elle juge illégale la demande d'exemption de 18 mois."
+    ],
+    "lien": [
+     "Un assistant de téléphone dépend désormais de trois acteurs : le fabricant, l'entreprise d'IA qui le fait tourner, et le régulateur qui décide de ce qu'il a le droit de faire.",
+     "Vous préférez un Siri plus malin, ou un téléphone ouvert aux assistants concurrents ?"
+    ],
+    "une_mini": {
+     "fait": "Le nouveau Siri, construit avec Gemini de Google, parle français depuis fin octobre.",
+     "consequence": "Il reste bloqué sur les iPhone européens : Apple accuse le DMA, Bruxelles conteste.",
+     "dependance": "Un assistant dépend du fabricant, de l'IA qui le fait tourner et du régulateur."
+    },
+    "sources": [
+     {
+      "label": "iPhoneSoft : Siri AI parle français, espagnol et portugais, mais pas en Europe",
+      "url": "https://iphonesoft.fr/2026/10/27/ios-27-2-siri-ai-parle-francais-espagnol-portugais-pas-europe"
+     },
+     {
+      "label": "Apple : en raison du DMA, le déploiement de Siri dans l'UE est retardé",
+      "url": "https://www.apple.com/fr/newsroom/2026/06/due-to-dma-siri-ai-delayed-in-eu-for-ios-27-and-ipados-27/"
+     },
+     {
+      "label": "MacGeneration : Siri AI en Europe, Apple ou Bruxelles, qui bloque vraiment ?",
+      "url": "https://www.macg.co/aapl/2026/08/siri-ai-en-europe-apple-ou-bruxelles-qui-bloque-reellement-son-arrivee-310433"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "tendances_wikipedia": [
+     {
+      "sujet": "Shana Mendes",
+      "langue": "fr",
+      "rang_wikipedia": 1,
+      "page": "https://fr.wikipedia.org/wiki/Shana_Mendes",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       }
+      ]
+     },
+     {
+      "sujet": "David Lisnard",
+      "langue": "fr",
+      "rang_wikipedia": 2,
+      "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "titres_de_presse": [
+       {
+        "titre": "Présidentielle 2027 : \"Pour l'instant David Lisnard a tout intérêt à rester flou\"",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-pr%C3%A9sidentielle-2027-pour-l-instant-david-lisnard-a-tout-int%C3%A9r%C3%AAt-%C3%A0-rester-flou"
+       },
+       {
+        "titre": "\"Il fait du bien\" : à Lyon, le pari libéral de David Lisnard séduit les déçus de LR",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france"
+       },
+       {
+        "titre": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche"
+       },
+       {
+        "titre": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve"
+       }
+      ]
+     },
+     {
+      "sujet": "Miss France 2027",
+      "langue": "fr",
+      "rang_wikipedia": 3,
+      "page": "https://fr.wikipedia.org/wiki/Miss_France_2027",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       },
+       {
+        "titre": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos"
+       },
+       {
+        "titre": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir"
+       }
+      ]
+     },
+     {
+      "sujet": "Lee Majors",
+      "langue": "fr",
+      "rang_wikipedia": 4,
+      "page": "https://fr.wikipedia.org/wiki/Lee_Majors",
+      "titres_de_presse": [
+       {
+        "titre": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html"
+       },
+       {
+        "titre": "Lee Majors, acteur star de « L’Homme qui valait 3 milliards » et de « L’Homme qui tombe à pic », est mort à 87 ans",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/arts-stars/serie/4269698-20261213-lee-majors-acteur-star-homme-valait-3-milliards-homme-tombe-pic-mort-87-ans"
+       },
+       {
+        "titre": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+        "media": "Le Monde",
+        "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html"
+       },
+       {
+        "titre": "TV actor Lee Majors dies aged 87",
+        "media": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o"
+       }
+      ]
+     },
+     {
+      "sujet": "Le Nom de la rose (film)",
+      "langue": "fr",
+      "rang_wikipedia": 5,
+      "page": "https://fr.wikipedia.org/wiki/Le_Nom_de_la_rose_%28film%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Miss France",
+      "langue": "fr",
+      "rang_wikipedia": 6,
+      "page": "https://fr.wikipedia.org/wiki/Miss_France",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       },
+       {
+        "titre": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos"
+       },
+       {
+        "titre": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir"
+       }
+      ]
+     },
+     {
+      "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "langue": "fr",
+      "rang_wikipedia": 7,
+      "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Miss France 2026",
+      "langue": "fr",
+      "rang_wikipedia": 8,
+      "page": "https://fr.wikipedia.org/wiki/Miss_France_2026",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       },
+       {
+        "titre": "Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos"
+       },
+       {
+        "titre": "En images - Miss France 2027 : La Miss de votre région avait quelle robe ? Venez voir !",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4269621-images-miss-france-2027-miss-region-robe-venez-voir"
+       }
+      ]
+     },
+     {
+      "sujet": "Frères (film, 2024)",
+      "langue": "fr",
+      "rang_wikipedia": 9,
+      "page": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_%28film%2C_2024%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Hinaupoko Devèze",
+      "langue": "fr",
+      "rang_wikipedia": 10,
+      "page": "https://fr.wikipedia.org/wiki/Hinaupoko_Dev%C3%A8ze",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Jean-Christophe Mitterrand",
+      "langue": "fr",
+      "rang_wikipedia": 11,
+      "page": "https://fr.wikipedia.org/wiki/Jean-Christophe_Mitterrand",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Gérard Filoche",
+      "langue": "fr",
+      "rang_wikipedia": 12,
+      "page": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Filoche",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Arnold Schwarzenegger",
+      "langue": "fr",
+      "rang_wikipedia": 13,
+      "page": "https://fr.wikipedia.org/wiki/Arnold_Schwarzenegger",
+      "titres_de_presse": [
+       {
+        "titre": "Survivors to address grooming gangs inquiry as public hearings begin",
+        "media": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo"
+       },
+       {
+        "titre": "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "media": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
+       }
+      ]
+     },
+     {
+      "sujet": "Dwayne Johnson",
+      "langue": "fr",
+      "rang_wikipedia": 14,
+      "page": "https://fr.wikipedia.org/wiki/Dwayne_Johnson",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Dune, deuxième partie",
+      "langue": "fr",
+      "rang_wikipedia": 15,
+      "page": "https://fr.wikipedia.org/wiki/Dune%2C_deuxi%C3%A8me_partie",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "JonBenét Ramsey",
+      "langue": "fr",
+      "rang_wikipedia": 16,
+      "page": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Christian Slater",
+      "langue": "fr",
+      "rang_wikipedia": 17,
+      "page": "https://fr.wikipedia.org/wiki/Christian_Slater",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Miss Nord-Pas-de-Calais",
+      "langue": "fr",
+      "rang_wikipedia": 18,
+      "page": "https://fr.wikipedia.org/wiki/Miss_Nord-Pas-de-Calais",
+      "titres_de_presse": [
+       {
+        "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+       },
+       {
+        "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+       }
+      ]
+     },
+     {
+      "sujet": "Iris Mittenaere",
+      "langue": "fr",
+      "rang_wikipedia": 19,
+      "page": "https://fr.wikipedia.org/wiki/Iris_Mittenaere",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Dune (film, 2021)",
+      "langue": "fr",
+      "rang_wikipedia": 20,
+      "page": "https://fr.wikipedia.org/wiki/Dune_%28film%2C_2021%29",
+      "titres_de_presse": [
+       {
+        "titre": "Denis Villeneuve libère les Fremen dans le dernier volet de \"Dune\" et s'affranchit de l'œuvre de Frank Herbert",
+        "media": "franceinfo",
+        "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/denis-villeneuve-libere-les-fremen-dans-le-dernier-volet-de-dune-et-s-affranchit-de-l-uvre-de-frank-herbert_8321910.html"
+       }
+      ]
+     },
+     {
+      "sujet": "Ginette Kolinka",
+      "langue": "fr",
+      "rang_wikipedia": 21,
+      "page": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
+      "titres_de_presse": [
+       {
+        "titre": "David Teboul : \"Ginette Kolinka n'arrivait plus à pleurer\"",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261213-david-teboul-ginette-kolinka-n-arrivait-plus-%C3%A0-pleurer"
+       }
+      ]
+     },
+     {
+      "sujet": "Yaël Braun-Pivet",
+      "langue": "fr",
+      "rang_wikipedia": 22,
+      "page": "https://fr.wikipedia.org/wiki/Ya%C3%ABl_Braun-Pivet",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Dominique Schnapper",
+      "langue": "fr",
+      "rang_wikipedia": 23,
+      "page": "https://fr.wikipedia.org/wiki/Dominique_Schnapper",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Richard Kolinka",
+      "langue": "fr",
+      "rang_wikipedia": 24,
+      "page": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Valentina Vargas",
+      "langue": "fr",
+      "rang_wikipedia": 25,
+      "page": "https://fr.wikipedia.org/wiki/Valentina_Vargas",
+      "titres_de_presse": []
+     }
+    ],
+    "presse_grand_public": [
+     {
+      "titre": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html"
+     },
+     {
+      "titre": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html"
+     },
+     {
+      "titre": "\"Privilégier le nombre de vies que vous pouvez sauver\" : un médecin raconte l'horreur de Crans-Montana",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html"
+     },
+     {
+      "titre": "L'OM frappe un grand coup en s'imposant à Lyon en Ligue 1 et devient seul dauphin du PSG",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/foot/ligue-1/l-om-frappe-un-grand-coup-en-s-imposant-a-lyon-en-ligue-1-et-devient-seul-dauphin-du-psg_8328081.html"
+     },
+     {
+      "titre": "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/handball/sur-le-fil-l-equipe-de-france-s-incline-contre-l-allemagne-mais-conserve-ses-chances-de-qualification-en-demi-finale-de-l-euro-de-handball_8327997.html"
+     },
+     {
+      "titre": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html"
+     },
+     {
+      "titre": "En Inde, le gouvernement prévient qu'une quarantaine de mineurs sont piégés dans une mine de charbon après une explosion",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/inde/en-inde-le-gouvernement-previent-qu-une-quarantaine-de-mineurs-sont-pieges-dans-une-mine-de-charbon-apres-une-explosion_8328030.html"
+     },
+     {
+      "titre": "Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sante/drogue-addictions/cocaine/un-francais-arrete-en-colombie-soupconne-de-coordonner-des-expeditions-de-cocaine-vers-la-martinique-et-l-europe_8327850.html"
+     },
+     {
+      "titre": "Le pape annonce la création de sept nouveaux cardinaux, dont l'archevêque de Paris",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/le-pape-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-l-archeveque-de-paris_8327799.html"
+     },
+     {
+      "titre": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html"
+     },
+     {
+      "titre": "Denis Villeneuve libère les Fremen dans le dernier volet de \"Dune\" et s'affranchit de l'œuvre de Frank Herbert",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/denis-villeneuve-libere-les-fremen-dans-le-dernier-volet-de-dune-et-s-affranchit-de-l-uvre-de-frank-herbert_8321910.html"
+     },
+     {
+      "titre": "Avant le G20, Volodymyr Zelensky appelle à ne \"pas oublier\" que la Russie est l'agresseur en Ukraine",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/avant-le-g20-volodymyr-zelensky-appelle-a-ne-pas-oublier-que-la-russie-est-l-agresseur-en-ukraine_8327706.html"
+     },
+     {
+      "titre": "Le père de Marion Wagon en appelle à Emmanuel Macron \"pour lui demander de débloquer la situation\"",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-pere-de-marion-wagon-en-appelle-a-emmanuel-macron-pour-lui-demander-de-debloquer-la-situation_8327703.html"
+     },
+     {
+      "titre": "Emilien Claude troisième de la mass start du Grand Bornand en Coupe du monde de biathlon après un final serré",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/emilien-claude-troisieme-de-la-mass-start-du-grand-bornand-en-coupe-du-monde-de-biathlon-apres-un-final-serre_8327733.html"
+     },
+     {
+      "titre": "\"Un langage que les humains ne comprennent pas\" : pourquoi le \"neuralese\", utilisé par les intelligences artificielles, inquiète les spécialistes",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-langage-que-les-humains-ne-comprennent-pas-pourquoi-le-neuralese-utilise-par-les-intelligences-artificielles-inquiete-les-specialistes_8324838.html"
+     },
+     {
+      "titre": "\"Un moment unique\" : le musée d'Orsay a fêté ses 40 ans avec une soirée signée Thomas Jolly",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/arts-expos/musee-orsay/un-moment-unique-le-musee-d-orsay-a-fete-ses-40-ans-avec-une-soiree-signee-thomas-joly_8327571.html"
+     },
+     {
+      "titre": "\"Carmen, l'oiseau rebelle\", le film d'animation qui revisite avec éclat l'œuvre de Georges Bizet",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/carmen-l-oiseau-rebelle-le-film-d-animation-qui-revisite-avec-eclat-l-uvre-de-georges-bizet_8301114.html"
+     },
+     {
+      "titre": "Guérir la drépanocytose avant la naissance, le pari ambitieux d'une équipe de chercheurs",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sante/guerir-la-drepanocytose-avant-la-naissance-le-pari-ambitieux-d-une-equipe-de-chercheurs_8326686.html"
+     },
+     {
+      "titre": "\"Chaque caractère est remplacé par un code aléatoire caché\" : cette nouvelle police d'écriture \"incompréhensible\" pour l'IA est-elle vraiment efficace ?",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/chaque-caractere-est-remplace-par-un-code-aleatoire-cache-cette-nouvelle-police-d-ecriture-incomprehensible-pour-l-ia-est-elle-vraiment-efficace_8324928.html"
+     },
+     {
+      "titre": "France Télévisions diffusera \"en intégralité et en exclusivité\" l'ensemble des rencontres des Tournois des six nations 2027 masculin et féminin",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/rugby/six-nations/france-televisions-diffusera-en-integralite-et-en-exclusivite-l-ensemble-des-rencontres-des-tournois-des-six-nations-2027-masculin-et-feminin_8327595.html"
+     },
+     {
+      "titre": "Le Mont-Saint-Michel change officiellement de gouvernance",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/patrimoine/le-mont-saint-michel-change-officiellement-de-gouvernance_8327679.html"
+     },
+     {
+      "titre": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/israel/la-souffrance-humaine-n-est-pas-une-arme-en-israel-le-nouveau-chef-de-la-diplomatie-promet-de-changer-d-approche_8327712.html"
+     },
+     {
+      "titre": "A Gaza, des tirs israéliens font quatre morts, dont une enfant de 7 ans",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-des-tirs-israeliens-font-quatre-morts-dont-une-enfant-de-sept-ans_8327871.html"
+     },
+     {
+      "titre": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/explosions-dans-une-usine-en-serbie-les-equipes-de-france-televisions-se-sont-rendues-au-c-ur-de-la-zone-devastee_8328027.html"
+     },
+     {
+      "titre": "Un nouveau bilan fait état de 14 morts après l'explosion de l'usine près de la capitale serbe",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/un-nouveau-bilan-fait-etat-de-13-morts-apres-l-explosion-d-une-usine-en-serbie_8327559.html"
+     },
+     {
+      "titre": "\"Beforeigners\" : des migrants venus du passé",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/beforeigners-des-migrants-venus-du-passe_8282984.html"
+     },
+     {
+      "titre": "Barbara Carlotti et Clarika ressuscitent une chanson féministe d'Agnès Varda",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/barbara-carlotti-et-clarika-ressuscitent-une-chanson-feministe-d-agnes-varda_8282966.html"
+     },
+     {
+      "titre": "Les dix immanquables polars et thrillers étrangers 2026 à (s')offrir",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/livres/les-dix-immanquables-polars-et-thrillers-etrangers-2026-a-s-offrir_8320038.html"
+     },
+     {
+      "titre": "Cinéma : comment Ahmed Sylla a prêté sa voix au \"Chat Chapeauté\" ?",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/france-info-junior/cinema-comment-ahmed-sylla-a-prete-sa-voix-au-chat-chapeaute_8282990.html"
+     },
+     {
+      "titre": "ENTRETIEN. \"L'opéra de Bizet a toujours fait partie de ma vie\" : Camélia Jordana prête sa voix à l'héroïne du film d'animation \"Carmen, l'oiseau rebelle\"",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/entretien-l-opera-de-bizet-a-toujours-fait-partie-de-ma-vie-camelia-jordana-prete-sa-voix-a-l-heroine-du-film-d-animation-carmen-l-oiseau-rebelle_8312583.html"
+     },
+     {
+      "titre": "Laurent Hopman : \"Friends était atypique et révolutionnaire à sa création\"",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/l-invite-culture/laurent-hopman-friends-etait-atypique-et-revolutionnaire-a-sa-creation_8282960.html"
+     },
+     {
+      "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html"
+     },
+     {
+      "titre": "\"Tire-bouchon\", \"mitraillette\" ou \"coup de cul\" : les pas du french cancan devraient entrer au patrimoine culturel national",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/spectacles/danse/tire-bouchon-mitraillette-ou-coup-de-cul-les-pas-du-french-cancan-devraient-entrer-au-patrimoine-culturel-national_8327469.html"
+     },
+     {
+      "titre": "Dior, Chanel, Chloé, Jean-Charles de Castelbajac... Six beaux livres pour fashionistas à glisser sous le sapin",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/mode/dior-chanel-chloe-jean-charles-de-castelbajac-six-beaux-livres-pour-fashionistas-a-glisser-sous-le-sapin_8253187.html"
+     },
+     {
+      "titre": "ENTRETIEN. \"L'idée, c'était de faire un film d'auteur en grand, dans le style des films qui nous ont fait aimer le cinéma\" : Javier Calvo et Javier Ambrossi racontent la genèse de \"La Bola Negra\"",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/entretien-l-idee-c-etait-de-faire-un-film-d-auteur-en-grand-dans-le-style-des-films-qui-nous-ont-fait-aimer-le-cinema-javier-calvo-et-javier-ambrossi-racontent-la-genese-de-la-bola-negra_8314332.html"
+     },
+     {
+      "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html"
+     },
+     {
+      "titre": "30 ans de Mars Attacks! : un film anti-Trump avant l'heure",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/30-ans-de-mars-attacks-un-film-anti-trump-avant-l-heure_8326701.html"
+     },
+     {
+      "titre": "Robert Pattinson est \"impatient\" d'incarner le prochain James Bond sous la direction de Denis Villeneuve",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/robert-pattinson-est-impatient-d-incarner-le-prochain-james-bond-sous-la-direction-de-denis-villeneuve_8327043.html"
+     },
+     {
+      "titre": "Plus de 40 ans après sa sortie, le père Noël est toujours une ordure",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/plus-de-40-ans-apres-sa-sortie-le-pere-noel-est-toujours-une-ordure_8327091.html"
+     },
+     {
+      "titre": "Au musée du Louvre, le \"Radeau de la Méduse\" livre ses derniers secrets avant sa restauration",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/arts-expos/peinture/au-musee-du-louvre-le-radeau-de-la-meduse-livre-ses-derniers-secrets-avant-sa-restauration_8326827.html"
+     }
+    ],
+    "ecartes_hors_ligne": 15,
+    "deja_en_ligne": [
+     "Les ministères du Travail et de la Santé piratés. Une seule plateforme, plusieurs applications touchées.",
+     "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
+     "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
+     "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
+     "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+     "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+     "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+     "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+     "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+     "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+     "Une peluche affole la planète. Les robots achètent avant vous.",
+     "Gardez un peu d'argent liquide chez vous."
+    ],
+    "rendez_vous_du_calendrier": [
+     {
+      "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+      "phase": "pendant",
+      "dates": "du 2026-12-01 au 2026-12-24",
+      "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+      "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+      "titres_de_presse": [],
+      "etudes_du_panier": [
+       {
+        "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+        "media": "Journal du Geek",
+        "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+        "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+       },
+       {
+        "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+        "media": "CNIL",
+        "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+        "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+       },
+       {
+        "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+        "media": "Leptidigital",
+        "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+        "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+       }
+      ]
+     },
+     {
+      "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+      "phase": "avant",
+      "dans_jours": 3,
+      "dates": "du 2026-12-17 au 2026-12-20",
+      "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+      "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+      "titres_de_presse": [],
+      "etudes_du_panier": []
+     }
+    ],
+    "themes_suivis_par_la_redaction": [
+     {
+      "theme": "IA et travail",
+      "articles": [
+       {
+        "titre": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
+        "media": "Numerama",
+        "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
+        "date": "2026-12-13",
+        "langue": "français"
+       },
+       {
+        "titre": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
+        "media": "Pixels (Le Monde)",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
+        "date": "2026-12-11",
+        "langue": "français"
+       },
+       {
+        "titre": "Databricks décline Genie pour les métiers de la banque et de l’assurance",
+        "media": "Le Monde Informatique",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance",
+        "date": "2026-12-11",
+        "langue": "français"
+       },
+       {
+        "titre": "Stellantis unifie les RH de ses 260 000 salariés avec Workday",
+        "media": "Silicon.fr",
+        "url": "https://www.silicon.fr/workspace-1376/stellantis-unifie-les-rh-de-ses-260-000-salaries-avec-231021",
+        "date": "2026-12-10",
+        "langue": "français"
+       },
+       {
+        "titre": "Most workers say babysitting AI agents is more hassle than just doing the job",
+        "media": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+        "date": "2026-12-09",
+        "langue": "anglais"
+       },
+       {
+        "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
+        "media": "Le Monde Informatique",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+        "date": "2026-12-09",
+        "langue": "français"
+       }
+      ]
+     }
+    ]
+   },
+   "alertes_charte": [],
+   "theme": "regulation",
+   "image": "assets/photos/regulation.jpg",
+   "format": "a_chaud",
+   "statut": "publie"
+  }
+ ],
+ "reserve_une": [
+  {
+   "titre": "Cloudflare : Network Performance Issues in Paris, France",
+   "tag_interne": "Aucune anomalie",
+   "score": 8.5
+  },
+  {
+   "titre": "Cloudflare : SSL Certificate Provisioning Delays",
+   "tag_interne": "Aucune anomalie",
+   "score": 2.6
+  },
+  {
+   "titre": "Cloudflare : Increased errors with Cloudflare Workers and Pages Uploads",
+   "tag_interne": "Aucune anomalie",
+   "score": 1.4
+  }
+ ],
+ "sources_tendances": {
+  "Wikipédia": {
+   "etat": "ok",
+   "nombre": 60
+  },
+  "Presse grand public (flux RSS)": {
+   "etat": "ok",
+   "nombre": 154
+  },
+  "Détour (flux RSS)": {
+   "etat": "ok",
+   "nombre": 243
+  },
+  "Thème : IA et travail": {
+   "etat": "ok",
+   "nombre": 117
+  },
+  "Thème : Risques et conformité": {
+   "etat": "ok",
+   "nombre": 119
+  },
+  "À suivre (pages d'articles)": {
+   "etat": "ok",
+   "nombre": 18
+  }
+ },
+ "journal_redacteur": [
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m086fx"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m086fx"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-20b",
+   "rubrique": "tous_connectes",
+   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_01m086fxa"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-20b",
+   "rubrique": "tous_connectes",
+   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organization `org_01m086fxa"
+  },
+  {
+   "service": "OVHcloud (anonyme)",
+   "modele": "Mistral-Small-3.2-24B-Instruct-2506",
+   "rubrique": "tous_connectes",
+   "resultat": "HTTP 429 (trop de requêtes)"
+  },
+  {
+   "service": "OVHcloud (anonyme)",
+   "modele": "Mistral-Small-3.2-24B-Instruct-2506",
+   "rubrique": "tous_connectes",
+   "resultat": "HTTP 429 (trop de requêtes)"
+  },
+  {
+   "service": "OVHcloud (anonyme)",
+   "modele": "Mistral-Small-3.2-24B-Instruct-2506",
+   "rubrique": "tous_connectes",
+   "resultat": "HTTP 429 {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"15051f172e572477e194137cc0780857\"\n}"
+  }
+ ],
+ "pistes_reflexion": [],
+ "marches_publics": [
+  {
+   "id": "ted:865312-2026",
+   "base": "TED",
+   "pays": "LUX",
+   "type": "appel_offres",
+   "date": "2026-12-14",
+   "acheteur": "European Stability Mechanism (ESM)",
+   "objet": "Luxembourg – Services de programmation et de conseil en logiciels – Provision of Artificial Intelligence Services",
+   "fournisseurs": [],
+   "titulaire": null,
+   "url": "https://ted.europa.eu/fr/notice/-/detail/865312-2026",
+   "vu_le": "2026-12-14"
+  }
+ ],
+ "mercato_candidats": [
+  {
+   "media": "OpenAI",
+   "titre": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "date": "2026-12-09T18:00+00:00",
+   "resume": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "langue": "anglais",
+   "fournisseurs": [
+    "OpenAI",
+    "Moonshot (Kimi)"
+   ],
+   "type": "annonce du fournisseur",
+   "score": 1,
+   "alertes": [
+    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
+   ],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-10T06:23+00:00",
+   "choix": "nouveau"
+  }
+ ],
+ "fournisseurs_veille": {
+  "candidats": [
+   {
+    "source": "presse",
+    "media": "ZDNet France",
+    "titre": "Hébergement Web : IONOS Plus passe à 1,20 €/mois, mais à quel prix ensuite ?",
+    "url": "https://www.zdnet.fr/publicite/hebergement-web-ionos-plus-passe-a-120-e-mois-mais-a-quel-prix-ensuite-509850.htm",
+    "date": "2026-12-11T04:12+00:00",
+    "langue": "français",
+    "etiquette": "prix",
+    "fournisseurs": [
+     "IONOS"
+    ],
+    "score": 3,
+    "alertes": [],
+    "deja": null,
+    "nouveau": false,
+    "vu_le": "2026-12-11T16:23+00:00"
+   },
+   {
+    "source": "presse",
+    "media": "Le Monde Informatique",
+    "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
+    "url": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
+    "date": "2026-12-10T09:19+00:00",
+    "langue": "français",
+    "etiquette": "prix",
+    "fournisseurs": [
+     "OpenAI"
+    ],
+    "score": 3,
+    "alertes": [],
+    "deja": null,
+    "nouveau": false,
+    "vu_le": "2026-12-10T11:23+00:00"
+   },
+   {
+    "source": "page officielle",
+    "media": "OpenAI · arrêts de modèles",
+    "titre": "OpenAI · arrêts de modèles : la page a changé",
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "date": "2026-12-13T06:23+00:00",
+    "etiquette": "fin",
+    "fournisseurs": [
+     "OpenAI"
+    ],
+    "lignes": [
+     "In Upcoming deprecations and Past deprecations , look for the exact model ID from your request in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row. You can also check shutdown dates in CI .",
+     "gpt-4o , gpt-4o-2024-08-06 , gpt-4o-2024-11-20",
+     "gpt-4o-mini , gpt-4o-mini-2024-07-18",
+     "gpt-4.1 , gpt-4.1-2025-04-14",
+     "gpt-4.1-mini , gpt-4.1-mini-2025-04-14",
+     "In CI, retrieve each model by its exact ID or list models . Check shutdown_date for both your current model and its proposed replacement. If the field is missing, check Upcoming deprecations and Past deprecations . A value of null means OpenAI hasn’t announced a shutdown date."
+    ],
+    "score": 4,
+    "alertes": [],
+    "deja": "OpenAI (2027-01-11)",
+    "nouveau": false,
+    "vu_le": "2026-12-11T06:23+00:00"
+   },
+   {
+    "source": "page officielle",
+    "media": "Microsoft Azure · retraits de modèles",
+    "titre": "Microsoft Azure · retraits de modèles : la page a changé",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+    "date": "2026-12-10T06:23+00:00",
+    "etiquette": "fin",
+    "fournisseurs": [
+     "Microsoft"
+    ],
+    "lignes": [
+     "gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+     "gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+     "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
+     "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+     "Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)",
+     "gpt-live-1.1"
+    ],
+    "score": 4,
+    "alertes": [],
+    "deja": "Microsoft (2027-01-20)",
+    "nouveau": false,
+    "vu_le": "2026-12-10T06:23+00:00"
+   }
+  ],
+  "comparateur": {
+   "pistes": [],
+   "derniere_relecture": "2026-12-08T06:23+00:00",
+   "a_reverifier": [],
+   "illisibles": []
+  }
+ },
+ "serie_24h_candidats": [
+  {
+   "media": "AWS Events",
+   "titre": "World Models: The New Frontier for Interactive Media",
+   "url": "https://www.youtube.com/watch?v=kNL3FMCwCQI",
+   "date": "2026-12-13T14:47+00:00",
+   "resume": "2026 is the year of world models: AI that generates entire environments you can move through in real time, where the scene stays consistent and responds to you frame by frame. But plenty of things get labeled \"world models\" now, and it's hard to tell what's real. Join Pronoy Chopra from the AWS Startups Frontier AI team in conversation with two companies building at the front of this space: Reacto",
+   "langue": "anglais",
+   "video": true,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 3,
+   "alertes": [],
+   "nouveau": false,
+   "vu_le": "2026-12-13T18:40+00:00"
+  },
+  {
+   "media": "AI Engineer (conférences)",
+   "titre": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
+   "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
+   "date": "2026-12-12T14:00+00:00",
+   "resume": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The emphasis i",
+   "langue": "anglais",
+   "video": true,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 3,
+   "alertes": [],
+   "nouveau": false,
+   "vu_le": "2026-12-13T18:40+00:00"
+  },
+  {
+   "media": "The Register",
+   "titre": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+   "date": "2026-12-11T16:00+00:00",
+   "resume": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
+   "langue": "anglais",
+   "video": false,
+   "type": "une journée",
+   "suivie": null,
+   "score": 2,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-13T18:40+00:00"
+  },
+  {
+   "media": "Analytics India Magazine",
+   "titre": "Inside Kroger’s India Bet—and What It Means for Outsourcing and US AI Buildout",
+   "url": "https://analyticsindiamag.com/gcc/inside-krogers-india-betand-what-it-means-for-outsourcing-and-us-ai-buildout",
+   "date": "2026-12-11T13:33+00:00",
+   "resume": "As US enterprises shrink headquarters while scaling Indian GCCs, experts warn of broken career ladders, fierce Bengaluru poaching, and non-linear hiring ahead.",
+   "langue": "anglais",
+   "video": false,
+   "type": "une journée",
+   "suivie": null,
+   "score": 2,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-13T18:40+00:00"
+  },
+  {
+   "media": "Les Numériques",
+   "titre": "Compte ChatGPT suspendu 24 heures : pourquoi OpenAI durcit ses règles contre la violence",
+   "url": "https://www.lesnumeriques.com/intelligence-artificielle/compte-chatgpt-suspendu-24-heures-pourquoi-openai-durcit-ses-regles-contre-la-violence-n269521.html",
+   "date": "2026-12-11T10:04+00:00",
+   "resume": "ChatGPT peut désormais suspendre votre compte pendant 24 heures si vos échanges montrent une fixation sur la violence. En cas de violation plus grave de ses règles, OpenAI peut même le désactiver définitivement.",
+   "langue": "français",
+   "video": false,
+   "type": "une journée",
+   "suivie": null,
+   "score": 2,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-13T18:40+00:00"
+  },
+  {
+   "media": "Google Cloud Tech",
+   "titre": "Do LLMs actually run Python inside their neural weights?",
+   "url": "https://www.youtube.com/shorts/lKa0VVGJrFM",
+   "date": "2026-12-10T20:00+00:00",
+   "resume": "Watch next: Function calling with the Gemini API → https://g.dev/youtube/function-calling",
+   "langue": "anglais",
+   "video": false,
+   "type": "une journée",
+   "suivie": null,
+   "score": 2,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-13T18:40+00:00"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "date": "2026-12-11T00:00+00:00",
+   "resume": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "langue": "anglais",
+   "video": false,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 0,
+   "alertes": [
+    "Raconté par OpenAI, le fournisseur lui-même : à recouper avec la presse ou l'entreprise.",
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-13T18:40+00:00"
+  }
+ ],
+ "serie_24h_pannes": [],
+ "themes_suivis": [
+  {
+   "id": "ia-travail",
+   "nom": "IA et travail",
+   "rubriques": [
+    "tous_connectes",
+    "une"
+   ],
+   "articles": [
+    {
+     "titre": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
+     "media": "Numerama",
+     "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
+     "date": "2026-12-13",
+     "langue": "français"
+    },
+    {
+     "titre": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
+     "media": "Pixels (Le Monde)",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
+     "date": "2026-12-11",
+     "langue": "français"
+    },
+    {
+     "titre": "Databricks décline Genie pour les métiers de la banque et de l’assurance",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance",
+     "date": "2026-12-11",
+     "langue": "français"
+    },
+    {
+     "titre": "Stellantis unifie les RH de ses 260 000 salariés avec Workday",
+     "media": "Silicon.fr",
+     "url": "https://www.silicon.fr/workspace-1376/stellantis-unifie-les-rh-de-ses-260-000-salaries-avec-231021",
+     "date": "2026-12-10",
+     "langue": "français"
+    },
+    {
+     "titre": "Most workers say babysitting AI agents is more hassle than just doing the job",
+     "media": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+     "date": "2026-12-09",
+     "langue": "anglais"
+    },
+    {
+     "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+     "date": "2026-12-09",
+     "langue": "français"
+    },
+    {
+     "titre": "L’Observatoire Numeum-Xerfi : productivité, marges et emploi à l’heure de l’IA",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/it-direction/l-observatoire-numeum-xerfi-productivite-marges-et-emploi-a-l-heure-de-l-ia",
+     "date": "2026-12-09",
+     "langue": "français"
+    },
+    {
+     "titre": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
+     "media": "Next",
+     "url": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
+     "date": "2026-12-08",
+     "langue": "français"
+    },
+    {
+     "titre": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
+     "date": "2026-12-08",
+     "langue": "français"
+    },
+    {
+     "titre": "IA : Workday lance un collectif pour repenser les postes juniors",
+     "media": "Silicon.fr",
+     "url": "https://www.silicon.fr/emploi-formation-1373/ia-workday-lance-un-collectif-pour-repenser-les-postes-230908",
+     "date": "2026-12-07",
+     "langue": "français"
+    }
+   ]
+  },
+  {
+   "id": "risques-conformite",
+   "nom": "Risques et conformité",
+   "rubriques": [
+    "une"
+   ],
+   "articles": [
+    {
+     "titre": "Des chercheurs trouvent un moyen inattendu de ralentir les cyberattaques menées par l'IA, il suffit de distraire les agents autonomes avec des jeux comme Tetris",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/des-chercheurs-trouvent-un-moyen-inattendu-de-ralentir-les-cyberattaques-menees-par-l-ia-il-suffit-de-distraire-les-agents-autonomes-avec-des-jeux-comme-tetris-n269581.html",
+     "date": "2026-12-13",
+     "langue": "français"
+    },
+    {
+     "titre": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+     "media": "Pixels (Le Monde)",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
+     "date": "2026-12-12",
+     "langue": "français"
+    },
+    {
+     "titre": "☕️ Cyberattaque à la direction générale du Trésor",
+     "media": "Next",
+     "url": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
+     "date": "2026-12-12",
+     "langue": "français"
+    },
+    {
+     "titre": "Le ministère de l'Economie de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor",
+     "media": "franceinfo Internet",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html",
+     "date": "2026-12-12",
+     "langue": "français"
+    },
+    {
+     "titre": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+     "media": "Pixels (Le Monde)",
+     "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
+     "date": "2026-12-12",
+     "langue": "français"
+    },
+    {
+     "titre": "Après le vol de données de plus d’un million de particuliers et de professionnels, la CNIL épingle le fisc",
+     "media": "Siècle Digital",
+     "url": "https://siecledigital.fr/2026/12/11/apres-le-vol-de-donnees-de-plus-dun-million-de-particuliers-et-de-professionnels-la-cnil-epingle-le-fisc/",
+     "date": "2026-12-11",
+     "langue": "français"
+    },
+    {
+     "titre": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+     "date": "2026-12-11",
+     "langue": "français"
+    },
+    {
+     "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
+     "media": "ActuIA",
+     "url": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+     "date": "2026-12-11",
+     "langue": "français"
+    },
+    {
+     "titre": "Données de santé : la CNIL autorise l’entrepôt de Vivalto Santé",
+     "media": "Silicon.fr",
+     "url": "https://www.silicon.fr/cloud-1370/donnees-de-sante-la-cnil-autorise-l-entrepot-de-vivalto-231080",
+     "date": "2026-12-11",
+     "langue": "français"
+    },
+    {
+     "titre": "Cybersécurité : accord en CMP pour transposer NIS 2, DORA et REC",
+     "media": "Silicon.fr",
+     "url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-accord-en-cmp-pour-transposer-nis-2-dora-et-231078",
+     "date": "2026-12-11",
+     "langue": "français"
+    },
+    {
+     "titre": "☕️ Cybersécurité : le projet de loi Résilience passe l’étape de la commission mixte paritaire",
+     "media": "Next",
+     "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
+     "date": "2026-12-11",
+     "langue": "français"
+    },
+    {
+     "titre": "La vague de cyberattaques attribuées à l'IA use la défense par son volume",
+     "media": "ActuIA",
+     "url": "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribuees-a-lia-use-la-defense-par-son-volume/",
+     "date": "2026-12-11",
+     "langue": "français"
+    }
+   ]
+  }
+ ],
+ "a_suivre": [
+  {
+   "media": "Artificial Analysis",
+   "titre": "Evaluating a Beam 2.0 Pre-RL Checkpoint",
+   "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint",
+   "langue": "anglais",
+   "vu_le": "2026-12-11",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "langue": "anglais",
+   "vu_le": "2026-12-11",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each word",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-diarization-index",
+   "langue": "anglais",
+   "vu_le": "2026-12-11",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
+   "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+   "langue": "anglais",
+   "vu_le": "2026-12-11",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters",
+   "url": "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters",
+   "langue": "anglais",
+   "vu_le": "2026-12-09",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per Task",
+   "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-09",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Browser-based office work for AI agents is solved",
+   "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+   "langue": "anglais",
+   "vu_le": "2026-12-08",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1",
+   "url": "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-08",
+   "nouveau": false
+  },
+  {
+   "media": "IFACI",
+   "titre": "CIA Challenge Exam : le parcours pour les professionnels expérimentés devient permanent",
+   "url": "https://www.ifaci.com/actualites-institutionnelles/cia-challenge-exam-le-parcours-pour-les-professionnels-experimentes-devient-permanent/",
+   "langue": "anglais",
+   "vu_le": "2026-12-14",
+   "nouveau": true
+  },
+  {
+   "media": "IFACI",
+   "titre": "Nouveauté : les demandes d’inscription aux formations peuvent désormais se faire directement en ligne",
+   "url": "https://www.ifaci.com/actualites-institutionnelles/nouveaute-les-pre-inscriptions-aux-formations-sont-desormais-effectuables-directement-en-ligne/",
+   "langue": "anglais",
+   "vu_le": "2026-12-14",
+   "nouveau": true
+  },
+  {
+   "media": "IFACI",
+   "titre": "Un nouveau catalogue de formations au plus près des réalités du métier",
+   "url": "https://www.ifaci.com/actualites-institutionnelles/un-nouveau-catalogue-de-formations-au-plus-pres-des-realites-du-metier/",
+   "langue": "anglais",
+   "vu_le": "2026-12-14",
+   "nouveau": true
+  },
+  {
+   "media": "IFACI",
+   "titre": "ECIIA Banking Forum 2026 : How can AI in Internal Audit move from hype to real value?",
+   "url": "https://www.ifaci.com/actualites-institutionnelles/eciia-banking-forum-2026-how-can-ai-in-internal-audit-move-from-hype-to-real-value/",
+   "langue": "anglais",
+   "vu_le": "2026-12-14",
+   "nouveau": true
+  },
+  {
+   "media": "IFACI",
+   "titre": "Risk in Focus 2026/27, le rapport complet est disponible",
+   "url": "https://www.ifaci.com/actualites-institutionnelles/risk-in-focus-2026-27-le-rapport-complet-est-disponible/",
+   "langue": "anglais",
+   "vu_le": "2026-12-14",
+   "nouveau": true
+  },
+  {
+   "media": "IFACI",
+   "titre": "Auto-diagnostic : êtes-vous prêt(e) pour les certifications IAP et CIA ?",
+   "url": "https://www.ifaci.com/actualites-institutionnelles/auto-diagnostic-etes-vous-prete-pour-les-certifications-iap-et-cia/",
+   "langue": "anglais",
+   "vu_le": "2026-12-14",
+   "nouveau": true
+  }
+ ],
+ "rendez_vous": [
+  {
+   "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+   "phase": "pendant",
+   "dates": "du 2026-12-01 au 2026-12-24",
+   "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+   "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+   "titres_de_presse": [],
+   "etudes_du_panier": [
+    {
+     "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+     "media": "Journal du Geek",
+     "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+     "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+    },
+    {
+     "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+     "media": "CNIL",
+     "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+     "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+    },
+    {
+     "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+     "media": "Leptidigital",
+     "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+     "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+    }
+   ]
+  },
+  {
+   "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+   "phase": "avant",
+   "dans_jours": 3,
+   "dates": "du 2026-12-17 au 2026-12-20",
+   "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+   "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
+   "phase": "avant",
+   "dans_jours": 11,
+   "dates": "du 2026-12-25 au 2026-12-31",
+   "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
+   "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Minuit du Nouvel An : les réseaux mobiles à l'épreuve",
+   "phase": "avant",
+   "dans_jours": 17,
+   "dates": "du 2026-12-31 au 2027-01-02",
+   "angle": "Tout le monde envoie ses vœux à la même minute : ce que les opérateurs prévoient, et ce qui sature.",
+   "ou_chercher": "Communiqués des opérateurs (Orange, SFR, Bouygues Telecom, Free) sur le trafic du réveillon.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  }
+ ]
+}
