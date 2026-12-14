@@ -1252,24 +1252,14 @@ frais("publies.json")
     if (grille && tc.length) {
       const tete = choisirTete(tc);
       const ancien = document.querySelector("#view-vies .vies-hero");
-      let cartes = tc.filter((a) => a !== tete).slice(0, 3).map((a) => carte(a, "Et vous ? →")).join("");
+      // 4 cartes d'articles (la carte jaune « Le bon réflexe de la semaine » a été retirée le 14 décembre 2026).
+      let cartes = tc.filter((a) => a !== tete).slice(0, 4).map((a) => carte(a, "Et vous ? →")).join("");
       if (tete && ancien) {
         cartes += carteDepuisGrandTitre(ancien);
         ancien.outerHTML = une(tete, true);
       }
       grille.insertAdjacentHTML("afterbegin", cartes);
       daterCartes(grille);
-      // Le bon réflexe : celui « de la semaine » proposé par le rédacteur (moins de 7 jours),
-      // sinon le premier réflexe de l'article en grand titre. Jamais écrit à la main.
-      const rc = grille.querySelector(".reflex-card");
-      const ilYa7Jours = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
-      const rs = tc.find((a) => a.reflexe_semaine && String(a.date || "") >= ilYa7Jours);
-      const source = rs || (tete && (tete.reflexes || []).length ? tete : null);
-      if (rc && source) {
-        const titreArticle = propre(source.title).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").replace(/ \./g, ".").trim();
-        rc.querySelector("h3").textContent = rs ? rs.reflexe_semaine.titre || "" : propre(source.reflexes[0]).replace(/<[^>]+>/g, "");
-        rc.querySelector("p").textContent = rs ? rs.reflexe_semaine.texte || "" : `Tiré de « ${titreArticle} »`;
-      }
     }
 
     // Le Détour : les liens publiés passent en tête de la sélection
