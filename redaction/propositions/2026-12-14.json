@@ -5,36 +5,46 @@
  "propositions": [
   {
    "rubrique": "une",
-   "format": "bilan",
-   "theme": "cloud",
+   "format": "a_chaud",
+   "theme": "regulation",
    "auteur": "openai/gpt-oss-120b",
-   "image": "assets/photos/cloud.jpg",
+   "image": "assets/photos/regulation.jpg",
    "article": {
-    "tag": "Bilan · Cloud · semaine 50",
-    "title": "Une semaine d'incidents upstream.<br/><mark>7</mark> alertes détectées chez Cloudflare",
-    "chapo": "Durant la cinquantième semaine, notre sonde a relevé sept incidents en amont signalés par Cloudflare. Aucun de ces événements n’a entraîné d’anomalie mesurée sur les services surveillés. Cette situation montre que les incidents ne se traduisent pas toujours par des perturbations visibles.",
+    "tag": "Régulation, À chaud",
+    "title": "La loi Résilience touche au but.<br/><mark>Plus de 15 000 organisations</mark> concernées.",
+    "chapo": "Députés et sénateurs se sont mis d'accord le 10 décembre sur la loi qui fait entrer NIS2 et DORA dans le droit français. L'adoption définitive est attendue cette semaine, avec deux ans de retard. Pour les entreprises concernées, surveiller ses fournisseurs numériques devient une obligation.",
     "fait": [
-     "Sept incidents upstream ont été enregistrés, tous attribués à Cloudflare.",
-     "Ces alertes proviennent de sources publiques et de pages de statut, mais aucune n’a impacté nos mesures."
+     "Réunis en commission mixte paritaire le 10 décembre, députés et sénateurs ont trouvé un texte commun sur le projet de loi « relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité ». Il transpose trois textes européens : la directive NIS2 sur la cybersécurité, le règlement DORA pour la finance et la directive sur la résilience des entités critiques.",
+     "Le projet avait été déposé au Sénat en octobre 2024. Il doit encore être voté une dernière fois par les deux chambres, ce qui est attendu cette semaine."
     ],
     "consequence": [
-     "Aucune anomalie n’a été détectée par la sonde au cours de la semaine.",
-     "Cela indique que, malgré les alertes, les services restent opérationnels du point de vue de nos indicateurs."
+     "Plus de 15 000 organisations sont concernées selon Le Monde Informatique, environ 18 000 selon Acteurs publics, administrations et collectivités comprises. Elles devront s'enregistrer auprès de l'ANSSI, déclarer leurs incidents importants, prendre des mesures de sécurité adaptées et préparer la gestion de crise.",
+     "Les dirigeants deviennent responsables, et un régime de sanctions est créé."
     ],
     "lien": [
-     "La semaine souligne la difficulté de lier les incidents signalés aux effets réels sur les infrastructures.",
-     "Comment les entreprises peuvent‑elles anticiper les risques quand les alertes ne se traduisent pas en perturbations mesurées ?"
+     "NIS2 ne s'arrête pas aux murs de l'entreprise : la directive demande aussi de sécuriser sa chaîne d'approvisionnement, donc ses relations avec ses fournisseurs. Cloud, logiciels, services d'IA : chaque prestataire devient un risque à suivre.",
+     "Savez-vous aujourd'hui lesquels de vos fournisseurs numériques sont indispensables, et ce que vous feriez s'ils tombaient ?"
     ],
     "une_mini": {
-     "fait": "Cloudflare a signalé 7 incidents upstream du 7 au 13 décembre.",
-     "consequence": "Aucune anomalie mesurée n’a été constatée sur les services surveillés.",
-     "dependance": "La dépendance aux fournisseurs reste difficile à évaluer sans impact observable."
+     "fait": "Accord au Parlement le 10 décembre sur la loi qui transpose NIS2 et DORA.",
+     "consequence": "Plus de 15 000 organisations devront déclarer leurs incidents et renforcer leur sécurité.",
+     "dependance": "Les fournisseurs numériques entrent dans le périmètre : chacun devient un risque à suivre."
     },
-    "sources": [],
-    "a_verifier": [
-     "Ajouter une source fiable sur les incidents Cloudflare de la semaine",
-     "Vérifier qu’aucune anomalie n’a été mesurée avant publication"
-    ]
+    "sources": [
+     {
+      "label": "Le Monde Informatique : NIS 2 et DORA, un accord parlementaire débloque la transposition",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise"
+     },
+     {
+      "label": "LCP : vers l'adoption définitive du projet de loi « cyber résilience »",
+      "url": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624"
+     },
+     {
+      "label": "Acteurs publics : ce que contient la copie finale de la loi",
+      "url": "https://acteurspublics.fr/articles/projet-de-loi-resilience-et-cybersecurite-la-responsabilite-financiere-des-agents-publics-disparait-de-la-copie-finale/"
+     }
+    ],
+    "a_verifier": []
    },
    "fiche": {
     "semaine": "du lundi 7 décembre au dimanche 13 décembre",
@@ -53,15 +63,48 @@
     "non_couverts": 1,
     "evenements_ecartes_pages_de_statut": 13
    },
-   "alertes_charte": [
-    "Aucune source avec un lien.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
-   ]
+   "alertes_charte": []
   },
   {
    "rubrique": "tous_connectes",
-   "auteur": "fiche",
-   "article": {},
+   "auteur": "rédaction",
+   "article": {
+    "tag": "IA",
+    "title": "Des polices d'écriture pour piéger les IA.<br/>Mais <mark>pas sans dégâts.</mark>",
+    "chapo": "Pour empêcher les robots d'IA d'aspirer leurs textes, des créateurs lancent des polices d'écriture lisibles par les humains et brouillées pour les machines. L'idée séduit les auteurs. Mais le web est lu par bien d'autres machines que les IA.",
+    "fait": [
+     "En Australie, l'université RMIT, l'agence TBWA et la guilde des scénaristes australiens ont lancé Sans AI. Grâce à une extension pour Chrome, chaque lettre est remplacée en coulisses par un code aléatoire : le lecteur voit un texte normal, le robot qui le copie récupère une bouillie de signes.",
+     "Une autre police, ShieldFont, conçue par un studio brésilien et une fonderie danoise, va plus loin : elle glisse dans le code de la page de faux mots, pour que les robots apprennent des phrases subtilement fausses."
+    ],
+    "consequence": [
+     "RMIT le reconnaît : Sans AI freine l'aspiration massive par des robots, pas quelqu'un qui colle lui-même un texte dans une IA.",
+     "Et ces pièges touchent aussi des outils dont dépendent les humains. Les lecteurs d'écran des personnes malvoyantes, les moteurs de recherche, la traduction ou le simple copier-coller lisent le même code : avec ShieldFont, ils récupèrent les faux mots."
+    ],
+    "lien": [
+     "Le web est désormais lu autant par des machines que par des humains. Se protéger des unes sans exclure les autres devient un casse-tête.",
+     "Accepteriez-vous qu'un texte soit moins accessible pour qu'il échappe aux IA ?"
+    ],
+    "une_mini": {
+     "fait": "Sans AI et ShieldFont brouillent les textes pour les robots d'IA, pas pour les lecteurs.",
+     "consequence": "Les lecteurs d'écran et les moteurs de recherche peuvent aussi être trompés.",
+     "dependance": "Le web est lu autant par des machines que par des humains."
+    },
+    "sources": [
+     {
+      "label": "Euronews : RMIT lance Sans AI, une police pour bloquer le scraping des IA",
+      "url": "https://fr.euronews.com/2026/12/11/rmit-lance-sans-ai-une-police-pour-bloquer-le-scraping-des-ia"
+     },
+     {
+      "label": "RTBF : ShieldFont, la police d'écriture qui protège de l'IA",
+      "url": "https://www.rtbf.be/article/shieldfont-c-est-quoi-cette-police-d-ecriture-qui-protege-de-l-intelligence-artificielle-11766238"
+     },
+     {
+      "label": "Fstoppers (en anglais) : les limites de ShieldFont pour l'accessibilité",
+      "url": "https://fstoppers.com/artificial-intelligence/new-font-reads-normally-feeds-ai-scrapers-nonsense-904029"
+     }
+    ],
+    "a_verifier": []
+   },
    "fiche": {
     "tendances_wikipedia": [
      {
@@ -697,9 +740,10 @@
      }
     ]
    },
-   "alertes_charte": [
-    "Le rédacteur n'a pas répondu (openai/gpt-oss-120b : HTTPStatusError: Client error '413 Payload Too Large' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/413 ; openai/gpt-oss-20b : HTTPStatusError: Client error '413 Payload Too Large' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://develo) : choisir un sujet dans la fiche."
-   ]
+   "alertes_charte": [],
+   "theme": "ia",
+   "image": "assets/photos/ia.jpg",
+   "format": "a_chaud"
   }
  ],
  "reserve_une": [
