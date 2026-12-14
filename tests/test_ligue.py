@@ -109,10 +109,10 @@ def test_mon_equipe_situation():
         cles: [cleEquipe({ genre: "f", nom: "Z.ai" }), cleEquipe({ genre: "camp", nom: "europe" })],
       }));
     """, str(RACINE / "iris" / "mercato.json"))
-    assert r["mistral"].startswith("1re place, 24 points. 15 points d'avance sur Google")
+    assert r["mistral"].startswith("1re place, 33 points. 21 points d'avance sur Google")
     assert "Dernier transfert : Qwant est passé chez OVHcloud en novembre." in r["mistral"]
-    assert r["openai"].startswith("12e place, −3 points. 27 points derrière Mistral")
-    assert r["europe"].startswith("2e du tournoi des géants, 11 entreprises. 2 de moins que les États-Unis (13) et 7 de plus que la Chine (4). Mois gagnés : 2. Vos équipes : Mistral (1re) et OVHcloud (6e).")
+    assert r["openai"].startswith("6e place, 3 points. 30 points derrière Mistral")
+    assert r["europe"].startswith("2e du tournoi des géants, 14 entreprises. 2 de moins que les États-Unis (16) et 10 de plus que la Chine (4). Mois gagnés : 2. Vos équipes : Mistral (1re), OVHcloud (7e) et Scaleway (7e).")
     assert r["cles"] == ["z.ai", "camp:europe"]
 
 
@@ -164,7 +164,7 @@ def test_la_ligne_favoris_de_l_a_la_une():
       const mistral = nu(rendreFavori(L));
       console.log(JSON.stringify({ defaut, mistral }));
     """, str(RACINE / "iris" / "mercato.json"))
-    assert r["defaut"] == ("Team Europe Europe 11 – 13 États-Unis Chine 4 "
-                           "46 % vers des modèles américains Choisir mon équipe →")
-    assert r["mistral"].startswith("Mon équipe Mistral Europe 1re 24 pts · 15 d'avance sur Google")
+    assert r["defaut"] == ("Team Europe Europe 14 – 16 États-Unis Chine 4 "
+                           "47 % vers des modèles américains Choisir mon équipe →")
+    assert r["mistral"].startswith("Mon équipe Mistral Europe 1re 33 pts · 21 d'avance sur Google")
     assert "Dernier transfert ✕ Qwant → OVHcloud" in r["mistral"] and r["mistral"].endswith("Voir la Ligue IA →")
