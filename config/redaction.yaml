@@ -250,7 +250,7 @@ themes:
     # Le lien avec la technologie et ses fournisseurs (titre ou résumé)
     ia: "\\b(ia|ias|intelligence artificielle|ai|cloud|numerique|informatique|tic|logiciels?|prestataires?|fournisseurs?|sous.traitants?|cyber\\w*|donnees|data|saas|hebergeurs?|chatgpt|openai|mistral|microsoft|google|amazon|aws|azure|ovhcloud)\\b"
     # Le lien avec le risque et la conformité (dans le TITRE)
-    mots: "\\b(dora|nis ?2|tprm|risques? (tiers|operationnels?|fournisseurs?|cyber|numeriques?)|third.party|conformite|compliance|resilience|continuite|pca|plan de continuite|audit\\w*|controle interne|gestion des risques|cartographie des risques|ifaci|acpr|amf|anssi|eba|abe|eiopa|esma|enisa|cnil|ai act|reglement (europeen )?sur l.ia|secnumcloud|cloud act|souverainete|sanctions?|amendes?|mises? en demeure|regulat\\w*|regulateurs?|superviseurs?|supervision|fines?|cyberattaques?|rancongiciels?|ransomware|fuites? de donnees|data breach)\\b"
+    mots: "\\b(dora|nis ?2|tprm|risques? (tiers|operationnels?|fournisseurs?|cyber|numeriques?)|cryptograph\\w*|chiffrement|post.?quantique|quantique|post.?quantum|encryption|rsa|pqc|third.party|conformite|compliance|resilience|continuite|pca|plan de continuite|audit\\w*|controle interne|gestion des risques|cartographie des risques|ifaci|acpr|amf|anssi|eba|abe|eiopa|esma|enisa|cnil|ai act|reglement (europeen )?sur l.ia|secnumcloud|cloud act|souverainete|sanctions?|amendes?|mises? en demeure|regulat\\w*|regulateurs?|superviseurs?|supervision|fines?|cyberattaques?|rancongiciels?|ransomware|fuites? de donnees|data breach)\\b"
     flux:
       - { nom: ANSSI,                   url: "https://cyber.gouv.fr/actualites/rss/" }                   # vérifié le 13/12
       - { nom: LeMagIT,                 url: "https://www.lemagit.fr/rss/ContentSyndication.xml" }       # vérifié le 1/12
@@ -259,6 +259,43 @@ themes:
     # Sans flux RSS : l'ACPR et l'IFACI sont lus dans « À suivre » (plus bas). L'AMF : à ajouter quand on aura son flux
     # (page https://www.amf-france.org/fr/abonnements-flux-rss). Les cabinets (Big Four…) restent hors des sources
     # automatiques (voir la charte) : leurs études passent par le panier.
+
+  # Ajouts du 14 décembre 2026, à la demande de la rédaction.
+  # 1. Les nouveaux modèles : pour savoir ce qui sort, mettre à jour le comparateur et repérer les arrêts qui suivent
+  #    (un nouveau modèle en remplace souvent un ancien : l'arrêt, lui, va dans Côté fournisseurs). Un lancement seul
+  #    n'entre jamais dans Côté fournisseurs (charte) : il peut faire un sujet d'À la une s'il change quelque chose.
+  - id: nouveaux-modeles
+    nom: Nouveaux modèles
+    rubriques: [une]
+    jours: 7
+    max: 12
+    ia: "\\b(gpt.?\\d\\w*|o\\d|claude|gemini|gemma|mistral|magistral|devstral|codestral|llama|qwen|deepseek|grok|kimi|glm|phi.?\\d|nemotron|sora|veo|modeles?|models?|llms?|ia|ai)\\b"
+    mots: "\\b(lance\\w*|devoile\\w*|presente\\w*|nouveaux? modeles?|nouvelle version|launch\\w*|releases?|released|introducing|introduces?|unveils?|debuts?|open.?weights?|open.?source)\\b"
+    flux:
+      - { nom: OpenAI,                url: "https://openai.com/news/rss.xml", langue: anglais }         # vérifié le 1/12
+      - { nom: Mistral AI,            url: "https://mistral.ai/news/rss", langue: anglais }             # signalé par sa page le 14/12, à confirmer
+      - { nom: Hugging Face,          url: "https://huggingface.co/blog/feed.xml", langue: anglais }     # vérifié le 14/12
+      - { nom: TechCrunch (IA),       url: "https://techcrunch.com/category/artificial-intelligence/feed/", langue: anglais }
+      - { nom: VentureBeat,           url: "https://venturebeat.com/feed/", langue: anglais }
+    # Anthropic n'a pas de flux : sa page d'actualités est lue dans « À suivre » (plus bas), comme Artificial Analysis.
+
+  # 2. Les données et leur géopolitique : d'où viennent les données, où elles sont stockées, qui peut y accéder,
+  #    comment elles servent à entraîner les IA. Souveraineté, Cloud Act, centres de données, câbles, puces.
+  #    Pas de politique intérieure ni de personnes visées (charte) : les États et les règles, pas les polémiques.
+  - id: donnees-geopolitique
+    nom: Données et géopolitique
+    rubriques: [une, tous_connectes]
+    jours: 10
+    max: 12
+    ia: "\\b(donnees|data|datacenters?|data centers?|centres? de donnees|cloud|ia|ai|puces?|semi.?conducteurs?|chips?|cables?|satellites?|terres rares|algorithmes?|plateformes?)\\b"
+    mots: "\\b(souverainete|sovereign\\w*|geopoliti\\w*|cloud act|fisa|rgpd|gdpr|privacy|vie privee|transferts? de donnees|data transfers?|localisation|exportations?|export controls?|embargo|sanctions?|chine|chinois\\w*|china|chinese|etats.unis|americain\\w*|taiwan|russie|inde|emirats|arabie|golfe|bruxelles|commission europeenne|scraping|aspiration|droit d.auteur|copyright|donnees d.entrainement|training data|donnees personnelles|surveillance|courtiers? en donnees|data brokers?|cables? sous.marins?|centres? de donnees|data centers?|datacenters?|tpu|gpu|dma|digital markets act|marches numeriques|siri)\\b"
+    flux:
+      - { nom: Le Grand Continent,    url: "https://legrandcontinent.eu/fr/feed/" }
+      - { nom: Rest of World,         url: "https://restofworld.org/feed/latest", langue: anglais }
+      - { nom: noyb,                  url: "https://noyb.eu/en/rss", langue: anglais }                   # vérifié le 14/12 : l'association de Max Schrems
+      - { nom: Data Center Dynamics,  url: "https://www.datacenterdynamics.com/en/rss/", langue: anglais }  # vérifié le 14/12
+      - { nom: 404 Media,             url: "https://www.404media.co/rss/", langue: anglais }
+      - { nom: Next,                  url: "https://next.ink/feed/" }
 
 # ---------------------------------------------------------------------------
 # À suivre : des sites de référence sans flux RSS. Chaque matin, on lit leur page d'articles ; les titres apparus
@@ -273,6 +310,12 @@ a_suivre:
     pourquoi: "Classe les modèles (intelligence, prix) et mesure les fournisseurs toutes les 6 h, Mistral compris. Ne mesure ni OVHcloud, ni Scaleway, ni IONOS."
     max: 12
   # Ajouts du 13 décembre 2026 : les sources des directions des risques et de la conformité (cible de l'offre Pro).
+  - nom: Anthropic
+    url: "https://www.anthropic.com/news"
+    motif: "/news/[a-z0-9-]+"
+    langue: anglais
+    pourquoi: "Les annonces d'Anthropic (Claude), qui n'a pas de flux RSS : nouveaux modèles, arrêts, conditions."
+    max: 8
   - nom: ACPR
     langue: français
     url: "https://acpr.banque-france.fr/fr/actualites"
