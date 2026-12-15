@@ -478,7 +478,7 @@ function show(hash) {
 function mcOnglet(o) {
   const page = document.querySelector(".mc-une");
   if (!page) return;
-  page.dataset.onglet = o;
+  page.dataset.mcVue = o;
   page.querySelectorAll("[data-mc-onglet]").forEach((a) => a.setAttribute("aria-selected", String(a.dataset.mcOnglet === o)));
 }
 // Depuis une notification du Détour : on descend jusqu'à la sélection et on fait briller la dernière lecture.
