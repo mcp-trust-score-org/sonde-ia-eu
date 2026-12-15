@@ -2388,3 +2388,19 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
   .mbx-seg { flex-direction: column; justify-content: center; align-items: flex-start; gap: 3px; padding: 0 8px; }
   .mbx-seg b { font-size: 21px; line-height: 1; } .mbx-seg span { font-size: 11px; line-height: 1.1; }
 }
+
+/* La course des régions comme les cartes du tournoi des géants ; les mêmes couleurs partout dans la Ligue IA :
+   États-Unis gris clair, Europe jaune, Chine jaune pâle. */
+.mbx-cartes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+.mbx-carte { display: flex; flex-direction: column; gap: 2px; padding: 18px 22px; border-radius: 12px; color: #0A0A0A; }
+.mbx-carte-usa { background: #EFEAE2; } .mbx-carte-europe { background: #FFCC00; } .mbx-carte-chine { background: #FBF1D8; } .mbx-carte-autre { background: #EFEAE2; }
+.mbx-carte-nom { font-family: var(--f-analyse, "Times New Roman", Times, serif); font-weight: 700; font-size: 22px; line-height: 1.1; }
+.mbx-carte b { font-family: var(--f-analyse, "Times New Roman", Times, serif); font-weight: 700; font-size: clamp(40px, 4vw, 54px); line-height: 1.05; }
+.mbx-carte small { font-size: 14px; color: #2A2622; }
+.mbx-c-usa { background: #C9C0B0; } .mbx-c-europe { background: #FFCC00; } .mbx-c-chine { background: #FFE38A; }
+.mbi-usa, .or-us { background: #E4DDD1; color: #0A0A0A; } .or-cn { background: #FBF1D8; color: #0A0A0A; box-shadow: inset 0 0 0 1px #E8DDB8; }
+@media (max-width: 700px) { .mbx-cartes { grid-template-columns: 1fr; gap: 10px; } .mbx-carte { flex-direction: row; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; padding: 14px 16px; } .mbx-carte b { font-size: 34px; } }
+.mbx-cartes { grid-template-columns: repeat(3, minmax(0, 210px)); }
+.mbx-carte { padding: 14px 18px; }
+.mbx-carte b { font-size: clamp(36px, 3.4vw, 46px); }
+@media (max-width: 700px) { .mbx-cartes { grid-template-columns: 1fr; } }
