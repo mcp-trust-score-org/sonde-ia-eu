@@ -456,6 +456,7 @@ function show(hash) {
   else if (hash.startsWith("plus-")) { view = "pluslecture"; tab = hash.startsWith("plus-meteo") ? "bilan" : "plus"; plusLecture(hash.slice(5)); }
   else if (hash === "passe" || hash.startsWith("passe-")) { view = tab = "passe"; passeAfficher(hash.slice(6)); }
   else if (hash.startsWith("detour-")) { view = tab = "detour"; }   // #detour-selection : depuis une notification
+  else if (hash === "ligue") { view = tab = "fournisseurs"; }       // Le Mercato de l'IA : une seule page, la Ligue IA en dessous
   else if (!VIEWS.includes(hash)) { view = tab = "une"; }
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.dataset.view === view));
   document.querySelectorAll(".tabs a").forEach((a) => {
@@ -471,6 +472,14 @@ function show(hash) {
   if (t && window.matchMedia("(max-width: 1099px)").matches) t.scrollIntoView({ block: "nearest", inline: "center" });
   window.scrollTo(0, 0);
   if (hash.startsWith("detour-")) allerALaSelection();
+  if (tab === "fournisseurs") mcOnglet(hash === "ligue" ? "lg" : "cf");
+}
+// Le Mercato de l'IA : deux onglets sur la même page crème (#fournisseurs et #ligue).
+function mcOnglet(o) {
+  const page = document.querySelector(".mc-une");
+  if (!page) return;
+  page.dataset.onglet = o;
+  page.querySelectorAll("[data-mc-onglet]").forEach((a) => a.setAttribute("aria-selected", String(a.dataset.mcOnglet === o)));
 }
 // Depuis une notification du Détour : on descend jusqu'à la sélection et on fait briller la dernière lecture.
 function allerALaSelection(essai = 0) {
@@ -2591,7 +2600,7 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
     <div class="cf-image" aria-hidden="true"></div>
     <div class="cf-entete">
       <p class="cf-sur">Le mercato de l'IA <span aria-hidden="true"></span></p>
-      <h2 class="cf-titre" id="cf-titre${mode}">Côté<br/>fournisseurs</h2>
+      <h2 class="cf-titre" id="cf-titre${mode}">Côté <br/>fournisseurs</h2>
       <p class="cf-chapo">Ce qui change chez ceux qui vendent l'IA, et ce que <mark>ça change pour les entreprises</mark> dans les prochaines semaines.</p>
     </div>`;
   if (mode === "apercu") return `${tete}
@@ -2618,7 +2627,7 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
     <div class="cf-image" aria-hidden="true"></div>
     <div class="cf-entete">
       <p class="cf-sur">Le mercato de l'IA <span aria-hidden="true"></span></p>
-      <h2 class="cf-titre" id="cf-titre">Côté<br/>fournisseurs</h2>
+      <h2 class="cf-titre" id="cf-titre">Côté <br/>fournisseurs</h2>
       <p class="cf-chapo">Ce qui change chez ceux qui vendent l'IA, et ce que <mark>ça change pour les entreprises</mark> dans les prochaines semaines.</p>
     </div>
     <div data-acces="plus">

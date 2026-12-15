@@ -135,8 +135,7 @@
       <p class="famille-nom" id="fam-raconte"><svg class="famille-ico" viewBox="0 0 30 26" aria-hidden="true"><path d="M5 1h20a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4H12l-7 5.5V20a4 4 0 0 1-4-4V5a4 4 0 0 1 4-4z"/><circle class="yeux" cx="10.5" cy="10.5" r="2.6"/><circle class="yeux" cx="19.5" cy="10.5" r="2.6"/></svg><span>IRIS <em>raconte</em></span></p>
       <a href="#plus" data-view="plus" class="tab-plus">Un scénario à explorer</a>
       <a href="#passe" data-view="passe">Une histoire à écouter <span class="pa-onde" aria-hidden="true"><svg viewBox="0 0 18 14" width="16" height="13"><path d="M1 6v2M4.5 4v6M8 1v12M11.5 3.5v7M15 5.5v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></a>
-      <a href="#fournisseurs" data-view="fournisseurs">Côté fournisseurs</a>
-      <a href="#ligue" data-view="ligue">La Ligue IA</a>
+      <a href="#fournisseurs" data-view="fournisseurs">Le Mercato de l'IA</a>
       <a href="#comparateur" data-view="comparateur">Sur qui compter ?</a>
     </div>
     <div class="famille famille-premium" data-famille="anticipe" role="group" aria-labelledby="fam-anticipe">
@@ -440,14 +439,21 @@
   <p class="rule">Les dossiers aident à documenter la surveillance d'un prestataire (DORA, NIS2). Ils ne remplacent ni une évaluation des risques, ni un audit, ni un avis juridique.</p>
 </section>
 
-<!-- ================= CÔTÉ FOURNISSEURS (iris/fournisseurs.json) : aussi dans le tableau complet du mercato ================= -->
+<!-- ================= LE MERCATO DE L'IA : une seule page crème, le cavalier en filigrane =================
+     En haut Côté fournisseurs (iris/fournisseurs.json), en dessous La Ligue IA (iris/mercato.json ; main.js, rendreMercato).
+     Deux onglets : #fournisseurs (Côté fournisseurs) et #ligue (La Ligue IA). -->
 <section class="view" id="view-fournisseurs" data-view="fournisseurs">
-  <div class="cf-vue" id="cf-vue"><p class="muted">Chargement…</p></div>
-</section>
-
-<!-- ================= LA LIGUE IA : le mercato en championnat (iris/mercato.json ; main.js, rendreMercato) ================= -->
-<section class="view" id="view-ligue" data-view="ligue">
-  <div class="lg-vue" id="lg-vue"><p class="muted">Chargement…</p></div>
+  <div class="mc-une" data-onglet="cf">
+    <div class="mc-filigrane" aria-hidden="true"></div>
+    <header class="mc-entete">
+      <p class="cf-sur">Iris raconte <span aria-hidden="true"></span></p>
+      <h2 class="cf-titre mc-titre">Le Mercato<br/>de l'IA</h2>
+      <p class="cf-chapo">Ce qui change chez ceux qui vendent l'IA, et qui gagne ou perd des clients. <mark>Que des faits publics et sourcés.</mark></p>
+      <nav class="mc-onglets" role="tablist" aria-label="Le Mercato de l'IA"><a href="#fournisseurs" role="tab" data-mc-onglet="cf">Côté fournisseurs</a><a href="#ligue" role="tab" data-mc-onglet="lg">La Ligue IA</a></nav>
+    </header>
+    <div class="cf-vue" id="cf-vue"><p class="muted">Chargement…</p></div>
+    <div class="lg-vue" id="lg-vue"><p class="muted">Chargement…</p></div>
+  </div>
 </section>
 
 <!-- ================= SUR QUI COMPTER ? Le comparateur des fournisseurs (iris/comparateur.json, réservé aux membres) ================= -->

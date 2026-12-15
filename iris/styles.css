@@ -2174,3 +2174,30 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
   .fu-autres { padding: 18px; }
   .fu-grille { grid-template-columns: 1fr; }
 }
+
+/* Le Mercato de l'IA : Côté fournisseurs et la Ligue IA sur une seule page crème, le cavalier en filigrane. */
+.mc-une { position: relative; overflow: hidden; max-width: 1120px; margin: 6px 16px 18px; padding: 30px 34px 22px; background: #F7F1E9; color: #0A0A0A; border-radius: 16px; font-family: Inter, Barlow, sans-serif; }
+.mc-filigrane { position: absolute; z-index: 0; top: -20px; right: -60px; width: 720px; height: 690px; pointer-events: none;
+  background: url(assets/photos/cavalier.jpg) center / cover no-repeat; opacity: .16; filter: grayscale(1) contrast(1.1);
+  -webkit-mask-image: radial-gradient(closest-side, #000 60%, transparent); mask-image: radial-gradient(closest-side, #000 60%, transparent); }
+.mc-entete, .mc-une > .cf-vue, .mc-une > .lg-vue { position: relative; z-index: 1; }
+.mc-entete .mc-titre { font-size: clamp(42px, 7vw, 64px); }
+.mc-onglets { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
+.mc-onglets a { font: 600 14px Inter, Barlow, sans-serif; padding: 10px 18px; border-radius: 999px; border: 1.4px solid #0A0A0A; background: transparent; color: #0A0A0A; text-decoration: none; }
+.mc-onglets a:hover { background: #FFCC00; border-color: #FFCC00; }
+.mc-onglets a[aria-selected="true"] { background: #0A0A0A; border-color: #0A0A0A; color: #FFFFFF; }
+.mc-une[data-onglet="cf"] > .lg-vue, .mc-une[data-onglet="lg"] > .cf-vue { display: none; }
+/* Les deux parties perdent leur propre carte : un seul fond, un seul cavalier. */
+.mc-une .cf-vue, .mc-une .lg-vue { max-width: none; }
+.mc-une .cf-tableau { margin: 0; padding: 26px 0 8px; background: transparent; border-top: 3px solid #0A0A0A; border-radius: 0; overflow: visible; }
+.mc-une .cf-tableau > .cf-image, .mc-une .mxc-filigrane, .mc-une .cf-tableau .cf-sur { display: none; }
+.mc-une .cf-tableau .cf-titre, .mc-une .lg-titre { font-size: clamp(30px, 4.4vw, 40px); }
+.mc-une .cf-tableau .cf-titre br { display: none; }
+.mc-une .lg-vue .lg-carte { background: transparent; border-radius: 0; border-top: 3px solid #0A0A0A; overflow: visible; }
+.mc-une .lg-vue .lg { padding: 26px 0 8px; }
+@media (max-width: 760px) {
+  .mc-une { padding: 22px 18px 18px; margin: 6px 10px 16px; }
+  .mc-filigrane { top: 40px; right: -120px; width: 480px; height: 460px; }
+  .mc-une .cf-chapo { max-width: none; }
+  .mc-une .lg-vue .lg { padding: 22px 0 8px; }
+}
