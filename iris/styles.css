@@ -930,7 +930,7 @@ body.ess-ouvert { overflow: hidden; }
 .mx-presse { border: 2px dashed #111; color: #111; transform: rotate(-5deg); }
 .mx-legende { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 8px 0 0; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #5E5950; }
 .mx-legende .mx-tampon { display: inline-block; transform: none; font-size: 11px; padding: 0 4px; border-width: 2px; margin-right: 2px; }
-.mx-legende .mx-presse { margin-left: 6px; }
+.mx-legende .mx-presse { margin-left: 12px; }
 .mx-top { display: flex; flex-direction: column; }
 .mx-top b { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 22px; line-height: 1; }
 .mx-top span { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #6a655c; margin-top: 2px; }
@@ -2216,3 +2216,30 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
 .fav-duel b.fav-rival { color: #F4F1EA; }
 .fav-trois { display: inline-flex; align-items: baseline; gap: 6px; font-family: var(--f-display); font-weight: 700; font-size: 18px; color: #9A948A; }
 .fav-trois b { font-size: 20px; }
+
+/* Le tournoi des géants (Ligue IA) : une bande crème, le titre, les trois régions, le résumé du mois. */
+.lg-continents.lg-tg { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 2.3fr) minmax(0, 1.3fr); gap: 0; align-items: center; margin: 26px 0 10px; padding: 22px 0; background: #F7F1E9; color: #0A0A0A; border-radius: 0; border-top: 1px solid #DDD4C4; border-bottom: 1px solid #DDD4C4; overflow: visible; }
+.lg-tg > * { padding: 0 26px; }
+.lg-tg > * + * { border-left: 1.4px solid #CFC6B6; }
+.tg-tete { padding-left: 0; }
+.tg-titre { margin: 0; font-family: var(--f-analyse); font-weight: 700; font-size: clamp(28px, 2.6vw, 38px); line-height: 1; letter-spacing: -.01em; color: #0A0A0A; }
+.tg-ligne { white-space: nowrap; }
+.tg-trait { display: inline-block; width: 40px; height: 5px; border-radius: 3px; background: #FFCC00; vertical-align: middle; margin-left: 12px; }
+.tg-sous { margin: 12px 0 0; font-size: 15px; color: #2A2622; }
+.lg-tg .lg-score { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.lg-tg .lg-eq { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 14px 18px; border-radius: 12px; outline: 0; }
+.lg-tg .or-us { background: #EFEAE2; color: #0A0A0A; } .lg-tg .or-eu { background: #FFCC00; color: #0A0A0A; } .lg-tg .or-cn { background: #FBF1D8; color: #0A0A0A; }
+.lg-tg .tg-nom { font-family: var(--f-analyse); font-weight: 700; font-size: 22px; line-height: 1.1; }
+.lg-tg .lg-eq b { font-family: var(--f-analyse); font-weight: 700; font-size: clamp(40px, 4vw, 54px); line-height: 1; }
+.lg-tg .lg-eq small { font-size: 14px; opacity: 1; color: #2A2622; }
+.lg-tg .lg-eq-moi { box-shadow: inset 0 0 0 2px #0A0A0A; }
+.tg-recit p { margin: 0 0 14px; font-size: 15px; line-height: 1.45; color: #1E1C1A; }
+.tg-voir { border: 0; background: none; padding: 0 0 3px; font: 700 16px var(--f-body, Barlow), sans-serif; color: #0A0A0A; cursor: pointer; border-bottom: 3px solid #FFCC00; }
+.tg-voir:hover { background: #FFCC00; }
+.tg-voir:focus-visible { outline: 3px solid #FFCC00; outline-offset: 2px; }
+@media (max-width: 1100px) {
+  .lg-continents.lg-tg { grid-template-columns: 1fr; gap: 18px; padding: 20px 0; }
+  .lg-tg > * { padding: 0; }
+  .lg-tg > * + * { border-left: 0; }
+}
+@media (max-width: 560px) { .lg-tg .lg-score { grid-template-columns: 1fr !important; } }

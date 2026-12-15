@@ -2390,15 +2390,13 @@ function rendreLigue(L) {
       <div class="lg-l lg-h"><span>#</span><span></span><span>Fournisseur</span><span class="lg-c">Arr.</span><span class="lg-c">Dép.</span><span class="lg-c">Pts</span><span>5 derniers transferts</span></div>
       ${corps}</div>
     <p class="lg-legende-forme"><span><i class="lg-f lg-V">✓</i> une entreprise arrive</span><span><i class="lg-f lg-D">✕</i> une entreprise part</span><span>5 derniers transferts, du plus ancien au plus récent</span></p>
-    ${L.recit.length ? `<p class="lg-recit"><b>En ${NOMS_MOIS[L.journee - 1]} :</b> ${L.recit.join(" ")}</p>` : ""}
-    <section class="lg-continents" aria-label="Le tournoi des géants"><div class="lg-roi" aria-hidden="true"></div>
-      <p class="lg-sur">Le tournoi des géants</p>
-      <h3 class="lg-ct-titre">La course des régions pour attirer les entreprises</h3>
-      <p class="lg-ct-sous">Modèles américains, européens ou chinois : qui attire le plus d'entreprises, mois après mois&nbsp;?</p>
+    <section class="lg-continents lg-tg" aria-label="Le tournoi des géants">
+      <div class="tg-tete"><h3 class="tg-titre">Le tournoi<br/><span class="tg-ligne">des géants<span class="tg-trait" aria-hidden="true"></span></span></h3>
+        <p class="tg-sous">Qui attire le plus d'entreprises aujourd'hui&nbsp;?</p></div>
       <div class="lg-score">
-        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}"><span class="lg-eq-txt"><span>${ORIG[k][0]}</span><small>${moi && moi.genre === "camp" && moi.nom === k ? "<span class=\"lg-eq-mien\">Ma région</span> · " : ""}${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></span><b>${L.score[k]}</b></div>`).join("")}
+        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}"><span class="tg-nom">${ORIG[k][0]}</span><b>${L.score[k]}</b><small>${moi && moi.genre === "camp" && moi.nom === k ? "<span class=\"lg-eq-mien\">Ma région</span> · " : ""}${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></div>`).join("")}
       </div>
-      <p class="lg-ct-note"><button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
+      <div class="tg-recit">${L.recit.filter((x) => !/^Au tournoi/.test(x)).length ? `<p>${L.recit.filter((x) => !/^Au tournoi/.test(x)).join(" ")}</p>` : ""}<button type="button" class="tg-voir" data-onglet="stats">Voir l'évolution →</button></div>
     </section>
     <p class="cft-pied lg-pied"><span>Méthode : +3 points par arrivée, −3 par départ. Une entreprise qui choisit plusieurs fournisseurs compte pour chacun. « = » : à égalité de points, d'arrivées et de départs. Les flèches comparent avec le classement du mois d'avant.</span><span>${L.t.length} mouvements en ${L.annee}</span></p>`;
 }
