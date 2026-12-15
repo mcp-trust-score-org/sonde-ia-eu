@@ -2125,14 +2125,11 @@ function bilanMercato(tous, jour = new Date()) {
   const nomsMois = mois.map((m) => `<span>${new Date(m + "-15T12:00").toLocaleDateString("fr-FR", { month: "short" }).replace(".", "")}</span>`).join("");
   const regions = ORIGINES.filter(([k]) => parOrig[k]);
   const finMois = dernier ? new Date(dernier + "-15T12:00").toLocaleDateString("fr-FR", { month: "long" }) : "";
-  const course = regions.map(([k, nom]) => {
-    const large = parOrig[k] / t.length >= 0.2;
-    return `<div class="mbx-reg"><b>${pc(parOrig[k])}</b><span><strong>${nom}</strong> · ${parOrig[k]}${large ? ` transfert${parOrig[k] > 1 ? "s" : ""}` : ""}</span><i class="mbx-c-${k}" style="--p:${Math.round((parOrig[k] / t.length) * 100)}%"></i></div>`;
-  }).join("");
+  const course = regions.map(([k, nom]) => `<div class="mbx-seg mbx-c-${k}" style="flex-grow:${parOrig[k]}" title="${nom} : ${parOrig[k]} transfert${parOrig[k] > 1 ? "s" : ""}"><b>${pc(parOrig[k])}</b><span>${nom}</span></div>`).join("");
   return `<section class="mbx" aria-label="Le bilan du mercato en graphiques">
     <p class="mbx-sur">Le bilan ${annee}${depuis} · ${t.length} transferts${finMois ? `, jusqu'à ${finMois}` : ""} <span aria-hidden="true"></span></p>
     <div class="mbx-bloc"><div class="mbx-tete"><h4>La course des régions</h4><p>Vers quels modèles partent les entreprises</p></div>
-      <div class="mbx-regions" style="grid-template-columns:${regions.map(([k]) => `minmax(0, ${parOrig[k]}fr)`).join(" ")}">${course}</div></div>
+      <div class="mbx-barre">${course}</div></div>
     <div class="mbx-deux">
       <div class="mbx-bloc"><h4>Mois par mois</h4><p class="mbx-sous">Selon la région du modèle choisi.</p>
         <div class="mbx-mois">${colonnes}</div><div class="mbx-noms">${nomsMois}</div>

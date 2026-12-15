@@ -2374,3 +2374,17 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
 .mbx-bloc { background: #FFFFFF; border: 1px solid #E8E0D2; border-radius: 16px; border-top: 1px solid #E8E0D2; padding: 22px 24px 22px; }
 .mbx-deux { gap: 18px; margin-top: 18px; }
 .mbx-sur { margin-bottom: 14px; }
+
+/* La course des régions : une seule barre coupée en trois, le chiffre et la région écrits dedans. */
+.mbx-barre { display: flex; gap: 3px; height: 64px; margin-top: 18px; }
+.mbx-seg { display: flex; align-items: baseline; gap: 8px; padding: 0 16px; min-width: 0; overflow: hidden; white-space: nowrap; color: #0A0A0A; align-content: center; flex-wrap: wrap; }
+.mbx-seg b { font-family: var(--f-analyse, "Times New Roman", Times, serif); font-weight: 700; font-size: 30px; line-height: 64px; }
+.mbx-seg span { font-size: 14px; font-weight: 600; line-height: 64px; }
+@media (max-width: 700px) { .mbx-barre { height: 54px; } .mbx-seg { padding: 0 10px; gap: 5px; } .mbx-seg b { font-size: 22px; line-height: 54px; } .mbx-seg span { font-size: 12px; line-height: 54px; } }
+.mbx-seg { flex-wrap: nowrap; align-items: center; }
+.mbx-seg b, .mbx-seg span { line-height: 1; }
+@media (max-width: 700px) {
+  .mbx-barre { height: 62px; }
+  .mbx-seg { flex-direction: column; justify-content: center; align-items: flex-start; gap: 3px; padding: 0 8px; }
+  .mbx-seg b { font-size: 21px; line-height: 1; } .mbx-seg span { font-size: 11px; line-height: 1.1; }
+}
