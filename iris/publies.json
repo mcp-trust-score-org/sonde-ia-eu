@@ -1,6 +1,80 @@
 {
  "une": [
   {
+   "id": "20261215-une-panne-de-nuit-chez-microsoft-en-inde-plus-de-2",
+   "rubrique": "une",
+   "date": "2026-12-15",
+   "tag": "Cloud, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cloud.jpg",
+   "theme": "cloud",
+   "time": "4 min",
+   "title": "Une panne de nuit chez Microsoft.<br/>En Inde, <mark>plus de 250 vols</mark> annulés.",
+   "chapo": "Dans la nuit de dimanche à lundi, une partie du stockage d'Azure, le cloud de Microsoft, a lâché dans plusieurs régions du monde, France comprise. La première compagnie aérienne indienne a dû annuler des vols. C'est une nouvelle panne, distincte de celle qui avait coupé Outlook et Teams en novembre.",
+   "fait": [
+    "Dimanche soir, des serveurs de stockage d'Azure sont tombés en panne. En cause, selon Microsoft : le petit logiciel qui les administre s'arrêtait tout seul ou ne démarrait plus. Des machines virtuelles et des bases de données ont été perturbées, jusqu'au lundi matin. Microsoft dit n'avoir trouvé aucun signe de cyberattaque et cherche encore le changement à l'origine de la panne.",
+    "Lundi, autre incident, terminé dans la journée : le DNS d'Azure, l'annuaire qui oriente les connexions, a eu des ratés en Europe de l'Ouest. Dans l'après-midi, Teams, SharePoint et OneDrive sont devenus lents ou inaccessibles pour une partie des utilisateurs. Aucun lien entre les deux pannes n'est établi à ce stade."
+   ],
+   "consequence": [
+    "En Inde, la compagnie IndiGo a annulé plus de 250 vols lundi. Le ministère indien de l'Aviation civile a confirmé que la panne d'Azure avait touché ses systèmes. La compagnie a annoncé leur retour le jour même, mais le mal était fait : les vols annulés l'étaient déjà.",
+    "La parade habituelle consiste à répartir ses activités entre plusieurs régions du cloud. Cette fois, note Clubic, des régions de secours ont parfois connu la même défaillance."
+   ],
+   "lien": [
+    "Avoir deux régions chez le même fournisseur protège d'un incident local, pas forcément d'un logiciel défaillant présent partout. Et la dépendance peut être indirecte : un prestataire qui héberge son service sur Azure tombe avec lui. Dans la finance, le règlement européen DORA demande justement un registre des prestataires informatiques, sous-traitants compris.",
+    "Combien de prestataires d'une entreprise reposent, sans qu'elle le sache, sur le même cloud ?"
+   ],
+   "sources": [
+    {
+     "label": "Microsoft Azure : historique des incidents, YG6T-SK8 (stockage) et JR7S-M18 (DNS) (en anglais)",
+     "url": "https://azure.status.microsoft/en-us/status/history/"
+    },
+    {
+     "label": "Clubic : Microsoft a dû suspendre ses déploiements pour enrayer une panne mondiale d'Azure",
+     "url": "https://www.clubic.com/actualite-644224-microsoft-a-du-suspendre-ses-deploiements-pour-enrayer-une-panne-mondiale-d-azure-la-france-touchee.html"
+    },
+    {
+     "label": "Clubic : Microsoft 365 en panne en Europe quelques heures après Azure",
+     "url": "https://www.clubic.com/actualite-644377-panne-microsoft-365-teams-europe-dns-azure.html"
+    },
+    {
+     "label": "The Free Press Journal : plus de 250 vols annulés chez IndiGo (en anglais)",
+     "url": "https://www.freepressjournal.in/tech/microsoft-faces-global-azure-outage-across-37-regions-250-flights-cancelled-what-is-impacted-in-india"
+    },
+    {
+     "label": "AMF : DORA, le registre des prestataires informatiques",
+     "url": "https://www.amf-france.org/fr/actualites-publications/dossiers-thematiques/dora"
+    }
+   ],
+   "mini": {
+    "fait": "Une partie du stockage d'Azure, le cloud de Microsoft, est tombée en panne dans plusieurs régions du monde.",
+    "consequence": "La compagnie indienne IndiGo a annulé plus de 250 vols ; Teams et SharePoint ont ensuite eu des ratés en Europe.",
+    "dependance": "Deux régions chez un même fournisseur peuvent partager la même défaillance."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "La sonde ne suit pas Microsoft. Pendant la panne de stockage, du 13 décembre au soir au 14 au matin, elle n'a relevé aucune panne chez les quatre fournisseurs qu'elle suit."
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-15T08:44:08+00:00"
+  },
+  {
    "id": "20261214-l-ia-fissure-le-chiffrement-la-finance-doit-change",
    "rubrique": "une",
    "date": "2026-12-14",
@@ -1424,5 +1498,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-14T13:07:10+00:00"
+ "mis_a_jour": "2026-12-15T08:44:08+00:00"
 }
