@@ -1040,7 +1040,7 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
       } catch (e) { /* hors ligne : les articles suffisent */ }
       try {
         const pl = await frais("plus.json").then((r) => (r.ok ? r.json() : null));
-        ((pl && pl.et_si) || []).forEach((es) => extra.push({ titre: sansBalises(es.question), etiquette: "Dans le futur · Et si… ?", img: es.image || "assets/photos/et-si-edge.jpg",
+        ((pl && pl.et_si) || []).forEach((es) => extra.push({ titre: sansBalises(es.question), etiquette: "Un scénario à explorer · Et si… ?", img: es.image || "assets/photos/et-si-edge.jpg",
           lien: `#plus-etsi-${es.id}`, date: es.publie_le || "", theme: nomTheme(es.theme), format: "Et si… ?",
           texte: plat([es.question, es.chapo, ...(es.en_bref || []).map((x) => (x && x.texte) || x)].join(" ")) }));
       } catch (e) { /* rien */ }
@@ -1569,7 +1569,7 @@ function etSiComplet(a) {
   const source = (s) => { const [nom, ...reste] = String(s.label).split(" : "); return `<li><a href="${echap(s.url)}"${s.url.startsWith("#") ? "" : ' target="_blank" rel="noopener"'}><b>${echap(nom)}</b>${reste.length ? " : " + echap(reste.join(" : ")) : ""}</a></li>`; };
   return `
   <section class="pl-hero pl-hero-etsi" style="--pl-img:url('${echap(a.image_entete || a.image)}')">
-    <nav class="pl-fil"><a href="#plus">← Dans le futur</a><span>›</span>Et si… ?</nav>
+    <nav class="pl-fil"><a href="#plus">← Un scénario à explorer</a><span>›</span>Et si… ?</nav>
     <span class="pl-kicker">Et si… ?${themeCourt(a.theme) ? " · " + echap(themeCourt(a.theme)) : ""} — ${dateLongue(a.publie_le)}</span>
     <h1 class="pl-titre plus-titre">${titreSurligne(a)}</h1>
     <p class="pl-chapo">${echap(a.chapo)}</p>
@@ -1597,7 +1597,7 @@ function plusLecture(id) {
   const boite = document.getElementById("plus-lecture");
   const editions = PLUS.meteo_semaine || [];
   if (id === "analyses") {
-    boite.innerHTML = `<section class="pl-hero pl-hero-liste"><nav class="pl-fil"><a href="#plus">← Dans le futur</a><span>›</span>Toutes les analyses</nav>
+    boite.innerHTML = `<section class="pl-hero pl-hero-liste"><nav class="pl-fil"><a href="#plus">← Un scénario à explorer</a><span>›</span>Tous les scénarios</nav>
       <span class="pl-kicker">Et si… ?</span><h1 class="pl-titre">Tous les « Et si… ? »</h1>
       <p class="pl-chapo">Un fait réel, et ses conséquences à explorer. Un nouveau sujet chaque mois.</p></section>
       <div class="plus-cartes plus-cartes-liste">${[...(PLUS.et_si || []).map((a) => `<a class="plus-mini" href="#plus-etsi-${echap(a.id)}"><div class="pm-img" style="background-image:url('${echap(a.image)}')"></div><div class="pm-corps"><b>${echap(a.question)}</b><span>${dateLongue(a.publie_le)} · ${echap(a.temps_lecture)} de lecture</span></div></a>`),
@@ -1612,6 +1612,59 @@ function plusLecture(id) {
   window.scrollTo(0, 0);
 }
 
+/* ----- Un scénario à explorer (ex-Dans le futur) : la page des « Et si… ? », d'après la maquette d'Emmanuelle -----
+   Le scénario du mois (le dernier publié), « Le scénario en un coup d'œil » (son « en bref »), puis les autres futurs :
+   les scénarios déjà publiés, et ceux à venir (« Bientôt »). Un scénario s'écoute si plus.json lui donne un « audio ». */
+var FUTUR_TRI = "recent";
+const FU_FLECHE = `<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+function futurCarte(x) {
+  const pret = !!x.publie_le;
+  const img = /^[\w\-./]+$/.test(x.image || "") ? x.image : "";
+  const sous = pret ? paCourt(x.chapo || "", 70) : (x.date ? `Bientôt · ${dateMini(x.date)}` : "Bientôt");
+  const corps = `<div class="fu-vignette${img ? "" : " pa-soleil"}"${img ? ` style="background-image:url('${echap(img)}')"` : ""} aria-hidden="true"></div>
+    <div class="fu-carte-pied"><div><b class="fu-carte-titre">${echap(x.question)}</b><span class="fu-carte-sous">${echap(sous)}</span></div>
+    ${pret ? `<span class="fu-fleche">${FU_FLECHE}</span>` : ""}</div>`;
+  return pret ? `<a class="fu-carte" href="#plus-etsi-${echap(x.id)}" aria-label="${echap(x.question)}">${corps}</a>` : `<div class="fu-carte fu-carte-bientot">${corps}</div>`;
+}
+function futurAfficher() {
+  const boite = document.getElementById("futur-page");
+  if (!boite || !PLUS) return;
+  const publies = [...(PLUS.et_si || [])].sort((a, b) => String(b.publie_le || "").localeCompare(String(a.publie_le || "")));
+  const une = publies[0];
+  if (!une) { boite.innerHTML = `<p class="muted">Le premier « Et si… ? » arrive bientôt.</p>`; return; }
+  const autres = publies.slice(1);
+  if (FUTUR_TRI === "ancien") autres.reverse();
+  const bientot = [...(PLUS.prochains_et_si || []), ...(PLUS.a_venir || [])];
+  const vus = new Set([une.id, ...autres.map((x) => x.id)]);
+  const liste = [...autres, ...bientot.filter((x) => !vus.has(x.id) && (vus.add(x.id), true))];
+  const audio = /^[\w\-./]+$/.test(une.audio || "");
+  const img = /^[\w\-./]+$/.test(une.image || "") ? une.image : "";
+  const enBref = (une.en_bref || []).slice(0, 4);
+  boite.innerHTML = `
+    <div class="fu-haut">
+      <article class="fu-une">
+        <div class="fu-une-texte">
+          <span class="fu-badge">Scénario du mois</span>
+          <h2 class="fu-titre">${echap(une.question)}</h2>
+          <p class="fu-chapo">${echap(paCourt(une.chapo || "", 170))}</p>
+          <p class="fu-meta"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 5.5V10l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>${echap(une.temps_lecture || "5 min")} de lecture${themeCourt(une.theme) ? ` · ${echap(themeCourt(une.theme))}` : ""}</p>
+          <a class="fu-bouton" href="#plus-etsi-${echap(une.id)}"><span class="fu-rond">${audio ? PA_ICONE_PLAY : FU_FLECHE}</span>${audio ? "Écouter le scénario" : "Lire le scénario"}</a>
+        </div>
+        ${img ? `<div class="fu-une-image" style="background-image:url('${echap(img)}')" aria-hidden="true"></div>` : ""}
+      </article>
+      ${enBref.length ? `<aside class="fu-oeil" aria-label="Le scénario en un coup d'œil">
+        <h3 class="fu-oeil-titre">Le scénario en un coup d'œil</h3>
+        <ol class="fu-etapes">${enBref.map((x) => `<li><b>${echap((x && x.label) || "")}</b><span>${echap(paCourt((x && x.texte) || x || "", 120))}</span></li>`).join("")}</ol>
+      </aside>` : ""}
+    </div>
+    ${liste.length ? `<section class="fu-autres">
+      <div class="fu-autres-tete"><h2 class="fu-h2">Autres futurs à explorer</h2>
+        <label class="pa-tri">Trier : <select data-fu-tri><option value="recent"${FUTUR_TRI === "recent" ? " selected" : ""}>Les plus récents</option><option value="ancien"${FUTUR_TRI === "ancien" ? " selected" : ""}>Les plus anciens</option></select></label></div>
+      <div class="fu-grille">${liste.map(futurCarte).join("")}</div>
+    </section>` : ""}`;
+}
+document.addEventListener("change", (ev) => { if (ev.target.matches("[data-fu-tri]")) { FUTUR_TRI = ev.target.value; futurAfficher(); } });
+
 // Les thèmes d'IRIS (iris/themes.json) : le nom court s'affiche dans l'étiquette du « Et si… ? ».
 var THEMES_IRIS = [];
 const themeCourt = (cle) => { const t = THEMES_IRIS.find((x) => x.cle === cle); return t ? t.court || t.nom : ""; };
@@ -1622,11 +1675,11 @@ Promise.all([frais("plus.json").then((r) => (r.ok ? r.json() : null)).catch(() =
     PLUS = plus || { meteo_semaine: [], et_si: [] };
     SEMAINE = semaine;
     const hero = (PLUS.et_si || [])[0];
-    document.getElementById("plus-hero").innerHTML = hero ? plusHero(hero) : `<p class="muted">Le premier « Et si… ? » arrive bientôt.</p>`;
+    futurAfficher();
     const e = (PLUS.meteo_semaine || [])[0];
     const carteMeteo = document.getElementById("plus-meteo-carte");   // le bilan a quitté cette page (IRIS anticipe)
     if (carteMeteo) carteMeteo.innerHTML = e ? plusMeteoCarte(e) : `<p class="muted">Le premier bilan de la semaine arrive dimanche.</p>`;
-    document.getElementById("plus-prochains").innerHTML = plusProchains(PLUS.prochains_et_si);
+
     if (PLUS_ATTENTE) { plusLecture(PLUS_ATTENTE); PLUS_ATTENTE = null; }
   });
 
@@ -1709,7 +1762,7 @@ function paTrier(liste) {
 function paEpisode(ep) {
   const para = (l) => (l || []).map((t) => `<p>${echap(t)}</p>`).join("");
   return `<div class="pa-episode">
-    <nav class="pa-fil"><a href="#passe">← Dans le passé</a><span>›</span>Épisode ${echap(ep.numero)}</nav>
+    <nav class="pa-fil"><a href="#passe">← Une histoire à écouter</a><span>›</span>Épisode ${echap(ep.numero)}</nav>
     <section class="pa-une pa-une-episode">
       <div class="pa-une-img">${paVisuel(ep, "pa-une-visuel")}</div>
       <div class="pa-une-milieu">
@@ -1747,7 +1800,7 @@ function passeAfficher(id) {
   boite.innerHTML = `
     <header class="pa-tete${haut ? " pa-tete-sombre" : ""}">
       <div class="pa-tete-texte">
-        <span class="pa-sur">Iris raconte · Dans le passé</span>
+        <span class="pa-sur">Iris raconte · Une histoire à écouter</span>
         <h1 class="pa-h1">Ces histoires qui ont fait <span class="pa-surligne">la tech</span></h1>
         <p class="pa-intro">Des entreprises, des inventions et des paris qui expliquent la technologie d'aujourd'hui. <span class="pa-surligne-doux">À écouter en vingt minutes, ou à lire en cinq.</span></p>
       </div>
@@ -1861,8 +1914,8 @@ function diapositivesEssentiel() {
   if (ms && String(ms.id || ms.au || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Le bilan de la semaine", img: ms.image,
     titre: ms.titre, texte: abonne ? ms.chapo : "Réservé aux membres et aux abonnés Pro.", lien: "#plus-meteo", libelle: abonne ? "Lire le bilan" : "Devenir Membre" });
   const es = (P.et_si || [])[0];
-  if (es && String(es.publie_le || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Dans le futur · Et si… ?", img: es.image,
-    titre: es.question, texte: abonne ? (es.en_bref || []).slice(0, 2).map((x) => (x && x.texte) || x).join(" ") : "Réservé aux membres et aux abonnés Pro.", lien: abonne ? `#plus-etsi-${es.id}` : "#plus", libelle: abonne ? "Lire l'analyse" : "Découvrir Dans le futur" });
+  if (es && String(es.publie_le || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Un scénario à explorer · Et si… ?", img: es.image,
+    titre: es.question, texte: abonne ? (es.en_bref || []).slice(0, 2).map((x) => (x && x.texte) || x).join(" ") : "Réservé aux membres et aux abonnés Pro.", lien: abonne ? `#plus-etsi-${es.id}` : "#plus", libelle: abonne ? "Lire l'analyse" : "Découvrir les scénarios" });
   if (d.every((x) => x.type === "meteo")) d.push({ type: "rien", titre: "Rien de neuf depuis votre dernière visite.", texte: "Iris publie quand il y a quelque chose à dire. Revenez demain matin." });
   const rs = [...(pub.tous_connectes || [])].filter((a) => a.reflexe_semaine).sort((x, y) => String(y.date || "").localeCompare(String(x.date || "")))[0];
   d.push({ type: "fin", titre: "Vous êtes à jour.", texte: rs ? `Le réflexe de la semaine : <b>${echapE(rs.reflexe_semaine.titre)}.</b> ${echapE(rs.reflexe_semaine.texte)}` : "L'essentiel d'Iris en 2 minutes, chaque jour." });

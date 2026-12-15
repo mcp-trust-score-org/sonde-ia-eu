@@ -2124,3 +2124,53 @@ a.pa-carte:hover { border-color: #141414; }
   .famille-premium a.lien-membre::after { content: "Membre"; color: var(--cream); border-color: rgba(244,241,234,.5); }
   .famille-premium a.lien-membre.active::after { color: var(--bg); border-color: rgba(0,0,0,.4); }
 }
+
+/* ---------- Un scénario à explorer (ex-Dans le futur) : les « Et si… ? », d'après la maquette d'Emmanuelle ---------- */
+.fu-bandeau { margin-bottom: 22px; }
+.fu-haut { display: grid; grid-template-columns: minmax(0, 2.4fr) minmax(260px, 1fr); gap: 16px; }
+.fu-une { position: relative; display: flex; min-height: 440px; background: var(--paper); color: #141414; border-radius: 20px; overflow: hidden; }
+.fu-une-texte { position: relative; z-index: 1; flex: 0 1 48%; min-width: 300px; padding: 26px 0 28px 28px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.fu-une-image { position: absolute; top: 0; right: 0; bottom: 0; width: 62%; background-size: cover; background-position: center; -webkit-mask-image: linear-gradient(to right, transparent 0, transparent 12%, #000 45%); mask-image: linear-gradient(to right, transparent 0, transparent 12%, #000 45%); }
+.fu-badge { background: var(--yellow); color: #141414; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 17px; letter-spacing: .02em; padding: 4px 10px; border-radius: 3px; }
+.fu-titre { font-family: var(--f-display); font-style: italic; font-weight: 800; text-transform: uppercase; font-size: clamp(34px, 3.3vw, 50px); line-height: .96; margin: 0; color: #141414; }
+.fu-chapo { font-size: 16.5px; line-height: 1.5; margin: 0; max-width: 460px; color: #26241F; }
+.fu-meta { display: inline-flex; gap: 8px; align-items: center; font-weight: 600; font-size: 15px; margin: 0; }
+.fu-bouton { display: inline-flex; align-items: center; gap: 12px; background: var(--yellow); color: #141414; font-family: var(--f-display); font-weight: 800; font-size: 20px; padding: 10px 22px 10px 12px; border-radius: 999px; text-decoration: none; margin-top: 4px; }
+.fu-bouton:hover { filter: brightness(.96); }
+.fu-rond { width: 34px; height: 34px; border-radius: 50%; background: #141414; color: var(--yellow); display: grid; place-items: center; }
+.fu-rond svg { width: 14px; height: 14px; }
+/* Le scénario en un coup d'œil */
+.fu-oeil { background: var(--paper); color: #141414; border-radius: 20px; padding: 26px 24px; }
+.fu-oeil-titre { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 24px; line-height: 1.05; margin: 0 0 18px; color: #141414; }
+.fu-etapes { list-style: none; margin: 0; padding: 0; position: relative; display: flex; flex-direction: column; gap: 22px; }
+.fu-etapes::before { content: ""; position: absolute; left: 10px; top: 12px; bottom: 12px; width: 2px; background: #141414; }
+.fu-etapes li { position: relative; padding-left: 40px; display: flex; flex-direction: column; gap: 4px; }
+.fu-etapes li::before { content: ""; position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border-radius: 50%; background: var(--yellow); }
+.fu-etapes b { font-family: var(--f-display); font-weight: 800; font-size: 20px; line-height: 1.1; }
+.fu-etapes span { font-size: 14.5px; line-height: 1.45; color: #3D3A33; }
+/* Autres futurs à explorer */
+.fu-autres { margin-top: 16px; background: var(--paper); color: #141414; border-radius: 20px; padding: 22px 24px 24px; }
+.fu-autres-tete { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.fu-h2 { font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 30px; line-height: 1; margin: 0; color: #141414; display: flex; gap: 14px; align-items: center; }
+.fu-h2::after { content: ""; width: 28px; height: 4px; background: var(--yellow); border-radius: 2px; }
+.fu-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 18px; }
+.fu-carte { display: flex; flex-direction: column; color: #141414; text-decoration: none; }
+.fu-vignette { aspect-ratio: 16 / 5.2; border-radius: 14px; background-size: cover; background-position: center; background-color: #1C1C1C; }
+.fu-vignette.pa-soleil { background: var(--pa-soleil, radial-gradient(circle at 68% 78%, var(--yellow) 0 32%, transparent 33%)), #1C1C1C; }
+.fu-carte-pied { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 4px 0; }
+.fu-carte-titre { display: block; font-family: var(--f-display); font-weight: 800; text-transform: uppercase; font-size: 20px; line-height: 1.05; }
+.fu-carte-sous { display: block; font-size: 13.5px; color: #4A4740; margin-top: 4px; }
+.fu-fleche { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--yellow); color: #141414; display: grid; place-items: center; }
+a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px); }
+.fu-carte-bientot .fu-vignette { opacity: .85; }
+@media (max-width: 1000px) {
+  .fu-haut { grid-template-columns: 1fr; }
+  .fu-grille { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .fu-une { flex-direction: column; min-height: 0; }
+  .fu-une-texte { min-width: 0; padding: 22px 20px 24px; }
+  .fu-une-image { position: relative; width: 100%; height: 220px; order: -1; -webkit-mask-image: none; mask-image: none; }
+  .fu-autres { padding: 18px; }
+  .fu-grille { grid-template-columns: 1fr; }
+}
