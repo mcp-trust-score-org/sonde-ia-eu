@@ -1617,9 +1617,16 @@ function plusLecture(id) {
    les scénarios déjà publiés, et ceux à venir (« Bientôt »). Un scénario s'écoute si plus.json lui donne un « audio ». */
 var FUTUR_TRI = "recent";
 const FU_FLECHE = `<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+// Sans image propre, un scénario prend celle de son thème (iris/themes.json) : un sujet sur les mots de passe
+// prend l'image « cybersécurité ».
+function futurImage(x) {
+  if (/^[\w\-./]+$/.test(x.image || "")) return x.image;
+  const t = THEMES_IRIS.find((th) => th.cle === x.theme);
+  return t && /^[\w\-.]+$/.test(t.image || "") ? "assets/photos/" + t.image : "";
+}
 function futurCarte(x) {
   const pret = !!x.publie_le;
-  const img = /^[\w\-./]+$/.test(x.image || "") ? x.image : "";
+  const img = futurImage(x);
   const sous = pret ? paCourt(x.chapo || "", 70) : (x.date ? `Bientôt · ${dateMini(x.date)}` : "Bientôt");
   const corps = `<div class="fu-vignette${img ? "" : " pa-soleil"}"${img ? ` style="background-image:url('${echap(img)}')"` : ""} aria-hidden="true"></div>
     <div class="fu-carte-pied"><div><b class="fu-carte-titre">${echap(x.question)}</b><span class="fu-carte-sous">${echap(sous)}</span></div>
@@ -1638,7 +1645,7 @@ function futurAfficher() {
   const vus = new Set([une.id, ...autres.map((x) => x.id)]);
   const liste = [...autres, ...bientot.filter((x) => !vus.has(x.id) && (vus.add(x.id), true))];
   const audio = /^[\w\-./]+$/.test(une.audio || "");
-  const img = /^[\w\-./]+$/.test(une.image || "") ? une.image : "";
+  const img = futurImage(une);
   const enBref = (une.en_bref || []).slice(0, 4);
   boite.innerHTML = `
     <div class="fu-haut">
