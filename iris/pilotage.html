@@ -105,6 +105,10 @@
   <ul class="afaire" id="afaire"></ul>
   <div class="cle" id="rappels" style="margin-top:12px"></div>
 
+  <h2 id="rythme">Rythme de publication</h2>
+  <p class="aide">Les rendez-vous promis aux lecteurs. Ceux qui dépendent de vous passent en orange dix jours avant (un jour pour les rendez-vous de la semaine), en rouge s'ils sont manqués. Le reste tourne tout seul.</p>
+  <table id="rythme-table"><thead><tr><th>Rendez-vous</th><th>Qui</th><th>Prochain</th><th>Dernière publication</th><th>État</th></tr></thead><tbody><tr><td class="muted" colspan="5">Chargement…</td></tr></tbody></table>
+
   <h2 id="notifications">Notifications</h2>
   <p class="aide">Rien ne part vers les lecteurs sans votre feu vert : mercato et point du vendredi attendent ici. Testez sur votre téléphone, puis envoyez, programmez ou annulez. Les articles, eux, partent à la publication. L'onglet <b>Veille</b> garde les candidats au mercato repérés dans la presse, jusqu'à ce que vous les reteniez ou les écartiez.</p>
   <div class="onglets" role="tablist" id="nf-onglets"></div>
@@ -168,6 +172,8 @@ fetch("/d/donnees/pilotage.json?t=" + Math.floor(Date.now() / 60000), { cache: "
   if (!afaire.length) afaire.push({ c: "ok", t: "Rien à signaler : tout tourne comme prévu." });
   document.getElementById("afaire").innerHTML = afaire.map((x) => `<li class="${x.c}">${echap(x.t)}</li>`).join("");
 
+  rythme(p);
+
   // Rédaction
   document.querySelector("#redaction tbody").innerHTML = p.redaction.slice().reverse().map((j) => `<tr class="${j.aujourdhui ? "auj" : ""}"><td><b>${jour(j.date)}</b>${j.aujourdhui ? "<br/><span class='rub'>aujourd'hui</span>" : ""}</td><td>${
     j.lignes.map((l) => `<span class="pastille ${PASTILLE[l.etat] || "p-gris"}" title="${echap(l.titre ? l.quoi + " : " + l.titre : l.quoi)}">${echap(l.nom)} · ${echap(l.etat)}</span>`).join("")}</td></tr>`).join("");
@@ -187,6 +193,56 @@ fetch("/d/donnees/pilotage.json?t=" + Math.floor(Date.now() / 60000), { cache: "
   ];
   document.querySelector("#site tbody").innerHTML = lignes.map(([a, b]) => `<tr><th style="width:34%">${a}</th><td>${b}</td></tr>`).join("");
 }).catch(() => { document.getElementById("maj").textContent = "Impossible de lire donnees/pilotage.json : la sonde ne l'a peut-être pas encore produit."; });
+
+// Rythme de publication : les rendez-vous affichés aux lecteurs (voir le document « Iris — rythme de publication »).
+// Calculé ici à partir des dates de publication : rien à mettre à jour à la main.
+function rythme(p) {
+  const st = p.site || {}, d = st.derniers || {}, ip = st.iris_plus || {};
+  const ajd = new Date(); ajd.setHours(0, 0, 0, 0);
+  const jj = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate());
+  const ecart = (a, b) => Math.round((jj(a) - jj(b)) / 864e5);
+  const mois = (n, sens) => { let x = new Date(ajd.getFullYear(), ajd.getMonth(), n); if (sens > 0 && x < ajd) x = new Date(ajd.getFullYear(), ajd.getMonth() + 1, n); if (sens < 0 && x > ajd) x = new Date(ajd.getFullYear(), ajd.getMonth() - 1, n); return x; };
+  const sem = (w, sens) => { const x = new Date(ajd); x.setDate(x.getDate() + (sens > 0 ? (w - x.getDay() + 7) % 7 : -((x.getDay() - w + 7) % 7))); return x; };
+  const date = (iso) => (iso ? new Date(String(iso).length === 10 ? iso + "T12:00:00" : iso) : null);
+  const court = (x) => x.toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" });
+  const RDV = [
+    { nom: "Un scénario à explorer", qui: "Vous", quand: "le 1er du mois", prochain: mois(1, 1), precedent: mois(1, -1), dernier: date((ip.et_si || {}).publie_le), prep: 10 },
+    { nom: "Une histoire à écouter", qui: "Vous", quand: "le 15 du mois", prochain: mois(15, 1), precedent: mois(15, -1), dernier: null, prep: 10, passe: true },
+    { nom: "Tous connectés", qui: "La veille prépare, vous validez", quand: "chaque mardi", prochain: sem(2, 1), precedent: sem(2, -1), dernier: date((d.tous_connectes || {}).publie_le), prep: 1 },
+    { nom: "Le Détour", qui: "Vous", quand: "chaque mercredi", prochain: sem(3, 1), precedent: sem(3, -1), dernier: date((d.detour || {}).publie_le), prep: 1 },
+    { nom: "Point mercato", qui: "Automatique, votre feu vert", quand: "chaque vendredi", prochain: sem(5, 1), auto: "feu vert dans Notifications" },
+    { nom: "Bilan de la semaine", qui: "Automatique", quand: "chaque dimanche", prochain: sem(0, 1), precedent: sem(0, -1), dernier: date((ip.meteo || {}).publie_le), auto: "automatique" },
+    { nom: "La Ligue IA", qui: "Automatique", quand: "le 1er du mois", prochain: mois(1, 1), auto: "automatique" },
+  ];
+  const dessiner = () => {
+    const alertes = [];
+    const lignes = RDV.map((r) => {
+      const dans = ecart(r.prochain, ajd);
+      let etat, cls;
+      if (r.auto && !r.dernier) { etat = r.auto; cls = "p-gris"; }
+      else if (!r.dernier) { etat = "pas encore lancé"; cls = "p-gris"; }
+      else if (r.precedent && r.dernier < r.precedent && ecart(ajd, r.precedent) >= 1) { etat = r.auto ? "pas passé" : "en retard"; cls = "p-rouge"; alertes.push(`${r.nom} : le rendez-vous du ${court(r.precedent).replace(/\.$/, "")} n'a pas été publié.`); }
+      else if (!r.auto && jj(r.dernier) >= jj(r.prochain)) { etat = dans === 0 ? "publié aujourd'hui" : "à jour"; cls = "p-publie"; }
+      else if (!r.auto && dans <= r.prep) { etat = dans === 0 ? "aujourd'hui" : `à préparer · J−${dans}`; cls = "p-verif"; alertes.push(`${r.nom} : à publier ${dans === 0 ? "aujourd'hui" : "le " + court(r.prochain)}`.replace(/\.?$/, ".")); }
+      else { etat = r.auto ? r.auto : "à jour"; cls = r.auto ? "p-gris" : "p-publie"; }
+      return `<tr><td><b>${echap(r.nom)}</b><br/><span class="rub">${echap(r.quand)}</span></td><td>${echap(r.qui)}</td><td>${court(r.prochain)}${dans ? ` <span class="rub">(dans ${dans} j)</span>` : ""}</td><td>${r.dernier ? court(r.dernier) : '<span class="muted">—</span>'}</td><td><span class="pastille ${cls}">${echap(etat)}</span></td></tr>`;
+    });
+    document.querySelector("#rythme-table tbody").innerHTML = lignes.join("");
+    if (alertes.length) {
+      const ul = document.getElementById("afaire");
+      ul.querySelectorAll("li.ok, li.rythme").forEach((li) => li.remove());
+      ul.insertAdjacentHTML("beforeend", alertes.map((t) => `<li class="rythme">${echap(t)}</li>`).join(""));
+    }
+  };
+  dessiner();
+  // Le podcast : sa date vient de passe.json (lu en direct)
+  fetch("/d/passe.json", { cache: "no-store" }).then((r) => (r.ok ? r : Promise.reject(r))).catch(() => fetch("passe.json", { cache: "no-store" }))
+    .then((r) => r.json()).then((ps) => {
+      const dates = (ps.episodes || []).map((e) => e.publie_le).filter(Boolean).sort();
+      RDV.find((r) => r.passe).dernier = dates.length ? date(dates[dates.length - 1]) : null;
+      dessiner();
+    }).catch(() => {});
+}
 
 // Audience : protégée par la clé de pilotage (gardée sur cet appareil seulement)
 function audience() {
