@@ -2243,3 +2243,134 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
   .lg-tg > * + * { border-left: 0; }
 }
 @media (max-width: 560px) { .lg-tg .lg-score { grid-template-columns: 1fr !important; } }
+
+/* Les 5 derniers transferts aux couleurs d'Iris (plus de vert et rouge) : arrivée en noir et jaune, départ en gris. */
+.lg-V { background: #0A0A0A; color: #FFCC00; }
+.lg-D { background: #6B655C; color: #FFFFFF; }
+.fav-V { background: #FFCC00; color: #0A0A0A; }
+.fav-D { background: #6B655C; color: #FFFFFF; }
+/* Stats et classement : même code que les ronds (arrivée en noir, départ en gris), plus de vert ni de rouge. */
+.mbi-gagne i, .mbi-pt-g { background: #0A0A0A; }
+.mbi-perd i, .mbi-pt-p { background: #9A948A; }
+.lg-up { color: #0A0A0A; } .lg-dn { color: #8A847A; }
+.lg-new { color: #0A0A0A; }
+/* Les régions aux couleurs d'Iris (plus de rose) : États-Unis en noir, Europe en jaune, Chine en gris chaud.
+   Le tournoi des géants garde ses cartes claires (.lg-tg). */
+.mbi-usa { background: #0A0A0A; color: #FFFFFF; }
+.mbi-chine { background: #C9C0B0; color: #0A0A0A; }
+.or-us { background: #0A0A0A; color: #FFFFFF; } .or-cn { background: #C9C0B0; color: #0A0A0A; }
+.fav-o.fav-chine { background: #C9C0B0; }
+/* Les régions en dégradé de jaune : États-Unis foncé, Europe jaune Iris, Chine jaune pâle. */
+.mbi-usa, .or-us { background: #7A5C00; color: #FFFFFF; }
+.mbi-europe, .or-eu { background: #FFCC00; color: #0A0A0A; }
+.mbi-chine, .or-cn { background: #FFE89A; color: #0A0A0A; }
+.fav-o.fav-chine { background: #FFE89A; }
+
+/* Le bilan en graphiques, version soignée : un dégradé de jaunes (du doré au pâle), des formes arrondies,
+   des chiffres dans la police d'Iris. */
+.mbi-usa { background: #C99400; color: #0A0A0A; }
+.mbi-europe { background: #FFCC00; color: #0A0A0A; }
+.mbi-chine { background: #FFE89A; color: #0A0A0A; }
+.or-us { background: #C99400; color: #0A0A0A; } .or-eu { background: #FFCC00; color: #0A0A0A; } .or-cn { background: #FFE89A; color: #0A0A0A; }
+.fav-o.fav-chine { background: #FFE89A; }
+.mbi h3 { font-size: 24px; letter-spacing: -.01em; }
+.mbi-sous { font-size: 13.5px; margin: 4px 0 16px; }
+.mbi-barre { height: 74px; gap: 6px; border-radius: 0; overflow: visible; }
+.mbi-seg { flex-direction: column; justify-content: center; align-items: flex-start; padding: 0 16px; border-radius: 14px; line-height: 1.05; min-width: 0; }
+.mbi-seg b { font-family: var(--f-display); font-weight: 800; font-size: 34px; margin: 0; }
+.mbi-seg-nom { font-size: 13px; font-weight: 600; }
+.mbi-qui { row-gap: 9px; }
+.mbi-perd, .mbi-gagne { height: 14px; }
+.mbi-perd i, .mbi-gagne i { border-radius: 7px; }
+.mbi-perd em, .mbi-gagne em { font-family: var(--f-display); font-weight: 800; font-size: 15px; }
+.mbi-pt { border-radius: 50%; }
+.mbi-mois { height: 190px; gap: 10px; padding-top: 26px; border-bottom: 1px solid #E4DCCD; }
+.mbi-col b { font-family: var(--f-display); font-weight: 800; font-size: 17px; }
+.mbi-pile { max-width: 30px; gap: 3px; border-radius: 8px; background: transparent; }
+.mbi-pile i { border-radius: 8px; }
+.mbi-vide .mbi-pile { height: 6px !important; background: #EAE4D8; border-radius: 3px; }
+.mbi-vide b { color: #B8B0A2; font-weight: 700; }
+.mbi-col small { font-size: 12px; margin-top: 6px; }
+.mbi-leg i { border-radius: 50%; }
+
+/* Le bilan en graphiques (onglet Stats de la Ligue IA), version « éditorial clair » choisie le 15/12 :
+   pas de cadres, des filets noirs, des formes carrées, un dégradé de jaunes (doré, jaune Iris, pâle). */
+.mbx { margin: 18px 0 10px; color: #0A0A0A; }
+.mbx-sur { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.mbx-sur span { width: 30px; height: 4px; background: #FFCC00; }
+.mbx-titre { margin: 10px 0 4px; font-family: var(--f-analyse, "Times New Roman", Times, serif); font-weight: 700; font-size: clamp(28px, 3vw, 38px); line-height: 1.05; letter-spacing: -.01em; color: #0A0A0A; }
+.mbx-chapo { margin: 0 0 26px; font-size: 15px; color: #3A3631; }
+.mbx-bloc { border-top: 2px solid #0A0A0A; padding-top: 20px; }
+.mbx h4 { margin: 0; font-family: var(--f-analyse, "Times New Roman", Times, serif); font-weight: 700; font-size: 23px; color: #0A0A0A; }
+.mbx-tete { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 20px; }
+.mbx-tete p, .mbx-sous { margin: 4px 0 0; font-size: 13.5px; color: #5A554D; }
+.mbx-sous { margin-bottom: 18px; }
+.mbx-c-usa { background: #A87F00; } .mbx-c-europe { background: #FFCC00; } .mbx-c-chine { background: #FFE38A; } .mbx-c-autre { background: #D9D1C2; }
+.mbx-regions { display: grid; gap: 6px; margin-top: 18px; }
+.mbx-reg { min-width: 0; }
+.mbx-reg b { display: block; font-family: var(--f-display); font-weight: 800; font-size: clamp(40px, 5vw, 62px); line-height: .9; white-space: nowrap; }
+.mbx-reg span { display: block; margin: 6px 0 12px; font-size: 14.5px; white-space: nowrap; }
+.mbx-reg i { display: block; height: 14px; }
+.mbx-deux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px; margin-top: 36px; }
+.mbx-mois { display: flex; align-items: flex-end; justify-content: space-between; height: 190px; border-bottom: 1.4px solid #0A0A0A; }
+.mbx-col { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 28px; }
+.mbx-col b { font-family: var(--f-display); font-weight: 800; font-size: 17px; }
+.mbx-col-vide b { color: #6B655C; font-weight: 700; }
+.mbx-pile { display: flex; flex-direction: column-reverse; gap: 2px; width: 22px; }
+.mbx-pile i { display: block; width: 22px; }
+.mbx-pile .mbx-c-vide { height: 4px; background: #E4DCCD; }
+.mbx-noms { display: flex; justify-content: space-between; margin-top: 8px; }
+.mbx-noms span { width: 28px; text-align: center; font-size: 12px; color: #5A554D; text-transform: capitalize; }
+.mbx-leg { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 16px 0 0; font-size: 13px; }
+.mbx-leg span { display: inline-flex; align-items: center; gap: 6px; }
+.mbx-leg i { width: 12px; height: 12px; }
+.mbx-qui { display: grid; grid-template-columns: max-content minmax(0, 1fr) 40px 40px; column-gap: 12px; row-gap: 9px; align-items: center; }
+.mbx-h { font-family: var(--f-display); font-weight: 700; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #5A554D; text-align: right; }
+.mbx-n { font-family: var(--f-analyse, "Times New Roman", Times, serif); font-weight: 700; font-size: 15px; }
+.mbx-b { display: flex; gap: 3px; height: 10px; }
+.mbx-b i { display: block; height: 10px; }
+.mbx-g { background: #0A0A0A; } .mbx-p { background: #C9C0B0; }
+.mbx-v { font-family: var(--f-display); font-weight: 800; font-size: 17px; text-align: right; }
+.mbx-v-p { color: #6B655C; font-weight: 700; }
+@media (max-width: 900px) {
+  .mbx-deux { grid-template-columns: 1fr; gap: 32px; }
+  .mbx-reg span { white-space: normal; font-size: 13px; }
+  .mbx-col, .mbx-noms span { width: 20px; } .mbx-pile, .mbx-pile i { width: 16px; }
+}
+.mbx, .mbx-deux > * { min-width: 0; }
+.mbx-qui { grid-template-columns: max-content minmax(0, 1fr) 36px 36px; }
+@media (max-width: 900px) {
+  .mbx-reg b { font-size: 34px; }
+  .mbx-noms span { font-size: 10px; letter-spacing: -.02em; }
+  .mbx-col b { font-size: 14px; }
+}
+.mbx-reg b { font-size: clamp(36px, 4.2vw, 56px); }
+@media (max-width: 900px) { .mbx-reg b { font-size: 30px; } }
+
+/* Stats, plus harmonieuses : un seul titre (le surtitre), tous les chiffres dans la police à empattements
+   du classement et du tournoi, deux colonnes de même hauteur. */
+.mbx-sur { margin-bottom: 20px; }
+.mbx-reg b, .mbx-col b, .mbx-v { font-family: var(--f-analyse, "Times New Roman", Times, serif); font-weight: 700; letter-spacing: -.01em; }
+.mbx-reg b { font-size: clamp(38px, 4.4vw, 56px); line-height: 1; overflow: visible; }
+.mbx-col b { font-size: 16px; }
+.mbx-v { font-size: 16px; }
+.mbx-v-p { color: #6B655C; font-weight: 400; }
+.mbx-deux { align-items: stretch; }
+.mbx-deux > .mbx-bloc { display: flex; flex-direction: column; }
+.mbx-mois { height: auto; flex: 1; min-height: 210px; }
+.mbx-qui { grid-template-columns: 112px minmax(0, 1fr) 34px 30px; row-gap: 11px; }
+.mbx-promus { display: flex; flex-direction: column; }
+.mbx-promus small { font-family: var(--f-body, Barlow), sans-serif; font-weight: 400; font-size: 11.5px; line-height: 1.3; color: #5A554D; margin-top: 2px; }
+.mbx-qui > .mbx-promus { grid-column: 1; }
+
+@media (max-width: 700px) {
+  .mbx-regions { grid-template-columns: 1fr !important; gap: 16px; }
+  .mbx-reg { display: grid; grid-template-columns: 96px 1fr; align-items: center; column-gap: 12px; }
+  .mbx-reg b { font-size: 36px; grid-row: span 2; }
+  .mbx-reg span { margin: 0 0 6px; white-space: nowrap; }
+  .mbx-reg i { width: var(--p); }
+}
+/* Stats : on garde le fond d'origine, les cadres blancs arrondis ; seuls les graphiques changent. */
+.mbx-bloc { background: #FFFFFF; border: 1px solid #E8E0D2; border-radius: 16px; border-top: 1px solid #E8E0D2; padding: 22px 24px 22px; }
+.mbx-deux { gap: 18px; margin-top: 18px; }
+.mbx-sur { margin-bottom: 14px; }

@@ -2100,8 +2100,14 @@ function bilanMercato(tous, jour = new Date()) {
   const lignes = Object.entries(solde).sort((a, b) => (b[1].gagne + b[1].perd) - (a[1].gagne + a[1].perd)).slice(0, 14)
     .sort((a, b) => (rangs[a[0]] ?? 99) - (rangs[b[0]] ?? 99) || b[1].gagne - a[1].gagne || a[1].perd - b[1].perd || a[0].localeCompare(b[0], "fr"));
   const max = Math.max(1, ...lignes.map(([, v]) => Math.max(v.gagne, v.perd)));
-  const qui = lignes.map(([n, v]) => `<div class="mbi-l"><span class="mbi-perd">${v.perd ? `<i style="width:${(v.perd / max) * 100}%"></i><em>−${v.perd}</em>` : ""}</span>
-      <span class="mbi-nom">${htmlSur(n)}</span><span class="mbi-gagne">${v.gagne ? `<i style="width:${(v.gagne / max) * 100}%"></i><em>+${v.gagne}</em>` : ""}</span></div>`).join("");
+  const ligneQui = (n, v) => `<span class="mbx-n">${n}</span>
+      <span class="mbx-b"><i class="mbx-g" style="width:${(v.gagne / (max + 1)) * 100}%"></i>${v.perd ? `<i class="mbx-p" style="width:${(v.perd / (max + 1)) * 100}%"></i>` : ""}</span>
+      <span class="mbx-v">${v.gagne ? "+" + v.gagne : ""}</span><span class="mbx-v mbx-v-p">${v.perd ? "−" + v.perd : ""}</span>`;
+  const seuls = lignes.filter(([, v]) => v.gagne === 1 && !v.perd);
+  const qui = lignes.filter((l) => !seuls.includes(l)).map(([n, v]) => ligneQui(htmlSur(n), v)).join("")
+    + (seuls.length > 1 ? `<span class="mbx-n mbx-promus">Les promus<small>${seuls.map(([n]) => htmlSur(n)).join(", ")} · +1 chacun</small></span>
+      <span class="mbx-b"><i class="mbx-g" style="width:${(1 / (max + 1)) * 100}%"></i></span><span class="mbx-v">+1</span><span class="mbx-v mbx-v-p"></span>`
+      : seuls.map(([n, v]) => ligneQui(htmlSur(n), v)).join(""));
   // 3. Mois par mois : de janvier au dernier mois de l'année, sans trou (un mois sans mouvement compte aussi)
   const parMois = {};
   t.forEach((x) => { const m = String(x.date || dateMouvement(x)).slice(0, 7); if (m.length === 7) { parMois[m] = parMois[m] || {}; parMois[m][orig(x)] = (parMois[m][orig(x)] || 0) + 1; } });
@@ -2110,19 +2116,30 @@ function bilanMercato(tous, jour = new Date()) {
   if (dernier) for (let m = 1; m <= Number(dernier.slice(5, 7)); m++) mois.push(`${annee}-${String(m).padStart(2, "0")}`);
   mois.forEach((m) => { parMois[m] = parMois[m] || {}; });
   const hautMax = Math.max(1, ...mois.map((m) => Object.values(parMois[m]).reduce((a, b) => a + b, 0)));
+  const unite = Math.min(19, 150 / hautMax);
   const colonnes = mois.map((m) => {
     const tot = Object.values(parMois[m]).reduce((a, b) => a + b, 0);
-    const pile = ORIGINES.filter(([k]) => parMois[m][k]).map(([k]) => `<i class="mbi-${k}" style="flex:${parMois[m][k]}"></i>`).join("");
-    const nom = new Date(m + "-15T12:00").toLocaleDateString("fr-FR", { month: "short" }).replace(".", "");
-    return `<div class="mbi-col${tot ? "" : " mbi-vide"}"><b>${tot}</b><span class="mbi-pile" style="height:${(tot / hautMax) * 100}%">${pile}</span><small>${nom}</small></div>`;
+    const pile = tot ? ORIGINES.filter(([k]) => parMois[m][k]).map(([k]) => `<i class="mbx-c-${k}" style="height:${Math.max(2, parMois[m][k] * unite - 2)}px"></i>`).join("") : `<i class="mbx-c-vide"></i>`;
+    return `<div class="mbx-col${tot ? "" : " mbx-col-vide"}"><b>${tot}</b><span class="mbx-pile">${pile}</span></div>`;
   }).join("");
-  return `<section class="mbi" aria-label="Le bilan du mercato en graphiques">
-    <p class="mbi-sur">Le bilan ${annee}${depuis} <span aria-hidden="true"></span></p>
-    <div class="mbi-bloc"><h3>La course des régions</h3><p class="mbi-sous">Le tournoi des géants en parts : vers des modèles américains, européens ou chinois, sur ${t.length} transferts.</p><div class="mbi-barre">${barre}</div>
-</div>
-    <div class="mbi-bloc"><h3>Arrivées et départs</h3><p class="mbi-sous">Dans l'ordre du classement de la Ligue IA. Entreprises arrivées <span class="mbi-pt mbi-pt-g"></span> et parties <span class="mbi-pt mbi-pt-p"></span>, par fournisseur. Une entreprise qui en choisit plusieurs compte pour chacun.</p><div class="mbi-qui">${qui}</div></div>
-    <div class="mbi-bloc"><h3>Mois par mois</h3><p class="mbi-sous">Transferts par mois en ${annee}, selon la région du modèle choisi.</p><div class="mbi-mois">${colonnes}</div>
-      <p class="mbi-leg">${ORIGINES.filter(([k]) => parOrig[k]).map(([k, n]) => `<span><i class="mbi-${k}"></i>${n}</span>`).join("")}</p></div>
+  const nomsMois = mois.map((m) => `<span>${new Date(m + "-15T12:00").toLocaleDateString("fr-FR", { month: "short" }).replace(".", "")}</span>`).join("");
+  const regions = ORIGINES.filter(([k]) => parOrig[k]);
+  const finMois = dernier ? new Date(dernier + "-15T12:00").toLocaleDateString("fr-FR", { month: "long" }) : "";
+  const course = regions.map(([k, nom]) => {
+    const large = parOrig[k] / t.length >= 0.2;
+    return `<div class="mbx-reg"><b>${pc(parOrig[k])}</b><span><strong>${nom}</strong> · ${parOrig[k]}${large ? ` transfert${parOrig[k] > 1 ? "s" : ""}` : ""}</span><i class="mbx-c-${k}" style="--p:${Math.round((parOrig[k] / t.length) * 100)}%"></i></div>`;
+  }).join("");
+  return `<section class="mbx" aria-label="Le bilan du mercato en graphiques">
+    <p class="mbx-sur">Le bilan ${annee}${depuis} · ${t.length} transferts${finMois ? `, jusqu'à ${finMois}` : ""} <span aria-hidden="true"></span></p>
+    <div class="mbx-bloc"><div class="mbx-tete"><h4>La course des régions</h4><p>Vers quels modèles partent les entreprises</p></div>
+      <div class="mbx-regions" style="grid-template-columns:${regions.map(([k]) => `minmax(0, ${parOrig[k]}fr)`).join(" ")}">${course}</div></div>
+    <div class="mbx-deux">
+      <div class="mbx-bloc"><h4>Mois par mois</h4><p class="mbx-sous">Selon la région du modèle choisi.</p>
+        <div class="mbx-mois">${colonnes}</div><div class="mbx-noms">${nomsMois}</div>
+        <p class="mbx-leg">${regions.map(([k, n]) => `<span><i class="mbx-c-${k}"></i>${n}</span>`).join("")}</p></div>
+      <div class="mbx-bloc"><h4>Arrivées et départs</h4><p class="mbx-sous">Entreprises arrivées et parties, dans l'ordre du classement.</p>
+        <div class="mbx-qui"><span></span><span></span><span class="mbx-h">Arr.</span><span class="mbx-h">Dép.</span>${qui}</div></div>
+    </div>
   </section>`;
 }
 /* ---------- La Ligue IA (tableau complet du mercato, onglet « Classement ») ----------
