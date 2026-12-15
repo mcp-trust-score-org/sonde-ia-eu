@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-15T18:22:10+00:00",
+ "genere_le": "2026-12-15T19:22:11+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -25,6 +25,26 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-opouehn312z5",
+   "titre": "Cloudflare : Cloudflare Workers API Error",
+   "type": "incident_amont",
+   "debut": "2026-12-15T18:34+00:00",
+   "fin": "2026-12-15T18:47+00:00",
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/opouehn312z5",
+     "titre": "Cloudflare Workers API Error"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-v7x1svm4k0n6",
    "titre": "Cloudflare : AI Gateway Meta models returning 503 errors",
