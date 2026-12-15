@@ -2201,3 +2201,12 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
   .mc-une .cf-chapo { max-width: none; }
   .mc-une .lg-vue .lg { padding: 22px 0 8px; }
 }
+
+/* Bandeau commun des rubriques (comme « Tous connectés ») : le haut des pages qui en avaient un autre. */
+#view-passe .caption + .passe-page { margin-top: 0; padding-top: 0; }
+#view-passe .pa-tete { margin-top: 0; }
+.mc-onglets { margin-bottom: 26px; }
+/* Le jaune qui surligne ne déborde plus : sur un titre, il reste dans la hauteur des lettres ;
+   dans un chapeau, une expression surlignée ne se coupe pas en bout de ligne (ordinateur). */
+.pa-h1 .pa-surligne { padding: 0 .14em; border-radius: 3px; background: linear-gradient(to bottom, transparent 12%, var(--yellow) 12%, var(--yellow) 94%, transparent 94%); }
+@media (min-width: 701px) { .cf-chapo mark, .lg-intro mark, .pa-intro .pa-surligne-doux { white-space: nowrap; } }

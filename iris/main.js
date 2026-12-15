@@ -1543,9 +1543,9 @@ function meteoComplete(e) {
   const plage = (c) => c.a ? `${c.de} → ${c.a}` : `À partir de ${c.de}<small>(toujours en échec au dernier passage)</small>`;
   const [premier, ...suite] = e.temps || [];
   return `
+  <div class="caption"><span class="cap-label">Bilan de la semaine</span><span class="prem-chip">★ Membre</span><p>Chaque dimanche, ce que la sonde a vu chez les fournisseurs d'IA pendant la semaine.</p></div>
   <section class="pl-hero pl-hero-meteo" style="--pl-img:url('${echap(e.image || "assets/photos/meteo-semaine.jpg")}')">
-    <nav class="pl-fil"><span>IRIS anticipe</span><span>›</span>Le bilan de la semaine</nav>
-    <span class="pl-kicker">Le bilan de la semaine · ${periode(e)}</span>
+    <span class="pl-kicker">${periode(e)}</span>
     <h1 class="pl-titre">${echap(e.titre)}</h1>
     ${e.chapo ? `<p class="pl-chapo">${echap(e.chapo)}</p>` : ""}
   </section>
@@ -1816,7 +1816,6 @@ function passeAfficher(id) {
   boite.innerHTML = `
     <header class="pa-tete${haut ? " pa-tete-sombre" : ""}">
       <div class="pa-tete-texte">
-        <span class="pa-sur">Iris raconte · Une histoire à écouter</span>
         <h1 class="pa-h1">Ces histoires qui ont fait <span class="pa-surligne">la tech</span></h1>
         <p class="pa-intro">Des entreprises, des inventions et des paris qui expliquent la technologie d'aujourd'hui. <span class="pa-surligne-doux">À écouter en vingt minutes, ou à lire en cinq.</span></p>
       </div>
