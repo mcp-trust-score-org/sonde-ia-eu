@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T16:23:35+00:00",
+ "genere_le": "2026-12-15T06:23:42+00:00",
  "pages": {
   "OpenAI · arrêts de modèles": "ok",
   "Anthropic · arrêts de modèles": "ok",
@@ -8,23 +8,6 @@
   "Google Gemini · journal des modifications": "page vide pour un robot (contenu chargé par JavaScript ?)"
  },
  "candidats": [
-  {
-   "source": "presse",
-   "media": "ZDNet France",
-   "titre": "Hébergement Web : IONOS Plus passe à 1,20 €/mois, mais à quel prix ensuite ?",
-   "url": "https://www.zdnet.fr/publicite/hebergement-web-ionos-plus-passe-a-120-e-mois-mais-a-quel-prix-ensuite-509850.htm",
-   "date": "2026-12-11T04:12+00:00",
-   "langue": "français",
-   "etiquette": "prix",
-   "fournisseurs": [
-    "IONOS"
-   ],
-   "score": 3,
-   "alertes": [],
-   "deja": null,
-   "nouveau": false,
-   "vu_le": "2026-12-11T16:23+00:00"
-  },
   {
    "source": "presse",
    "media": "Clubic",
@@ -47,15 +30,18 @@
    "media": "OpenAI · arrêts de modèles",
    "titre": "OpenAI · arrêts de modèles : la page a changé",
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "date": "2026-12-14T06:23+00:00",
+   "date": "2026-12-15T06:23+00:00",
    "etiquette": "fin",
    "fournisseurs": [
     "OpenAI"
    ],
    "lignes": [
-    "Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline.",
-    "Look for model IDs in your eval assertions, including nested ones. If you replace a grader, check how often the new grader agrees with human labels . Use the same grader and rubric to score saved and new outputs.",
-    "If you have no saved results or only scores from a different grader, compare the replacement model against your application’s targets."
+    "Get started with ChatGPT",
+    "Use ChatGPT for work",
+    "Walkthroughs",
+    "Training by role",
+    "Business users",
+    "Builders"
    ],
    "score": 4,
    "alertes": [],
@@ -68,18 +54,13 @@
    "media": "Microsoft Azure · retraits de modèles",
    "titre": "Microsoft Azure · retraits de modèles : la page a changé",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "date": "2026-12-10T06:23+00:00",
+   "date": "2026-12-15T06:23+00:00",
    "etiquette": "fin",
    "fournisseurs": [
     "Microsoft"
    ],
    "lignes": [
-    "gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
-    "gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
-    "Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
-    "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
-    "Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)",
-    "gpt-live-1.1"
+    "Documentation index: https://learn.microsoft.com/llms.txt"
    ],
    "score": 4,
    "alertes": [],
