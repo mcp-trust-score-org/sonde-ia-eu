@@ -1,0 +1,206 @@
+{
+ "identifiant": "IRIS-20261214-1620-ovhcloud",
+ "version": "2026-12-15T08:41:16+00:00",
+ "statut": "terminé",
+ "fournisseur": "ovhcloud",
+ "nom": "OVHcloud AI Endpoints",
+ "page_statut": "https://public-cloud.status-ovhcloud.com",
+ "service": "AI Endpoints (mode Base)",
+ "debut": "2026-12-14T16:20:37+00:00",
+ "dernier_echec": "2026-12-14T16:40:35+00:00",
+ "retour": "2026-12-14T16:50:37+00:00",
+ "retour_duree_ms": 7625.2,
+ "duree_min": 30,
+ "plus_longue_min": 30,
+ "echecs": 2,
+ "mesures_pendant": 3,
+ "seuil_min": 120,
+ "seuil_atteint": false,
+ "erreurs": {
+  "délai dépassé": 1,
+  "HTTP 503: { \"message\":\"failure to get a peer from the ring-b": 1
+ },
+ "attaque": false,
+ "modele": "Mistral-Small-3.2-24B-Instruct-2506",
+ "hote": "oai.endpoints.kepler.ai.cloud.ovh.net",
+ "point": "GitHub Actions (région non garantie)",
+ "intervalle_min": 10,
+ "alternatives": [
+  {
+   "fournisseur": "mistral",
+   "mesures": 4,
+   "reussies": 4
+  },
+  {
+   "fournisseur": "scaleway",
+   "mesures": 4,
+   "reussies": 4
+  },
+  {
+   "fournisseur": "ionos",
+   "mesures": 4,
+   "reussies": 4
+  }
+ ],
+ "recurrence": [
+  "2026-12-07T17:01+00:00",
+  "2026-12-07T21:20+00:00",
+  "2026-12-08T16:20+00:00",
+  "2026-12-09T14:01+00:00",
+  "2026-12-10T07:01+00:00",
+  "2026-12-10T09:50+00:00",
+  "2026-12-10T20:50+00:00",
+  "2026-12-11T01:20+00:00"
+ ],
+ "mesures": [
+  {
+   "h": "2026-12-14T15:20:41+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1111.9,
+   "compte": true
+  },
+  {
+   "h": "2026-12-14T15:23:21+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"6dd3582330c5805d9343b772a7e",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-14T15:30:52+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 575.2,
+   "compte": true
+  },
+  {
+   "h": "2026-12-14T15:40:38+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"c9964a37baab3b0d85fb254c4e6",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-14T15:50:46+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"c13d0326d0efd778cc35983489a",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-14T16:01:12+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"1ed03e3f2c9ad96f9e19a478a43",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-14T16:10:37+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 25799.3,
+   "compte": true
+  },
+  {
+   "h": "2026-12-14T16:20:37+00:00",
+   "succes": false,
+   "statut_http": null,
+   "erreur": "délai dépassé",
+   "duree_ms": null,
+   "compte": true
+  },
+  {
+   "h": "2026-12-14T16:23:31+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"ed98995ae7104e11fa4ffc18e80",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-14T16:40:35+00:00",
+   "succes": false,
+   "statut_http": 503,
+   "erreur": "HTTP 503: { \"message\":\"failure to get a peer from the ring-balancer\", \"request_id\":\"07205d",
+   "duree_ms": null,
+   "compte": true
+  },
+  {
+   "h": "2026-12-14T16:50:37+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 7625.2,
+   "compte": true
+  },
+  {
+   "h": "2026-12-14T17:01:09+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1038.6,
+   "compte": true
+  },
+  {
+   "h": "2026-12-14T17:10:39+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1738.8,
+   "compte": true
+  }
+ ],
+ "preuves": {
+  "immediates": [
+   {
+    "sceau": "preuves/incidents/2026-12-14-1621.json",
+    "echecs": 1,
+    "ots": "preuves/incidents/2026-12-14-1621.json.ots",
+    "bitcoin": true
+   },
+   {
+    "sceau": "preuves/incidents/2026-12-14-1640.json",
+    "echecs": 1,
+    "ots": "preuves/incidents/2026-12-14-1640.json.ots",
+    "bitcoin": true
+   }
+  ],
+  "quotidiennes": [
+   {
+    "fichier": "veille/2026-12-14.jsonl",
+    "manifeste": null
+   }
+  ]
+ },
+ "contrat": {
+  "engagement_pct": 99.5,
+  "periode": "mois",
+  "paliers": [
+   {
+    "sous_pct": 99.5,
+    "avoir_pct": 10
+   },
+   {
+    "sous_pct": 99.0,
+    "avoir_pct": 20
+   },
+   {
+    "sous_pct": 95.0,
+    "avoir_pct": 30
+   }
+  ]
+ },
+ "avertissement": "Ce document ne déclare rien à votre place. Iris apporte les faits mesurés et leurs preuves ; votre entité apporte son impact et sa décision. Il ne qualifie pas juridiquement l'incident et ne remplace ni votre propre surveillance, ni un avis juridique.",
+ "signale": [
+  "cree"
+ ],
+ "cree_le": "2026-12-15T08:41:16+00:00"
+}
