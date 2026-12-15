@@ -1,6 +1,6 @@
 {
  "_regles": "Côté fournisseurs : ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises. Jamais un lancement de produit. Cinq étiquettes : prix, fin (fin de service), donnees, alliance, confiance. date = le jour où le changement s'applique (ou de l'annonce, pour une alliance). Source officielle ou média reconnu, vérifiée par la rédaction. Lu en direct par le site : pas de redéploiement.",
- "mis_a_jour": "2026-12-13",
+ "mis_a_jour": "2026-12-15",
  "annonces": [
   {
    "date": "2027-01-20",
@@ -12,6 +12,18 @@
     "media": "Microsoft Learn, calendrier des retraits de modèles",
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "date": "2026-11-24"
+   }
+  },
+  {
+   "date": "2027-01-14",
+   "etiquette": "fin",
+   "qui": "OpenAI",
+   "fait": "GPT-4o, GPT-4o mini, GPT-4.1 et GPT-4.1 mini s'arrêtent dans l'API d'OpenAI le 14 janvier 2027. Les modèles personnalisés bâtis dessus s'arrêtent en même temps. OpenAI renvoie vers GPT-6 Luna.",
+   "pour": "Les outils et assistants qui appellent encore ces modèles cesseront de fonctionner. Il reste un mois pour les repérer, y compris chez les prestataires, et tester le remplaçant.",
+   "source": {
+    "media": "OpenAI, page des arrêts de modèles",
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "date": "2026-10-14"
    }
   },
   {
