@@ -8,433 +8,174 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
-   "theme": "ia",
-   "image": "assets/photos/ia.jpg",
+   "auteur": "revue du matin (sources relues)",
+   "theme": "cloud",
+   "image": "assets/photos/cloud.jpg",
    "article": {
-    "tag": "IA, À chaud",
-    "title": "OpenAI lance Skydive, un agent IA qui pilote le PC.<br/>Il promet une vitesse <mark>plus de dix fois supérieure</mark>.",
-    "chapo": "OpenAI a dévoilé aujourd’hui Skydive, une nouvelle fonctionnalité de l’application de bureau ChatGPT. Elle permet de contrôler un ordinateur en donnant des consignes vocales ou écrites, le tout sous les yeux de l’utilisateur. Le service se veut plus rapide et plus fluide que les précédents agents.",
+    "tag": "Cloud, À chaud",
+    "title": "Une panne de nuit chez Microsoft.<br/>En Inde, <mark>plus de 250 vols</mark> annulés.",
+    "chapo": "Dans la nuit de dimanche à lundi, une partie du stockage d'Azure, le cloud de Microsoft, a lâché dans plusieurs régions du monde, France comprise. La première compagnie aérienne indienne a dû annuler des vols. C'est une nouvelle panne, distincte de celle qui avait coupé Outlook et Teams en novembre.",
     "fait": [
-     "Le 15 décembre 2026, OpenAI a présenté Skydive, un mode de ChatGPT qui diffuse l’écran de l’utilisateur à son modèle IA pour exécuter les actions demandées.",
-     "Cette approche montre comment les grands modèles peuvent désormais intervenir directement sur les postes de travail."
+     "Dimanche soir, des serveurs de stockage d'Azure sont tombés en panne. En cause, selon Microsoft : le petit logiciel qui les administre s'arrêtait tout seul ou ne démarrait plus. Des machines virtuelles et des bases de données ont été perturbées, jusqu'au lundi matin. Microsoft dit n'avoir trouvé aucun signe de cyberattaque et cherche encore le changement à l'origine de la panne.",
+     "Lundi, autre incident, terminé dans la journée : le DNS d'Azure, l'annuaire qui oriente les connexions, a eu des ratés en Europe de l'Ouest. Dans l'après-midi, Teams, SharePoint et OneDrive sont devenus lents ou inaccessibles pour une partie des utilisateurs. Aucun lien entre les deux pannes n'est établi à ce stade."
     ],
     "consequence": [
-     "Selon OpenAI, Skydive réalise les tâches jusqu’à plus de dix fois plus rapidement que les solutions antérieures, grâce à une latence réduite.",
-     "Cette rapidité incite les entreprises à confier davantage d’opérations quotidiennes à l’IA, au risque de créer une nouvelle dépendance."
+     "En Inde, la compagnie IndiGo a annulé plus de 250 vols lundi. Le ministère indien de l'Aviation civile a confirmé que la panne d'Azure avait touché ses systèmes. La compagnie a annoncé leur retour le jour même, mais le mal était fait : les vols annulés l'étaient déjà.",
+     "La parade habituelle consiste à répartir ses activités entre plusieurs régions du cloud. Cette fois, note Clubic, des régions de secours ont parfois connu la même défaillance."
     ],
     "lien": [
-     "L’arrivée de Skydive soulève la question de la souveraineté des flux de travail : jusqu’où les organisations sont‑elles prêtes à déléguer leurs actions à un service externe ?",
-     "Quel impact cela aura‑t‑il sur la maîtrise des données et la résilience des systèmes ?"
+     "Avoir deux régions chez le même fournisseur protège d'un incident local, pas forcément d'un logiciel défaillant présent partout. Et la dépendance peut être indirecte : un prestataire qui héberge son service sur Azure tombe avec lui. Dans la finance, le règlement européen DORA demande justement un registre des prestataires informatiques, sous-traitants compris.",
+     "Combien de prestataires d'une entreprise reposent, sans qu'elle le sache, sur le même cloud ?"
     ],
     "une_mini": {
-     "fait": "OpenAI a présenté Skydive, un agent IA qui contrôle le PC à la voix.",
-     "consequence": "Skydive promet d’exécuter les actions jusqu’à dix fois plus vite.",
-     "dependance": "Cette fonctionnalité rend les utilisateurs dépendants d’une IA pour leurs tâches quotidiennes."
+     "fait": "Une partie du stockage d'Azure, le cloud de Microsoft, est tombée en panne dans plusieurs régions du monde.",
+     "consequence": "La compagnie indienne IndiGo a annulé plus de 250 vols ; Teams et SharePoint ont ensuite eu des ratés en Europe.",
+     "dependance": "Deux régions chez un même fournisseur peuvent partager la même défaillance."
     },
     "sources": [
      {
-      "label": "The Register – article sur le lancement de Skydive",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574"
+      "label": "Microsoft Azure : historique des incidents, YG6T-SK8 (stockage) et JR7S-M18 (DNS) (en anglais)",
+      "url": "https://azure.status.microsoft/en-us/status/history/"
      },
      {
-      "label": "Clubic – description de Skydive pour Mac",
-      "url": "https://www.clubic.com/actualite-644395-chatgpt-peut-desormais-piloter-votre-mac-en-temps-reel-avec-skydive-mais-pas-en-france-pour-l-instant.html"
+      "label": "Clubic : Microsoft a dû suspendre ses déploiements pour enrayer une panne mondiale d'Azure",
+      "url": "https://www.clubic.com/actualite-644224-microsoft-a-du-suspendre-ses-deploiements-pour-enrayer-une-panne-mondiale-d-azure-la-france-touchee.html"
      },
      {
-      "label": "TechCrunch – aperçu de Skydive et de son contrôle vocal",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      "label": "Clubic : Microsoft 365 en panne en Europe quelques heures après Azure",
+      "url": "https://www.clubic.com/actualite-644377-panne-microsoft-365-teams-europe-dns-azure.html"
+     },
+     {
+      "label": "The Free Press Journal : plus de 250 vols annulés chez IndiGo (en anglais)",
+      "url": "https://www.freepressjournal.in/tech/microsoft-faces-global-azure-outage-across-37-regions-250-flights-cancelled-what-is-impacted-in-india"
+     },
+     {
+      "label": "AMF : DORA, le registre des prestataires informatiques",
+      "url": "https://www.amf-france.org/fr/actualites-publications/dossiers-thematiques/dora"
      }
     ],
-    "a_verifier": [
-     "Vérifier la conformité du titre à 90 caractères maximum",
-     "Confirmer l’absence de mesures de la sonde dans le texte",
-     "S’assurer qu’un seul <mark> apparaît dans le titre"
-    ]
+    "a_verifier": []
    },
    "fiche": {
-    "sujet": "Skydive (OpenAI)",
-    "dependance": "Le lancement de Skydive rend les utilisateurs dépendants de l’IA pour piloter leurs ordinateurs au quotidien",
-    "articles_de_presse": [
+    "sujet": "Pannes Azure (stockage) et Microsoft 365 des 13 et 14 décembre 2026",
+    "mesures_de_la_sonde": "La sonde ne suit pas Microsoft. Pendant la panne de stockage, du 13 décembre au soir au 14 au matin, elle n'a relevé aucune panne chez les quatre fournisseurs qu'elle suit."
+   },
+   "alertes_charte": []
+  },
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "origine": "hors_panne",
+   "tag_interne": "Non mesuré",
+   "auteur": "revue du matin (sources relues)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
+   "article": {
+    "tag": "Cybersécurité, À chaud",
+    "title": "Un groupe de pirates, 12 000 victimes.<br/>La plupart des attaques <mark>restent tues</mark>.",
+    "chapo": "Douze pays ont frappé ensemble Akira, un groupe qui bloque les ordinateurs des entreprises contre rançon. L'opération, annoncée lundi, révèle l'ampleur des dégâts. Elle rappelle surtout un angle mort : la plupart des victimes de ce type d'attaque ne préviennent pas les autorités.",
+    "fait": [
+     "Le 9 décembre, la police et la justice de douze pays, dont la France, ont saisi ou mis hors service plus de 300 serveurs et noms de domaine utilisés par Akira. Eurojust, l'agence européenne de coopération judiciaire, chiffre les pertes des victimes à plus de 355 millions d'euros.",
+     "Le groupe entre avec des mots de passe volés ou par une faille du réseau. Il copie les fichiers, les rend illisibles, puis réclame de l'argent. Il n'est pas forcément hors jeu : lundi, son site de publication de données volées était encore en ligne."
+    ],
+    "consequence": [
+     "Grandes entreprises, petites sociétés, administrations : toutes les tailles sont touchées. Et payer ne garantit rien. Selon Europol, cité par Clubic, le groupe n'efface pas les données volées après le paiement.",
+     "Eurojust ajoute un constat qui dépasse Akira : moins d'une victime de rançongiciel sur cinq signale l'attaque aux autorités."
+    ],
+    "lien": [
+     "Une entreprise confie ses données à des dizaines de prestataires. Si l'un d'eux est attaqué et se tait, elle n'a aucun moyen de le deviner. Dans la finance, le règlement européen DORA impose de tenir un registre de ses prestataires informatiques et d'encadrer leurs contrats. Ailleurs, tout dépend souvent de ce que le contrat prévoit.",
+     "Vos prestataires sont-ils tenus de vous prévenir, et sous combien d'heures ?"
+    ],
+    "une_mini": {
+     "fait": "Douze pays ont démantelé une partie des serveurs d'Akira, un groupe de pirates aux 12 000 victimes.",
+     "consequence": "Moins d'une victime de rançongiciel sur cinq prévient les autorités, selon Eurojust.",
+     "dependance": "Un prestataire attaqué qui se tait met aussi ses clients en danger."
+    },
+    "sources": [
      {
-      "media": "The Register",
-      "titre": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-      "etat": "lu",
-      "texte": "We'll stream your screen to our AI model and operate your computer for you\nOpenAI on Monday introduced Skydive, the company's latest take on computer-use agents, which are intended to operate computers as directed by users.\nSkydive promises improved computer-use capabilities via faster response times and streamed screen surveillance without retention of streamed data – which doesn't cover other privacy gaps but counts for something.\nStudents of ancient history may recall OpenAI's Operator, launched in January 2025 as \"an agent that can use its own browser to perform tasks for you.\"\nInitial reviews of Operator were lackluster because the AI model made too many mistakes. Other companies like Anthropic and Google have also bestowed AI agents with computer-use capabilities.\nWhile AI agents already use specific computer tools (e.g., bash) quite effectively and can drive specific applications via MCP servers, computer-use agents don't appear to be seeing widespread use.\nWith AI agents like Claude Code or Codex able to carry out specific tasks on a computer like moving data from one file format to another or finding online data, the friction of adopting a new tool or new interaction paradigm for general computer operation may seem like more trouble than it's worth.\nSkydive aims to overcome that friction with something computer users tend to value: speed.\n\"Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster⁠ than ChatGPT’s existing computer use capabilities,\" OpenAI said in a blog post.\nOpenAI says all Pro users outside the European Economic Area, Switzerland, and the United Kingdom, and all Business Premium users globally, can access Skydive through the ChatGPT desktop app on macOS.\nLike other computer-use agents, Skydive relies on watching your screen and interpreting what it sees via image and text recognition to operate on-screen controls and react to visible feedback. But it benefits from various optimizations OpenAI made to its inference stack that accelerate the real-time streaming of audio and images to the backend model.\n\"In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions,\" OpenAI explains.\n\"Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained.\"\nThe lack of streaming data retention is necessary to prevent customers from seeing Skydive as the streamed version of the privacy nightmare embodied by the initial version of Microsoft Recall.\nBut that shouldn't be taken as zero-knowledge anonymity. OpenAI still knows which Skydive account is associated with model input and output and may have the means to infer or reconstruct the streamed-but-not-retained content based on what its backend model receives and how it responds. We've asked OpenAI for more details about this process, but we've not heard back.\nThat said, the company's video demo of Skydive looks a lot more like the way AI agents are depicted in science fiction films – it's responsive and capable. Whether it can transact with agent-wary e-commerce platforms without running afoul of their terms of service is an open question. ®\nWe'll stream your screen to our AI model and operate your computer for you\nRegional internet registry still faces 40 unresolved court cases\nPARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications\nZuckercorp takes a page from Anthropic as it struggles to catch up\nRust in peace – Linux completely replaces its C Binder driver with a safer Rust version\nFrom break-in to webshell and SYSTEM-level execution in under 13 hours"
+      "label": "Eurojust : action ciblée contre Akira (en anglais)",
+      "url": "https://www.eurojust.europa.eu/news/targeted-action-against-akira-global-ransomware-threat"
      },
      {
-      "media": "Clubic",
-      "titre": "Vous lui parlez, il clique : avec Skydive, ChatGPT peut désormais piloter votre Mac en direct",
-      "url": "https://www.clubic.com/actualite-644395-chatgpt-peut-desormais-piloter-votre-mac-en-temps-reel-avec-skydive-mais-pas-en-france-pour-l-instant.html",
-      "etat": "lu",
-      "texte": "OpenAI lance Skydive, un nouveau mode de l’application ChatGPT pour Mac. Vous donnez vos consignes à la voix ou à l’écrit, et l’IA pilote vos logiciels en temps réel, sous vos yeux, plus de dix fois plus vite qu’avant selon OpenAI.\nLes agents capables d’utiliser un ordinateur à votre place existent déjà, y compris dans ChatGPT, mais ils ont un défaut rédhibitoire : ils sont lents. Prendre une capture d’écran, l’analyser, cliquer, recommencer : la méthode fonctionne, à condition d’avoir le temps de regarder le curseur hésiter. Avec Skydive, OpenAI promet d’en finir avec ce rythme de sénateur et de faire de son assistant un véritable copilote de votre Mac.\nAprès une année de tests, la rédaction a tranché. Retrouvez les lauréats et les raisons de nos choix, catégorie par catégorie.\nComme le détaille OpenAI dans son annonce, Skydive s’intègre à l’application ChatGPT pour macOS. Au lieu d’enchaîner les captures d’écran, il reçoit en continu un flux vidéo et audio du bureau, et agit directement à la souris et au clavier. On lui donne ses consignes à l’écrit ou à la voix, en passant de l’un à l’autre dans la même session. Il peut aussi annoter l’écran, entourer un bouton ou dessiner par-dessus une application pour vous apprendre une manipulation.\nCôté vitesse, OpenAI annonce un outil plus de dix fois plus rapide que l’actuelle fonction de contrôle de l’ordinateur de ChatGPT. Sur le banc d’essai OSWorld 2.1, qui mesure la capacité d’une IA à accomplir des tâches sur un vrai bureau, Skydive boucle une tâche en deux minutes environ, contre onze auparavant, avec une précision comparable. Des chiffres maison, à confirmer à l’usage : OpenAI reconnaît d’ailleurs que le chargement des applications et des sites reste un facteur limitant.\nPour éviter les mauvaises surprises, l’utilisateur garde la main : il suffit de bouger la souris pour reprendre le contrôle, Skydive donnant toujours la priorité à vos gestes sur les siens. Avant une action sensible, comme envoyer un message ou supprimer définitivement un fichier, il marque une pause de quelques secondes pour vous laisser vérifier. OpenAI assure ne conserver ni les images, ni la vidéo, ni le son, mais une transcription, un résumé textuel de l’écran et le journal des actions peuvent être gardés si ses contrôles de sécurité repèrent un problème.\nLe déploiement commence ce 14 décembre pour tous les abonnés Pro situés hors de l’Espace économique européen, du Royaume-Uni et de la Suisse, ainsi que pour les clients Business Premium du monde entier. En France, seuls ces derniers y ont donc accès pour le moment. Une version Windows et un élargissement aux abonnés Pro sont annoncés « bientôt », sans plus de précision. Le temps d’utilisation, lui, est compté : de 5 heures par semaine avec l’offre Pro 100 à 25 heures avec Pro 500, et 5 heures pour Business Premium.\nLaisser une IA regarder tout ce qui passe sur votre écran et cliquer à votre place n’a rien d’anodin, surtout quand l’application ChatGPT pour Mac a déjà connu une faille qui exposait vos conversations. Les Européens ont donc un peu de temps pour se demander s’ils ont vraiment envie de confier leur souris à ChatGPT. Pour une fois, l’attente a du bon."
+      "label": "Clubic : ransomware Akira, 300 serveurs et 3 millions d'euros saisis",
+      "url": "https://clubic.com/actualite-644398-ransomware-akira-300-serveurs-et-3-millions-d-euros-saisis-mais-le-gang-n-a-pas-dit-son-dernier-mot.html"
      },
      {
-      "media": "TechCrunch (IA)",
-      "titre": "OpenAI's Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "etat": "lu",
-      "texte": "The background hum in your office may take on a new tone if OpenAI’s newest product catches on.\nSkydive, which launches today, is a feature in the desktop ChatGPT app that allows you to control your computer by speaking to OpenAI’s models, which in theory can perform digital tasks at a far higher speed than you can. OpenAI says this new feature works 17x faster than its existing Voice offering.\nA trio of OpenAI engineers put Skydive through its paces in a live demo on Monday, throwing instructions at the model as it played a number game, wrote an email, and then sketched a visual diagram of their explanation of the product.\nOpenAI already offers products for AI computer use and voice interactions, so Skydive’s main accomplishment is combining them at a low latency with a safety system that can keep pace. Unlocking and combining the two features requires both a highly capable model like Astra and some investment on the infrastructure side.\n“The model, the network, and the client all have to perform at incredible speeds,” said Ryan Hileman, who works on Skydive’s product and engineering team. “If any one of them is slow, the entire system slows down.”\nHanson Wang, a member of OpenAI’s research team, said when operating in the “fastest” mode, Skydive can click 300 times per minute, which is about 26x faster than the company’s Terra model in ChatGPT.\nSkydive doesn’t come cheap. It’s available to Pro users, but it takes a lot of tokens. Ari Weinstein, who leads OpenAI’s frontier interfaces team, called it a “bit compute-intensive to run,” but that may be an understatement: If you’re on the $100-a-month plan, you can use Skydive for 5 hours a week before spending your whole allowance; at $500 a month, you can use it for 25 hours a week. That suggests that it will be mainly used in limited bursts.\nThe engineers also said a new safety stack had been developed for the offering because of the real-time nature of its interactions, which made the prompt-by-prompt approach used in the company’s other harnesses infeasible.\nOne OpenAI safety engineer (identified only as Tomer) said that the new method relied on a two-stage approach, which includes a probe that examines the model’s internal activations and flags potential misbehavior that needs a follow-up review from a second reasoning system.\n“We found that we were able to make the probe larger than probes usually are, and get the accuracy up to a point where this works really well, and still kept the probe all running in real time,” Tomer said. “At the same time, we also needed to go and make sure that we sped up the second stage as much as we possibly could because we don’t want you to have to wait too long any time you’re trying to say send a payment.”\nOne critical use case was personal for Hileman, who has a condition that causes excruciating pain in his hands that led him to focus on accessible computing. OpenAI shared a video of Danny Kurtzman and Steve Way, a pair of actors and writers who collaborated on the 2024 film “Good Bad Things,” which was inspired by their own experiences with muscular dystrophy. In the video, Kurtzman is able to use video-editing software with his voice using Skydive, an ability he called “a gift.”\n“I think we’re entering a completely new era where we are now faster than the keyboard and mouse,” Hileman said.\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\nGet an Early Peek at the Next TechCrunch DisruptDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.Sign up for our waitlist\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams\nAI agent Instinct rolls out its own app ahead of WhatsApp removal\nGovernment immigration systems around the world exposed millions of people’s passports and travel data\nFounder who sold Fig to Amazon raises $41M to bring vibe coding to businesses\nGoogle launches Gemini minis, cute assistants like Dots and Muse meant to help you with work\nThe Commodore Callback is the coolest and most functional flip phone"
+      "label": "LeMagIT : Akira frappé par une opération judiciaire internationale",
+      "url": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale"
+     },
+     {
+      "label": "AMF : DORA, registre et contrats des prestataires informatiques",
+      "url": "https://www.amf-france.org/fr/actualites-publications/dossiers-thematiques/dora"
      }
     ],
-    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
-    "sujets": {
-     "sujets_repris_par_la_presse": [
-      {
-       "nom": "Astra",
-       "medias": [
-        "Blog du Modérateur",
-        "Clubic",
-        "IT for Business",
-        "Le Monde Informatique",
-        "Next",
-        "Siècle Digital"
-       ],
-       "articles": [
-        {
-         "media": "Siècle Digital",
-         "titre": "Avec son nouveau modèle GPT-6.3 Astra, OpenAI privilégie l’efficacité plutôt que la course à la puissance",
-         "url": "https://siecledigital.fr/2026/12/14/avec-son-nouveau-modele-gpt-63-astra-openai-privilegie-lefficacite-plutot-que-la-course-a-la-puissance/",
-         "date": "2026-12-14T14:26+00:00",
-         "resume": "Les réponses du dernier modèle d&#8217;OpenAI n&#8217;étaient pas toujours celles attendues par les utilisateurs. Le groupe a choisi de lancer une nouvelle version, GPT-6.3 Astra, qui se distingue par sa précision et sa consommation de tokens. Alors que certains demandent un ralentissement du développement des LLM, le groupe a choisi vendredi dernier de déployer ce [&#8230;]"
-        },
-        {
-         "media": "Next",
-         "titre": "OpenAI sort GPT-6.3 Astra pour essayer de relancer sa croissance",
-         "url": "https://next.ink/273890/openai-sort-gpt-6-3-astra-pour-essayer-de-relancer-sa-croissance/",
-         "date": "2026-12-14T13:12+00:00",
-         "resume": "OpenAI a publié vendredi GPT-6.3 Astra, dernière mouture de son modèle haut de gamme, avec des capacités multimodales considérablement améliorées et une tarification inchangée par rapport à la version précédente. L&#8217;entreprise promet ainsi une réduction significative du coût par tâche, et compte manifestement sur ce levier pour relancer sa croissance, alors que son chiffre d&#8217;affaires [&"
-        },
-        {
-         "media": "Clubic",
-         "titre": "OpenAI : derrière la course aux nouveaux modèles d'IA, une urgence commerciale que GPT-6.2 Astra a rendue visible",
-         "url": "https://www.clubic.com/actualite-644227-openai-derriere-la-course-aux-nouveaux-modeles-d-ia-une-urgence-commerciale-que-gpt-6-2-astra-a-rendue-visible.html",
-         "date": "2026-12-14T11:00+00:00",
-         "resume": "Trois grands clients d’OpenAI ont dépensé 95 % de moins sur GPT-6.2 Astra que sur son prédécesseur, selon des documents que le Wall Street Journal a consultés. Pour OpenAI, chaque lancement de modèle devient un rendez-vous financier."
-        },
-        {
-         "media": "Blog du Modérateur",
-         "titre": "GPT-6.3 Astra : ce qui change avec le nouveau modèle phare d’OpenAI",
-         "url": "https://www.blogdumoderateur.com/gpt-6-3-astra-nouveau-modele-phare-openai/",
-         "date": "2026-12-14T10:24+00:00",
-         "resume": "OpenAI déploie GPT-6.3 Astra dans ChatGPT et Codex. Le modèle perçoit désormais directement le son et le mouvement, et peut travailler seul pendant des heures sur une même demande."
-        },
-        {
-         "media": "IT for Business",
-         "titre": "OpenAI lance un Astra 6.3 plus endurant… et plus téméraire",
-         "url": "https://www.itforbusiness.fr/gpt-6-3-astra-openai-system-card-111114",
-         "date": "2026-12-14T06:30+00:00",
-         "resume": "Moins d’un mois après un GPT-6.2 Astra, qui n’a pas fait l’unanimité, OpenAI dégaine son nouveau modèle frontière GPT-6.3 Astra, capable de travailler 24&#160;heures d’affilée et de comprendre nativement son et vidéo. Mais sa System Card [&#8230;] L’article OpenAI lance un Astra 6.3 plus endurant… et plus téméraire est apparu en premier sur IT for Business ."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "GPT-6.3 Astra : OpenAI mise sur les coûts d'inférence pour se démarquer",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/gpt-6-3-astra-openai-mise-sur-les-couts-d-inference-pour-se-demarquer",
-         "date": "2026-12-14T06:30+00:00",
-         "resume": "Avec GPT-6.3 Astra, OpenAI améliore les capacités de son modèle phare en programmation, en ingénierie et dans le traitement de contenus audiovisuels. Si l'éditeur revendique un meilleur rapport entre performances et coûts d'exécution, Google et Anthropic conservent des avantages sur certaines évaluations. La compétition entre fournisseurs d'IA se joue autant sur l'efficacité économique des modèles"
-        }
-       ]
-      },
-      {
-       "nom": "Apple",
-       "medias": [
-        "404 Media",
-        "Clubic",
-        "Rest of World",
-        "Siècle Digital",
-        "TechCrunch (IA)"
-       ],
-       "articles": [
-        {
-         "media": "404 Media",
-         "titre": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
-         "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
-         "date": "2026-12-14T21:28+00:00",
-         "resume": "Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent. States said they were looking into the issue, and now Apple says it will delay the features’ rollout."
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-         "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-         "date": "2026-12-14T19:32+00:00",
-         "resume": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
-        },
-        {
-         "media": "Clubic",
-         "titre": "Apple prépare quatre nouveaux produits IA pour 2027",
-         "url": "https://www.clubic.com/actualite-644383-apple-prepare-quatre-nouveaux-produits-ia-pour-2027.html",
-         "date": "2026-12-14T18:24+00:00",
-         "resume": "Le géant Apple ne veut pas passer à côté de la vague IA. Et il devrait ainsi lancer l'an prochain plusieurs produits usant de cette technologie !"
-        },
-        {
-         "media": "Siècle Digital",
-         "titre": "Accusé d’être à la traîne dans la course à l’IA, Apple défend sa stratégie et les progrès de Siri",
-         "url": "https://siecledigital.fr/2026/12/14/accuse-detre-a-la-traine-dans-la-course-a-lia-apple-defend-sa-strategie-et-les-progres-de-siri/",
-         "date": "2026-12-14T14:59+00:00",
-         "resume": "Pour retrouver des informations sur son téléphone, John Ternus, le PDG d&#8217;Apple, n&#8217;hésite pas à utiliser Siri pour obtenir de l&#8217;aide. Cet assistant a notamment pu lui expliquer la marche à suivre pour allumer une machine à café installée dans sa chambre d&#8217;hôtel en Allemagne. Certes, Siri AI peut être utile dans certains contextes, mais [&#8230;]"
-        },
-        {
-         "media": "Rest of World",
-         "titre": "Apple’s iPhone makers are fighting over talent in India",
-         "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/",
-         "date": "2026-12-14T11:00+00:00",
-         "resume": "The contest for skilled workers reveals the friction involved in shifting manufacturing out of China, and how capital and government incentives alone cannot create precision electronics expertise overnight."
-        },
-        {
-         "media": "Clubic",
-         "titre": "iPhone Air : Apple n'aurait pas prévu de 3e génération, faute de ventes à la hauteur",
-         "url": "https://www.clubic.com/actualite-644170-iphone-air-apple-n-aurait-pas-prevu-de-3e-generation-faute-de-ventes-a-la-hauteur.html",
-         "date": "2026-12-14T15:44+00:00",
-         "resume": "Apple n’aurait prévu aucun iPhone Air 3 dans sa feuille de route pour 2027 et 2028. Si la rumeur se confirme, le smartphone le plus fin de la marque à la pomme pourrait s’arrêter dès sa deuxième génération."
-        }
-       ]
-      },
-      {
-       "nom": "Akira",
-       "medias": [
-        "Clubic",
-        "LeMagIT",
-        "Pixels (Le Monde)",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Ransomware Akira : 300 serveurs et 3 millions d'euros saisis, mais le gang n'a pas dit son dernier mot",
-         "url": "https://www.clubic.com/actualite-644398-ransomware-akira-300-serveurs-et-3-millions-d-euros-saisis-mais-le-gang-n-a-pas-dit-son-dernier-mot.html",
-         "date": "2026-12-14T20:18+00:00",
-         "resume": "Une opération internationale coordonnée par Europol a frappé l’infrastructure d’Akira, l’un des gangs de ransomware les plus prolifiques de ces dernières années. Un suspect a été arrêté en Roumanie, mais le groupe n’a pas disparu pour autant."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Cybercriminalité : vaste opération internationale contre le groupe de pirates Akira, soupçonné d’avoir extorqué plus de 355 millions d’euros",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/14/cybercriminalite-vaste-operation-internationale-contre-le-groupe-de-pirates-akira-soupconne-d-avoir-extorque-plus-de-355-millions-d-euros_6821610_4408996.html",
-         "date": "2026-12-14T17:28+00:00",
-         "resume": "Actif depuis mars 2023, Akira a fait plus de 12 000 victimes dans le monde, dont des entreprises, des hôpitaux, des établissements scolaires et des administrations publiques."
-        },
-        {
-         "media": "The Register",
-         "titre": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
-         "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
-         "date": "2026-12-14T17:10+00:00",
-         "resume": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course"
-        },
-        {
-         "media": "LeMagIT",
-         "titre": "Ransomware : Akira frappé par une opération judiciaire internationale",
-         "url": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale",
-         "date": "2026-12-14T10:25+00:00",
-         "resume": "Le 9 décembre 2026, une opération internationale coordonnée par Europol et Eurojust a permis de toucher une partie de l’infrastructure du groupe de rançongiciel Akira, l’un des plus actifs au monde."
-        }
-       ]
-      },
-      {
-       "nom": "Skydive",
-       "medias": [
-        "Clubic",
-        "OpenAI",
-        "TechCrunch (IA)",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "The Register",
-         "titre": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
-         "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-         "date": "2026-12-15T00:02+00:00",
-         "resume": "We'll stream your screen to our AI model and operate your computer for you"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Vous lui parlez, il clique : avec Skydive, ChatGPT peut désormais piloter votre Mac en direct",
-         "url": "https://www.clubic.com/actualite-644395-chatgpt-peut-desormais-piloter-votre-mac-en-temps-reel-avec-skydive-mais-pas-en-france-pour-l-instant.html",
-         "date": "2026-12-14T20:06+00:00",
-         "resume": "OpenAI lance Skydive, un nouveau mode de l’application ChatGPT pour Mac. Vous donnez vos consignes à la voix ou à l’écrit, et l’IA pilote vos logiciels en temps réel, sous vos yeux, plus de dix fois plus vite qu’avant selon OpenAI."
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-         "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-         "date": "2026-12-14T19:38+00:00",
-         "resume": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
-        },
-        {
-         "media": "OpenAI",
-         "titre": "Meet Skydive",
-         "url": "https://openai.com/index/meet-skydive",
-         "date": "2026-12-14T18:00+00:00",
-         "resume": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-        }
-       ]
-      },
-      {
-       "nom": "Wikimedia",
-       "medias": [
-        "Data Center Dynamics",
-        "Next",
-        "Silicon.fr",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "Data Center Dynamics",
-         "titre": "Wikimedia's hardware costs have tripled since December 2025",
-         "url": "https://www.datacenterdynamics.com/en/news/w/",
-         "date": "2026-12-14T16:56+00:00",
-         "resume": "\"No sign of easing in the near future\""
-        },
-        {
-         "media": "Next",
-         "titre": "☕️ La fondation Wikimedia explique avoir triplé sa facture hardware",
-         "url": "https://next.ink/brief-article/la-fondation-wikimedia-explique-avoir-triple-sa-facture-hardware/",
-         "date": "2026-12-14T12:37+00:00",
-         "resume": "Après les difficultés d&#8217;achats de matériel chez les universitaires, le budget de la fondation Wikimedia est un nouveau témoignage du surcoût que fait subir l&#8217;IA à d&#8217;autres domaines. Ainsi, en ce mois de décembre, la fondation Wikimedia explique qu&#8217;au cours des deux années précédentes, son budget hardware montait respectivement à 4 et 5 millions de [&#8230;]"
-        },
-        {
-         "media": "Silicon.fr",
-         "titre": "Coût des composants : Wikimedia Foundation triple ses coûts matériels",
-         "url": "https://www.silicon.fr/cloud-1370/wikimedia-foundation-ses-couts-materiels-triplent-avec-l-ia-231113",
-         "date": "2026-12-14T10:21+00:00",
-         "resume": "La Wikimedia Foundation, qui héberge Wikipédia sur ses propres serveurs, voit ses coûts matériels tripler sous l'effet de la pénurie de composants liée aux besoins des datacenters IA. The post Coût des composants : Wikimedia Foundation triple ses coûts matériels appeared first on Silicon.fr ."
-        },
-        {
-         "media": "The Register",
-         "titre": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
-         "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
-         "date": "2026-12-14T06:12+00:00",
-         "resume": "Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’"
-        }
-       ]
-      },
-      {
-       "nom": "G20",
-       "medias": [
-        "Le Grand Continent",
-        "Ouest-France",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Ouest-France",
-         "titre": "EN IMAGES. Poutine en vidéo, accords commerciaux, dîner avec les grands patrons à Mar-a-Lago… Première journée chargée au G20 de Miami",
-         "url": "https://www.ouest-france.fr/monde/etats-unis/en-images-poutine-en-video-accords-commerciaux-diner-avec-les-grands-patrons-a-mar-a-lago-premiere-journee-chargee-au-g20-de-miami-cae59d5c-f83c-11f1-8d3c-6c4c1e8f88a2",
-         "date": "2026-12-15T04:50+00:00",
-         "resume": "La première journée du sommet du G20 organisé à Miami s’est conclue par un dîner organisé avec faste à Mar-a-Lago, la résidence du président Donald Trump, en présence de plusieurs grands patrons de la tech. Plus tôt, la tribune offerte en vidéo à Vladimir Poutine avait crispé les Européens, lesquels ont fait front pour dénoncer la guerre menée par le président russe."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Les Etats-Unis et l'Inde signent un accord commercial en marge du sommet des dirigeants du G20 à Miami",
-         "url": "https://www.franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html",
-         "date": "2026-12-14T22:10+00:00",
-         "resume": "Peu d'informations ont été données au sujet de cet accord entre Washington et New Delhi, qui tardait depuis plusieurs mois à se concrétiser."
-        },
-        {
-         "media": "Le Grand Continent",
-         "titre": "Le G20 s’ouvre au Doral, à Miami",
-         "url": "https://legrandcontinent.eu/fr/2026/12/14/le-g20-souvre-au-doral-a-miami/",
-         "date": "2026-12-14T07:54+00:00",
-         "resume": "À partir d’aujourd’hui, 14 décembre et pour deux jours, Donald Trump accueille le sommet du G20 à Miami, dans son complexe de golf L’article Le G20 s’ouvre au Doral, à Miami est apparu en premier sur Le Grand Continent ."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Pourquoi l'\"affaire Nvidia\", mêlant adultère et espionnage, risque bien s'inviter à la table des discussions au G20",
-         "url": "https://www.franceinfo.fr/monde/g20/pourquoi-l-affaire-nvidia-melant-adultere-et-espionnage-pourrait-bien-s-inviter-a-la-table-des-discussions-au-g20_8328849.html",
-         "date": "2026-12-14T15:18+00:00",
-         "resume": "Ce scandale d'adultère à la tête du fleuron américain des puces informatiques s'est transformé en vaste polémique autour de possibles trafics vers la Chine, dans le contexte de la course mondiale à l'intelligence artificielle."
-        }
-       ]
-      },
-      {
-       "nom": "Poutine",
-       "medias": [
-        "Le Grand Continent",
-        "Next",
-        "Ouest-France"
-       ],
-       "articles": [
-        {
-         "media": "Ouest-France",
-         "titre": "EN IMAGES. Poutine en vidéo, accords commerciaux, dîner avec les grands patrons à Mar-a-Lago… Première journée chargée au G20 de Miami",
-         "url": "https://www.ouest-france.fr/monde/etats-unis/en-images-poutine-en-video-accords-commerciaux-diner-avec-les-grands-patrons-a-mar-a-lago-premiere-journee-chargee-au-g20-de-miami-cae59d5c-f83c-11f1-8d3c-6c4c1e8f88a2",
-         "date": "2026-12-15T04:50+00:00",
-         "resume": "La première journée du sommet du G20 organisé à Miami s’est conclue par un dîner organisé avec faste à Mar-a-Lago, la résidence du président Donald Trump, en présence de plusieurs grands patrons de la tech. Plus tôt, la tribune offerte en vidéo à Vladimir Poutine avait crispé les Européens, lesquels ont fait front pour dénoncer la guerre menée par le président russe."
-        },
-        {
-         "media": "Le Grand Continent",
-         "titre": "Poutine prépare la Russie à vingt-cinq ans de guerre",
-         "url": "https://legrandcontinent.eu/fr/2026/12/14/poutine-prepare-la-russie-a-vingt-cinq-ans-de-guerre/",
-         "date": "2026-12-14T18:51+00:00",
-         "resume": "Le Manifeste pour le XXIe siècle du parti poutiniste traduit et commenté L’article Poutine prépare la Russie à vingt-cinq ans de guerre est apparu en premier sur Le Grand Continent ."
-        },
-        {
-         "media": "Next",
-         "titre": "Poutine propose aux USA d’installer des data centers dans des mines de charbon en Sibérie",
-         "url": "https://next.ink/273905/poutine-propose-aux-usa-dinstaller-des-data-centers-dans-des-mines-de-charbon-en-siberie/",
-         "date": "2026-12-14T15:18+00:00",
-         "resume": "Rebondissant sur les bonnes relations qu&#8217;il entretient avec Donald Trump, Vladimir Poutine propose de profiter du froid polaire arctique et du fait qu&#8217;on y trouve tout à la fois du gaz et du charbon pour y installer des data centers américains. Si la proposition reste sujette à caution, au vu des risques de sécurité que [&#8230;]"
-        },
-        {
-         "media": "Le Grand Continent",
-         "titre": "Xi devrait voir Trump plus souvent que Poutine en 2026",
-         "url": "https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/",
-         "date": "2026-12-14T16:21+00:00",
-         "resume": "Trump et son homologue chinois se rencontreront mardi pour la quatrième fois de l'année L’article Xi devrait voir Trump plus souvent que Poutine en 2026 est apparu en premier sur Le Grand Continent ."
-        }
-       ]
-      },
-      {
-       "nom": "Cerballiance",
-       "medias": [
-        "Clubic",
-        "Pixels (Le Monde)",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Cerballiance victime d'une fuite de données de patients",
-         "url": "https://www.clubic.com/actualite-644389-cerballiance-victimes-d-une-fuite-de-donnees-de-patients.html",
-         "date": "2026-12-14T19:43+00:00",
-         "resume": "C'est une nouvelle fuite de données qui touche une institution française. Cette fois, c'est le géant des laboratoires de biologie médicale Cerballiance qui fait les frais d'une cyberattaque."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Laboratoires d’analyses : Cerballiance signale une fuite de données personnelles après une « faille de sécurité »",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/14/cerballiance-signale-une-fuite-de-donnees-personnelles-apres-une-faille-de-securite_6821579_4408996.html",
-         "date": "2026-12-14T14:24+00:00",
-         "resume": "Les données concernées comprennent l’état civil, les coordonnées et le numéro de Sécurité sociale, précise le réseau regroupant 700 laboratoires d’analyses médicales en France, dans une alerte envoyée lundi par courriel aux patients concernés."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Numéro de Sécurité sociale, état civil… Les laboratoires Cerballiance alertent leurs patients après le piratage de leurs données",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-reseau-de-laboratoirescerballiance-indique-avoir-ete-victime-d-une-fuite-de-donnees-a-cause-d-une-faille-de-securite_8328807.html",
-         "date": "2026-12-14T13:34+00:00",
-         "resume": "Cerballiance indique avoir mobilisé des équipes de sécurité et des experts indépendants pour investiguer et corriger les failles identifiées. L'entreprise a annoncé à l'Agence Radio France qu'elle avait porté plainte."
-        }
-       ]
-      }
-     ],
-     "deja_en_ligne": [
-      "L'IA fissure le chiffrement.<br/>La finance doit <mark>changer de serrures</mark>.",
-      "La loi Résilience touche au but.<br/><mark>Plus de 15 000 organisations</mark> concernées.",
-      "OpenAI s’installe à Shanghai.<br/>Ses futurs appareils dépendront d’<mark>usines chinoises</mark>.",
-      "Nvidia ne vendra plus ses machines à certains clouds.<br/>Il les gardera et saura <mark>qui s'en sert</mark>.",
-      "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne.",
-      "Un agent IA qui gère vos mails et vos achats.<br/>Meta le lance en France, <mark>gratuitement</mark>."
-     ]
-    }
+    "a_verifier": []
    },
-   "alertes_charte": [
-    "Doublon : ce sujet est déjà en ligne dans la rubrique (« Un agent IA qui gère vos mails et vos achats. Meta le lance en France, gratuitement . »).",
-    "Titre long (plus de 90 caractères) : deux phrases courtes.",
-    "L'essentiel en 2 min : « La dépendance » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
-    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
-   ]
+   "fiche": {
+    "sujet": "Opération internationale contre le groupe Akira, annoncée le 14 décembre 2026"
+   },
+   "alertes_charte": []
+  },
+  {
+   "rubrique": "tous_connectes",
+   "auteur": "revue du matin (sources relues)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
+   "article": {
+    "tag": "Cybersécurité",
+    "title": "Une prise de sang au laboratoire.<br/>Et un numéro de Sécu <mark>chez un prestataire</mark>.",
+    "chapo": "Le réseau de laboratoires Cerballiance a annoncé lundi une fuite de données touchant des patients d'Île-de-France. L'intrusion n'a pas eu lieu dans un laboratoire, mais sur le serveur d'un prestataire informatique. Le nombre de personnes concernées n'est pas connu.",
+    "fait": [
+     "Des inconnus ont profité d'une faille dans le logiciel qui sert à gérer les prélèvements. Ils ont eu accès au nom, à la date de naissance, aux coordonnées et au numéro de sécurité sociale de certains patients.",
+     "Cerballiance parle de données administratives et ne cite pas de résultats d'analyses parmi les informations touchées. Le réseau dit avoir fermé l'application, porté plainte et prévenu la CNIL. Il n'a reçu aucune demande de rançon."
+    ],
+    "consequence": [
+     "Avec ces informations, un escroc peut se faire passer pour un laboratoire, une mutuelle ou l'Assurance maladie, et paraître crédible. Cerballiance appelle à se méfier des appels, des mails et des courriers inhabituels.",
+     "Le réseau avait déjà connu des incidents en 2025 et au printemps 2026. Il précise que le prestataire en cause n'est pas le même cette fois."
+    ],
+    "lien": [
+     "On choisit son laboratoire, parfois parce qu'il est au coin de la rue. On ne choisit pas les entreprises informatiques qui travaillent pour lui, et on ignore souvent qu'elles existent. Un mot de passe se change. Un numéro de sécurité sociale, lui, nous suit toute la vie.",
+     "Et vous, savez-vous combien d'entreprises gardent le vôtre ?"
+    ],
+    "reflexes_intro": "Trois réflexes, que vous soyez concerné ou non.",
+    "reflexes": [
+     "Regardez vos mails : Cerballiance dit prévenir chaque patient concerné. Pour vérifier, tapez vous-même l'adresse de son site plutôt que de cliquer sur un lien.",
+     "Un appel ou un message de votre « laboratoire » ou de votre « mutuelle » ? Ne donnez ni coordonnées bancaires, ni code, ni pièce d'identité. Raccrochez et rappelez le numéro officiel.",
+     "Si quelqu'un utilise votre identité, portez plainte sans attendre et prévenez votre banque. Le site cybermalveillance.gouv.fr vous guide."
+    ],
+    "une_mini": {
+     "fait": "Cerballiance, un réseau de laboratoires, signale une fuite de données de patients d'Île-de-France.",
+     "consequence": "Des noms, des coordonnées et des numéros de sécurité sociale peuvent servir à des arnaques crédibles.",
+     "dependance": "Nos données de patients passent par des prestataires informatiques que nous ne connaissons pas."
+    },
+    "sources": [
+     {
+      "label": "Cerballiance : information aux patients, décembre 2026",
+      "url": "https://www.cerballiance.fr/fr/info-rgpd-france"
+     },
+     {
+      "label": "AFP via Boursorama : Cerballiance signale une nouvelle fuite de données",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/analyses-medicales-le-reseau-cerballiance-signale-une-nouvelle-fuite-de-donnees-les-clients-appeles-a-la-vigilance-4a0c1f3349e1b8120edcfc3a23696a1f"
+     },
+     {
+      "label": "Clubic : Cerballiance victime d'une fuite de données de patients",
+      "url": "https://www.clubic.com/actualite-644389-cerballiance-victimes-d-une-fuite-de-donnees-de-patients.html"
+     },
+     {
+      "label": "CNIL : fuite ou vol de données, que pouvez-vous faire ?",
+      "url": "https://cnil.fr/fr/conseils-fuite-vol-donnees"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "sujet": "Fuite de données chez Cerballiance, annoncée le 14 décembre 2026"
+   },
+   "alertes_charte": []
   },
   {
    "rubrique": "detour",
-   "auteur": "openai/gpt-oss-120b",
+   "auteur": "revue du matin (sources relues)",
    "liens": [
     {
      "media": "Next",
@@ -445,56 +186,57 @@
      "langue": "français",
      "etat_lecture": "lu",
      "categorie": "IA",
-     "pourquoi": "Il montre comment les dirigeants d'IA reconnaissent notre dépendance aux modèles puissants et les risques de perdre le contrôle."
+     "pourquoi": "Le patron d'Anthropic craint que des IA conçues par d'autres IA deviennent impossibles à comprendre : une dépendance à des outils que personne ne maîtriserait plus.",
+     "theme": "ia"
     },
     {
      "media": "Next",
-     "titre": "☕️ Microsoft 365 : un « problème réseau » entraîne des difficultés d’accès à Teams ou Sharepoint",
-     "url": "https://next.ink/brief-article/microsoft-365-un-probleme-reseau-entraine-des-difficultes-dacces-a-teams-ou-sharepoint/",
-     "date": "2026-12-14T16:40+00:00",
-     "resume": "Sale journée pour Microsoft. À peine remis d&#8217;un incident survenu au niveau de la couche de stockage qui sous-tend les services cloud Azure, l&#8217;éditeur alerte lundi après-midi sur un «&#160;problème réseau&#160;» qui dégrade l&#8217;accès d&#8217;un certain nombre des outils de la suite Microsoft 365. L&#8217;incident semble localisé sur l&#8217;Europe de l&#8217;Ouest. «&#160;Nous avons",
+     "titre": "Wikipédia lance son opération « Noël sans IA »",
+     "url": "https://next.ink/271989/wikipedia-lance-son-operation-noel-sans-ia/",
+     "date": "2026-12-04T16:40+00:00",
      "langue": "français",
-     "etat_lecture": "lu",
-     "categorie": "Cloud",
-     "pourquoi": "Il illustre comment une simple panne réseau peut paralysier l’accès aux outils collaboratifs, révélant notre dépendance au cloud."
+     "etat_lecture": "lu (début, la suite est réservée aux abonnés)",
+     "mention": "(payant)",
+     "categorie": "Médias",
+     "theme": "medias",
+     "pourquoi": "Chaque jour, des bénévoles retirent de Wikipédia un site d'actualité généré par IA cité comme source : même notre encyclopédie dépend de ce que les machines publient."
     },
     {
-     "media": "Numerama",
-     "titre": "« Jusqu’où le Kremlin est prêt à aller » : qui sont les hackers du « 16e centre », cette branche du FSB que Londres accuse d’avoir attaqué son secteur énergétique ?",
-     "url": "https://www.numerama.com/cyberguerre/2401289-jusquou-le-kremlin-est-pret-a-aller-qui-sont-les-hackers-du-16e-centre-cette-branche-du-fsb-que-londres-accuse-davoir-attaque-son-secteur-energetique.html",
-     "date": "2026-12-14T16:51+00:00",
-     "resume": "Le Royaume-Uni a imputé au 16e centre du FSB une cyberattaque contre son secteur énergétique menée en juin 2026. Ce service de renseignement russe avait déjà fait l'objet d'accusations de la part de Paris et de Bruxelles cet été.",
+     "media": "Le Monde Informatique",
+     "titre": "IA au travail : la BCE souligne les limites des gains de productivité",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+     "date": "2026-12-09",
      "langue": "français",
      "etat_lecture": "lu",
+     "categorie": "Travail",
+     "theme": "travail",
+     "pourquoi": "Dans une enquête de la Banque centrale européenne, près de la moitié des utilisateurs de l'IA ne disent pas produire plus : vérifier et corriger les réponses prend du temps."
+    },
+    {
+     "media": "The Register",
+     "titre": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+     "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+     "date": "2026-12-14",
+     "langue": "anglais",
+     "etat_lecture": "lu",
+     "mention": "(en anglais)",
      "categorie": "Cybersécurité",
-     "pourquoi": "Il expose la vulnérabilité du secteur énergétique face aux cyberattaques, soulignant notre dépendance aux systèmes numériques."
+     "theme": "cybersecurite",
+     "pourquoi": "Après deux cyberattaques, un géant des supermarchés australiens remplit en partie ses rayons à la main : la logistique alimentaire tient à ses ordinateurs."
     },
     {
-     "media": "Numerama",
-     "titre": "Journée mouvementée chez Microsoft : l’entreprise reconnaît un problème réseau sur Microsoft 365 après une journée de signalements",
-     "url": "https://www.numerama.com/cyberguerre/2401423-journee-mouvementee-chez-microsoft-lentreprise-reconnait-un-probleme-reseau-sur-microsoft-365-apres-une-journee-de-signalements.html",
-     "date": "2026-12-14T15:22+00:00",
-     "resume": "Depuis ce lundi 14 décembre, Microsoft affiche une dégradation de Microsoft 365 sur sa page d'état officielle. L'entreprise évoque un problème réseau qui empêche certains utilisateurs d'accéder à plusieurs services, alors que les signalements s'accumulaient depuis le matin.",
+     "media": "Next",
+     "titre": "EVE Online : une fuite de données pourrait démasquer les espions du jeu",
+     "url": "https://next.ink/273977/eve-online-une-fuite-de-donnees-pourrait-demasquer-les-espions-du-jeu/",
+     "date": "2026-12-14",
      "langue": "français",
      "etat_lecture": "lu",
-     "categorie": "Cloud",
-     "pourquoi": "Il montre comment la reconnaissance officielle d’un problème réseau par Microsoft révèle notre reliance sur un fournisseur unique."
-    },
-    {
-     "media": "Pixels (Le Monde)",
-     "titre": "Jean-Rémi King, chercheur CNRS chez Meta AI : « Notre modèle de cerveau offre une voie pour unifier les neurosciences »",
-     "url": "https://www.lemonde.fr/sciences/article/2026/12/15/jean-remi-king-chercheur-cnrs-chez-meta-ai-notre-modele-de-cerveau-offre-une-voie-pour-unifier-les-neurosciences_6821769_1650684.html",
-     "date": "2026-12-15T04:30+00:00",
-     "resume": "Le laboratoire parisien de Meta IA, associé à des laboratoires académiques essentiellement français, vient de rendre public un modèle d’intelligence artificielle capable d’interpréter des signaux cérébraux issus de sources diverses. Jean-Rémi King, qui a coordonné ces travaux, revient sur leur genèse et leurs implications.",
-     "langue": "français",
-     "etat_lecture": "illisible (HTTP 402)",
-     "categorie": "Recherche",
-     "pourquoi": "Il montre que la recherche neuroscientifique s’appuie désormais sur des modèles d’IA développés par de grands groupes technologiques."
+     "categorie": "Jeux vidéo",
+     "theme": "jeux-video",
+     "pourquoi": "Une fuite relie des personnages de jeu à une même adresse mail : nos identités secrètes en ligne tiennent à la base de données d'un éditeur."
     }
    ],
-   "alertes_charte": [
-    "1 article(s) non lu(s) (payant ou protégé ?) : leur « pourquoi le lire » vient du titre seul."
-   ]
+   "alertes_charte": []
   }
  ],
  "reserve_une": [
