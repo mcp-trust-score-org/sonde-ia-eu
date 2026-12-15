@@ -1,29 +1,7 @@
 {
- "genere_le": "2026-12-15T22:51:54+00:00",
+ "genere_le": "2026-12-15T23:01:46+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
-  {
-   "date": "2026-12-02",
-   "aujourdhui": false,
-   "redaction_lancee": true,
-   "lignes": [
-    {
-     "rubrique": "une",
-     "nom": "À la une",
-     "quoi": "À chaud, s'il y a un incident",
-     "optionnel": true,
-     "etat": "rien (pas d'incident)"
-    },
-    {
-     "rubrique": "tous_connectes",
-     "nom": "Tous connectés",
-     "quoi": "Sujet du jour",
-     "optionnel": false,
-     "etat": "publié",
-     "titre": "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus."
-    }
-   ]
-  },
   {
    "date": "2026-12-03",
    "aujourdhui": false,
@@ -319,7 +297,7 @@
   },
   {
    "date": "2026-12-15",
-   "aujourdhui": true,
+   "aujourdhui": false,
    "redaction_lancee": true,
    "lignes": [
     {
@@ -349,7 +327,7 @@
   },
   {
    "date": "2026-12-16",
-   "aujourdhui": false,
+   "aujourdhui": true,
    "redaction_lancee": false,
    "lignes": [
     {
@@ -357,14 +335,14 @@
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "à venir"
+     "etat": "rien (pas d'incident ?)"
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     }
    ]
   },
@@ -472,11 +450,32 @@
      "etat": "à venir"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "aujourdhui": false,
+   "redaction_lancee": false,
+   "lignes": [
+    {
+     "rubrique": "une",
+     "nom": "À la une",
+     "quoi": "À chaud, s'il y a un incident",
+     "optionnel": true,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "detour",
+     "nom": "Le Détour",
+     "quoi": "Sélection de liens",
+     "optionnel": false,
+     "etat": "à venir"
+    }
+   ]
   }
  ],
  "sonde": {
   "veille": {
-   "derniere": "2026-12-15T22:51+00:00",
+   "derniere": "2026-12-15T23:01+00:00",
    "etat": "ok",
    "prevue": "toutes les 10 minutes"
   },
@@ -486,13 +485,6 @@
    "prevue": "toutes les heures"
   },
   "jours": [
-   {
-    "date": "2026-12-09",
-    "veille": 168,
-    "veille_prevue": 144,
-    "mesures": 24,
-    "mesures_prevues": 24
-   },
    {
     "date": "2026-12-10",
     "veille": 167,
@@ -534,12 +526,19 @@
     "veille_prevue": 144,
     "mesures": 24,
     "mesures_prevues": 24
+   },
+   {
+    "date": "2026-12-16",
+    "veille": 1,
+    "veille_prevue": 144,
+    "mesures": 0,
+    "mesures_prevues": 24
    }
   ],
   "interruptions": []
  },
  "site": {
-  "donnees_meteo": "2026-12-15T22:51:48+00:00",
+  "donnees_meteo": "2026-12-15T23:01:41+00:00",
   "articles_mis_a_jour": "2026-12-15T08:52:24+00:00",
   "derniers": {
    "une": {
