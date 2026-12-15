@@ -1680,12 +1680,14 @@ function paUne(ep) {
         <button type="button" role="tab" aria-selected="true" data-pa-onglet="lire">Lire</button>
         ${n ? `<button type="button" role="tab" aria-selected="false" data-pa-onglet="sources">Sources (${n})</button>` : ""}
       </div>
+      <div class="pa-panneaux">
       <div class="pa-panneau" data-pa-panneau="lire">
         <p>${echap(paCourt(ep.extrait || (ep.texte || [])[0] || ep.chapo, 230))}</p>
         ${(ep.aujourdhui || []).length ? `<p class="pa-auj">→ Et aujourd'hui ?</p><p>${echap(paCourt(ep.aujourdhui[0], 150))}</p>` : ""}
         ${pret ? `<a class="pa-lire" href="#passe-${echap(ep.id)}">Lire l'épisode →</a>` : ""}
       </div>
-      ${n ? `<div class="pa-panneau" data-pa-panneau="sources" hidden>${paSources(ep)}</div>` : ""}
+      ${n ? `<div class="pa-panneau pa-cache" data-pa-panneau="sources" aria-hidden="true" inert>${paSources(ep)}</div>` : ""}
+      </div>
     </div>
   </section>`;
 }
@@ -1768,7 +1770,12 @@ function passeAfficher(id) {
     if (onglet) {
       const bloc = onglet.closest(".pa-une-droite");
       bloc.querySelectorAll("[data-pa-onglet]").forEach((b) => b.setAttribute("aria-selected", String(b === onglet)));
-      bloc.querySelectorAll("[data-pa-panneau]").forEach((p) => { p.hidden = p.dataset.paPanneau !== onglet.dataset.paOnglet; });
+      bloc.querySelectorAll("[data-pa-panneau]").forEach((p) => {
+        const cache = p.dataset.paPanneau !== onglet.dataset.paOnglet;
+        p.classList.toggle("pa-cache", cache);
+        p.toggleAttribute("inert", cache);
+        if (cache) p.setAttribute("aria-hidden", "true"); else p.removeAttribute("aria-hidden");
+      });
       return;
     }
     const play = ev.target.closest("[data-pa-play]");
