@@ -427,15 +427,15 @@ setPlan(savedPlan);
 // « Sur qui compter ? » est retiré du site le 8/12/2026 (choix de la rédaction). Données et code restent :
 // pour le remettre, passer COMPARATEUR_ACTIF à true (le lien du menu et la page reviennent).
 const COMPARATEUR_ACTIF = false;
-const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "fournisseurs", "ligue", ...(COMPARATEUR_ACTIF ? ["comparateur"] : []), "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide", "mentions"];
+const VIEWS = ["relecture", "une", "vies", "plus", "pluslecture", "passe", "fournisseurs", "ligue", ...(COMPARATEUR_ACTIF ? ["comparateur"] : []), "meteo", "alertes", "indicateurs", "detour", "rapports", "talk", "profil", "methode", "aide", "mentions"];
 // Les trois familles d'Iris (et le compte) : sert au menu du téléphone, qui ne montre que la famille ouverte.
-const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte", fournisseurs: "raconte", ligue: "raconte", comparateur: "raconte",
+const FAMILLES = { une: "informe", vies: "informe", detour: "informe", plus: "raconte", passe: "raconte", bilan: "anticipe", fournisseurs: "raconte", ligue: "raconte", comparateur: "raconte",
   meteo: "anticipe", alertes: "anticipe", indicateurs: "anticipe", rapports: "anticipe", talk: "anticipe",
   profil: "compte", methode: "compte", aide: "compte" };
 // Compte une lecture d'article pour le tableau de pilotage (une fois par article et par visite, sans rien
 // savoir du lecteur). Rien n'est compté pour les pages de pilotage ou les rubriques.
 function compterLecture(hash) {
-  if (!/^(article-|plus-etsi-|plus-meteo)/.test(hash)) return;
+  if (!/^(article-|plus-etsi-|plus-meteo|passe-)/.test(hash)) return;
   try { if (sessionStorage.getItem("lu:" + hash)) return; sessionStorage.setItem("lu:" + hash, "1"); } catch (e) { /* navigation privée */ }
   setTimeout(() => {
     const h = document.querySelector(".view.active h1, .view.active h2");
@@ -453,7 +453,8 @@ function show(hash) {
     const aud = ARTICLES[hash.slice(8)].audience;
     tab = aud === "public" ? "vies" : aud === "detour" ? "detour" : "une";
   }
-  else if (hash.startsWith("plus-")) { view = "pluslecture"; tab = "plus"; plusLecture(hash.slice(5)); }
+  else if (hash.startsWith("plus-")) { view = "pluslecture"; tab = hash.startsWith("plus-meteo") ? "bilan" : "plus"; plusLecture(hash.slice(5)); }
+  else if (hash === "passe" || hash.startsWith("passe-")) { view = tab = "passe"; passeAfficher(hash.slice(6)); }
   else if (hash.startsWith("detour-")) { view = tab = "detour"; }   // #detour-selection : depuis une notification
   else if (!VIEWS.includes(hash)) { view = tab = "une"; }
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.dataset.view === view));
@@ -1039,7 +1040,7 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
       } catch (e) { /* hors ligne : les articles suffisent */ }
       try {
         const pl = await frais("plus.json").then((r) => (r.ok ? r.json() : null));
-        ((pl && pl.et_si) || []).forEach((es) => extra.push({ titre: sansBalises(es.question), etiquette: "Le Récit de la semaine · Et si… ?", img: es.image || "assets/photos/et-si-edge.jpg",
+        ((pl && pl.et_si) || []).forEach((es) => extra.push({ titre: sansBalises(es.question), etiquette: "Dans le futur · Et si… ?", img: es.image || "assets/photos/et-si-edge.jpg",
           lien: `#plus-etsi-${es.id}`, date: es.publie_le || "", theme: nomTheme(es.theme), format: "Et si… ?",
           texte: plat([es.question, es.chapo, ...(es.en_bref || []).map((x) => (x && x.texte) || x)].join(" ")) }));
       } catch (e) { /* rien */ }
@@ -1383,7 +1384,7 @@ frais("publies.json")
     }
   });
 
-  const NOMS_SUJETS = { plus: "Le Récit de la semaine", alertes: "alertes Pro", redaction: "rappels de rédaction" };
+  const NOMS_SUJETS = { plus: "IRIS raconte", alertes: "alertes Pro", redaction: "rappels de rédaction" };
   // « M'envoyer un test » : le site envoie une notification à ce téléphone seul et dit ce qu'il a enregistré.
   if (test) test.addEventListener("click", async () => {
     const abo = enregistrement && await enregistrement.pushManager.getSubscription();
@@ -1534,8 +1535,8 @@ function meteoComplete(e) {
   const [premier, ...suite] = e.temps || [];
   return `
   <section class="pl-hero pl-hero-meteo" style="--pl-img:url('${echap(e.image || "assets/photos/meteo-semaine.jpg")}')">
-    <nav class="pl-fil"><a href="#plus">Le Récit de la semaine</a><span>›</span>La météo de la semaine</nav>
-    <span class="pl-kicker">La météo de la semaine · ${periode(e)}</span>
+    <nav class="pl-fil"><span>IRIS anticipe</span><span>›</span>Le bilan de la semaine</nav>
+    <span class="pl-kicker">Le bilan de la semaine · ${periode(e)}</span>
     <h1 class="pl-titre">${echap(e.titre)}</h1>
     ${e.chapo ? `<p class="pl-chapo">${echap(e.chapo)}</p>` : ""}
   </section>
@@ -1568,7 +1569,7 @@ function etSiComplet(a) {
   const source = (s) => { const [nom, ...reste] = String(s.label).split(" : "); return `<li><a href="${echap(s.url)}"${s.url.startsWith("#") ? "" : ' target="_blank" rel="noopener"'}><b>${echap(nom)}</b>${reste.length ? " : " + echap(reste.join(" : ")) : ""}</a></li>`; };
   return `
   <section class="pl-hero pl-hero-etsi" style="--pl-img:url('${echap(a.image_entete || a.image)}')">
-    <nav class="pl-fil"><a href="#plus">← Le Récit de la semaine</a><span>›</span>Et si… ?</nav>
+    <nav class="pl-fil"><a href="#plus">← Dans le futur</a><span>›</span>Et si… ?</nav>
     <span class="pl-kicker">Et si… ?${themeCourt(a.theme) ? " · " + echap(themeCourt(a.theme)) : ""} — ${dateLongue(a.publie_le)}</span>
     <h1 class="pl-titre plus-titre">${titreSurligne(a)}</h1>
     <p class="pl-chapo">${echap(a.chapo)}</p>
@@ -1596,7 +1597,7 @@ function plusLecture(id) {
   const boite = document.getElementById("plus-lecture");
   const editions = PLUS.meteo_semaine || [];
   if (id === "analyses") {
-    boite.innerHTML = `<section class="pl-hero pl-hero-liste"><nav class="pl-fil"><a href="#plus">← Le Récit de la semaine</a><span>›</span>Toutes les analyses</nav>
+    boite.innerHTML = `<section class="pl-hero pl-hero-liste"><nav class="pl-fil"><a href="#plus">← Dans le futur</a><span>›</span>Toutes les analyses</nav>
       <span class="pl-kicker">Et si… ?</span><h1 class="pl-titre">Tous les « Et si… ? »</h1>
       <p class="pl-chapo">Un fait réel, et ses conséquences à explorer. Un nouveau sujet chaque mois.</p></section>
       <div class="plus-cartes plus-cartes-liste">${[...(PLUS.et_si || []).map((a) => `<a class="plus-mini" href="#plus-etsi-${echap(a.id)}"><div class="pm-img" style="background-image:url('${echap(a.image)}')"></div><div class="pm-corps"><b>${echap(a.question)}</b><span>${dateLongue(a.publie_le)} · ${echap(a.temps_lecture)} de lecture</span></div></a>`),
@@ -1623,10 +1624,186 @@ Promise.all([frais("plus.json").then((r) => (r.ok ? r.json() : null)).catch(() =
     const hero = (PLUS.et_si || [])[0];
     document.getElementById("plus-hero").innerHTML = hero ? plusHero(hero) : `<p class="muted">Le premier « Et si… ? » arrive bientôt.</p>`;
     const e = (PLUS.meteo_semaine || [])[0];
-    document.getElementById("plus-meteo-carte").innerHTML = e ? plusMeteoCarte(e) : `<p class="muted">La première météo de la semaine arrive dimanche.</p>`;
+    const carteMeteo = document.getElementById("plus-meteo-carte");   // le bilan a quitté cette page (IRIS anticipe)
+    if (carteMeteo) carteMeteo.innerHTML = e ? plusMeteoCarte(e) : `<p class="muted">Le premier bilan de la semaine arrive dimanche.</p>`;
     document.getElementById("plus-prochains").innerHTML = plusProchains(PLUS.prochains_et_si);
     if (PLUS_ATTENTE) { plusLecture(PLUS_ATTENTE); PLUS_ATTENTE = null; }
   });
+
+
+/* ---------- Dans le passé (famille IRIS raconte, abonnement Membre) : les histoires qui ont fait la tech, en podcast ----------
+   Données : iris/passe.json. « visuel_haut » : le collage du haut de page ; par épisode, « image » (+ « image_position »
+   pour le recadrage), l'audio (voix générées par IA avec NotebookLM, signalé comme tel), le texte vérifié, « Et aujourd'hui ? »,
+   les sources. Un épisode « publie » s'écoute et se lit (membres) ; les autres s'affichent « Bientôt ».
+   #passe : la page ; #passe-<id> : un épisode. Images : de vraies photos d'archives sous licence libre, créditées, sans logo. */
+var PASSE = null, PASSE_ATTENTE = null, PASSE_TRI = "recent";
+const PA_ICONE_PLAY = `<svg viewBox="0 0 20 22" width="18" height="20" aria-hidden="true"><path d="M3 1.8 18 11 3 20.2z" fill="currentColor"/></svg>`;
+const PA_ICONE_PAUSE = `<svg viewBox="0 0 20 22" width="18" height="20" aria-hidden="true"><path d="M4 2h4v18H4zM12 2h4v18h-4z" fill="currentColor"/></svg>`;
+const paMinutes = (sec) => { sec = Math.max(0, Math.round(sec || 0)); return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, "0")}`; };
+const paCourt = (t, n) => { t = String(t || ""); return t.length > n ? t.slice(0, t.lastIndexOf(" ", n)) + "…" : t; };
+function paVisuel(ep, classe) {
+  if (!ep.image) return `<div class="${classe} pa-soleil" aria-hidden="true"><span>${echap(ep.annee || "")}</span></div>`;
+  const pos = /^[a-z0-9% ]+$/i.test(ep.image_position || "") ? ep.image_position : "center";
+  // Le soleil reste dessous : si l'image n'est pas encore déposée, on le voit à sa place.
+  return `<div class="${classe} pa-fond" style="background-image:url('${echap(ep.image)}'),var(--pa-soleil);background-position:${pos},center" role="img" aria-label="${echap(ep.image_alt || ep.titre)}"></div>`;
+}
+function paLecteur(ep) {
+  if (ep.statut !== "publie" || !ep.audio) return `<p class="pa-bientot">Bientôt en écoute</p>`;
+  const total = ep.duree_min ? `−${ep.duree_min}:00` : "";
+  return `<div class="pa-lecteur" data-acces="plus">
+      <button type="button" class="pa-play" data-pa-play aria-label="Écouter l'épisode">${PA_ICONE_PLAY}</button>
+      <div class="pa-piste"><div class="pa-barre" data-pa-barre><span class="pa-rempli"></span></div>
+        <div class="pa-temps"><span data-pa-t>0:00</span><span data-pa-reste>${total}</span></div></div>
+      <audio preload="none" src="${echap(ep.audio)}"></audio>
+    </div>
+    <div class="pa-lecteur" data-acces="sans-plus">
+      <button type="button" class="pa-play" data-set-plan="plus" aria-label="Devenir membre pour écouter l'épisode">${PA_ICONE_PLAY}</button>
+      <div class="pa-piste"><div class="pa-barre"></div><div class="pa-temps"><span>Réservé aux membres</span><span>${ep.duree_min ? ep.duree_min + " min" : ""}</span></div></div>
+    </div>`;
+}
+function paSources(ep) {
+  return `<ul class="pa-sources">${(ep.sources || []).map((x) => `<li><a href="${echap(x.url)}" target="_blank" rel="noopener">${echap(x.titre)}</a></li>`).join("")}</ul>`;
+}
+function paUne(ep) {
+  const pret = ep.statut === "publie";
+  const n = (ep.sources || []).length;
+  return `<section class="pa-une" aria-label="Épisode à la une">
+    <div class="pa-une-img">${paVisuel(ep, "pa-une-visuel")}</div>
+    <div class="pa-une-milieu">
+      <span class="pa-kicker">Épisode ${echap(ep.numero)} · ${echap(ep.annee)}</span>
+      <h2 class="pa-une-titre">${echap(ep.titre)}</h2>
+      <p class="pa-une-chapo">${echap(ep.chapo)}</p>
+      ${paLecteur(ep)}
+    </div>
+    <div class="pa-une-droite">
+      <div class="pa-onglets" role="tablist" aria-label="Lire ou voir les sources">
+        <button type="button" role="tab" aria-selected="true" data-pa-onglet="lire">Lire</button>
+        ${n ? `<button type="button" role="tab" aria-selected="false" data-pa-onglet="sources">Sources (${n})</button>` : ""}
+      </div>
+      <div class="pa-panneau" data-pa-panneau="lire">
+        <p>${echap(paCourt(ep.extrait || (ep.texte || [])[0] || ep.chapo, 230))}</p>
+        ${(ep.aujourdhui || []).length ? `<p class="pa-auj">→ Et aujourd'hui ?</p><p>${echap(paCourt(ep.aujourdhui[0], 150))}</p>` : ""}
+        ${pret ? `<a class="pa-lire" href="#passe-${echap(ep.id)}">Lire l'épisode →</a>` : ""}
+      </div>
+      ${n ? `<div class="pa-panneau" data-pa-panneau="sources" hidden>${paSources(ep)}</div>` : ""}
+    </div>
+  </section>`;
+}
+function paCarte(ep) {
+  const pret = ep.statut === "publie";
+  const corps = `${paVisuel(ep, "pa-vignette")}
+      <div class="pa-corps"><span class="pa-kicker pa-kicker-sombre">Épisode ${echap(ep.numero)} · ${echap(ep.annee)}</span>
+        <b class="pa-titre">${echap(ep.titre)}</b><span class="pa-chapo">${echap(ep.chapo)}</span>
+        <span class="pa-pied">${pret ? `<span>${PA_ICONE_PLAY} Écouter · Lire</span>` : `<span class="pa-pied-bientot">Bientôt</span>`}<span class="pa-duree">${ep.duree_min ? ep.duree_min + " min" : ""}</span></span></div>`;
+  return pret ? `<a class="pa-carte" href="#passe-${echap(ep.id)}">${corps}</a>` : `<div class="pa-carte pa-carte-bientot">${corps}</div>`;
+}
+function paTrier(liste) {
+  const date = (x) => x.publie_le || "";
+  const pub = liste.filter((x) => x.statut === "publie"), autres = liste.filter((x) => x.statut !== "publie");
+  pub.sort((a, b) => (PASSE_TRI === "ancien" ? date(a).localeCompare(date(b)) : date(b).localeCompare(date(a))));
+  autres.sort((a, b) => (a.numero || 0) - (b.numero || 0));
+  return [...pub, ...autres];
+}
+function paEpisode(ep) {
+  const para = (l) => (l || []).map((t) => `<p>${echap(t)}</p>`).join("");
+  return `<div class="pa-episode">
+    <nav class="pa-fil"><a href="#passe">← Dans le passé</a><span>›</span>Épisode ${echap(ep.numero)}</nav>
+    <section class="pa-une pa-une-episode">
+      <div class="pa-une-img">${paVisuel(ep, "pa-une-visuel")}</div>
+      <div class="pa-une-milieu">
+        <span class="pa-kicker">Épisode ${echap(ep.numero)} · ${echap(ep.annee)}</span>
+        <h1 class="pa-une-titre">${echap(ep.titre)}</h1>
+        <p class="pa-une-chapo">${echap(ep.chapo)}</p>
+        ${paLecteur(ep)}
+        <p class="pa-mention">Voix générées par IA avec NotebookLM, à partir des sources de l'épisode. Texte et faits vérifiés par Iris.</p>
+      </div>
+    </section>
+    ${ep.credit ? `<p class="pa-credit">${echap(ep.credit)}</p>` : ""}
+    <div class="pa-texte" data-acces="plus">
+      ${para(ep.texte)}
+      ${(ep.aujourdhui || []).length ? `<h3><span class="barre-j"></span>Et aujourd'hui ?</h3>${para(ep.aujourdhui)}` : ""}
+      ${(ep.sources || []).length ? `<h3><span class="barre-j"></span>Sources</h3>${paSources(ep)}` : ""}
+      ${ep.verifie_le ? `<p class="pa-note">Faits vérifiés le ${dateLongue(ep.verifie_le)}.</p>` : ""}
+    </div>
+    <section class="plus-teaser" data-acces="sans-plus">
+      <h3 class="display-sm">L'épisode est réservé aux membres.</h3>
+      <p>Chaque semaine, une histoire qui a fait la tech, à écouter ou à lire, avec ses sources. Avec l'abonnement Membre, inclus dans l'offre Pro.</p>
+      <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Membre</button></div>
+    </section>
+  </div>`;
+}
+function passeAfficher(id) {
+  if (!PASSE) { PASSE_ATTENTE = id || ""; return; }
+  const boite = document.getElementById("passe-page");
+  if (!boite) return;
+  const eps = PASSE.episodes || [];
+  const ep = id && eps.find((x) => x.id === id && x.statut === "publie");
+  if (ep) { boite.innerHTML = paEpisode(ep); window.scrollTo(0, 0); return; }
+  const une = paTrier(eps)[0];
+  const reste = paTrier(eps.filter((x) => x !== une));
+  const haut = /^[\w\-./]+$/.test(PASSE.visuel_haut || "") ? PASSE.visuel_haut : "";
+  boite.innerHTML = `
+    <header class="pa-tete">
+      <div class="pa-tete-texte">
+        <span class="pa-sur">Iris raconte · Dans le passé</span>
+        <h1 class="pa-h1">Ces histoires qui ont fait <span class="pa-surligne">la tech</span></h1>
+        <p class="pa-intro">Des entreprises, des inventions et des paris qui expliquent la technologie d'aujourd'hui. <span class="pa-surligne-doux">À écouter en vingt minutes, ou à lire en cinq.</span></p>
+      </div>
+      ${haut ? `<div class="pa-tete-visuel" style="background-image:url('${echap(haut)}')" role="img" aria-label="${echap(PASSE.visuel_haut_alt || "Collage : une statue antique, une fusée et un ordinateur ancien")}"></div>` : ""}
+    </header>
+    ${une ? paUne(une) : `<p class="muted">Le premier épisode arrive bientôt.</p>`}
+    ${reste.length ? `<div class="pa-liste-tete"><h2 class="pa-h2">Tous les épisodes</h2>
+      <label class="pa-tri">Trier : <select data-pa-tri><option value="recent"${PASSE_TRI === "recent" ? " selected" : ""}>Du plus récent</option><option value="ancien"${PASSE_TRI === "ancien" ? " selected" : ""}>Du plus ancien</option></select></label></div>
+      <div class="pa-grille">${reste.map(paCarte).join("")}</div>` : ""}
+    <p class="pa-pied-page"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zm16 0h-3v6h2a1 1 0 0 0 1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      Avec l'abonnement Membre, inclus dans l'offre Pro. Un nouvel épisode chaque semaine. Rien n'est raconté sans source.</p>`;
+}
+// Le lecteur audio, les onglets Lire / Sources et le tri : un seul écouteur pour toute la page.
+(function passeInteractions() {
+  const page = document.getElementById("passe-page");
+  if (!page) return;
+  page.addEventListener("click", (ev) => {
+    const onglet = ev.target.closest("[data-pa-onglet]");
+    if (onglet) {
+      const bloc = onglet.closest(".pa-une-droite");
+      bloc.querySelectorAll("[data-pa-onglet]").forEach((b) => b.setAttribute("aria-selected", String(b === onglet)));
+      bloc.querySelectorAll("[data-pa-panneau]").forEach((p) => { p.hidden = p.dataset.paPanneau !== onglet.dataset.paOnglet; });
+      return;
+    }
+    const play = ev.target.closest("[data-pa-play]");
+    const barre = ev.target.closest("[data-pa-barre]");
+    const lecteur = (play || barre) && (play || barre).closest(".pa-lecteur");
+    const audio = lecteur && lecteur.querySelector("audio");
+    if (!audio) return;
+    if (!audio.dataset.relie) {
+      audio.dataset.relie = "1";
+      const maj = () => {
+        const d = audio.duration || 0;
+        lecteur.querySelector(".pa-rempli").style.width = d ? (100 * audio.currentTime / d) + "%" : "0";
+        lecteur.querySelector("[data-pa-t]").textContent = paMinutes(audio.currentTime);
+        if (d) lecteur.querySelector("[data-pa-reste]").textContent = "−" + paMinutes(d - audio.currentTime);
+      };
+      audio.addEventListener("timeupdate", maj);
+      audio.addEventListener("loadedmetadata", maj);
+      const bouton = lecteur.querySelector("[data-pa-play]");
+      audio.addEventListener("play", () => { bouton.innerHTML = PA_ICONE_PAUSE; bouton.setAttribute("aria-label", "Mettre en pause"); });
+      audio.addEventListener("pause", () => { bouton.innerHTML = PA_ICONE_PLAY; bouton.setAttribute("aria-label", "Écouter l'épisode"); });
+    }
+    if (play) { if (audio.paused) audio.play().catch(() => {}); else audio.pause(); }
+    else if (barre && audio.duration) {
+      const r = barre.getBoundingClientRect();
+      audio.currentTime = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width)) * audio.duration;
+    }
+  });
+  page.addEventListener("change", (ev) => {
+    if (ev.target.matches("[data-pa-tri]")) { PASSE_TRI = ev.target.value; passeAfficher(""); }
+  });
+})();
+frais("passe.json").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
+  PASSE = d || { episodes: [] };
+  if (PASSE_ATTENTE !== null) { passeAfficher(PASSE_ATTENTE); PASSE_ATTENTE = null; }
+  else if ((location.hash || "").slice(1).startsWith("passe")) passeAfficher((location.hash || "").slice(7));
+});
 
 
 /* ---------- Le réglage « Temps de lecture » (cloche) ---------- */
@@ -1673,11 +1850,11 @@ function diapositivesEssentiel() {
   const P = window.PLUS || {};
   const abonne = document.body.dataset.plan !== "standard";
   const ms = (P.meteo_semaine || [])[0];
-  if (ms && String(ms.id || ms.au || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Le Récit de la semaine · La météo", img: ms.image,
-    titre: ms.titre, texte: abonne ? ms.chapo : "Réservé aux membres et aux abonnés Pro.", lien: abonne ? "#plus-meteo" : "#plus", libelle: abonne ? "Lire la météo" : "Découvrir Le Récit de la semaine" });
+  if (ms && String(ms.id || ms.au || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Le bilan de la semaine", img: ms.image,
+    titre: ms.titre, texte: abonne ? ms.chapo : "Réservé aux membres et aux abonnés Pro.", lien: "#plus-meteo", libelle: abonne ? "Lire le bilan" : "Devenir Membre" });
   const es = (P.et_si || [])[0];
-  if (es && String(es.publie_le || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Le Récit de la semaine · Et si… ?", img: es.image,
-    titre: es.question, texte: abonne ? (es.en_bref || []).slice(0, 2).map((x) => (x && x.texte) || x).join(" ") : "Réservé aux membres et aux abonnés Pro.", lien: abonne ? `#plus-etsi-${es.id}` : "#plus", libelle: abonne ? "Lire l'analyse" : "Découvrir Le Récit de la semaine" });
+  if (es && String(es.publie_le || "") + "T23:59:59" > depuis) d.push({ type: "plus", kicker: "Dans le futur · Et si… ?", img: es.image,
+    titre: es.question, texte: abonne ? (es.en_bref || []).slice(0, 2).map((x) => (x && x.texte) || x).join(" ") : "Réservé aux membres et aux abonnés Pro.", lien: abonne ? `#plus-etsi-${es.id}` : "#plus", libelle: abonne ? "Lire l'analyse" : "Découvrir Dans le futur" });
   if (d.every((x) => x.type === "meteo")) d.push({ type: "rien", titre: "Rien de neuf depuis votre dernière visite.", texte: "Iris publie quand il y a quelque chose à dire. Revenez demain matin." });
   const rs = [...(pub.tous_connectes || [])].filter((a) => a.reflexe_semaine).sort((x, y) => String(y.date || "").localeCompare(String(x.date || "")))[0];
   d.push({ type: "fin", titre: "Vous êtes à jour.", texte: rs ? `Le réflexe de la semaine : <b>${echapE(rs.reflexe_semaine.titre)}.</b> ${echapE(rs.reflexe_semaine.texte)}` : "L'essentiel d'Iris en 2 minutes, chaque jour." });
@@ -2743,7 +2920,7 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       </div>
 
       <h2 class="pf-h2">Ma formule</h2>
-      <div class="pf-formules">${formule("plus", "Membre", "Le Récit de la semaine")}${formule("premium", "Pro", "Le bon rapport, au bon moment")}</div>
+      <div class="pf-formules">${formule("plus", "Membre", "IRIS raconte et le bilan de la semaine")}${formule("premium", "Pro", "Le bon rapport, au bon moment")}</div>
       <ul class="pf-inclus">${INCLUS.map(([t, niveau]) => {
         const ok = abonne && (niveau === "plus" || premium);
         return `<li class="${ok ? "ok" : ""}"><i aria-hidden="true">${ok ? "✓" : "—"}</i>${t}</li>`;
@@ -2760,7 +2937,7 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       <h2 class="pf-h2">Mes notifications</h2>
       <div class="pf-bloc">
         ${interrupteur("data-pf-activer", "1", "Les nouveaux articles", "À la une, Tous connectés, le Détour, le mercato.", notifs)}
-        ${interrupteur("data-pf-sujet", "plus", "Le Récit de la semaine", "La météo du dimanche, les « Et si… ? ».", notifs && sujets.includes("plus"), !abonne)}
+        ${interrupteur("data-pf-sujet", "plus", "IRIS raconte", "Le bilan du dimanche, les « Et si… ? ».", notifs && sujets.includes("plus"), !abonne)}
         ${interrupteur("data-pf-equipe-notif", "1", "Les transferts de mon équipe", lireEquipe() ? `Quand un transfert touche ${esc(nomEquipe(lireEquipe()))} : arrivée, départ, et ce que ça change à la Ligue IA.` : "Choisissez d'abord votre équipe, plus haut.", notifs && !!lireEquipe() && lire("iris-equipe-notif", false), !abonne)}
         ${interrupteur("data-pf-sujet", "alertes", "Les alertes de la sonde", "Une panne ou un ralentissement, dès que la sonde le voit.", notifs && sujets.includes("alertes"), !premium)}
       </div>

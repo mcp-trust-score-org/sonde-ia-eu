@@ -69,7 +69,7 @@
           <p class="pa-ios" data-push-ios hidden>Sur iPhone : touchez Partager → « Sur l'écran d'accueil », puis ouvrez Iris depuis l'icône et revenez ici.</p>
           <label class="pa-option" data-acces="plus" data-push-option hidden>
             <input type="checkbox" data-push-sujet="plus" />
-            <span><b>Aussi Le Récit de la semaine</b> <i class="prem prem-plus">Membre</i><br/>La météo de la semaine, chaque dimanche, et chaque nouveau « Et si… ? ».</span>
+            <span><b>Aussi IRIS raconte</b> <i class="prem prem-plus">Membre</i><br/>Le bilan de la semaine, chaque dimanche, et chaque nouveau « Et si… ? ».</span>
           </label>
           <label class="pa-option" data-plan="premium" data-push-option hidden>
             <input type="checkbox" data-push-sujet="alertes" />
@@ -133,13 +133,15 @@
     </div>
     <div class="famille" data-famille="raconte" role="group" aria-labelledby="fam-raconte">
       <p class="famille-nom" id="fam-raconte"><svg class="famille-ico" viewBox="0 0 30 26" aria-hidden="true"><path d="M5 1h20a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4H12l-7 5.5V20a4 4 0 0 1-4-4V5a4 4 0 0 1 4-4z"/><circle class="yeux" cx="10.5" cy="10.5" r="2.6"/><circle class="yeux" cx="19.5" cy="10.5" r="2.6"/></svg><span>IRIS <em>raconte</em></span></p>
-      <a href="#plus" data-view="plus" class="tab-plus">Le Récit de la semaine</a>
+      <a href="#plus" data-view="plus" class="tab-plus">Dans le futur</a>
+      <a href="#passe" data-view="passe">Dans le passé <span class="pa-onde" aria-hidden="true"><svg viewBox="0 0 18 14" width="16" height="13"><path d="M1 6v2M4.5 4v6M8 1v12M11.5 3.5v7M15 5.5v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></a>
       <a href="#fournisseurs" data-view="fournisseurs">Côté fournisseurs</a>
       <a href="#ligue" data-view="ligue">La Ligue IA</a>
       <a href="#comparateur" data-view="comparateur">Sur qui compter ?</a>
     </div>
     <div class="famille famille-premium" data-famille="anticipe" role="group" aria-labelledby="fam-anticipe">
       <p class="famille-nom" id="fam-anticipe"><span class="famille-ico famille-rond" aria-hidden="true"></span><span>IRIS <em>anticipe</em></span> <i class="prem">Pro</i></p>
+      <a href="#plus-meteo" data-view="bilan" class="lien-membre">Bilan de la semaine</a>
       <a href="#meteo" data-view="meteo">Ma Météo</a>
       <a href="#alertes" data-view="alertes">Alertes <span class="badge" id="alertes-badge" hidden></span></a>
       <a href="#indicateurs" data-view="indicateurs">Indicateurs</a>
@@ -391,32 +393,37 @@
 <!-- ================= LE RÉCIT DE LA SEMAINE (famille IRIS raconte ; ouvert par l'abonnement Membre ; ex-IRIS Plus, ex-Le Récit de la semaine) ================= -->
 <section class="view" id="view-plus" data-view="plus">
   <div class="plus-bandeau">
-    <div class="plus-logo" aria-label="Le Récit de la semaine d'IRIS"><span class="brand-word">IRIS</span><span class="plus-box">Le Récit</span></div>
+    <div class="plus-logo" aria-label="Dans le futur, IRIS raconte"><span class="brand-word">IRIS</span><span class="plus-box">Dans le futur</span></div>
     <div class="plus-intro">
-      <p class="plus-tagline">La semaine racontée, et le recul qui va avec.</p>
-      <p class="plus-sous">Le dimanche, la météo de la semaine. Chaque mois, un «&nbsp;Et si…&nbsp;?&nbsp;».</p>
+      <p class="plus-tagline">Et si… ? Ce qui pourrait arriver, à partir de faits vérifiés.</p>
+      <p class="plus-sous">Chaque mois, un «&nbsp;Et si…&nbsp;?&nbsp;». Chaque histoire finit par un geste simple.</p>
     </div>
   </div>
 
   <div class="plus-grille">
     <article class="plus-hero" id="plus-hero"><p class="muted">Chargement…</p></article>
     <aside class="plus-cote">
-      <div class="plus-carte plus-carte-noire" id="plus-meteo-carte"></div>
       <div class="plus-carte" id="plus-prochains"></div>
     </aside>
   </div>
 
-  <p class="rule">Le Récit de la semaine · avec l'abonnement Membre, inclus dans l'offre Pro. Mesures de la sonde Iris et sources publiques citées : rien n'est publié sans preuve, et aucun avis n'est donné.</p>
+  <p class="rule">Dans le futur · avec l'abonnement Membre, inclus dans l'offre Pro. Mesures de la sonde Iris et sources publiques citées : rien n'est publié sans preuve, et aucun avis n'est donné.</p>
 </section>
 
-<!-- Le Récit de la semaine : lecture d'un « Et si… ? » ou de la météo complète -->
+<!-- Lecture d'un « Et si… ? » (Dans le futur) ou du bilan de la semaine (la météo complète, rangée dans IRIS anticipe) -->
 <section class="view" id="view-pluslecture" data-view="pluslecture">
   <div id="plus-lecture"></div>
   <section class="plus-teaser" data-acces="sans-plus">
     <h3 class="display-sm">La suite est réservée aux abonnés.</h3>
-    <p>Chaque dimanche, la météo de la semaine complète. Chaque mois, un « Et si… ? » : et si votre fournisseur lâchait ? Le scénario, et quoi faire. Avec l'abonnement Membre, inclus dans l'offre Pro.</p>
+    <p>Chaque dimanche, le bilan de la semaine complet. Chaque mois, un « Et si… ? » : le scénario, et quoi faire. Avec l'abonnement Membre, inclus dans l'offre Pro.</p>
     <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Membre</button></div>
   </section>
+</section>
+
+<!-- ================= DANS LE PASSÉ (famille IRIS raconte ; abonnement Membre) : les histoires qui ont fait la tech, en podcast
+     Données : iris/passe.json (lu en direct via /d/passe.json). Rendu : main.js, « Dans le passé ». ================= -->
+<section class="view" id="view-passe" data-view="passe">
+  <div class="passe-page" id="passe-page"><p class="muted">Chargement…</p></div>
 </section>
 
 <!-- ================= 06 — RAPPORTS ================= -->
@@ -559,7 +566,7 @@
     <div class="faq">
       <details><summary>Comment recevoir les notifications ?</summary><p>Touchez la cloche en haut de la page, puis « Activer les notifications ». Sur iPhone, ajoutez d'abord Iris à l'écran d'accueil (bouton Partager, puis « Sur l'écran d'accueil ») et ouvrez Iris depuis son icône.</p></details>
       <details><summary>C'est quoi, l'Iris Club ?</summary><p>Avec l'abonnement Membre ou Pro, vous suivez vos fournisseurs d'IA (Mistral AI, OVHcloud, Scaleway…). Dès qu'une entreprise les rejoint ou les quitte, Iris vous prévient. Vous voyez aussi les résultats des votes du point mercato.</p></details>
-      <details><summary>Quelle différence entre Membre et Pro ?</summary><p>Membre ouvre Le Récit de la semaine : la météo de la semaine, les « Et si… ? », et l'Iris Club. Pro ajoute la famille « IRIS anticipe » : Ma Météo heure par heure, les alertes, les indicateurs et les rapports.</p></details>
+      <details><summary>Quelle différence entre Membre et Pro ?</summary><p>Membre ouvre IRIS raconte : Dans le futur (les « Et si… ? »), Dans le passé (le podcast), le bilan de la semaine et l'Iris Club. Pro ajoute le reste de la famille « IRIS anticipe » : Ma Météo heure par heure, les alertes, les indicateurs et les rapports.</p></details>
       <details><summary>Que sait Iris de moi ?</summary><p>Presque rien. Vos réglages (formule, fournisseurs suivis, temps de lecture) restent dans votre navigateur. Pour les notifications, nous gardons seulement l'adresse technique de votre appareil, les sujets et les fournisseurs choisis. Pour les votes, un identifiant tiré au hasard, sans lien avec vous.</p></details>
       <details><summary>D'où viennent les mesures ?</summary><p>De notre sonde, qui interroge les services d'IA de l'extérieur. Voir <a href="#methode">Comment on travaille</a>.</p></details>
     </div>
