@@ -1,7 +1,7 @@
 {
-  "_lisez_moi": "Dans le passé (IRIS raconte, abonnement Membre). Un épisode par entrée, le plus récent en premier. statut : « bientot » (affiché sans lien) ou « publie » (audio, texte et sources ouverts aux membres). image : une vraie photo d'archives sous licence libre, retouchée dans le style Iris, sans logo de marque, avec son crédit. audio : fichier produit avec NotebookLM, toujours signalé comme voix générées par IA. image_position : la partie de l'image à garder quand elle est recadrée (par exemple « 75% 30% »). visuel_haut : le collage du haut de page (iris/assets/photos/…). extrait : le court résumé affiché à droite de l'épisode à la une.",
+  "_lisez_moi": "Dans le passé (IRIS raconte, abonnement Membre). Un épisode par entrée, le plus récent en premier. statut : « bientot » (affiché sans lien) ou « publie » (audio, texte et sources ouverts aux membres). image : une vraie photo d'archives sous licence libre, retouchée dans le style Iris, sans logo de marque, avec son crédit. audio : fichier produit avec NotebookLM, toujours signalé comme voix générées par IA. image_position : la partie de l'image à garder quand elle est recadrée (par exemple « 75% 30% »). visuel_haut : le collage du haut de page (iris/assets/photos/…). extrait : le court résumé affiché à droite de l'épisode à la une. credit : affiché sous l'image (une illustration générée par IA le dit toujours) ; credit_url : le lien vers la licence, quand elle l'exige.",
   "visuel_haut": "assets/photos/passe-haut.jpg",
-  "visuel_haut_alt": "Collage : une statue antique, une fusée et un ordinateur ancien sur un soleil jaune",
+  "visuel_haut_alt": "Collage : une statue antique sur un soleil jaune, une fusée, une antenne, des lampes à vide et un ordinateur des années 1980",
   "episodes": [
     {
       "id": "xerox-apple-1979",
@@ -65,7 +65,9 @@
       "statut": "bientot",
       "titre": "Le premier hiver de l'IA",
       "chapo": "Un rapport britannique coupe les crédits : l'IA promettait trop, trop tôt.",
-      "image": "assets/photos/passe-hiver-ia-1973.jpg"
+      "image": "assets/photos/passe-hiver-ia-1973.jpg",
+      "image_alt": "Illustration : une salle informatique vide des années 1970, avec ses ordinateurs à bandes",
+      "credit": "Illustration générée par IA."
     },
     {
       "id": "deep-blue-1997",
@@ -74,7 +76,11 @@
       "statut": "bientot",
       "titre": "Deep Blue bat Kasparov",
       "chapo": "Le jour où une machine d'IBM gagne un match d'échecs contre le champion du monde.",
-      "image": "assets/photos/passe-deep-blue-1997.jpg"
+      "image": "assets/photos/passe-deep-blue-1997.jpg",
+      "image_position": "50% 30%",
+      "image_alt": "Garry Kasparov à 19 ans, devant un échiquier, en 1982",
+      "credit": "Garry Kasparov à 19 ans, à l'Olympiade d'échecs de Lucerne, novembre 1982. Photo : Krtschil, CC BY-SA 4.0, via Wikimedia Commons. Retouchée par Iris ; le collage est sous la même licence.",
+      "credit_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
     },
     {
       "id": "alexnet-2012",
@@ -83,7 +89,10 @@
       "statut": "bientot",
       "titre": "AlexNet, l'étincelle",
       "chapo": "Un réseau de neurones et deux cartes graphiques : le départ de l'IA moderne, et de la course aux GPU.",
-      "image": "assets/photos/passe-alexnet-2012.jpg"
+      "image": "assets/photos/passe-alexnet-2012.jpg",
+      "image_alt": "Illustration : deux cartes graphiques et un écran montrant un réseau de neurones qui reconnaît des images",
+      "credit": "Illustration générée par IA."
     }
-  ]
+  ],
+  "visuel_haut_credit": "Illustration générée par IA."
 }

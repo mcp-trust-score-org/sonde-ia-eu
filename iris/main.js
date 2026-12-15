@@ -1718,7 +1718,7 @@ function paEpisode(ep) {
         <p class="pa-mention">Voix générées par IA avec NotebookLM, à partir des sources de l'épisode. Texte et faits vérifiés par Iris.</p>
       </div>
     </section>
-    ${ep.credit ? `<p class="pa-credit">${echap(ep.credit)}</p>` : ""}
+    ${ep.credit ? `<p class="pa-credit">${echap(ep.credit)}${/^https:\/\/creativecommons\.org\//.test(ep.credit_url || "") ? ` <a href="${echap(ep.credit_url)}" target="_blank" rel="noopener license">Voir la licence</a>` : ""}</p>` : ""}
     <div class="pa-texte" data-acces="plus">
       ${para(ep.texte)}
       ${(ep.aujourdhui || []).length ? `<h3><span class="barre-j"></span>Et aujourd'hui ?</h3>${para(ep.aujourdhui)}` : ""}
@@ -1743,7 +1743,7 @@ function passeAfficher(id) {
   const reste = paTrier(eps.filter((x) => x !== une));
   const haut = /^[\w\-./]+$/.test(PASSE.visuel_haut || "") ? PASSE.visuel_haut : "";
   boite.innerHTML = `
-    <header class="pa-tete">
+    <header class="pa-tete${haut ? " pa-tete-sombre" : ""}">
       <div class="pa-tete-texte">
         <span class="pa-sur">Iris raconte · Dans le passé</span>
         <h1 class="pa-h1">Ces histoires qui ont fait <span class="pa-surligne">la tech</span></h1>
@@ -1756,7 +1756,8 @@ function passeAfficher(id) {
       <label class="pa-tri">Trier : <select data-pa-tri><option value="recent"${PASSE_TRI === "recent" ? " selected" : ""}>Du plus récent</option><option value="ancien"${PASSE_TRI === "ancien" ? " selected" : ""}>Du plus ancien</option></select></label></div>
       <div class="pa-grille">${reste.map(paCarte).join("")}</div>` : ""}
     <p class="pa-pied-page"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zm16 0h-3v6h2a1 1 0 0 0 1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-      Avec l'abonnement Membre, inclus dans l'offre Pro. Un nouvel épisode chaque semaine. Rien n'est raconté sans source.</p>`;
+      Avec l'abonnement Membre, inclus dans l'offre Pro. Un nouvel épisode chaque semaine. Rien n'est raconté sans source.</p>
+    <p class="pa-mentions">Illustrations générées par IA, signalées comme telles ; photos d'archives créditées dans chaque épisode. Voix des épisodes générées par IA avec NotebookLM.</p>`;
 }
 // Le lecteur audio, les onglets Lire / Sources et le tri : un seul écouteur pour toute la page.
 (function passeInteractions() {

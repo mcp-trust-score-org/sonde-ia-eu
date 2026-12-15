@@ -2022,6 +2022,16 @@ i.tk-j-chine, i.tk-j-usa, i.tk-j-europe { display: inline-block; width: 9px; hei
 .pa-surligne { background: var(--yellow); color: #141414; padding: 0 10px 0 6px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .pa-intro { font-size: 17px; line-height: 1.55; margin: 0; }
 .pa-surligne-doux { background: var(--yellow); font-weight: 600; padding: 1px 6px; border-radius: 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+/* Visuel du haut sur fond noir (le collage d'Emmanuelle) : le titre passe en crème, à gauche, sur un dégradé */
+.pa-tete-sombre { background: #141414; color: var(--cream); margin: -34px -40px 26px; padding: 54px 40px 10px; min-height: 380px; }
+.pa-tete-sombre .pa-tete-visuel { width: 70%; background-size: cover; background-position: right center; -webkit-mask-image: linear-gradient(to right, transparent 0, rgba(0,0,0,.35) 25%, #000 55%); mask-image: linear-gradient(to right, transparent 0, rgba(0,0,0,.35) 25%, #000 55%); }
+.passe-page .pa-tete-sombre h1, .pa-tete-sombre .pa-sur { color: var(--cream); }
+.pa-tete-sombre .pa-intro { color: #E4E1D9; }
+.pa-tete-sombre .pa-surligne { color: #141414; text-shadow: none; }
+.pa-tete-sombre .pa-surligne-doux { color: #141414; text-shadow: none; }
+.pa-tete-sombre .pa-tete-texte { text-shadow: 0 1px 10px rgba(0,0,0,.85); }
+.pa-mentions { font-size: 12.5px; color: #8A857B; margin: 8px 0 0; }
+.pa-credit a { color: inherit; text-decoration: underline; }
 /* L'épisode à la une : image · titre et lecteur · Lire / Sources */
 .pa-une { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(200px, 25%) minmax(0, 1fr) minmax(220px, 26%); background: #151515; color: var(--cream); border-radius: 22px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
 .pa-une-img { position: relative; min-height: 290px; }
@@ -2099,6 +2109,7 @@ a.pa-carte:hover { border-color: #141414; }
   .passe-page { margin: -34px -24px -70px; padding: 26px 18px 30px; }
   .pa-tete { margin: -26px -18px 0; padding: 26px 18px 0; min-height: 0; }
   .pa-tete-visuel { display: none; }
+  .pa-tete-sombre { margin: -26px -18px 20px; padding: 30px 18px 6px; min-height: 0; }
   .pa-une, .pa-une-episode { grid-template-columns: 1fr; }
   .pa-une-img { min-height: 220px; }
   .pa-une-milieu { padding: 22px 20px; }
