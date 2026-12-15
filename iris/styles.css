@@ -2210,3 +2210,9 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
    dans un chapeau, une expression surlignée ne se coupe pas en bout de ligne (ordinateur). */
 .pa-h1 .pa-surligne { padding: 0 .14em; border-radius: 3px; background: linear-gradient(to bottom, transparent 12%, var(--yellow) 12%, var(--yellow) 94%, transparent 94%); }
 @media (min-width: 701px) { .cf-chapo mark, .lg-intro mark, .pa-intro .pa-surligne-doux { white-space: nowrap; } }
+
+/* Ligue IA : plus de drapeaux (choix DA). Les régions en toutes lettres ; ma région soulignée en jaune. */
+.fav-mien { box-shadow: inset 0 -3px 0 #FFCC00; }
+.fav-duel b.fav-rival { color: #F4F1EA; }
+.fav-trois { display: inline-flex; align-items: baseline; gap: 6px; font-family: var(--f-display); font-weight: 700; font-size: 18px; color: #9A948A; }
+.fav-trois b { font-size: 20px; }

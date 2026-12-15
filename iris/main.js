@@ -2083,7 +2083,7 @@ function bilanMercato(tous, jour = new Date()) {
   // 1. Vers où
   const parOrig = {}; t.forEach((x) => { parOrig[orig(x)] = (parOrig[orig(x)] || 0) + 1; });
   const barre = ORIGINES.filter(([k]) => parOrig[k]).map(([k, nom]) =>
-    `<span class="mbi-seg mbi-${k}" style="flex-grow:${parOrig[k]}" title="${nom} : ${parOrig[k]} transfert${parOrig[k] > 1 ? "s" : ""}">${k === "autre" ? "" : drapeau(k)}<b>${pc(parOrig[k])}</b> <span class="mbi-seg-nom">${nom}</span></span>`).join("");
+    `<span class="mbi-seg mbi-${k}" style="flex-grow:${parOrig[k]}" title="${nom} : ${parOrig[k]} transfert${parOrig[k] > 1 ? "s" : ""}"><b>${pc(parOrig[k])}</b> <span class="mbi-seg-nom">${nom}</span></span>`).join("");
   // 2. Qui gagne, qui perd
   const solde = {};
   const ajoute = (n, cle) => { if (!n || /mod[eè]les lou[eé]s/i.test(n)) return; solde[n] = solde[n] || { gagne: 0, perd: 0 }; solde[n][cle]++; };
@@ -2332,8 +2332,8 @@ function rendreFavori(L) {
     const tete = Object.keys(s).sort((a, b) => s[b] - s[a])[0];
     const part = L.t.length ? Math.round((s[tete] / L.t.length) * 100) : 0;
     return `<a class="fav" href="${href}"><span class="fav-sur">${choisie ? "Ma région" : "Team Europe"}</span><span class="fav-sep"></span>
-      <span class="fav-duel">${CAMP[e.nom]} ${drapeau(e.nom)} <b>${s[e.nom]}</b> <span class="fav-tiret">–</span> <b>${s[rival]}</b> ${drapeau(rival)} ${CAMP[rival]}</span><span class="fav-sep"></span>
-      <small class="fav-petit">${CAMP[troisieme]} ${s[troisieme]}</small>
+      <span class="fav-duel"><span class="fav-mien">${CAMP[e.nom]}</span> <b>${s[e.nom]}</b> <span class="fav-tiret">–</span> <b class="fav-rival">${s[rival]}</b> ${CAMP[rival]}</span><span class="fav-sep"></span>
+      <span class="fav-trois">${CAMP[troisieme]} <b>${s[troisieme]}</b></span>
       ${part ? `<span class="fav-part">${ICONES_LIGUE.barres}<span><b>${part} %</b> vers des modèles ${{ usa: "américains", europe: "européens", chine: "chinois" }[tete]}</span></span>` : ""}
       ${lien}</a>`;
   }
@@ -2396,7 +2396,7 @@ function rendreLigue(L) {
       <h3 class="lg-ct-titre">La course des régions pour attirer les entreprises</h3>
       <p class="lg-ct-sous">Modèles américains, européens ou chinois : qui attire le plus d'entreprises, mois après mois&nbsp;?</p>
       <div class="lg-score">
-        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}">${drapeau(k)}<span class="lg-eq-txt"><span>${ORIG[k][0]}</span><small>${moi && moi.genre === "camp" && moi.nom === k ? "<span class=\"lg-eq-mien\">Ma région</span> · " : ""}${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></span><b>${L.score[k]}</b></div>`).join("")}
+        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}"><span class="lg-eq-txt"><span>${ORIG[k][0]}</span><small>${moi && moi.genre === "camp" && moi.nom === k ? "<span class=\"lg-eq-mien\">Ma région</span> · " : ""}${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></span><b>${L.score[k]}</b></div>`).join("")}
       </div>
       <p class="lg-ct-note"><button type="button" class="lg-vers" data-onglet="stats">Le détail mois par mois dans Stats →</button></p>
     </section>
