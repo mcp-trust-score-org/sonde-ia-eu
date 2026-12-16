@@ -227,7 +227,8 @@ function poserFil(lien, conteneur) {
     const fil = (s.find((x) => /^Même fil : /.test(x.pourquoi)) || {}).pourquoi;
     const nomFil = fil ? fil.replace(/^Même fil : /, "").split(" · ")[0] : "";
     const total = s.reduce((t, x) => t + (x.n.temps || 0), 0);
-    let cumul = 0;
+    const ici = ((IrisSuite.carte() || {}).noeuds || []).find((n) => n.lien === lien);
+    const CE = { article: "cet article", tous_connectes: "cet article", scenario: "ce scénario", histoire: "cette histoire", bilan: "ce bilan" };
     const raison = (x) => {
       const p = x.pourquoi.replace(/^Même fil : [^·]*(· )?/, "").replace(/^Vous lisez sur /, "");
       return p ? "Avec " + p : "";
@@ -239,14 +240,13 @@ function poserFil(lien, conteneur) {
     };
     const carte = (x) => {
       const n = x.n;
-      cumul += n.temps || 0;
-      return `<li class="sl-${n.type}"><span class="sl-arret" aria-hidden="true">+${cumul} min</span>
+      return `<li class="sl-${n.type}">${n.temps ? `<span class="sl-arret" aria-hidden="true">+${n.temps} min</span>` : ""}
         <a class="sl-carte" href="${echap(n.lien)}">
           ${visuel(n)}
           <span class="sl-corps">
             <span class="sl-rub">${echap(SL_RUBRIQUE[n.type] || "À lire")}${n.acces === "membre" ? ' <em class="sl-membre">Membre</em>' : ""}</span>
             <span class="sl-t">${echap(n.titre)}</span>
-            <span class="sl-meta">${n.temps ? n.temps + " min" : ""}${raison(x) ? `${n.temps ? " · " : ""}${echap(raison(x))}` : ""}</span>
+            <span class="sl-meta">${echap(raison(x))}</span>
           </span>
         </a></li>`;
     };
@@ -254,7 +254,7 @@ function poserFil(lien, conteneur) {
       <div class="sl-tete">
         <p class="sl-kicker">${nomFil ? "Le fil d'Iris" : "La suite"}</p>
         <h2 class="sl-titre">${echap(nomFil || "À lire ensuite")}</h2>
-        ${total ? `<p class="sl-duree"><b>${s.length} lecture${s.length > 1 ? "s" : ""}</b> · ${total} min de plus</p>` : ""}
+        ${total ? `<p class="sl-duree"><b>+${total} min de lecture</b>${ici && ici.temps ? ` · environ ${ici.temps + total} min au total avec ${CE[ici.type] || "cette lecture"}` : ""}</p>` : ""}
       </div>
       <ol class="sl-liste" style="--sl-n:${s.length}">${s.map(carte).join("")}</ol>
       <p class="sl-note">Le fil d'Iris relie chaque contenu à ceux qui racontent la même histoire : c'est la rédaction qui les choisit. Iris ne garde rien sur vous, seulement ce que vous avez lu aujourd'hui, sur cet appareil, pour ne pas vous le reproposer.</p>
