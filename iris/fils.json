@@ -1,0 +1,282 @@
+{
+ "_lisez_moi": "Les fils rouges d'Iris : ils choisissent « la suite logique » en bas de chaque article. Un contenu entre dans un fil s'il est listé dans « contenus » (début de son identifiant, ex. « 20261215-une-panne » ou « histoire-xerox »), ou si son texte contient ses « mots » (1 dans le titre, ou 2 dans le texte). Les mouvements du mercato vont d'office dans « Changer de fournisseur » (et « Une IA européenne » s'ils partent vers l'Europe), les annonces de Côté fournisseurs aussi. Les mots ne servent que pour les articles. Pour retirer un contenu d'un fil, mettez son identifiant dans « exclus ». « a_ecrire » s'affiche dans le pilotage quand le fil n'a ni Histoire ni scénario publiés. Lu en direct par le site : pas de redéploiement.",
+ "fils": [
+  {
+   "cle": "panne",
+   "nom": "Quand tout s'arrête",
+   "mots": [
+    "panne",
+    "pannes",
+    "coupure",
+    "coupures",
+    "incident",
+    "incidents",
+    "lenteur",
+    "ralenti",
+    "ralentit",
+    "indisponible",
+    "hors service",
+    "blackout",
+    "ecrans bleus",
+    "plan b",
+    "paralyse",
+    "paralysee",
+    "s eteint"
+   ],
+   "contenus": [
+    "20261215-une-panne",
+    "20261207-trois",
+    "20261204-shadow",
+    "20261130-une-semaine-calme",
+    "maj",
+    "ovh",
+    "cloudflare",
+    "blackout",
+    "20261121-1-700",
+    "20261119-gta",
+    "bilan-",
+    "etsi-edge",
+    "20261216-des-matchs",
+    "20261123-le-chu"
+   ],
+   "exclus": [],
+   "a_ecrire": "Une Histoire : l'incendie d'un datacenter à Strasbourg, en 2021"
+  },
+  {
+   "cle": "donnees",
+   "nom": "Nos données en fuite",
+   "mots": [
+    "fuite",
+    "fuites",
+    "mot de passe",
+    "mots de passe",
+    "pirate",
+    "pirates",
+    "piratage",
+    "pirates",
+    "cyberattaque",
+    "chiffrement",
+    "vie privee",
+    "donnees personnelles",
+    "numero de secu",
+    "ecoute",
+    "espionnage",
+    "rancongiciel",
+    "ransomware"
+   ],
+   "contenus": [
+    "20261216-des-mots",
+    "20261215-une-prise",
+    "20261212-les-ministeres",
+    "20261123-le-chu",
+    "20261130-le-doudou",
+    "20261214-l-ia-fissure",
+    "20261216-la-loi-sur",
+    "20261210-une-faille",
+    "etsi-post-quantique",
+    "etsi-sans-mot",
+    "20261209-un-agent"
+   ],
+   "exclus": [],
+   "a_ecrire": ""
+  },
+  {
+   "cle": "machines",
+   "nom": "Qui tient les machines",
+   "mots": [
+    "puce",
+    "puces",
+    "gpu",
+    "gpus",
+    "nvidia",
+    "datacenter",
+    "datacenters",
+    "centre de donnees",
+    "centres de donnees",
+    "serveurs",
+    "usines",
+    "semi conducteurs",
+    "cartes graphiques",
+    "materiel"
+   ],
+   "contenus": [
+    "20261211-nvidia",
+    "20261126-quatre",
+    "revolut",
+    "20261212-openai",
+    "histoire-alexnet"
+   ],
+   "exclus": [],
+   "a_ecrire": "Publier « AlexNet, l'étincelle », déjà prévue"
+  },
+  {
+   "cle": "geants",
+   "nom": "Les géants gardent la main",
+   "mots": [
+    "geant",
+    "geants",
+    "gafam",
+    "big tech",
+    "monopole",
+    "position dominante",
+    "garde la main"
+   ],
+   "contenus": [
+    "histoire-xerox",
+    "20261214-siri",
+    "20261212-openai",
+    "20261209-un-agent",
+    "histoire-deep-blue"
+   ],
+   "exclus": [],
+   "a_ecrire": ""
+  },
+  {
+   "cle": "travail",
+   "nom": "L'IA au travail",
+   "mots": [
+    "travail",
+    "emploi",
+    "emplois",
+    "salaries",
+    "salarie",
+    "licenciement",
+    "licenciements",
+    "metier",
+    "metiers",
+    "recrutement",
+    "productivite",
+    "collegues",
+    "au bureau"
+   ],
+   "contenus": [
+    "20261203-obliges",
+    "20261202-pas-de",
+    "harper",
+    "histoire-hiver",
+    "20261214-des-polices"
+   ],
+   "exclus": [
+    "20261212-les-ministeres"
+   ],
+   "a_ecrire": "Publier « Le premier hiver de l'IA », déjà prévue"
+  },
+  {
+   "cle": "loi",
+   "nom": "La loi rattrape la tech",
+   "mots": [
+    "loi",
+    "lois",
+    "justice",
+    "tribunal",
+    "reglement",
+    "directive",
+    "amende",
+    "dma",
+    "dsa",
+    "ai act",
+    "nis2",
+    "dora",
+    "cnil",
+    "parlement",
+    "senat",
+    "deputes"
+   ],
+   "contenus": [
+    "20261216-la-loi-sur",
+    "20261214-la-loi-resilience",
+    "20261216-des-matchs",
+    "20261214-siri"
+   ],
+   "exclus": [
+    "20261215-une-panne",
+    "20261203-obliges"
+   ],
+   "a_ecrire": "Une Histoire : le jour où le RGPD est entré en vigueur, en 2018"
+  },
+  {
+   "cle": "maison",
+   "nom": "L'IA à la maison",
+   "mots": [
+    "enfants",
+    "parents",
+    "famille",
+    "noel",
+    "jouet",
+    "jouets",
+    "doudou",
+    "achats",
+    "courses",
+    "maison",
+    "consommateurs",
+    "au quotidien",
+    "vie quotidienne"
+   ],
+   "contenus": [
+    "20261130-le-doudou",
+    "20261128-on-laisse",
+    "20261125-on-demande",
+    "20261209-un-agent",
+    "labubu",
+    "20261214-des-polices",
+    "etsi-sans-mot"
+   ],
+   "exclus": [],
+   "a_ecrire": "Une Histoire : le Minitel, notre internet avant Internet"
+  },
+  {
+   "cle": "changer",
+   "nom": "Changer de fournisseur",
+   "mots": [
+    "migrer",
+    "migration",
+    "changer de fournisseur",
+    "quitte",
+    "remplace",
+    "devient client",
+    "fin de service",
+    "s arretent",
+    "s arrete",
+    "retire",
+    "plan de sortie"
+   ],
+   "contenus": [
+    "revolut",
+    "20261207-trois",
+    "20261215-une-panne"
+   ],
+   "exclus": [
+    "20261214-l-ia-fissure"
+   ],
+   "a_ecrire": "Un scénario : « Et si votre fournisseur d'IA doublait ses prix demain ? »"
+  },
+  {
+   "cle": "europe",
+   "nom": "Une IA européenne",
+   "mots": [
+    "europeen",
+    "europeenne",
+    "europeens",
+    "europeennes",
+    "souverain",
+    "souveraine",
+    "souverainete",
+    "ovhcloud",
+    "mistral",
+    "scaleway",
+    "ionos",
+    "cloud de confiance",
+    "secnumcloud"
+   ],
+   "contenus": [
+    "20261126-quatre",
+    "20261207-trois",
+    "etsi-edge",
+    "20261204-shadow",
+    "ovh"
+   ],
+   "exclus": [],
+   "a_ecrire": ""
+  }
+ ]
+}

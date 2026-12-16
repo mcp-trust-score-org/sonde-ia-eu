@@ -109,6 +109,11 @@
   <p class="aide">Les rendez-vous promis aux lecteurs. Ceux qui dépendent de vous passent en orange dix jours avant (un jour pour les rendez-vous de la semaine), en rouge s'ils sont manqués. Le reste tourne tout seul.</p>
   <table id="rythme-table"><thead><tr><th>Rendez-vous</th><th>Qui</th><th>Prochain</th><th>Dernière publication</th><th>État</th></tr></thead><tbody><tr><td class="muted" colspan="5">Chargement…</td></tr></tbody></table>
 
+  <h2 id="fils">Fils rouges et suite logique</h2>
+  <p class="aide">Les histoires qui traversent Iris. En bas de chaque article, le lecteur voit trois suites tirées de ces fils : un autre article, une Histoire ou un scénario, puis qui bouge. Un fil sans Histoire ni scénario publié renvoie toujours vers les mêmes : c'est le prochain sujet à écrire. Pour modifier un fil (nom, mots, contenus ajoutés ou exclus), éditez <a href="https://github.com/mcp-trust-score-org/sonde-ia-eu/blob/main/iris/fils.json" target="_blank" rel="noopener">iris/fils.json</a> : le site le lit en direct.</p>
+  <table id="fils-table"><thead><tr><th>Fil rouge</th><th>Articles</th><th>Histoires et scénarios</th><th>À écrire</th></tr></thead><tbody><tr><td class="muted" colspan="4">Chargement…</td></tr></tbody></table>
+  <div id="fils-verif" style="margin-top:12px"></div>
+
   <h2 id="notifications">Notifications</h2>
   <p class="aide">Rien ne part vers les lecteurs sans votre feu vert : mercato et point du vendredi attendent ici. Testez sur votre téléphone, puis envoyez, programmez ou annulez. Les articles, eux, partent à la publication. L'onglet <b>Veille</b> garde les candidats au mercato repérés dans la presse, jusqu'à ce que vous les reteniez ou les écartiez.</p>
   <div class="onglets" role="tablist" id="nf-onglets"></div>
@@ -136,6 +141,7 @@
   <div id="audience"></div>
 </main>
 
+<script src="suite.js"></script>
 <script>
 const echap = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const sansBalises = (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
@@ -173,6 +179,7 @@ fetch("/d/donnees/pilotage.json?t=" + Math.floor(Date.now() / 60000), { cache: "
   document.getElementById("afaire").innerHTML = afaire.map((x) => `<li class="${x.c}">${echap(x.t)}</li>`).join("");
 
   rythme(p);
+  fils();
 
   // Rédaction
   document.querySelector("#redaction tbody").innerHTML = p.redaction.slice().reverse().map((j) => `<tr class="${j.aujourdhui ? "auj" : ""}"><td><b>${jour(j.date)}</b>${j.aujourdhui ? "<br/><span class='rub'>aujourd'hui</span>" : ""}</td><td>${
@@ -193,6 +200,38 @@ fetch("/d/donnees/pilotage.json?t=" + Math.floor(Date.now() / 60000), { cache: "
   ];
   document.querySelector("#site tbody").innerHTML = lignes.map(([a, b]) => `<tr><th style="width:34%">${a}</th><td>${b}</td></tr>`).join("");
 }).catch(() => { document.getElementById("maj").textContent = "Impossible de lire donnees/pilotage.json : la sonde ne l'a peut-être pas encore produit."; });
+
+// Fils rouges : la carte calculée par suite.js (la même que celle du site).
+function fils() {
+  if (!window.IrisSuite) return;
+  IrisSuite.charger().then((c) => {
+    const tb = document.querySelector("#fils-table tbody");
+    if (!c) { tb.innerHTML = `<tr><td class="muted" colspan="4">fils.json introuvable.</td></tr>`; return; }
+    const N = c.noeuds;
+    const estArt = (n) => n.type === "article" || n.type === "tous_connectes";
+    const profonds = (k) => N.filter((n) => n.fils.includes(k) && ((n.type === "histoire" && n.publie) || n.type === "scenario"));
+    tb.innerHTML = c.fils.map((f) => {
+      const p = profonds(f.cle), arts = N.filter((n) => estArt(n) && n.fils.includes(f.cle)).length;
+      const etat = p.length ? `<span class="pastille p-publie">${p.length} publié${p.length > 1 ? "s" : ""}</span><br/><span class="rub">${p.map((n) => echap(n.titre)).join("<br/>")}</span>` : `<span class="pastille p-verif">aucun</span>`;
+      return `<tr><td><b>${echap(f.nom)}</b></td><td>${arts}</td><td>${etat}</td><td>${p.length ? '<span class="muted">—</span>' : echap(f.a_ecrire || "Une Histoire ou un scénario sur ce fil")}</td></tr>`;
+    }).join("");
+    // Les articles des 14 derniers jours : ceux rattachés par mots-clés (à vérifier) et ceux sans fil.
+    const limite = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10);
+    const recents = N.filter((n) => estArt(n) && n.date >= limite).sort((a, b) => b.date.localeCompare(a.date));
+    const nom = Object.fromEntries(c.fils.map((f) => [f.cle, f.nom]));
+    const sans = recents.filter((n) => !n.fils.length);
+    const auto = recents.filter((n) => n.filsAuto.length);
+    const li = (n, t) => `<li><b>${echap(n.titre)}</b> <span class="rub">${echap(n.date)} · ${echap(n.id)}</span><br/>${t}</li>`;
+    document.getElementById("fils-verif").innerHTML =
+      (sans.length ? `<p class="aide"><b>Sans fil rouge</b> (pas de suite « même fil » en bas de l'article) : ajoutez leur identifiant dans un fil.</p><ul class="afaire">${sans.map((n) => li(n, "")).join("")}</ul>` : "") +
+      (auto.length ? `<details><summary class="aide">Rattachés automatiquement par mots-clés ces 14 derniers jours (${auto.length}) : à vérifier</summary><ul class="afaire">${auto.map((n) => li(n, "→ " + n.filsAuto.map((k) => echap(nom[k])).join(", "))).join("")}</ul></details>` : "");
+    if (sans.length) {
+      const ul = document.getElementById("afaire");
+      ul.querySelectorAll("li.ok").forEach((x) => x.remove());
+      ul.insertAdjacentHTML("beforeend", `<li class="fils">${sans.length} article${sans.length > 1 ? "s récents n'ont" : " récent n'a"} aucun fil rouge : voir « Fils rouges ».</li>`);
+    }
+  });
+}
 
 // Rythme de publication : les rendez-vous affichés aux lecteurs (voir le document « Iris — rythme de publication »).
 // Calculé ici à partir des dates de publication : rien à mettre à jour à la main.

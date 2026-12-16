@@ -207,6 +207,45 @@ document.addEventListener("click", (e) => {
   window.scrollTo(0, 0);
 });
 
+/* ---------- La suite logique, en bas de chaque article (calcul : suite.js) ----------
+   Trois contenus qui prolongent la lecture : comprendre, creuser, qui bouge. Si les données
+   n'arrivent pas, rien ne s'affiche : l'article reste comme avant. */
+const SL_LIBELLE = { article: "Comprendre", tous_connectes: "Comprendre", histoire: "Creuser · L'histoire", scenario: "Creuser · Un scénario",
+  mercato: "Qui bouge · Le mercato", annonce: "Qui bouge · Côté fournisseurs", bilan: "Le bilan de la semaine" };
+function poserSuite(id) {
+  if (!window.IrisSuite) return;
+  const lien = "#article-" + id;
+  IrisSuite.charger(ARTICLES).then(() => {
+    const el = document.getElementById("article");
+    const corps = el && el.querySelector(".art-body");
+    if (!corps || location.hash !== lien || corps.querySelector(".suite-logique")) return;
+    const s = IrisSuite.suites(lien);
+    if (!s.length) return;
+    const fil = (s.find((x) => /^Même fil : /.test(x.pourquoi)) || {}).pourquoi;
+    const nomFil = fil ? fil.replace(/^Même fil : /, "").split(" · ")[0] : "";
+    const carte = (x, i) => {
+      const n = x.n;
+      const k = [SL_LIBELLE[n.type] || "À lire", n.temps ? n.temps + " min" : ""].filter(Boolean).join(" · ");
+      return `<li><span class="sl-n" aria-hidden="true">${i + 1}</span><a class="sl-carte sl-${x.creneau}" href="${echap(n.lien)}">
+        <span class="sl-k">${echap(k)}${n.acces === "membre" ? ' <em class="sl-membre">Membre</em>' : ""}</span>
+        <span class="sl-t">${echap(n.titre)}</span>
+        ${n.sous ? `<span class="sl-s">${echap(n.sous)}</span>` : ""}
+        <span class="sl-p">${echap(nomFil && x.pourquoi.startsWith("Même fil : " + nomFil) ? x.pourquoi.replace("Même fil : " + nomFil, "Même fil") : x.pourquoi)}</span></a></li>`;
+    };
+    corps.insertAdjacentHTML("beforeend", `<section class="suite-logique" aria-label="La suite logique">
+      <p class="sl-kicker">La suite logique</p>
+      <h2 class="sl-titre">Vous avez lu le fait. Voici la suite.</h2>
+      ${nomFil ? `<p class="sl-fil">Fil rouge : <b>${echap(nomFil)}</b></p>` : ""}
+      <ol class="sl-liste">${s.map(carte).join("")}</ol>
+      <p class="sl-note">Pourquoi ces suggestions ? La rédaction relie chaque contenu à ses fils rouges. Iris ne garde rien sur vous : seulement ce que vous avez lu aujourd'hui, sur cet appareil, pour ne pas vous le reproposer.</p>
+    </section>`);
+  });
+}
+if (window.IrisSuite) {
+  IrisSuite.marquerLu(location.hash);
+  window.addEventListener("hashchange", () => IrisSuite.marquerLu(location.hash));
+}
+
 function renderArticle(id) {
   const a = ARTICLES[id];
   const el = document.getElementById("article");
@@ -251,6 +290,7 @@ function renderArticle(id) {
       <button type="button" class="btn-entier" data-mode="long">${ICONE_LIVRE}Lire en entier · ${a.time}</button>
       <p class="ess-note">Votre choix se règle dans la cloche. Il reste sur cet appareil : Iris ne sait rien de vous.</p>
     </div>`;
+    poserSuite(id);
     return true;
   }
   const ending = pub
@@ -288,6 +328,7 @@ function renderArticle(id) {
       <section class="step"><span class="step-n">03</span><div><h2>${pub ? "Et vous ?" : "La dépendance révélée"}</h2>${paras(a.lien)}</div></section>
       ${ending}
     </div>`;
+  poserSuite(id);
   return true;
 }
 
