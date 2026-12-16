@@ -22,7 +22,7 @@ concurrency:
 jobs:
   veiller:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,6 +40,11 @@ jobs:
         continue-on-error: true
       - name: Lire la presse et les blogs
         run: python -m sonde veille-mercato
+      # Les titres de la journée (presse, Détour, thèmes suivis), pour que la revue du soir ne lise pas ceux de la nuit.
+      - name: Relire les titres du jour
+        run: python -m sonde tendances
+        continue-on-error: true
+        timeout-minutes: 8
       - name: Prévenir la rédaction s'il y a du nouveau
         env:
           SITE_URL: https://www.iris-club-media.com
@@ -58,6 +63,7 @@ jobs:
           git config user.name "sonde-ia-eu"
           git config user.email "sonde-ia-eu@users.noreply.github.com"
           git add public/mercato-candidats.json redaction/mercato-candidats.md
+          git add public/tendances.json 2>/dev/null || true
           git add public/fournisseurs-candidats.json public/fournisseurs-pages.json public/comparateur-veille.json redaction/fournisseurs-candidats.md 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Veille du mercato $(date -u +%Y-%m-%dT%H:%MZ)"
