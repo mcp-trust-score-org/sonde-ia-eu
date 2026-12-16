@@ -210,8 +210,8 @@ document.addEventListener("click", (e) => {
 /* ---------- La suite logique, en bas de chaque article (calcul : suite.js) ----------
    Trois contenus qui prolongent la lecture : comprendre, creuser, qui bouge. Si les données
    n'arrivent pas, rien ne s'affiche : l'article reste comme avant. */
-const SL_LIBELLE = { article: "Comprendre", tous_connectes: "Comprendre", histoire: "Creuser · L'histoire", scenario: "Creuser · Un scénario",
-  mercato: "Qui bouge · Le mercato", annonce: "Qui bouge · Côté fournisseurs", bilan: "Le bilan de la semaine" };
+const SL_RUBRIQUE = { article: "À la une", tous_connectes: "Tous connectés", histoire: "Une histoire à écouter", scenario: "Un scénario à explorer",
+  mercato: "Le mercato de l'IA", annonce: "Côté fournisseurs", bilan: "Le bilan de la semaine" };
 function poserSuite(id) {
   if (!window.IrisSuite) return;
   const lien = "#article-" + id;
@@ -223,21 +223,36 @@ function poserSuite(id) {
     if (!s.length) return;
     const fil = (s.find((x) => /^Même fil : /.test(x.pourquoi)) || {}).pourquoi;
     const nomFil = fil ? fil.replace(/^Même fil : /, "").split(" · ")[0] : "";
-    const carte = (x, i) => {
+    const total = s.reduce((t, x) => t + (x.n.temps || 0), 0);
+    let cumul = 0;
+    const raison = (x) => {
+      const p = x.pourquoi.replace(/^Même fil : [^·]*(· )?/, "").replace(/^Vous lisez sur /, "");
+      return p ? "Avec " + p : "";
+    };
+    const carte = (x) => {
       const n = x.n;
-      const k = [SL_LIBELLE[n.type] || "À lire", n.temps ? n.temps + " min" : ""].filter(Boolean).join(" · ");
-      return `<li><span class="sl-n" aria-hidden="true">${i + 1}</span><a class="sl-carte sl-${x.creneau}" href="${echap(n.lien)}">
-        <span class="sl-k">${echap(k)}${n.acces === "membre" ? ' <em class="sl-membre">Membre</em>' : ""}</span>
-        <span class="sl-t">${echap(n.titre)}</span>
-        ${n.sous ? `<span class="sl-s">${echap(n.sous)}</span>` : ""}
-        <span class="sl-p">${echap(nomFil && x.pourquoi.startsWith("Même fil : " + nomFil) ? x.pourquoi.replace("Même fil : " + nomFil, "Même fil") : x.pourquoi)}</span></a></li>`;
+      cumul += n.temps || 0;
+      const visuel = n.img
+        ? `<span class="sl-img" style="background-image:url('${echap(n.img)}')${n.pos ? `;background-position:${echap(n.pos)}` : ""}"></span>`
+        : `<span class="sl-img sl-img-texte"><span>${n.type === "mercato" ? `${echap(n.entreprise)}<i>→</i>${echap(n.pour)}` : echap((n.sous || "").split(",")[0])}</span></span>`;
+      return `<li class="sl-${n.type}"><span class="sl-arret" aria-hidden="true">+${cumul} min</span>
+        <a class="sl-carte" href="${echap(n.lien)}">
+          ${visuel}
+          <span class="sl-corps">
+            <span class="sl-rub">${echap(SL_RUBRIQUE[n.type] || "À lire")}${n.acces === "membre" ? ' <em class="sl-membre">Membre</em>' : ""}</span>
+            <span class="sl-t">${echap(n.titre)}</span>
+            <span class="sl-meta">${n.temps ? n.temps + " min" : ""}${raison(x) ? `${n.temps ? " · " : ""}${echap(raison(x))}` : ""}</span>
+          </span>
+        </a></li>`;
     };
     corps.insertAdjacentHTML("beforeend", `<section class="suite-logique" aria-label="La suite logique">
-      <p class="sl-kicker">La suite logique</p>
-      <h2 class="sl-titre">Vous avez lu le fait. Voici la suite.</h2>
-      ${nomFil ? `<p class="sl-fil">Fil rouge : <b>${echap(nomFil)}</b></p>` : ""}
+      <div class="sl-tete">
+        <p class="sl-kicker">${nomFil ? "Le fil rouge" : "La suite logique"}</p>
+        <h2 class="sl-titre">${echap(nomFil || "Voici la suite")}</h2>
+        ${total ? `<p class="sl-duree"><b>${s.length} lecture${s.length > 1 ? "s" : ""}</b> · ${total} min de plus</p>` : ""}
+      </div>
       <ol class="sl-liste">${s.map(carte).join("")}</ol>
-      <p class="sl-note">Pourquoi ces suggestions ? La rédaction relie chaque contenu à ses fils rouges. Iris ne garde rien sur vous : seulement ce que vous avez lu aujourd'hui, sur cet appareil, pour ne pas vous le reproposer.</p>
+      <p class="sl-note">Ces suites sont choisies par la rédaction, d'après le fil de l'article. Iris ne garde rien sur vous : seulement ce que vous avez lu aujourd'hui, sur cet appareil, pour ne pas vous le reproposer.</p>
     </section>`);
   });
 }

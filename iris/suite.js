@@ -64,7 +64,7 @@
     const ajoute = (n) => { if (n.id && !N.some((x) => x.id === n.id)) N.push(n); };
     const article = (a, id) => ajoute({
       id, type: a.audience === "public" || a.rubrique === "tous_connectes" ? "tous_connectes" : "article",
-      titre: brut(a.title), lien: `#article-${id}`, temps: minutes(a.time), date: String(a.date || "").slice(0, 10), acces: "libre",
+      titre: brut(a.title), lien: `#article-${id}`, img: a.img || "", temps: minutes(a.time), date: String(a.date || "").slice(0, 10), acces: "libre",
       _t: norm([a.title, a.chapo, plat(a.fait), plat(a.consequence), plat(a.lien), a.tag].join(" ")), _titre: norm(a.title),
     });
     const pub = d.publies || {};
@@ -72,17 +72,17 @@
     (pub.tous_connectes || []).forEach((a) => a && a.id && article({ ...a, rubrique: "tous_connectes" }, a.id));
     Object.entries(articlesEnPlus || {}).forEach(([id, a]) => a && !a.demo && a.title && article(a, id));
     ((d.passe && d.passe.episodes) || []).forEach((e) => ajoute({
-      id: "histoire-" + e.id, type: "histoire", titre: brut(e.titre), lien: `#passe-${e.id}`, temps: +e.duree_min || 0,
+      id: "histoire-" + e.id, type: "histoire", titre: brut(e.titre), img: e.image || "", pos: e.image_position || "", lien: `#passe-${e.id}`, temps: +e.duree_min || 0,
       date: String(e.publie_le || "").slice(0, 10), acces: "libre", publie: e.statut === "publie",
       _t: norm([e.titre, e.chapo, e.extrait].join(" ")), _titre: norm(e.titre),
     }));
     const plus = d.plus || {};
     (plus.et_si || []).forEach((e) => ajoute({
-      id: "etsi-" + e.id, type: "scenario", titre: brut(e.question), lien: `#plus-etsi-${e.id}`, temps: minutes(e.temps_lecture),
+      id: "etsi-" + e.id, type: "scenario", titre: brut(e.question), img: e.image || "", lien: `#plus-etsi-${e.id}`, temps: minutes(e.temps_lecture),
       date: String(e.publie_le || "").slice(0, 10), acces: "libre", _t: norm(plat(e)), _titre: norm(e.question),
     }));
     (plus.meteo_semaine || []).forEach((e) => ajoute({
-      id: "bilan-" + e.id, type: "bilan", titre: brut(e.titre), lien: `#plus-meteo-${e.id}`, temps: 0,
+      id: "bilan-" + e.id, type: "bilan", titre: brut(e.titre), lien: `#plus-meteo-${e.id}`, temps: 4, img: e.image || "",
       date: String(e.publie_le || "").slice(0, 10), acces: "membre",
       _t: norm(plat([e.titre, e.chapo, e.temps, e.touche, e.prevision, e.essentiel, e.coup_doeil])), _titre: norm(e.titre),
     }));
@@ -90,8 +90,8 @@
       const quitte = (Array.isArray(t.quitte) ? t.quitte : [t.quitte]).filter(Boolean);
       const pour = brut(t.pour).replace(/\s*\([^)]*\)\s*$/, "");
       ajoute({
-        id: "mercato-" + norm(t.entreprise + " " + t.date + " " + t.pour).trim().replace(/ /g, "-"), type: "mercato", lien: "#ligue", temps: 0, date: String(t.date || ""), acces: "libre",
-        titre: quitte.length ? `${t.entreprise} quitte ${quitte.join(" et ")} pour ${pour}` : `${t.entreprise} devient client de ${pour}`,
+        id: "mercato-" + norm(t.entreprise + " " + t.date + " " + t.pour).trim().replace(/ /g, "-"), type: "mercato", lien: "#ligue", temps: 1, entreprise: brut(t.entreprise), pour: pour, date: String(t.date || ""), acces: "libre",
+        titre: quitte.length ? `${t.entreprise} quitte ${quitte.join(" et ")} pour ${pour}` : `${t.entreprise} devient client ${/^[aeiouyhéèêâîôûAEIOUYHÉ]/.test(pour) ? "d'" : "de "}${pour}`,
         sous: [moisAnnee(t.date), brut(t.enjeu)].filter(Boolean).join(" · "),
         europe: /\((France|Europe|Allemagne|Belgique|Pays-Bas|Italie|Espagne)/.test(String(t.pour || "")),
         _t: norm(plat(t)), _titre: "", _fixes: [...quitte, t.pour],
@@ -100,7 +100,7 @@
     ((d.fournisseurs && d.fournisseurs.annonces) || []).forEach((a) => {
       const phrase = brut(a.fait).split(/(?<=[.!?])\s/)[0];
       ajoute({
-        id: "annonce-" + norm(a.qui + " " + a.date + " " + a.etiquette + " " + brut(a.fait).slice(0, 40)).trim().replace(/ /g, "-"), type: "annonce", lien: "#fournisseurs", temps: 0, date: String(a.date || ""), acces: "libre",
+        id: "annonce-" + norm(a.qui + " " + a.date + " " + a.etiquette + " " + brut(a.fait).slice(0, 40)).trim().replace(/ /g, "-"), type: "annonce", lien: "#fournisseurs", temps: 1, date: String(a.date || ""), acces: "libre",
         titre: phrase.length > 110 ? phrase.slice(0, 108).replace(/\s+\S*$/, "") + "…" : phrase, sous: brut(a.qui),
         _t: norm([a.qui, a.fait, a.pour].join(" ")), _titre: "", _fixes: [a.qui],
       });
