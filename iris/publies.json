@@ -1,6 +1,76 @@
 {
  "une": [
   {
+   "id": "20261216-des-matchs-pirates-devant-la-justice-un-annuaire-d",
+   "rubrique": "une",
+   "date": "2026-12-16",
+   "tag": "Réseau, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/reseau.jpg",
+   "theme": "reseau",
+   "time": "4 min",
+   "title": "Des matchs piratés devant la justice.<br/>Un annuaire du web <mark>s'éteint en Belgique.</mark>",
+   "chapo": "Le 17 décembre, Cisco coupe OpenDNS en Belgique. Cloudflare retirera son propre service le 2 janvier. Les deux géants américains préfèrent partir plutôt que de bloquer les sites pirates désignés par un tribunal. Des entreprises pourraient découvrir à cette occasion qu'elles en dépendaient.",
+   "fait": [
+    "Un résolveur DNS est l'annuaire d'Internet : il traduit le nom d'un site en adresse. OpenDNS et celui de Cloudflare sont publics et gratuits. Le diffuseur sportif DAZN et son partenaire The 12th Player ont obtenu du tribunal de l'entreprise francophone de Bruxelles que Cisco, Cloudflare et Google y bloquent des sites de matchs piratés, sous peine d'une forte astreinte.",
+    "Cisco et Cloudflare ont fait appel. En attendant, ils se retirent du pays. Cloudflare explique que filtrer selon chaque pays perturberait davantage son service que de l'arrêter. Google, visé par la même décision, n'a pas annoncé de retrait."
+   ],
+   "consequence": [
+    "Un appareil belge réglé uniquement sur l'un de ces annuaires n'ouvrira plus ni sites ni applications, souvent sans explication, alors que les serveurs fonctionnent. Cloudflare dit recevoir des requêtes d'hôpitaux, de banques, d'administrations et d'opérateurs d'énergie en Belgique.",
+    "Le réglage est parfois inscrit d'usine dans un routeur ou un capteur. Et comme la localisation des adresses Internet est imparfaite, le nord de la France pourrait être touché aussi. Les offres Zero Trust et WARP de Cloudflare ne sont pas concernées."
+   ],
+   "lien": [
+    "La France connaît déjà ce scénario : OpenDNS y a été suspendu en juin 2024, et la fondation suisse Quad9 y a coupé son service le 24 novembre dernier, après une décision obtenue par beIN Sports. Gratuit et sans contrat, ce type de service échappe souvent à l'inventaire des fournisseurs, celui-là même que DORA et NIS2 poussent à tenir.",
+    "Combien d'équipements, dans une entreprise, interrogent un annuaire que personne n'a choisi ?"
+   ],
+   "sources": [
+    {
+     "label": "Cisco : OpenDNS indisponible pour les utilisateurs en Belgique (en anglais)",
+     "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519"
+    },
+    {
+     "label": "Cloudflare : le retrait de son résolveur public en Belgique (en anglais)",
+     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    },
+    {
+     "label": "IT for Business : Cisco et Cloudflare préfèrent couper leurs DNS en Belgique plutôt que les filtrer",
+     "url": "https://www.itforbusiness.fr/kill-switch-resolveurs-dns-cisco-cloudflare-belgique-111166"
+    },
+    {
+     "label": "MacGeneration : condamné face à beIN Sports, Quad9 quitte la France",
+     "url": "https://www.macg.co/ailleurs/2026/10/dns-apres-sa-condamnation-face-bein-sports-quad9-refuse-de-filtrer-et-quitte-la-france-311835"
+    }
+   ],
+   "mini": {
+    "fait": "Cisco coupe son annuaire Internet OpenDNS en Belgique le 17 décembre ; Cloudflare suivra le 2 janvier.",
+    "consequence": "Les appareils belges réglés sur ces seuls services n'ouvriront plus ni sites ni applications.",
+    "dependance": "Un service gratuit et sans contrat peut s'arrêter dans un pays en une semaine."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "La sonde suit quatre fournisseurs d'IA, pas les annuaires DNS. Cet arrêt est une décision annoncée, pas une panne."
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-16T08:40:47+00:00"
+  },
+  {
    "id": "20261215-une-panne-de-nuit-chez-microsoft-en-inde-plus-de-2",
    "rubrique": "une",
    "date": "2026-12-15",
@@ -1608,5 +1678,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-15T08:52:24+00:00"
+ "mis_a_jour": "2026-12-16T08:40:47+00:00"
 }
