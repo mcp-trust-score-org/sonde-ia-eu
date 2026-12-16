@@ -209,3 +209,16 @@ def test_notifications_style_b_et_d():
                              "premier": "D'une semaine à 20 minutes : comment le fabricant du Doliprane automatise son marketing grâce à l'IA"})
     assert d["titre"] == "D'une semaine à 20 minutes" and d["texte"].startswith("Comment le fabricant du Doliprane")
     assert d["texte"].endswith("Le Détour · Journal du Net") and d["url"] == "/#detour-selection"
+
+
+def test_la_video_d_un_article_passe_sur_le_site():
+    import pytest
+    from sonde.publication import RefusPublication, vers_le_site
+    p = {"rubrique": "tous_connectes", "article": {"tag": "IA", "title": "Un titre.<br/>Une suite.",
+         "video": {"url": "https://x.com/quelquun/status/123", "legende": "La vidéo"}}}
+    assert vers_le_site(p, "2026-12-16")["video"] == {"url": "https://x.com/quelquun/status/123", "legende": "La vidéo"}
+    p["article"]["video"]["url"] = "https://exemple.com/video.mp4"
+    with pytest.raises(RefusPublication):
+        vers_le_site(p, "2026-12-16")
+    del p["article"]["video"]
+    assert "video" not in vers_le_site(p, "2026-12-16")

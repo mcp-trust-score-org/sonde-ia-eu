@@ -32,3 +32,16 @@ def test_dans_la_fiche_et_les_brouillons():
     assert fiche["themes_suivis_par_la_redaction"][0]["theme"] == "IA et travail"
     md = en_markdown({"date": "2026-12-02", "propositions": [], "themes_suivis": tend["themes_suivis"]})
     assert "## Thème suivi : IA et travail" in md and "SAP : 10 000 postes" in md
+
+
+def test_l_ia_fait_tomber_une_protection():
+    """Raté le 16 décembre 2026 : la news du destructeur de papier était lue, mais aucun thème ne la sortait."""
+    oui = ["GPT-6.3 Astra : l'IA d'OpenAI a reconstitué en 20 minutes quatre documents passés à la broyeuse",
+           "GPT-6.3 Astra Rebuilds Four Cross-Cut Shredded Documents From Overhead Scans",
+           "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché"]
+    non = ["OpenAI sort GPT-6.3 Astra pour essayer de relancer sa croissance",
+           "Comment changer son mot de passe Netflix",                      # pas d'IA
+           "Reconstructing molecular structures with biology"]               # pas d'IA
+    tend = {"detour": [art(t, f"https://p/{i}", "2026-12-16") for i, t in enumerate(oui + non)]}
+    th = next(t for t in themes_suivis(tend, CONF) if t["id"] == "ia-protections")
+    assert {a["titre"] for a in th["articles"]} == set(oui)
