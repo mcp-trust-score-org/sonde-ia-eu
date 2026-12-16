@@ -35,3 +35,13 @@ def test_rien_sur_le_lecteur():
     js = (IRIS / "suite.js").read_text(encoding="utf-8")
     assert "sendBeacon" not in js and "/api/" not in js
     assert "jour: aujourdhui()" in js
+
+
+def test_compteur_du_fil_anonyme():
+    vue = (IRIS / "api" / "vue.js").read_text(encoding="utf-8")
+    assert "fil_vu" in vue and "iris:fil:" in vue
+    assert "(article|plus|passe)-" in vue
+    stats = (IRIS / "api" / "stats.js").read_text(encoding="utf-8")
+    assert "fil_7_jours" in stats
+    js = (IRIS / "main.js").read_text(encoding="utf-8")
+    assert "sessionStorage" in js and "fil_clic_" in js
