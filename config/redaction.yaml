@@ -297,6 +297,22 @@ themes:
       - { nom: 404 Media,             url: "https://www.404media.co/rss/", langue: anglais }
       - { nom: Next,                  url: "https://next.ink/feed/" }
 
+  # Ajout du 16 décembre 2026 : « GPT-6.3 Astra reconstitue quatre documents passés au destructeur » (démonstration virale
+  # du 15/12). La news était lue (Les Numériques, 16/12), mais noyée dans les titres : aucun thème ne la faisait ressortir.
+  # Ici : une IA qui contourne une protection à laquelle on se fiait (papier broyé, code, visage, voix, anonymat…).
+  # Souvent une démonstration postée sur X : vérifier qui l'a faite, ce qui est prouvé, ce qui ne l'est pas (charte).
+  - id: ia-protections
+    nom: L'IA fait tomber une protection
+    rubriques: [tous_connectes, une]
+    jours: 7
+    max: 12
+    ia: "\\b(ia|ias|intelligence artificielle|ai|chatgpt|openai|anthropic|claude|gemini|mistral|grok|copilot|llms?|gpt.?\\d\\w*|deepfakes?)\\b"
+    mots: "\\b(reconstitu\\w*|reconstruct(s|ed)?|rebuil(d|ds|t)|dechiquet\\w*|broye\\w*|destructeurs? de (papier|documents?)|shred\\w*|devin(e|es|er|ent|ee?s?)|guess(es|ed|ing)?|dechiffr\\w*|decrypt\\w*|deverrouill\\w*|unlock\\w*|mots? de passe|passwords?|passcodes?|code pin|pin codes?|captchas?|desanonymis\\w*|deanonymi\\w*|reidentifi\\w*|geolocalis\\w*|geolocat\\w*|deflout\\w*|unblur\\w*|contourn\\w*|bypass\\w*|clon(e|es|er|ent|age) (la|les|sa|des|votre|une|de) voix|voice clon\\w*|empreintes? digitales?|fingerprints?|reconnaissance faciale|facial recognition|vous trahi\\w*)\\b"
+    flux:
+      - { nom: TechEBlog,             url: "https://www.techeblog.com/feed/", langue: anglais }          # vérifié le 16/12 : avait la news dès le 15/12 au soir
+      - { nom: Hacker News,           url: "https://hnrss.org/newest?points=200", langue: anglais }      # vérifié le 16/12 : ce qui devient viral chez les développeurs
+      - { nom: 404 Media,             url: "https://www.404media.co/rss/", langue: anglais }
+
 # ---------------------------------------------------------------------------
 # À suivre : des sites de référence sans flux RSS. Chaque matin, on lit leur page d'articles ; les titres apparus
 # depuis 7 jours vont dans les brouillons (section « À suivre »), 🆕 le jour où ils apparaissent.
