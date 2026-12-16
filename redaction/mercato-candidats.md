@@ -1,11 +1,10 @@
 # Veille du mercato de l'IA
 
-Dernier passage : 2026-12-16 à 11:23 UTC · 36 flux lus sur 39.
+Dernier passage : 2026-12-16 à 16:23 UTC · 36 flux lus sur 39.
 
 _Des candidats, pas des mouvements : rien n'entre au mercato (`iris/mercato.json`) sans lecture de la source. Une annonce publique ou un média reconnu, jamais une rumeur. 🆕 = apparu depuis le passage précédent._
 
 - ✅ **retenu par la rédaction** · 2026-12-15 · **Journal du Net (IA)** · nouveau client · Google : [Google déploie son Gemini agent dans quatre pays pour contrer Dots et Muse](https://www.journaldunet.com/intelligence-artificielle/1560439-google-deploie-gemini-agent-dans-quatre-pays/)
-- 2026-12-15 · **Unite.AI** · nouveau client · Google : [Google Rolls Out Free Gemini Computer Use on Mac in Four Countries](https://www.unite.ai/google-rolls-out-free-gemini-computer-use-on-mac-in-four-countries/) (en anglais)
 - 2026-12-15 · **Google (blog IA)** · annonce du fournisseur · Google : [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/) (en anglais)
   ⚠ Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte.
 - 2026-12-15 · **OpenAI** · annonce du fournisseur · OpenAI : [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) (en anglais)
