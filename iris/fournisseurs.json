@@ -1,6 +1,6 @@
 {
  "_regles": "Côté fournisseurs : ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises. Jamais un lancement de produit. Cinq étiquettes : prix, fin (fin de service), donnees, alliance, confiance. date = le jour où le changement s'applique (ou de l'annonce, pour une alliance). Source officielle ou média reconnu, vérifiée par la rédaction. Lu en direct par le site : pas de redéploiement.",
- "mis_a_jour": "2026-12-15",
+ "mis_a_jour": "2026-12-16",
  "annonces": [
   {
    "date": "2027-01-20",
@@ -36,6 +36,42 @@
     "media": "OpenAI, page des arrêts de modèles",
     "url": "https://developers.openai.com/api/docs/deprecations",
     "date": "2026-11-18"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "etiquette": "fin",
+   "qui": "OpenAI",
+   "fait": "OpenAI arrête ses modèles vocaux par étapes dans son API : la voix de synthèse (tts-1, tts-1-hd, gpt-4o-mini-tts) le 6 janvier 2027, les anciens modèles de conversation vocale (gpt-realtime, gpt-audio et leurs versions mini) le 20 janvier, la transcription (whisper-1, gpt-4o-transcribe) le 26 février. Des remplaçants sont indiqués pour chacun.",
+   "pour": "Standards téléphoniques, assistants vocaux, comptes rendus de réunion : les outils bâtis sur ces modèles cesseront de fonctionner. Il reste trois semaines pour la voix de synthèse, y compris chez les prestataires.",
+   "source": {
+    "media": "OpenAI, page des arrêts de modèles",
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "date": "2026-10-01"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "etiquette": "fin",
+   "qui": "Cloudflare",
+   "fait": "Cloudflare retire de Belgique son annuaire Internet public (le DNS 1.1.1.1) le 2 janvier 2027, plutôt que de bloquer des sites pirates comme l'exige un tribunal de Bruxelles. Les adresses localisées en Belgique recevront une erreur. Cloudflare a fait appel. Zero Trust et WARP ne sont pas touchés.",
+   "pour": "Les entreprises avec un site en Belgique, ou près de la frontière, doivent vérifier leurs routeurs, serveurs et objets connectés : ceux réglés sur ce seul service n'ouvriront plus ni sites ni applications.",
+   "source": {
+    "media": "Cloudflare, blog officiel",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "date": "2026-12-10"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "etiquette": "fin",
+   "qui": "Cisco",
+   "fait": "Cisco coupe OpenDNS, son annuaire Internet public, pour les utilisateurs situés en Belgique le 17 décembre 2026. En cause : une décision de justice belge qui impose de bloquer certains sites. Cisco a fait appel.",
+   "pour": "Les équipements belges réglés sur OpenDNS doivent changer de service avant cette date. Celui de Cloudflare n'est pas une solution durable : il quitte la Belgique le 2 janvier.",
+   "source": {
+    "media": "Cisco Community, avis officiel",
+    "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+    "date": "2026-12-10"
    }
   },
   {
