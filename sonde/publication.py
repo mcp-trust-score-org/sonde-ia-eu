@@ -95,6 +95,10 @@ NIVEAUX_SITE = {  # tag interne → encadré Premium (le tag lui-même n'est jam
 }
 
 
+VIDEO_ACCEPTEE = re.compile(r"https://(www\.|m\.|mobile\.)?((x|twitter)\.com/\w+/status/\d+|youtube\.com/(watch\?v=|shorts/|embed/)[\w-]{11}|"
+                            r"youtu\.be/[\w-]{11})")
+
+
 class RefusPublication(Exception):
     """Le brouillon ne peut pas être publié tel quel : le message dit pourquoi."""
 
@@ -174,6 +178,11 @@ def vers_le_site(p: dict, date: str, liens_a_garder: str | None = None) -> dict:
         "sources": [{"label": s.get("label") or s.get("url"), "url": s["url"]} for s in a.get("sources") or [] if s.get("url")],
         "mini": a.get("une_mini") or {},
     }
+    video = a.get("video") or {}
+    if video.get("url"):       # lue par iris/main.js (blocVideo), chargée seulement après un clic du lecteur
+        if not VIDEO_ACCEPTEE.match(video["url"]):
+            raise RefusPublication("La vidéo doit être un lien https vers un post X ou une vidéo YouTube : " + video["url"])
+        art["video"] = {"url": video["url"], "legende": video.get("legende") or ""}
     art["tag"] = etiquette_avec_theme(art["tag"], art["theme"])
     if rub == "tous_connectes":
         art["audience"] = "public"
