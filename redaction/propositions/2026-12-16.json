@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "genere_le": "2026-12-16T00:01:34+00:00",
+ "genere_le": "2026-12-16T15:05:13+00:00",
  "statut": "a_relire",
  "propositions": [
   {
@@ -8,299 +8,1014 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "Claude (revue du matin), sources lues le 16 décembre 2026",
-   "theme": "reseau",
-   "image": "assets/photos/reseau.jpg",
+   "auteur": "openai/gpt-oss-120b",
+   "theme": "cloud",
+   "image": "assets/photos/cloud.jpg",
    "article": {
-    "tag": "Réseau, À chaud",
-    "title": "Des matchs piratés devant la justice.<br/>Un annuaire du web <mark>s'éteint en Belgique.</mark>",
-    "chapo": "Le 17 décembre, Cisco coupe OpenDNS en Belgique. Cloudflare retirera son propre service le 2 janvier. Les deux géants américains préfèrent partir plutôt que de bloquer les sites pirates désignés par un tribunal. Des entreprises pourraient découvrir à cette occasion qu'elles en dépendaient.",
+    "tag": "Cloud, À chaud",
+    "title": "AWS ajoute 100 MW à Singapour. <mark>STMicroelectronics renforce son partenariat optique.</mark>",
+    "chapo": "Le géant du cloud Amazon Web Services annonce deux initiatives majeures : un accord de 100 MW pour un nouveau centre de données à Singapour et un renforcement de sa collaboration avec STMicroelectronics sur des lasers optiques destinés à l'IA. Ces annonces soulignent l'accélération de la demande en capacité de calcul et en connectivité optique. Elles rappellent que les entreprises restent tributairement liées aux infrastructures d'AWS.",
     "fait": [
-     "Un résolveur DNS est l'annuaire d'Internet : il traduit le nom d'un site en adresse. OpenDNS et celui de Cloudflare sont publics et gratuits. Le diffuseur sportif DAZN et son partenaire The 12th Player ont obtenu du tribunal de l'entreprise francophone de Bruxelles que Cisco, Cloudflare et Google y bloquent des sites de matchs piratés, sous peine d'une forte astreinte.",
-     "Cisco et Cloudflare ont fait appel. En attendant, ils se retirent du pays. Cloudflare explique que filtrer selon chaque pays perturberait davantage son service que de l'arrêter. Google, visé par la même décision, n'a pas annoncé de retrait."
+     "AWS a signé un protocole d'accord avec la Singapore Economic Development Board pour installer 100 MW de capacité de data center, destiné à soutenir son offre cloud et IA.",
+     "Cette décision montre la volonté d'étendre l'infrastructure physique du fournisseur en Asie."
     ],
     "consequence": [
-     "Un appareil belge réglé uniquement sur l'un de ces annuaires n'ouvrira plus ni sites ni applications, souvent sans explication, alors que les serveurs fonctionnent. Cloudflare dit recevoir des requêtes d'hôpitaux, de banques, d'administrations et d'opérateurs d'énergie en Belgique.",
-     "Le réglage est parfois inscrit d'usine dans un routeur ou un capteur. Et comme la localisation des adresses Internet est imparfaite, le nord de la France pourrait être touché aussi. Les offres Zero Trust et WARP de Cloudflare ne sont pas concernées."
+     "Parallèlement, STMicroelectronics a confirmé un nouveau partenariat avec AWS afin de développer à grande échelle des lasers optiques pour les connexions internes des datacenters.",
+     "Ces composants visent à augmenter la bande passante et l'efficacité énergétique des services d'IA hébergés sur le cloud."
     ],
     "lien": [
-     "La France connaît déjà ce scénario : OpenDNS y a été suspendu en juin 2024, et la fondation suisse Quad9 y a coupé son service le 24 novembre dernier, après une décision obtenue par beIN Sports. Gratuit et sans contrat, ce type de service échappe souvent à l'inventaire des fournisseurs, celui-là même que DORA et NIS2 poussent à tenir.",
-     "Combien d'équipements, dans une entreprise, interrogent un annuaire que personne n'a choisi ?"
+     "Enfin, alors que certains analystes critiquaient la conférence re:Invent d'AWS, le média The Register a estimé que l'événement était l'un des meilleurs de ces dernières années, soulignant la capacité du groupe à innover malgré les attentes.",
+     "Les entreprises sont‑elles prêtes à renforcer encore leur dépendance à AWS pour rester compétitives ?"
     ],
     "une_mini": {
-     "fait": "Cisco coupe son annuaire Internet OpenDNS en Belgique le 17 décembre ; Cloudflare suivra le 2 janvier.",
-     "consequence": "Les appareils belges réglés sur ces seuls services n'ouvriront plus ni sites ni applications.",
-     "dependance": "Un service gratuit et sans contrat peut s'arrêter dans un pays en une semaine."
+     "fait": "AWS signe 100 MW de capacité de data center à Singapour pour étendre son cloud et ses services IA.",
+     "consequence": "STMicroelectronics renforce son partenariat avec AWS pour produire des lasers optiques destinés aux datacenters IA.",
+     "dependance": "Ces annonces montrent que les entreprises restent dépendantes du cloud d'AWS pour leurs projets d'intelligence artificielle."
     },
     "sources": [
      {
-      "label": "Cisco : OpenDNS indisponible pour les utilisateurs en Belgique (en anglais)",
-      "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519"
+      "label": "Le Monde Informatique : STMicroelectronics renforce ses liens avec AWS autour des composants optiques pour l'IA",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/stmicroelectronics-renforce-ses-liens-avec-aws-autour-des-composants-optiques-pour-l-ia"
      },
      {
-      "label": "Cloudflare : le retrait de son résolveur public en Belgique (en anglais)",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+      "label": "Data Center Dynamics : AWS signs agreement to establish 100MW of data center capacity in Singapore",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/"
      },
      {
-      "label": "IT for Business : Cisco et Cloudflare préfèrent couper leurs DNS en Belgique plutôt que les filtrer",
-      "url": "https://www.itforbusiness.fr/kill-switch-resolveurs-dns-cisco-cloudflare-belgique-111166"
-     },
-     {
-      "label": "MacGeneration : condamné face à beIN Sports, Quad9 quitte la France",
-      "url": "https://www.macg.co/ailleurs/2026/10/dns-apres-sa-condamnation-face-bein-sports-quad9-refuse-de-filtrer-et-quitte-la-france-311835"
+      "label": "The Register : The pundits are wrong – re:Invent was one of the best",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559"
      }
     ],
-    "a_verifier": []
+    "a_verifier": [
+     "Confirmer le chiffre exact de 100 MW annoncé dans l'accord avec l'EDB.",
+     "Vérifier le libellé précis du partenariat STMicroelectronics‑AWS sur les lasers optiques.",
+     "S'assurer que The Register qualifie réellement re:Invent d'« one of the best »."
+    ]
    },
    "fiche": {
-    "sujet": "Retrait d'OpenDNS et du résolveur de Cloudflare en Belgique",
-    "dependance": "Les annuaires DNS publics, gratuits et hors contrat",
+    "sujet": "AWS",
+    "dependance": "Les entreprises dépendent d'AWS pour leurs projets d'IA, rendant le cloud incontournable",
     "articles_de_presse": [
      {
-      "media": "IT for Business",
-      "titre": "Kill switch : Cisco et Cloudflare préfèrent couper leurs DNS en Belgique plutôt que les filtrer",
-      "url": "https://www.itforbusiness.fr/kill-switch-resolveurs-dns-cisco-cloudflare-belgique-111166",
-      "etat": "lu"
-     }
-    ],
-    "mesures_de_la_sonde": "La sonde suit quatre fournisseurs d'IA, pas les annuaires DNS. Cet arrêt est une décision annoncée, pas une panne."
-   },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-16T08:40:47+00:00"
-  },
-  {
-   "rubrique": "une",
-   "format": "a_chaud",
-   "origine": "hors_panne",
-   "tag_interne": "Non mesuré",
-   "auteur": "Claude (revue du matin), sources lues le 16 décembre 2026",
-   "theme": "regulation",
-   "image": "assets/photos/regulation.jpg",
-   "article": {
-    "tag": "Suite · Régulation",
-    "title": "La loi sur la cybersécurité est votée.<br/>Une attaque devra se signaler <mark>en 24 heures.</mark>",
-    "chapo": "Le Parlement a définitivement adopté le 15 décembre la loi Résilience, qui transpose la directive européenne NIS2. Les grands principes sont fixés. Le mode d'emploi, lui, dépend encore de nombreux décrets.",
-    "fait": [
-     "Après l'Assemblée nationale lundi, le Sénat a voté le texte mardi, avec une seule voix contre. La France a plus de deux ans de retard sur la date fixée par l'Europe, et la Commission a saisi la Cour de justice. La promulgation est attendue d'ici la fin du mois.",
-     "La loi pose les grandes règles : des dirigeants qui approuvent et surveillent les mesures de sécurité, et se forment ; des fournisseurs à sécuriser aussi ; des contrôles de l'ANSSI et des amendes calculées sur le chiffre d'affaires mondial."
-    ],
-    "consequence": [
-     "En cas d'incident important, l'organisation devra prévenir l'ANSSI au plus tard 24 heures après l'avoir découvert, donner une première évaluation sous trois jours, puis un rapport final, en principe dans le mois qui suit.",
-     "Mais les critères exacts, la liste des exigences et les règles de contrôle seront fixés par décret. L'ANSSI considère que NIS2 ne s'appliquera en France qu'une fois tous ces textes publiés. Le gouvernement évoque une conformité complète fin 2028."
-    ],
-    "lien": [
-     "Vingt-quatre heures, c'est court quand l'attaque a lieu chez un prestataire : encore faut-il qu'il prévienne. La sécurité de la chaîne d'approvisionnement figure dans la loi. Les contrats avec les fournisseurs de cloud, de logiciels et d'IA deviennent donc un sujet de direction.",
-     "Quels fournisseurs s'engagent aujourd'hui par écrit à signaler un incident assez tôt pour tenir ce délai ?"
-    ],
-    "une_mini": {
-     "fait": "Le Parlement a définitivement adopté le 15 décembre la loi qui transpose NIS2 en France.",
-     "consequence": "Les organisations concernées devront signaler un incident important à l'ANSSI en 24 heures au plus.",
-     "dependance": "Tenir ce délai dépend aussi des prestataires, qui doivent prévenir à temps leurs clients."
-    },
-    "sources": [
-     {
-      "label": "IT for Business : NIS 2 enfin adopté, ce qui s'applique immédiatement et le reste",
-      "url": "https://www.itforbusiness.fr/loi-resilience-nis-2-adopte-ce-qui-sapplique-111195"
+      "media": "Le Monde Informatique",
+      "titre": "STMicroelectronics renforce ses liens avec AWS autour des composants optiques pour l'IA",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/stmicroelectronics-renforce-ses-liens-avec-aws-autour-des-composants-optiques-pour-l-ia",
+      "etat": "lu",
+      "texte": "Le groupe a annoncé, le 16 décembre, un nouvel engagement commercial avec AWS pour développer et produire à grande échelle des lasers destinés aux connexions optiques dans les datacenters. Cette collaboration doit permettre au fournisseur cloud de répondre aux besoins croissants en capacité de calcul et en échanges de données de ses infrastructures.\nL'accord porte notamment sur des lasers à onde continue en phosphure d'indium, une technologie utilisée pour transmettre des données par voie optique. Pour STMicroelectronics, il s'agit d'élargir son portefeuille de composants destinés aux infrastructures cloud, au-delà des circuits intégrés et des solutions de connectivité déjà fournis à Amazon.\nCette annonce prolonge le rapprochement engagé en février 2026 entre les deux entreprises. À cette occasion, STMicroelectronics avait signé avec AWS un contrat pluriannuel de plusieurs milliards de dollars couvrant différentes familles de semi-conducteurs. Le périmètre comprenait notamment des composants de connectivité à haut débit, des circuits analogiques et de puissance ainsi que des microcontrôleurs destinés à la gestion des infrastructures.\nLe nouvel engagement se concentre cette fois sur les sources laser nécessaires aux liaisons optiques. Ces composants jouent un rôle croissant dans les datacenters, où les volumes de données échangés entre les processeurs, les accélérateurs et les équipements réseau augmentent avec le développement des charges de travail liées à l'IA. Les connexions optiques permettent de transporter ces flux avec des débits élevés et une consommation énergétique mieux maîtrisée que certaines solutions électriques traditionnelles.\nSelon Reuters, il s'agit du troisième accord conclu entre ST et Amazon en deux ans. Le groupe américain renforce également sa présence potentielle au capital du fabricant. ST a émis de nouveaux bons de souscription permettant à AWS d'acquérir jusqu'à 13,6 millions d'actions supplémentaires, soit environ 1,5 % du capital. En tenant compte des instruments attribués en février, la participation potentielle d'Amazon pourrait atteindre 4,3 %.\nPour accompagner cette montée en puissance, STMicroelectronics prévoit d'investir plus de 250 M$ dans son site de production de Tours, en Indre-et-Loire. L'objectif est d'y fabriquer plusieurs centaines de millions de composants laser dans les prochaines années.\nLe groupe s'appuiera également sur l'acquisition de technologies et de capacités industrielles auprès de la société française Almae Technologies. Cette opération, dont le montant n'a pas été communiqué, doit lui apporter une expertise dans les lasers à base de phosphure d'indium. ST entend ainsi renforcer sa maîtrise industrielle sur un segment où sont déjà présents des fournisseurs spécialisés comme Coherent et Lumentum.\nSTMicroelectronics entend prendre une place plus importante dans la chaîne d'approvisionnement des datacenters grâce à cet accord. Le groupe cherche notamment à répondre aux besoins des opérateurs cloud, dont les investissements dans les infrastructures dédiées à l'IA entraînent une demande croissante en composants optiques.\nCette activité représente aussi un nouveau débouché pour le fabricant franco-italien, historiquement très présent dans l'automobile. En renforçant ses capacités de production dans ce domaine, notamment sur son site de Tours, ST mise sur les besoins des datacenters pour soutenir le développement de ses activités dans les prochaines années."
      },
      {
-      "label": "Silicon : le Parlement adopte la transposition de NIS 2",
-      "url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163"
-     }
-    ],
-    "a_verifier": []
-   },
-   "fiche": {
-    "sujet": "Adoption définitive de la loi Résilience (NIS2)",
-    "dependance": "Les prestataires numériques dans la déclaration d'incident",
-    "articles_de_presse": [
-     {
-      "media": "IT for Business",
-      "titre": "NIS 2 enfin adopté : ce qui s'applique immédiatement et le reste",
-      "url": "https://www.itforbusiness.fr/loi-resilience-nis-2-adopte-ce-qui-sapplique-111195",
-      "etat": "lu"
+      "media": "Data Center Dynamics",
+      "titre": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+      "etat": "lu",
+      "texte": "Amazon Web Services (AWS) and the Singapore Economic Development Board (EDB) have signed a non-binding Memorandum of Understanding (MoU) to establish 100MW of data center capacity in Singapore.\nThe capacity will be used by AWS to expand its cloud and AI capacity in Singapore and thus serve businesses and public sector agencies in the region.\nThe two will also work together to explore ways to accelerate AI adoption, grow Singapore's AI ecosystem, and develop AI talent in support of the National AI Missions.\nAWS has had a cloud region in Singapore since 2010. In 2018, a third availability zone was launched. In 2024, AWS said it would invest $9bn in cloud computing in Singapore. From its inception through to 2028, AWS will have invested some S$23 billion (US$17.69bn) in its cloud infrastructure in the city-state.\n\"Singapore has been an important part of AWS’s global infrastructure and innovation network. As demand for AI continues to grow, Singapore is well positioned to be a trusted hub for deploying advanced AI across Asia. This additional capacity will help alleviate growing demand, enabling more organizations to innovate and bring the benefits of AI to communities across the region,\" said Cameron Evans, director for data center delivery and planning at AWS APAC.\n\"We welcome the latest investment in Singapore by Amazon Web Services (AWS),\" added Pee Beng Kong, EVP of the EDB. \"In Singapore, AWS will continue to push the frontiers of digital infrastructure and networking, combining cutting-edge engineering with innovation at scale. This reflects the value that global technology leaders like AWS place on Singapore as a trusted and connected digital hub for advanced chip technologies and AI. We look forward to building on our longstanding partnership with AWS to deepen Singapore’s AI capabilities and grow our talent pool.\"\nAccording to AWS, its Singaporean data centers in 2025 had an average Power Usage Effectiveness of 1.3 (vs 1.32 in 2024) and Water Usage Effectiveness of 1.57 L/kWh (vs 1.68 L/kWh in 2024). They are all cooled by reclaimed water. AWS is also the primary off-taker of two local solar projects, with EDPR (62MW) and Sembcorp (17.6MW) in the region.\nSingapore has had a moratorium on new data center developments since 2019 (although already authorized facilities were allowed to be built after this point), but this has been relaxed slightly in recent years.\nEquinix, GDS (now DayOne), Microsoft, and a consortium of AirTrunk and TikTok-owner ByteDance were collectively allocated 80MW of capacity in 2023. Digital Realty, Equinix, Keppel Data Centers, and STTGDC were each allocated 50MW of additional new capacity over the summer.\nIt is unclear how Amazon will be able to deploy 200MW of additional capacity in Singapore outside the current allocation process.\nSingaporean technology company Sea Limited is also planning a 40MW AI data center development in Singapore for its new cloud division."
      },
      {
-      "media": "Silicon",
-      "titre": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
-      "url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163",
-      "etat": "lu"
+      "media": "The Register",
+      "titre": "The pundits are wrong",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
+      "etat": "lu",
+      "texte": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for everyone\nI've seen some takes floating around over the past week or so that AWS' annual re:Invent conference was disappointing along a number of different lines. I've seen claims that it was proof AWS wasn't taking big swings anymore, that AWS was out of ideas, that Microsoft refugees have taken over and turned it into a marketing operation, that AWS was no longer a technology powerhouse, etc.\nYears ago, Andy Jassy (then AWS' CEO, now Amazon's CEO) started his re:Invent keynote by asking what the purpose of re:Invent was.\n\"Is it a developer conference? Is it a sales conference? It's my belief that it's an educational conference,\" was the gist of what he said.\nThis take is, today, also crap. Back when he said it, it was less crap but still highly controversial.\nThe truth is that re:Invent has grown to a scale – nearly 70,000 attendees is the number I heard bandied about this year – well beyond a point where it can have any sense of itself anymore. Spread across six distinct hotels/casinos/layers of hell, re:Invent has always struggled to be all things to all people, and in so doing succeeded at remarkably little of it. This isn't new; it's the way of re:Invent. It usually takes me until roughly March for my opinion of the conference to settle into something durable.\nPartly this is my problem: as in many walks of life, I don't fit in anywhere. This year I had a booth, I gave a breakout session, I politely declined an invitation to its Analyst Summit mini-event, I live-tweeted AWS CEO Matt Garman's keynote, I hosted my annual meet-and-greet midway through the event, I dressed like a cloud-themed rodeo cowboy, I talked to a bunch of customers, I talked to a bunch of AWS employees, I talked to friends, and by the end of the trip I was talking to the voices in my head who kept urging me to start fires, and so on. There is no theory of \"re:Invent attendee\" that addresses even half of those points; as a result, I've always felt that re:Invent wasn't quite \"for me.\" This isn't an AWS problem; if I suggested the shape of such an attendee to any conference organizer, I'd likely be fired for my delusions.\nBut re:Invent is, to me, always a fever dream of wild swings between contexts from minute to minute. Talking to other folks, I've found that this isn't strictly a me-shaped problem. Lots of us don't feel like we belong there. We've largely made our peace with it.\nAll of which is to say, re:Invent 2026 was probably one of my favorite re:Invents yet.\n2023 was the first year F1 was in Las Vegas during the modern era. It was the week before re:Invent, AWS was a big sponsor, and GenAI was really feeling the peak of its hype cycle. Naturally, I showed up the week after the race in a custom F1 race suit and claimed I was late to the race just like AWS was late to GenAI. I'm told I found it far funnier than AWS did. That year was frankly abysmal. AWS had very little to show that resonated with customers; it all felt either far behind or else so aspirational it may as well not have existed.\nThis year, though? AWS was at its best across a variety of things, with a little something for everyone.\nThose of us who still think of the cloud as a bunch of abstraction models on top of infrastructure were delighted to see EBS Adaptive Volumes, EBS multi-AZ volumes, and my long-requested ability to set Intelligent Tiering as a default storage class on an S3 bucket instead of having to do it per-object. I particularly note that Adaptive Volumes is AWS voluntarily changing how it charges customers for unused disk space. That's kind of wild!\nThose of us who have given up in disgust on Amplify's previous two generations can, if we manage to get past our historical disgust, see that the new v3 of Amplify is meaningfully different and worth exploring in some depth.\nThose of us who care about bad AWS service names were delighted by AWS Greenlight, a service whose entire job is to stop things.\nThose of us who had assumed that their public layoff of a bunch of the scientists in their AGI division meant they were leaving the model business were treated to the release of Ergo, an open-weight model with some interesting properties I'll be going into in the coming weeks.\nThose of us who've seen Amazon take big swings that start with small steps might want to look closely at a very boring release called Systems Manager Cloud Extensions, which under scrutiny begins to look like the first step of a much grander, bolder vision. View this as the Serverless App Repo that should have existed instead of this crap-ass thing we get. I'm not saying that SAR is neglected, but as of this writing in December of 2026, the copyright footer on that page still says 2020. If AWS doesn't care about it, I certainly don't see why the rest of us should. So instead picture a bigger version, with a grander vision, in two years' time. I think it's a pretty big swing.\nAnd those of us who care about databases (which should be all of us; everything is a database) will find the idea that DuckDB SQL is becoming the universal AWS analytics SQL dialect over the next year to be intriguing.\nAWS is big. I mean, really big. It runs a truly boggling portion of the internet for every shape of entity on and occasionally off the planet. It has to get the basics right. What this re:Invent got right is that not only was there something for everyone, but nobody this side of engagement farming is likely to leave with second thoughts about trusting AWS with their business' infrastructure, worry that AWS has lost interest in the fundamentals that propelled it into this position, or somehow think that their work with AWS closes the door for the future of their own businesses. Large and small, there was something for every shape of re:Invent attendee this year.\nThat's no small thing. Remember the tension of \"it's so big it doesn't know what it's for?\" That's more true than ever, yet"
      }
     ],
-    "mesures_de_la_sonde": "Sans objet : un texte de loi, pas un événement technique."
+    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
+    "sujets": {
+     "sujets_repris_par_la_presse": [
+      {
+       "nom": "Trump",
+       "medias": [
+        "BBC News",
+        "Clubic",
+        "Le Grand Continent",
+        "Les Numériques",
+        "Next",
+        "Pixels (Le Monde)",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "Next",
+         "titre": "G20 : Donald Trump écarte toute régulation mondiale de l’IA",
+         "url": "https://next.ink/274236/g20-donald-trump-ecarte-toute-regulation-mondiale-de-lia/",
+         "date": "2026-12-16T13:54+00:00",
+         "resume": "Le sommet du G20 s’est tenu les 14 et 15 décembre. Si les guerres en Ukraine et en Iran ont pesé de tout leur poids dans les débats, l’IA était également un sujet phare. Sur ce point, Donald Trump s’est montré ferme, malgré les demandes des autres pays présents : pas question de réguler mondialement l’IA. [&#8230;]"
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Donald Trump justifie son soutien à Jensen Huang, alors que l'action Nvidia a perdu 50% de sa valeur depuis son plus haut en octobre",
+         "url": "https://www.franceinfo.fr/internet/nvidia/donald-trump-justifie-son-soutien-a-jensen-huang-alors-que-l-action-nvidia-a-perdu-50-de-sa-valeur-depuis-son-plus-haut-en-octobre_8331303.html",
+         "date": "2026-12-16T10:16+00:00",
+         "resume": "Le président des Etats-Unis a voulu protéger le marché boursier, comparant les turbulences du fabricant de puces à la crise financière de 2008 et à la faillite de la banque Lehman Brothers."
+        },
+        {
+         "media": "Clubic",
+         "titre": "Face à la fronde dans les urnes, Trump veut ouvrir des habitats naturels aux data centers IA",
+         "url": "https://www.clubic.com/actualite-644692-face-a-la-fronde-dans-les-urnes-trump-veut-ouvrir-des-habitats-naturels-aux-data-centers-ia.html",
+         "date": "2026-12-16T10:07+00:00",
+         "resume": "Les Américains ne veulent plus des data centers près de chez eux ? Donald Trump semble avoir trouvé la parade pour les géants de l’intelligence artificielle (IA) : les terres de l’État fédéral."
+        },
+        {
+         "media": "BBC News",
+         "titre": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+         "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+         "date": "2026-12-16T10:02+00:00",
+         "resume": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+        },
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "IA : Donald Trump veut réguler seul ou avec les « véritables leaders » comme la Chine",
+         "url": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
+         "date": "2026-12-16T07:55+00:00",
+         "resume": "L’administration Trump ne veut pas d’une négociation avec les Européens, Britanniques compris, accusés d’adopter sans cesse des régulations faisant entrave à l’innovation et au commerce des géants américains de la tech."
+        },
+        {
+         "media": "Les Numériques",
+         "titre": "\"D'ici six mois, nous aurons une catastrophe liée à l'IA” : au G20, le président finlandais lance le compte à rebours devant Trump",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/d-ici-six-mois-nous-aurons-une-catastrophe-liee-a-l-ia-au-g20-le-president-finlandais-lance-le-compte-a-rebours-devant-trump-n269687.html",
+         "date": "2026-12-16T05:45+00:00",
+         "resume": "Il n'a avancé ni preuve ni scénario précis, mais il a fixé une échéance. Devant Donald Trump et les dirigeants des plus grandes économies du monde, réunis près de Miami, le président finlandais a prédit un accident majeur lié à l'intelligence artificielle d'ici juin. Et il était loin d'être le seul inquiet autour de la table."
+        }
+       ]
+      },
+      {
+       "nom": "ChatGPT",
+       "medias": [
+        "Ars Technica",
+        "Blog du Modérateur",
+        "Clubic",
+        "Les Numériques",
+        "Next"
+       ],
+       "articles": [
+        {
+         "media": "Les Numériques",
+         "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
+         "date": "2026-12-16T13:36+00:00",
+         "resume": "Une simple webcam de MacBook, une main qui pianote sur un iPhone dont l'écran reste invisible, et une intelligence artificielle qui retrouve le code de déverrouillage en quelques essais. La démonstration, publiée ce 16 décembre, enflamme X et met en scène le tout dernier modèle d'OpenAI. Elle réveille au passage une crainte très concrète : celle de l'inconnu qui vous filme à la terrasse d'un café "
+        },
+        {
+         "media": "Ars Technica",
+         "titre": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+         "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+         "date": "2026-12-16T12:15+00:00",
+         "resume": "Kansas man fighting Airbnb faces sanctions over his AI use."
+        },
+        {
+         "media": "Clubic",
+         "titre": "Face à ChatGPT, l'Assurance Maladie prépare pour 2027 une IA santé gratuite qui ne posera aucun diagnostic",
+         "url": "https://www.clubic.com/actualite-644689-face-a-chatgpt-l-assurance-maladie-prepare-pour-2027-une-ia-sante-gratuite-qui-ne-posera-aucun-diagnostic.html",
+         "date": "2026-12-16T08:22+00:00",
+         "resume": "L’Assurance Maladie prépare un assistant IA en santé, gratuit et ouvert à tous au printemps 2027. Une version capable d’exploiter les données personnelles des assurés doit suivre en 2028."
+        },
+        {
+         "media": "Blog du Modérateur",
+         "titre": "OpenAI lance Skydive, un mode de ChatGPT qui pilote le Mac en temps réel",
+         "url": "https://www.blogdumoderateur.com/openai-lance-skydive/",
+         "date": "2026-12-15T10:09+00:00",
+         "resume": "OpenAI déploie Skydive dans l'app ChatGPT pour Mac. Ce mode pilote l'ordinateur à la voix ou au texte, plus de 10 fois plus vite que l'ancien système, selon la firme."
+        },
+        {
+         "media": "Next",
+         "titre": "Avec Skydive, ChatGPT peut piloter un Mac à la voix",
+         "url": "https://next.ink/274021/avec-skydive-chatgpt-peut-piloter-un-mac-a-la-voix/",
+         "date": "2026-12-15T07:03+00:00",
+         "resume": "Voudriez-vous confier votre Mac à OpenAI ? Avec Skydive, le créateur de ChatGPT peut prendre le contrôle de l&#8217;ordinateur et réaliser les actions demandées vocalement par l&#8217;utilisateur. L’agent peut même commencer à cliquer avant la fin de la phrase. Pour aller aussi vite, il transmet en continu les images du bureau du Mac aux serveurs [&#8230;]"
+        }
+       ]
+      },
+      {
+       "nom": "AWS",
+       "medias": [
+        "Data Center Dynamics",
+        "Le Monde Informatique",
+        "LeMagIT",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "Le Monde Informatique",
+         "titre": "STMicroelectronics renforce ses liens avec AWS autour des composants optiques pour l'IA",
+         "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/stmicroelectronics-renforce-ses-liens-avec-aws-autour-des-composants-optiques-pour-l-ia",
+         "date": "2026-12-16T11:40+00:00",
+         "resume": "Le fabricant franco-italien de semi-conducteurs étend son partenariat avec Amazon Web Services (AWS) avec un nouvel accord pluriannuel de plusieurs milliards de dollars. Il portera sur la fourniture de composants laser destinés aux interconnexions optiques des datacenters dédiés à l'IA."
+        },
+        {
+         "media": "Data Center Dynamics",
+         "titre": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+         "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+         "date": "2026-12-16T10:58+00:00",
+         "resume": "Agreement signed with Singapore Economic Development Board"
+        },
+        {
+         "media": "The Register",
+         "titre": "The pundits are wrong – this year's AWS re:Invent was one of the best",
+         "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
+         "date": "2026-12-15T11:15+00:00",
+         "resume": "The ultra-mega cloud conference is a confusing multiheaded hydra, but this year had something for everyone"
+        },
+        {
+         "media": "LeMagIT",
+         "titre": "Dossier re:Invent26 : AWS veut démontrer qu’il est davantage un artisan de l’IA",
+         "url": "https://www.lemagit.fr/essentialguide/Dossier-reInvent26-AWS-veut-demontrer-quil-est-davantage-un-artisan-de-lIA",
+         "date": "2026-12-15T09:41+00:00",
+         "resume": "L’hyperscaler d’Amazon doit s’efforcer de maintenir l’écart avec ses deux concurrents qui progressent plus vite que lui grâce à l’IA. Lors de sa conférence annuelle, il a donc présenté de nouveaux produits dont le développement interne lui aura coûté près de 220 milliards de dollars sur l’année."
+        },
+        {
+         "media": "Data Center Dynamics",
+         "titre": "AWS Chile cloud region now generally available",
+         "url": "https://www.datacenterdynamics.com/en/news/aws-chile-cloud-region-now-generally-available/",
+         "date": "2026-12-15T16:50+00:00",
+         "resume": "One month after it was available to select customers"
+        }
+       ]
+      },
+      {
+       "nom": "Astra",
+       "medias": [
+        "Clubic",
+        "LeMagIT",
+        "Les Numériques",
+        "Numerama"
+       ],
+       "articles": [
+        {
+         "media": "Clubic",
+         "titre": "Cacher l'écran de votre iPhone suffit-il encore ? GPT-6.3 Astra a deviné des codes juste en observant le pouce",
+         "url": "https://www.clubic.com/actualite-644758-cacher-l-ecran-de-votre-iphone-suffit-il-encore-gpt-6-3-astra-a-devine-des-codes-juste-en-observant-le-pouce.html",
+         "date": "2026-12-16T14:58+00:00",
+         "resume": "Une start-up a soumis à GPT-6.3 Astra, le dernier modèle d’OpenAI, des vidéos de saisie de code sur iPhone, écran masqué. L’IA a retrouvé le bon code dans quatre cas sur cinq, en dix propositions au maximum."
+        },
+        {
+         "media": "Les Numériques",
+         "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
+         "date": "2026-12-16T13:36+00:00",
+         "resume": "Une simple webcam de MacBook, une main qui pianote sur un iPhone dont l'écran reste invisible, et une intelligence artificielle qui retrouve le code de déverrouillage en quelques essais. La démonstration, publiée ce 16 décembre, enflamme X et met en scène le tout dernier modèle d'OpenAI. Elle réveille au passage une crainte très concrète : celle de l'inconnu qui vous filme à la terrasse d'un café "
+        },
+        {
+         "media": "Numerama",
+         "titre": "Votre pouce vous trahit : GPT-6.3 Astra, la nouvelle IA d’OpenAI, a deviné le code de déverrouillage d’un iPhone sans voir son écran",
+         "url": "https://www.numerama.com/tech/2402629-votre-pouce-vous-trahit-gpt-6-3-astra-la-nouvelle-ia-dopenai-a-devine-le-code-de-deverrouillage-dun-iphone-sans-voir-son-ecran.html",
+         "date": "2026-12-16T09:39+00:00",
+         "resume": "Une webcam de MacBook et quelques mouvements de pouce ont suffi à GPT-6.3 Astra pour deviner le code de déverrouillage d’un iPhone, sans jamais voir son écran."
+        },
+        {
+         "media": "LeMagIT",
+         "titre": "GPT-6.3 Astra : OpenAI doit à nouveau faire ses preuves",
+         "url": "https://www.lemagit.fr/actualites/366655885/GPT-63-Astra-OpenAI-doit-a-nouveau-faire-ses-preuves",
+         "date": "2026-12-15T06:51+00:00",
+         "resume": "Moins populaire qu’Anthropic auprès des développeurs et des entreprises, OpenAI tente de se différencier par une meilleure gestion des coûts. Or, la montée en régime de Google l’oblige à gommer des défauts persistants que GPT-6.3 Astra ne résout pas encore."
+        },
+        {
+         "media": "Les Numériques",
+         "titre": "GPT-6.3 Astra : l'IA d'OpenAI a reconstitué en 20 minutes quatre documents passés à la broyeuse",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/gpt-6-3-astra-l-ia-d-openai-a-reconstitue-quatre-documents-passes-a-la-broyeuse-en-20-minutes-n269697.html",
+         "date": "2026-12-16T08:00+00:00",
+         "resume": "Votre broyeuse de bureau protège peut-être moins bien vos papiers que vous ne le pensez. Un jeune développeur a passé une fausse carte de sécurité sociale, une facture, un formulaire fiscal et la photo de son chien à la broyeuse, puis a confié les confettis à ChatGPT. Vingt minutes plus tard, les quatre pages étaient de nouveau lisibles."
+        }
+       ]
+      },
+      {
+       "nom": "Parlement",
+       "medias": [
+        "Next",
+        "Silicon.fr",
+        "franceinfo",
+        "franceinfo Économie"
+       ],
+       "articles": [
+        {
+         "media": "franceinfo Économie",
+         "titre": "Budget 2027 : \"Il y a eu des discussions, mais pas de négociations avec le RN\", affirme Laurent Panifous, ministre des Relations avec le Parlement",
+         "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-16-decembre-2026_8300505.html",
+         "date": "2026-12-16T11:40+00:00",
+         "resume": "Alors que le budget pourrait être adopté sans censure, avec l'appui du Rassemblement national, le ministre Laurent Panifous l'assure, dans le \"7.40\" du mercredi 16 décembre : \"Il n'y a pas eu de négociations\" avec le parti de Marine Le Pen. Il en appelle désormais \"à la responsabilité individuelle de chaque député\"."
+        },
+        {
+         "media": "Next",
+         "titre": "☕️ [MàJ] Cybersécurité (NIS2) : le projet de loi Résilience définitivement adopté au Parlement",
+         "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
+         "date": "2026-12-15T16:45+00:00",
+         "resume": "Mise à jour, 15 décembre, 17h45 : le projet de loi «&#160;Résilience des infrastructures critiques et renforcement de la cybersécurité&#160;» a finalement achevé son (long) parcours parlementaire. Le Sénat a en effet voté mardi 15 décembre la version issue de la commission mixte paritaire. Le texte est donc désormais officiellement adopté par le Parlement, ce [&#8230;]"
+        },
+        {
+         "media": "Silicon.fr",
+         "titre": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
+         "url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163",
+         "date": "2026-12-15T16:19+00:00",
+         "resume": "Après le vote favorable de l'Assemblée puis du Sénat, la France adopte enfin la loi transposant NIS 2, DORA et REC. Reste à publier les décrets d'application. The post Cybersécurité : le Parlement adopte la transposition de NIS 2 appeared first on Silicon.fr ."
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Face aux cyberattaques à répétition, le Parlement adopte définitivement le projet de loi sur la cybersécurité",
+         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-a-repetition-le-parlement-adopte-le-projet-de-loi-sur-la-cybersecurite_8330451.html",
+         "date": "2026-12-15T15:49+00:00",
+         "resume": "Ce texte très technique renforce également les pouvoirs de l'Agence nationale de cybersécurité."
+        }
+       ]
+      },
+      {
+       "nom": "Cdiscount",
+       "medias": [
+        "Clubic",
+        "Next",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "franceinfo",
+         "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
+         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html",
+         "date": "2026-12-16T13:28+00:00",
+         "resume": "Les clients de la plateforme Cdiscount peuvent être concernés par une nouvelle fuite de données. Noms, prénoms, adresses et mots de passe d'utilisateurs ont été subtilisés par des pirates informatiques. Les données bancaires ne sont en revanche pas concernées, indique la direction."
+        },
+        {
+         "media": "Next",
+         "titre": "☕️ Des mots de passe saisis sur Cdiscount ont pu être captés par un tiers",
+         "url": "https://next.ink/brief-article/des-mots-de-passe-saisis-sur-cdiscount-ont-pu-etre-captes-par-un-tiers/",
+         "date": "2026-12-16T07:03+00:00",
+         "resume": "Cdiscount a alerté lundi 15 décembre certains de ses clients au sujet d&#8217;un acte de malveillance externe susceptible d&#8217;avoir exposé les données qu&#8217;ils ont renseignées en consultant son site. Les données en question comprennent notamment les identifiants d&#8217;accès au site, à savoir adresse email et mot de passe, mais aussi le nom, prénom, date de [&#8230;]"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Des mots de passe saisis sur Cdiscount ont pu être captés lors d'une cyberattaque",
+         "url": "https://www.clubic.com/actualite-644671-cdiscount-cyberattaque-mots-de-passe-captes-reinitialises.html",
+         "date": "2026-12-16T06:00+00:00",
+         "resume": "Cdiscount a réinitialisé le mot de passe des clients touchés par une attaque contre son site. Les informations qu'ils avaient renseignées sur cdiscount.com, mot de passe et date de naissance compris, ont pu être captées par un tiers, selon l'e-mail envoyé hier soir."
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Le site internet de Cdiscount visé par une cyberattaque, des données personnelles d'utilisateurs dérobées",
+         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-internet-de-cdiscount-vise-par-une-cyberattaque-des-donnees-personnelles-d-utilisateurs-derobees_8330928.html",
+         "date": "2026-12-15T21:19+00:00",
+         "resume": "\"Toutes les actions de sécurisation nécessaires ont été immédiatement déployées : l'incident est résolu et le site est sécurisé. Nous avons d'ores et déjà réinitialisé votre mot de passe\", explique l'entreprise dans un courrier envoyé mardi à ses clients."
+        }
+       ]
+      },
+      {
+       "nom": "Cloud",
+       "medias": [
+        "Clubic",
+        "IT for Business",
+        "Le Monde Informatique"
+       ],
+       "articles": [
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
+         "date": "2026-12-16T13:34+00:00",
+         "resume": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM entend aider les marques à maîtriser leur image dans les réponses des IA génératives, à mieux comprendre leurs clients, à convertir les intentions d'achat en opportunités commerciales et à proposer des campagnes qui s'adaptent à c"
+        },
+        {
+         "media": "IT for Business",
+         "titre": "Cloud Software Group, le petit Broadcom, serre un peu plus la vis aux utilisateurs Citrix",
+         "url": "https://www.itforbusiness.fr/citrix-credits-hausse-facture-dsi-cloud-software-group-111201",
+         "date": "2026-12-16T11:00+00:00",
+         "resume": "Après une première vague de hausses tarifaires, Citrix change de nouveau ses métriques de facturation, au risque d’alourdir encore la facture des DSI. En France, deux entreprises au moins, dont Berger-Levrault, ont déjà assigné l’éditeur en [&#8230;] L’article Cloud Software Group, le petit Broadcom, serre un peu plus la vis aux utilisateurs Citrix est apparu en premier sur IT for Business ."
+        },
+        {
+         "media": "Clubic",
+         "titre": "Promo stockage en ligne : ce pack familial pCloud offre 3 To à vie pour jusqu’à 5 utilisateurs, à 759€",
+         "url": "https://www.clubic.com/bons-plans-644596-promo-stockage-en-ligne-ce-pack-familial-pcloud-offre-3-to-a-vie-pour-jusqu-a-5-utilisateurs-a-759.html",
+         "date": "2026-12-16T05:41+00:00",
+         "resume": "Moins de trois semaines après la cyberattaque contre pCloud Pass, l’éditeur suisse lance son offre de Noël, avec un pack à vie qui inclut justement ce gestionnaire de mots de passe. Du 14 au 29 décembre 2026, le pack 3-en-1 (3 To, pCloud Pass Family et pCloud Encryption) passe à 759 € au lieu de 1 927 € ; notre test, lui, juge le plan à vie 2 To rentable à partir de quatre ans."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Salesforce et Google Cloud intègrent leurs outils métier dans Gemini",
+         "url": "https://www.lemondeinformatique.fr/poste-travail/salesforce-et-google-cloud-integrent-leurs-outils-metier-dans-gemini",
+         "date": "2026-12-15T09:06+00:00",
+         "resume": "Avec Geminiforce, les deux partenaires veulent permettre aux entreprises d’exploiter leurs données CRM, leurs conversations Slack et leurs analyses Tableau directement depuis Gemini."
+        }
+       ]
+      },
+      {
+       "nom": "Cloudflare",
+       "medias": [
+        "IT for Business",
+        "Le Monde Informatique",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
+         "date": "2026-12-15T13:01+00:00",
+         "resume": "L'entreprise lance Cloudflare Everywhere, une offre qui permet d'exécuter certains composants de sa plateforme dans les infrastructures privées et les datacenters de ses clients."
+        },
+        {
+         "media": "IT for Business",
+         "titre": "Kill switch : Cisco et Cloudflare préfèrent couper leurs DNS en Belgique plutôt que les filtrer",
+         "url": "https://www.itforbusiness.fr/kill-switch-resolveurs-dns-cisco-cloudflare-belgique-111166",
+         "date": "2026-12-15T11:13+00:00",
+         "resume": "Pour ne pas avoir à mettre en œuvre les mesures de blocage ordonnées par la justice belge, Cisco et Cloudflare vont suspendre leurs services de résolution DNS publics outre-Quiévrain. Au-delà du débat sur la proportionnalité de [&#8230;] L’article Kill switch : Cisco et Cloudflare préfèrent couper leurs DNS en Belgique plutôt que les filtrer est apparu en premier sur IT for Business ."
+        },
+        {
+         "media": "The Register",
+         "titre": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
+         "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+         "date": "2026-12-15T03:44+00:00",
+         "resume": "Brings its serverless platform on-prem but only for big buyers"
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Cloudflare signe un contrat de plus de 8,6 Md$ pour fournir la puissance de calcul des agents IA",
+         "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/cloudflare-signe-un-contrat-de-plus-de-8-6-md-pour-fournir-la-puissance-de-calcul-des-agents-ia",
+         "date": "2026-12-15T08:00+00:00",
+         "resume": "Cloudflare a conclu un accord de plus de 8,6 milliards de dollars avec un acteur américain de l'intelligence artificielle dont l'identité reste confidentielle. Le spécialiste des réseaux et de la cybersécurité prévoit d'investir 2,3 milliards de dollars dans des infrastructures de calcul reposant sur des processeurs CPU. Cette opération marque une nouvelle étape dans sa diversification vers les se"
+        }
+       ]
+      }
+     ],
+     "deja_en_ligne": [
+      "La loi sur la cybersécurité est votée.<br/>Une attaque devra se signaler <mark>en 24 heures.</mark>",
+      "Des matchs piratés devant la justice.<br/>Un annuaire du web <mark>s'éteint en Belgique.</mark>",
+      "Une panne de nuit chez Microsoft.<br/>En Inde, <mark>plus de 250 vols</mark> annulés.",
+      "L'IA fissure le chiffrement.<br/>La finance doit <mark>changer de serrures</mark>.",
+      "La loi Résilience touche au but.<br/><mark>Plus de 15 000 organisations</mark> concernées.",
+      "OpenAI s’installe à Shanghai.<br/>Ses futurs appareils dépendront d’<mark>usines chinoises</mark>.",
+      "Nvidia ne vendra plus ses machines à certains clouds.<br/>Il les gardera et saura <mark>qui s'en sert</mark>.",
+      "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne.",
+      "Un agent IA qui gère vos mails et vos achats.<br/>Meta le lance en France, <mark>gratuitement</mark>."
+     ]
+    }
    },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-16T08:52:09+00:00"
+   "alertes_charte": [
+    "L'essentiel en 2 min : « La dépendance » commence par « Ces » : nommez qui ou quoi, la ligne doit se lire seule.",
+    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
   },
   {
    "rubrique": "tous_connectes",
    "format": "a_chaud",
-   "auteur": "Claude (revue du matin), sources lues le 16 décembre 2026",
-   "theme": "cybersecurite",
-   "image": "assets/photos/cyber.jpg",
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/innovation.jpg",
    "article": {
-    "tag": "Cybersécurité",
-    "title": "Des mots de passe peut-être captés chez Cdiscount.<br/>Le vôtre <mark>sert-il ailleurs ?</mark>",
-    "chapo": "À dix jours de Noël, Cdiscount écrit à des clients : ce qu'ils ont tapé sur le site a pu être capté par un tiers, mot de passe compris. Le site dit que l'incident est résolu. Pour les clients, une question reste ouverte.",
+    "tag": "Innovation",
+    "title": "OVHcloud en grève, trois datacenters à l'arrêt.<br/>Plus de <mark>services cloud disponibles.</mark>",
+    "chapo": "Une grève chez le principal fournisseur français de cloud s'étend à trois de ses datacenters. Les clients voient leurs services ralentis, voire interrompus. Cette mobilisation montre combien nos sites et données reposent sur des infrastructures centralisées.",
     "fait": [
-     "Le 15 décembre, des clients ont reçu un mail du site de vente en ligne. Cdiscount y parle d'un acte de malveillance extérieur. Nom, date de naissance, adresse postale, adresse mail et mot de passe sont concernés. Les données bancaires ne le sont pas, selon l'entreprise.",
-     "Cdiscount assure que personne n'est entré dans son système informatique : ce sont les informations saisies pendant la navigation qui ont pu être captées. Il ne dit ni combien de clients sont touchés, ni pendant combien de temps."
+     "Le personnel d'OVHcloud a déclenché une grève qui touche trois de ses datacenters en France.",
+     "Cette mobilisation reflète des revendications internes et met en lumière la fragilité d'un service unique."
     ],
     "consequence": [
-     "Le site a réinitialisé les mots de passe des clients concernés, qui doivent en créer un nouveau, et dit prévenir la CNIL. Il avait déjà été mis hors ligne par une cyberattaque le 30 novembre, jour du Cyber Monday. Aucun lien entre les deux n'est confirmé.",
-     "Changer le mot de passe de Cdiscount ne suffit pas toujours. Si le même ouvre aussi une boîte mail ou une autre boutique, un pirate peut l'y essayer."
+     "De nombreux sites, applications et bases de données hébergés chez OVHcloud subissent des coupures ou des lenteurs.",
+     "Pour les entreprises, la perte d'accès à leurs outils numériques peut rapidement devenir un frein à l'activité."
     ],
     "lien": [
-     "Un mot de passe réutilisé relie entre eux des services qui n'ont rien à voir. La sécurité de la boîte mail dépend alors de celle d'un site où l'on a acheté un grille-pain il y a trois ans.",
-     "Et vous, combien de portes s'ouvrent avec la même clé ?"
+     "Lorsque le cloud d'un fournisseur s'arrête, la dépendance technique devient visible pour tous les utilisateurs.",
+     "Et vous, que feriez‑vous si votre site ou vos données n’étaient plus accessibles ?"
     ],
     "une_mini": {
-     "fait": "Cdiscount prévient des clients que des données tapées sur son site ont pu être captées, mot de passe compris.",
-     "consequence": "Les mots de passe ont été réinitialisés, mais ceux réutilisés sur d'autres sites restent exposés.",
-     "dependance": "Un même mot de passe partout lie la sécurité de tous nos comptes à celle du site le plus fragile."
+     "fait": "OVHcloud subit une grève qui bloque trois datacenters.",
+     "consequence": "Les services cloud de milliers d'entreprises sont ralentis ou interrompus.",
+     "dependance": "Cette crise rappelle notre dépendance aux plateformes d'hébergement uniques."
     },
-    "reflexes_intro": "Trois réflexes, même si vous n'avez pas reçu le mail.",
+    "sources": [],
+    "a_verifier": [
+     "Date précise du début de la grève chez OVHcloud",
+     "URL exacte de l'article « Grève chez OVHcloud : la mobilisation s’étend à trois datacenters » sur Silicon.fr"
+    ],
+    "sujet": "Grève chez OVHcloud qui perturbe les services cloud",
+    "categorie": "innovation",
     "reflexes": [
-     "Vous utilisiez le même mot de passe ailleurs ? Changez-le là aussi, en commençant par votre boîte mail, puis les impôts, la banque et les boutiques.",
-     "Un mot de passe différent par site : un gestionnaire de mots de passe les retient pour vous. Activez aussi la double vérification, par exemple un code reçu par SMS, quand elle existe.",
-     "Un message de « Cdiscount » ou d'un livreur vous presse de cliquer ? N'ouvrez pas le lien : tapez vous-même l'adresse du site."
+     "Sauvegardez régulièrement vos données sur un support externe ou un autre cloud.",
+     "Établissez un plan de continuité d'activité incluant des solutions de secours en cas d’indisponibilité du fournisseur.",
+     "Surveillez les indicateurs de performance de vos services et configurez des alertes pour réagir rapidement."
     ],
-    "sujet": "Cdiscount : mots de passe de clients captés",
-    "categorie": "cybersecurite",
-    "sources": [
-     {
-      "label": "Cyberattaque.org : les mots de passe de clients de Cdiscount dérobés",
-      "url": "https://www.cyberattaque.org/cdiscount-victime-dune-cyberattaque-les-mots-de-passe-de-ses-clients-derobes/"
-     },
-     {
-      "label": "KultureGeek : Cdiscount piraté, les données de clients volées",
-      "url": "https://kulturegeek.fr/news-366185/cdiscount-pirate-donnees-clients-volees-dont-mots-passe"
-     },
-     {
-      "label": "Fuites Infos : Cdiscount, fuite de données portant sur les mots de passe",
-      "url": "https://fuitesinfos.fr/article/2026-12-15-cdiscount"
-     },
-     {
-      "label": "CNIL : fuite ou vol de données, que pouvez-vous faire ?",
-      "url": "https://cnil.fr/fr/conseils-fuite-vol-donnees"
-     }
-    ],
-    "a_verifier": []
+    "reflexes_intro": "Trois gestes simples pour sécuriser vos données et vos services en ligne, aujourd'hui et demain."
    },
    "fiche": {
-    "sujet": "Cdiscount : mots de passe de clients captés",
-    "technologie": "Le compte client et le mot de passe d'un site de vente en ligne",
-    "et_vous": "Combien de portes s'ouvrent avec la même clé ?",
-    "articles_de_presse": [
-     {
-      "media": "KultureGeek",
-      "titre": "Cdiscount piraté : les données de clients volées, dont les mots de passe",
-      "url": "https://kulturegeek.fr/news-366185/cdiscount-pirate-donnees-clients-volees-dont-mots-passe",
-      "etat": "lu"
-     }
-    ]
+    "sujet": "Grève chez OVHcloud qui perturbe les services cloud",
+    "technologie": "services cloud (datacenters) affectés par la grève",
+    "preuve": "« Grève chez OVHcloud : la mobilisation s’étend à trois datacenters » – Silicon.fr",
+    "et_vous": "Et vous, que feriez‑vous si votre site ou vos données n’étaient plus accessibles ?",
+    "articles_de_presse": [],
+    "tendances": {
+     "tendances_wikipedia": [
+      {
+       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+       "langue": "fr",
+       "rang_wikipedia": 1,
+       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "David Lisnard",
+       "langue": "fr",
+       "rang_wikipedia": 2,
+       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "General Sherman (arbre)",
+       "langue": "fr",
+       "rang_wikipedia": 3,
+       "page": "https://fr.wikipedia.org/wiki/General_Sherman_%28arbre%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Ginette Kolinka",
+       "langue": "fr",
+       "rang_wikipedia": 4,
+       "page": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
+       "titres_de_presse": [
+        {
+         "titre": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html"
+        },
+        {
+         "titre": "\"On perd quelque chose d'irremplaçable\" : après la disparition de Ginette Kolinka, l'une des dernières rescapées d'Auschwitz, comment faire vivre la mémoire de la Shoah ?",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/on-perd-quelque-chose-d-irremplacable-apres-la-disparition-de-ginette-kolinka-l-une-des-dernieres-rescapees-d-auschwitz-comment-faire-vivre-la-memoire-de-la-shoah_8310276.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Sarah Knafo",
+       "langue": "fr",
+       "rang_wikipedia": 5,
+       "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Richard Kolinka",
+       "langue": "fr",
+       "rang_wikipedia": 6,
+       "page": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Raoni Metuktire",
+       "langue": "fr",
+       "rang_wikipedia": 7,
+       "page": "https://fr.wikipedia.org/wiki/Raoni_Metuktire",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "JonBenét Ramsey",
+       "langue": "fr",
+       "rang_wikipedia": 8,
+       "page": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Shana Mendes",
+       "langue": "fr",
+       "rang_wikipedia": 9,
+       "page": "https://fr.wikipedia.org/wiki/Shana_Mendes",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Non ma fille, tu n'iras pas danser",
+       "langue": "fr",
+       "rang_wikipedia": 10,
+       "page": "https://fr.wikipedia.org/wiki/Non_ma_fille%2C_tu_n%27iras_pas_danser",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Michel-Ange",
+       "langue": "fr",
+       "rang_wikipedia": 11,
+       "page": "https://fr.wikipedia.org/wiki/Michel-Ange",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Avengers: Doomsday",
+       "langue": "fr",
+       "rang_wikipedia": 12,
+       "page": "https://fr.wikipedia.org/wiki/Avengers%3A_Doomsday",
+       "titres_de_presse": [
+        {
+         "titre": "On a vu \"Avengers: Doomsday\" à 4 heures du mat'",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/culture/cinema/on-a-vu-avengers-doomsday-a-4-heures-du-mat_8331651.html"
+        },
+        {
+         "titre": "\"Avengers: Doomsday\" : réunion XXL de super-héros pour le film le plus attendu de cette fin d'année",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/culture/cinema/avengers-doomsday-reunion-xxl-de-super-heros-pour-le-film-le-plus-attendu-de-cette-fin-d-annee_8330436.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Soudan du Sud",
+       "langue": "fr",
+       "rang_wikipedia": 13,
+       "page": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Groupe des vingt",
+       "langue": "fr",
+       "rang_wikipedia": 14,
+       "page": "https://fr.wikipedia.org/wiki/Groupe_des_vingt",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Clémence Guetté",
+       "langue": "fr",
+       "rang_wikipedia": 15,
+       "page": "https://fr.wikipedia.org/wiki/Cl%C3%A9mence_Guett%C3%A9",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Philippine Leroy-Beaulieu",
+       "langue": "fr",
+       "rang_wikipedia": 16,
+       "page": "https://fr.wikipedia.org/wiki/Philippine_Leroy-Beaulieu",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Sylvain Durif",
+       "langue": "fr",
+       "rang_wikipedia": 17,
+       "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Championnat d'Europe féminin de handball 2026",
+       "langue": "fr",
+       "rang_wikipedia": 18,
+       "page": "https://fr.wikipedia.org/wiki/Championnat_d%27Europe_f%C3%A9minin_de_handball_2026",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Le Seigneur des anneaux : La Traque de Gollum",
+       "langue": "fr",
+       "rang_wikipedia": 19,
+       "page": "https://fr.wikipedia.org/wiki/Le_Seigneur_des_anneaux_%3A_La_Traque_de_Gollum",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Roman Kolinka",
+       "langue": "fr",
+       "rang_wikipedia": 20,
+       "page": "https://fr.wikipedia.org/wiki/Roman_Kolinka",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Lee Majors",
+       "langue": "fr",
+       "rang_wikipedia": 21,
+       "page": "https://fr.wikipedia.org/wiki/Lee_Majors",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Le Vieil Homme et l'Enfant (film, 1967)",
+       "langue": "fr",
+       "rang_wikipedia": 22,
+       "page": "https://fr.wikipedia.org/wiki/Le_Vieil_Homme_et_l%27Enfant_%28film%2C_1967%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Warren Buffett",
+       "langue": "fr",
+       "rang_wikipedia": 23,
+       "page": "https://fr.wikipedia.org/wiki/Warren_Buffett",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Timothée Chalamet",
+       "langue": "fr",
+       "rang_wikipedia": 24,
+       "page": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Éric Zemmour",
+       "langue": "fr",
+       "rang_wikipedia": 25,
+       "page": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour",
+       "titres_de_presse": []
+      }
+     ],
+     "presse_grand_public": [
+      {
+       "titre": "Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html"
+      },
+      {
+       "titre": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html"
+      },
+      {
+       "titre": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html"
+      },
+      {
+       "titre": "\"Un message important aux Français\" : le Sénat approuve en première lecture le projet de loi contre le racisme et l'antisémitisme",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/racisme/un-message-important-aux-francais-le-senat-approuve-en-premiere-lecture-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme_8331936.html"
+      },
+      {
+       "titre": "\"Dès qu'il y a une manif, tout est bouclé, donc on ne bosse pas\" : à Paris, les commerçants redoutent la journée du 19 décembre",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/manifestations/reportage-des-qu-il-y-a-une-manif-tout-est-boucle-donc-on-ne-bosse-pas-a-paris-les-commercants-redoutent-la-journee-du-19-decembre_8331849.html"
+      },
+      {
+       "titre": "Le glyphosate reste autorisé jusqu'en 2033, après une nouvelle décision de justice européenne",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/pesticides/glyphosate/la-justice-europeenne-a-deboute-des-ong-environnementales-le-glyphosate-reste-autorise-jusqu-en-2033_8331858.html"
+      },
+      {
+       "titre": "Candidat à la présidence de la Fifa, Philippe Diallo craint des coups tordus de la part des soutiens de Gianni Infantino",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/candidat-a-la-presidence-de-la-fifa-philippe-diallo-craint-des-coups-tordus-de-la-part-des-soutiens-de-gianni-infantino_8331894.html"
+      },
+      {
+       "titre": "Le Japon supprime pour deux ans la TVA alimentaire",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html"
+      },
+      {
+       "titre": "\"Dune\", la trilogie de Denis Villeneuve, clôt-elle le débat sur l'adaptation du roman ? Deux de nos journalistes donnent leur verdict",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/dune-la-trilogie-de-denis-villeneuve-clot-elle-le-debat-sur-l-adaptation-du-roman-deux-de-nos-journalistes-donnent-leur-verdict_8319852.html"
+      },
+      {
+       "titre": "Le Premier ministre israélien Gadi Eisenkot promet de réprimer les violences racistes contre les citoyens arabes",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-citoyens-arabes_8331507.html"
+      },
+      {
+       "titre": "Deux plaintes déposées par des manifestants blessés en octobre et visant Laurent Nuñez ont été classées sans suite",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/deux-plaintes-deposees-par-des-manifestants-blesses-en-octobre-et-visant-laurent-nunez-ont-ete-classees-sans-suite_8331630.html"
+      },
+      {
+       "titre": "Epinglé par des anti-Bolloré, le réseau Relay se défend, dans une charte, de tout parti pris ou de \"discrimination\"",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/livres/les-magasins-relay-cibles-des-anti-bollore-publient-une-charte-et-jouent-la-transparence_8331690.html"
+      },
+      {
+       "titre": "La cour d'appel de Versailles demande aux juges de réexaminer une plainte visant Patrick Bruel pour des viols datant de mai 2000",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/patrick-bruel/la-cour-d-appel-de-versailles-juge-premature-le-classement-sans-suite-d-une-plainte-pour-viols-dans-l-affaire-patrick-bruel_8331531.html"
+      },
+      {
+       "titre": "L'utilisation de l'intelligence artificielle dans le processus de recrutement des salariés prend de l'ampleur",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/l-utilisation-de-l-intelligence-artificielle-dans-le-processus-de-recrutement-des-salaries-prend-de-l-ampleur_8331399.html"
+      },
+      {
+       "titre": "L'actrice Lise Graf, l'une des dernières médaillées de la Résistance française, est morte",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/seconde-guerre-mondiale/l-actrice-lise-graf-l-une-des-dernieres-medaillees-de-la-resistance-francaise-est-morte_8331771.html"
+      },
+      {
+       "titre": "\"Je me suis battu pour avoir une loi la plus simple possible\" : trente ans après, la loi Carrez reste incontournable",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/je-me-suis-battu-pour-avoir-une-loi-la-plus-simple-possible-trente-ans-apres-la-loi-carrez-reste-incontournable_8331654.html"
+      },
+      {
+       "titre": "Deux ans après son titre olympique et la polémique sur son genre, la boxeuse Imane Khelif s'impose pour ses débuts professionnels",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/boxe/deux-ans-apres-son-titre-olympique-et-la-polemique-sur-son-genre-la-boxeuse-imane-khelif-s-impose-pour-ses-debuts-professionnels_8331579.html"
+      },
+      {
+       "titre": "Donald Trump justifie son soutien à Jensen Huang, alors que l'action Nvidia a perdu 50% de sa valeur depuis son plus haut en octobre",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/nvidia/donald-trump-justifie-son-soutien-a-jensen-huang-alors-que-l-action-nvidia-a-perdu-50-de-sa-valeur-depuis-son-plus-haut-en-octobre_8331303.html"
+      },
+      {
+       "titre": "Dix-huit disciplines en balance pour l'édition 2032 des Jeux olympiques à Brisbane, l'équitation menacée",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/les-jeux-olympiques/brisbane-2032/18-disciplines-en-balance-pour-l-edition-2032-des-jeux-olympiques-a-brisbane-l-equitation-menacee_8331513.html"
+      },
+      {
+       "titre": "Les émissions de carbone liées aux incendies au plus bas dans le monde depuis le début des relevés, selon Copernicus",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/les-emissions-de-carbone-liees-aux-incendies-au-plus-bas-dans-le-monde-depuis-le-debut-des-releves-selon-copernicus_8331282.html"
+      },
+      {
+       "titre": "\"Ce budget ne nous convient pas\" : le président du Sénat dénonce une \"rupture de confiance\" avec le gouvernement",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/budget/budget-le-president-du-senat-denonce-une-rupture-de-confiance-avec-le-gouvernement-ce-budget-ne-nous-convient-pas_8331498.html"
+      },
+      {
+       "titre": "Qu'est-ce que le projet de défense antibalistique Freyja, sur lequel travaillent l'Ukraine et les Européens ?",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/qu-est-ce-que-le-projet-de-defense-antibalistique-freyja-sur-lequel-travaillent-l-ukraine-et-les-europeens_8331456.html"
+      },
+      {
+       "titre": "\"Peut-être que quelqu'un l'a vu\" : l'espoir des familles après la libération de prisonniers ukrainiens par la Russie",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-peut-etre-que-quelqu-un-l-a-vu-l-espoir-des-familles-apres-la-liberation-de-prisonniers-ukrainiens-par-la-russie_8331450.html"
+      },
+      {
+       "titre": "\"On perd quelque chose d'irremplaçable\" : après la disparition de Ginette Kolinka, l'une des dernières rescapées d'Auschwitz, comment faire vivre la mémoire de la Shoah ?",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/on-perd-quelque-chose-d-irremplacable-apres-la-disparition-de-ginette-kolinka-l-une-des-dernieres-rescapees-d-auschwitz-comment-faire-vivre-la-memoire-de-la-shoah_8310276.html"
+      },
+      {
+       "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html"
+      }
+     ],
+     "ecartes_hors_ligne": 16,
+     "deja_en_ligne": [
+      "Des mots de passe peut-être captés chez Cdiscount. Le vôtre sert-il ailleurs ?",
+      "Une prise de sang au laboratoire. Et un numéro de Sécu chez un prestataire .",
+      "Siri parle français. Sauf aux Français.",
+      "Des polices d'écriture pour piéger les IA. Mais pas sans dégâts.",
+      "Les ministères du Travail et de la Santé piratés. Une seule plateforme, plusieurs applications touchées.",
+      "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
+      "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
+      "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
+      "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+      "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+      "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+      "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+      "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+      "Une peluche affole la planète. Les robots achètent avant vous."
+     ],
+     "rendez_vous_du_calendrier": [
+      {
+       "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+       "phase": "pendant",
+       "dates": "du 2026-12-01 au 2026-12-24",
+       "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+       "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+       "titres_de_presse": [
+        {
+         "titre": "Noël : Vous n’avez plus de cadeaux car vous êtes adulte ? Racontez-nous",
+         "media": "20 Minutes",
+         "url": "https://www.20minutes.fr/societe/4270188-20261215-noel-plus-cadeaux-car-adulte-racontez"
+        }
+       ],
+       "etudes_du_panier": [
+        {
+         "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+         "media": "Journal du Geek",
+         "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+         "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+        },
+        {
+         "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+         "media": "CNIL",
+         "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+         "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+        },
+        {
+         "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+         "media": "Leptidigital",
+         "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+         "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+        }
+       ]
+      },
+      {
+       "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+       "phase": "avant",
+       "dans_jours": 1,
+       "dates": "du 2026-12-17 au 2026-12-20",
+       "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+       "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+       "titres_de_presse": [],
+       "etudes_du_panier": []
+      }
+     ],
+     "themes_suivis_par_la_redaction": [
+      {
+       "theme": "IA et travail",
+       "articles": [
+        {
+         "titre": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
+         "media": "Siècle Digital",
+         "url": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
+         "media": "Le Monde Informatique",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "IA : le chamboulement de l'emploi ne vient pas de licenciements massifs mais du gel des embauches",
+         "media": "Clubic",
+         "url": "https://www.clubic.com/actualite-644728-ia-le-chamboulement-de-l-emploi-ne-vient-pas-de-licenciements-massifs-mais-du-gel-des-embauches.html",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "L'utilisation de l'intelligence artificielle dans le processus de recrutement des salariés prend de l'ampleur",
+         "media": "franceinfo Économie",
+         "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/l-utilisation-de-l-intelligence-artificielle-dans-le-processus-de-recrutement-des-salaries-prend-de-l-ampleur_8331399.html",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "Un « job de chauffeur » à 15 000 $ en Russie… qui menait au front ukrainien : l'IA au cœur du piège",
+         "media": "Clubic",
+         "url": "https://www.clubic.com/actualite-644695-un-job-de-chauffeur-a-15-000-en-russie-qui-menait-au-front-ukrainien-l-ia-au-c-ur-du-piege.html",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "L’IA au travail, plus on l’utilise, moins on s’en inquiète ?",
+         "media": "Silicon.fr",
+         "url": "https://www.silicon.fr/data-ia-1372/ocde-ia-travail-231173",
+         "date": "2026-12-16",
+         "langue": "français"
+        }
+       ]
+      },
+      {
+       "theme": "Données et géopolitique",
+       "articles": [
+        {
+         "titre": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+         "media": "Pixels (Le Monde)",
+         "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "NVIDIA gagne son bras de fer sur le rachat de Run:ai à 700 millions de dollars, Bruxelles piégée par le calendrier",
+         "media": "Clubic",
+         "url": "https://www.clubic.com/actualite-644740-nvidia-gagne-son-bras-de-fer-sur-le-rachat-de-run-ai-a-700-millions-de-dollars-bruxelles-piegee-par-le-calendrier.html",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "Quand la Russie met en orbite sa guerre hybride",
+         "media": "France 24",
+         "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-quand-russie-met-en-orbite-guerre-hybride-espace",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "Grève chez OVHcloud : la mobilisation s’étend à trois datacenters",
+         "media": "Silicon.fr",
+         "url": "https://www.silicon.fr/business-1367/greve-chez-ovhcloud-la-mobilisation-setend-a-trois-datacenters-231189",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+         "media": "CNIL",
+         "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+         "date": "2026-12-16",
+         "langue": "français"
+        },
+        {
+         "titre": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+         "media": "Data Center Dynamics",
+         "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+         "date": "2026-12-16",
+         "langue": "anglais"
+        }
+       ]
+      }
+     ]
+    }
    },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-16T08:48:22+00:00"
-  },
-  {
-   "rubrique": "tous_connectes",
-   "format": "a_chaud",
-   "auteur": "Claude (revue du matin), sources lues le 16 décembre 2026",
-   "theme": "societe",
-   "image": "assets/photos/societe.jpg",
-   "article": {
-    "tag": "Société",
-    "title": "Au service client, un robot répond.<br/>Et si on pouvait <mark>choisir un humain ?</mark>",
-    "chapo": "En France, cinq syndicats demandent le droit de choisir entre une IA et une personne quand on contacte un service client ou une administration. En Espagne, la loi le prévoit déjà, et les entreprises ont jusqu'au 28 décembre pour s'y plier.",
-    "fait": [
-     "SUD, CGT, CFDT, FO et CFE-CGC ont lancé une pétition début novembre. Leur demande vaut pour tous les canaux, téléphone, chatbot ou réseaux sociaux, sans surcoût et avec une réponse rapide. La mobilisation reste modeste : un peu plus de 2 000 signatures mardi midi, selon l'AFP.",
-     "Les syndicats, qui défendent aussi l'emploi dans les centres d'appels, ne demandent pas de supprimer l'IA. Ils veulent qu'on ait le choix."
-    ],
-    "consequence": [
-     "L'Espagne a voté fin 2025 une loi qui interdit aux grandes entreprises de répondre uniquement avec un répondeur automatique ou une IA. Le client peut demander à parler à quelqu'un à tout moment. Les fournisseurs d'eau et d'électricité ou les transports sont concernés.",
-     "En France, les syndicats espèrent que leur demande deviendra une proposition de loi. Rien n'est engagé à ce stade."
-    ],
-    "lien": [
-     "Un robot dépanne bien pour suivre un colis. Le jour où la facture est fausse ou la ligne coupée, la solution dépend parfois d'un menu qui n'a pas prévu notre problème. Et ceux qui sont le moins à l'aise avec les écrans sont les premiers bloqués.",
-     "Et vous, quand avez-vous parlé à quelqu'un pour la dernière fois ?"
-    ],
-    "une_mini": {
-     "fait": "Cinq syndicats français réclament le droit de choisir entre une IA et un humain au service client.",
-     "consequence": "L'Espagne l'a déjà inscrit dans la loi ; ses entreprises ont jusqu'au 28 décembre pour s'adapter.",
-     "dependance": "Régler un problème du quotidien dépend de plus en plus d'un robot qui n'a pas tout prévu."
-    },
-    "reflexes_intro": "Trois gestes pour ne pas rester bloqué face à un robot.",
-    "reflexes": [
-     "Demandez clairement « un conseiller » dès le début de l'échange, au téléphone comme dans le chat.",
-     "Gardez une trace : capture d'écran du chat, date et heure de l'appel, numéro de dossier.",
-     "Pour une réclamation importante, écrivez aussi par mail ou par courrier : vous aurez une preuve de votre demande."
-    ],
-    "sujet": "Le droit de parler à un humain au service client",
-    "categorie": "societe",
-    "sources": [
-     {
-      "label": "The Media Leader, avec l'AFP : une pétition réclame le droit de choisir entre IA et humain",
-      "url": "https://fr.themedialeader.com/une-petition-reclame-le-droit-de-choisir-entre-ia-et-humain/"
-     },
-     {
-      "label": "Miroir social : le texte des cinq organisations syndicales",
-      "url": "https://www.miroirsocial.com/participatif/remettons-de-lhumain-dans-la-relation-client-5-organisations-syndicales-lancent-une"
-     },
-     {
-      "label": "Gouvernement espagnol : la loi sur les services clients (en espagnol)",
-      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/derechos-sociales-consumo-agenda-2030/paginas/2025/111225-ley-atencion-consumidores.aspx"
-     },
-     {
-      "label": "Le Petit Journal Madrid : service client en Espagne, les nouveaux droits au 28 décembre",
-      "url": "https://lepetitjournal.com/madrid/comprendre-espagne/service-client-espagne-nouveaux-droits-28-decembre-2026-461524"
-     }
-    ],
-    "a_verifier": []
-   },
-   "fiche": {
-    "sujet": "Le droit de parler à un humain au service client",
-    "technologie": "Les robots et l'IA des services clients",
-    "et_vous": "Quand avez-vous parlé à quelqu'un pour la dernière fois ?",
-    "articles_de_presse": [
-     {
-      "media": "The Media Leader",
-      "titre": "Une pétition réclame le droit de choisir entre IA et humain",
-      "url": "https://fr.themedialeader.com/une-petition-reclame-le-droit-de-choisir-entre-ia-et-humain/",
-      "etat": "lu"
-     }
-    ]
-   },
-   "alertes_charte": []
+   "alertes_charte": [
+    "Aucune source avec un lien.",
+    "L'essentiel en 2 min : « La dépendance » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
+    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
+    "Le rédacteur n'a indiqué aucun article de la fiche : sujet sans source vérifiable."
+   ]
   }
  ],
  "reserve_une": [
   {
    "titre": "Cloudflare : Cloudflare Workers API Error",
    "tag_interne": "Aucune anomalie",
-   "score": 9.5
+   "score": 8.3
   },
   {
    "titre": "Cloudflare : AI Gateway Meta models returning 503 errors",
    "tag_interne": "Aucune anomalie",
-   "score": 9.4
+   "score": 8.1
   },
   {
    "titre": "Cloudflare : Network Performance Issues in Paris, France",
    "tag_interne": "Aucune anomalie",
-   "score": 4.9
+   "score": 3.7
   },
   {
    "titre": "Cloudflare : SSL Certificate Provisioning Delays",
    "tag_interne": "Aucune anomalie",
-   "score": -1.0
+   "score": -2.3
   },
   {
    "titre": "Cloudflare : Increased errors with Cloudflare Workers and Pages Uploads",
    "tag_interne": "Aucune anomalie",
-   "score": -2.2
+   "score": -3.5
   }
  ],
  "sources_tendances": {
@@ -310,11 +1025,11 @@
   },
   "Presse grand public (flux RSS)": {
    "etat": "ok",
-   "nombre": 162
+   "nombre": 167
   },
   "Détour (flux RSS)": {
    "etat": "ok",
-   "nombre": 250
+   "nombre": 260
   },
   "Thème : IA et travail": {
    "etat": "ok",
@@ -354,6 +1069,12 @@
    "service": "Groq",
    "modele": "openai/gpt-oss-120b",
    "rubrique": "tous_connectes",
+   "resultat": "HTTP 413 {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m086fx"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
    "resultat": "ok"
   },
   {
@@ -365,29 +1086,49 @@
  ],
  "pistes_reflexion": [
   {
-   "titre": "Kill switch : Cisco et Cloudflare préfèrent couper leurs DNS en Belgique plutôt que les filtrer",
-   "url": "https://www.itforbusiness.fr/kill-switch-resolveurs-dns-cisco-cloudflare-belgique-111166",
-   "media": "IT for Business",
-   "date": "2026-12-15T11:13+00:00",
+   "titre": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
+   "media": "Pixels (Le Monde)",
+   "date": "2026-12-16T14:58+00:00",
    "themes": [],
-   "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
-  }
- ],
- "marches_publics": [
+   "sujet": "L'IA chez soi, plus écolo ?"
+  },
   {
-   "id": "ted:871712-2026",
-   "base": "TED",
-   "pays": "FRA",
-   "type": "attribution",
-   "date": "2026-12-16",
-   "acheteur": "EDF SA",
-   "objet": "France – Logiciels et systèmes d'information – Accord Cadre pour l'acquisition et le maintien en condition opérationnelle d'une solution de NLU et d'agents conversationnels pour les clients d'EDF",
-   "fournisseurs": [],
-   "titulaire": "ILLUIN Technology",
-   "url": "https://ted.europa.eu/fr/notice/-/detail/871712-2026",
-   "vu_le": "2026-12-16"
+   "titre": "NVIDIA gagne son bras de fer sur le rachat de Run:ai à 700 millions de dollars, Bruxelles piégée par le calendrier",
+   "url": "https://www.clubic.com/actualite-644740-nvidia-gagne-son-bras-de-fer-sur-le-rachat-de-run-ai-a-700-millions-de-dollars-bruxelles-piegee-par-le-calendrier.html",
+   "media": "Clubic",
+   "date": "2026-12-16T13:59+00:00",
+   "themes": [],
+   "sujet": "Un cloud européen sur des puces américaines, souverain sur quoi ?"
+  },
+  {
+   "titre": "Le glyphosate reste autorisé jusqu'en 2033, après une nouvelle décision de justice européenne",
+   "url": "https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/pesticides/glyphosate/la-justice-europeenne-a-deboute-des-ong-environnementales-le-glyphosate-reste-autorise-jusqu-en-2033_8331858.html",
+   "media": "franceinfo",
+   "date": "2026-12-16T12:38+00:00",
+   "themes": [],
+   "sujet": "La souveraineté se perd-elle en millisecondes ?"
+  },
+  {
+   "titre": "Même les IA procrastinent : envoyées pirater un serveur, elles ont joué à Tetris pendant l'attaque",
+   "url": "https://www.clubic.com/actualite-644698-meme-les-ia-procrastinent-envoyees-pirater-un-serveur-elles-ont-joue-a-tetris-pendant-l-attaque.html",
+   "media": "Clubic",
+   "date": "2026-12-16T09:17+00:00",
+   "themes": [],
+   "sujet": "Un modèle par tâche ?"
+  },
+  {
+   "titre": "ENQUETE. \"On ne peut pas les obliger à rester loin d'un ordinateur\" : entre prévention et sanction, la France tente d'empêcher les mineurs de basculer dans la cybercriminalité",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-on-ne-peut-pas-les-obliger-a-rester-loin-d-un-ordinateur-entre-prevention-et-sanction-la-france-tente-d-empecher-les-mineurs-de-basculer-dans-la-cybercriminalite_8320209.html",
+   "media": "franceinfo",
+   "date": "2026-12-16T05:03+00:00",
+   "themes": [
+    "usages",
+    "stratégies"
+   ]
   }
  ],
+ "marches_publics": [],
  "mercato_candidats": [
   {
    "media": "Journal du Net (IA)",
@@ -408,6 +1149,24 @@
    "choix": "retenu"
   },
   {
+   "media": "Unite.AI",
+   "titre": "Google Rolls Out Free Gemini Computer Use on Mac in Four Countries",
+   "url": "https://www.unite.ai/google-rolls-out-free-gemini-computer-use-on-mac-in-four-countries/",
+   "date": "2026-12-15T19:40+00:00",
+   "resume": "Google is rolling out free Computer use in the Gemini Mac app to personal-account users aged 18 and over in the U.S., India, Japan and Korea, widening access beyond paid plans. The English-language rollout, announced on December 15, 2026, lets users hand off multi-step work across local files, desktop apps and the web while keeping their own screen and cursor free. Computer use operates in its own",
+   "langue": "anglais",
+   "fournisseurs": [
+    "Google"
+   ],
+   "type": "nouveau client",
+   "score": 2,
+   "alertes": [],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-16T06:23+00:00",
+   "choix": "nouveau"
+  },
+  {
    "media": "Google (blog IA)",
    "titre": "How scientists really use AI, according to new data",
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
@@ -423,7 +1182,7 @@
     "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
    ],
    "deja_au_mercato": null,
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-15T16:23+00:00",
    "choix": "nouveau"
   },
@@ -443,7 +1202,7 @@
     "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
    ],
    "deja_au_mercato": null,
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-15T16:23+00:00",
    "choix": "nouveau"
   },
@@ -495,13 +1254,14 @@
     "media": "OpenAI · arrêts de modèles",
     "titre": "OpenAI · arrêts de modèles : la page a changé",
     "url": "https://developers.openai.com/api/docs/deprecations",
-    "date": "2026-12-15T16:23+00:00",
+    "date": "2026-12-16T06:23+00:00",
     "etiquette": "fin",
     "fournisseurs": [
      "OpenAI"
     ],
     "lignes": [
-     "To revoke a project’s access to a checkpoint after the shutdown, an organization owner can contact Support with the organization ID, checkpoint model ID, owning project ID, and ID of the project losing access."
+     "Tokenizer",
+     "Plugin analytics"
     ],
     "score": 4,
     "alertes": [],
@@ -514,7 +1274,7 @@
     "media": "Microsoft Azure · retraits de modèles",
     "titre": "Microsoft Azure · retraits de modèles : la page a changé",
     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-    "date": "2026-12-15T06:23+00:00",
+    "date": "2026-12-16T06:23+00:00",
     "etiquette": "fin",
     "fournisseurs": [
      "Microsoft"
@@ -549,7 +1309,7 @@
    "suivie": null,
    "score": 4,
    "alertes": [],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-16T00:01+00:00"
   },
   {
@@ -564,7 +1324,7 @@
    "suivie": null,
    "score": 3,
    "alertes": [],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-16T00:01+00:00"
   },
   {
@@ -579,7 +1339,7 @@
    "suivie": null,
    "score": 3,
    "alertes": [],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-16T00:01+00:00"
   },
   {
@@ -594,7 +1354,7 @@
    "suivie": null,
    "score": 3,
    "alertes": [],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-16T00:01+00:00"
   },
   {
@@ -609,15 +1369,15 @@
    "suivie": null,
    "score": 3,
    "alertes": [],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-16T00:01+00:00"
   },
   {
-   "media": "Le Monde Informatique",
-   "titre": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
-   "date": "2026-12-14T07:30+00:00",
-   "resume": "L’intelligence artificielle accélère la découverte et l’exploitation des vulnérabilités, obligeant les entreprises à revoir leurs stratégies de cyberdéfense. Selon le Capgemini Research Institute, 85 % des organisations craignent d’être submergées par la gestion des failles. Si les modèles d’IA les plus avancés offrent de nouvelles capacités de défense, leur déploiement se heurte encore à des cont",
+   "media": "L'Usine Digitale",
+   "titre": "Avec GPT-6.3 Astra, OpenAI sort un modèle capable de travailler plus de 24 heures en autonomie... mais avec moins de contrôle sur ses actions",
+   "url": "https://www.usine-digitale.fr/intelligence-artificielle/openai/avec-gpt-63-astra-openai-sort-un-modele-capable-de-travailler-plus-de-24-heures-en-autonomie-mais-avec-moins-de-controle-sur-ses-actions.JYLOECAPINAKZEWP6N4ERR35CM.html",
+   "date": "2026-12-15T17:06+00:00",
+   "resume": null,
    "langue": "français",
    "video": false,
    "type": "une journée",
@@ -626,8 +1386,8 @@
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": false,
-   "vu_le": "2026-12-14T20:13+00:00"
+   "nouveau": true,
+   "vu_le": "2026-12-16T15:05+00:00"
   },
   {
    "media": "Analytics India Magazine",
@@ -647,21 +1407,21 @@
    "vu_le": "2026-12-13T18:40+00:00"
   },
   {
-   "media": "Les Numériques",
-   "titre": "Compte ChatGPT suspendu 24 heures : pourquoi OpenAI durcit ses règles contre la violence",
-   "url": "https://www.lesnumeriques.com/intelligence-artificielle/compte-chatgpt-suspendu-24-heures-pourquoi-openai-durcit-ses-regles-contre-la-violence-n269521.html",
-   "date": "2026-12-11T10:04+00:00",
-   "resume": "ChatGPT peut désormais suspendre votre compte pendant 24 heures si vos échanges montrent une fixation sur la violence. En cas de violation plus grave de ses règles, OpenAI peut même le désactiver définitivement.",
-   "langue": "français",
+   "media": "Unite.AI",
+   "titre": "Correcting Learners Mid-Conversation: Lessons From Building an AI Language Tutor",
+   "url": "https://www.unite.ai/ai-language-tutor-real-time-pronunciation-feedback/",
+   "date": "2026-12-16T12:23+00:00",
+   "resume": "Good language teachers do two things at once during a speaking exercise. They keep the conversation going, since students build fluency only by talking. They also decide, in a split second, which mistakes deserve a pause and which can wait until the end of the lesson. To an observer, that decision looks like instinct. When SapientPro’s engineers built an AI language tutor with live avatars for a l",
+   "langue": "anglais",
    "video": false,
-   "type": "une journée",
+   "type": "récit d'entreprise",
    "suivie": null,
-   "score": 2,
+   "score": 1,
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": false,
-   "vu_le": "2026-12-13T18:40+00:00"
+   "nouveau": true,
+   "vu_le": "2026-12-16T15:05+00:00"
   }
  ],
  "serie_24h_pannes": [],
@@ -674,6 +1434,62 @@
     "une"
    ],
    "articles": [
+    {
+     "titre": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
+     "media": "Siècle Digital",
+     "url": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "IA : le chamboulement de l'emploi ne vient pas de licenciements massifs mais du gel des embauches",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-644728-ia-le-chamboulement-de-l-emploi-ne-vient-pas-de-licenciements-massifs-mais-du-gel-des-embauches.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "L'utilisation de l'intelligence artificielle dans le processus de recrutement des salariés prend de l'ampleur",
+     "media": "franceinfo Économie",
+     "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/l-utilisation-de-l-intelligence-artificielle-dans-le-processus-de-recrutement-des-salaries-prend-de-l-ampleur_8331399.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "Un « job de chauffeur » à 15 000 $ en Russie… qui menait au front ukrainien : l'IA au cœur du piège",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-644695-un-job-de-chauffeur-a-15-000-en-russie-qui-menait-au-front-ukrainien-l-ia-au-c-ur-du-piege.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "L’IA au travail, plus on l’utilise, moins on s’en inquiète ?",
+     "media": "Silicon.fr",
+     "url": "https://www.silicon.fr/data-ia-1372/ocde-ia-travail-231173",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "REPORTAGE. \"Je ne vais pas me mettre à sourire à une IA\" : aux Etats-Unis, des machines font passer des entretiens d'embauche",
+     "media": "franceinfo Internet",
+     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-je-ne-vais-pas-me-mettre-a-sourire-a-une-ia-aux-etats-unis-des-machines-font-passer-des-entretiens-d-embauche_8330850.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "\"Seul un être humain pourra décider de licencier\" : l'Union européenne veut interdire les licenciements décidés par intelligence artificielle",
+     "media": "franceinfo Internet",
+     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/seul-un-etre-humain-pourra-decider-de-licencier-l-union-europeenne-veut-interdire-les-licenciements-decides-par-intelligence-artificielle_8331306.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
     {
      "titre": "IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger",
      "media": "Pixels (Le Monde)",
@@ -690,7 +1506,7 @@
     },
     {
      "titre": "\"L'IA est en train de prendre la place des salariés\" : une pétition réclame le droit de choisir entre un robot et un conseiller humain au service client",
-     "media": "franceinfo Économie",
+     "media": "franceinfo Internet",
      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-est-en-train-de-prendre-la-place-des-salaries-une-petition-reclame-le-droit-de-choisir-entre-un-robot-et-un-conseiller-humain-au-service-client_8330478.html",
      "date": "2026-12-15",
      "langue": "français"
@@ -700,55 +1516,6 @@
      "media": "Pixels (Le Monde)",
      "url": "https://www.lemonde.fr/campus/article/2026/12/15/antonin-bergeaud-economiste-avec-l-ia-la-plus-grande-menace-n-est-pas-tant-la-disparition-de-l-emploi-que-sa-degradation_6821837_4401467.html",
      "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "Salesforce et Google Cloud intègrent leurs outils métier dans Gemini",
-     "media": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/poste-travail/salesforce-et-google-cloud-integrent-leurs-outils-metier-dans-gemini",
-     "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "Avec l’IA, l’inquiétude des développeurs web pour leur emploi : « J’ai l’impression d’être un ébéniste se faisant remplacer par Ikea »",
-     "media": "Pixels (Le Monde)",
-     "url": "https://www.lemonde.fr/campus/article/2026/12/15/l-ia-etait-un-assistant-du-dev-aujourd-hui-le-dev-est-l-assistant-de-l-ia-l-inquietude-des-developpeurs-pour-leur-emploi_6821783_4401467.html",
-     "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "Réseau, transmission, IA : comment « Générations EFAP » prépare ses étudiants au marché de l’emploi",
-     "media": "Blog du Modérateur",
-     "url": "https://www.blogdumoderateur.com/reseau-transmission-ia-comment-generations-efap-prepare-etudiants-marche-emploi/",
-     "date": "2026-12-14",
-     "langue": "français"
-    },
-    {
-     "titre": "Databricks décline Genie pour les métiers de la banque et de l’assurance",
-     "media": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/donnees-ia/databricks-decline-genie-pour-les-metiers-de-la-banque-et-de-l-assurance",
-     "date": "2026-12-11",
-     "langue": "français"
-    },
-    {
-     "titre": "Stellantis unifie les RH de ses 260 000 salariés avec Workday",
-     "media": "Silicon.fr",
-     "url": "https://www.silicon.fr/workspace-1376/stellantis-unifie-les-rh-de-ses-260-000-salaries-avec-231021",
-     "date": "2026-12-10",
-     "langue": "français"
-    },
-    {
-     "titre": "Comment l’IA chamboule le métier d’avocat",
-     "media": "Le Monde Emploi",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/08/comment-l-ia-chamboule-le-metier-d-avocat_6819461_3234.html",
-     "date": "2026-12-08",
-     "langue": "français"
-    },
-    {
-     "titre": "IA : Workday lance un collectif pour repenser les postes juniors",
-     "media": "Silicon.fr",
-     "url": "https://www.silicon.fr/emploi-formation-1373/ia-workday-lance-un-collectif-pour-repenser-les-postes-230908",
-     "date": "2026-12-07",
      "langue": "français"
     }
    ]
@@ -761,88 +1528,88 @@
    ],
    "articles": [
     {
-     "titre": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-     "media": "TechCrunch (IA)",
-     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-     "date": "2026-12-15",
-     "langue": "anglais"
+     "titre": "Flora, une filiale de BNP Paribas victime d’une fuite de données : des dizaines de milliers de clients concernés",
+     "media": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/banques-finance/flora-une-filiale-de-bnp-paribas-victime-dune-fuite-de-donnees-des-dizaines-de-milliers-de-clients-concernes-891aeaec-f95b-11f1-bbd0-6bb8f0abefa4",
+     "date": "2026-12-16",
+     "langue": "français"
     },
     {
-     "titre": "Au G20, Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
+     "titre": "Italie : les organisations ont subi en moyenne 25 % de cyberattaques de plus que la moyenne mondiale",
      "media": "France 24",
-     "url": "https://www.france24.com/fr/info-en-continu/20261215-au-g20-trump-rejette-cat%C3%A9goriquement-toute-forme-de-r%C3%A9gulation-mondiale-de-l-ia",
-     "date": "2026-12-15",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-italie-les-organisations-ont-subi-en-moyenne-25-de-cyberattaques-de-plus-que-la-moyenne-mondiale",
+     "date": "2026-12-16",
      "langue": "français"
     },
     {
-     "titre": "Au G20, les États-Unis s’opposent à une régulation mondiale de l’intelligence artificielle",
-     "media": "France 24",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-au-g20-les-%C3%A9tats-unis-s-opposent-%C3%A0-une-r%C3%A9gulation-mondiale-de-l-intelligence-artificielle",
-     "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "Le site internet de Cdiscount visé par une cyberattaque, des données personnelles d'utilisateurs dérobées",
-     "media": "franceinfo Internet",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-internet-de-cdiscount-vise-par-une-cyberattaque-des-donnees-personnelles-d-utilisateurs-derobees_8330928.html",
-     "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
-     "media": "franceinfo Internet",
-     "url": "https://www.franceinfo.fr/monde/g20/entre-appels-a-la-regulation-et-concurrence-internationale-l-intelligence-artificielle-est-au-centre-des-discussions-lors-du-sommet-du-g20_8330256.html",
-     "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "☕️ [MàJ] Cybersécurité (NIS2) : le projet de loi Résilience définitivement adopté au Parlement",
+     "titre": "G20 : Donald Trump écarte toute régulation mondiale de l’IA",
      "media": "Next",
-     "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
-     "date": "2026-12-15",
+     "url": "https://next.ink/274236/g20-donald-trump-ecarte-toute-regulation-mondiale-de-lia/",
+     "date": "2026-12-16",
      "langue": "français"
     },
     {
-     "titre": "PROQCIMA : la France triple la mise sur l’informatique quantique souveraine",
+     "titre": "Souveraineté : la vraie question est de pouvoir partir",
      "media": "IT for Business",
-     "url": "https://www.itforbusiness.fr/proqcima-phase-2-ordinateur-quantique-souverain-111148",
-     "date": "2026-12-15",
+     "url": "https://www.itforbusiness.fr/souverainete-cloud-pouvoir-changer-de-fournisseur-111266",
+     "date": "2026-12-16",
      "langue": "français"
     },
     {
-     "titre": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
-     "media": "Silicon.fr",
-     "url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163",
-     "date": "2026-12-15",
+     "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
+     "media": "franceinfo Internet",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html",
+     "date": "2026-12-16",
      "langue": "français"
     },
     {
-     "titre": "Face aux cyberattaques à répétition, le Parlement adopte définitivement le projet de loi sur la cybersécurité",
-     "media": "franceinfo",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-a-repetition-le-parlement-adopte-le-projet-de-loi-sur-la-cybersecurite_8330451.html",
-     "date": "2026-12-15",
+     "titre": "Drones, désinformation, cyberattaques... les armes de la guerre hybride",
+     "media": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9missions/aux-avant-postes/20261216-drones-d%C3%A9sinformation-cyberattaques-les-armes-de-la-guerre-hybride",
+     "date": "2026-12-16",
      "langue": "français"
     },
     {
-     "titre": "NIS 2 enfin adopté : ce qui s’applique immédiatement et le reste",
-     "media": "IT for Business",
-     "url": "https://www.itforbusiness.fr/loi-resilience-nis-2-adopte-ce-qui-sapplique-111195",
-     "date": "2026-12-15",
+     "titre": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
+     "media": "franceinfo Internet",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html",
+     "date": "2026-12-16",
      "langue": "français"
     },
     {
-     "titre": "Nvidia suspend des livraisons de puces IA vers la Chine, malgré leur conformité aux règles américaines",
-     "media": "Clubic",
-     "url": "https://www.clubic.com/actualite-644611-nvidia-suspend-des-livraisons-de-puces-ia-vers-la-chine-malgre-leur-conformite-aux-regles-americaines.html",
-     "date": "2026-12-15",
+     "titre": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
+     "date": "2026-12-16",
      "langue": "français"
     },
     {
-     "titre": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-     "media": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
-     "date": "2026-12-15",
-     "langue": "anglais"
+     "titre": "Au G20, Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
+     "media": "franceinfo Internet",
+     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/au-g20-donald-trump-rejette-categoriquement-toute-forme-de-regulation-mondiale-de-l-ia_8331312.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "Cyberattaques : face aux menaces croissantes liées à l'intelligence artificielle, les dirigeants du G20 s'inquiètent",
+     "media": "franceinfo Internet",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-face-aux-menaces-croissantes-liees-a-l-intelligence-artificielle-les-dirigeants-du-g20-s-inquietent_8331417.html",
+     "date": "2026-12-16",
+     "langue": "français"
     }
    ]
   },
@@ -854,18 +1621,32 @@
    ],
    "articles": [
     {
+     "titre": "OpenAI retarde le lancement de son premier appareil IA",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-644734-openai-retarde-le-lancement-de-son-premier-appareil-ia.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "Sept semaines, 1 million d'études et Claude : un entrepreneur de 27 ans pousse un prix Nobel de chimie à présenter ses excuses",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-644731-sept-semaines-1-million-d-etudes-et-claude-un-entrepreneur-de-27-ans-pousse-un-prix-nobel-de-chimie-a-presenter-ses-excuses.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "\"D'ici six mois, nous aurons une catastrophe liée à l'IA” : au G20, le président finlandais lance le compte à rebours devant Trump",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/d-ici-six-mois-nous-aurons-une-catastrophe-liee-a-l-ia-au-g20-le-president-finlandais-lance-le-compte-a-rebours-devant-trump-n269687.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
      "titre": "Nvidia is latest to challenge Jev with its first open weight decision model",
      "media": "TechCrunch (IA)",
      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
      "date": "2026-12-15",
      "langue": "anglais"
-    },
-    {
-     "titre": "En Ukraine, après quatre ans sans nouvelles, des femmes retrouvent leurs maris lors du plus large échange de prisonniers depuis le début de la guerre : « Tout tremble autour de moi, j’ai même oublié mon prénom »",
-     "media": "Le Monde",
-     "url": "https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html",
-     "date": "2026-12-15",
-     "langue": "français"
     },
     {
      "titre": "Il analyse plus d'un million d'études scientifiques avec l'aide de Claude, repère des données suspectes dans 500 publications et pousse un prix Nobel de chimie à présenter ses excuses",
@@ -878,20 +1659,6 @@
      "titre": "Proton lance Lumo Code, un agent IA open source pour les développeurs",
      "media": "Le Monde Informatique",
      "url": "https://www.lemondeinformatique.fr/poste-travail/proton-lance-lumo-code-un-agent-ia-open-source-pour-les-developpeurs",
-     "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "Corevex Digital launches to deploy prefabricated AI data centers at energized sites",
-     "media": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/news/corevex-digital-launches-to-deploy-prefabricated-ai-data-centers-at-energized-sites/",
-     "date": "2026-12-15",
-     "langue": "anglais"
-    },
-    {
-     "titre": "Gemini Agent : après Dots, Meta Muse et Claude Duet, Google lance son agent personnel gratuit",
-     "media": "Clubic",
-     "url": "https://www.clubic.com/actualite-644509-gemini-agent-apres-dots-meta-muse-et-claude-duet-google-lance-son-agent-personnel-gratuit.html",
      "date": "2026-12-15",
      "langue": "français"
     },
@@ -948,88 +1715,88 @@
    ],
    "articles": [
     {
-     "titre": "Au G20, les États-Unis s’opposent à une régulation mondiale de l’intelligence artificielle",
-     "media": "France 24",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-au-g20-les-%C3%A9tats-unis-s-opposent-%C3%A0-une-r%C3%A9gulation-mondiale-de-l-intelligence-artificielle",
-     "date": "2026-12-15",
+     "titre": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+     "media": "Pixels (Le Monde)",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
+     "date": "2026-12-16",
      "langue": "français"
     },
     {
-     "titre": "Le site internet de Cdiscount visé par une cyberattaque, des données personnelles d'utilisateurs dérobées",
-     "media": "franceinfo Internet",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-internet-de-cdiscount-vise-par-une-cyberattaque-des-donnees-personnelles-d-utilisateurs-derobees_8330928.html",
-     "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-     "media": "Ars Technica",
-     "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-     "date": "2026-12-15",
-     "langue": "anglais"
-    },
-    {
-     "titre": "L’épargne des Européens finance de plus en plus l’IA américaine",
-     "media": "Le Grand Continent",
-     "url": "https://legrandcontinent.eu/fr/2026/12/15/lepargne-des-europeens-finance-de-plus-en-plus-lia-americaine/",
-     "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "Les OS 27.3 d’Apple sont là, Siri AI veut faire la preuve de son utilité",
-     "media": "Next",
-     "url": "https://next.ink/274146/les-os-27-3-dapple-sont-la-siri-ai-veut-faire-la-preuve-de-son-utilite/",
-     "date": "2026-12-15",
-     "langue": "français"
-    },
-    {
-     "titre": "Visa to establish data center in France",
-     "media": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/",
-     "date": "2026-12-15",
-     "langue": "anglais"
-    },
-    {
-     "titre": "Nvidia suspend des livraisons de puces IA vers la Chine, malgré leur conformité aux règles américaines",
+     "titre": "NVIDIA gagne son bras de fer sur le rachat de Run:ai à 700 millions de dollars, Bruxelles piégée par le calendrier",
      "media": "Clubic",
-     "url": "https://www.clubic.com/actualite-644611-nvidia-suspend-des-livraisons-de-puces-ia-vers-la-chine-malgre-leur-conformite-aux-regles-americaines.html",
-     "date": "2026-12-15",
+     "url": "https://www.clubic.com/actualite-644740-nvidia-gagne-son-bras-de-fer-sur-le-rachat-de-run-ai-a-700-millions-de-dollars-bruxelles-piegee-par-le-calendrier.html",
+     "date": "2026-12-16",
      "langue": "français"
     },
     {
-     "titre": "Nvidia reportedly pauses AI chip shipments to China",
-     "media": "TechCrunch (IA)",
-     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-     "date": "2026-12-15",
+     "titre": "Quand la Russie met en orbite sa guerre hybride",
+     "media": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-quand-russie-met-en-orbite-guerre-hybride-espace",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "Grève chez OVHcloud : la mobilisation s’étend à trois datacenters",
+     "media": "Silicon.fr",
+     "url": "https://www.silicon.fr/business-1367/greve-chez-ovhcloud-la-mobilisation-setend-a-trois-datacenters-231189",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+     "media": "CNIL",
+     "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+     "media": "Data Center Dynamics",
+     "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+     "date": "2026-12-16",
      "langue": "anglais"
     },
     {
-     "titre": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
-     "media": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
-     "date": "2026-12-15",
-     "langue": "anglais"
+     "titre": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
+     "date": "2026-12-16",
+     "langue": "français"
     },
     {
-     "titre": "Glesys brings first 4MW live at Oulu data center, Finland",
-     "media": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland/",
-     "date": "2026-12-15",
-     "langue": "anglais"
+     "titre": "Face à la fronde dans les urnes, Trump veut ouvrir des habitats naturels aux data centers IA",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-644692-face-a-la-fronde-dans-les-urnes-trump-veut-ouvrir-des-habitats-naturels-aux-data-centers-ia.html",
+     "date": "2026-12-16",
+     "langue": "français"
     },
     {
-     "titre": "Tokyo Tatemono joins CapitaLand on Osaka data center development",
-     "media": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development/",
-     "date": "2026-12-15",
-     "langue": "anglais"
+     "titre": "Dans la bêta 1 d'iOS 27.4, Apple fait discuter la recherche d'Apple Music et de l'App Store, calquée sur Siri AI",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-644680-dans-la-beta-1-d-ios-27-4-apple-fait-discuter-la-recherche-d-apple-music-et-de-l-app-store-calquee-sur-siri-ai.html",
+     "date": "2026-12-16",
+     "langue": "français"
     },
     {
-     "titre": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
-     "media": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
-     "date": "2026-12-15",
-     "langue": "anglais"
+     "titre": "Un « job de chauffeur » à 15 000 $ en Russie… qui menait au front ukrainien : l'IA au cœur du piège",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-644695-un-job-de-chauffeur-a-15-000-en-russie-qui-menait-au-front-ukrainien-l-ia-au-c-ur-du-piege.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "IA : Donald Trump veut réguler seul ou avec les « véritables leaders » comme la Chine",
+     "media": "Pixels (Le Monde)",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "STMicroelectronics s'appuie sur les lasers d'Almae pour les datacenters IA",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/stmicroelectronics-s-appuie-sur-les-lasers-d-almae-pour-les-datacenters-ia",
+     "date": "2026-12-16",
+     "langue": "français"
     }
    ]
   }
@@ -1117,6 +1884,14 @@
   },
   {
    "media": "Anthropic",
+   "titre": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and develo",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "langue": "anglais",
+   "vu_le": "2026-12-14",
+   "nouveau": false
+  },
+  {
+   "media": "Anthropic",
    "titre": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "langue": "anglais",
@@ -1130,14 +1905,6 @@
    "langue": "anglais",
    "vu_le": "2026-12-16",
    "nouveau": true
-  },
-  {
-   "media": "Anthropic",
-   "titre": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "langue": "anglais",
-   "vu_le": "2026-12-14",
-   "nouveau": false
   },
   {
    "media": "Anthropic",
@@ -1221,11 +1988,6 @@
    "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
    "titres_de_presse": [
     {
-     "titre": "REPORTAGE. \"On est débordés\" : à l'approche de Noël, les professionnels de la livraison peinent à absorber l'afflux de colis",
-     "media": "franceinfo Culture",
-     "url": "https://www.franceinfo.fr/decouverte/noel/reportage-on-est-debordes-a-l-approche-de-noel-les-professionnels-de-la-livraison-peinent-a-absorber-l-afflux-de-colis_8330193.html"
-    },
-    {
      "titre": "Noël : Vous n’avez plus de cadeaux car vous êtes adulte ? Racontez-nous",
      "media": "20 Minutes",
      "url": "https://www.20minutes.fr/societe/4270188-20261215-noel-plus-cadeaux-car-adulte-racontez"
@@ -1296,20 +2058,58 @@
  "sujets_qui_montent": [
   {
    "mots": [
+    "astra",
+    "gpt-6"
+   ],
+   "medias": 8,
+   "titres": 9,
+   "jours": 4,
+   "du": "2026-12-13",
+   "au": "2026-12-16",
+   "deja_traite_le": null,
+   "exemples": [
+    {
+     "media": "Numerama",
+     "titre": "Votre pouce vous trahit : GPT-6.3 Astra, la nouvelle IA d’OpenAI, a deviné le code de déverrouillage d’un iPhone sans voir son écran",
+     "url": "https://www.numerama.com/tech/2402629-votre-pouce-vous-trahit-gpt-6-3-astra-la-nouvelle-ia-dopenai-a-devine-le-code-de-deverrouillage-dun-iphone-sans-voir-son-ecran.html",
+     "jour": "2026-12-16"
+    },
+    {
+     "media": "Clubic",
+     "titre": "Cacher l'écran de votre iPhone suffit-il encore ? GPT-6.3 Astra a deviné des codes juste en observant le pouce",
+     "url": "https://www.clubic.com/actualite-644758-cacher-l-ecran-de-votre-iphone-suffit-il-encore-gpt-6-3-astra-a-devine-des-codes-juste-en-observant-le-pouce.html",
+     "jour": "2026-12-16"
+    },
+    {
+     "media": "Les Numériques",
+     "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
+     "jour": "2026-12-16"
+    },
+    {
+     "media": "Les Numériques",
+     "titre": "GPT-6.3 Astra : l'IA d'OpenAI a reconstitué en 20 minutes quatre documents passés à la broyeuse",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/gpt-6-3-astra-l-ia-d-openai-a-reconstitue-quatre-documents-passes-a-la-broyeuse-en-20-minutes-n269697.html",
+     "jour": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "mots": [
     "skydive",
     "openai"
    ],
-   "medias": 9,
-   "titres": 9,
+   "medias": 8,
+   "titres": 8,
    "jours": 2,
    "du": "2026-12-14",
    "au": "2026-12-15",
    "deja_traite_le": null,
    "exemples": [
     {
-     "media": "Les Numériques",
-     "titre": "Agent Gemini, Skydive, Claude Duet : pourquoi les géants de l'IA zappent la France",
-     "url": "https://www.lesnumeriques.com/intelligence-artificielle/agent-gemini-skydive-claude-duet-pourquoi-les-geants-de-l-ia-zappent-la-france-n269670.html",
+     "media": "Siècle Digital",
+     "titre": "Avec Skydive, OpenAI veut vous permettre de piloter votre ordinateur sans toucher à votre clavier ni à votre souris",
+     "url": "https://siecledigital.fr/2026/12/15/avec-skydive-openai-veut-vous-permettre-de-piloter-votre-ordinateur-sans-toucher-a-votre-clavier-ni-a-votre-souris/",
      "jour": "2026-12-15"
     },
     {
@@ -1319,130 +2119,92 @@
      "jour": "2026-12-15"
     },
     {
-     "media": "Le Monde Informatique",
-     "titre": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
-     "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
-     "jour": "2026-12-15"
-    },
-    {
-     "media": "Siècle Digital",
-     "titre": "Avec Skydive, OpenAI veut vous permettre de piloter votre ordinateur sans toucher à votre clavier ni à votre souris",
-     "url": "https://siecledigital.fr/2026/12/15/avec-skydive-openai-veut-vous-permettre-de-piloter-votre-ordinateur-sans-toucher-a-votre-clavier-ni-a-votre-souris/",
-     "jour": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "mots": [
-    "astra",
-    "gpt-6"
-   ],
-   "medias": 6,
-   "titres": 6,
-   "jours": 3,
-   "du": "2026-12-13",
-   "au": "2026-12-15",
-   "deja_traite_le": null,
-   "exemples": [
-    {
-     "media": "LeMagIT",
-     "titre": "GPT-6.3 Astra : OpenAI doit à nouveau faire ses preuves",
-     "url": "https://www.lemagit.fr/actualites/366655885/GPT-63-Astra-OpenAI-doit-a-nouveau-faire-ses-preuves",
+     "media": "The Register",
+     "titre": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
      "jour": "2026-12-15"
     },
     {
      "media": "Blog du Modérateur",
-     "titre": "GPT-6.3 Astra : ce qui change avec le nouveau modèle phare d’OpenAI",
-     "url": "https://www.blogdumoderateur.com/gpt-6-3-astra-nouveau-modele-phare-openai/",
-     "jour": "2026-12-14"
-    },
-    {
-     "media": "Le Monde Informatique",
-     "titre": "GPT-6.3 Astra : OpenAI mise sur les coûts d'inférence pour se démarquer",
-     "url": "https://www.lemondeinformatique.fr/donnees-ia/gpt-6-3-astra-openai-mise-sur-les-couts-d-inference-pour-se-demarquer",
-     "jour": "2026-12-14"
-    },
-    {
-     "media": "Next",
-     "titre": "OpenAI sort GPT-6.3 Astra pour essayer de relancer sa croissance",
-     "url": "https://next.ink/273890/openai-sort-gpt-6-3-astra-pour-essayer-de-relancer-sa-croissance/",
-     "jour": "2026-12-14"
+     "titre": "OpenAI lance Skydive, un mode de ChatGPT qui pilote le Mac en temps réel",
+     "url": "https://www.blogdumoderateur.com/openai-lance-skydive/",
+     "jour": "2026-12-15"
     }
    ]
   },
   {
    "mots": [
     "cyberattaque",
-    "agent"
+    "cdiscount"
    ],
    "medias": 9,
-   "titres": 15,
-   "jours": 3,
+   "titres": 18,
+   "jours": 4,
    "du": "2026-12-13",
-   "au": "2026-12-15",
+   "au": "2026-12-16",
    "deja_traite_le": "2026-12-12",
    "exemples": [
     {
-     "media": "franceinfo",
-     "titre": "Face aux cyberattaques à répétition, le Parlement adopte définitivement le projet de loi sur la cybersécurité",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-a-repetition-le-parlement-adopte-le-projet-de-loi-sur-la-cybersecurite_8330451.html",
-     "jour": "2026-12-15"
+     "media": "franceinfo Internet",
+     "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html",
+     "jour": "2026-12-16"
     },
     {
      "media": "franceinfo Internet",
-     "titre": "Le site internet de Cdiscount visé par une cyberattaque, des données personnelles d'utilisateurs dérobées",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-internet-de-cdiscount-vise-par-une-cyberattaque-des-donnees-personnelles-d-utilisateurs-derobees_8330928.html",
-     "jour": "2026-12-15"
+     "titre": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html",
+     "jour": "2026-12-16"
     },
     {
      "media": "franceinfo Internet",
-     "titre": "Interdire le paiement des rançons, la nouvelle stratégie britannique contre les cyberattaques",
-     "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/interdire-le-paiement-des-rancons-la-nouvelle-strategie-britannique-contre-les-cyberattaques_8307714.html",
-     "jour": "2026-12-15"
+     "titre": "Cyberattaques : face aux menaces croissantes liées à l'intelligence artificielle, les dirigeants du G20 s'inquiètent",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-face-aux-menaces-croissantes-liees-a-l-intelligence-artificielle-les-dirigeants-du-g20-s-inquietent_8331417.html",
+     "jour": "2026-12-16"
     },
     {
-     "media": "TechCrunch (IA)",
-     "titre": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-     "jour": "2026-12-15"
+     "media": "Pixels (Le Monde)",
+     "titre": "Argent liquide et « trousse d’urgence » : le Canada recommande à ses citoyens de se préparer en cas de cyberattaques et coupures de communications",
+     "url": "https://www.lemonde.fr/international/article/2026/12/16/argent-liquide-et-plan-familial-face-aux-risques-de-cyberattaques-le-canada-recommande-a-ses-citoyens-de-se-preparer_6822131_3210.html",
+     "jour": "2026-12-16"
     }
    ]
   },
   {
    "mots": [
-    "public",
-    "anthropic"
+    "cybersecurite",
+    "adopte"
    ],
    "medias": 6,
-   "titres": 8,
-   "jours": 2,
+   "titres": 10,
+   "jours": 3,
    "du": "2026-12-14",
-   "au": "2026-12-15",
-   "deja_traite_le": "2026-11-27",
+   "au": "2026-12-16",
+   "deja_traite_le": "2026-12-16",
    "exemples": [
     {
-     "media": "Pixels (Le Monde)",
-     "titre": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logiciels de Microsoft",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/15/la-direction-generale-du-tresor-et-des-dizaines-d-organismes-publics-americains-pirates-a-cause-de-failles-dans-des-logiciels-de-microsoft_6821847_4408996.html",
-     "jour": "2026-12-15"
+     "media": "franceinfo Internet",
+     "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html",
+     "jour": "2026-12-16"
     },
     {
-     "media": "franceinfo Économie",
-     "titre": "Une trentaine d'organisations culturelles créent une alliance pour défendre l'audiovisuel public et alertent les candidats à l'élection présidentielle",
-     "url": "https://www.franceinfo.fr/economie/medias/audiovisuel-public/une-trentaine-d-organisations-culturelles-creent-une-alliance-pour-defendre-l-audiovisuel-public-et-alertent-les-candidats-a-l-election-presidentielle_8330784.html",
-     "jour": "2026-12-15"
+     "media": "franceinfo Internet",
+     "titre": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html",
+     "jour": "2026-12-16"
     },
     {
-     "media": "franceinfo Économie",
-     "titre": "Audiovisuel public : \"Un projet de privatisation, c'est un projet de privations\", alerte Sibyle Veil, la PDG de Radio France",
-     "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/audiovisuel-public-un-projet-de-privatisation-c-est-un-projet-de-privations-alerte-sibyle-veil-la-pdg-de-radio-france_8307705.html",
-     "jour": "2026-12-15"
+     "media": "Le Monde Informatique",
+     "titre": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
+     "url": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite",
+     "jour": "2026-12-16"
     },
     {
-     "media": "The Register",
-     "titre": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-     "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-     "jour": "2026-12-15"
+     "media": "Siècle Digital",
+     "titre": "Une nouvelle loi renforce les obligations de cybersécurité en France, votre entreprise est-elle concernée ?",
+     "url": "https://siecledigital.fr/2026/12/16/une-nouvelle-loi-renforce-les-obligations-de-cybersecurite-en-france-votre-entreprise-est-elle-concernee/",
+     "jour": "2026-12-16"
     }
    ]
   },
@@ -1452,17 +2214,17 @@
     "reseaux"
    ],
    "medias": 6,
-   "titres": 8,
-   "jours": 2,
+   "titres": 7,
+   "jours": 3,
    "du": "2026-12-14",
-   "au": "2026-12-15",
+   "au": "2026-12-16",
    "deja_traite_le": "2026-12-11",
    "exemples": [
     {
-     "media": "Pixels (Le Monde)",
-     "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : le nouveau projet de loi sera examiné en janvier à l’Assemblée",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/15/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-nouveau-projet-de-loi-sera-examine-en-janvier-a-l-assemblee_6821839_4408996.html",
-     "jour": "2026-12-15"
+     "media": "CNIL",
+     "titre": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+     "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+     "jour": "2026-12-16"
     },
     {
      "media": "franceinfo Internet",
@@ -1471,9 +2233,9 @@
      "jour": "2026-12-15"
     },
     {
-     "media": "franceinfo Économie",
-     "titre": "Adoptée en mars 2007, la loi Dalo bute sur une pénurie de logements sociaux, alors que la demande s'envole",
-     "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/adoptee-en-mars-2007-la-loi-dalo-bute-sur-une-penurie-de-logements-sociaux-alors-que-la-demande-s-envole_8329824.html",
+     "media": "Pixels (Le Monde)",
+     "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : le nouveau projet de loi sera examiné en janvier à l’Assemblée",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/15/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-nouveau-projet-de-loi-sera-examine-en-janvier-a-l-assemblee_6821839_4408996.html",
      "jour": "2026-12-15"
     },
     {
@@ -1486,38 +2248,38 @@
   },
   {
    "mots": [
-    "cybersecurite",
-    "adopte"
+    "faille",
+    "apple"
    ],
    "medias": 5,
-   "titres": 7,
-   "jours": 2,
+   "titres": 6,
+   "jours": 3,
    "du": "2026-12-14",
-   "au": "2026-12-15",
-   "deja_traite_le": "2026-12-14",
+   "au": "2026-12-16",
+   "deja_traite_le": "2026-12-10",
    "exemples": [
     {
-     "media": "franceinfo",
-     "titre": "Face aux cyberattaques à répétition, le Parlement adopte définitivement le projet de loi sur la cybersécurité",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-a-repetition-le-parlement-adopte-le-projet-de-loi-sur-la-cybersecurite_8330451.html",
-     "jour": "2026-12-15"
-    },
-    {
-     "media": "Le Monde Informatique",
-     "titre": "La cybersécurité reste un point faible des TPE-PME françaises",
-     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
-     "jour": "2026-12-15"
-    },
-    {
-     "media": "Silicon.fr",
-     "titre": "Cybersécurité : le Parlement adopte la transposition de NIS 2",
-     "url": "https://www.silicon.fr/cybersecurite-1371/cybersecurite-le-parlement-adopte-la-transposition-de-nis-2-231163",
-     "jour": "2026-12-15"
+     "media": "Numerama",
+     "titre": "Excédé par le silence d’Apple, un chercheur lâche « hotd0g » dans la nature, une faille d’iOS que personne n’a encore corrigée",
+     "url": "https://www.numerama.com/cyberguerre/2402861-excede-par-le-silence-dapple-un-chercheur-lache-hotd0g-dans-la-nature-une-faille-dios-que-personne-na-encore-corrigee.html",
+     "jour": "2026-12-16"
     },
     {
      "media": "Next",
-     "titre": "☕️ [MàJ] Cybersécurité (NIS2) : le projet de loi Résilience définitivement adopté au Parlement",
-     "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
+     "titre": "Frustré, un chercheur publie les détails d’une faille iOS qu’Apple n’a pas corrigée",
+     "url": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/",
+     "jour": "2026-12-16"
+    },
+    {
+     "media": "Clubic",
+     "titre": "Lassé d’attendre Apple, un chercheur publie une faille iOS qui permet à une app de lire les données des autres",
+     "url": "https://www.clubic.com/actualite-644725-lasse-d-attendre-apple-un-chercheur-publie-une-faille-qui-laisse-une-app-iphone-fouiller-dans-les-autres.html",
+     "jour": "2026-12-16"
+    },
+    {
+     "media": "Pixels (Le Monde)",
+     "titre": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logiciels de Microsoft",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/15/la-direction-generale-du-tresor-et-des-dizaines-d-organismes-publics-americains-pirates-a-cause-de-failles-dans-des-logiciels-de-microsoft_6821847_4408996.html",
      "jour": "2026-12-15"
     }
    ]
