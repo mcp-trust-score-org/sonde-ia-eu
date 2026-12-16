@@ -19,6 +19,8 @@ module.exports = async (req, res) => {
     Object.values(parJour).forEach((o) => Object.entries(o).forEach(([id, n]) => { semaine[id] = (semaine[id] || 0) + n; }));
     const entier = enObjet(await commande("HGETALL", "iris:entier"));
     const stories = enObjet(await commande("HGETALL", "iris:stories"));
+    const fil = {};
+    for (const j of jours) Object.entries(enObjet(await commande("HGETALL", `iris:fil:${j}`))).forEach(([k, n]) => { fil[k] = (fil[k] || 0) + (Number(n) || 0); });
     const articles = Object.keys(total).map((id) => ({ id, titre: titres[id] || id, total: total[id], semaine: semaine[id] || 0, aujourdhui: parJour[jours[0]][id] || 0, en_entier: entier[id] || 0 }))
       .sort((a, b) => b.semaine - a.semaine || b.total - a.total);
     const abos = enObjet(await commande("HGETALL", "iris:abonnes"));
@@ -29,6 +31,7 @@ module.exports = async (req, res) => {
       lectures_par_jour: jours.map((j) => ({ date: j, lectures: Object.values(parJour[j]).reduce((a, b) => a + b, 0) })).reverse(),
       abonnes: { appareils: Object.keys(abos).length, sujets },
       essentiel: { ouvertes: stories.debut || 0, jusqu_au_bout: stories.fin || 0 },
+      fil_7_jours: fil,
     });
   } catch (e) {
     return res.status(503).json({ erreur: "Compteurs indisponibles : " + e.message });

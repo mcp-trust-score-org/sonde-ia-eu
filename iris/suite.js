@@ -73,13 +73,13 @@
     Object.entries(articlesEnPlus || {}).forEach(([id, a]) => a && !a.demo && a.title && article(a, id));
     ((d.passe && d.passe.episodes) || []).forEach((e) => ajoute({
       id: "histoire-" + e.id, type: "histoire", titre: brut(e.titre), img: e.image || "", pos: e.image_position || "", lien: `#passe-${e.id}`, temps: +e.duree_min || 0,
-      date: String(e.publie_le || "").slice(0, 10), acces: "libre", publie: e.statut === "publie",
+      date: String(e.publie_le || "").slice(0, 10), acces: "membre", publie: e.statut === "publie",
       _t: norm([e.titre, e.chapo, e.extrait].join(" ")), _titre: norm(e.titre),
     }));
     const plus = d.plus || {};
     (plus.et_si || []).forEach((e) => ajoute({
       id: "etsi-" + e.id, type: "scenario", titre: brut(e.question), img: e.image || "", lien: `#plus-etsi-${e.id}`, temps: minutes(e.temps_lecture),
-      date: String(e.publie_le || "").slice(0, 10), acces: "libre", _t: norm(plat(e)), _titre: norm(e.question),
+      date: String(e.publie_le || "").slice(0, 10), acces: "membre", _t: norm(plat(e)), _titre: norm(e.question),
     }));
     (plus.meteo_semaine || []).forEach((e) => ajoute({
       id: "bilan-" + e.id, type: "bilan", titre: brut(e.titre), lien: `#plus-meteo-${e.id}`, temps: 4, img: e.image || "",

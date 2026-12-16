@@ -244,12 +244,13 @@ function poserFil(lien, conteneur) {
         <a class="sl-carte" href="${echap(n.lien)}">
           ${visuel(n)}
           <span class="sl-corps">
-            <span class="sl-rub">${echap(SL_RUBRIQUE[n.type] || "À lire")}${n.acces === "membre" ? ' <em class="sl-membre">Membre</em>' : ""}</span>
+            <span class="sl-rub">${echap(SL_RUBRIQUE[n.type] || "À lire")}${n.acces === "membre" ? ' <em class="sl-membre" data-acces="sans-plus">Membre</em>' : ""}</span>
             <span class="sl-t">${echap(n.titre)}</span>
             <span class="sl-meta">${echap(raison(x))}</span>
           </span>
         </a></li>`;
     };
+    compterEvenement("fil_vu", hash.slice(1));
     conteneur.insertAdjacentHTML("beforeend", `<section class="suite-logique" aria-label="Le fil d'Iris">
       <div class="sl-tete">
         <p class="sl-kicker">${nomFil ? "Le fil d'Iris" : "La suite"}</p>
@@ -261,6 +262,20 @@ function poserFil(lien, conteneur) {
     </section>`);
   });
 }
+// Compter les clics sur le fil d'Iris, sans rien savoir du lecteur : le type de lecture choisi, et l'étape
+// (1re, 2e, 3e lecture enchaînée par le fil). L'étape vit dans l'onglet (sessionStorage) et s'oublie à sa fermeture.
+document.addEventListener("click", (e) => {
+  const c = e.target.closest(".suite-logique .sl-carte");
+  if (!c) return;
+  const type = ((c.closest("li") || {}).className || "").replace(/^sl-/, "");
+  let n = 1;
+  try {
+    const avant = JSON.parse(sessionStorage.getItem("iris_fil_chaine") || "null");
+    if (avant && avant.hash === location.hash) n = avant.n + 1;
+    sessionStorage.setItem("iris_fil_chaine", JSON.stringify({ hash: c.getAttribute("href"), n }));
+  } catch (x) { /* navigation privée */ }
+  compterEvenement(`fil_clic_${type}_e${Math.min(n, 3)}`, location.hash.slice(1));
+});
 if (window.IrisSuite) {
   IrisSuite.marquerLu(location.hash);
   window.addEventListener("hashchange", () => IrisSuite.marquerLu(location.hash));
