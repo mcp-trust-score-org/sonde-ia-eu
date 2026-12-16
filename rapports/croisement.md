@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-16T20:24:19Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-16T20:11:00Z
+Généré le 2026-12-16T21:23:09Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-16T21:11:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -10,7 +10,6 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 | **Aucune anomalie** | Mistral | Cloudflare : AI Gateway Meta models returning 503 errors | 2026-12-15T16:23:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Network Performance Issues in Paris, France | 2026-12-13T11:16:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : SSL Certificate Provisioning Delays | 2026-12-10T11:53:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
-| **Aucune anomalie** | Mistral | Cloudflare : Increased errors with Cloudflare Workers and Pages Uploads | 2026-12-09T21:13:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative APIs] - Instabilities on GLM 5.3 model | 2026-12-09T11:21:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Confirmé** | OVHcloud | [Global][AI & Machine Learning] - AI Endpoint Incident Notification | 2026-11-20T06:53:00Z | ✓ Lieu · ✓ Moment · ✓ Symptôme · ✓ Officiel | Nos mesures montrent une interruption qui correspond à l'incident reconnu par OVHcloud. |
@@ -37,11 +36,6 @@ _1 événement(s) tombent hors de la période mesurée par la sonde : non crois�
 ### Cloudflare : SSL Certificate Provisioning Delays — Mistral
 - Tag : **Aucune anomalie**
 - Mesures dans la fenêtre : 33
-- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
-
-### Cloudflare : Increased errors with Cloudflare Workers and Pages Uploads — Mistral
-- Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 6
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### [Generative APIs] - Instabilities on GLM 5.3 model — Scaleway
