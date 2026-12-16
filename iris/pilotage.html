@@ -109,9 +109,9 @@
   <p class="aide">Les rendez-vous promis aux lecteurs. Ceux qui dépendent de vous passent en orange dix jours avant (un jour pour les rendez-vous de la semaine), en rouge s'ils sont manqués. Le reste tourne tout seul.</p>
   <table id="rythme-table"><thead><tr><th>Rendez-vous</th><th>Qui</th><th>Prochain</th><th>Dernière publication</th><th>État</th></tr></thead><tbody><tr><td class="muted" colspan="5">Chargement…</td></tr></tbody></table>
 
-  <h2 id="fils">Fils rouges et suite logique</h2>
-  <p class="aide">Les histoires qui traversent Iris. En bas de chaque article, le lecteur voit trois suites tirées de ces fils : un autre article, une Histoire ou un scénario, puis qui bouge. Un fil sans Histoire ni scénario publié renvoie toujours vers les mêmes : c'est le prochain sujet à écrire. Pour modifier un fil (nom, mots, contenus ajoutés ou exclus), éditez <a href="https://github.com/mcp-trust-score-org/sonde-ia-eu/blob/main/iris/fils.json" target="_blank" rel="noopener">iris/fils.json</a> : le site le lit en direct.</p>
-  <table id="fils-table"><thead><tr><th>Fil rouge</th><th>Articles</th><th>Histoires et scénarios</th><th>À écrire</th></tr></thead><tbody><tr><td class="muted" colspan="4">Chargement…</td></tr></tbody></table>
+  <h2 id="fils">Le fil d'Iris</h2>
+  <p class="aide">Les grandes histoires qui traversent Iris. En bas de chaque article, scénario, histoire et bilan, le lecteur voit trois lectures du même fil : un article, une histoire ou un scénario, puis ce qui bouge. Un fil sans Histoire ni scénario publié renvoie toujours vers les mêmes : c'est le prochain sujet à écrire. Pour modifier un fil (nom, mots, contenus ajoutés ou exclus), éditez <a href="https://github.com/mcp-trust-score-org/sonde-ia-eu/blob/main/iris/fils.json" target="_blank" rel="noopener">iris/fils.json</a> : le site le lit en direct.</p>
+  <table id="fils-table"><thead><tr><th>Fil d'Iris</th><th>Articles</th><th>Histoires et scénarios</th><th>À écrire</th></tr></thead><tbody><tr><td class="muted" colspan="4">Chargement…</td></tr></tbody></table>
   <div id="fils-verif" style="margin-top:12px"></div>
 
   <h2 id="notifications">Notifications</h2>
@@ -201,7 +201,7 @@ fetch("/d/donnees/pilotage.json?t=" + Math.floor(Date.now() / 60000), { cache: "
   document.querySelector("#site tbody").innerHTML = lignes.map(([a, b]) => `<tr><th style="width:34%">${a}</th><td>${b}</td></tr>`).join("");
 }).catch(() => { document.getElementById("maj").textContent = "Impossible de lire donnees/pilotage.json : la sonde ne l'a peut-être pas encore produit."; });
 
-// Fils rouges : la carte calculée par suite.js (la même que celle du site).
+// Le fil d'Iris : la carte calculée par suite.js (la même que celle du site).
 function fils() {
   if (!window.IrisSuite) return;
   IrisSuite.charger().then((c) => {
@@ -223,12 +223,12 @@ function fils() {
     const auto = recents.filter((n) => n.filsAuto.length);
     const li = (n, t) => `<li><b>${echap(n.titre)}</b> <span class="rub">${echap(n.date)} · ${echap(n.id)}</span><br/>${t}</li>`;
     document.getElementById("fils-verif").innerHTML =
-      (sans.length ? `<p class="aide"><b>Sans fil rouge</b> (pas de suite « même fil » en bas de l'article) : ajoutez leur identifiant dans un fil.</p><ul class="afaire">${sans.map((n) => li(n, "")).join("")}</ul>` : "") +
+      (sans.length ? `<p class="aide"><b>Sans fil d'Iris</b> (pas de suite « même fil » en bas de l'article) : ajoutez leur identifiant dans un fil.</p><ul class="afaire">${sans.map((n) => li(n, "")).join("")}</ul>` : "") +
       (auto.length ? `<details><summary class="aide">Rattachés automatiquement par mots-clés ces 14 derniers jours (${auto.length}) : à vérifier</summary><ul class="afaire">${auto.map((n) => li(n, "→ " + n.filsAuto.map((k) => echap(nom[k])).join(", "))).join("")}</ul></details>` : "");
     if (sans.length) {
       const ul = document.getElementById("afaire");
       ul.querySelectorAll("li.ok").forEach((x) => x.remove());
-      ul.insertAdjacentHTML("beforeend", `<li class="fils">${sans.length} article${sans.length > 1 ? "s récents n'ont" : " récent n'a"} aucun fil rouge : voir « Fils rouges ».</li>`);
+      ul.insertAdjacentHTML("beforeend", `<li class="fils">${sans.length} article${sans.length > 1 ? "s récents n'ont" : " récent n'a"} aucun fil d'Iris : voir « Le fil d'Iris ».</li>`);
     }
   });
 }

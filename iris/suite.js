@@ -4,7 +4,7 @@
    (le mercato, Côté fournisseurs ou le bilan de la semaine).
    Les liens viennent des fils rouges (fils.json, écrit par la rédaction) et des fournisseurs cités.
    Iris ne garde rien sur le lecteur : seulement ce qu'il a lu aujourd'hui, sur cet appareil,
-   pour ne pas le lui reproposer. Utilisé par le site (main.js) et par le pilotage. */
+   pour ne pas le lui reproposer. Affiché sous le nom « le fil d'Iris ». Utilisé par le site (main.js) et par le pilotage. */
 (function () {
   "use strict";
 
@@ -90,7 +90,7 @@
       const quitte = (Array.isArray(t.quitte) ? t.quitte : [t.quitte]).filter(Boolean);
       const pour = brut(t.pour).replace(/\s*\([^)]*\)\s*$/, "");
       ajoute({
-        id: "mercato-" + norm(t.entreprise + " " + t.date + " " + t.pour).trim().replace(/ /g, "-"), type: "mercato", lien: "#ligue", temps: 1, entreprise: brut(t.entreprise), pour: pour, date: String(t.date || ""), acces: "libre",
+        id: "mercato-" + norm(t.entreprise + " " + t.date + " " + t.pour).trim().replace(/ /g, "-"), type: "mercato", lien: "#ligue", temps: 1, mois: moisAnnee(t.date), entreprise: brut(t.entreprise), pour: pour, date: String(t.date || ""), acces: "libre",
         titre: quitte.length ? `${t.entreprise} quitte ${quitte.join(" et ")} pour ${pour}` : `${t.entreprise} devient client ${/^[aeiouyhéèêâîôûAEIOUYHÉ]/.test(pour) ? "d'" : "de "}${pour}`,
         sous: [moisAnnee(t.date), brut(t.enjeu)].filter(Boolean).join(" · "),
         europe: /\((France|Europe|Allemagne|Belgique|Pays-Bas|Italie|Espagne)/.test(String(t.pour || "")),
@@ -100,7 +100,7 @@
     ((d.fournisseurs && d.fournisseurs.annonces) || []).forEach((a) => {
       const phrase = brut(a.fait).split(/(?<=[.!?])\s/)[0];
       ajoute({
-        id: "annonce-" + norm(a.qui + " " + a.date + " " + a.etiquette + " " + brut(a.fait).slice(0, 40)).trim().replace(/ /g, "-"), type: "annonce", lien: "#fournisseurs", temps: 1, date: String(a.date || ""), acces: "libre",
+        id: "annonce-" + norm(a.qui + " " + a.date + " " + a.etiquette + " " + brut(a.fait).slice(0, 40)).trim().replace(/ /g, "-"), type: "annonce", lien: "#fournisseurs", temps: 1, qui: brut(a.qui), date: String(a.date || ""), acces: "libre",
         titre: phrase.length > 110 ? phrase.slice(0, 108).replace(/\s+\S*$/, "") + "…" : phrase, sous: brut(a.qui),
         _t: norm([a.qui, a.fait, a.pour].join(" ")), _titre: "", _fixes: [a.qui],
       });
@@ -176,10 +176,24 @@
     const x = CARTE.noeuds.find((n) => n.lien === lien);
     if (!x) return [];
     const deja = lus();
-    return CRENEAUX.map((c) => {
-      const k = (x.suites[c.cle] || []).find((s) => !deja.includes(CARTE.parId[s.id].lien) || CARTE.parId[s.id].lien === "#ligue" || CARTE.parId[s.id].lien === "#fournisseurs");
+    const libre = (k, pris) => !pris.includes(k.id) && (!deja.includes(CARTE.parId[k.id].lien) || /^#(ligue|fournisseurs)$/.test(CARTE.parId[k.id].lien));
+    const pris = [];
+    const res = CRENEAUX.map((c) => {
+      const k = (x.suites[c.cle] || []).find((y) => libre(y, pris));
+      if (k) pris.push(k.id);
       return k ? { creneau: c.cle, ...k, n: CARTE.parId[k.id] } : null;
-    }).filter(Boolean);
+    });
+    // Un créneau vide (tout déjà lu, ou rien sur ce fil) : on le remplit avec la meilleure lecture restante.
+    res.forEach((r, i) => {
+      if (r) return;
+      for (const c of CRENEAUX) {
+        const k = (x.suites[c.cle] || []).find((y) => libre(y, pris));
+        if (k) { pris.push(k.id); res[i] = { creneau: c.cle, ...k, n: CARTE.parId[k.id] }; break; }
+      }
+    });
+    // Toujours dans l'ordre de lecture : articles, puis histoires et scénarios, puis ce qui bouge.
+    const rang = { article: 0, tous_connectes: 0, histoire: 1, scenario: 1, bilan: 2, mercato: 2, annonce: 2 };
+    return res.filter(Boolean).sort((p, q) => rang[p.n.type] - rang[q.n.type]);
   }
 
   window.IrisSuite = { charger, suites, lus, marquerLu, carte: () => CARTE };

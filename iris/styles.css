@@ -2413,27 +2413,33 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
 .sl-titre { margin: 0; font-family: var(--f-display); font-style: italic; font-weight: 800; font-size: clamp(34px, 5vw, 48px); line-height: .92; text-transform: uppercase; color: var(--yellow); }
 .sl-duree { margin: 0 0 4px; font-size: 15px; color: #BDB6A9; }
 .sl-duree b { color: var(--cream); }
-.sl-liste { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.sl-liste { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(var(--sl-n, 3), minmax(0, 1fr)); gap: 16px; }
 .sl-liste li { position: relative; display: flex; flex-direction: column; padding-top: 34px; }
 /* la ligne : un trait jaune qui court au-dessus des cartes, un arrêt par lecture */
 .sl-liste li::before { content: ""; position: absolute; top: 9px; left: 0; right: -16px; height: 4px; background: var(--yellow); }
 .sl-liste li:last-child::before { right: 0; }
-.sl-liste li::after { content: ""; position: absolute; top: 3px; left: 0; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 4px solid var(--yellow); box-sizing: border-box; }
-.sl-arret { position: absolute; top: 0; left: 24px; font-family: var(--f-display); font-weight: 800; font-size: 15px; color: var(--yellow); background: var(--bg); padding: 0 6px; }
+.sl-liste li::after { content: ""; position: absolute; top: 3px; left: 0; width: 16px; height: 16px; border-radius: 50%; background: var(--sl-fond, var(--bg)); border: 4px solid var(--yellow); box-sizing: border-box; }
+.sl-arret { position: absolute; top: 0; left: 24px; font-family: var(--f-display); font-weight: 800; font-size: 15px; color: var(--yellow); background: var(--sl-fond, var(--bg)); padding: 0 6px; }
 .sl-carte { flex: 1; display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; background: var(--panel); color: var(--cream); text-decoration: none; border: 1.5px solid var(--line); transition: border-color .15s, transform .15s; }
 .sl-carte:hover, .sl-carte:focus-visible { border-color: var(--yellow); transform: translateY(-2px); }
 .sl-img { display: block; aspect-ratio: 16 / 10; background: #222 center / cover no-repeat; }
-.sl-img-texte { display: flex; align-items: flex-end; padding: 14px; box-sizing: border-box; background: var(--cream); color: #0A0A0A; }
-.sl-img-texte span { font-family: var(--f-display); font-style: italic; font-weight: 800; font-size: 26px; line-height: .95; text-transform: uppercase; }
-.sl-img-texte i { display: block; font-style: normal; color: #0A0A0A; opacity: .5; }
+.sl-img-cavalier { display: flex; align-items: flex-start; padding: 14px 16px; box-sizing: border-box; background: #F7F1E9 url(assets/photos/cavalier.jpg) right -10px bottom / auto 100% no-repeat; color: #0A0A0A; }
+.sl-img-cavalier > span { font-family: var(--f-display); font-style: italic; font-weight: 800; font-size: 26px; line-height: .95; text-transform: uppercase; max-width: 48%; }
+.sl-img-cavalier small { display: block; margin-bottom: 4px; font-family: var(--f-body); font-style: normal; font-weight: 700; font-size: 11px; letter-spacing: .12em; }
 .sl-corps { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; flex: 1; }
 .sl-rub { font-size: 11.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--yellow); }
 .sl-t { font-family: var(--f-display); font-weight: 800; font-size: 22px; line-height: 1.02; text-transform: uppercase; }
 .sl-meta { margin-top: auto; padding-top: 6px; font-size: 13px; color: #BDB6A9; }
 .sl-membre { font-style: normal; margin-left: 6px; padding: 1px 6px; border-radius: 4px; background: var(--yellow); color: #0A0A0A; letter-spacing: .04em; }
 .sl-note { margin: 18px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+/* sur une page claire (Une histoire à écouter) */
+.passe-page .suite-logique { --sl-fond: var(--paper); border-top-color: #D9D2C5; }
+.passe-page .sl-kicker, .passe-page .sl-duree b { color: #141414; }
+.passe-page .sl-titre { color: #141414; }
+.passe-page .sl-duree, .passe-page .sl-note { color: #5A554D; }
+.passe-page .sl-arret { color: #141414; }
 @media (max-width: 760px) {
-  .sl-liste { grid-template-columns: 1fr; gap: 14px; padding-left: 26px; }
+  .sl-liste { grid-template-columns: 1fr !important; gap: 14px; padding-left: 26px; }
   .sl-liste li { padding-top: 0; }
   .sl-liste li::before { top: 0; bottom: -14px; left: -20px; right: auto; width: 4px; height: auto; }
   .sl-liste li:last-child::before { bottom: 0; }
@@ -2441,6 +2447,7 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
   .sl-arret { position: static; align-self: flex-start; margin: -2px 0 6px; padding: 0; }
   .sl-carte { flex-direction: row; }
   .sl-img { width: 38%; flex: none; aspect-ratio: auto; min-height: 120px; }
-  .sl-img-texte span { font-size: 18px; }
+  .sl-img-cavalier { background-position: center bottom; }
+  .sl-img-cavalier > span { display: none; }
   .sl-t { font-size: 19px; }
 }

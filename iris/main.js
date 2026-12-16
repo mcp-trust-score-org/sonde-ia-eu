@@ -213,12 +213,15 @@ document.addEventListener("click", (e) => {
 const SL_RUBRIQUE = { article: "À la une", tous_connectes: "Tous connectés", histoire: "Une histoire à écouter", scenario: "Un scénario à explorer",
   mercato: "Le mercato de l'IA", annonce: "Côté fournisseurs", bilan: "Le bilan de la semaine" };
 function poserSuite(id) {
-  if (!window.IrisSuite) return;
-  const lien = "#article-" + id;
+  const el = document.getElementById("article");
+  poserFil("#article-" + id, el && el.querySelector(".art-body"));
+}
+// Le fil d'Iris : en bas d'un article, d'un scénario, d'une histoire ou d'un bilan, les lectures qui suivent.
+function poserFil(lien, conteneur) {
+  if (!window.IrisSuite || !conteneur) return;
+  const hash = location.hash;
   IrisSuite.charger(ARTICLES).then(() => {
-    const el = document.getElementById("article");
-    const corps = el && el.querySelector(".art-body");
-    if (!corps || location.hash !== lien || corps.querySelector(".suite-logique")) return;
+    if (!conteneur.isConnected || location.hash !== hash || conteneur.querySelector(":scope > .suite-logique")) return;
     const s = IrisSuite.suites(lien);
     if (!s.length) return;
     const fil = (s.find((x) => /^Même fil : /.test(x.pourquoi)) || {}).pourquoi;
@@ -229,15 +232,17 @@ function poserSuite(id) {
       const p = x.pourquoi.replace(/^Même fil : [^·]*(· )?/, "").replace(/^Vous lisez sur /, "");
       return p ? "Avec " + p : "";
     };
+    const visuel = (n) => {
+      if (n.img) return `<span class="sl-img" style="background-image:url('${echap(n.img)}')${n.pos ? `;background-position:${echap(n.pos)}` : ""}"></span>`;
+      const [haut, bas] = n.type === "mercato" ? ["Transfert", n.mois || ""] : ["Côté fournisseurs", n.qui || ""];
+      return `<span class="sl-img sl-img-cavalier"><span><small>${echap(haut)}</small>${echap(bas)}</span></span>`;
+    };
     const carte = (x) => {
       const n = x.n;
       cumul += n.temps || 0;
-      const visuel = n.img
-        ? `<span class="sl-img" style="background-image:url('${echap(n.img)}')${n.pos ? `;background-position:${echap(n.pos)}` : ""}"></span>`
-        : `<span class="sl-img sl-img-texte"><span>${n.type === "mercato" ? `${echap(n.entreprise)}<i>→</i>${echap(n.pour)}` : echap((n.sous || "").split(",")[0])}</span></span>`;
       return `<li class="sl-${n.type}"><span class="sl-arret" aria-hidden="true">+${cumul} min</span>
         <a class="sl-carte" href="${echap(n.lien)}">
-          ${visuel}
+          ${visuel(n)}
           <span class="sl-corps">
             <span class="sl-rub">${echap(SL_RUBRIQUE[n.type] || "À lire")}${n.acces === "membre" ? ' <em class="sl-membre">Membre</em>' : ""}</span>
             <span class="sl-t">${echap(n.titre)}</span>
@@ -245,14 +250,14 @@ function poserSuite(id) {
           </span>
         </a></li>`;
     };
-    corps.insertAdjacentHTML("beforeend", `<section class="suite-logique" aria-label="La suite logique">
+    conteneur.insertAdjacentHTML("beforeend", `<section class="suite-logique" aria-label="Le fil d'Iris">
       <div class="sl-tete">
-        <p class="sl-kicker">${nomFil ? "Le fil rouge" : "La suite logique"}</p>
-        <h2 class="sl-titre">${echap(nomFil || "Voici la suite")}</h2>
+        <p class="sl-kicker">${nomFil ? "Le fil d'Iris" : "La suite"}</p>
+        <h2 class="sl-titre">${echap(nomFil || "À lire ensuite")}</h2>
         ${total ? `<p class="sl-duree"><b>${s.length} lecture${s.length > 1 ? "s" : ""}</b> · ${total} min de plus</p>` : ""}
       </div>
-      <ol class="sl-liste">${s.map(carte).join("")}</ol>
-      <p class="sl-note">Ces suites sont choisies par la rédaction, d'après le fil de l'article. Iris ne garde rien sur vous : seulement ce que vous avez lu aujourd'hui, sur cet appareil, pour ne pas vous le reproposer.</p>
+      <ol class="sl-liste" style="--sl-n:${s.length}">${s.map(carte).join("")}</ol>
+      <p class="sl-note">Le fil d'Iris relie chaque contenu à ceux qui racontent la même histoire : c'est la rédaction qui les choisit. Iris ne garde rien sur vous, seulement ce que vous avez lu aujourd'hui, sur cet appareil, pour ne pas vous le reproposer.</p>
     </section>`);
   });
 }
@@ -1670,9 +1675,11 @@ function plusLecture(id) {
   } else if (id === "meteo" || id.startsWith("meteo-")) {
     const e = editions.find((x) => "meteo-" + x.id === id) || editions[0];
     boite.innerHTML = e ? meteoComplete(e) : `<p class="muted">La première météo de la semaine arrive dimanche.</p>`;
+    if (e) poserFil("#plus-meteo-" + e.id, boite);
   } else {
     const a = (PLUS.et_si || []).find((x) => "etsi-" + x.id === id);
     boite.innerHTML = a ? etSiComplet(a) : `<p class="muted">Cet article n'existe pas ou n'est plus en ligne.</p>`;
+    if (a) poserFil("#plus-etsi-" + a.id, boite);
   }
   window.scrollTo(0, 0);
 }
@@ -1865,7 +1872,7 @@ function passeAfficher(id) {
   if (!boite) return;
   const eps = PASSE.episodes || [];
   const ep = id && eps.find((x) => x.id === id && x.statut === "publie");
-  if (ep) { boite.innerHTML = paEpisode(ep); window.scrollTo(0, 0); return; }
+  if (ep) { boite.innerHTML = paEpisode(ep); poserFil("#passe-" + ep.id, boite); window.scrollTo(0, 0); return; }
   const une = paTrier(eps)[0];
   const reste = paTrier(eps.filter((x) => x !== une));
   const haut = /^[\w\-./]+$/.test(PASSE.visuel_haut || "") ? PASSE.visuel_haut : "";
