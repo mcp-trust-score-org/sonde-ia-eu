@@ -281,6 +281,50 @@ if (window.IrisSuite) {
   window.addEventListener("hashchange", () => IrisSuite.marquerLu(location.hash));
 }
 
+/* ---------- Vidéo dans un article ----------
+   Le lecteur de X ou de YouTube n'est chargé qu'après un clic : avant, la plateforme ne sait rien du lecteur.
+   Dans l'article : "video": { "url": "https://x.com/…/status/123", "legende": "…" }. Autre adresse : simple lien. */
+function lecteurVideo(url) {
+  let u;
+  try { u = new URL(url); } catch (e) { return null; }
+  if (u.protocol !== "https:") return null;
+  const hote = u.hostname.replace(/^(www|m|mobile)\./, "");
+  if (hote === "x.com" || hote === "twitter.com") {
+    const m = u.pathname.match(/\/status\/(\d+)/);
+    return m && { nom: "X", forme: "post", src: `https://platform.twitter.com/embed/Tweet.html?id=${m[1]}&dnt=true&lang=fr&theme=dark` };
+  }
+  if (hote === "youtube.com" || hote === "youtu.be") {
+    const m = hote === "youtu.be" ? u.pathname.match(/^\/([\w-]{11})$/) : (u.searchParams.get("v") || u.pathname.split("/").pop() || "").match(/^([\w-]{11})$/);
+    return m && { nom: "YouTube", forme: "large", src: `https://www.youtube-nocookie.com/embed/${m[1]}?rel=0` };
+  }
+  return null;
+}
+function blocVideo(a) {
+  const v = a.video, l = v && lecteurVideo(v.url);
+  if (!l) return "";
+  const sur = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  return `<figure class="art-video">
+      <div class="av-cadre av-${l.forme}" data-src="${sur(l.src)}" data-titre="${sur(v.legende || "Vidéo")}">
+        <button type="button" class="av-lire"><span class="av-rond" aria-hidden="true"></span><b>Voir la vidéo</b>
+        <small>Elle vient de ${l.nom}. En cliquant, vous acceptez que ${l.nom} reçoive des données sur votre visite et dépose des cookies.</small></button>
+      </div>
+      <figcaption>${v.legende ? `${sur(v.legende)} ` : ""}<a href="${sur(v.url)}" target="_blank" rel="noopener">Ouvrir sur ${l.nom} ↗</a></figcaption>
+    </figure>`;
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest(".av-lire");
+  if (!b) return;
+  const cadre = b.parentElement, f = document.createElement("iframe");
+  f.src = cadre.dataset.src;
+  f.title = cadre.dataset.titre;
+  f.allow = "fullscreen; encrypted-media; picture-in-picture";
+  f.allowFullscreen = true;
+  f.referrerPolicy = "strict-origin-when-cross-origin";
+  cadre.replaceChildren(f);
+  cadre.classList.add("av-ouvert");
+  f.focus();
+});
+
 function renderArticle(id) {
   const a = ARTICLES[id];
   const el = document.getElementById("article");
@@ -358,7 +402,7 @@ function renderArticle(id) {
     </header>
     ${visual}
     <div class="art-body">
-      <section class="step"><span class="step-n">01</span><div><h2>Le fait inattendu</h2>${paras(a.fait)}</div></section>
+      <section class="step"><span class="step-n">01</span><div><h2>Le fait inattendu</h2>${paras(a.fait)}${blocVideo(a)}</div></section>
       <section class="step"><span class="step-n">02</span><div><h2>La conséquence technologique</h2>${paras(a.consequence)}</div></section>
       <section class="step"><span class="step-n">03</span><div><h2>${pub ? "Et vous ?" : "La dépendance révélée"}</h2>${paras(a.lien)}</div></section>
       ${ending}

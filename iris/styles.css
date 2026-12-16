@@ -2451,3 +2451,21 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
   .sl-img-cavalier > span { display: none; }
   .sl-t { font-size: 19px; }
 }
+
+/* Vidéo dans un article : rien n'est chargé chez X ou YouTube avant le clic */
+.art-video { margin: 22px 0 8px; }
+.av-cadre { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.av-lire { width: 100%; min-height: 240px; padding: 28px 22px; border: 0; background: transparent; color: var(--cream); font: 400 16px var(--f-body); cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; }
+.av-lire b { font-family: var(--f-display); font-weight: 800; font-size: 26px; text-transform: uppercase; }
+.av-lire small { max-width: 44ch; font-size: 14px; line-height: 1.5; color: #B5B5B5; }
+.av-rond { width: 64px; height: 64px; border-radius: 50%; background: var(--yellow); display: grid; place-items: center; }
+.av-rond::after { content: ""; margin-left: 5px; border-left: 20px solid var(--bg); border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
+.av-lire:hover { background: var(--panel-2); }
+.av-lire:focus-visible { outline: 3px solid var(--yellow); outline-offset: -3px; }
+.av-cadre iframe { display: block; width: 100%; border: 0; }
+.av-large iframe { aspect-ratio: 16 / 9; }
+.av-post.av-ouvert { max-width: 550px; margin: 0 auto; background: transparent; border: 0; border-radius: 0; }
+.av-post iframe { height: 730px; }
+.art-video figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: #B5B5B5; }
+.art-video figcaption a { color: var(--cream); }
+@media (max-width: 640px) { .av-post iframe { height: 680px; } }
