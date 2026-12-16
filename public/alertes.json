@@ -1,5 +1,18 @@
 [
  {
+  "fournisseur": "scaleway",
+  "type": "vigilance",
+  "niveau": "orange",
+  "titre": "Vigilance orange sur Scaleway",
+  "texte": "Scaleway Generative APIs : Temps de réponse 3,3 fois plus long que d'habitude.",
+  "horodatage": "2026-12-16T10:51:04+00:00",
+  "id": "scaleway-vigilance-202612161051",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
   "fournisseur": "ovhcloud",
   "type": "vigilance",
   "niveau": "orange",
@@ -1281,19 +1294,6 @@
   "texte": "Mistral AI : Temps de réponse 2,9 fois plus long que d'habitude.",
   "horodatage": "2026-12-05T06:40:40+00:00",
   "id": "mistral-vigilance-202612050640",
-  "canaux": [
-   "ntfy",
-   "site"
-  ]
- },
- {
-  "fournisseur": "mistral",
-  "type": "vigilance",
-  "niveau": "orange",
-  "titre": "Vigilance orange sur Mistral",
-  "texte": "Mistral AI : Temps de réponse 3,0 fois plus long que d'habitude.",
-  "horodatage": "2026-12-05T05:10:40+00:00",
-  "id": "mistral-vigilance-202612050510",
   "canaux": [
    "ntfy",
    "site"
