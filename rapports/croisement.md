@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-15T23:24:20Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-15T23:11:00Z
+Généré le 2026-12-16T00:01:09Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-15T23:42:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -27,7 +27,7 @@ _1 événement(s) tombent hors de la période mesurée par la sonde : non crois�
 
 ### Cloudflare : AI Gateway Meta models returning 503 errors — Mistral
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 20
+- Mesures dans la fenêtre : 54
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Cloudflare : Network Performance Issues in Paris, France — Mistral

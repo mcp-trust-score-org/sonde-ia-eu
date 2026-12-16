@@ -4,19 +4,19 @@
     "nom": "OVHcloud AI Endpoints",
     "pays": "FR"
   },
-  "genere_le": "2026-12-15T04:48:57+00:00",
+  "genere_le": "2026-12-15T23:58:48+00:00",
   "periode": {
-    "debut": "2026-11-15T19:39:19+00:00",
-    "fin": "2026-12-15T04:48:56+00:00"
+    "debut": "2026-11-16T06:22:41+00:00",
+    "fin": "2026-12-15T23:58:48+00:00"
   },
   "performance": [
     {
       "modele": "gpt-oss-120b",
-      "appels": 334,
-      "disponibilite_pct": 88.32,
-      "ttft_median_ms": 782,
-      "ttft_p95_ms": 1293,
-      "heures_avec_echec": 38,
+      "appels": 342,
+      "disponibilite_pct": 88.89,
+      "ttft_median_ms": 781,
+      "ttft_p95_ms": 1308,
+      "heures_avec_echec": 37,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
         "anonyme"
@@ -24,10 +24,10 @@
     },
     {
       "modele": "llama-3.3-70b",
-      "appels": 330,
-      "disponibilite_pct": 97.58,
-      "ttft_median_ms": 737,
-      "ttft_p95_ms": 6073,
+      "appels": 339,
+      "disponibilite_pct": 97.64,
+      "ttft_median_ms": 732,
+      "ttft_p95_ms": 5636,
       "heures_avec_echec": 8,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -36,10 +36,10 @@
     },
     {
       "modele": "mistral-small-3.2",
-      "appels": 342,
-      "disponibilite_pct": 99.42,
-      "ttft_median_ms": 323,
-      "ttft_p95_ms": 26917,
+      "appels": 353,
+      "disponibilite_pct": 99.43,
+      "ttft_median_ms": 317,
+      "ttft_p95_ms": 27176,
       "heures_avec_echec": 2,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -48,7 +48,7 @@
     }
   ],
   "reseau": {
-    "dernier_releve": "2026-12-15T04:36:13+00:00",
+    "dernier_releve": "2026-12-15T23:46:12+00:00",
     "point_de_mesure": "GitHub Actions (runner hébergé, région non garantie)",
     "verdict": "ue_observe",
     "constats": [
@@ -64,26 +64,26 @@
     "verdicts_sur_periode": [
       "ue_observe"
     ],
-    "releves": 52
+    "releves": 57
   },
   "stabilite": [
     {
       "modele": "gpt-oss-120b",
-      "empreintes": 52,
+      "empreintes": 57,
       "derniere_similarite": null,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "llama-3.3-70b",
-      "empreintes": 52,
+      "empreintes": 57,
       "derniere_similarite": null,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "mistral-small-3.2",
-      "empreintes": 52,
+      "empreintes": 57,
       "derniere_similarite": null,
       "alertes": [
         {
@@ -104,6 +104,10 @@
         },
         {
           "horodatage": "2026-11-23T13:41:14+00:00",
+          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
+        },
+        {
+          "horodatage": "2026-11-24T04:40:30+00:00",
           "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
         },
         {
@@ -163,6 +167,14 @@
           "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
         },
         {
+          "horodatage": "2026-12-03T03:08:01+00:00",
+          "raison": "similarité 0.58 sous la variation normale (médiane 1.00, limite 0.96)"
+        },
+        {
+          "horodatage": "2026-12-04T04:40:27+00:00",
+          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
+        },
+        {
           "horodatage": "2026-12-04T04:58:40+00:00",
           "raison": "similarité 0.58 sous la variation normale (médiane 1.00, limite 0.96)"
         },
@@ -200,6 +212,10 @@
         },
         {
           "horodatage": "2026-12-11T04:40:35+00:00",
+          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
+        },
+        {
+          "horodatage": "2026-12-11T20:08:29+00:00",
           "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
         },
         {
@@ -381,6 +397,10 @@
     },
     {
       "manifeste": "2026-12-14.json",
+      "ancrage_ots": true
+    },
+    {
+      "manifeste": "2026-12-15.json",
       "ancrage_ots": true
     }
   ],
