@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-16T16:24:05+00:00",
+ "genere_le": "2026-12-17T06:23:39+00:00",
  "pages": {
   "OpenAI · arrêts de modèles": "ok",
   "Anthropic · arrêts de modèles": "ok",
@@ -22,7 +22,7 @@
    "score": 3,
    "alertes": [],
    "deja": null,
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-16T16:24+00:00"
   },
   {
@@ -30,39 +30,23 @@
    "media": "OpenAI · arrêts de modèles",
    "titre": "OpenAI · arrêts de modèles : la page a changé",
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "date": "2026-12-16T06:23+00:00",
+   "date": "2026-12-17T06:23+00:00",
    "etiquette": "fin",
    "fournisseurs": [
     "OpenAI"
    ],
    "lignes": [
-    "Tokenizer",
-    "Plugin analytics"
+    "The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on December 15, 2026 , ahead of the original January 6, 2027 cutoff for new jobs.",
+    "You can still list the models your project can access and use each fine-tuned model for inference until its base model shuts down.",
+    "Job history is no longer available. If you saved file IDs, use them to download available training, validation, and result files that you have permission to keep.",
+    "These endpoints under /v1/fine_tuning return HTTP 410:",
+    "Use existing models and manage checkpoint access"
    ],
    "score": 4,
    "alertes": [],
    "deja": "OpenAI (2027-01-14)",
    "nouveau": false,
    "vu_le": "2026-12-11T06:23+00:00"
-  },
-  {
-   "source": "page officielle",
-   "media": "Microsoft Azure · retraits de modèles",
-   "titre": "Microsoft Azure · retraits de modèles : la page a changé",
-   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "date": "2026-12-16T06:23+00:00",
-   "etiquette": "fin",
-   "fournisseurs": [
-    "Microsoft"
-   ],
-   "lignes": [
-    "Documentation index: https://learn.microsoft.com/llms.txt"
-   ],
-   "score": 4,
-   "alertes": [],
-   "deja": "Microsoft (2027-01-20)",
-   "nouveau": false,
-   "vu_le": "2026-12-10T06:23+00:00"
   }
  ],
  "comparateur": {
