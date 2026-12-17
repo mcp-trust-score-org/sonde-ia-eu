@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-16T15:05:13+00:00",
+ "genere_le": "2026-12-17T08:36:10+00:00",
  "chaines": {
   "@aiDotEngineer": "UCLKPca3kwwd-B59HNr-_lvA",
   "@ycombinator": "UCcefcZRL2oaA_uBNeo5UOWg",
@@ -10,7 +10,7 @@
  },
  "flux": {
   "AI Engineer (conférences)": "ok (15)",
-  "Y Combinator": "ok (10)",
+  "Y Combinator": "ok (9)",
   "AWS Events": "ok (15)",
   "Google Cloud Tech": "ok (15)",
   "VivaTech": "ok (0)",
@@ -21,15 +21,15 @@
   "Journal du Net (IA)": "ok (60)",
   "ZDNet France": "erreur (HTTPStatusError)",
   "Maddyness": "ok (10)",
-  "L'Usine Digitale": "ok (12)",
+  "L'Usine Digitale": "erreur (HTTPStatusError)",
   "TechCrunch (IA)": "ok (20)",
   "VentureBeat": "erreur (HTTPStatusError)",
   "Analytics India Magazine": "ok (50)",
   "Unite.AI": "ok (25)",
   "Computer Weekly": "ok (20)",
   "Sifted": "ok (24)",
-  "OpenAI": "ok (32)",
-  "Google (blog IA)": "ok (16)",
+  "OpenAI": "ok (30)",
+  "Google (blog IA)": "ok (17)",
   "Next": "ok (50)",
   "Numerama": "ok (15)",
   "Usbek & Rica": "ok (17)",
@@ -39,19 +39,19 @@
   "Rest of World": "ok (5)",
   "404 Media": "ok (15)",
   "Ars Technica": "ok (20)",
-  "The Register": "ok (50)",
-  "franceinfo": "ok (25)",
+  "The Register": "erreur (HTTPStatusError)",
+  "franceinfo": "ok (35)",
   "IT for Business": "ok (10)",
   "Ouest-France": "ok (10)",
   "Le Monde du Droit": "erreur (ParseError)",
   "CNIL": "ok (10)",
   "Clubic": "ok (50)",
   "ActuIA": "ok (15)",
-  "Les Numériques": "ok (17)",
-  "CNRS Le journal": "ok (8)",
-  "franceinfo Culture": "ok (17)",
+  "Les Numériques": "ok (16)",
+  "CNRS Le journal": "ok (7)",
+  "franceinfo Culture": "ok (19)",
   "20 Minutes": "ok (30)",
-  "Le Monde": "ok (13)",
+  "Le Monde": "ok (15)",
   "France 24": "ok (24)",
   "BBC News": "ok (35)"
  },
@@ -66,33 +66,33 @@
  "candidats": [
   {
    "media": "AWS Events",
-   "titre": "Inside Amazon EKS: the resilient foundation for critical workloads",
-   "url": "https://www.youtube.com/watch?v=yS77dyyjOy0",
-   "date": "2026-12-15T18:49+00:00",
-   "resume": "Real-time financial systems, large-scale AI, and mission-critical platforms run on Kubernetes, and they demand a robust engineering foundation. This session goes under the hood of what makes Amazon EKS the backbone for the most demanding workloads. See how cellular isolation contains blast radius and EKS Provisioned Control Planes eliminate downtime during peak operational periods, backed by an in",
-   "langue": "anglais",
-   "video": true,
-   "type": "une journée",
-   "suivie": null,
-   "score": 4,
-   "alertes": [],
-   "nouveau": false,
-   "vu_le": "2026-12-16T00:01+00:00"
-  },
-  {
-   "media": "AWS Events",
-   "titre": "Agentic-Led Modernization: First Movers' Winning Formula with AWS Transform",
-   "url": "https://www.youtube.com/watch?v=9OwTFcPmzRI",
-   "date": "2026-12-15T17:25+00:00",
-   "resume": "Continuous modernization isn't optional — it's the engine of speed and competitive advantage. In this session, hear what early-adopter AWS Partners discovered building on AWS Transform, how composability lets them embed their own IP while harnessing AWS's customer reach, funding, and brand, and where the roadmap",
+   "titre": "Building AI with the business at Marsh",
+   "url": "https://www.youtube.com/watch?v=I87Rq3zsNGM",
+   "date": "2026-12-16T22:08+00:00",
+   "resume": "Marsh, the world’s largest insurance broker, is using agentic AI to redesign its high-volume operational work. Join us for a candid conversation with Paul Beswick, Marsh’s Chief Information and Operations Officer, as he shares why Marsh took this on, how it is going about the redesign, what’s working, what’s been hard, and learnings that can inform your own efforts.",
    "langue": "anglais",
    "video": true,
    "type": "récit d'entreprise",
    "suivie": null,
    "score": 3,
    "alertes": [],
-   "nouveau": false,
-   "vu_le": "2026-12-16T00:01+00:00"
+   "nouveau": true,
+   "vu_le": "2026-12-17T08:36+00:00"
+  },
+  {
+   "media": "AI Engineer (conférences)",
+   "titre": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+   "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+   "date": "2026-12-16T20:00+00:00",
+   "resume": "Code can pass a review and still violate the behavior a business needs. Taylor demonstrates Gitar with three pull requests in a ticketing application, moving from an initial review to contextual rules and automated fixes. Ticket transfers, hidden fees and repeat scans show why intent matters alongside tests. The workshop also covers CI failure diagnosis, merge controls and checks across repositori",
+   "langue": "anglais",
+   "video": true,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 3,
+   "alertes": [],
+   "nouveau": true,
+   "vu_le": "2026-12-17T08:36+00:00"
   },
   {
    "media": "AI Engineer (conférences)",
@@ -140,45 +140,11 @@
    "vu_le": "2026-12-16T00:01+00:00"
   },
   {
-   "media": "L'Usine Digitale",
-   "titre": "Avec GPT-6.3 Astra, OpenAI sort un modèle capable de travailler plus de 24 heures en autonomie... mais avec moins de contrôle sur ses actions",
-   "url": "https://www.usine-digitale.fr/intelligence-artificielle/openai/avec-gpt-63-astra-openai-sort-un-modele-capable-de-travailler-plus-de-24-heures-en-autonomie-mais-avec-moins-de-controle-sur-ses-actions.JYLOECAPINAKZEWP6N4ERR35CM.html",
-   "date": "2026-12-15T17:06+00:00",
+   "media": "Sifted",
+   "titre": "‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn",
+   "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
+   "date": "2026-12-17T05:00+00:00",
    "resume": null,
-   "langue": "français",
-   "video": false,
-   "type": "une journée",
-   "suivie": null,
-   "score": 2,
-   "alertes": [
-    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
-   ],
-   "nouveau": true,
-   "vu_le": "2026-12-16T15:05+00:00"
-  },
-  {
-   "media": "Analytics India Magazine",
-   "titre": "Inside Kroger’s India Bet—and What It Means for Outsourcing and US AI Buildout",
-   "url": "https://analyticsindiamag.com/gcc/inside-krogers-india-betand-what-it-means-for-outsourcing-and-us-ai-buildout",
-   "date": "2026-12-11T13:33+00:00",
-   "resume": "As US enterprises shrink headquarters while scaling Indian GCCs, experts warn of broken career ladders, fierce Bengaluru poaching, and non-linear hiring ahead.",
-   "langue": "anglais",
-   "video": false,
-   "type": "une journée",
-   "suivie": null,
-   "score": 2,
-   "alertes": [
-    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
-   ],
-   "nouveau": false,
-   "vu_le": "2026-12-13T18:40+00:00"
-  },
-  {
-   "media": "Unite.AI",
-   "titre": "Correcting Learners Mid-Conversation: Lessons From Building an AI Language Tutor",
-   "url": "https://www.unite.ai/ai-language-tutor-real-time-pronunciation-feedback/",
-   "date": "2026-12-16T12:23+00:00",
-   "resume": "Good language teachers do two things at once during a speaking exercise. They keep the conversation going, since students build fluency only by talking. They also decide, in a split second, which mistakes deserve a pause and which can wait until the end of the lesson. To an observer, that decision looks like instinct. When SapientPro’s engineers built an AI language tutor with live avatars for a l",
    "langue": "anglais",
    "video": false,
    "type": "récit d'entreprise",
@@ -188,7 +154,42 @@
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
    "nouveau": true,
-   "vu_le": "2026-12-16T15:05+00:00"
+   "vu_le": "2026-12-17T08:36+00:00"
+  },
+  {
+   "media": "TechCrunch (IA)",
+   "titre": "How Higgsfield built a fast-growing business around AI video",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "date": "2026-12-17T04:53+00:00",
+   "resume": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "langue": "anglais",
+   "video": false,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 1,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": true,
+   "vu_le": "2026-12-17T08:36+00:00"
+  },
+  {
+   "media": "Google (blog IA)",
+   "titre": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-15T15:00+00:00",
+   "resume": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+   "langue": "anglais",
+   "video": false,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 0,
+   "alertes": [
+    "Raconté par Google, le fournisseur lui-même : à recouper avec la presse ou l'entreprise.",
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": true,
+   "vu_le": "2026-12-17T08:36+00:00"
   }
  ]
 }
