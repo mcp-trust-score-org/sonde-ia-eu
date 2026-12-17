@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-17T22:51:10+00:00",
+ "genere_le": "2026-12-17T23:01:26+00:00",
  "suivis": {
   "mistral": "Mistral",
   "scaleway": "Scaleway",
@@ -7,32 +7,6 @@
   "ionos": "IONOS"
  },
  "jours": [
-  {
-   "date": "2026-12-04",
-   "etat": "orage",
-   "fournisseurs": {
-    "mistral": {
-     "etat": "soleil",
-     "mesures": 167,
-     "echecs": 0
-    },
-    "scaleway": {
-     "etat": "soleil",
-     "mesures": 167,
-     "echecs": 0
-    },
-    "ovhcloud": {
-     "etat": "orage",
-     "mesures": 126,
-     "echecs": 2
-    },
-    "ionos": {
-     "etat": "soleil",
-     "mesures": 167,
-     "echecs": 0
-    }
-   }
-  },
   {
    "date": "2026-12-05",
    "etat": "orage",
@@ -370,29 +344,35 @@
      "echecs": 0
     }
    }
+  },
+  {
+   "date": "2026-12-18",
+   "etat": "soleil",
+   "fournisseurs": {
+    "mistral": {
+     "etat": "soleil",
+     "mesures": 1,
+     "echecs": 0
+    },
+    "scaleway": {
+     "etat": "soleil",
+     "mesures": 1,
+     "echecs": 0
+    },
+    "ovhcloud": {
+     "etat": "soleil",
+     "mesures": 1,
+     "echecs": 0
+    },
+    "ionos": {
+     "etat": "soleil",
+     "mesures": 1,
+     "echecs": 0
+    }
+   }
   }
  ],
  "coupures": [
-  {
-   "fournisseur": "ovhcloud",
-   "nom": "OVHcloud",
-   "debut": "2026-12-04T13:20:35+00:00",
-   "mesures_en_echec": 1,
-   "fin": "2026-12-04T13:30:52+00:00",
-   "jour": "2026-12-04",
-   "de": "14 h 20",
-   "a": "14 h 30"
-  },
-  {
-   "fournisseur": "ovhcloud",
-   "nom": "OVHcloud",
-   "debut": "2026-12-04T20:30:57+00:00",
-   "mesures_en_echec": 1,
-   "fin": "2026-12-04T20:40:39+00:00",
-   "jour": "2026-12-04",
-   "de": "21 h 30",
-   "a": "21 h 40"
-  },
   {
    "fournisseur": "ovhcloud",
    "nom": "OVHcloud",
@@ -568,9 +548,10 @@
    "nom": "OVHcloud",
    "debut": "2026-12-17T22:20:54+00:00",
    "mesures_en_echec": 1,
-   "en_cours": true,
+   "fin": "2026-12-17T23:01:20+00:00",
    "jour": "2026-12-17",
-   "de": "23 h 20"
+   "de": "23 h 20",
+   "a": "0 h 01 le lendemain"
   }
  ],
  "methode": "Veille de la sonde Iris, environ une mesure toutes les dix minutes par fournisseur. Une coupure va de la première mesure en échec à la première mesure réussie : elle a pu être plus courte."
