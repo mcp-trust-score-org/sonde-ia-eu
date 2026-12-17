@@ -1,6 +1,80 @@
 {
  "une": [
   {
+   "id": "20261217-une-intrusion-chez-linxo-jusqu-a-400-000-clients-p",
+   "rubrique": "une",
+   "date": "2026-12-17",
+   "tag": "Cybersécurité",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cyber.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Une intrusion chez Linxo.<br/>Jusqu'à <mark>400 000 clients</mark> potentiellement touchés.",
+   "chapo": "Linxo rassemble dans une seule appli les comptes que ses clients ont dans différentes banques. C'est cet intermédiaire, filiale du Crédit Agricole, qui a subi une intrusion. Les mots de passe bancaires auraient été épargnés, pas l'historique des dépenses.",
+   "fait": [
+    "L'intrusion date du 14 décembre. Linxo a coupé l'accès à ses services après l'avoir découverte, puis a prévenu ses utilisateurs deux jours plus tard. Noms, adresses mail, IBAN, soldes et transactions ont pu être collectés. Le Crédit Agricole dit avoir porté plainte.",
+    "Selon Linxo, les identifiants et les mots de passe des comptes reliés à l'appli n'ont pas été compromis, et l'incident est contenu. Selon le groupe, seuls les utilisateurs directs de l'appli sont concernés, pas les clients des entreprises qui utilisent sa technologie."
+   ],
+   "consequence": [
+    "Un solde et une liste de dépenses en disent long : l'employeur, le loyer, les abonnements, les habitudes. Un escroc qui les connaît peut se faire passer pour un conseiller bancaire avec des détails exacts.",
+    "La même semaine, Floa, filiale de BNP Paribas, a signalé une extraction de données de clients. La cause est différente : l'entreprise l'attribue à une personne identifiée en interne. Aucun lien entre les deux affaires n'est établi."
+   ],
+   "lien": [
+    "Rien n'indique à ce jour que les systèmes du Crédit Agricole aient été touchés. Les données étaient aussi ailleurs, chez un intermédiaire. Le règlement européen DORA couvre les banques comme les établissements de paiement, et leur demande de suivre leurs prestataires informatiques. L'ACPR, qui surveille le secteur en France, constatait dans un bilan présenté en janvier qu'un tiers était impliqué dans plus de la moitié des incidents déclarés.",
+    "Combien d'entreprises savent dire quels intermédiaires gardent une copie des données de leurs clients, et laquelle ?"
+   ],
+   "sources": [
+    {
+     "label": "Next : Linxo et Floa, deux fuites de données aux origines différentes",
+     "url": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/"
+    },
+    {
+     "label": "Mac4Ever : quelles données ont été compromises chez Linxo",
+     "url": "https://www.mac4ever.com/securite/199730-cyberattaque-chez-une-filiale-du-credit-agricole-quelles-donnees-ont-ete-compromises"
+    },
+    {
+     "label": "FrenchBreaches : le message de Linxo à ses utilisateurs",
+     "url": "https://frenchbreaches.com/blog/linxo-credit-agricole-cyberattaque-fuite-donnees-bancaires"
+    },
+    {
+     "label": "ACPR : bilan de DORA, janvier 2026 (PDF)",
+     "url": "https://acpr.banque-france.fr/system/files/2026-01/20260115_presentation_bilan_dora.pdf"
+    },
+    {
+     "label": "ACPR : les entités concernées par la déclaration d'incidents DORA (PDF)",
+     "url": "https://acpr.banque-france.fr/system/files/2025-06/Instruction_2025-I-09.pdf"
+    }
+   ],
+   "mini": {
+    "fait": "Linxo, filiale du Crédit Agricole, a subi une intrusion : jusqu'à 400 000 utilisateurs sont potentiellement concernés.",
+    "consequence": "IBAN, soldes et transactions ont pu être collectés, mais pas les mots de passe bancaires, selon Linxo.",
+    "dependance": "Les données bancaires vivent aussi chez des intermédiaires, hors des systèmes de la banque."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Sans objet : une intrusion chez une entreprise que la sonde ne suit pas."
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-17T08:55:57+00:00"
+  },
+  {
    "id": "20261216-la-loi-sur-la-cybersecurite-est-votee-une-attaque-",
    "rubrique": "une",
    "date": "2026-12-16",
@@ -1859,5 +1933,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-16T18:16:40+00:00"
+ "mis_a_jour": "2026-12-17T08:55:57+00:00"
 }
