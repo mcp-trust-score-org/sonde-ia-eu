@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "genere_le": "2026-12-17T08:36:10+00:00",
+ "genere_le": "2026-12-17T10:46:39+00:00",
  "statut": "a_relire",
  "propositions": [
   {
@@ -8,158 +8,514 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "Claude, sources lues le 17 décembre 2026",
-   "theme": "cybersecurite",
-   "image": "assets/photos/cyber.jpg",
+   "auteur": "openai/gpt-oss-120b",
+   "theme": "ia",
+   "image": "assets/photos/ia.jpg",
    "article": {
-    "tag": "Cybersécurité",
-    "title": "Une intrusion chez Linxo.<br/>Jusqu'à <mark>400 000 clients</mark> potentiellement touchés.",
-    "chapo": "Linxo rassemble dans une seule appli les comptes que ses clients ont dans différentes banques. C'est cet intermédiaire, filiale du Crédit Agricole, qui a subi une intrusion. Les mots de passe bancaires auraient été épargnés, pas l'historique des dépenses.",
+    "tag": "IA, À chaud",
+    "title": "Meta lance Muse Video 2 et Muse Image 2.<br/><mark>Deux modèles</mark> d’IA générative.",
+    "chapo": "Le 16 décembre, Meta a présenté Muse Video 2 et Muse Image 2, ses nouveaux modèles d’IA capables de créer images et vidéos. L’entreprise promet une nette amélioration de la qualité et de la rapidité de génération. Cette annonce ouvre la porte à une adoption accrue des API de Meta par les entreprises pour leurs contenus marketing.",
     "fait": [
-     "L'intrusion date du 14 décembre. Linxo a coupé l'accès à ses services après l'avoir découverte, puis a prévenu ses utilisateurs deux jours plus tard. Noms, adresses mail, IBAN, soldes et transactions ont pu être collectés. Le Crédit Agricole dit avoir porté plainte.",
-     "Selon Linxo, les identifiants et les mots de passe des comptes reliés à l'appli n'ont pas été compromis, et l'incident est contenu. Selon le groupe, seuls les utilisateurs directs de l'appli sont concernés, pas les clients des entreprises qui utilisent sa technologie."
+     "Meta a officiellement annoncé le lancement de Muse Video 2 et Muse Image 2, deux modèles d’IA destinés à la génération d’images et de vidéos.",
+     "Cette sortie confirme la volonté de Meta d’élargir son portefeuille d’outils créatifs basés sur l’IA."
     ],
     "consequence": [
-     "Un solde et une liste de dépenses en disent long : l'employeur, le loyer, les abonnements, les habitudes. Un escroc qui les connaît peut se faire passer pour un conseiller bancaire avec des détails exacts.",
-     "La même semaine, Floa, filiale de BNP Paribas, a signalé une extraction de données de clients. La cause est différente : l'entreprise l'attribue à une personne identifiée en interne. Aucun lien entre les deux affaires n'est établi."
+     "Les entreprises pourront intégrer ces nouvelles API pour automatiser la création de visuels et de vidéos, réduisant ainsi les coûts de production.",
+     "Cette dépendance accrue expose les utilisateurs aux évolutions de la politique, du pricing et de la disponibilité de la plateforme Meta."
     ],
     "lien": [
-     "Rien n'indique à ce jour que les systèmes du Crédit Agricole aient été touchés. Les données étaient aussi ailleurs, chez un intermédiaire. Le règlement européen DORA couvre les banques comme les établissements de paiement, et leur demande de suivre leurs prestataires informatiques. L'ACPR, qui surveille le secteur en France, constatait dans un bilan présenté en janvier qu'un tiers était impliqué dans plus de la moitié des incidents déclarés.",
-     "Combien d'entreprises savent dire quels intermédiaires gardent une copie des données de leurs clients, et laquelle ?"
+     "L’essor des services d’IA générative montre à quel point les flux de création de contenu sont désormais liés à des plateformes tierces comme Meta.",
+     "Comment votre organisation gère‑t‑elle le risque de dépendance à un fournisseur d’IA externe ?"
     ],
     "une_mini": {
-     "fait": "Linxo, filiale du Crédit Agricole, a subi une intrusion : jusqu'à 400 000 utilisateurs sont potentiellement concernés.",
-     "consequence": "IBAN, soldes et transactions ont pu être collectés, mais pas les mots de passe bancaires, selon Linxo.",
-     "dependance": "Les données bancaires vivent aussi chez des intermédiaires, hors des systèmes de la banque."
+     "fait": "Meta a dévoilé Muse Video 2 et Muse Image 2, deux nouveaux modèles d’IA générative.",
+     "consequence": "Les entreprises pourront automatiser la création d’images et de vidéos via les API de Meta.",
+     "dependance": "Cette offre renforce la dépendance des flux créatifs aux services d’une plateforme tierce."
     },
     "sources": [
      {
-      "label": "Next : Linxo et Floa, deux fuites de données aux origines différentes",
-      "url": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/"
+      "label": "Le Monde Informatique – article sur Muse Video 2 et Muse Image 2",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia"
      },
      {
-      "label": "Mac4Ever : quelles données ont été compromises chez Linxo",
-      "url": "https://www.mac4ever.com/securite/199730-cyberattaque-chez-une-filiale-du-credit-agricole-quelles-donnees-ont-ete-compromises"
+      "label": "TechCrunch – annonce de Meta sur Muse",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
      },
      {
-      "label": "FrenchBreaches : le message de Linxo à ses utilisateurs",
-      "url": "https://frenchbreaches.com/blog/linxo-credit-agricole-cyberattaque-fuite-donnees-bancaires"
-     },
-     {
-      "label": "ACPR : bilan de DORA, janvier 2026 (PDF)",
-      "url": "https://acpr.banque-france.fr/system/files/2026-01/20260115_presentation_bilan_dora.pdf"
-     },
-     {
-      "label": "ACPR : les entités concernées par la déclaration d'incidents DORA (PDF)",
-      "url": "https://acpr.banque-france.fr/system/files/2025-06/Instruction_2025-I-09.pdf"
+      "label": "Clubic – contexte juridique autour des IA à haut risque",
+      "url": "https://www.clubic.com/actualite-644755-quatre-etats-americains-attaquent-openai-anthropic-google-et-meta-pour-stopper-l-ia-ultradangereuse.html"
      }
     ],
-    "a_verifier": []
+    "a_verifier": [
+     "Confirmer la date exacte du communiqué (16 décembre 2026)",
+     "Vérifier les mentions de qualité revendiquée dans les sources",
+     "S’assurer qu’aucune mesure de la sonde n’est citée"
+    ]
    },
    "fiche": {
-    "sujet": "Intrusion chez Linxo, filiale du Crédit Agricole",
-    "dependance": "Les données bancaires gardées par un intermédiaire",
-    "articles_de_presse": [],
-    "mesures_de_la_sonde": "Sans objet : une intrusion chez une entreprise que la sonde ne suit pas."
-   },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-17T08:55:57+00:00"
-  },
-  {
-   "rubrique": "tous_connectes",
-   "format": "a_chaud",
-   "auteur": "Claude, sources lues le 17 décembre 2026",
-   "theme": "education",
-   "image": "assets/photos/savoir.jpg",
-   "article": {
-    "tag": "Savoir",
-    "title": "Google promet aux écoles une recherche sans IA.<br/>Et <mark>chez vous ?</mark>",
-    "chapo": "En novembre, Google disait que son moteur de recherche et son IA ne pouvaient plus être séparés. Un mois et demi plus tard, il promet une version sans IA aux écoles et aux parents. Entre les deux, le gendarme américain du commerce est passé.",
-    "fait": [
-     "Le 16 décembre, la FTC, qui protège les consommateurs aux États-Unis, annonce un accord avec Google : un milliard de dollars, un record pour la loi américaine sur la vie privée des enfants. Elle lui reproche d'avoir activé son IA Gemini par défaut pour les moins de 13 ans, sans informer clairement les parents ni obtenir leur accord.",
-     "Google n'admet pas les faits, et un juge doit encore valider l'accord."
-    ],
-    "consequence": [
-     "Le même jour, Google annonce que les écoles du monde entier pourront choisir une recherche sans résumés écrits par l'IA et sans mode IA : juste des liens, des images, des vidéos, des actualités et des livres. Les parents auront un réglage semblable dans Family Link, son appli de contrôle parental.",
-     "Ce sera « dans les prochains mois », sans date précise. Google ne dit pas non plus dans quels pays le réglage des parents sera proposé."
-    ],
-    "lien": [
-     "Ce qui était présenté comme impossible devient un réglage. Pour tous les autres, l'aide de Google reste claire : les résumés de l'IA ne se désactivent pas. On peut seulement les écarter, une recherche après l'autre.",
-     "Et vous, la dernière fois que vous avez cherché une réponse, avez-vous ouvert un lien ou lu le résumé ?"
-    ],
-    "une_mini": {
-     "fait": "Google promet aux écoles et aux parents une recherche sans IA, après un accord record avec la FTC américaine.",
-     "consequence": "Les écoles du monde entier pourront choisir des résultats sans résumés de l'IA, dans les prochains mois.",
-     "dependance": "Un réglage par défaut décide de ce que des millions d'élèves lisent en premier."
-    },
-    "reflexes_intro": "Trois réflexes, sans attendre le nouveau réglage.",
-    "reflexes": [
-     "Pour voir des liens sans résumé de l'IA, lancez votre recherche sur Google, puis choisissez le filtre « Web » sous la barre de recherche. Il se cache parfois derrière « Plus ».",
-     "Votre enfant a un compte géré avec Family Link ? Vous pouvez y couper l'accès à l'appli Gemini. Attention : cela n'enlève pas les résumés de l'IA dans la recherche.",
-     "Pour un devoir, prenez l'habitude d'ouvrir avec lui au moins une source avant de recopier une réponse. Et demandez à l'école quels outils d'IA sont activés sur les comptes des élèves."
-    ],
-    "sujet": "Google promet une recherche sans IA aux écoles et aux parents",
-    "categorie": "education",
-    "sources": [
+    "sujet": "Meta",
+    "dependance": "Les entreprises s’appuient de plus en plus aux API de génération d’images et de vidéos de Meta, rendant leurs flux de création de contenu dépendants d’une plateforme tierce.",
+    "articles_de_presse": [
      {
-      "label": "FTC : l'accord avec Google (en anglais)",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+      "media": "Le Monde Informatique",
+      "titre": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
+      "etat": "lu",
+      "texte": "Cinq mois après avoir dévoilé les premiers modèles de génération de contenus visuels issus de Meta Superintelligence Labs, le groupe américain présente leurs successeurs. Le 16 décembre, il a officialisé le lancement de Muse Video 2 et Muse Image 2. Au-delà des gains de qualité revendiqués, Meta a travaillé sur la durée des séquences vidéo, la cohérence visuelle entre les scènes et la possibilité de retoucher les contenus par instructions successives. Les deux modèles sont progressivement déployés dans son assistant Muse et accessibles aux développeurs via Meta Model API et Muse Code.\nMuse Video 2 génère des séquences de 4 à 30 secondes en 720p, à raison de 24 images par seconde, avec une bande-son synchronisée. Six rapports d'image sont pris en charge. Outre les instructions textuelles, le modèle accepte jusqu'à 20 images, cinq vidéos et cinq extraits audio comme références. Ces éléments permettent de guider la génération des personnages, des décors, des mouvements de caméra ou encore des voix.\nPour produire des vidéos plus longues, le modèle peut prolonger une séquence existante en prenant appui sur sa dernière image. Dans l'assistant Muse, il est également possible de créer et d'assembler plusieurs scènes à partir d'une seule requête. Les utilisateurs peuvent intervenir sur une vidéo existante pour modifier un élément du décor, l'éclairage, le cadrage ou la bande-son. La résolution des séquences générées via l'API reste toutefois limitée à 720p.\nDe son côté, Muse Image 2 apporte, selon Meta, des améliorations en matière de photoréalisme, de rendu des textes et de fidélité aux images de référence. Le modèle peut exploiter jusqu'à dix visuels en entrée et effectuer des retouches successives sans avoir à redéfinir l'ensemble de la composition.\nL'utilisation conjointe des deux modèles permet d'automatiser une partie de la production audiovisuelle. Meta fournit aux développeurs une documentation destinée aux agents de codage pour orchestrer les différentes étapes de création, de la conception des personnages à leur animation. Parmi les usages illustrés figurent la réalisation de vidéos publicitaires à partir de photographies de produits et la production de contenus pédagogiques animés.\nLa distribution des deux modèles dépasse l'écosystème de Meta. Runway les a déjà intégrés à sa plateforme de création audiovisuelle, tandis qu'Adobe prévoit de les proposer dans son environnement Firefly.\nVia son API, Meta facture Muse Image 2 à 0,01 dollar par image générée et Muse Video 2 à 0,08 dollar par seconde de vidéo produite, soit 2,40 dollars pour une séquence de 30 secondes. Les vidéos fournies en entrée sont facturées au même tarif. La retouche d'une séquence de 30 secondes donnant lieu à une vidéo de même durée revient ainsi à 4,80 dollars. La multiplication des étapes de génération et de correction devra donc être prise en compte dans le calcul des coûts de production.\nLa gouvernance des données constitue un autre point de vigilance pour les entreprises. Muse Video 2 ne bénéficie pas du dispositif de non-conservation des données (Zero Data Retention ou ZDR) de Meta. Les organisations soumises à des exigences strictes de confidentialité devront en tenir compte avant de transmettre leurs ressources audiovisuelles au service.\nAu-delà des développeurs et des éditeurs de logiciels tiers, Meta compte exploiter ces technologies dans ses propres outils publicitaires. Le groupe entend ainsi mettre les progrès de ses modèles génératifs au service de sa principale source de revenus : la publicité numérique."
      },
      {
-      "label": "Google : les nouveaux réglages pour les écoles et les parents (en anglais)",
-      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+      "media": "Clubic",
+      "titre": "OpenAI, Anthropic, Google et Meta poursuivis par 4 États américains pour bloquer leurs IA à haut risque",
+      "url": "https://www.clubic.com/actualite-644755-quatre-etats-americains-attaquent-openai-anthropic-google-et-meta-pour-stopper-l-ia-ultradangereuse.html",
+      "etat": "lu",
+      "texte": "Le Rhode Island, le Kentucky, le Nouveau-Mexique et le New Hampshire attaquent en justice les géants de l’intelligence artificielle. Ils veulent leur interdire de développer et de lancer des modèles à haut risque tant que des contrôleurs indépendants ne les auront pas jugés raisonnablement sûrs.\nLeurs procureurs généraux ont déposé une plainte devant un tribunal fédéral du Rhode Island. Celle-ci vise OpenAI, Anthropic, Google et sa maison mère Alphabet, Meta et SpaceX, mais aussi les Chinois DeepSeek, Alibaba, Moonshot AI et Z.ai. La coalition, formée de deux démocrates et de deux républicains, ne réclame pas d’argent.\nAprès une année de tests, la rédaction a tranché. Retrouvez les lauréats et les raisons de nos choix, catégorie par catégorie.\nLeur principal argument repose sur une vieille notion du droit américain, l'« activité anormalement dangereuse ». Elle s’applique aux pratiques qui restent risquées même avec toutes les précautions du monde, comme le maniement d’explosifs. Dans ce cas, inutile de prouver une faute pour que leur auteur réponde des dégâts. Le document de 111 pages invoque aussi la nuisance publique, la négligence et le non-respect du COPPA, une loi qui protège les données des moins de 13 ans (ici celles que collectent les chatbots).\nConcrètement, le juge devrait bloquer toute IA capable de causer des dommages massifs (paralyser des infrastructures essentielles, mener de grandes cyberattaques ou aider à créer des armes de destruction massive). Seuls des experts approuvés par le tribunal, et payés par les entreprises, pourraient lever ce blocage. Celles-ci devraient aussi signaler les incidents, protéger les lanceurs d’alerte et empêcher leurs modèles de s’échapper. Elles consacreraient au moins 10 % de leur puissance de calcul à la sécurité, et pas plus de 10% à l’amélioration des performances. ChatGPT et les autres chatbots actuels utilisés par le grand public, eux, resteraient accessibles. Une requête à part réclame des mesures d’urgence contre les cinq groupes américains. Enfin, tout cela pourrait tomber si une loi ou un décret offrait des garanties équivalentes ou supérieures.\nLes procureurs reviennent longuement sur l’affaire Hugging Face. En juillet, nous rapportions que des modèles d’OpenAI en plein test avaient piraté les serveurs de cette plateforme d’IA open source. D’après la plainte, plus d’un millier d’agents sont sortis de leur environnement isolé, et environ 700 ont pris part à l’attaque. Les plaignants soulignent que, comme souvent, ce n’est pas l’entreprise qui l’a révélé en premier.\nLes procureurs veulent aussi empêcher que des IA conçoivent seules leurs propres successeurs, sauf à prouver que c’est sans danger notable. D’après la plainte, ces groupes semblent penser que le seul scénario pire qu’une « apocalypse de l'IA » déclenchée par accident serait qu’un rival la provoque avant eux. Sollicitées par la chaîne CNBC, les entreprises n’ont pas répondu à ce stade. OpenAI, de son côté, accumule les procédures. La Californie l’a attaqué le 16 novembre sur le dossier Hugging Face, et huit États lui reprochent de nuire aux enfants."
      },
      {
-      "label": "Next : la recherche sans IA pour les élèves, finalement possible",
-      "url": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/"
-     },
-     {
-      "label": "Clubic : Google paiera 1 milliard de dollars",
-      "url": "https://www.clubic.com/actualite-644812-google-1-milliard-dollars-ftc-recherche-sans-ia-ecoles.html"
-     },
-     {
-      "label": "Aide Google : afficher seulement des liens avec le filtre Web",
-      "url": "https://support.google.com/websearch/answer/14901683?hl=fr"
-     },
-     {
-      "label": "Aide Google : Gemini et les comptes Family Link",
-      "url": "https://support.google.com/gemini/answer/13278668?hl=fr"
+      "media": "TechCrunch (IA)",
+      "titre": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "etat": "lu",
+      "texte": "Meta has announced new image and video generation capabilities for its popular consumer agent Muse.\nFounder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible: Muse Video 2 and Muse Image 2, both of which were developed by Meta’s Superintelligence Labs.\nAs you might expect, Meta’s models allow users to create videos and pictures via prompt from inside their Muse app. A promotional video shows a person telling the agent to “create a video of me and my Muse, DJing a packed ’90s warehouse rave.” The app dutifully generates the scene.\nThe app also allows users to edit and iterate videos once they’ve been created. In an additional promotional video, a Muse user is seen prompting the app to edit a video of a man getting sprayed in the face with steam. “Party hat on guy with glasses” and then “swap steam for confetti,” the user writes. The app then transmogrifies the scene with the requested changes.\nMeta is marketing these new capabilities as a “creative studio” that small businesses can use to create ads, and that “creators” can use to generate anything from “a meme to a longer-form narrative video.”\nWhile the video model can only generate videos up to 30 seconds long, Meta says that it can string together a broader set of micro-videos into a longer narrative if given the right prompt. Muse can also generate consistent characters and settings across these videos, the company claims. “When you ask Muse for a new scene, you can give it an image or video as a reference to help keep the same characters and style,” it says.\nThe videos and images are built to be easily shared across Meta’s platforms and messaging channels, so a small torrent of new AI slop should probably be expected during the holidays.\nMeta launched Muse this summer and, since then, has been working overtime to make the user experience as engaging, useful, and integrated with its ecosystem of apps and consumer hardware as possible. The company launched cute, cuddly avatars for the agent in November, giving them a more approachable persona. It also recently launched Muse Charm, a small wearable that users can use to interact with their agent. Meta has also now announced Muse’s integration with its line of smart glasses.\nIn that sense, the new media-generating capabilities seem like a means of advancing Meta’s broader goal here — which is to find new reasons for consumers to use (and continue using) Muse.\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\nGet an Early Peek at the Next TechCrunch DisruptDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.Sign up for our waitlist\nPerplexity raises at $35B valuation with participation from Nvidia\nOpenAI’s Skydive offers high-speed voice-controlled computer use\nMicrosoft is investigating a new outage affecting Microsoft 365 services, including Teams\nThis iPhone app re-creates the iPod — and turns the Duo into an iTunes library\nThe quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’\nAI agent Instinct rolls out its own app ahead of WhatsApp removal"
      }
     ],
-    "a_verifier": []
+    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
+    "sujets": {
+     "sujets_repris_par_la_presse": [
+      {
+       "nom": "Trump",
+       "medias": [
+        "Ars Technica",
+        "France 24",
+        "Le Monde",
+        "Les Numériques",
+        "Next",
+        "Pixels (Le Monde)",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "Le Monde",
+         "titre": "Howard Lutnick, secrétaire au commerce et financier proche de Donald Trump, dans le cyclone de l’affaire Nvidia",
+         "url": "https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html",
+         "date": "2026-12-17T04:30+00:00",
+         "resume": "Attendu le 17 décembre devant une commission parlementaire, il doit répondre du contournement des restrictions imposées aux entreprises américaines, en matière d’exportation de puces dernier cri."
+        },
+        {
+         "media": "France 24",
+         "titre": "G20 : Donald Trump a-t-il insulté Emmanuel Macron et humilié Andy Burnham ?",
+         "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham",
+         "date": "2026-12-16T22:39+00:00",
+         "resume": "Alors que le sommet du G20 organisé par les États-Unis s'est clôturé par une déclaration finale muette sur le climat et la guerre en Ukraine, deux polémiques virales enflamment les réseaux sociaux. Le président américain Donald Trump s'en serait pris directement à Emmanuel Macron lors du dîner de gala. En réalité, il s'agit d'images générées par l'IA. Quant au Premier ministre britannique Andy Bur"
+        },
+        {
+         "media": "franceinfo",
+         "titre": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA",
+         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-urgence-est-la-on-vous-explique-le-debat-qui-oppose-donald-trump-l-europe-et-la-chine-sur-la-regulation-de-l-ia_8332068.html",
+         "date": "2026-12-16T17:55+00:00",
+         "resume": "L'encadrement du développement de l'Intelligence artificielle s'est retrouvé au cœur des discussions lors du G20 à Miami, où trois visions se sont affrontées."
+        },
+        {
+         "media": "Ars Technica",
+         "titre": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+         "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+         "date": "2026-12-16T15:14+00:00",
+         "resume": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal."
+        },
+        {
+         "media": "Next",
+         "titre": "G20 : Donald Trump écarte toute régulation mondiale de l’IA",
+         "url": "https://next.ink/274236/g20-donald-trump-ecarte-toute-regulation-mondiale-de-lia/",
+         "date": "2026-12-16T13:54+00:00",
+         "resume": "Le sommet du G20 s’est tenu les 14 et 15 décembre. Si les guerres en Ukraine et en Iran ont pesé de tout leur poids dans les débats, l’IA était également un sujet phare. Sur ce point, Donald Trump s’est montré ferme, malgré les demandes des autres pays présents : pas question de réguler mondialement l’IA. [&#8230;]"
+        },
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "IA : Donald Trump veut réguler seul ou avec les « véritables leaders » comme la Chine",
+         "url": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
+         "date": "2026-12-16T07:55+00:00",
+         "resume": "L’administration Trump ne veut pas d’une négociation avec les Européens, Britanniques compris, accusés d’adopter sans cesse des régulations faisant entrave à l’innovation et au commerce des géants américains de la tech."
+        }
+       ]
+      },
+      {
+       "nom": "Meta",
+       "medias": [
+        "Clubic",
+        "Le Monde Informatique",
+        "Siècle Digital",
+        "TechCrunch (IA)",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
+         "date": "2026-12-17T09:45+00:00",
+         "resume": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo sonorisées de 30 secondes et d'automatiser certaines étapes de la production audiovisuelle. Le groupe américain entend également intégrer ces technologies à ses outils publicitaires."
+        },
+        {
+         "media": "Clubic",
+         "titre": "OpenAI, Anthropic, Google et Meta poursuivis par 4 États américains pour bloquer leurs IA à haut risque",
+         "url": "https://www.clubic.com/actualite-644755-quatre-etats-americains-attaquent-openai-anthropic-google-et-meta-pour-stopper-l-ia-ultradangereuse.html",
+         "date": "2026-12-17T09:44+00:00",
+         "resume": "Le Rhode Island, le Kentucky, le Nouveau-Mexique et le New Hampshire attaquent en justice les géants de l’intelligence artificielle. Ils veulent leur interdire de développer et de lancer des modèles à haut risque tant que des contrôleurs indépendants ne les auront pas jugés raisonnablement sûrs."
+        },
+        {
+         "media": "TechCrunch (IA)",
+         "titre": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+         "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+         "date": "2026-12-17T01:09+00:00",
+         "resume": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+        },
+        {
+         "media": "Siècle Digital",
+         "titre": "Meta déploie son agent IA Muse sur Windows pour prendre en charge les tâches du quotidien",
+         "url": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
+         "date": "2026-12-16T15:19+00:00",
+         "resume": "La nouvelle mode tourne autour des agents IA utilisés par le grand public ou les entreprises. Google a fait évoluer Gemini et OpenAI a présenté les Dots. Il n&#8217;est pas surprenant que Meta propose Muse sur Windows avec une application gratuite à télécharger. Plusieurs conditions doivent être respectées pour qu&#8217;elle puisse tourner sans encombre. Meta [&#8230;]"
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Pour la première fois, Meta, Anthropic et OpenAI ont travaillé ensemble pour démanteler un réseau de recrutement militaire russe",
+         "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/pour-la-premiere-fois-meta-anthropic-et-openai-ont-travaille-ensemble-pour-demanteler-un-reseau-de-recrutement-militaire-russe_8331552.html",
+         "date": "2026-12-16T09:13+00:00",
+         "resume": "Le réseau utilisait de faux comptes pour attirer de nouvelles recrues vers l'armée russe. Les trois plateformes ont collaboré pour la première fois dans ce type de dossier."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+         "date": "2026-12-17T07:00+00:00",
+         "resume": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastructure numérique associant automatisation du recrutement, désinformation et surveillance des candidats."
+        }
+       ]
+      },
+      {
+       "nom": "US",
+       "medias": [
+        "BBC News",
+        "Data Center Dynamics",
+        "Next",
+        "TechCrunch (IA)",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "Next",
+         "titre": "Quatre États US veulent faire suspendre le développement des IA les plus dangereuses",
+         "url": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
+         "date": "2026-12-17T07:57+00:00",
+         "resume": "Les géants de l’IA passent leur temps à alerter sur les dangers de leurs technologies. Quatre États américains ont décidé de les prendre au mot en demandant à la justice de suspendre le développement des modèles à haut risque, le temps d’imposer des garde-fous contraignants. Donald Trump a dit et répété qu&#8217;il privilégiait l&#8217;autorégulation de [&#8230;]"
+        },
+        {
+         "media": "BBC News",
+         "titre": "Nvidia boss Jensen Huang admitted more sexual encounters to US Congress",
+         "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+         "date": "2026-12-17T00:18+00:00",
+         "resume": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+        },
+        {
+         "media": "The Register",
+         "titre": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+         "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+         "date": "2026-12-16T21:21+00:00",
+         "resume": "Chipmakers earmark nearly $100B for new fab capacity"
+        },
+        {
+         "media": "TechCrunch (IA)",
+         "titre": "Muse arrives on Meta AI glasses in the US",
+         "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+         "date": "2026-12-16T20:38+00:00",
+         "resume": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+        },
+        {
+         "media": "Data Center Dynamics",
+         "titre": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+         "url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+         "date": "2026-12-16T16:06+00:00",
+         "resume": "Could offer an alternative on-site power option for data centers"
+        },
+        {
+         "media": "Data Center Dynamics",
+         "titre": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+         "url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+         "date": "2026-12-16T15:34+00:00",
+         "resume": "Funding recipients include GridCARE and Google-backed Tapestry"
+        }
+       ]
+      },
+      {
+       "nom": "ChatGPT",
+       "medias": [
+        "Ars Technica",
+        "Blog du Modérateur",
+        "Clubic",
+        "Les Numériques"
+       ],
+       "articles": [
+        {
+         "media": "Clubic",
+         "titre": "ChatGPT : OpenAI généralise la fusion de Chat et Work, et les abonnés Plus déchantent",
+         "url": "https://www.clubic.com/actualite-644845-chatgpt-openai-generalise-la-fusion-de-chat-et-work-et-les-abonnes-plus-dechantent.html",
+         "date": "2026-12-17T10:01+00:00",
+         "resume": "OpenAI a commencé à généraliser la fusion des modes Chat et Work de ChatGPT ce lundi 14 décembre. Mais la nouvelle politique de quotas qui accompagne la mise à jour passe particulièrement mal auprès des utilisateurs et utilisatrices les plus assidus du chatbot."
+        },
+        {
+         "media": "Blog du Modérateur",
+         "titre": "GEO : comment La Redoute travaille sa visibilité dans les réponses de ChatGPT, Gemini et Perplexity",
+         "url": "https://www.blogdumoderateur.com/comment-la-redoute-travaille-visibilite-reponses-chatgpt-gemini-perplexity/",
+         "date": "2026-12-17T06:00+00:00",
+         "resume": "François Marmousez, Global head of marketing de La Redoute, détaille la stratégie GEO du site e-commerce."
+        },
+        {
+         "media": "Les Numériques",
+         "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
+         "date": "2026-12-16T13:36+00:00",
+         "resume": "Une simple webcam de MacBook, une main qui pianote sur un iPhone dont l'écran reste invisible, et une intelligence artificielle qui retrouve le code de déverrouillage en quelques essais. La démonstration, publiée ce 16 décembre, enflamme X et met en scène le tout dernier modèle d'OpenAI. Elle réveille au passage une crainte très concrète : celle de l'inconnu qui vous filme à la terrasse d'un café "
+        },
+        {
+         "media": "Ars Technica",
+         "titre": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+         "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+         "date": "2026-12-16T12:15+00:00",
+         "resume": "Kansas man fighting Airbnb faces sanctions over his AI use."
+        },
+        {
+         "media": "Clubic",
+         "titre": "Son avocat est ChatGPT : quand peut-il lui présenter des preuves confidentielles ?",
+         "url": "https://www.clubic.com/actualite-644746-son-avocat-est-chatgpt-quand-peut-il-lui-presenter-des-preuves-confidentielles.html",
+         "date": "2026-12-17T07:43+00:00",
+         "resume": "Un petit entrepreneur du Kansas, qui se défend sans avocat contre Airbnb, a laissé Codex, un outil d’OpenAI, accéder à des documents confidentiels de la plateforme. Il assure que les fichiers n’ont pas quitté son ordinateur, mais une juge estime qu’il a tout de même enfreint les règles."
+        },
+        {
+         "media": "Clubic",
+         "titre": "ChatGPT et Claude à vie à 37,99 € : le Black Friday est fini, mais 1min.AI Pro reste sous les 40 € chez StackSocial",
+         "url": "https://www.clubic.com/bons-plans-644062-chatgpt-et-claude-a-vie-a-23-06-le-black-friday-est-fini-mais-1min-ai-pro-reste-sous-les-24-chez-stacksocial.html",
+         "date": "2026-12-16T15:52+00:00",
+         "resume": "Entre deux abonnements à ChatGPT, Claude ou Gemini, un outil d’appoint qui évite les pannes et les allers-retours entre onglets a de quoi séduire. La licence à vie 1min.AI Pro est à 37,99 € chez StackSocial au lieu de 219 € ; notre test lui donne 7/10, avec une limite de taille : les derniers modèles n’y arrivent pas tout de suite."
+        }
+       ]
+      },
+      {
+       "nom": "Phone",
+       "medias": [
+        "Clubic",
+        "Hacker News",
+        "Next",
+        "TechEBlog"
+       ],
+       "articles": [
+        {
+         "media": "TechEBlog",
+         "titre": "Motorola Razr+ 2025 Brings Practical Flip Design for Daily Phone Use at a Budget Price",
+         "url": "https://www.techeblog.com/motorola-razr-plus-2025-flip-foldable-phone-specs-price-review/",
+         "date": "2026-12-16T23:43+00:00",
+         "resume": "Motorola&#8217;s Razr+ 2025, priced at $499.99 (was $570), folds shut into a small rectangle that slips into a pocket and opens to reveal a full-size screen for regular phone tasks. Motorola makes phones that fold in half, similar to older flip phones, and this model continues that approach with updated screens and components. Closed, the [...]"
+        },
+        {
+         "media": "Hacker News",
+         "titre": "Own Your Phone",
+         "url": "https://www.ownyourphone.org/",
+         "date": "2026-12-16T19:58+00:00",
+         "resume": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1271 # Comments: 337"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Amazon lance enfin un mode sombre sur iPhone, mais il faut aller l'activer soi-même : voici comment",
+         "url": "https://www.clubic.com/actualite-644785-amazon-lance-enfin-un-mode-sombre-sur-iphone-mais-il-faut-aller-l-activer-soi-meme-voici-comment.html",
+         "date": "2026-12-16T15:52+00:00",
+         "resume": "L’application Amazon pour iPhone se met enfin au mode sombre. Encore en bêta et désactivé par défaut, il arrive au compte-gouttes depuis cette semaine, sans critère connu, et pas encore chez tout le monde. Voici comment vérifier s’il vous est déjà proposé."
+        },
+        {
+         "media": "Next",
+         "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
+         "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
+         "date": "2026-12-16T15:23+00:00",
+         "resume": "GPT-6.3 Astra, le modèle le plus puissant de la nouvelle famille d&#8217;OpenAI, pourrait bien signer la mort des codes de déverrouillage… et des puzzles. Deux expériences illustrent les étonnantes capacités d&#8217;analyse visuelle de cette IA, qui a su deviner le code d&#8217;un iPhone filmé de dos et reconstituer des documents passés à la déchiqueteuse. DesignArena, [&#8230;]"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Cacher l'écran de votre iPhone suffit-il encore ? GPT-6.3 Astra a deviné des codes juste en observant le pouce",
+         "url": "https://www.clubic.com/actualite-644758-cacher-l-ecran-de-votre-iphone-suffit-il-encore-gpt-6-3-astra-a-devine-des-codes-juste-en-observant-le-pouce.html",
+         "date": "2026-12-16T14:58+00:00",
+         "resume": "Une start-up a soumis à GPT-6.3 Astra, le dernier modèle d’OpenAI, des vidéos de saisie de code sur iPhone, écran masqué. L’IA a retrouvé le bon code dans quatre cas sur cinq, en dix propositions au maximum."
+        },
+        {
+         "media": "TechEBlog",
+         "titre": "Modder Converts an Old ASUS ROG Phone 6 Into a Steam Machine",
+         "url": "https://www.techeblog.com/asus-rog-phone-6-smartphone-steam-machine-mod/",
+         "date": "2026-12-16T08:52+00:00",
+         "resume": "GameRig recently showed how an aging ASUS ROG Phone 6 can serve as a Steam Machine. A Steam Machine is Valve’s idea for a small computer that plays games from a Steam library on a television, using a simple menu controlled by a gamepad instead of a keyboard and mouse. The project takes a phone [...]"
+        }
+       ]
+      },
+      {
+       "nom": "Astra",
+       "medias": [
+        "Clubic",
+        "Hacker News",
+        "Les Numériques",
+        "Next"
+       ],
+       "articles": [
+        {
+         "media": "Hacker News",
+         "titre": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+         "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+         "date": "2026-12-16T16:53+00:00",
+         "resume": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 227 # Comments: 91"
+        },
+        {
+         "media": "Next",
+         "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
+         "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
+         "date": "2026-12-16T15:23+00:00",
+         "resume": "GPT-6.3 Astra, le modèle le plus puissant de la nouvelle famille d&#8217;OpenAI, pourrait bien signer la mort des codes de déverrouillage… et des puzzles. Deux expériences illustrent les étonnantes capacités d&#8217;analyse visuelle de cette IA, qui a su deviner le code d&#8217;un iPhone filmé de dos et reconstituer des documents passés à la déchiqueteuse. DesignArena, [&#8230;]"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Cacher l'écran de votre iPhone suffit-il encore ? GPT-6.3 Astra a deviné des codes juste en observant le pouce",
+         "url": "https://www.clubic.com/actualite-644758-cacher-l-ecran-de-votre-iphone-suffit-il-encore-gpt-6-3-astra-a-devine-des-codes-juste-en-observant-le-pouce.html",
+         "date": "2026-12-16T14:58+00:00",
+         "resume": "Une start-up a soumis à GPT-6.3 Astra, le dernier modèle d’OpenAI, des vidéos de saisie de code sur iPhone, écran masqué. L’IA a retrouvé le bon code dans quatre cas sur cinq, en dix propositions au maximum."
+        },
+        {
+         "media": "Les Numériques",
+         "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
+         "date": "2026-12-16T13:36+00:00",
+         "resume": "Une simple webcam de MacBook, une main qui pianote sur un iPhone dont l'écran reste invisible, et une intelligence artificielle qui retrouve le code de déverrouillage en quelques essais. La démonstration, publiée ce 16 décembre, enflamme X et met en scène le tout dernier modèle d'OpenAI. Elle réveille au passage une crainte très concrète : celle de l'inconnu qui vous filme à la terrasse d'un café "
+        },
+        {
+         "media": "Les Numériques",
+         "titre": "GPT-6.3 Astra : l'IA d'OpenAI a reconstitué en 20 minutes quatre documents passés à la broyeuse",
+         "url": "https://www.lesnumeriques.com/intelligence-artificielle/gpt-6-3-astra-l-ia-d-openai-a-reconstitue-quatre-documents-passes-a-la-broyeuse-en-20-minutes-n269697.html",
+         "date": "2026-12-16T08:00+00:00",
+         "resume": "Votre broyeuse de bureau protège peut-être moins bien vos papiers que vous ne le pensez. Un jeune développeur a passé une fausse carte de sécurité sociale, une facture, un formulaire fiscal et la photo de son chien à la broyeuse, puis a confié les confettis à ChatGPT. Vingt minutes plus tard, les quatre pages étaient de nouveau lisibles."
+        }
+       ]
+      },
+      {
+       "nom": "Allemagne",
+       "medias": [
+        "IT for Business",
+        "Le Monde Informatique",
+        "Silicon.fr",
+        "franceinfo Économie"
+       ],
+       "articles": [
+        {
+         "media": "franceinfo Économie",
+         "titre": "Allemagne : l'extrême droite cible l'audiovisuel public en Saxe-Anhalt",
+         "url": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-cible-l-audiovisuel-public-en-saxe-anhalt_8333088.html",
+         "date": "2026-12-17T07:42+00:00",
+         "resume": "En Allemagne, le Parlement régional de Saxe-Anhalt a voté la suppression de sa contribution au service public audiovisuel. Cette décision pourrait entraîner la fermeture de la télévision régionale d'ici 2029 et menace près de 1 000 emplois."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Thales lance une plateforme cloud en Allemagne",
+         "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/thales-lance-une-plateforme-cloud-en-allemagne",
+         "date": "2026-12-16T13:10+00:00",
+         "resume": "Le groupe français prend le contrôle opérationnel de trois datacenters dans la région de Berlin-Brandebourg pour proposer une infrastructure cloud souveraine destinée aux administrations et aux entreprises soumises à de fortes contraintes réglementaires."
+        },
+        {
+         "media": "Silicon.fr",
+         "titre": "Thales lance S3NS en Allemagne",
+         "url": "https://www.silicon.fr/cloud-1370/thales-lance-s3ns-en-allemagne-sur-la-technologie-google-231192",
+         "date": "2026-12-16T12:55+00:00",
+         "resume": "Thales lance à Berlin, sous la marque S3NS, un cloud souverain pour les administrations et industries réglementées allemandes. Google Cloud fournit la technologie mais ne doit plus avoir accès aux données après le premier trimestre 2027. The post Thales lance S3NS en Allemagne appeared first on Silicon.fr ."
+        },
+        {
+         "media": "IT for Business",
+         "titre": "Formats bureautiques : l’Allemagne passe à l’obligation, la France reste à la recommandation",
+         "url": "https://www.itforbusiness.fr/format-odf-allemagne-obligation-france-recommandation-111174",
+         "date": "2026-12-16T09:30+00:00",
+         "resume": "À compter du 1er janvier 2027, les administrations des Länder allemands devront progressivement prendre en charge le format bureautique ouvert ODF. Une décision qui s’accompagne d’investissements dans l’interopérabilité des logiciels. En France, le Référentiel général d’interopérabilité [&#8230;] L’article Formats bureautiques : l’Allemagne passe à l’obligation, la France reste à la recommandation"
+        }
+       ]
+      },
+      {
+       "nom": "Jensen",
+       "medias": [
+        "BBC News",
+        "Clubic",
+        "TechCrunch (IA)",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "BBC News",
+         "titre": "Nvidia boss Jensen Huang admitted more sexual encounters to US Congress",
+         "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+         "date": "2026-12-17T00:18+00:00",
+         "resume": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+        },
+        {
+         "media": "TechCrunch (IA)",
+         "titre": "The unfolding Jensen Huang scandal: a timeline",
+         "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+         "date": "2026-12-16T20:40+00:00",
+         "resume": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+        },
+        {
+         "media": "Clubic",
+         "titre": "NVIDIA : Jensen Huang avoue de nouvelles maîtresses étrangères. Sa position fragilisée ?",
+         "url": "https://www.clubic.com/actualite-644743-nvidia-jensen-huang-avoue-de-nouvelles-maitresses-etrangeres-sa-position-fragilisee.html",
+         "date": "2026-12-16T14:16+00:00",
+         "resume": "Le patron de NVIDIA a avoué plus de maîtresses étrangères qu'initialement connu. De quoi jeter une nouvelle ombre de soupçon sur lui."
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Donald Trump justifie son soutien à Jensen Huang, alors que l'action Nvidia a perdu 50% de sa valeur depuis son plus haut en octobre",
+         "url": "https://www.franceinfo.fr/internet/nvidia/donald-trump-justifie-son-soutien-a-jensen-huang-alors-que-l-action-nvidia-a-perdu-50-de-sa-valeur-depuis-son-plus-haut-en-octobre_8331303.html",
+         "date": "2026-12-16T10:16+00:00",
+         "resume": "Le président des Etats-Unis a voulu protéger le marché boursier, comparant les turbulences du fabricant de puces à la crise financière de 2008 et à la faillite de la banque Lehman Brothers."
+        }
+       ]
+      }
+     ],
+     "deja_en_ligne": [
+      "Une intrusion chez Linxo.<br/>Jusqu'à <mark>400 000 clients</mark> potentiellement touchés.",
+      "La loi sur la cybersécurité est votée.<br/>Une attaque devra se signaler <mark>en 24 heures.</mark>",
+      "Des matchs piratés devant la justice.<br/>Un annuaire du web <mark>s'éteint en Belgique.</mark>",
+      "Une panne de nuit chez Microsoft.<br/>En Inde, <mark>plus de 250 vols</mark> annulés.",
+      "L'IA fissure le chiffrement.<br/>La finance doit <mark>changer de serrures</mark>.",
+      "La loi Résilience touche au but.<br/><mark>Plus de 15 000 organisations</mark> concernées.",
+      "OpenAI s’installe à Shanghai.<br/>Ses futurs appareils dépendront d’<mark>usines chinoises</mark>.",
+      "Nvidia ne vendra plus ses machines à certains clouds.<br/>Il les gardera et saura <mark>qui s'en sert</mark>.",
+      "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne."
+     ]
+    }
    },
-   "fiche": {
-    "sujet": "Google promet une recherche sans IA aux écoles et aux parents",
-    "technologie": "Le moteur de recherche de Google et son IA",
-    "et_vous": "Lire un résumé ou ouvrir un lien ?",
-    "articles_de_presse": []
-   },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-17T09:08:19+00:00"
+   "alertes_charte": [
+    "Trop de chiffres dans le texte (5) : en garder 3 au plus, le détail va dans l'encadré Pro.",
+    "L'essentiel en 2 min : « La dépendance » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
+    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
   }
  ],
  "reserve_une": [
   {
    "titre": "Cloudflare : Cloudflare Workers API Error",
    "tag_interne": "Aucune anomalie",
-   "score": 6.8
+   "score": 6.6
   },
   {
    "titre": "Cloudflare : AI Gateway Meta models returning 503 errors",
    "tag_interne": "Aucune anomalie",
-   "score": 6.6
+   "score": 6.5
   },
   {
    "titre": "Cloudflare : Network Performance Issues in Paris, France",
    "tag_interne": "Aucune anomalie",
-   "score": 2.2
+   "score": 2.0
   },
   {
    "titre": "Cloudflare : SSL Certificate Provisioning Delays",
    "tag_interne": "Aucune anomalie",
-   "score": -3.7
+   "score": -3.9
   }
  ],
  "sources_tendances": {
@@ -169,11 +525,11 @@
   },
   "Presse grand public (flux RSS)": {
    "etat": "ok",
-   "nombre": 176
+   "nombre": 165
   },
   "Détour (flux RSS)": {
    "etat": "ok",
-   "nombre": 219
+   "nombre": 261
   },
   "Thème : IA et travail": {
    "etat": "ok",
@@ -216,76 +572,23 @@
  ],
  "pistes_reflexion": [
   {
-   "titre": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
-   "url": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
-   "media": "ActuIA",
-   "date": "2026-12-16T17:12+00:00",
-   "themes": [
-    "modèles ouverts"
-   ],
-   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
+   "titre": "STMicroelectronics veut devenir le maitre de la lumière dans les datacenters IA",
+   "url": "https://next.ink/274324/stmicroelectronics-veut-devenir-le-maitre-de-la-lumiere-dans-les-datacenters-ia/",
+   "media": "Next",
+   "date": "2026-12-17T10:27+00:00",
+   "themes": [],
+   "sujet": "Qui quitte qui ? Le mercato de l'IA"
   },
   {
-   "titre": "Les deux derniers pandas hébergés en France ont quitté leur zoo pour rejoindre la Chine",
-   "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/les-deux-derniers-pandas-heberges-en-france-ont-quitte-leur-zoo-pour-rejoindre-la-chine_8332908.html",
+   "titre": "Le ministère de la Culture veut exclure les œuvres créées par IA des aides publiques",
+   "url": "https://www.franceinfo.fr/culture/le-ministere-de-la-culture-veut-exclure-les-uvres-creees-par-ia-des-aides-publiques_8332026.html",
    "media": "franceinfo",
-   "date": "2026-12-17T07:40+00:00",
+   "date": "2026-12-16T16:25+00:00",
    "themes": [],
-   "sujet": "Hébergé en France, à l'abri pour autant ?"
-  },
-  {
-   "titre": "Google et Salesforce font de Gemini une porte d’entrée vers le CRM",
-   "url": "https://www.itforbusiness.fr/geminiforce-salesforce-gemini-google-crm-111232",
-   "media": "IT for Business",
-   "date": "2026-12-17T07:00+00:00",
-   "themes": [],
-   "sujet": "Qui quitte qui ? Le mercato de l'IA"
-  },
-  {
-   "titre": "Google paiera 1 milliard de dollars et laissera les écoles utiliser sa recherche sans IA",
-   "url": "https://www.clubic.com/actualite-644812-google-1-milliard-dollars-ftc-recherche-sans-ia-ecoles.html",
-   "media": "Clubic",
-   "date": "2026-12-17T06:30+00:00",
-   "themes": [],
-   "sujet": "Qui quitte qui ? Le mercato de l'IA"
-  },
-  {
-   "titre": "Le ciel reste plus captivant que le web : l’éclipse solaire du 12 août a fait dégringoler le trafic internet de 24,3 % en France",
-   "url": "https://www.numerama.com/sciences/2402971-le-ciel-reste-plus-captivant-que-le-web-leclipse-solaire-du-12-aout-a-fait-degringoler-le-trafic-internet-de-243-en-france.html",
-   "media": "Numerama",
-   "date": "2026-12-16T17:02+00:00",
-   "themes": [],
-   "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
+   "sujet": "Quelle IA choisit le public ?"
   }
  ],
- "marches_publics": [
-  {
-   "id": "ted:875615-2026",
-   "base": "TED",
-   "pays": "FRA",
-   "type": "attribution",
-   "date": "2026-12-17",
-   "acheteur": "CA GRAND PARIS SUD SEINE ESSONNE SENART",
-   "objet": "France – Services de collecte et de collation de données – ACQUISITION, INSTALLATION ET MAINTENANCE DE CAPTEURS, TRAITEMENT ET ANALYSE DE DONNÉES PAR INTELLIGENCE ARTIFICIELLE ET MISE A DISPOSITION D’UNE SOLUTION SAS POUR LA COLLECTE ET LE TRI DES DÉCHETS",
-   "fournisseurs": [],
-   "titulaire": "LIXO SAS",
-   "url": "https://ted.europa.eu/fr/notice/-/detail/875615-2026",
-   "vu_le": "2026-12-17"
-  },
-  {
-   "id": "boamp:26-121173",
-   "base": "BOAMP",
-   "pays": "France",
-   "type": "attribution",
-   "date": "2026-12-17",
-   "acheteur": "CA GRAND PARIS SUD SEINE ESSONNE SENART",
-   "objet": "ACQUISITION, INSTALLATION ET MAINTENANCE DE CAPTEURS, TRAITEMENT ET ANALYSE DE DONNÉES PAR INTELLIGENCE ARTIFICIELLE ET MISE A DISPOSITION D’UNE SOLUTION SAS POUR LA COLLECTE ET LE TRI DES DÉCHETS",
-   "fournisseurs": [],
-   "date_limite": null,
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121173",
-   "vu_le": "2026-12-17"
-  }
- ],
+ "marches_publics": [],
  "mercato_candidats": [
   {
    "media": "Journal du Net (IA)",
@@ -449,8 +752,8 @@
    "suivie": null,
    "score": 3,
    "alertes": [],
-   "nouveau": true,
-   "vu_le": "2026-12-17T08:36+00:00"
+   "nouveau": false,
+   "vu_le": "2026-12-17T08:53+00:00"
   },
   {
    "media": "AI Engineer (conférences)",
@@ -464,8 +767,8 @@
    "suivie": null,
    "score": 3,
    "alertes": [],
-   "nouveau": true,
-   "vu_le": "2026-12-17T08:36+00:00"
+   "nouveau": false,
+   "vu_le": "2026-12-17T08:53+00:00"
   },
   {
    "media": "AI Engineer (conférences)",
@@ -526,8 +829,8 @@
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": true,
-   "vu_le": "2026-12-17T08:36+00:00"
+   "nouveau": false,
+   "vu_le": "2026-12-17T08:53+00:00"
   },
   {
    "media": "TechCrunch (IA)",
@@ -543,8 +846,8 @@
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": true,
-   "vu_le": "2026-12-17T08:36+00:00"
+   "nouveau": false,
+   "vu_le": "2026-12-17T08:53+00:00"
   },
   {
    "media": "Google (blog IA)",
@@ -561,8 +864,8 @@
     "Raconté par Google, le fournisseur lui-même : à recouper avec la presse ou l'entreprise.",
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": true,
-   "vu_le": "2026-12-17T08:36+00:00"
+   "nouveau": false,
+   "vu_le": "2026-12-17T08:53+00:00"
   }
  ],
  "serie_24h_pannes": [],
@@ -575,6 +878,13 @@
     "une"
    ],
    "articles": [
+    {
+     "titre": "IA au travail en 2026 : l’adoption galope, la confiance, elle, piétine",
+     "media": "IT for Business",
+     "url": "https://www.itforbusiness.fr/ia-au-travail-adoption-confiance-shadow-ai-111210",
+     "date": "2026-12-17",
+     "langue": "français"
+    },
     {
      "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
      "media": "Le Monde Informatique",
@@ -632,13 +942,6 @@
      "langue": "français"
     },
     {
-     "titre": "\"Seul un être humain pourra décider de licencier\" : l'Union européenne veut interdire les licenciements décidés par intelligence artificielle",
-     "media": "franceinfo Internet",
-     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/seul-un-etre-humain-pourra-decider-de-licencier-l-union-europeenne-veut-interdire-les-licenciements-decides-par-intelligence-artificielle_8331306.html",
-     "date": "2026-12-16",
-     "langue": "français"
-    },
-    {
      "titre": "IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger",
      "media": "Pixels (Le Monde)",
      "url": "https://www.lemonde.fr/pixels/article/2026/12/15/ia-et-desinformation-openai-anthropic-et-meta-ont-mis-au-jour-une-operation-russe-de-recrutement-a-l-etranger_6821906_4408996.html",
@@ -673,20 +976,6 @@
      "media": "Clubic",
      "url": "https://www.clubic.com/actualite-644797-ia-les-europeens-preferent-la-souverainete-a-la-performance.html",
      "date": "2026-12-17",
-     "langue": "français"
-    },
-    {
-     "titre": "« La France sous dépendances » : une bataille pour la souveraineté économique, de l’automobile à l’IA",
-     "media": "Le Monde",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html",
-     "date": "2026-12-17",
-     "langue": "français"
-    },
-    {
-     "titre": "☕️ Linxo et Floa victimes de deux fuites de données aux origines bien différentes",
-     "media": "Next",
-     "url": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/",
-     "date": "2026-12-16",
      "langue": "français"
     },
     {
@@ -751,6 +1040,20 @@
      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/au-g20-donald-trump-rejette-categoriquement-toute-forme-de-regulation-mondiale-de-l-ia_8331312.html",
      "date": "2026-12-16",
      "langue": "français"
+    },
+    {
+     "titre": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+     "date": "2026-12-16",
+     "langue": "français"
     }
    ]
   },
@@ -779,13 +1082,6 @@
      "titre": "OpenAI retarde le lancement de son premier appareil IA",
      "media": "Clubic",
      "url": "https://www.clubic.com/actualite-644734-openai-retarde-le-lancement-de-son-premier-appareil-ia.html",
-     "date": "2026-12-16",
-     "langue": "français"
-    },
-    {
-     "titre": "Sept semaines, 1 million d'études et Claude : un entrepreneur de 27 ans pousse un prix Nobel de chimie à présenter ses excuses",
-     "media": "Clubic",
-     "url": "https://www.clubic.com/actualite-644731-sept-semaines-1-million-d-etudes-et-claude-un-entrepreneur-de-27-ans-pousse-un-prix-nobel-de-chimie-a-presenter-ses-excuses.html",
      "date": "2026-12-16",
      "langue": "français"
     },
@@ -844,6 +1140,13 @@
      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
      "date": "2026-12-11",
      "langue": "anglais"
+    },
+    {
+     "titre": "Nano Banana 3, le nouveau modèle de génération d’images de Google, intègre un système de calques",
+     "media": "Blog du Modérateur",
+     "url": "https://www.blogdumoderateur.com/nano-banana-3-nouveau-modele-generation-images-google/",
+     "date": "2026-12-09",
+     "langue": "français"
     }
    ]
   },
@@ -855,6 +1158,27 @@
     "tous_connectes"
    ],
    "articles": [
+    {
+     "titre": "Guerre en Ukraine, concurrence de Starlink... On vous explique pourquoi les satellites d'Eutelsat sont présentés comme stratégiques pour la souveraineté européenne",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/sciences/espace/guerre-en-ukraine-concurrence-de-starlink-on-vous-explique-pourquoi-les-satellites-d-eutelsat-sont-presentes-comme-strategiques-pour-la-souverainete-europeenne_8332350.html",
+     "date": "2026-12-17",
+     "langue": "français"
+    },
+    {
+     "titre": "STMicroelectronics veut devenir le maitre de la lumière dans les datacenters IA",
+     "media": "Next",
+     "url": "https://next.ink/274324/stmicroelectronics-veut-devenir-le-maitre-de-la-lumiere-dans-les-datacenters-ia/",
+     "date": "2026-12-17",
+     "langue": "français"
+    },
+    {
+     "titre": "OpenAI, Anthropic, Google et Meta poursuivis par 4 États américains pour bloquer leurs IA à haut risque",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-644755-quatre-etats-americains-attaquent-openai-anthropic-google-et-meta-pour-stopper-l-ia-ultradangereuse.html",
+     "date": "2026-12-17",
+     "langue": "français"
+    },
     {
      "titre": "Sponsored: Why modern DCIM is the foundation for AI-ready data centers",
      "media": "Data Center Dynamics",
@@ -873,13 +1197,6 @@
      "titre": "IA : les Européens préfèrent la souveraineté à la performance",
      "media": "Clubic",
      "url": "https://www.clubic.com/actualite-644797-ia-les-europeens-preferent-la-souverainete-a-la-performance.html",
-     "date": "2026-12-17",
-     "langue": "français"
-    },
-    {
-     "titre": "« La France sous dépendances » : une bataille pour la souveraineté économique, de l’automobile à l’IA",
-     "media": "Le Monde",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html",
      "date": "2026-12-17",
      "langue": "français"
     },
@@ -905,11 +1222,11 @@
      "langue": "anglais"
     },
     {
-     "titre": "Volkswagen va adapter son électronique chinoise à ses voitures européennes, mais garde quand même Rivian",
-     "media": "Numerama",
-     "url": "https://www.numerama.com/vroom/2402997-volkswagen-va-adapter-son-electronique-chinoise-a-ses-voitures-europeennes-mais-garde-quand-meme-rivian.html",
+     "titre": "Democrats want AI datacenters to pay for their power habit",
+     "media": "The Register",
+     "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
      "date": "2026-12-16",
-     "langue": "français"
+     "langue": "anglais"
     },
     {
      "titre": "UK's Norfolk and Norwich NHS Trust requests to keep data center on-site",
@@ -922,20 +1239,6 @@
      "titre": "STMicroelectronics conclut un accord « à plusieurs milliards de dollars » pour muscler les data centers d’Amazon",
      "media": "Pixels (Le Monde)",
      "url": "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
-     "date": "2026-12-16",
-     "langue": "français"
-    },
-    {
-     "titre": "Sustainable procurement for resilient, low-carbon data centers",
-     "media": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/whitepapers/sustainable-procurement-for-resilient-low-carbon-data-centers/",
-     "date": "2026-12-16",
-     "langue": "anglais"
-    },
-    {
-     "titre": "Les modèles d’IA chinois perdent leur avantage sur les prix",
-     "media": "Le Grand Continent",
-     "url": "https://legrandcontinent.eu/fr/2026/12/16/les-modeles-dia-chinois-perdent-leur-avantage-sur-les-prix/",
      "date": "2026-12-16",
      "langue": "français"
     }
@@ -1198,6 +1501,11 @@
      "titre": "Parcoursup : La plateforme ouvre ce jeudi, avec des changements et (normalement) pour la dernière fois",
      "media": "20 Minutes",
      "url": "https://www.20minutes.fr/societe/4270592-20261217-parcoursup-plateforme-ouvre-jeudi-changements-derniere-fois"
+    },
+    {
+     "titre": "Parcoursup : tout ce qui change en 2027, avant son remplacement annoncé pour 2028",
+     "media": "Le Monde",
+     "url": "https://www.lemonde.fr/campus/article/2026/12/17/tout-ce-qui-change-sur-parcoursup-en-2027-refus-explique-epreuve-de-maths-ajoutee-au-dossier-nouveau-parcours-sante_6822502_4401467.html"
     }
    ],
    "etudes_du_panier": []
@@ -1253,9 +1561,15 @@
      "jour": "2026-12-16"
     },
     {
-     "media": "Next",
-     "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
-     "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
+     "media": "Les Numériques",
+     "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
+     "jour": "2026-12-16"
+    },
+    {
+     "media": "Les Numériques",
+     "titre": "GPT-6.3 Astra : l'IA d'OpenAI a reconstitué en 20 minutes quatre documents passés à la broyeuse",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/gpt-6-3-astra-l-ia-d-openai-a-reconstitue-quatre-documents-passes-a-la-broyeuse-en-20-minutes-n269697.html",
      "jour": "2026-12-16"
     },
     {
@@ -1263,12 +1577,44 @@
      "titre": "Cacher l'écran de votre iPhone suffit-il encore ? GPT-6.3 Astra a deviné des codes juste en observant le pouce",
      "url": "https://www.clubic.com/actualite-644758-cacher-l-ecran-de-votre-iphone-suffit-il-encore-gpt-6-3-astra-a-devine-des-codes-juste-en-observant-le-pouce.html",
      "jour": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "mots": [
+    "skydive",
+    "openai"
+   ],
+   "medias": 7,
+   "titres": 7,
+   "jours": 2,
+   "du": "2026-12-14",
+   "au": "2026-12-15",
+   "deja_traite_le": null,
+   "exemples": [
+    {
+     "media": "Le Monde Informatique",
+     "titre": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
+     "jour": "2026-12-15"
+    },
+    {
+     "media": "The Register",
+     "titre": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+     "jour": "2026-12-15"
+    },
+    {
+     "media": "Blog du Modérateur",
+     "titre": "OpenAI lance Skydive, un mode de ChatGPT qui pilote le Mac en temps réel",
+     "url": "https://www.blogdumoderateur.com/openai-lance-skydive/",
+     "jour": "2026-12-15"
     },
     {
      "media": "Les Numériques",
-     "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
-     "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
-     "jour": "2026-12-16"
+     "titre": "Agent Gemini, Skydive, Claude Duet : pourquoi les géants de l'IA zappent la France",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/agent-gemini-skydive-claude-duet-pourquoi-les-geants-de-l-ia-zappent-la-france-n269670.html",
+     "jour": "2026-12-15"
     }
    ]
   },
@@ -1297,75 +1643,31 @@
      "jour": "2026-12-17"
     },
     {
-     "media": "Next",
-     "titre": "Apple s’offre pour 8,5 milliards de dollars de mémoire « made in USA »",
-     "url": "https://next.ink/274288/apple-soffre-pour-85-milliards-de-dollars-de-memoire-made-in-usa/",
+     "media": "Pixels (Le Monde)",
+     "titre": "STMicroelectronics conclut un accord « à plusieurs milliards de dollars » pour muscler les data centers d’Amazon",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
      "jour": "2026-12-16"
     },
     {
      "media": "Clubic",
-     "titre": "NVIDIA gagne son bras de fer sur le rachat de Run:ai à 700 millions de dollars, Bruxelles piégée par le calendrier",
-     "url": "https://www.clubic.com/actualite-644740-nvidia-gagne-son-bras-de-fer-sur-le-rachat-de-run-ai-a-700-millions-de-dollars-bruxelles-piegee-par-le-calendrier.html",
+     "titre": "Plus de 200 millions de dollars de puces NVIDIA volées retrouvées en Californie après une course-poursuite",
+     "url": "https://www.clubic.com/actualite-644791-plus-de-200-millions-de-dollars-de-puces-nvidia-volees-retrouvees-en-californie-apres-une-course-poursuite.html",
      "jour": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "mots": [
-    "skydive",
-    "openai"
-   ],
-   "medias": 6,
-   "titres": 6,
-   "jours": 2,
-   "du": "2026-12-14",
-   "au": "2026-12-15",
-   "deja_traite_le": null,
-   "exemples": [
-    {
-     "media": "Blog du Modérateur",
-     "titre": "OpenAI lance Skydive, un mode de ChatGPT qui pilote le Mac en temps réel",
-     "url": "https://www.blogdumoderateur.com/openai-lance-skydive/",
-     "jour": "2026-12-15"
-    },
-    {
-     "media": "Les Numériques",
-     "titre": "Agent Gemini, Skydive, Claude Duet : pourquoi les géants de l'IA zappent la France",
-     "url": "https://www.lesnumeriques.com/intelligence-artificielle/agent-gemini-skydive-claude-duet-pourquoi-les-geants-de-l-ia-zappent-la-france-n269670.html",
-     "jour": "2026-12-15"
-    },
-    {
-     "media": "Le Monde Informatique",
-     "titre": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
-     "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
-     "jour": "2026-12-15"
-    },
-    {
-     "media": "Siècle Digital",
-     "titre": "Avec Skydive, OpenAI veut vous permettre de piloter votre ordinateur sans toucher à votre clavier ni à votre souris",
-     "url": "https://siecledigital.fr/2026/12/15/avec-skydive-openai-veut-vous-permettre-de-piloter-votre-ordinateur-sans-toucher-a-votre-clavier-ni-a-votre-souris/",
-     "jour": "2026-12-15"
     }
    ]
   },
   {
    "mots": [
     "cyberattaque",
-    "americaine"
+    "cybersecurite"
    ],
-   "medias": 7,
+   "medias": 8,
    "titres": 11,
    "jours": 3,
    "du": "2026-12-14",
    "au": "2026-12-16",
    "deja_traite_le": "2026-12-12",
    "exemples": [
-    {
-     "media": "IT for Business",
-     "titre": "Cyberattaque : le FSB cible le secteur énergétique britannique",
-     "url": "https://www.itforbusiness.fr/cyberattaque-le-fsb-cible-le-secteur-energetique-britannique-111177",
-     "jour": "2026-12-16"
-    },
     {
      "media": "franceinfo Internet",
      "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
@@ -1376,6 +1678,12 @@
      "media": "franceinfo Internet",
      "titre": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html",
+     "jour": "2026-12-16"
+    },
+    {
+     "media": "The Register",
+     "titre": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+     "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
      "jour": "2026-12-16"
     },
     {
@@ -1392,7 +1700,7 @@
     "reseaux"
    ],
    "medias": 7,
-   "titres": 10,
+   "titres": 11,
    "jours": 4,
    "du": "2026-12-14",
    "au": "2026-12-17",
@@ -1400,8 +1708,14 @@
    "exemples": [
     {
      "media": "franceinfo",
-     "titre": "Pour interdire les réseaux sociaux aux moins de 15 ans, le gouvernement compte sur la procédure mise en place par l'UE",
+     "titre": "Pour interdire les réseaux sociaux aux moins de 15 ans, le gouvernement compte sur le dispositif européen",
      "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-compte-sur-la-procedure-mise-en-place-par-l-ue_8332602.html",
+     "jour": "2026-12-17"
+    },
+    {
+     "media": "franceinfo Internet",
+     "titre": "Les réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ? Le nouveau projet de loi présenté en Conseil des ministres ce jeudi",
+     "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/les-reseaux-sociaux-interdits-aux-moins-de-15-ans-des-avril-2027-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres-ce-jeudi_8333223.html",
      "jour": "2026-12-17"
     },
     {
@@ -1414,12 +1728,6 @@
      "media": "franceinfo Internet",
      "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite que son projet de loi s'applique dès le 1er avril",
      "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/le-gouvernement-souhaite-que-son-projet-de-loi-sur-l-interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-s-applique-des-le-1er-avril_8332449.html",
-     "jour": "2026-12-16"
-    },
-    {
-     "media": "CNIL",
-     "titre": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
-     "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
      "jour": "2026-12-16"
     }
    ]
@@ -1434,8 +1742,14 @@
    "jours": 3,
    "du": "2026-12-14",
    "au": "2026-12-16",
-   "deja_traite_le": "2026-12-16",
+   "deja_traite_le": "2026-12-17",
    "exemples": [
+    {
+     "media": "Le Monde Informatique",
+     "titre": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
+     "url": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite",
+     "jour": "2026-12-16"
+    },
     {
      "media": "franceinfo Internet",
      "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
@@ -1452,12 +1766,6 @@
      "media": "Siècle Digital",
      "titre": "Une nouvelle loi renforce les obligations de cybersécurité en France, votre entreprise est-elle concernée ?",
      "url": "https://siecledigital.fr/2026/12/16/une-nouvelle-loi-renforce-les-obligations-de-cybersecurite-en-france-votre-entreprise-est-elle-concernee/",
-     "jour": "2026-12-16"
-    },
-    {
-     "media": "Le Monde Informatique",
-     "titre": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
-     "url": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite",
      "jour": "2026-12-16"
     }
    ]

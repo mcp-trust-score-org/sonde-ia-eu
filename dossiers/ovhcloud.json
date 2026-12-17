@@ -4,18 +4,18 @@
     "nom": "OVHcloud AI Endpoints",
     "pays": "FR"
   },
-  "genere_le": "2026-12-17T08:50:44+00:00",
+  "genere_le": "2026-12-17T10:43:50+00:00",
   "periode": {
-    "debut": "2026-11-17T09:11:56+00:00",
-    "fin": "2026-12-17T08:50:44+00:00"
+    "debut": "2026-11-17T12:25:24+00:00",
+    "fin": "2026-12-17T10:43:50+00:00"
   },
   "performance": [
     {
       "modele": "gpt-oss-120b",
-      "appels": 352,
-      "disponibilite_pct": 88.64,
-      "ttft_median_ms": 780,
-      "ttft_p95_ms": 1340,
+      "appels": 350,
+      "disponibilite_pct": 88.57,
+      "ttft_median_ms": 781,
+      "ttft_p95_ms": 1342,
       "heures_avec_echec": 39,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -24,10 +24,10 @@
     },
     {
       "modele": "llama-3.3-70b",
-      "appels": 348,
-      "disponibilite_pct": 97.7,
+      "appels": 346,
+      "disponibilite_pct": 97.69,
       "ttft_median_ms": 718,
-      "ttft_p95_ms": 3198,
+      "ttft_p95_ms": 3211,
       "heures_avec_echec": 8,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -36,10 +36,10 @@
     },
     {
       "modele": "mistral-small-3.2",
-      "appels": 365,
+      "appels": 363,
       "disponibilite_pct": 99.45,
-      "ttft_median_ms": 312,
-      "ttft_p95_ms": 26882,
+      "ttft_median_ms": 311,
+      "ttft_p95_ms": 26833,
       "heures_avec_echec": 2,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -48,7 +48,7 @@
     }
   ],
   "reseau": {
-    "dernier_releve": "2026-12-17T08:38:00+00:00",
+    "dernier_releve": "2026-12-17T10:29:28+00:00",
     "point_de_mesure": "GitHub Actions (runner hébergé, région non garantie)",
     "verdict": "ue_observe",
     "constats": [
@@ -64,27 +64,27 @@
     "verdicts_sur_periode": [
       "ue_observe"
     ],
-    "releves": 59
+    "releves": 61
   },
   "stabilite": [
     {
       "modele": "gpt-oss-120b",
-      "empreintes": 59,
+      "empreintes": 61,
       "derniere_similarite": null,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "llama-3.3-70b",
-      "empreintes": 59,
-      "derniere_similarite": 0.625,
+      "empreintes": 61,
+      "derniere_similarite": 0.648,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "mistral-small-3.2",
-      "empreintes": 59,
-      "derniere_similarite": null,
+      "empreintes": 61,
+      "derniere_similarite": 1.0,
       "alertes": [
         {
           "horodatage": "2026-11-21T16:43:28+00:00",
@@ -241,22 +241,6 @@
   "changements_catalogue": [
     {
       "fournisseur": "ovhcloud",
-      "horodatage": "2026-11-17T18:32:32+00:00",
-      "ajoutes": [
-        "DeepSeek-V4.1-Flash-1017",
-        "clef-flash",
-        "gemma-4-26b-a4b",
-        "laguna-xs-2.1",
-        "nemotron3-nano-30b",
-        "nemotron3-omni-30b",
-        "qwen3-vl-30b-a3b",
-        "qwen3.6-35b-a3b",
-        "solaria-3"
-      ],
-      "retires": []
-    },
-    {
-      "fournisseur": "ovhcloud",
       "horodatage": "2026-11-19T01:12:08+00:00",
       "ajoutes": [
         "Olala-v1.0-mini-7A1B",
@@ -409,6 +393,10 @@
     },
     {
       "manifeste": "2026-12-16.json",
+      "ancrage_ots": true
+    },
+    {
+      "manifeste": "2026-12-17.json",
       "ancrage_ots": true
     }
   ],
