@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "genere_le": "2026-12-17T08:53:19+00:00",
+ "genere_le": "2026-12-17T08:36:10+00:00",
  "statut": "a_relire",
  "propositions": [
   {
@@ -8,499 +8,132 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
-   "theme": "reseau",
-   "image": "assets/photos/reseau.jpg",
+   "auteur": "Claude, sources lues le 17 décembre 2026",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
    "article": {
-    "tag": "À chaud · Réseau",
-    "title": "Google lance Gemini Titanium.<br/><mark>Gemini</mark> présenté comme nouveau moteur IA.",
-    "chapo": "Le 16 décembre 2026, Google a dévoilé Gemini Titanium, une version renforcée de son intelligence artificielle. L’annonce suscite des interrogations sur son éventuelle utilisation dans les systèmes CRM, notamment via Salesforce.",
+    "tag": "Cybersécurité",
+    "title": "Une intrusion chez Linxo.<br/>Jusqu'à <mark>400 000 clients</mark> potentiellement touchés.",
+    "chapo": "Linxo rassemble dans une seule appli les comptes que ses clients ont dans différentes banques. C'est cet intermédiaire, filiale du Crédit Agricole, qui a subi une intrusion. Les mots de passe bancaires auraient été épargnés, pas l'historique des dépenses.",
     "fait": [
-     "Le Monde Informatique rapporte que Google a présenté Gemini Titanium, soulignant plus de 100 vulnérabilités zero‑day découvertes en 48 heures par ses équipes de sécurité.",
-     "Cette mise en avant confirme la volonté de Google de pousser son IA au cœur des infrastructures critiques."
+     "L'intrusion date du 14 décembre. Linxo a coupé l'accès à ses services après l'avoir découverte, puis a prévenu ses utilisateurs deux jours plus tard. Noms, adresses mail, IBAN, soldes et transactions ont pu être collectés. Le Crédit Agricole dit avoir porté plainte.",
+     "Selon Linxo, les identifiants et les mots de passe des comptes reliés à l'appli n'ont pas été compromis, et l'incident est contenu. Selon le groupe, seuls les utilisateurs directs de l'appli sont concernés, pas les clients des entreprises qui utilisent sa technologie."
     ],
     "consequence": [
-     "Si Gemini est intégré aux plateformes CRM, les entreprises pourraient enrichir leurs données clients avec des capacités d’analyse avancées.",
-     "Cela impliquerait de nouvelles dépendances vis‑à‑vis du fournisseur d’IA pour la gestion quotidienne du CRM."
+     "Un solde et une liste de dépenses en disent long : l'employeur, le loyer, les abonnements, les habitudes. Un escroc qui les connaît peut se faire passer pour un conseiller bancaire avec des détails exacts.",
+     "La même semaine, Floa, filiale de BNP Paribas, a signalé une extraction de données de clients. La cause est différente : l'entreprise l'attribue à une personne identifiée en interne. Aucun lien entre les deux affaires n'est établi."
     ],
     "lien": [
-     "Le sujet soulève la question de la souveraineté des données lorsqu’une IA tierce alimente les systèmes de gestion client.",
-     "Les dirigeants se demandent : quelles garanties de contrôle et de confidentialité sont offertes lorsqu’on confie son CRM à Gemini via Salesforce ?"
+     "Rien n'indique à ce jour que les systèmes du Crédit Agricole aient été touchés. Les données étaient aussi ailleurs, chez un intermédiaire. Le règlement européen DORA couvre les banques comme les établissements de paiement, et leur demande de suivre leurs prestataires informatiques. L'ACPR, qui surveille le secteur en France, constatait dans un bilan présenté en janvier qu'un tiers était impliqué dans plus de la moitié des incidents déclarés.",
+     "Combien d'entreprises savent dire quels intermédiaires gardent une copie des données de leurs clients, et laquelle ?"
     ],
     "une_mini": {
-     "fait": "Google a présenté Gemini Titanium, son IA renforcée, le 16 décembre 2026.",
-     "consequence": "Cette IA pourrait être utilisée pour enrichir les données CRM des entreprises.",
-     "dependance": "Les entreprises risquent de dépendre davantage de Google pour leurs processus client."
+     "fait": "Linxo, filiale du Crédit Agricole, a subi une intrusion : jusqu'à 400 000 utilisateurs sont potentiellement concernés.",
+     "consequence": "IBAN, soldes et transactions ont pu être collectés, mais pas les mots de passe bancaires, selon Linxo.",
+     "dependance": "Les données bancaires vivent aussi chez des intermédiaires, hors des systèmes de la banque."
     },
     "sources": [
      {
-      "label": "Le Monde Informatique : lancement de Gemini Titanium",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense"
+      "label": "Next : Linxo et Floa, deux fuites de données aux origines différentes",
+      "url": "https://next.ink/brief-article/linxo-et-floa-victimes-de-deux-fuites-de-donnees-aux-origines-bien-differentes/"
      },
      {
-      "label": "Next : recherche sans IA chez Google",
-      "url": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/"
+      "label": "Mac4Ever : quelles données ont été compromises chez Linxo",
+      "url": "https://www.mac4ever.com/securite/199730-cyberattaque-chez-une-filiale-du-credit-agricole-quelles-donnees-ont-ete-compromises"
+     },
+     {
+      "label": "FrenchBreaches : le message de Linxo à ses utilisateurs",
+      "url": "https://frenchbreaches.com/blog/linxo-credit-agricole-cyberattaque-fuite-donnees-bancaires"
+     },
+     {
+      "label": "ACPR : bilan de DORA, janvier 2026 (PDF)",
+      "url": "https://acpr.banque-france.fr/system/files/2026-01/20260115_presentation_bilan_dora.pdf"
+     },
+     {
+      "label": "ACPR : les entités concernées par la déclaration d'incidents DORA (PDF)",
+      "url": "https://acpr.banque-france.fr/system/files/2025-06/Instruction_2025-I-09.pdf"
      }
     ],
-    "a_verifier": [
-     "Confirmer que Google a bien annoncé l’intégration de Gemini à Salesforce pour le CRM",
-     "Vérifier les détails de l’offre Gemini destinés aux plateformes CRM"
-    ]
+    "a_verifier": []
    },
    "fiche": {
-    "sujet": "Google – Gemini intégré à Salesforce pour le CRM",
-    "dependance": "Les entreprises dépendent désormais de l'IA Gemini de Google pour accéder et enrichir leurs données CRM via Salesforce",
-    "articles_de_presse": [
+    "sujet": "Intrusion chez Linxo, filiale du Crédit Agricole",
+    "dependance": "Les données bancaires gardées par un intermédiaire",
+    "articles_de_presse": [],
+    "mesures_de_la_sonde": "Sans objet : une intrusion chez une entreprise que la sonde ne suit pas."
+   },
+   "alertes_charte": []
+  },
+  {
+   "rubrique": "tous_connectes",
+   "format": "a_chaud",
+   "auteur": "Claude, sources lues le 17 décembre 2026",
+   "theme": "education",
+   "image": "assets/photos/savoir.jpg",
+   "article": {
+    "tag": "Savoir",
+    "title": "Google promet aux écoles une recherche sans IA.<br/>Et <mark>chez vous ?</mark>",
+    "chapo": "En novembre, Google disait que son moteur de recherche et son IA ne pouvaient plus être séparés. Un mois et demi plus tard, il promet une version sans IA aux écoles et aux parents. Entre les deux, le gendarme américain du commerce est passé.",
+    "fait": [
+     "Le 16 décembre, la FTC, qui protège les consommateurs aux États-Unis, annonce un accord avec Google : un milliard de dollars, un record pour la loi américaine sur la vie privée des enfants. Elle lui reproche d'avoir activé son IA Gemini par défaut pour les moins de 13 ans, sans informer clairement les parents ni obtenir leur accord.",
+     "Google n'admet pas les faits, et un juge doit encore valider l'accord."
+    ],
+    "consequence": [
+     "Le même jour, Google annonce que les écoles du monde entier pourront choisir une recherche sans résumés écrits par l'IA et sans mode IA : juste des liens, des images, des vidéos, des actualités et des livres. Les parents auront un réglage semblable dans Family Link, son appli de contrôle parental.",
+     "Ce sera « dans les prochains mois », sans date précise. Google ne dit pas non plus dans quels pays le réglage des parents sera proposé."
+    ],
+    "lien": [
+     "Ce qui était présenté comme impossible devient un réglage. Pour tous les autres, l'aide de Google reste claire : les résumés de l'IA ne se désactivent pas. On peut seulement les écarter, une recherche après l'autre.",
+     "Et vous, la dernière fois que vous avez cherché une réponse, avez-vous ouvert un lien ou lu le résumé ?"
+    ],
+    "une_mini": {
+     "fait": "Google promet aux écoles et aux parents une recherche sans IA, après un accord record avec la FTC américaine.",
+     "consequence": "Les écoles du monde entier pourront choisir des résultats sans résumés de l'IA, dans les prochains mois.",
+     "dependance": "Un réglage par défaut décide de ce que des millions d'élèves lisent en premier."
+    },
+    "reflexes_intro": "Trois réflexes, sans attendre le nouveau réglage.",
+    "reflexes": [
+     "Pour voir des liens sans résumé de l'IA, lancez votre recherche sur Google, puis choisissez le filtre « Web » sous la barre de recherche. Il se cache parfois derrière « Plus ».",
+     "Votre enfant a un compte géré avec Family Link ? Vous pouvez y couper l'accès à l'appli Gemini. Attention : cela n'enlève pas les résumés de l'IA dans la recherche.",
+     "Pour un devoir, prenez l'habitude d'ouvrir avec lui au moins une source avant de recopier une réponse. Et demandez à l'école quels outils d'IA sont activés sur les comptes des élèves."
+    ],
+    "sujet": "Google promet une recherche sans IA aux écoles et aux parents",
+    "categorie": "education",
+    "sources": [
      {
-      "media": "IT for Business",
-      "titre": "Google et Salesforce font de Gemini une porte d'entrée vers le CRM",
-      "url": "https://www.itforbusiness.fr/geminiforce-salesforce-gemini-google-crm-111232",
-      "etat": "texte trop court (article payant ou page protégée ?)",
-      "texte": "L’agentique ou comment les éditeurs veulent encore ponctionner les budgets IT"
+      "label": "FTC : l'accord avec Google (en anglais)",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
      },
      {
-      "media": "Le Monde Informatique",
-      "titre": "Avec Gemini Titanium, Google muscle son arsenal de cyberdéfense",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense",
-      "etat": "lu",
-      "texte": "Plus de 100 vulnérabilités zero-day découvertes en 48 heures par cinq chercheurs et équipes de recherche en sécurité. C'est l'un des résultats avancés par Google à l'occasion du lancement, ce 16 décembre 2026, de Gemini Titanium. Identifiées dans des systèmes critiques accessibles sur Internet, ces failles font actuellement l'objet de procédures de divulgation responsable. Contrairement à ses modèles généralistes, le groupe américain a conçu Titanium spécifiquement pour les opérations de cybersécurité, sans prévoir à ce stade de diffusion auprès du grand public.\nCette annonce prolonge les travaux engagés avec Gemini 4 Carbon, présenté fin octobre. Google cherche désormais à automatiser l'ensemble du cycle de gestion des vulnérabilités, de leur découverte à leur correction, en s'appuyant sur des agents capables de mener des investigations complexes. L'analyse de logiciels malveillants et les tests de sécurité des systèmes d'IA figurent également parmi les capacités du modèle.\nLes équipes chargées de la sécurité de Chrome ont expérimenté Titanium sur le code source C++ de Chromium à l'aide de l'agent CodeMender. Selon Google, le modèle a découvert cinq fois plus de vulnérabilités vérifiées que les modèles concurrents de sa catégorie, dont 140 failles jusqu'alors inconnues. Il a notamment fait preuve d'une analyse plus fine des causes profondes des failles dans l'architecture multiprocessus du navigateur.\nSur SEC-bench Pro, un référentiel d'évaluation des capacités de recherche de vulnérabilités, Titanium affiche un taux de réussite de 92,2 % dès la première tentative, contre 90,5 % pour Gemini 4 Neon. Il atteint également 99,2 % sur SRE-Bench, consacré à la rétro-ingénierie logicielle. Ces résultats, communiqués par Google, restent toutefois à confronter à la diversité des environnements de production.\nGoogle compte exploiter Titanium au sein de son portefeuille de solutions de sécurité. Wiz a expérimenté le modèle dans Red Agent, son outil de tests d'intrusion automatisés, tandis que Mandiant a évalué ses capacités de rétro-ingénierie et de recherche d'élévations de privilèges sur un réseau de test, dans un environnement isolé. Les équipes de Google Security Operations travaillent également à son intégration pour accélérer la qualification des alertes et les investigations.\nTitanium sera accessible aux partenaires autorisés via CodeMender dans les prochaines semaines. Cet agent analyse le code source, vérifie l'exploitabilité des failles et soumet des propositions de correction à l'approbation des développeurs. Son intégration dans les chaînes d'intégration et de déploiement continus (CI/CD) permet d'intervenir directement dans les processus de développement logiciel.\nPour les RSSI, l'accélération de la découverte des vulnérabilités risque de déplacer une partie du goulet d'étranglement vers leur traitement. Encore faut-il disposer des ressources nécessaires pour hiérarchiser les risques, valider les correctifs et déployer les mises à jour sans provoquer de régressions applicatives.\nLes capacités à double usage de Titanium ont conduit Google à créer Fairwind Beacon, un niveau d'accès supplémentaire au sein de son programme de cyberdéfense Fairwind, lancé en septembre dernier. Il est réservé aux opérateurs d'infrastructures critiques, aux gouvernements alliés et aux chercheurs et prestataires spécialisés dans les tests de sécurité ayant reçu l'aval du groupe.\nCe niveau impose une gouvernance renforcée, des critères d'éligibilité plus stricts et des mesures de sécurité adaptées, au-delà de celles exigées pour l'accès standard au programme Fairwind. CrowdStrike, Fortinet, Palo Alto Networks, SentinelOne, Snowflake et Zscaler figurent parmi les partenaires ayant déjà expérimenté le modèle.\nGoogle facture Titanium 6 dollars par million de jetons en entrée et 30 dollars en sortie, soit 50 % de plus que les tarifs de la version publique de Gemini 4 Carbon appliqués depuis le 1er décembre. Le groupe envisage d'élargir progressivement l'accès à Titanium par l'intermédiaire de CodeMender et de Red Agent, sans communiquer de calendrier pour les entreprises non éligibles à Fairwind Beacon."
+      "label": "Google : les nouveaux réglages pour les écoles et les parents (en anglais)",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
      },
      {
-      "media": "Next",
-      "titre": "La recherche sans IA pour les élèves, c’est finalement possible chez Google",
-      "url": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/",
-      "etat": "lu",
-      "texte": "La recherche sans IA pour les élèves, c’est finalement possible chez Google\nCascade réalisée par un professionnel, n'essayez pas chez vous\nChez Google, la recherche et l’IA sont profondément intégrées… sauf quand elles ne le sont pas. Le géant du web a procédé à un rétropédalage spectaculaire en acceptant de laisser les écoles américaines utiliser son moteur de recherche sans IA générative. Une volte-face qui lui coûtera tout de même un milliard de dollars.\nChez Google, la recherche et l’IA sont profondément intégrées… sauf quand elles ne le sont pas. Le géant du web a procédé à un rétropédalage spectaculaire en acceptant de laisser les écoles américaines utiliser son moteur de recherche sans IA générative. Une volte-face qui lui coûtera tout de même un milliard de dollars.\nPlutôt que de s’entêter, Google a senti qu’il valait mieux transiger avec la Federal Trade Commission (FTC, le régulateur du commerce américain) pour faire cesser une enquête potentiellement très gênante. Elle s’intéressait à l’intégration forcée de l’IA au sein des résultats de recherche dans le programme dédié aux acteurs de l’éducation. L’entreprise a accepté de verser 1 milliard de dollars tout de même, et laissera les parents et les écoles utiliser son moteur de recherche sans IA.\nRappel des faits : le 3 novembre, Google annonçait des changements dans ce programme Classroom qui comprend un ensemble de produits et de services destinés au monde de l’éducation (K12). Depuis l’été dernier, l’accès à des outils Gemini aux élèves des établissements souscripteurs était actif par défaut, alors qu’il était auparavant réservé aux étudiants de plus de 18 ans.\nParmi les changements annoncés début novembre, se trouvait le passage d’une logique d’opt-out (activation par défaut) à l’opt-in (il revient à l’administrateur d’activer les outils en question). Mais derrière cet assouplissement apparent se cachait un loup fâcheux : si un établissement désactivait les fonctions d’IA, la recherche en ligne ne pouvait plus fonctionner. C’était tout, ou rien. « La recherche et l’IA sont profondément intégrées », justifiait Chris Phillips, vice-président en charge de l’éducation chez Google.\nL’affaire a fait grand bruit, dans un contexte de défiance de plus en plus vive de l’IA générative auprès du grand public. Fin novembre, des parlementaires américains adressaient un courrier (PDF) au président de la FTC, Andrew Ferguson, et à Stanley Woodward, procureur général adjoint au ministère de la Justice.\nPour les élus, cette volonté de Google d’imposer son IA aux enfants risquait de les exposer à une technologie « qui semble de plus en plus susceptible d’avoir de graves répercussions négatives sur les jeunes apprenants », et qui les priverait « de l’accès à l’internet ouvert ». Sans oublier un possible « déclin cognitif », une « dépendance émotionnelle » et au bout du compte, à une baisse des résultats scolaires.\nLes parlementaires estimaient que Google cherche à tirer profit de sa position dominante pour accroître ses parts de marché dans le secteur de l’IA. L’entreprise a déjà plus qu’un pied dans le monde de l’éducation aux États-Unis : 150 millions d’élèves utilisent Classroom, tandis que 59 % des appareils livrés aux établissements scolaires américains l’an dernier étaient des Chromebook. Dans ces conditions, Google pourrait être effectivement tenté d’en profiter.\nSentant venir le vent du boulet, Google a donc préféré reculer : « Les enseignants, les parents et les responsables politiques nous l’ont clairement fait savoir, les établissements scolaires et les familles souhaitent avoir davantage de contrôle sur les outils d’IA destinés aux élèves », écrit l’entreprise. Dans les prochains mois, les admins Classroom et les parents pourront choisir une version de la recherche web sans les aperçus IA, sans mode IA, et sans Lens. Comme quoi, l’intégration n’était pas peut-être pas si profonde que ça.\nPour les établissements qui voudront conserver l’IA dans les résultats de recherche, Google proposera des garde-fous éducatifs pour aider les élèves à penser par eux-mêmes plutôt que de se contenter de la réponse prémâchée de Gemini. Cet aspect du programme avait été annoncé en novembre, et l’IA sera bien désactivée par défaut, comme prévu.\nFairplay, une association qui milite pour la protection des mineurs face aux géants du numérique, avait appelé les établissements scolaires à boycotter le moteur de recherche de Google. L’accord avec la FTC est qualifié de « grande victoire » par l’organisation auprès d’ArsTechnica."
+      "label": "Next : la recherche sans IA pour les élèves, finalement possible",
+      "url": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/"
+     },
+     {
+      "label": "Clubic : Google paiera 1 milliard de dollars",
+      "url": "https://www.clubic.com/actualite-644812-google-1-milliard-dollars-ftc-recherche-sans-ia-ecoles.html"
+     },
+     {
+      "label": "Aide Google : afficher seulement des liens avec le filtre Web",
+      "url": "https://support.google.com/websearch/answer/14901683?hl=fr"
+     },
+     {
+      "label": "Aide Google : Gemini et les comptes Family Link",
+      "url": "https://support.google.com/gemini/answer/13278668?hl=fr"
      }
     ],
-    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
-    "sujets": {
-     "sujets_repris_par_la_presse": [
-      {
-       "nom": "Google",
-       "medias": [
-        "Ars Technica",
-        "Blog du Modérateur",
-        "Clubic",
-        "Data Center Dynamics",
-        "France 24",
-        "IT for Business",
-        "Le Monde Informatique",
-        "Next",
-        "Numerama",
-        "TechCrunch (IA)"
-       ],
-       "articles": [
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Avec Gemini Titanium, Google muscle son arsenal de cyberdéfense",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense",
-         "date": "2026-12-17T07:30+00:00",
-         "resume": "Google DeepMind dévoile un modèle d'IA spécialement conçu pour la cybersécurité. Capable de découvrir des vulnérabilités inédites, de générer des correctifs et d'automatiser des tests d'intrusion, Gemini Titanium est réservé à un cercle restreint d'organisations en raison de ses capacités offensives."
-        },
-        {
-         "media": "IT for Business",
-         "titre": "Google et Salesforce font de Gemini une porte d’entrée vers le CRM",
-         "url": "https://www.itforbusiness.fr/geminiforce-salesforce-gemini-google-crm-111232",
-         "date": "2026-12-17T07:00+00:00",
-         "resume": "Google Cloud et Salesforce renforcent leur partenariat autour de Geminiforce. Les deux géants entendent permettre aux collaborateurs d’interroger et d’exploiter les données de Salesforce, Slack et Tableau depuis l’agent Gemini, sans multiplier les changements d’application. La [&#8230;] L’article Google et Salesforce font de Gemini une porte d&rsquo;entrée vers le CRM est apparu en premier sur IT "
-        },
-        {
-         "media": "Next",
-         "titre": "La recherche sans IA pour les élèves, c’est finalement possible chez Google",
-         "url": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/",
-         "date": "2026-12-17T06:34+00:00",
-         "resume": "Chez Google, la recherche et l&#8217;IA sont profondément intégrées… sauf quand elles ne le sont pas. Le géant du web a procédé à un rétropédalage spectaculaire en acceptant de laisser les écoles américaines utiliser son moteur de recherche sans IA générative. Une volte-face qui lui coûtera tout de même un milliard de dollars. Plutôt que [&#8230;]"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Google paiera 1 milliard de dollars et laissera les écoles utiliser sa recherche sans IA",
-         "url": "https://www.clubic.com/actualite-644812-google-1-milliard-dollars-ftc-recherche-sans-ia-ecoles.html",
-         "date": "2026-12-17T06:30+00:00",
-         "resume": "Google proposera dans les prochains mois aux écoles du monde entier une version de sa recherche sans aperçus IA ni mode IA. Le géant de Mountain View l'a annoncé mercredi, en signant aux États-Unis un accord à 1 milliard de dollars avec la FTC sur Gemini et les moins de 13 ans."
-        },
-        {
-         "media": "France 24",
-         "titre": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes",
-         "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves",
-         "date": "2026-12-16T23:41+00:00",
-         "resume": "Google va verser un milliard de dollars pour solder les poursuites de l'agence américaine de protection des consommateurs, qui lui reprochait d'avoir intégré par défaut des fonctionnalités d'IA à son moteur de recherche pour les élèves aux États-Unis. Les écoles et les parents auront accès à une version sans \"AI Overviews\" ni \"AI Mode\"."
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "Google launches Titanium, its first dedicated frontier cyber model",
-         "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-         "date": "2026-12-16T22:01+00:00",
-         "resume": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
-        }
-       ]
-      },
-      {
-       "nom": "Trump",
-       "medias": [
-        "Ars Technica",
-        "France 24",
-        "Le Monde",
-        "Les Numériques",
-        "Next",
-        "Pixels (Le Monde)",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Le Monde",
-         "titre": "Howard Lutnick, secrétaire au commerce et financier proche de Donald Trump, dans le cyclone de l’affaire Nvidia",
-         "url": "https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html",
-         "date": "2026-12-17T04:30+00:00",
-         "resume": "Attendu le 17 décembre devant une commission parlementaire, il doit répondre du contournement des restrictions imposées aux entreprises américaines, en matière d’exportation de puces dernier cri."
-        },
-        {
-         "media": "France 24",
-         "titre": "G20 : Donald Trump a-t-il insulté Emmanuel Macron et humilié Andy Burnham ?",
-         "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham",
-         "date": "2026-12-16T22:39+00:00",
-         "resume": "Alors que le sommet du G20 organisé par les États-Unis s'est clôturé par une déclaration finale muette sur le climat et la guerre en Ukraine, deux polémiques virales enflamment les réseaux sociaux. Le président américain Donald Trump s'en serait pris directement à Emmanuel Macron lors du dîner de gala. En réalité, il s'agit d'images générées par l'IA. Quant au Premier ministre britannique Andy Bur"
-        },
-        {
-         "media": "franceinfo",
-         "titre": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA",
-         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-urgence-est-la-on-vous-explique-le-debat-qui-oppose-donald-trump-l-europe-et-la-chine-sur-la-regulation-de-l-ia_8332068.html",
-         "date": "2026-12-16T17:55+00:00",
-         "resume": "L'encadrement du développement de l'Intelligence artificielle s'est retrouvé au cœur des discussions lors du G20 à Miami, où trois visions se sont affrontées."
-        },
-        {
-         "media": "Ars Technica",
-         "titre": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-         "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-         "date": "2026-12-16T15:14+00:00",
-         "resume": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal."
-        },
-        {
-         "media": "Next",
-         "titre": "G20 : Donald Trump écarte toute régulation mondiale de l’IA",
-         "url": "https://next.ink/274236/g20-donald-trump-ecarte-toute-regulation-mondiale-de-lia/",
-         "date": "2026-12-16T13:54+00:00",
-         "resume": "Le sommet du G20 s’est tenu les 14 et 15 décembre. Si les guerres en Ukraine et en Iran ont pesé de tout leur poids dans les débats, l’IA était également un sujet phare. Sur ce point, Donald Trump s’est montré ferme, malgré les demandes des autres pays présents : pas question de réguler mondialement l’IA. [&#8230;]"
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "IA : Donald Trump veut réguler seul ou avec les « véritables leaders » comme la Chine",
-         "url": "https://www.lemonde.fr/economie/article/2026/12/16/ia-donald-trump-veut-reguler-seul-ou-avec-les-veritables-leaders-comme-la-chine_6822158_3234.html",
-         "date": "2026-12-16T07:55+00:00",
-         "resume": "L’administration Trump ne veut pas d’une négociation avec les Européens, Britanniques compris, accusés d’adopter sans cesse des régulations faisant entrave à l’innovation et au commerce des géants américains de la tech."
-        }
-       ]
-      },
-      {
-       "nom": "US",
-       "medias": [
-        "BBC News",
-        "Data Center Dynamics",
-        "Next",
-        "TechCrunch (IA)",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "Next",
-         "titre": "Quatre États US veulent faire suspendre le développement des IA les plus dangereuses",
-         "url": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
-         "date": "2026-12-17T07:57+00:00",
-         "resume": "Les géants de l’IA passent leur temps à alerter sur les dangers de leurs technologies. Quatre États américains ont décidé de les prendre au mot en demandant à la justice de suspendre le développement des modèles à haut risque, le temps d’imposer des garde-fous contraignants. Donald Trump a dit et répété qu&#8217;il privilégiait l&#8217;autorégulation de [&#8230;]"
-        },
-        {
-         "media": "BBC News",
-         "titre": "Nvidia boss Huang admitted more sexual encounters to US Congress",
-         "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
-         "date": "2026-12-17T00:18+00:00",
-         "resume": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
-        },
-        {
-         "media": "The Register",
-         "titre": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
-         "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
-         "date": "2026-12-16T21:21+00:00",
-         "resume": "Chipmakers earmark nearly $100B for new fab capacity"
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "Muse arrives on Meta AI glasses in the US",
-         "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-         "date": "2026-12-16T20:38+00:00",
-         "resume": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
-        },
-        {
-         "media": "Data Center Dynamics",
-         "titre": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
-         "url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
-         "date": "2026-12-16T16:06+00:00",
-         "resume": "Could offer an alternative on-site power option for data centers"
-        },
-        {
-         "media": "Data Center Dynamics",
-         "titre": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
-         "url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
-         "date": "2026-12-16T15:34+00:00",
-         "resume": "Funding recipients include GridCARE and Google-backed Tapestry"
-        }
-       ]
-      },
-      {
-       "nom": "Meta",
-       "medias": [
-        "Le Monde Informatique",
-        "Siècle Digital",
-        "TechCrunch (IA)",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-         "date": "2026-12-17T07:00+00:00",
-         "resume": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une infrastructure numérique associant automatisation du recrutement, désinformation et surveillance des candidats."
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-         "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-         "date": "2026-12-17T01:09+00:00",
-         "resume": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
-        },
-        {
-         "media": "Siècle Digital",
-         "titre": "Meta déploie son agent IA Muse sur Windows pour prendre en charge les tâches du quotidien",
-         "url": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
-         "date": "2026-12-16T15:19+00:00",
-         "resume": "La nouvelle mode tourne autour des agents IA utilisés par le grand public ou les entreprises. Google a fait évoluer Gemini et OpenAI a présenté les Dots. Il n&#8217;est pas surprenant que Meta propose Muse sur Windows avec une application gratuite à télécharger. Plusieurs conditions doivent être respectées pour qu&#8217;elle puisse tourner sans encombre. Meta [&#8230;]"
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Pour la première fois, Meta, Anthropic et OpenAI ont travaillé ensemble pour démanteler un réseau de recrutement militaire russe",
-         "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/pour-la-premiere-fois-meta-anthropic-et-openai-ont-travaille-ensemble-pour-demanteler-un-reseau-de-recrutement-militaire-russe_8331552.html",
-         "date": "2026-12-16T09:13+00:00",
-         "resume": "Le réseau utilisait de faux comptes pour attirer de nouvelles recrues vers l'armée russe. Les trois plateformes ont collaboré pour la première fois dans ce type de dossier."
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "Muse arrives on Meta AI glasses in the US",
-         "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-         "date": "2026-12-16T20:38+00:00",
-         "resume": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-         "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-         "date": "2026-12-16T15:34+00:00",
-         "resume": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
-        }
-       ]
-      },
-      {
-       "nom": "Phone",
-       "medias": [
-        "Clubic",
-        "Hacker News",
-        "Next",
-        "TechEBlog"
-       ],
-       "articles": [
-        {
-         "media": "TechEBlog",
-         "titre": "Motorola Razr+ 2025 Brings Practical Flip Design for Daily Phone Use at a Budget Price",
-         "url": "https://www.techeblog.com/motorola-razr-plus-2025-flip-foldable-phone-specs-price-review/",
-         "date": "2026-12-16T23:43+00:00",
-         "resume": "Motorola&#8217;s Razr+ 2025, priced at $499.99 (was $570), folds shut into a small rectangle that slips into a pocket and opens to reveal a full-size screen for regular phone tasks. Motorola makes phones that fold in half, similar to older flip phones, and this model continues that approach with updated screens and components. Closed, the [...]"
-        },
-        {
-         "media": "Hacker News",
-         "titre": "Own Your Phone",
-         "url": "https://www.ownyourphone.org/",
-         "date": "2026-12-16T19:58+00:00",
-         "resume": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1149 # Comments: 305"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Amazon lance enfin un mode sombre sur iPhone, mais il faut aller l'activer soi-même : voici comment",
-         "url": "https://www.clubic.com/actualite-644785-amazon-lance-enfin-un-mode-sombre-sur-iphone-mais-il-faut-aller-l-activer-soi-meme-voici-comment.html",
-         "date": "2026-12-16T15:52+00:00",
-         "resume": "L’application Amazon pour iPhone se met enfin au mode sombre. Encore en bêta et désactivé par défaut, il arrive au compte-gouttes depuis cette semaine, sans critère connu, et pas encore chez tout le monde. Voici comment vérifier s’il vous est déjà proposé."
-        },
-        {
-         "media": "Next",
-         "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
-         "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
-         "date": "2026-12-16T15:23+00:00",
-         "resume": "GPT-6.3 Astra, le modèle le plus puissant de la nouvelle famille d&#8217;OpenAI, pourrait bien signer la mort des codes de déverrouillage… et des puzzles. Deux expériences illustrent les étonnantes capacités d&#8217;analyse visuelle de cette IA, qui a su deviner le code d&#8217;un iPhone filmé de dos et reconstituer des documents passés à la déchiqueteuse. DesignArena, [&#8230;]"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Cacher l'écran de votre iPhone suffit-il encore ? GPT-6.3 Astra a deviné des codes juste en observant le pouce",
-         "url": "https://www.clubic.com/actualite-644758-cacher-l-ecran-de-votre-iphone-suffit-il-encore-gpt-6-3-astra-a-devine-des-codes-juste-en-observant-le-pouce.html",
-         "date": "2026-12-16T14:58+00:00",
-         "resume": "Une start-up a soumis à GPT-6.3 Astra, le dernier modèle d’OpenAI, des vidéos de saisie de code sur iPhone, écran masqué. L’IA a retrouvé le bon code dans quatre cas sur cinq, en dix propositions au maximum."
-        },
-        {
-         "media": "TechEBlog",
-         "titre": "Modder Converts an Old ASUS ROG Phone 6 Into a Steam Machine",
-         "url": "https://www.techeblog.com/asus-rog-phone-6-smartphone-steam-machine-mod/",
-         "date": "2026-12-16T08:52+00:00",
-         "resume": "GameRig recently showed how an aging ASUS ROG Phone 6 can serve as a Steam Machine. A Steam Machine is Valve’s idea for a small computer that plays games from a Steam library on a television, using a simple menu controlled by a gamepad instead of a keyboard and mouse. The project takes a phone [...]"
-        }
-       ]
-      },
-      {
-       "nom": "Astra",
-       "medias": [
-        "Clubic",
-        "Hacker News",
-        "Les Numériques",
-        "Next"
-       ],
-       "articles": [
-        {
-         "media": "Hacker News",
-         "titre": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-         "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-         "date": "2026-12-16T16:53+00:00",
-         "resume": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 221 # Comments: 88"
-        },
-        {
-         "media": "Next",
-         "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
-         "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
-         "date": "2026-12-16T15:23+00:00",
-         "resume": "GPT-6.3 Astra, le modèle le plus puissant de la nouvelle famille d&#8217;OpenAI, pourrait bien signer la mort des codes de déverrouillage… et des puzzles. Deux expériences illustrent les étonnantes capacités d&#8217;analyse visuelle de cette IA, qui a su deviner le code d&#8217;un iPhone filmé de dos et reconstituer des documents passés à la déchiqueteuse. DesignArena, [&#8230;]"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Cacher l'écran de votre iPhone suffit-il encore ? GPT-6.3 Astra a deviné des codes juste en observant le pouce",
-         "url": "https://www.clubic.com/actualite-644758-cacher-l-ecran-de-votre-iphone-suffit-il-encore-gpt-6-3-astra-a-devine-des-codes-juste-en-observant-le-pouce.html",
-         "date": "2026-12-16T14:58+00:00",
-         "resume": "Une start-up a soumis à GPT-6.3 Astra, le dernier modèle d’OpenAI, des vidéos de saisie de code sur iPhone, écran masqué. L’IA a retrouvé le bon code dans quatre cas sur cinq, en dix propositions au maximum."
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
-         "date": "2026-12-16T13:36+00:00",
-         "resume": "Une simple webcam de MacBook, une main qui pianote sur un iPhone dont l'écran reste invisible, et une intelligence artificielle qui retrouve le code de déverrouillage en quelques essais. La démonstration, publiée ce 16 décembre, enflamme X et met en scène le tout dernier modèle d'OpenAI. Elle réveille au passage une crainte très concrète : celle de l'inconnu qui vous filme à la terrasse d'un café "
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "GPT-6.3 Astra : l'IA d'OpenAI a reconstitué en 20 minutes quatre documents passés à la broyeuse",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/gpt-6-3-astra-l-ia-d-openai-a-reconstitue-quatre-documents-passes-a-la-broyeuse-en-20-minutes-n269697.html",
-         "date": "2026-12-16T08:00+00:00",
-         "resume": "Votre broyeuse de bureau protège peut-être moins bien vos papiers que vous ne le pensez. Un jeune développeur a passé une fausse carte de sécurité sociale, une facture, un formulaire fiscal et la photo de son chien à la broyeuse, puis a confié les confettis à ChatGPT. Vingt minutes plus tard, les quatre pages étaient de nouveau lisibles."
-        }
-       ]
-      },
-      {
-       "nom": "ChatGPT",
-       "medias": [
-        "Ars Technica",
-        "Blog du Modérateur",
-        "Clubic",
-        "Les Numériques"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Son avocat est ChatGPT : quand peut-il lui présenter des preuves confidentielles ?",
-         "url": "https://www.clubic.com/actualite-644746-son-avocat-est-chatgpt-quand-peut-il-lui-presenter-des-preuves-confidentielles.html",
-         "date": "2026-12-17T07:43+00:00",
-         "resume": "Un petit entrepreneur du Kansas, qui se défend sans avocat contre Airbnb, a laissé Codex, un outil d’OpenAI, accéder à des documents confidentiels de la plateforme. Il assure que les fichiers n’ont pas quitté son ordinateur, mais une juge estime qu’il a tout de même enfreint les règles."
-        },
-        {
-         "media": "Blog du Modérateur",
-         "titre": "GEO : comment La Redoute travaille sa visibilité dans les réponses de ChatGPT, Gemini et Perplexity",
-         "url": "https://www.blogdumoderateur.com/comment-la-redoute-travaille-visibilite-reponses-chatgpt-gemini-perplexity/",
-         "date": "2026-12-17T06:00+00:00",
-         "resume": "François Marmousez, Global head of marketing de La Redoute, détaille la stratégie GEO du site e-commerce."
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
-         "date": "2026-12-16T13:36+00:00",
-         "resume": "Une simple webcam de MacBook, une main qui pianote sur un iPhone dont l'écran reste invisible, et une intelligence artificielle qui retrouve le code de déverrouillage en quelques essais. La démonstration, publiée ce 16 décembre, enflamme X et met en scène le tout dernier modèle d'OpenAI. Elle réveille au passage une crainte très concrète : celle de l'inconnu qui vous filme à la terrasse d'un café "
-        },
-        {
-         "media": "Ars Technica",
-         "titre": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-         "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-         "date": "2026-12-16T12:15+00:00",
-         "resume": "Kansas man fighting Airbnb faces sanctions over his AI use."
-        },
-        {
-         "media": "Clubic",
-         "titre": "ChatGPT et Claude à vie à 37,99 € : le Black Friday est fini, mais 1min.AI Pro reste sous les 40 € chez StackSocial",
-         "url": "https://www.clubic.com/bons-plans-644062-chatgpt-et-claude-a-vie-a-23-06-le-black-friday-est-fini-mais-1min-ai-pro-reste-sous-les-24-chez-stacksocial.html",
-         "date": "2026-12-16T15:52+00:00",
-         "resume": "Entre deux abonnements à ChatGPT, Claude ou Gemini, un outil d’appoint qui évite les pannes et les allers-retours entre onglets a de quoi séduire. La licence à vie 1min.AI Pro est à 37,99 € chez StackSocial au lieu de 219 € ; notre test lui donne 7/10, avec une limite de taille : les derniers modèles n’y arrivent pas tout de suite."
-        }
-       ]
-      },
-      {
-       "nom": "Allemagne",
-       "medias": [
-        "IT for Business",
-        "Le Monde Informatique",
-        "Silicon.fr",
-        "franceinfo Économie"
-       ],
-       "articles": [
-        {
-         "media": "franceinfo Économie",
-         "titre": "Allemagne : l'extrême droite cible l'audiovisuel public en Saxe-Anhalt",
-         "url": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-cible-l-audiovisuel-public-en-saxe-anhalt_8333088.html",
-         "date": "2026-12-17T07:42+00:00",
-         "resume": "En Allemagne, le Parlement régional de Saxe-Anhalt a voté la suppression de sa contribution au service public audiovisuel. Cette décision pourrait entraîner la fermeture de la télévision régionale d'ici 2029 et menace près de 1 000 emplois."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Thales lance une plateforme cloud en Allemagne",
-         "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/thales-lance-une-plateforme-cloud-en-allemagne",
-         "date": "2026-12-16T13:10+00:00",
-         "resume": "Le groupe français prend le contrôle opérationnel de trois datacenters dans la région de Berlin-Brandebourg pour proposer une infrastructure cloud souveraine destinée aux administrations et aux entreprises soumises à de fortes contraintes réglementaires."
-        },
-        {
-         "media": "Silicon.fr",
-         "titre": "Thales lance S3NS en Allemagne",
-         "url": "https://www.silicon.fr/cloud-1370/thales-lance-s3ns-en-allemagne-sur-la-technologie-google-231192",
-         "date": "2026-12-16T12:55+00:00",
-         "resume": "Thales lance à Berlin, sous la marque S3NS, un cloud souverain pour les administrations et industries réglementées allemandes. Google Cloud fournit la technologie mais ne doit plus avoir accès aux données après le premier trimestre 2027. The post Thales lance S3NS en Allemagne appeared first on Silicon.fr ."
-        },
-        {
-         "media": "IT for Business",
-         "titre": "Formats bureautiques : l’Allemagne passe à l’obligation, la France reste à la recommandation",
-         "url": "https://www.itforbusiness.fr/format-odf-allemagne-obligation-france-recommandation-111174",
-         "date": "2026-12-16T09:30+00:00",
-         "resume": "À compter du 1er janvier 2027, les administrations des Länder allemands devront progressivement prendre en charge le format bureautique ouvert ODF. Une décision qui s’accompagne d’investissements dans l’interopérabilité des logiciels. En France, le Référentiel général d’interopérabilité [&#8230;] L’article Formats bureautiques : l’Allemagne passe à l’obligation, la France reste à la recommandation"
-        }
-       ]
-      }
-     ],
-     "deja_en_ligne": [
-      "La loi sur la cybersécurité est votée.<br/>Une attaque devra se signaler <mark>en 24 heures.</mark>",
-      "Des matchs piratés devant la justice.<br/>Un annuaire du web <mark>s'éteint en Belgique.</mark>",
-      "Une panne de nuit chez Microsoft.<br/>En Inde, <mark>plus de 250 vols</mark> annulés.",
-      "L'IA fissure le chiffrement.<br/>La finance doit <mark>changer de serrures</mark>.",
-      "La loi Résilience touche au but.<br/><mark>Plus de 15 000 organisations</mark> concernées.",
-      "OpenAI s’installe à Shanghai.<br/>Ses futurs appareils dépendront d’<mark>usines chinoises</mark>.",
-      "Nvidia ne vendra plus ses machines à certains clouds.<br/>Il les gardera et saura <mark>qui s'en sert</mark>.",
-      "Une faille de Microsoft déjà exploitée.<br/>Les serveurs <mark>gardés chez soi</mark> en première ligne."
-     ]
-    }
+    "a_verifier": []
    },
-   "alertes_charte": [
-    "Doublon : ce sujet est déjà en ligne dans la rubrique (« Un agent IA qui gère vos mails et vos achats. Meta le lance en France, gratuitement . »).",
-    "L'essentiel en 2 min : « La conséquence » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Article non lu (texte trop court (article payant ou page protégée ?)) : https://www.itforbusiness.fr/geminiforce-salesforce-gemini-google-crm-111232 — vérifier à la main ce qui en vient."
-   ]
+   "fiche": {
+    "sujet": "Google promet une recherche sans IA aux écoles et aux parents",
+    "technologie": "Le moteur de recherche de Google et son IA",
+    "et_vous": "Lire un résumé ou ouvrir un lien ?",
+    "articles_de_presse": []
+   },
+   "alertes_charte": []
   }
  ],
  "reserve_une": [
@@ -522,7 +155,7 @@
   {
    "titre": "Cloudflare : SSL Certificate Provisioning Delays",
    "tag_interne": "Aucune anomalie",
-   "score": -3.8
+   "score": -3.7
   }
  ],
  "sources_tendances": {
@@ -532,11 +165,11 @@
   },
   "Presse grand public (flux RSS)": {
    "etat": "ok",
-   "nombre": 173
+   "nombre": 176
   },
   "Détour (flux RSS)": {
    "etat": "ok",
-   "nombre": 266
+   "nombre": 219
   },
   "Thème : IA et travail": {
    "etat": "ok",
@@ -589,22 +222,6 @@
    "sujet": "Un modèle « ouvert », ouvert à quel point ?"
   },
   {
-   "titre": "En 2026, l’éclipse solaire totale du 12 août a mis Internet sur pause : 24,3 % de trafic en moins en France",
-   "url": "https://www.numerama.com/sciences/2402971-en-2026-leclipse-solaire-totale-du-12-aout-a-mis-internet-sur-pause-243-de-trafic-en-moins-en-france.html",
-   "media": "Numerama",
-   "date": "2026-12-17T08:50+00:00",
-   "themes": [],
-   "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
-  },
-  {
-   "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
-   "url": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
-   "media": "ActuIA",
-   "date": "2026-12-17T08:42+00:00",
-   "themes": [],
-   "sujet": "Un cloud européen sur des puces américaines, souverain sur quoi ?"
-  },
-  {
    "titre": "Les deux derniers pandas hébergés en France ont quitté leur zoo pour rejoindre la Chine",
    "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/les-deux-derniers-pandas-heberges-en-france-ont-quitte-leur-zoo-pour-rejoindre-la-chine_8332908.html",
    "media": "franceinfo",
@@ -619,6 +236,22 @@
    "date": "2026-12-17T07:00+00:00",
    "themes": [],
    "sujet": "Qui quitte qui ? Le mercato de l'IA"
+  },
+  {
+   "titre": "Google paiera 1 milliard de dollars et laissera les écoles utiliser sa recherche sans IA",
+   "url": "https://www.clubic.com/actualite-644812-google-1-milliard-dollars-ftc-recherche-sans-ia-ecoles.html",
+   "media": "Clubic",
+   "date": "2026-12-17T06:30+00:00",
+   "themes": [],
+   "sujet": "Qui quitte qui ? Le mercato de l'IA"
+  },
+  {
+   "titre": "Le ciel reste plus captivant que le web : l’éclipse solaire du 12 août a fait dégringoler le trafic internet de 24,3 % en France",
+   "url": "https://www.numerama.com/sciences/2402971-le-ciel-reste-plus-captivant-que-le-web-leclipse-solaire-du-12-aout-a-fait-degringoler-le-trafic-internet-de-243-en-france.html",
+   "media": "Numerama",
+   "date": "2026-12-16T17:02+00:00",
+   "themes": [],
+   "sujet": "Une IA européenne peut-elle tomber à cause d'une panne américaine ?"
   }
  ],
  "marches_publics": [
@@ -813,7 +446,7 @@
    "score": 3,
    "alertes": [],
    "nouveau": true,
-   "vu_le": "2026-12-17T08:53+00:00"
+   "vu_le": "2026-12-17T08:36+00:00"
   },
   {
    "media": "AI Engineer (conférences)",
@@ -828,7 +461,7 @@
    "score": 3,
    "alertes": [],
    "nouveau": true,
-   "vu_le": "2026-12-17T08:53+00:00"
+   "vu_le": "2026-12-17T08:36+00:00"
   },
   {
    "media": "AI Engineer (conférences)",
@@ -890,7 +523,7 @@
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
    "nouveau": true,
-   "vu_le": "2026-12-17T08:53+00:00"
+   "vu_le": "2026-12-17T08:36+00:00"
   },
   {
    "media": "TechCrunch (IA)",
@@ -907,7 +540,7 @@
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
    "nouveau": true,
-   "vu_le": "2026-12-17T08:53+00:00"
+   "vu_le": "2026-12-17T08:36+00:00"
   },
   {
    "media": "Google (blog IA)",
@@ -925,7 +558,7 @@
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
    "nouveau": true,
-   "vu_le": "2026-12-17T08:53+00:00"
+   "vu_le": "2026-12-17T08:36+00:00"
   }
  ],
  "serie_24h_pannes": [],
@@ -1275,13 +908,6 @@
      "langue": "français"
     },
     {
-     "titre": "Democrats want AI datacenters to pay for their power habit",
-     "media": "The Register",
-     "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
-     "date": "2026-12-16",
-     "langue": "anglais"
-    },
-    {
      "titre": "UK's Norfolk and Norwich NHS Trust requests to keep data center on-site",
      "media": "Data Center Dynamics",
      "url": "https://www.datacenterdynamics.com/en/news/uks-norfolk-and-norwich-nhs-trust-requests-to-keep-data-center-on-site/",
@@ -1301,6 +927,13 @@
      "url": "https://www.datacenterdynamics.com/en/whitepapers/sustainable-procurement-for-resilient-low-carbon-data-centers/",
      "date": "2026-12-16",
      "langue": "anglais"
+    },
+    {
+     "titre": "Les modèles d’IA chinois perdent leur avantage sur les prix",
+     "media": "Le Grand Continent",
+     "url": "https://legrandcontinent.eu/fr/2026/12/16/les-modeles-dia-chinois-perdent-leur-avantage-sur-les-prix/",
+     "date": "2026-12-16",
+     "langue": "français"
     }
    ]
   },
@@ -1610,15 +1243,21 @@
    "deja_traite_le": null,
    "exemples": [
     {
+     "media": "Hacker News",
+     "titre": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+     "jour": "2026-12-16"
+    },
+    {
      "media": "Next",
      "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
      "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
      "jour": "2026-12-16"
     },
     {
-     "media": "Hacker News",
-     "titre": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+     "media": "Clubic",
+     "titre": "Cacher l'écran de votre iPhone suffit-il encore ? GPT-6.3 Astra a deviné des codes juste en observant le pouce",
+     "url": "https://www.clubic.com/actualite-644758-cacher-l-ecran-de-votre-iphone-suffit-il-encore-gpt-6-3-astra-a-devine-des-codes-juste-en-observant-le-pouce.html",
      "jour": "2026-12-16"
     },
     {
@@ -1626,50 +1265,6 @@
      "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
      "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
      "jour": "2026-12-16"
-    },
-    {
-     "media": "Les Numériques",
-     "titre": "GPT-6.3 Astra : l'IA d'OpenAI a reconstitué en 20 minutes quatre documents passés à la broyeuse",
-     "url": "https://www.lesnumeriques.com/intelligence-artificielle/gpt-6-3-astra-l-ia-d-openai-a-reconstitue-quatre-documents-passes-a-la-broyeuse-en-20-minutes-n269697.html",
-     "jour": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "mots": [
-    "skydive",
-    "openai"
-   ],
-   "medias": 7,
-   "titres": 7,
-   "jours": 2,
-   "du": "2026-12-14",
-   "au": "2026-12-15",
-   "deja_traite_le": null,
-   "exemples": [
-    {
-     "media": "The Register",
-     "titre": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
-     "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-     "jour": "2026-12-15"
-    },
-    {
-     "media": "Blog du Modérateur",
-     "titre": "OpenAI lance Skydive, un mode de ChatGPT qui pilote le Mac en temps réel",
-     "url": "https://www.blogdumoderateur.com/openai-lance-skydive/",
-     "jour": "2026-12-15"
-    },
-    {
-     "media": "Les Numériques",
-     "titre": "Agent Gemini, Skydive, Claude Duet : pourquoi les géants de l'IA zappent la France",
-     "url": "https://www.lesnumeriques.com/intelligence-artificielle/agent-gemini-skydive-claude-duet-pourquoi-les-geants-de-l-ia-zappent-la-france-n269670.html",
-     "jour": "2026-12-15"
-    },
-    {
-     "media": "Next",
-     "titre": "Avec Skydive, ChatGPT peut piloter un Mac à la voix",
-     "url": "https://next.ink/274021/avec-skydive-chatgpt-peut-piloter-un-mac-a-la-voix/",
-     "jour": "2026-12-15"
     }
    ]
   },
@@ -1698,16 +1293,54 @@
      "jour": "2026-12-17"
     },
     {
-     "media": "Clubic",
-     "titre": "Plus de 200 millions de dollars de puces NVIDIA volées retrouvées en Californie après une course-poursuite",
-     "url": "https://www.clubic.com/actualite-644791-plus-de-200-millions-de-dollars-de-puces-nvidia-volees-retrouvees-en-californie-apres-une-course-poursuite.html",
+     "media": "Next",
+     "titre": "Apple s’offre pour 8,5 milliards de dollars de mémoire « made in USA »",
+     "url": "https://next.ink/274288/apple-soffre-pour-85-milliards-de-dollars-de-memoire-made-in-usa/",
      "jour": "2026-12-16"
     },
     {
-     "media": "Pixels (Le Monde)",
-     "titre": "STMicroelectronics conclut un accord « à plusieurs milliards de dollars » pour muscler les data centers d’Amazon",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/16/stmicroelectronics-conclut-un-accord-a-plusieurs-milliards-de-dollars-pour-muscler-les-data-centers-d-amazon_6822237_3234.html",
+     "media": "Clubic",
+     "titre": "NVIDIA gagne son bras de fer sur le rachat de Run:ai à 700 millions de dollars, Bruxelles piégée par le calendrier",
+     "url": "https://www.clubic.com/actualite-644740-nvidia-gagne-son-bras-de-fer-sur-le-rachat-de-run-ai-a-700-millions-de-dollars-bruxelles-piegee-par-le-calendrier.html",
      "jour": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "mots": [
+    "skydive",
+    "openai"
+   ],
+   "medias": 6,
+   "titres": 6,
+   "jours": 2,
+   "du": "2026-12-14",
+   "au": "2026-12-15",
+   "deja_traite_le": null,
+   "exemples": [
+    {
+     "media": "Blog du Modérateur",
+     "titre": "OpenAI lance Skydive, un mode de ChatGPT qui pilote le Mac en temps réel",
+     "url": "https://www.blogdumoderateur.com/openai-lance-skydive/",
+     "jour": "2026-12-15"
+    },
+    {
+     "media": "Les Numériques",
+     "titre": "Agent Gemini, Skydive, Claude Duet : pourquoi les géants de l'IA zappent la France",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/agent-gemini-skydive-claude-duet-pourquoi-les-geants-de-l-ia-zappent-la-france-n269670.html",
+     "jour": "2026-12-15"
+    },
+    {
+     "media": "Le Monde Informatique",
+     "titre": "Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs",
+     "jour": "2026-12-15"
+    },
+    {
+     "media": "Siècle Digital",
+     "titre": "Avec Skydive, OpenAI veut vous permettre de piloter votre ordinateur sans toucher à votre clavier ni à votre souris",
+     "url": "https://siecledigital.fr/2026/12/15/avec-skydive-openai-veut-vous-permettre-de-piloter-votre-ordinateur-sans-toucher-a-votre-clavier-ni-a-votre-souris/",
+     "jour": "2026-12-15"
     }
    ]
   },
@@ -1716,13 +1349,19 @@
     "cyberattaque",
     "americaine"
    ],
-   "medias": 8,
-   "titres": 12,
+   "medias": 7,
+   "titres": 11,
    "jours": 3,
    "du": "2026-12-14",
    "au": "2026-12-16",
    "deja_traite_le": "2026-12-12",
    "exemples": [
+    {
+     "media": "IT for Business",
+     "titre": "Cyberattaque : le FSB cible le secteur énergétique britannique",
+     "url": "https://www.itforbusiness.fr/cyberattaque-le-fsb-cible-le-secteur-energetique-britannique-111177",
+     "jour": "2026-12-16"
+    },
     {
      "media": "franceinfo Internet",
      "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
@@ -1733,12 +1372,6 @@
      "media": "franceinfo Internet",
      "titre": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html",
-     "jour": "2026-12-16"
-    },
-    {
-     "media": "The Register",
-     "titre": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
-     "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
      "jour": "2026-12-16"
     },
     {
@@ -1780,9 +1413,9 @@
      "jour": "2026-12-16"
     },
     {
-     "media": "Pixels (Le Monde)",
-     "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite une entrée en vigueur le 1er avril",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/16/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-souhaite-une-entree-en-vigueur-le-1er-avril_6822251_4408996.html",
+     "media": "CNIL",
+     "titre": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+     "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
      "jour": "2026-12-16"
     }
    ]
@@ -1800,12 +1433,6 @@
    "deja_traite_le": "2026-12-16",
    "exemples": [
     {
-     "media": "Le Monde Informatique",
-     "titre": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
-     "url": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite",
-     "jour": "2026-12-16"
-    },
-    {
      "media": "franceinfo Internet",
      "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html",
@@ -1821,6 +1448,12 @@
      "media": "Siècle Digital",
      "titre": "Une nouvelle loi renforce les obligations de cybersécurité en France, votre entreprise est-elle concernée ?",
      "url": "https://siecledigital.fr/2026/12/16/une-nouvelle-loi-renforce-les-obligations-de-cybersecurite-en-france-votre-entreprise-est-elle-concernee/",
+     "jour": "2026-12-16"
+    },
+    {
+     "media": "Le Monde Informatique",
+     "titre": "NIS 2 : la France adopte enfin son projet de loi sur la cybersécurité",
+     "url": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite",
      "jour": "2026-12-16"
     }
    ]
