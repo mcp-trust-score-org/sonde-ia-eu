@@ -1,6 +1,6 @@
 # Dossier de surveillance – OVHcloud AI Endpoints
 
-Période : 2026-11-17 → 2026-12-17 · généré le 2026-12-17 08:33 UTC
+Période : 2026-11-17 → 2026-12-17 · généré le 2026-12-17 08:50 UTC
 
 > Ce dossier rassemble des mesures externes indépendantes. Il aide à documenter la surveillance d'un prestataire TIC ; il ne constitue ni une évaluation des risques de l'entité, ni un audit, ni un avis juridique. Les correspondances réglementaires sont indicatives.
 
@@ -52,7 +52,7 @@ Portée : ce relevé montre l'infrastructure par laquelle les requêtes entrent.
 | Modèle | Empreintes | Similarité avec la référence | Alertes de changement | Changements d'identifiant |
 |---|---|---|---|---|
 | gpt-oss-120b | 59 | référence en cours | 0 | 0 |
-| llama-3.3-70b | 59 | référence en cours | 0 | 0 |
+| llama-3.3-70b | 59 | 0.62 | 0 | 0 |
 | mistral-small-3.2 | 59 | référence en cours | 37 | 0 |
 - 2026-11-21 16:43 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-11-21 17:11 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))

@@ -1,6 +1,6 @@
 # Dossier de surveillance – Scaleway Generative APIs
 
-Période : 2026-11-17 → 2026-12-17 · généré le 2026-12-17 08:33 UTC
+Période : 2026-11-17 → 2026-12-17 · généré le 2026-12-17 08:50 UTC
 
 > Ce dossier rassemble des mesures externes indépendantes. Il aide à documenter la surveillance d'un prestataire TIC ; il ne constitue ni une évaluation des risques de l'entité, ni un audit, ni un avis juridique. Les correspondances réglementaires sont indicatives.
 
