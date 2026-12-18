@@ -1,6 +1,6 @@
 # Dossier de surveillance – Scaleway Generative APIs
 
-Période : 2026-11-17 → 2026-12-17 · généré le 2026-12-17 10:43 UTC
+Période : 2026-11-18 → 2026-12-18 · généré le 2026-12-18 03:54 UTC
 
 > Ce dossier rassemble des mesures externes indépendantes. Il aide à documenter la surveillance d'un prestataire TIC ; il ne constitue ni une évaluation des risques de l'entité, ni un audit, ni un avis juridique. Les correspondances réglementaires sont indicatives.
 
@@ -30,7 +30,7 @@ Aucune mesure sur la période.
 
 ## 2. Chemin réseau observé
 
-**Constat au 2026-12-17 : Entrées réseau opérées et localisées dans l'UE/EEE**
+**Constat au 2026-12-18 : Entrées réseau opérées et localisées dans l'UE/EEE**
 
 - Toutes les entrées réseau observées sont opérées et localisées dans l'UE/EEE
 

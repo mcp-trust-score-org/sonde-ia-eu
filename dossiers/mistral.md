@@ -1,6 +1,6 @@
 # Dossier de surveillance – Mistral AI
 
-Période : 2026-11-17 → 2026-12-17 · généré le 2026-12-17 10:43 UTC
+Période : 2026-11-18 → 2026-12-18 · généré le 2026-12-18 03:54 UTC
 
 > Ce dossier rassemble des mesures externes indépendantes. Il aide à documenter la surveillance d'un prestataire TIC ; il ne constitue ni une évaluation des risques de l'entité, ni un audit, ni un avis juridique. Les correspondances réglementaires sont indicatives.
 
@@ -30,7 +30,7 @@ Aucune mesure sur la période.
 
 ## 2. Chemin réseau observé
 
-**Constat au 2026-12-17 : Intermédiaire ou opérateur non européen observé**
+**Constat au 2026-12-18 : Intermédiaire ou opérateur non européen observé**
 
 - Entrée réseau 162.159.142.207 opérée par Cloudflare (société mère : US)
 - Entrée réseau 172.66.2.203 opérée par Cloudflare (société mère : US)

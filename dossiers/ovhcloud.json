@@ -4,18 +4,18 @@
     "nom": "OVHcloud AI Endpoints",
     "pays": "FR"
   },
-  "genere_le": "2026-12-17T10:43:50+00:00",
+  "genere_le": "2026-12-18T03:54:24+00:00",
   "periode": {
-    "debut": "2026-11-17T12:25:24+00:00",
-    "fin": "2026-12-17T10:43:50+00:00"
+    "debut": "2026-11-18T10:06:26+00:00",
+    "fin": "2026-12-18T03:54:23+00:00"
   },
   "performance": [
     {
       "modele": "gpt-oss-120b",
-      "appels": 350,
-      "disponibilite_pct": 88.57,
-      "ttft_median_ms": 781,
-      "ttft_p95_ms": 1342,
+      "appels": 344,
+      "disponibilite_pct": 88.37,
+      "ttft_median_ms": 783,
+      "ttft_p95_ms": 1349,
       "heures_avec_echec": 39,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -24,10 +24,10 @@
     },
     {
       "modele": "llama-3.3-70b",
-      "appels": 346,
-      "disponibilite_pct": 97.69,
-      "ttft_median_ms": 718,
-      "ttft_p95_ms": 3211,
+      "appels": 340,
+      "disponibilite_pct": 97.65,
+      "ttft_median_ms": 713,
+      "ttft_p95_ms": 2533,
       "heures_avec_echec": 8,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -36,10 +36,10 @@
     },
     {
       "modele": "mistral-small-3.2",
-      "appels": 363,
-      "disponibilite_pct": 99.45,
-      "ttft_median_ms": 311,
-      "ttft_p95_ms": 26833,
+      "appels": 357,
+      "disponibilite_pct": 99.44,
+      "ttft_median_ms": 310,
+      "ttft_p95_ms": 27023,
       "heures_avec_echec": 2,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -48,7 +48,7 @@
     }
   ],
   "reseau": {
-    "dernier_releve": "2026-12-17T10:29:28+00:00",
+    "dernier_releve": "2026-12-18T03:41:49+00:00",
     "point_de_mesure": "GitHub Actions (runner hébergé, région non garantie)",
     "verdict": "ue_observe",
     "constats": [
@@ -77,14 +77,14 @@
     {
       "modele": "llama-3.3-70b",
       "empreintes": 61,
-      "derniere_similarite": 0.648,
+      "derniere_similarite": null,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "mistral-small-3.2",
       "empreintes": 61,
-      "derniere_similarite": 1.0,
+      "derniere_similarite": null,
       "alertes": [
         {
           "horodatage": "2026-11-21T16:43:28+00:00",
@@ -276,10 +276,6 @@
   ],
   "preuves": [
     {
-      "manifeste": "2026-11-17.json",
-      "ancrage_ots": true
-    },
-    {
       "manifeste": "2026-11-20.json",
       "ancrage_ots": true
     },
@@ -393,6 +389,10 @@
     },
     {
       "manifeste": "2026-12-16.json",
+      "ancrage_ots": true
+    },
+    {
+      "manifeste": "2026-12-17-1048.json",
       "ancrage_ots": true
     },
     {

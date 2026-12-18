@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-17T10:43:52+00:00",
+ "genere_le": "2026-12-18T03:54:26+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -25,6 +25,26 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-kd9clyqk8rp5",
+   "titre": "Cloudflare : Increased HTTP Response Times",
+   "type": "incident_amont",
+   "debut": "2026-12-17T17:15+00:00",
+   "fin": null,
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+     "titre": "Increased HTTP Response Times"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-opouehn312z5",
    "titre": "Cloudflare : Cloudflare Workers API Error",
@@ -84,47 +104,16 @@
     "mistral"
    ],
    "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-xgmf2gi54roi",
-   "titre": "Cloudflare : SSL Certificate Provisioning Delays",
-   "type": "incident_amont",
-   "debut": "2026-12-10T11:53+00:00",
-   "fin": "2026-12-10T16:33+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
-     "titre": "SSL Certificate Provisioning Delays"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
   }
  ],
- "angles_morts_sonde": [
-  {
-   "id": "github-07jlls0lbzmr",
-   "titre": "GitHub : Disruption with some GitHub services",
-   "type": "incident_amont",
-   "debut": "2026-12-10T17:16+00:00",
-   "fin": "2026-12-10T17:32+00:00",
-   "gravite": "critical",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://stspg.io/63dlnl09zxzw",
-     "titre": "Disruption with some GitHub services"
-    }
-   ],
-   "source_auto": "github"
-  }
- ],
+ "angles_morts_sonde": [],
  "ecartes_pages_de_statut": [
+  {
+   "titre": "Cloudflare : Network Performance Issues in Asia Pacific",
+   "debut": "2026-12-17T12:29+00:00",
+   "raison": "localisé hors de nos zones",
+   "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95"
+  },
   {
    "titre": "Cloudflare : Elevated write errors for R2 Object Storage",
    "debut": "2026-12-16T18:10+00:00",
@@ -154,24 +143,6 @@
    "debut": "2026-12-11T16:15+00:00",
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm"
-  },
-  {
-   "titre": "Cloudflare : Increased HTTP Errors in a few locations in the Middle East and Africa",
-   "debut": "2026-12-10T14:57+00:00",
-   "raison": "localisé hors de nos zones",
-   "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq"
-  },
-  {
-   "titre": "Cloudflare : Delayed Domain Registration",
-   "debut": "2026-12-10T19:39+00:00",
-   "raison": "service non utilisé par nos fournisseurs",
-   "url": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3"
-  },
-  {
-   "titre": "Cloudflare : Temporary disruption in logpush delivery",
-   "debut": "2026-12-10T17:22+00:00",
-   "raison": "service non utilisé par nos fournisseurs",
-   "url": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88"
   }
  ],
  "tri_presse": {
