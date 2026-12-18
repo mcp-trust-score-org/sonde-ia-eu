@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "genere_le": "2026-12-18T03:55:50+00:00",
+ "genere_le": "2026-12-18T10:16:40+00:00",
  "statut": "a_relire",
  "propositions": [
   {
@@ -8,360 +8,1080 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "Claude, sources lues le 18 décembre 2026",
-   "theme": "cybersecurite",
-   "image": "assets/photos/cyber.jpg",
+   "auteur": "openai/gpt-oss-120b",
+   "theme": "ia",
+   "image": "assets/photos/ia.jpg",
    "article": {
-    "tag": "Cybersécurité",
-    "title": "Ardian attaqué, son portail clients coupé.<br/>Les pirates ont <mark>parlé les premiers.</mark>",
-    "chapo": "Ardian, l'un des grands noms français de l'investissement, confirme un incident informatique « majeur ». Le portail qui le relie à ses investisseurs est fermé jusqu'à nouvel ordre. Et la première version de l'histoire n'est pas venue de lui.",
+    "tag": "IA, À chaud",
+    "title": "Mistral dévoile deux modèles open‑weight.<br/><mark>5 Nano et Flash</mark> arrivent en préversion.",
+    "chapo": "Mistral AI a présenté ses nouveaux modèles Mistral 5 Nano et Flash, les premiers poids ouverts de sa cinquième génération. L’annonce, faite le 17 décembre 2026, s’inscrit dans une stratégie de réduction des coûts d’inférence. Les entreprises voient ainsi une nouvelle option pour maîtriser leurs dépenses GPU.",
     "fait": [
-     "Le 16 décembre au soir, un groupe de pirates revendique le vol d'une grande quantité de données chez Ardian et réclame une rançon. Le lendemain, la société de gestion confirme une attaque contre certains de ses systèmes internes. Elle dit avoir pris des mesures immédiates et être en contact avec les autorités.",
-     "Le reste n'est pas établi. Ardian n'a pas confirmé de vol de données, et Reuters n'a pas pu vérifier ce qu'affirment les pirates."
+     "Mistral AI a annoncé le 17 décembre 2026 le lancement de Mistral 5 Nano et Mistral 5 Flash, deux modèles à poids ouverts en préversion.",
+     "Ces modèles marquent la première fois que la startup française propose des IA open‑weight de cinquième génération."
     ],
     "consequence": [
-     "Trustview, la plateforme qu'Ardian met à disposition de ses clients, est indisponible. L'entreprise leur demande aussi de se méfier des messages frauduleux. Au moment où ils ont le plus besoin d'informations sûres, leur canal habituel est fermé.",
-     "Pour une société de gestion, une horloge démarre aussi. Le règlement européen DORA demande de prévenir l'autorité, ici l'AMF, dans les quatre heures après avoir classé l'incident comme majeur, et au plus tard un jour après l'avoir détecté. L'AMF dit être « en étroite relation » avec Ardian."
+     "Les deux modèles sont conçus pour réduire les coûts d’inférence sur GPU, en offrant des tailles plus petites et une efficacité accrue.",
+     "Cette orientation vise à rendre l’usage de l’IA plus économique pour les entreprises."
     ],
     "lien": [
-     "Un portail unique est pratique, jusqu'au jour où il faut le couper pour se protéger. DORA demande aussi d'informer rapidement les clients quand leurs intérêts financiers sont touchés : encore faut-il un autre moyen de les joindre, et qu'ils sachent le reconnaître.",
-     "Combien d'entreprises ont déjà dit à leurs clients par quel canal elles leur parleraient ce jour-là ?"
+     "En misant sur l’ouverture des poids, Mistral espère créer un écosystème où les acteurs peuvent adapter les modèles sans dépendre d’un fournisseur unique.",
+     "Les entreprises seront‑elles prêtes à basculer vers ces modèles open‑weight pour maîtriser leurs dépenses ?"
     ],
     "une_mini": {
-     "fait": "Ardian confirme un incident informatique « majeur » sur certains de ses systèmes internes.",
-     "consequence": "Trustview, la plateforme des clients d'Ardian, est indisponible jusqu'à nouvel ordre.",
-     "dependance": "Un portail unique laisse l'entreprise et ses clients sans canal habituel quand il faut le couper."
+     "fait": "Mistral AI lance les modèles open‑weight 5 Nano et Flash en préversion le 17 décembre 2026.",
+     "consequence": "Ces IA visent à baisser les coûts d’inférence sur GPU pour les entreprises.",
+     "dependance": "Les entreprises dépendent désormais de modèles open‑weight pour contrôler leurs dépenses d’IA."
     },
     "sources": [
      {
-      "label": "Reuters, via Boursorama : Ardian confirme un incident « majeur »",
-      "url": "https://www.boursorama.com/bourse/actualites/le-gestionnaire-d-actifs-francais-ardian-victime-d-un-incident-de-cybersecurite-majeur-d5ac85408cfa3120426a0c6149a8a75e"
+      "label": "Blog du Modérateur",
+      "url": "https://www.blogdumoderateur.com/mistral-5-nano-flash-deux-modeles-open-weight/"
      },
      {
-      "label": "MoneyVox : la réaction d'Ardian et de l'AMF",
-      "url": "https://www.moneyvox.fr/placement/actualites/111771/investissement-non-cote-ardian-confirme-etre-victime-un-incident-majeur-de-cybersecurite"
+      "label": "Le Monde Informatique",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia"
      },
      {
-      "label": "FrenchBreaches : la chronologie, et ce qui n'est pas confirmé (en anglais)",
-      "url": "https://frenchbreaches.com/en/alertes/ardian-cyberattack-investor-data-leak-mxql73wpjrqwcvic9d"
-     },
-     {
-      "label": "AMF : ce que DORA demande en cas d'incident majeur",
-      "url": "https://www.amf-france.org/fr/actualites-publications/dossiers-thematiques/dora"
+      "label": "IT for Business (article payant)",
+      "url": "https://www.itforbusiness.fr/mistral-5-nano-flash-modeles-ouverts-111323"
      }
     ],
-    "a_verifier": []
+    "a_verifier": [
+     "Vérifier les spécifications techniques exactes (nombre de paramètres, taille du modèle) des modèles Nano et Flash"
+    ]
    },
    "fiche": {
-    "sujet": "Cyberattaque chez Ardian",
+    "sujet": "Mistral",
+    "dependance": "Les entreprises dépendent désormais de modèles d’IA open‑weight pour maîtriser les coûts d’inférence sur GPU",
     "articles_de_presse": [
      {
-      "titre": "Reuters, via Boursorama : Ardian confirme un incident « majeur »",
-      "url": "https://www.boursorama.com/bourse/actualites/le-gestionnaire-d-actifs-francais-ardian-victime-d-un-incident-de-cybersecurite-majeur-d5ac85408cfa3120426a0c6149a8a75e",
-      "etat": "lu"
+      "media": "Blog du Modérateur",
+      "titre": "Mistral lance Mistral 5 Nano et Flash, deux modèles open weight pensés pour les agents",
+      "url": "https://www.blogdumoderateur.com/mistral-5-nano-flash-deux-modeles-open-weight/",
+      "etat": "lu",
+      "texte": "Un peu plus de deux mois après Mistral Large 4, Mistral AI annonce Mistral 5, une nouvelle génération de modèles à poids ouverts. Elle comprend deux modèles, Nano et Flash, publiés en préversion. La startup promet une version améliorée prochainement, sans donner de date.\nNano et Flash reposent sur une architecture en mélange d’experts (MoE) : seule une partie de leurs paramètres est sollicitée pour chaque token généré. Leur pré-entraînement a été mené avec les équipes Nemotron de NVIDIA, dans le cadre de la Nemotron Coalition, Mistral AI s’étant ensuite chargée du post-entraînement. Les deux modèles se distinguent par leur taille et leurs usages :\nL’éditeur insiste sur le rapport entre taille et performances. Selon lui, Nano est environ dix fois plus petit qu’un modèle de pointe moyen. Il offrirait « plus d’intelligence par dollar que n’importe quel modèle ouvert aujourd’hui », affirme Mistral AI. Les deux modèles occupent, d’après l’entreprise, deux des cinq premières places parmi les modèles open weight de l’Artificial Analysis Intelligence Index. Ces comparaisons sont celles retenues par Mistral AI dans son annonce.\nNano et Flash sont distribués sous la licence Mistral Ecosystem Open-Weight 5, que Mistral AI présente comme une licence MIT modifiée. Leur usage est gratuit, sauf pour les acteurs qui en tirent d’importants revenus, comme les hébergeurs de modèles et les grandes entreprises, mais aucun seuil n’est précisé dans l’annonce. Les deux modèles sont accessibles :\nPendant la préversion, l’API est facturée au million de tokens :"
      },
      {
-      "titre": "MoneyVox : la réaction d'Ardian et de l'AMF",
-      "url": "https://www.moneyvox.fr/placement/actualites/111771/investissement-non-cote-ardian-confirme-etre-victime-un-incident-majeur-de-cybersecurite",
-      "etat": "lu"
+      "media": "Le Monde Informatique",
+      "titre": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
+      "etat": "lu",
+      "texte": "Trois mois après sa levée de fonds de 3 Md€, Mistral AI s'attaque à l'équation économique de l'IA générative. Le fournisseur français a dévoilé le 17 décembre 2026 Mistral 5 Nano et Mistral 5 Flash, les deux premiers modèles à poids ouverts de sa cinquième génération, disponibles en préversion publique. Mistral les a préentraînés avec les équipes Nemotron de Nvidia sur la plateforme DSX AI Factory du fabricant de puces, puis a réalisé seul leur post-entraînement.\nSur l'indice d'intelligence d'Artificial Analysis, Flash obtient 40 points, contre 41 pour DeepSeek V4.1 Flash 1214 et 38 pour Amazon Ergo. Nano atteint pour sa part 36 points. Les deux modèles occupent les troisième et cinquième places du classement des grands modèles de langage (LLM) à poids ouverts, dominé par le chinois Kimi K3.1 Pro. Ils progressent nettement par rapport à Mistral Large 4, présenté en octobre, qui obtient 26 points. Les nouveaux modèles ont toutefois été évalués avec un niveau d'effort de raisonnement maximal, contre un niveau élevé pour Large 4.\nAvec 95,2 milliards de paramètres, dont 6,7 milliards actifs, Nano renoue avec la recherche d'efficacité qui avait fait le succès de Mistral 7B en 2023. Flash totalise quant à lui 422,1 milliards de paramètres, dont 24,1 milliards actifs. Tous deux reposent sur une architecture à mélange d'experts (Mixture of Experts, MoE), qui ne sollicite qu'une partie des paramètres lors de l'inférence. Ces modèles multimodaux acceptent du texte et des images en entrée, génèrent du texte et disposent d'une fenêtre de contexte d'un million de tokens.\nSelon les configurations matérielles documentées par Mistral, Nano peut fonctionner sur un seul GPU Nvidia H100 ou H200, tandis que Flash nécessite huit H100, quatre H200 ou deux B200 ou B300. Ces besoins matériels ouvrent des possibilités de déploiement aux entreprises qui souhaitent exploiter des agents IA sur leurs propres infrastructures, sans mobiliser systématiquement un cluster de GPU.\nDans les évaluations de programmation agentique d'Artificial Analysis, réalisées avec Mistral Vibe, Flash affiche un coût de 0,67 dollar par tâche, contre 1,34 dollar pour Large 4, malgré une consommation de tokens environ 1,8 fois supérieure. Son score sur le Coding Agent Index progresse de 41 à 43 points par rapport à son prédécesseur. Il reste cependant en retrait de DeepSeek V4.1 Flash, qui atteint 49 points dans son propre environnement d'exécution.\nPour les entreprises qui déploient des agents IA à grande échelle, le prix du million de tokens n'est donc pas le seul indicateur à prendre en compte. Le volume de tokens consommés pour accomplir une tâche et le niveau de performance obtenu pèsent aussi dans le coût d'utilisation réel.\nLa cybersécurité constitue l'un des principaux axes de différenciation des deux modèles. Mistral cible notamment les équipes de sécurité qui veulent s'affranchir des API de fournisseurs tiers, susceptibles de modifier leurs tarifs, de restreindre l'accès à leurs modèles ou de suspendre certains services. Cette orientation prolonge les travaux engagés avec Orange Cyberdefense autour d'une version spécialisée de Large 4.\nSur le Cyber Index d'Artificial Analysis, qui évalue notamment la détection et la correction de vulnérabilités, Flash et Nano obtiennent respectivement 65 et 64 points. Mistral revendique également des taux de refus compris entre 97,7 % et 100 % face aux requêtes cyber malveillantes, lors d'évaluations préliminaires sur plusieurs bancs d'essai. Des tests externes de leur résistance aux détournements sont toujours en cours, et de nouveaux résultats sont attendus début janvier 2027.\nSur l'API de Mistral, Flash est facturé 0,21 dollar par million de tokens en entrée et 0,60 dollar par million de tokens en sortie. Nano est proposé à la moitié de ces tarifs, soit respectivement 0,105 et 0,30 dollar. Le million de tokens d'entrée mis en cache revient à 0,025 dollar pour Flash et à 0,0125 dollar pour Nano. Les poids des deux modèles peuvent être téléchargés sur Hugging Face, et les modèles sont également accessibles via OpenRouter et intégrés à l'offre payante de Mistral Vibe.\nLe téléchargement des poids ne garantit toutefois pas la gratuité de leur exploitation. Dérivée de la licence MIT, la Mistral 5 Ecosystem Open-Weight License impose un accord commercial distinct aux fournisseurs de modèles en tant que service (Model as a Service) et aux entreprises dont le chiffre d'affaires, cumulé avec celui de leurs sociétés affiliées, dépasse un milliard de dollars sur douze mois consécutifs.\nLes expérimentations internes temporaires, limitées aux tests et aux évaluations sans mise à disposition auprès de tiers, restent exemptées de cette obligation, tout comme l'utilisation des modèles via les produits officiels de Mistral. Pour les grandes entreprises, l'intérêt économique d'un hébergement autonome dépendra donc autant des ressources matérielles mobilisées que des conditions commerciales négociées avec le fournisseur français."
      },
      {
-      "titre": "FrenchBreaches : la chronologie, et ce qui n'est pas confirmé (en anglais)",
-      "url": "https://frenchbreaches.com/en/alertes/ardian-cyberattack-investor-data-leak-mxql73wpjrqwcvic9d",
-      "etat": "lu"
-     },
-     {
-      "titre": "AMF : ce que DORA demande en cas d'incident majeur",
-      "url": "https://www.amf-france.org/fr/actualites-publications/dossiers-thematiques/dora",
-      "etat": "lu"
+      "media": "IT for Business",
+      "titre": "Avec Mistral 5, l’Europe remonte sur le podium des modèles ouverts…",
+      "url": "https://www.itforbusiness.fr/mistral-5-nano-flash-modeles-ouverts-111323",
+      "etat": "texte trop court (article payant ou page protégée ?)",
+      "texte": "Avec Large 4, Mistral AI s’invite dans le club très fermé des modèles ouverts à mille milliards de paramètres…\nKimi K3 libère ses poids mais l’ouverture chinoise reste sous conditions\nLes modèles IA en 2026 : la course n’a plus de ligne d’arrivée"
      }
     ],
-    "mesures_de_la_sonde": "Sans objet : une attaque chez une entreprise que la sonde ne suit pas."
+    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
+    "sujets": {
+     "sujets_repris_par_la_presse": [
+      {
+       "nom": "Mistral",
+       "medias": [
+        "Blog du Modérateur",
+        "Clubic",
+        "Data Center Dynamics",
+        "Hacker News",
+        "IT for Business",
+        "Le Monde Informatique",
+        "Mistral AI",
+        "Next",
+        "Numerama",
+        "TechCrunch (IA)"
+       ],
+       "articles": [
+        {
+         "media": "Blog du Modérateur",
+         "titre": "Mistral lance Mistral 5 Nano et Flash, deux modèles open weight pensés pour les agents",
+         "url": "https://www.blogdumoderateur.com/mistral-5-nano-flash-deux-modeles-open-weight/",
+         "date": "2026-12-18T09:10+00:00",
+         "resume": "Le Français Mistral AI publie en préversion deux modèles à poids ouverts, entraînés avec NVIDIA. Le plus petit tourne sur un seul GPU."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
+         "date": "2026-12-18T08:12+00:00",
+         "resume": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids ouverts. Le premier fonctionne sur un seul GPU, le second divise par deux le coût d'une tâche de programmation par rapport à Mistral Large 4. Le fournisseur français se rapproche ainsi des meilleurs modèles chinois et cible les entrep"
+        },
+        {
+         "media": "IT for Business",
+         "titre": "Avec Mistral 5, l’Europe remonte sur le podium des modèles ouverts…",
+         "url": "https://www.itforbusiness.fr/mistral-5-nano-flash-modeles-ouverts-111323",
+         "date": "2026-12-18T07:30+00:00",
+         "resume": "Mistral AI a dévoilé le 17 décembre Nano et Flash, les deux premiers modèles de sa famille Mistral 5. Deux modèles ouverts et frugaux qui ramènent enfin l’acteur européen parmi les meilleurs « open weight », [&#8230;] L’article Avec Mistral 5, l’Europe remonte sur le podium des modèles ouverts… est apparu en premier sur IT for Business ."
+        },
+        {
+         "media": "Next",
+         "titre": "Avec NemoChonks, Mistral veut rivaliser avec les champions chinois de l’IA ouverte",
+         "url": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/",
+         "date": "2026-12-18T05:53+00:00",
+         "resume": "Mistral se relance dans la course aux modèles d&#8217;IA à poids ouverts avec deux nouveautés : Mistral 5 Nano et surtout Mistral 5 Flash, présenté comme l&#8217;équivalent des modèles ouverts chinois les plus performants. Avec ses nouveaux modèles&#160;Mistral 5&#160;(baptisés « NemoChonks », suivant en cela&#160;l&#8217;amusante nomenclature de son prédécesseur), le représentant français de l&#8"
+        },
+        {
+         "media": "TechCrunch (IA)",
+         "titre": "Mistral takes aim at China’s open AI dominance with two new models",
+         "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+         "date": "2026-12-17T18:29+00:00",
+         "resume": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+        },
+        {
+         "media": "Data Center Dynamics",
+         "titre": "Mistral AI secures €229m in state-backed debt funding",
+         "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+         "date": "2026-12-17T17:20+00:00",
+         "resume": "Will be used to expand AI compute capacity"
+        }
+       ]
+      },
+      {
+       "nom": "TikTok",
+       "medias": [
+        "Ars Technica",
+        "Clubic",
+        "Hacker News",
+        "Le Monde Informatique",
+        "Next",
+        "Pixels (Le Monde)",
+        "Siècle Digital",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "Ars Technica",
+         "titre": "TikTok fined $2 billion—largest yet under strict EU tech law",
+         "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+         "date": "2026-12-17T18:46+00:00",
+         "resume": "TikTok plans to appeal the Digital Services Act ruling."
+        },
+        {
+         "media": "Siècle Digital",
+         "titre": "TikTok condamné à une amende de 1,9 milliard d’euros en Europe pour son application jugée trop addictive",
+         "url": "https://siecledigital.fr/2026/12/17/tiktok-condamne-a-une-amende-de-19-milliard-deuros-en-europe-pour-son-application-jugee-trop-addictive/",
+         "date": "2026-12-17T15:14+00:00",
+         "resume": "Les réseaux sociaux sont addictifs : il suffit de lancer une vidéo pour perdre plus d&#8217;une heure devant cet écran qui fait défiler des chats, des pâtisseries… Pour les mineurs, les conséquences sont redoutables, c&#8217;est pour cette raison que la Commission européenne a annoncé ce jeudi avoir infligé une forte amende de 1,91 milliard d&#8217;euros [&#8230;]"
+        },
+        {
+         "media": "franceinfo",
+         "titre": "L'Union européenne inflige une amende de près de 2 milliards à TikTok pour atteinte au bien-être des utilisateurs",
+         "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/tiktok/l-union-europeenne-inflige-une-amende-de-pres-de-2-milliards-a-tiktok-pour-atteinte-au-bien-etre-des-utilisateurs_8333604.html",
+         "date": "2026-12-17T14:39+00:00",
+         "resume": "\"Nous contestons fermement la décision de la Commission et la contesterons devant les juridictions de l'Union européenne\", a réagi un porte-parole de la plateforme, propriété du groupe chinois ByteDance."
+        },
+        {
+         "media": "Le Monde Informatique",
+         "titre": "TikTok écope d'une amende de 1,91 Md€ pour sa conception jugée addictive",
+         "url": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive",
+         "date": "2026-12-17T12:57+00:00",
+         "resume": "Bruxelles reproche au réseau social de ne pas avoir suffisamment évalué ni réduit les risques liés à plusieurs mécanismes de conception favorisant l’utilisation compulsive, notamment chez les mineurs."
+        },
+        {
+         "media": "Clubic",
+         "titre": "TikTok : une amende de 1,9 milliard infligée par Bruxelles pour l'application trop addictive",
+         "url": "https://www.clubic.com/actualite-644887-tiktok-une-amende-de-1-9-milliard-infligee-par-bruxelles-pour-l-application-trop-addictive.html",
+         "date": "2026-12-17T12:41+00:00",
+         "resume": "L'amende est historique. TikTok vient de se voir infligée une amende 1,9 milliard d'euros par la Commission européenne à cause de ses fonctionnalités trop addictives."
+        },
+        {
+         "media": "Next",
+         "titre": "Bruxelles inflige 1,9 milliard d’euros d’amende à TikTok, l’entreprise conteste",
+         "url": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/",
+         "date": "2026-12-17T12:16+00:00",
+         "resume": "La Commission européenne a annoncé jeudi avoir infligé une amende de 1,91 milliard d&#8217;euros pour infraction au règlement sur les services numériques (DSA). Bruxelles invoque la conception addictive du réseau social, jugée néfaste pour les mineurs et les publics vulnérables. TikTok a rapidement réagi en dénonçant une décision politique ne tenant pas compte de ses [&#8230;]"
+        }
+       ]
+      },
+      {
+       "nom": "Windows",
+       "medias": [
+        "Clubic",
+        "IT for Business",
+        "Next",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "The Register",
+         "titre": "When changing a Windows network setting could set your laptop on fire",
+         "url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+         "date": "2026-12-18T10:15+00:00",
+         "resume": "One developer needed ten computers to fix a bug with a hardware body count"
+        },
+        {
+         "media": "Next",
+         "titre": "☕️ À cause d’une mise à jour, une réinstallation de Windows peut s’imposer",
+         "url": "https://next.ink/brief-article/a-cause-dune-mise-a-jour-une-reinstallation-de-windows-peut-simposer/",
+         "date": "2026-12-18T07:49+00:00",
+         "resume": "Le dernier Patch Tuesday, apparu le 8 décembre dans Windows Update, ne passe pas chez tout le monde. Chez un petit nombre de personnes, l’installation échoue sur Windows 11. Microsoft a reconnu le problème le 11 décembre. Dans une note de service publiée le 17 décembre, consultée par Bleeping Computer, on apprend cependant que le [&#8230;]"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Des applications Mac sur votre PC Windows ? C'est le pari fou de ce logiciel gratuit",
+         "url": "https://www.clubic.com/actualite-642793-des-applications-mac-sur-votre-pc-windows-c-est-le-pari-fou-de-ce-logiciel-gratuit.html",
+         "date": "2026-12-17T14:16+00:00",
+         "resume": "Vous avez repéré une application macOS qui vous fait envie, mais votre ordinateur tourne sous Windows ? WSM (Windows Subsystem for macOS) a un concept assez fou sur le papier : lancer des applications macOS directement sur le bureau Windows, sans avoir à basculer dans une fenêtre de machine virtuelle classique. Il lance un environnement macOS virtualisé en arrière-plan, puis affiche les applicatio"
+        },
+        {
+         "media": "IT for Business",
+         "titre": "Azure glisse une roue de secours dans ses VM Windows…",
+         "url": "https://www.itforbusiness.fr/windows-remote-recovery-azure-vm-windows-111271",
+         "date": "2026-12-17T11:00+00:00",
+         "resume": "Microsoft ouvre en préversion publique Windows Remote Recovery pour les VM Azure : une machine virtuelle Windows qui ne démarre plus peut désormais aller chercher elle-même son correctif, sans qu&#8217;il faille démonter son disque. Une leçon directe [&#8230;] L’article Azure glisse une roue de secours dans ses VM Windows… est apparu en premier sur IT for Business ."
+        },
+        {
+         "media": "The Register",
+         "titre": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
+         "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
+         "date": "2026-12-17T10:15+00:00",
+         "resume": "Must have been a lot of red faces in Redmond..."
+        }
+       ]
+      },
+      {
+       "nom": "Anna",
+       "medias": [
+        "Clubic",
+        "Next",
+        "Pixels (Le Monde)",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "Clubic",
+         "titre": "Anna's Archive, la bibliothèque pirate aux 72 millions de livres, perd l'accès à ses serveurs et annonce sa probable fermeture",
+         "url": "https://www.clubic.com/actualite-645019-anna-s-archive-bibliotheque-pirate-livres-perd-serveurs-fermeture.html",
+         "date": "2026-12-18T06:15+00:00",
+         "resume": "Anna's Archive a perdu la main sur ses serveurs et ses données après ce qui ressemble, selon ses gestionnaires, à une intervention des autorités. Si vous aviez souscrit une formule payante, l'argent ne vous sera pas rendu, et de faux sites tentent de récupérer les informations des anciens membres."
+        },
+        {
+         "media": "The Register",
+         "titre": "Pirated book search index Anna's Archive sunk after 'enforcement action'",
+         "url": "https://www.theregister.com/offbeat/2026/12/17/pirated-book-search-index-annas-archive-sunk-after-enforcement-action/5317504",
+         "date": "2026-12-17T21:04+00:00",
+         "resume": "Internet pirates lose access to servers and most donations - but leave a treasure map for their successors, matey"
+        },
+        {
+         "media": "Pixels (Le Monde)",
+         "titre": "La « fin » d’Anna’s Archive, l’un des plus gros sites de téléchargement illégal de livres et de documents",
+         "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-fin-d-anna-s-archive-l-un-des-plus-gros-sites-de-telechargement-illegal-de-livres-et-de-documents_6822580_4408996.html",
+         "date": "2026-12-17T16:20+00:00",
+         "resume": "Le portail rassemblait des centaines de millions d’ouvrages et de fichiers textes de toutes sortes, du roman à l’étude scientifique. Il a été désactivé mercredi à la suite d’une « action des autorités », sans que l’on sache lesquelles."
+        },
+        {
+         "media": "Next",
+         "titre": "☕️ Anna’s Archive annonce sa fermeture",
+         "url": "https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/",
+         "date": "2026-12-17T07:38+00:00",
+         "resume": "La librairie clandestine Anna&#8217;s Archive annonce, sur son domaine en .gl, être dans l&#8217;incapacité de continuer le projet. «&#160;En raison de ce qui semble être une mesure coercitive, nous n&#8217;avons plus accès à nos serveurs », explique l&#8217;équipe de bénévoles qui gère le projet. Elle assure « aller bien » mais ajoute : « sans nos [&#8230;]"
+        }
+       ]
+      },
+      {
+       "nom": "NVIDIA",
+       "medias": [
+        "ActuIA",
+        "Clubic",
+        "Hugging Face"
+       ],
+       "articles": [
+        {
+         "media": "Hugging Face",
+         "titre": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+         "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+         "date": "2026-12-18T05:00+00:00"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Feuilleton NVIDIA : des enquêteurs américains à bout face à 1,2 milliard de dollars de puces IA envolées via Taïwan",
+         "url": "https://www.clubic.com/actualite-644983-feuilleton-nvidia-des-enqueteurs-americains-a-bout-face-a-1-2-milliard-de-dollars-de-puces-ia-envolees-via-taiwan.html",
+         "date": "2026-12-17T16:17+00:00",
+         "resume": "Après les liaisons extraconjugales, l'affaire de l'espionne présumée, la démission et le retour éclair de Jensen Huang, le feuilleton NVIDIA rattrape Washington, resté sourd dès juin à un câble décrivant un trafic massif de puces IA via Taïwan."
+        },
+        {
+         "media": "ActuIA",
+         "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+         "url": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+         "date": "2026-12-17T08:42+00:00",
+         "resume": "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes de ralentissement pour les GPU d'un centre de données d'IA. La réforme européenne de 2024 prévoit d'échanger cette flexibilité contre un raccordement plus rapide ; les premiers pilotes dans des centres en exploitation sont prévus au premier "
+        },
+        {
+         "media": "Clubic",
+         "titre": "Vente de GPU NVIDIA à la Chine : la limite appliquée aux H200 pourrait changer à l'avenir",
+         "url": "https://www.clubic.com/actualite-644902-vente-de-gpu-nvidia-a-la-chine-la-limite-appliquee-aux-h200-pourrait-changer-a-l-avenir.html",
+         "date": "2026-12-17T15:08+00:00",
+         "resume": "Aujourd'hui, les États-Unis n'autorisent pas la vente de GPU NVIDIA plus puissants que les H200. Mais cette limite n'est pas gravée dans le marbre selon Scott Bessent, secrétaire au Trésor."
+        },
+        {
+         "media": "Clubic",
+         "titre": "Vers un gamer milieu de gamme NVIDIA RTX Spark ? Le Lenovo Legion 7n se dévoile en image",
+         "url": "https://www.clubic.com/actualite-644872-vers-un-gamer-milieu-de-gamme-nvidia-rtx-spark-le-lenovo-legion-7n-se-devoile-en-image.html",
+         "date": "2026-12-17T13:24+00:00",
+         "resume": "Le site spécialisé Windows Latest a mis la main sur des visuels du nouveau Lenovo Legion 7n. Attendu au CES 2027, en janvier, ce PC portable serait l’un des premiers modèles gaming à s’équiper d’une puce NVIDIA N1X… jusqu’à présent réservée aux appareils consacrés avant tout à l’IA et à la création."
+        }
+       ]
+      },
+      {
+       "nom": "US",
+       "medias": [
+        "Data Center Dynamics",
+        "Next",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "The Register",
+         "titre": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
+         "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+         "date": "2026-12-17T18:09+00:00",
+         "resume": "PJM wants authority to force new bit barns onto backup power to help keep the lights on in the Washington, D.C., area"
+        },
+        {
+         "media": "Data Center Dynamics",
+         "titre": "US Pentagon seeks $50bn additional budget for compute - report",
+         "url": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
+         "date": "2026-12-17T17:40+00:00",
+         "resume": "Will go towards deploying and utilizing AI"
+        },
+        {
+         "media": "Next",
+         "titre": "Quatre États US veulent faire suspendre le développement des IA les plus dangereuses",
+         "url": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
+         "date": "2026-12-17T07:57+00:00",
+         "resume": "Les géants de l’IA passent leur temps à alerter sur les dangers de leurs technologies. Quatre États américains ont décidé de les prendre au mot en demandant à la justice de suspendre le développement des modèles à haut risque, le temps d’imposer des garde-fous contraignants. Donald Trump a dit et répété qu&#8217;il privilégiait l&#8217;autorégulation de [&#8230;]"
+        },
+        {
+         "media": "The Register",
+         "titre": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+         "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+         "date": "2026-12-17T15:34+00:00",
+         "resume": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages"
+        },
+        {
+         "media": "Data Center Dynamics",
+         "titre": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+         "url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+         "date": "2026-12-17T14:21+00:00",
+         "resume": "Each plant would comprise 12 Xe-100 SMRs"
+        }
+       ]
+      },
+      {
+       "nom": "Amazon",
+       "medias": [
+        "Clubic",
+        "Le Monde Informatique",
+        "franceinfo"
+       ],
+       "articles": [
+        {
+         "media": "Le Monde Informatique",
+         "titre": "Amazon adapte sa logistique pour livrer des produits frais le jour même en Île-de-France",
+         "url": "https://www.lemondeinformatique.fr/it-direction/amazon-adapte-sa-logistique-pour-livrer-des-produits-frais-le-jour-meme-en-ile-de-france",
+         "date": "2026-12-18T09:04+00:00",
+         "resume": "Amazon étend son offre alimentaire en Île-de-France aux produits frais et surgelés, livrés le jour même dans la même commande que ses autres articles. Pour y parvenir, le géant du e-commerce a adapté ses opérations logistiques aux exigences de la chaîne du froid, notamment sur son site de Villeneuve-la-Garenne."
+        },
+        {
+         "media": "franceinfo",
+         "titre": "Fruits et légumes, viande, œufs, surgelés… Amazon se lance dans la vente de produits frais",
+         "url": "https://www.franceinfo.fr/internet/amazon/fruits-legumes-viande-ufs-amazon-se-lance-dans-la-vente-de-produits-frais_8334495.html",
+         "date": "2026-12-18T06:36+00:00",
+         "resume": "Le géant américain de la livraison à domicile va mettre en place ce nouveau service, apprend vendredi franceinfo. Amazon livre déjà des produits frais aux Etats-Unis et en Angleterre."
+        },
+        {
+         "media": "Clubic",
+         "titre": "Amazon frappe fort : voici 20 offres tech jusqu'à -61% avant Noël",
+         "url": "https://www.clubic.com/bons-plans-644863-ventes-flash-amazon-top-20-des-offres-du-jeudi-17-decembre-des-29-99-avant-noel.html",
+         "date": "2026-12-18T06:20+00:00",
+         "resume": "La dernière semaine avant le réveillon s'ouvre sur un joli rayon cadeaux chez Amazon. Nous avons retenu 20 offres, de 4 % à 61 % de remise, en prenant pour repère le plus bas prix des 30 derniers jours quand nous l'avions relevé."
+        },
+        {
+         "media": "Clubic",
+         "titre": "À quelques jours de Noël, ce PC portable Dell 15 perd 380€ chez Amazon, à 469€",
+         "url": "https://www.clubic.com/bons-plans-644920-a-quelques-jours-de-noel-ce-pc-portable-dell-15-perd-380-chez-amazon-a-469.html",
+         "date": "2026-12-17T15:12+00:00",
+         "resume": "À l’approche de Noël, un ordinateur portable fait un cadeau utile toute l’année, encore faut-il viser juste. Nous avons regardé le Dell 15 (Core i5, 8 Go, SSD 512 Go), affiché 469 € chez Amazon au lieu de 849 € : l’écran séduit, la mémoire demande réflexion."
+        }
+       ]
+      },
+      {
+       "nom": "China",
+       "medias": [
+        "TechCrunch (IA)",
+        "TechEBlog",
+        "The Register"
+       ],
+       "articles": [
+        {
+         "media": "TechCrunch (IA)",
+         "titre": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+         "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+         "date": "2026-12-17T19:55+00:00",
+         "resume": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+        },
+        {
+         "media": "The Register",
+         "titre": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
+         "url": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
+         "date": "2026-12-17T19:49+00:00",
+         "resume": "Let them eat CUDA"
+        },
+        {
+         "media": "TechEBlog",
+         "titre": "DJI Osmo Mobile 9 Gimbal Launches in China, Tracks Groups of Eight and Spins Freely",
+         "url": "https://www.techeblog.com/dji-osmo-mobile-9-gimbal-release-features-price/",
+         "date": "2026-12-17T19:03+00:00",
+         "resume": "DJI launched the Osmo Mobile 9 in China on December 17, 2026, as the company&#8217;s latest three-axis smartphone gimbal.The device prioritizes improved subject tracking, quick setup, and flexible camera mobility for video production. The weight is around 350 grams, roughly 20 grams lighter than the previous version, and the design folds compactly for transport. ActiveTrack [...]"
+        },
+        {
+         "media": "TechCrunch (IA)",
+         "titre": "Mistral takes aim at China’s open AI dominance with two new models",
+         "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+         "date": "2026-12-17T18:29+00:00",
+         "resume": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+        }
+       ]
+      }
+     ],
+     "deja_en_ligne": [
+      "Ardian attaqué, son portail clients coupé.<br/>Les pirates ont <mark>parlé les premiers.</mark>",
+      "Une intrusion chez Linxo.<br/>Jusqu'à <mark>400 000 clients</mark> potentiellement touchés.",
+      "La loi sur la cybersécurité est votée.<br/>Une attaque devra se signaler <mark>en 24 heures.</mark>",
+      "Des matchs piratés devant la justice.<br/>Un annuaire du web <mark>s'éteint en Belgique.</mark>",
+      "Une panne de nuit chez Microsoft.<br/>En Inde, <mark>plus de 250 vols</mark> annulés.",
+      "L'IA fissure le chiffrement.<br/>La finance doit <mark>changer de serrures</mark>.",
+      "La loi Résilience touche au but.<br/><mark>Plus de 15 000 organisations</mark> concernées.",
+      "OpenAI s’installe à Shanghai.<br/>Ses futurs appareils dépendront d’<mark>usines chinoises</mark>.",
+      "Nvidia ne vendra plus ses machines à certains clouds.<br/>Il les gardera et saura <mark>qui s'en sert</mark>."
+     ]
+    }
    },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-18T07:55:29+00:00"
-  },
-  {
-   "rubrique": "une",
-   "format": "a_chaud",
-   "origine": "hors_panne",
-   "tag_interne": "Non mesuré",
-   "auteur": "Claude, sources lues le 18 décembre 2026",
-   "theme": "materiel",
-   "image": "assets/photos/puces.jpg",
-   "article": {
-    "tag": "Matériel, À chaud",
-    "title": "Une puce qui s'éteint si elle entre en Chine.<br/>Washington <mark>prépare la règle.</mark>",
-    "chapo": "Les États-Unis veulent que les puces d'IA les plus puissantes cessent de fonctionner si elles arrivent en Chine. Le texte n'existe pas encore. Mais l'idée change la nature de l'objet : une machine achetée, qu'un autre pourrait arrêter.",
-    "fait": [
-     "Le 17 décembre, devant une commission du Sénat, le secrétaire américain au Commerce annonce une règle en préparation. Les fabricants devraient ajouter à leurs puces soumises à contrôle un logiciel qui vérifie où elles se trouvent. Celles qui entrent en Chine s'arrêteraient.",
-     "Il l'attend d'ici quelques semaines. Aucun texte n'est publié, et rien ne dit encore comment l'arrêt serait déclenché."
-    ],
-    "consequence": [
-     "En 2025, Nvidia écrivait que ses puces n'ont pas d'interrupteur à distance et ne doivent pas en avoir. Le fabricant y voyait un cadeau fait aux pirates. Depuis, il a accepté une partie du chemin : fin novembre, il a annoncé que les loueurs de puces installés hors des États-Unis devront utiliser son outil de localisation.",
-     "Localiser n'est pas éteindre. Mais une erreur de localisation coûterait alors bien plus cher qu'un contrôle : une machine en règle pourrait s'arrêter."
-    ],
-    "lien": [
-     "La règle vise la contrebande vers la Chine, pas l'Europe. Elle rappelle pourtant un point que les contrats de cloud abordent peu : savoir où sont les données ne dit pas qui peut arrêter la machine qui les traite. Les clouds européens aussi calculent en grande partie sur des puces américaines.",
-     "Dans un contrat d'IA, où est-il écrit qui a le pouvoir d'éteindre ?"
-    ],
-    "une_mini": {
-     "fait": "Washington prépare une règle pour que les puces d'IA sous contrôle s'arrêtent si elles entrent en Chine.",
-     "consequence": "Les fabricants comme Nvidia devraient ajouter un logiciel de localisation capable d'arrêter la puce.",
-     "dependance": "Une puce achetée pourrait rester sous le contrôle d'un fabricant et d'un État étrangers."
-    },
-    "sources": [
-     {
-      "label": "TechCrunch : l'annonce devant le Sénat américain (en anglais)",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-     },
-     {
-      "label": "Business Insider, via Yahoo : une règle en préparation (en anglais)",
-      "url": "https://www.yahoo.com/news/politics/articles/kill-switch-rule-coming-bricks-170357526.html"
-     },
-     {
-      "label": "Nvidia : « No Backdoors. No Kill Switches. » (août 2025, en anglais)",
-      "url": "https://blogs.nvidia.com/blog/no-backdoors-no-kill-switches-no-spyware"
-     },
-     {
-      "label": "Tech Wire Asia : la localisation imposée aux loueurs de puces (en anglais)",
-      "url": "https://techwireasia.com/2026/12/nvidia-gpu-location-checks-neocloud-providers/"
-     }
-    ],
-    "a_verifier": []
-   },
-   "fiche": {
-    "sujet": "Puces d'IA : une règle américaine d'arrêt à distance en préparation",
-    "articles_de_presse": [
-     {
-      "titre": "TechCrunch : l'annonce devant le Sénat américain (en anglais)",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "etat": "lu"
-     },
-     {
-      "titre": "Business Insider, via Yahoo : une règle en préparation (en anglais)",
-      "url": "https://www.yahoo.com/news/politics/articles/kill-switch-rule-coming-bricks-170357526.html",
-      "etat": "lu"
-     },
-     {
-      "titre": "Nvidia : « No Backdoors. No Kill Switches. » (août 2025, en anglais)",
-      "url": "https://blogs.nvidia.com/blog/no-backdoors-no-kill-switches-no-spyware",
-      "etat": "lu"
-     },
-     {
-      "titre": "Tech Wire Asia : la localisation imposée aux loueurs de puces (en anglais)",
-      "url": "https://techwireasia.com/2026/12/nvidia-gpu-location-checks-neocloud-providers/",
-      "etat": "lu"
-     }
-    ],
-    "mesures_de_la_sonde": "Sans objet : une règle en préparation, pas une panne."
-   },
-   "alertes_charte": []
+   "alertes_charte": [
+    "Trop de chiffres dans le texte (5) : en garder 3 au plus, le détail va dans l'encadré Pro.",
+    "L'essentiel en 2 min : « La conséquence » commence par « Ces » : nommez qui ou quoi, la ligne doit se lire seule.",
+    "Le rédacteur signale 1 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
+    "Article non lu (texte trop court (article payant ou page protégée ?)) : https://www.itforbusiness.fr/mistral-5-nano-flash-modeles-ouverts-111323 — vérifier à la main ce qui en vient."
+   ]
   },
   {
    "rubrique": "tous_connectes",
-   "format": "a_chaud",
-   "auteur": "Claude, sources lues le 18 décembre 2026",
-   "theme": "regulation",
-   "image": "assets/photos/regulation.jpg",
-   "article": {
-    "tag": "Régulation",
-    "title": "L'Europe veut couper le défilement infini de TikTok.<br/>Qui décide <mark>quand on s'arrête ?</mark>",
-    "chapo": "Une vidéo, puis une autre, sans jamais arriver en bas de la page. Pour la Commission européenne, ce n'est pas un détail : c'est un risque que TikTok aurait dû réduire. L'amende est la plus lourde jamais prononcée au nom du règlement européen sur les services numériques.",
-    "fait": [
-     "Le 17 décembre, la Commission inflige à TikTok une amende de 1,91 milliard d'euros. Elle vise le défilement infini, la lecture automatique, les vidéos courtes et les recommandations très personnalisées. Selon elle, cette conception pousse à un usage excessif, surtout chez les mineurs et les adultes fragiles.",
-     "TikTok conteste et annonce un recours. L'entreprise parle d'une décision politique, sans preuves objectives, et rappelle que les moins de 18 ans ont déjà une limite d'une heure par jour."
-    ],
-    "consequence": [
-     "Bruxelles ne demande pas seulement de l'argent. TikTok doit changer son service : couper les fonctions jugées addictives, comme le défilement infini, proposer de vraies pauses et empêcher les mineurs de s'en servir la nuit.",
-     "Rien ne change dans l'appli aujourd'hui. TikTok a jusqu'à fin mai 2027 pour présenter son plan, et la justice européenne devra aussi se prononcer."
-    ],
-    "lien": [
-     "Un livre a des chapitres, un journal a une dernière page. Un fil sans fin, lui, laisse le lecteur décider seul du moment où il s'arrête, face à un algorithme qui apprend ce qui le retient. En février, la Commission jugeait les rappels de TikTok trop faciles à écarter.",
-     "Et vous, la dernière fois que vous avez posé votre téléphone, qu'est-ce qui vous a arrêté ?"
-    ],
-    "une_mini": {
-     "fait": "La Commission européenne inflige à TikTok une amende record et veut la fin du défilement infini.",
-     "consequence": "TikTok doit présenter un plan avant fin mai 2027, mais annonce un recours : rien ne change tout de suite.",
-     "dependance": "Un fil sans fin laisse un algorithme peser sur le moment où l'on pose son téléphone."
-    },
-    "reflexes_intro": "Trois réflexes, sans attendre Bruxelles.",
-    "reflexes": [
-     "Dans TikTok, ouvrez votre profil, le menu en haut à droite, puis « Paramètres et confidentialité » et « Bien-être numérique ». Vous pouvez y fixer un temps quotidien et des pauses. Les noms peuvent varier selon la version.",
-     "Votre téléphone sait aussi limiter une appli, quelle qu'elle soit. Sur iPhone : Réglages, Temps d'écran, Limites d'apps. Sur Android : Paramètres, Bien-être numérique, puis une minuterie sur l'appli. L'alerte se contourne, mais elle oblige à choisir.",
-     "Votre ado est sur TikTok ? Avec la « Connexion famille », un parent peut régler la durée selon les jours et bloquer certaines heures, comme la nuit. Le mieux est de choisir les horaires ensemble."
-    ],
-    "sujet": "Amende européenne contre TikTok pour sa conception addictive",
-    "categorie": "regulation",
-    "sources": [
+   "auteur": "fiche",
+   "article": {},
+   "fiche": {
+    "tendances_wikipedia": [
      {
-      "label": "Commission européenne : l'annonce de l'amende",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2854"
+      "sujet": "Richard Kolinka",
+      "langue": "fr",
+      "rang_wikipedia": 1,
+      "page": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
+      "titres_de_presse": []
      },
      {
-      "label": "Euronews : les changements demandés et la réponse de TikTok (en anglais)",
-      "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+      "sujet": "Ginette Kolinka",
+      "langue": "fr",
+      "rang_wikipedia": 2,
+      "page": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
+      "titres_de_presse": [
+       {
+        "titre": "« C’était fort plus que dans les cours »… Comment Ginette Kolinka a marqué des générations d’élèves",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/societe/4270812-20261218-fort-plus-cours-comment-ginette-kolinka-marque-generations-eleves"
+       },
+       {
+        "titre": "En images - Hommage à Ginette Kolinka : Macron, Hollande, Ruquier, Chenu… Qui était présent ce jeudi ?",
+        "media": "20 Minutes",
+        "url": "https://www.20minutes.fr/diaporama/diaporama-4270709-images-hommage-ginette-kolinka-macron-ruquier-chenu-present-jeudi"
+       }
+      ]
      },
      {
-      "label": "Le Monde Informatique : une amende de 1,91 milliard d'euros",
-      "url": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive"
+      "sujet": "Roman Kolinka",
+      "langue": "fr",
+      "rang_wikipedia": 3,
+      "page": "https://fr.wikipedia.org/wiki/Roman_Kolinka",
+      "titres_de_presse": []
      },
      {
-      "label": "Commission européenne : les premières conclusions, février 2026",
-      "url": "https://digital-strategy.ec.europa.eu/fr/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act"
+      "sujet": "Serge Moati",
+      "langue": "fr",
+      "rang_wikipedia": 4,
+      "page": "https://fr.wikipedia.org/wiki/Serge_Moati",
+      "titres_de_presse": [
+       {
+        "titre": "Le documentariste Serge Moati est mort à 80 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/culture/tv/le-documentariste-serge-moati-est-mort-a-80-ans_8334162.html"
+       },
+       {
+        "titre": "Le journaliste et documentariste Serge Moati, présentateur de l'émission politique \"Ripostes\", est mort à l'âge de 80 ans",
+        "media": "franceinfo Culture",
+        "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html"
+       }
+      ]
      },
      {
-      "label": "Aide TikTok : régler son temps d'écran",
-      "url": "https://support.tiktok.com/fr/account-and-privacy/account-information/screen-time"
+      "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+      "langue": "fr",
+      "rang_wikipedia": 5,
+      "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+      "titres_de_presse": []
      },
      {
-      "label": "Blog du Modérateur : les réglages pour les parents",
-      "url": "https://www.blogdumoderateur.com/protection-mineurs-tiktok-deploie-nouveaux-outils-parents/"
+      "sujet": "Sarah Knafo",
+      "langue": "fr",
+      "rang_wikipedia": 6,
+      "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+      "titres_de_presse": []
      },
      {
-      "label": "Bouygues Telecom : limiter une appli sur iPhone et Android",
-      "url": "https://www.bouyguestelecom.fr/guide-pratique/numerique-responsable/reduire-temps-ecran-adulte"
+      "sujet": "Marie Trintignant",
+      "langue": "fr",
+      "rang_wikipedia": 7,
+      "page": "https://fr.wikipedia.org/wiki/Marie_Trintignant",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Incendies (film)",
+      "langue": "fr",
+      "rang_wikipedia": 8,
+      "page": "https://fr.wikipedia.org/wiki/Incendies_%28film%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "General Sherman (arbre)",
+      "langue": "fr",
+      "rang_wikipedia": 9,
+      "page": "https://fr.wikipedia.org/wiki/General_Sherman_%28arbre%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Téléphone (groupe)",
+      "langue": "fr",
+      "rang_wikipedia": 10,
+      "page": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phone_%28groupe%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Dorothée (animatrice)",
+      "langue": "fr",
+      "rang_wikipedia": 11,
+      "page": "https://fr.wikipedia.org/wiki/Doroth%C3%A9e_%28animatrice%29",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "David Lisnard",
+      "langue": "fr",
+      "rang_wikipedia": 12,
+      "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Avengers: Doomsday",
+      "langue": "fr",
+      "rang_wikipedia": 13,
+      "page": "https://fr.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Julia de Funès",
+      "langue": "fr",
+      "rang_wikipedia": 14,
+      "page": "https://fr.wikipedia.org/wiki/Julia_de_Fun%C3%A8s",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "JonBenét Ramsey",
+      "langue": "fr",
+      "rang_wikipedia": 15,
+      "page": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Georges Ibrahim Abdallah",
+      "langue": "fr",
+      "rang_wikipedia": 16,
+      "page": "https://fr.wikipedia.org/wiki/Georges_Ibrahim_Abdallah",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Michel-Ange",
+      "langue": "fr",
+      "rang_wikipedia": 17,
+      "page": "https://fr.wikipedia.org/wiki/Michel-Ange",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Félix Moati",
+      "langue": "fr",
+      "rang_wikipedia": 18,
+      "page": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Moati",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Corine Marienneau",
+      "langue": "fr",
+      "rang_wikipedia": 19,
+      "page": "https://fr.wikipedia.org/wiki/Corine_Marienneau",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Les Chèvres !",
+      "langue": "fr",
+      "rang_wikipedia": 20,
+      "page": "https://fr.wikipedia.org/wiki/Les_Ch%C3%A8vres_%21",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Soudan du Sud",
+      "langue": "fr",
+      "rang_wikipedia": 21,
+      "page": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
+      "titres_de_presse": [
+       {
+        "titre": "Manifestation à Tunis, affrontements au Soudan du Sud, rejet du recours marocain par le TAS : l'hebdo Afrique",
+        "media": "France 24",
+        "url": "https://www.france24.com/fr/afrique/20261218-manifestation-%C3%A0-tunis-affrontements-au-soudan-du-sud-rejet-du-recours-marocain-par-le-tas-l-hebdo-afrique"
+       }
+      ]
+     },
+     {
+      "sujet": "N'oubliez pas les paroles !",
+      "langue": "fr",
+      "rang_wikipedia": 22,
+      "page": "https://fr.wikipedia.org/wiki/N%27oubliez_pas_les_paroles_%21",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Pierre Palmade",
+      "langue": "fr",
+      "rang_wikipedia": 23,
+      "page": "https://fr.wikipedia.org/wiki/Pierre_Palmade",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "XNXX",
+      "langue": "fr",
+      "rang_wikipedia": 24,
+      "page": "https://fr.wikipedia.org/wiki/XNXX",
+      "titres_de_presse": []
+     },
+     {
+      "sujet": "Denis Villeneuve",
+      "langue": "fr",
+      "rang_wikipedia": 25,
+      "page": "https://fr.wikipedia.org/wiki/Denis_Villeneuve",
+      "titres_de_presse": []
      }
     ],
-    "a_verifier": []
-   },
-   "fiche": {
-    "sujet": "Amende européenne contre TikTok",
-    "articles_de_presse": [
+    "presse_grand_public": [
      {
-      "titre": "Commission européenne : l'annonce de l'amende",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/fr/ip_26_2854",
-      "etat": "lu"
+      "titre": "Mobilisation du 19 décembre : l'appel à manifester \"n'a pas grand-chose à voir avec la mobilisation lycéenne\", affirme le ministre de l'Education nationale",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html"
      },
      {
-      "titre": "Euronews : les changements demandés et la réponse de TikTok (en anglais)",
-      "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
-      "etat": "lu"
+      "titre": "Le chanteur William Sheller, connu notamment pour son titre \"Un homme heureux\", est mort à l'âge de 80 ans",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html"
      },
      {
-      "titre": "Le Monde Informatique : une amende de 1,91 milliard d'euros",
-      "url": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive",
-      "etat": "lu"
+      "titre": "La dette publique a atteint à 119,6% du PIB à la fin du troisième trimestre, un nouveau record",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/la-dette-publique-a-atteint-a-119-6-du-pib-a-la-fin-du-troisieme-trimestre-un-nouveau-record_8334813.html"
      },
      {
-      "titre": "Commission européenne : les premières conclusions, février 2026",
-      "url": "https://digital-strategy.ec.europa.eu/fr/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act",
-      "etat": "lu"
+      "titre": "L'Egypte va former la nouvelle police de Gaza, annonce le \"Conseil de paix\" de Donald Trump",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-egypte-va-former-la-nouvelle-police-de-gaza-annonce-le-conseil-de-paix_8334411.html"
      },
      {
-      "titre": "Aide TikTok : régler son temps d'écran",
-      "url": "https://support.tiktok.com/fr/account-and-privacy/account-information/screen-time",
-      "etat": "lu"
+      "titre": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/retraites-etudiants-entreprises-ce-qui-va-changer-avec-l-adoption-du-budget-2027_8313543.html"
      },
      {
-      "titre": "Blog du Modérateur : les réglages pour les parents",
-      "url": "https://www.blogdumoderateur.com/protection-mineurs-tiktok-deploie-nouveaux-outils-parents/",
-      "etat": "lu"
+      "titre": "Le ministre Edouard Geffray ouvre une enquête après des révélations sur la participation de lycéens français à des activités de l'armée israélienne",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/israel/video-edouard-geffray-annonce-l-ouverture-d-une-enquete-apres-des-revelations-sur-la-participation-de-lyceens-francais-a-des-activites-de-l-armee-israelienne_8334639.html"
      },
      {
-      "titre": "Bouygues Telecom : limiter une appli sur iPhone et Android",
-      "url": "https://www.bouyguestelecom.fr/guide-pratique/numerique-responsable/reduire-temps-ecran-adulte",
-      "etat": "lu"
+      "titre": "Justin Timberlake révèle avoir été victime de violences sexuelles lorsqu'il avait 3 ans",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/musique/pop/justin-timberlake-revele-avoir-ete-victime-d-abus-sexuels-lorsqu-il-avait-3-ans_8334690.html"
+     },
+     {
+      "titre": "Disparition de Luka Gaugein : une information judiciaire pour enlèvement et séquestration ouverte avant une battue citoyenne samedi",
+      "media": "franceinfo",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/disparition-de-luka-une-information-judiciaire-pour-enlevement-et-sequestration-ouverte-avant-une-battue-citoyenne-samedi-3468197.html"
+     },
+     {
+      "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html"
+     },
+     {
+      "titre": "L'ancien champion du monde de boxe Anaclet Wamba est mort à l'âge de 66 ans",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/sports/boxe/l-ancien-champion-du-monde-de-boxe-anaclet-wamba-est-mort-a-l-age-de-66-ans_8334714.html"
+     },
+     {
+      "titre": "Accusations d'antisémitisme envers LFI : que disent les décisions de justice ?",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-accusations-d-antisemitisme-envers-lfi-que-disent-les-decisions-de-justice_8313528.html"
+     },
+     {
+      "titre": "Une frappe ukrainienne a fait trois morts en territoire occupé par la Russie, affirment les autorités prorusses de Lougansk",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-ukrainienne-a-fait-trois-morts-en-territoire-occupe-par-la-russie-affirment-les-autorites-prorusses-de-lougansk_8334645.html"
+     },
+     {
+      "titre": "Pourquoi la Banque centrale européenne relève pour la troisième fois de l'année ses taux d’intérêt",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/pourquoi-la-banque-centrale-europeenne-releve-pour-la-troisieme-fois-de-l-annee-ses-taux-d-interet_8313486.html"
+     },
+     {
+      "titre": "Votre commune a-t-elle gagné ou perdu des habitants ? Visualisez l'évolution de la population chez vous depuis 1968",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/france/carte-votre-commune-a-t-elle-gagne-ou-perdu-des-habitants-visualisez-l-evolution-de-la-population-chez-vous-depuis-1968_8333736.html"
+     },
+     {
+      "titre": "Fruits et légumes, viande, œufs, surgelés… Amazon se lance dans la vente de produits frais",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/internet/amazon/fruits-legumes-viande-ufs-amazon-se-lance-dans-la-vente-de-produits-frais_8334495.html"
+     },
+     {
+      "titre": "La route vers Chamonix et le tunnel du Mont-Blanc coupée après une chute de pierres",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/transports/trafic/la-route-vers-chamonix-et-le-tunnel-du-mont-blanc-coupee-apres-une-chute-de-pierres_8334669.html"
+     },
+     {
+      "titre": "Une nouvelle espèce de musaraigne \"minuscule\" découverte aux Etats-Unis",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/une-nouvelle-espece-de-musaraigne-minuscule-decouverte-aux-etats-unis_8334474.html"
+     },
+     {
+      "titre": "Emmanuel Macron préside un conseil de défense ce matin, en amont de la mobilisation de samedi",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/societe/manifestations/emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10-heures-en-amont-de-la-mobilisation-de-samedi_8334576.html"
+     },
+     {
+      "titre": "L'interdiction de manifester en centre-ville samedi est \"une mesure liberticide\", selon l'Unef",
+      "media": "franceinfo",
+      "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-l-interdiction-de-manifester-en-centre-ville-est-une-mesure-liberticide-selon-l-unef_8334603.html"
+     },
+     {
+      "titre": "William Sheller et \"les filles de l'aurore\" : un titre phare inspiré par une nuit de tournée à Lyon",
+      "media": "franceinfo",
+      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/william-sheller-et-les-filles-de-l-aurore-un-titre-phare-inspire-par-une-nuit-de-tournee-a-lyon-3468299.html"
+     },
+     {
+      "titre": "La fin d'une époque : les feux de l'amour ne seront plus diffusés sur TF1 après 37 ans d'antenne",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/la-fin-d-une-epoque-les-feux-de-l-amour-ne-seront-plus-diffuses-sur-tf1-apres-37-ans-d-antenne_8319891.html"
+     },
+     {
+      "titre": "REPORTAGE. À la patinoire du Grand Palais, à Paris, des fans du monde entier attendent avec curiosité le lancement de la série \"Harry Potter\" pour Noël",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/series/a-la-patinoire-du-grand-palais-a-paris-des-fans-du-monde-entier-attendent-avec-curiosite-le-lancement-de-la-serie-harry-potter-pour-noel_8333694.html"
+     },
+     {
+      "titre": "Le documentariste Serge Moati est mort à 80 ans",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/tv/le-documentariste-serge-moati-est-mort-a-80-ans_8334162.html"
+     },
+     {
+      "titre": "La galaxie George Lucas à retrouver dans un musée",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/culture/cinema/star-wars/la-galaxie-george-lucas-a-retrouver-dans-un-musee_8334177.html"
+     },
+     {
+      "titre": "Droits TV : le foot français en danger",
+      "media": "franceinfo Culture",
+      "url": "https://www.franceinfo.fr/sports/foot/droits-tv-le-foot-francais-en-danger_8333727.html"
+     }
+    ],
+    "ecartes_hors_ligne": 15,
+    "deja_en_ligne": [
+     "L'Europe veut couper le défilement infini de TikTok. Qui décide quand on s'arrête ?",
+     "Google promet aux écoles une recherche sans IA. Et chez vous ?",
+     "Quatre papiers passés au destructeur. Une IA les aurait recollés en 20 minutes.",
+     "Des mots de passe peut-être captés chez Cdiscount. Le vôtre sert-il ailleurs ?",
+     "Une prise de sang au laboratoire. Et un numéro de Sécu chez un prestataire .",
+     "Siri parle français. Sauf aux Français.",
+     "Des polices d'écriture pour piéger les IA. Mais pas sans dégâts.",
+     "Les ministères du Travail et de la Santé piratés. Une seule plateforme, plusieurs applications touchées.",
+     "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
+     "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
+     "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
+     "On laisse l'IA comparer les prix. Pas acheter à notre place.",
+     "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
+     "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
+     "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
+     "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
+     "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+     "Une peluche affole la planète. Les robots achètent avant vous."
+    ],
+    "rendez_vous_du_calendrier": [
+     {
+      "rendez_vous": "Les achats de Noël et les cadeaux connectés",
+      "phase": "pendant",
+      "dates": "du 2026-12-01 au 2026-12-24",
+      "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
+      "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
+      "titres_de_presse": [],
+      "etudes_du_panier": [
+       {
+        "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
+        "media": "Journal du Geek",
+        "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
+        "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
+       },
+       {
+        "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
+        "media": "CNIL",
+        "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
+        "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
+       },
+       {
+        "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
+        "media": "Leptidigital",
+        "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
+        "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
+       }
+      ]
+     },
+     {
+      "rendez_vous": "Parcoursup : ouverture de la carte des formations",
+      "phase": "pendant",
+      "dates": "du 2026-12-17 au 2026-12-20",
+      "angle": "Une plateforme unique pour tout un pays : ce qui se passe quand des centaines de milliers de lycéens s'y connectent le même jour.",
+      "ou_chercher": "Ministère de l'Enseignement supérieur (communiqués, chiffres de connexion), parcoursup.gouv.fr.",
+      "titres_de_presse": [],
+      "etudes_du_panier": []
+     }
+    ],
+    "themes_suivis_par_la_redaction": [
+     {
+      "theme": "IA et travail",
+      "articles": [
+       {
+        "titre": "Gemini pour les moins de 13 ans : des cadres de Google voulaient passer en mode \"hardcore\"",
+        "media": "Clubic",
+        "url": "https://www.clubic.com/actualite-644965-gemini-pour-les-moins-de-13-ans-des-cadres-de-google-voulaient-passer-en-mode-hardcore.html",
+        "date": "2026-12-18",
+        "langue": "français"
+       },
+       {
+        "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+        "media": "LeMagIT",
+        "url": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
+        "date": "2026-12-18",
+        "langue": "français"
+       },
+       {
+        "titre": "IA au travail en 2026 : l’adoption galope, la confiance, elle, piétine",
+        "media": "IT for Business",
+        "url": "https://www.itforbusiness.fr/ia-au-travail-adoption-confiance-shadow-ai-111210",
+        "date": "2026-12-17",
+        "langue": "français"
+       },
+       {
+        "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+        "media": "Le Monde Informatique",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+        "date": "2026-12-17",
+        "langue": "français"
+       },
+       {
+        "titre": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
+        "media": "Siècle Digital",
+        "url": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
+        "date": "2026-12-16",
+        "langue": "français"
+       },
+       {
+        "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
+        "media": "Le Monde Informatique",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+        "date": "2026-12-16",
+        "langue": "français"
+       }
+      ]
+     },
+     {
+      "theme": "Données et géopolitique",
+      "articles": [
+       {
+        "titre": "Avec NemoChonks, Mistral veut rivaliser avec les champions chinois de l’IA ouverte",
+        "media": "Next",
+        "url": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/",
+        "date": "2026-12-18",
+        "langue": "français"
+       },
+       {
+        "titre": "Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce, face aux questions pressantes des sénateurs américains",
+        "media": "Le Monde",
+        "url": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
+        "date": "2026-12-18",
+        "langue": "français"
+       },
+       {
+        "titre": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "media": "TechCrunch (IA)",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "date": "2026-12-17",
+        "langue": "anglais"
+       },
+       {
+        "titre": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
+        "media": "The Register",
+        "url": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
+        "date": "2026-12-17",
+        "langue": "anglais"
+       },
+       {
+        "titre": "Le revente de données personnelles volées se \"démocratise\"",
+        "media": "franceinfo Internet",
+        "url": "https://www.franceinfo.fr/internet/le-revente-de-donnees-personnelles-volees-se-democratise_8333655.html",
+        "date": "2026-12-17",
+        "langue": "français"
+       },
+       {
+        "titre": "Mistral takes aim at China’s open AI dominance with two new models",
+        "media": "TechCrunch (IA)",
+        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "date": "2026-12-17",
+        "langue": "anglais"
+       }
+      ]
+     },
+     {
+      "theme": "L'IA fait tomber une protection",
+      "articles": [
+       {
+        "titre": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+        "media": "The Register",
+        "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+        "date": "2026-12-17",
+        "langue": "anglais"
+       },
+       {
+        "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
+        "media": "Next",
+        "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
+        "date": "2026-12-16",
+        "langue": "français"
+       },
+       {
+        "titre": "ChatGPT : GPT-6.3 Astra peut deviner le code de votre smartphone, même si l'écran est caché",
+        "media": "Les Numériques",
+        "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-gpt-6-3-astra-peut-deviner-le-code-de-votre-smartphone-meme-si-l-ecran-est-cache-n269709.html",
+        "date": "2026-12-16",
+        "langue": "français"
+       },
+       {
+        "titre": "GPT-6.3 Astra : l'IA d'OpenAI a reconstitué en 20 minutes quatre documents passés à la broyeuse",
+        "media": "Les Numériques",
+        "url": "https://www.lesnumeriques.com/intelligence-artificielle/gpt-6-3-astra-l-ia-d-openai-a-reconstitue-quatre-documents-passes-a-la-broyeuse-en-20-minutes-n269697.html",
+        "date": "2026-12-16",
+        "langue": "français"
+       }
+      ]
      }
     ]
    },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-18T08:23:33+00:00"
+   "alertes_charte": [
+    "Le rédacteur n'a pas répondu (openai/gpt-oss-120b : HTTPStatusError: Client error '413 Payload Too Large' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/413 ; openai/gpt-oss-20b : HTTPStatusError: Client error '413 Payload Too Large' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://develo) : choisir un sujet dans la fiche."
+   ]
   },
   {
    "rubrique": "detour",
-   "auteur": "openai/gpt-oss-120b, relu par Claude (liens 1 à 4 ouverts ; lien 5 non vérifié, à écarter)",
+   "auteur": "openai/gpt-oss-120b",
    "liens": [
     {
      "media": "Next",
-     "titre": "Après avoir mis de l’IA générative partout, Adobe ajoute un bouton pour la désactiver",
-     "url": "https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/",
-     "date": "2026-12-17T16:40+00:00",
-     "resume": "La dernière nouveauté d’Adobe en matière d’IA générative ? Pouvoir s’en passer. Photoshop et Lightroom inaugurent un réglage qui devrait rassurer les professionnels pour lesquels l’utilisation, même involontaire, de cette technologie pose de sérieux problèmes. Après avoir passé ces dernières années à injecter de l&#8217;IA générative dans ses logiciels créatifs, parfois à tort et à [&#8230;]",
+     "titre": "Exploration spatiale : l’Europe veut renforcer son indépendance, sans lâcher ses alliés",
+     "url": "https://next.ink/274516/exploration-spatiale-leurope-veut-renforcer-son-independance-sans-lacher-ses-allies/",
+     "date": "2026-12-18T08:35+00:00",
+     "resume": "Dans ces temps budgétaires difficiles pour la recherche, le budget de l&#8217;Agence spatiale européenne pour 2027 a été conforté par ses pays membres. L&#8217;agence en a profité pour faire valider par les États une réallocation de 260 millions d&#8217;euros pour des programmes totalement européens de vols habités et d’exploration spatiale. L&#8217;année dernière, les États membres [&#8230;]",
      "langue": "français",
      "etat_lecture": "lu",
-     "categorie": "Création numérique",
-     "pourquoi": "Un réglage permet enfin de couper l'IA générative dans Photoshop et Lightroom. Elle reste activée par défaut : la dépendance commence souvent par une case cochée d'avance."
+     "categorie": "Souveraineté spatiale",
+     "pourquoi": "Il montre comment l’Europe veut réduire sa dépendance aux technologies spatiales étrangères en réorientant son budget vers des programmes purement européens."
     },
     {
      "media": "Next",
-     "titre": "Passer root en un clin d’œil : encore une « sale » faille dans le noyau Linux",
-     "url": "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/",
-     "date": "2026-12-17T16:13+00:00",
-     "resume": "« Dirty », c’est le mot de l’année 2026 pour toute une famille de failles permettant à un compte utilisateur de passer root sans autre forme de procès. Après Dirty Frag, Dirty Pipe et Dirty COW, voici Dirty Wrap. Les correctifs sont disponibles, pensez à vous mettre à jour au plus vite ! L’histoire se [&#8230;]",
+     "titre": "☕️ À cause d’une mise à jour, une réinstallation de Windows peut s’imposer",
+     "url": "https://next.ink/brief-article/a-cause-dune-mise-a-jour-une-reinstallation-de-windows-peut-simposer/",
+     "date": "2026-12-18T07:49+00:00",
+     "resume": "Le dernier Patch Tuesday, apparu le 8 décembre dans Windows Update, ne passe pas chez tout le monde. Chez un petit nombre de personnes, l’installation échoue sur Windows 11. Microsoft a reconnu le problème le 11 décembre. Dans une note de service publiée le 17 décembre, consultée par Bleeping Computer, on apprend cependant que le [&#8230;]",
      "langue": "français",
      "etat_lecture": "lu",
-     "categorie": "Sécurité",
-     "pourquoi": "Un simple compte suffit pour prendre le contrôle d'une machine Linux non mise à jour. La faille était là depuis 2018, dans un logiciel dont dépendent une grande partie des serveurs.",
-     "theme": "cybersecurite"
+     "categorie": "Système d'exploitation",
+     "pourquoi": "Il révèle la dépendance des utilisateurs à Microsoft pour la stabilité de Windows, avec une mise à jour pouvant imposer une réinstallation du système."
     },
     {
-     "media": "Silicon.fr",
-     "titre": "L’IA au travail, plus on l’utilise, moins on s’en inquiète ?",
-     "url": "https://www.silicon.fr/data-ia-1372/ocde-ia-travail-231173",
-     "date": "2026-12-16",
-     "resume": "Synthèse de l'OCDE : environ 71 000 réponses dans 62 pays, février-juillet 2026, avec Ipsos et Google.",
+     "media": "Numerama",
+     "titre": "Chronique d’une cyberattaque presque parfaite : 1Password raconte comment un faux recruteur LinkedIn a permis à des hackers d’infiltrer ses serveurs",
+     "url": "https://www.numerama.com/cyberguerre/2403989-chronique-dune-cyberattaque-presque-parfaite-1password-raconte-comment-un-faux-recruteur-linkedin-a-permis-a-des-hackers-dinfiltrer-ses-serveurs.html",
+     "date": "2026-12-18T09:45+00:00",
+     "resume": "Le gestionnaire de mots de passe 1Password a publié le 17 décembre 2026 l’analyse technique de l’intrusion révélée le 25 novembre. Une approche sur LinkedIn auprès de l’un de ses développeurs a suffi pour que des pirates déploient leur propre code sur ses serveurs.",
      "langue": "français",
      "etat_lecture": "lu",
-     "categorie": "Travail",
-     "pourquoi": "Une enquête de l'OCDE, menée avec Ipsos et Google : ceux qui utilisent l'IA chaque jour s'en inquiètent bien moins. Habitude, confiance ou dépendance ? L'étude ne tranche pas."
+     "categorie": "Sécurité informatique",
+     "pourquoi": "Il illustre la vulnérabilité des entreprises face à des attaques qui exploitent la confiance sur les réseaux sociaux, soulignant notre dépendance aux processus de recrutement et à la sécurité des mots de passe."
     },
     {
-     "media": "LeMagIT",
-     "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-     "url": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
-     "date": "2026-12-16",
-     "resume": "Les tâches de débutant confiées à l'IA sont aussi celles où l'on apprend le métier.",
+     "media": "Numerama",
+     "titre": "Claude peut désormais remplacer la dictée de votre ordinateur",
+     "url": "https://www.numerama.com/tech/2404021-claude-peut-desormais-remplacer-la-dictee-de-votre-ordinateur.html",
+     "date": "2026-12-18T09:24+00:00",
+     "resume": "Anthropic lance en bêta une nouvelle fonction de Claude qui déclenche, d'un simple raccourci clavier, une dictée vocale capable de corriger automatiquement ce que vous dites. C'est le système dont rêvent les utilisateurs de produits Apple, alors que la dictée native du Mac et de l'iPhone ne suit pas le rythme de l'IA générative.",
      "langue": "français",
      "etat_lecture": "lu",
-     "categorie": "Travail",
-     "pourquoi": "En cybersécurité, l'IA prend les tâches des débutants. Ce sont aussi celles où l'on apprend : à terme, qui saura encore vérifier la machine ?"
+     "categorie": "IA vocale",
+     "pourquoi": "Il expose la nouvelle dépendance aux modèles d’IA pour la dictée vocale, offrant une alternative aux solutions natives d’Apple."
     },
     {
-     "media": "Usbek & Rica",
-     "titre": "À Chaillot, la scène se transforme à l’heure des algorithmes",
-     "url": "https://usbeketrica.com/fr/article/a-chaillot-la-scene-se-transforme-a-l-heure-des-algorithmes",
-     "date": "2026-12-16T10:00+00:00",
-     "resume": "Intelligence artificielle, réalité virtuelle… Le numérique transforme les écritures scéniques et dessine de nouveaux territoires de création. À Chaillot - Théâtre national de la Danse, artistes et équipes expérimentent ces formes hybrides tout en interrogeant leur place dans le spectacle vivant.",
+     "media": "Pixels (Le Monde)",
+     "titre": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html",
+     "date": "2026-12-18T07:07+00:00",
+     "resume": "Le PDG du groupe français, reconnu comme un des leaders européens de l’hébergement pour entreprises, lance ses propres modèles et services d’IA. Il y voit, explique-t-il dans un entretien au « Monde », un enjeu « d’indépendance stratégique ».",
      "langue": "français",
-     "etat_lecture": "lu",
-     "categorie": "Culture",
-     "pourquoi": "Le projet du Théâtre national de la Danse révèle la dépendance des arts vivants aux algorithmes et à la réalité virtuelle pour créer de nouvelles formes scéniques."
+     "etat_lecture": "illisible (HTTP 402)",
+     "categorie": "Souveraineté numérique",
+     "pourquoi": "Il souligne la volonté d’un acteur européen de maîtriser ses infrastructures IA, révélant la dépendance aux fournisseurs étrangers."
     }
    ],
-   "alertes_charte": [],
-   "liens_gardes": [
-    "https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/",
-    "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/",
-    "https://www.silicon.fr/data-ia-1372/ocde-ia-travail-231173",
-    "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior"
-   ],
-   "statut": "publie",
-   "publie_le": "2026-12-18T08:27:07+00:00"
+   "alertes_charte": [
+    "1 article(s) non lu(s) (payant ou protégé ?) : leur « pourquoi le lire » vient du titre seul."
+   ]
   }
  ],
  "reserve_une": [
   {
    "titre": "Cloudflare : Increased HTTP Response Times",
    "tag_interne": "Aucune anomalie",
-   "score": 9.1
+   "score": 8.6
   },
   {
    "titre": "Cloudflare : Cloudflare Workers API Error",
    "tag_interne": "Aucune anomalie",
-   "score": 5.2
+   "score": 4.7
   },
   {
    "titre": "Cloudflare : AI Gateway Meta models returning 503 errors",
    "tag_interne": "Aucune anomalie",
-   "score": 5.0
+   "score": 4.5
   },
   {
    "titre": "Cloudflare : Network Performance Issues in Paris, France",
    "tag_interne": "Aucune anomalie",
-   "score": 0.6
+   "score": 0.1
   }
  ],
  "sources_tendances": {
@@ -371,19 +1091,19 @@
   },
   "Presse grand public (flux RSS)": {
    "etat": "ok",
-   "nombre": 164
+   "nombre": 158
   },
   "Détour (flux RSS)": {
    "etat": "ok",
-   "nombre": 254
+   "nombre": 258
   },
   "Thème : IA et travail": {
    "etat": "ok",
-   "nombre": 132
+   "nombre": 131
   },
   "Thème : Risques et conformité": {
    "etat": "ok",
-   "nombre": 126
+   "nombre": 125
   },
   "Thème : Nouveaux modèles": {
    "etat": "ok",
@@ -455,7 +1175,7 @@
    "service": "OVHcloud (anonyme)",
    "modele": "Mistral-Small-3.2-24B-Instruct-2506",
    "rubrique": "tous_connectes",
-   "resultat": "HTTP 429 {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"c751247e3fda1a0c5a5cbd5a63bfe436\"\n}"
+   "resultat": "HTTP 429 {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"7f68b12678bcf5188636770e87fc1408\"\n}"
   },
   {
    "service": "Groq",
@@ -466,24 +1186,72 @@
  ],
  "pistes_reflexion": [
   {
-   "titre": "China can have our AI chip hand-me-downs when we've outgrown them, says Uncle Sam's bean counter",
-   "url": "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454",
-   "media": "The Register",
-   "date": "2026-12-17T19:49+00:00",
-   "themes": [],
-   "sujet": "Même chez soi, de qui dépend-on encore ?"
+   "titre": "Avec Mistral 5, l’Europe remonte sur le podium des modèles ouverts…",
+   "url": "https://www.itforbusiness.fr/mistral-5-nano-flash-modeles-ouverts-111323",
+   "media": "IT for Business",
+   "date": "2026-12-18T07:30+00:00",
+   "themes": [
+    "modèles ouverts"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
   },
   {
-   "titre": "« Il faut que ça cesse » : après l’hypothèse de Riemann, plus de 300 signataires appellent à boycotter le mathématicien d’Anthropic",
-   "url": "https://www.numerama.com/sciences/2403615-il-faut-que-ca-cesse-apres-lhypothese-de-riemann-plus-de-300-signataires-appellent-a-boycotter-le-mathematicien-danthropic.html",
+   "titre": "Avec NemoChonks, Mistral veut rivaliser avec les champions chinois de l’IA ouverte",
+   "url": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/",
+   "media": "Next",
+   "date": "2026-12-18T05:53+00:00",
+   "themes": [
+    "modèles ouverts"
+   ],
+   "sujet": "Un modèle « ouvert », ouvert à quel point ?"
+  },
+  {
+   "titre": "Claude peut désormais remplacer la dictée de votre ordinateur",
+   "url": "https://www.numerama.com/tech/2404021-claude-peut-desormais-remplacer-la-dictee-de-votre-ordinateur.html",
    "media": "Numerama",
-   "date": "2026-12-17T16:24+00:00",
+   "date": "2026-12-18T09:24+00:00",
    "themes": [],
    "sujet": "Qui quitte qui ? Le mercato de l'IA"
   }
  ],
  "marches_publics": [],
  "mercato_candidats": [
+  {
+   "media": "The Register",
+   "titre": "Google coughs up $1B payout after switching Gemini on for kids",
+   "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+   "date": "2026-12-17T13:14+00:00",
+   "resume": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option",
+   "langue": "anglais",
+   "fournisseurs": [
+    "Google"
+   ],
+   "type": "changement",
+   "score": 3,
+   "alertes": [],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-17T16:23+00:00",
+   "choix": "retenu"
+  },
+  {
+   "media": "Le Monde Informatique",
+   "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
+   "date": "2026-12-17T13:51+00:00",
+   "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements depuis une interface commune, avec des mécanismes de sécurité propres à chaque appareil.",
+   "langue": "français",
+   "fournisseurs": [
+    "Anthropic"
+   ],
+   "type": "nouveau client",
+   "score": 2,
+   "alertes": [],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-17T16:23+00:00",
+   "choix": "retenu"
+  },
   {
    "media": "Analytics India Magazine",
    "titre": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
@@ -519,42 +1287,6 @@
    "nouveau": false,
    "vu_le": "2026-12-15T11:23+00:00",
    "choix": "retenu"
-  },
-  {
-   "media": "The Register",
-   "titre": "Google coughs up $1B payout after switching Gemini on for kids",
-   "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
-   "date": "2026-12-17T13:14+00:00",
-   "resume": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option",
-   "langue": "anglais",
-   "fournisseurs": [
-    "Google"
-   ],
-   "type": "changement",
-   "score": 3,
-   "alertes": [],
-   "deja_au_mercato": null,
-   "nouveau": true,
-   "vu_le": "2026-12-17T16:23+00:00",
-   "choix": "nouveau"
-  },
-  {
-   "media": "Le Monde Informatique",
-   "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
-   "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
-   "date": "2026-12-17T13:51+00:00",
-   "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements depuis une interface commune, avec des mécanismes de sécurité propres à chaque appareil.",
-   "langue": "français",
-   "fournisseurs": [
-    "Anthropic"
-   ],
-   "type": "nouveau client",
-   "score": 2,
-   "alertes": [],
-   "deja_au_mercato": null,
-   "nouveau": true,
-   "vu_le": "2026-12-17T16:23+00:00",
-   "choix": "nouveau"
   },
   {
    "media": "Google (blog IA)",
@@ -615,26 +1347,6 @@
    "nouveau": false,
    "vu_le": "2026-12-15T06:23+00:00",
    "choix": "nouveau"
-  },
-  {
-   "media": "OpenAI",
-   "titre": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "date": "2026-12-14T00:00+00:00",
-   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-   "langue": "anglais",
-   "fournisseurs": [
-    "OpenAI"
-   ],
-   "type": "annonce du fournisseur",
-   "score": 1,
-   "alertes": [
-    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
-   ],
-   "deja_au_mercato": null,
-   "nouveau": false,
-   "vu_le": "2026-12-15T06:23+00:00",
-   "choix": "nouveau"
   }
  ],
  "fournisseurs_veille": {
@@ -655,7 +1367,7 @@
     "score": 4,
     "alertes": [],
     "deja": null,
-    "nouveau": true,
+    "nouveau": false,
     "vu_le": "2026-12-17T16:23+00:00"
    },
    {
@@ -677,6 +1389,23 @@
    },
    {
     "source": "presse",
+    "media": "Unite.AI",
+    "titre": "Newsweek Seeks Class Certification in OpenAI Copyright Lawsuit",
+    "url": "https://www.unite.ai/newsweek-seeks-class-certification-in-openai-copyright-lawsuit/",
+    "date": "2026-12-17T20:42+00:00",
+    "langue": "anglais",
+    "etiquette": "confiance",
+    "fournisseurs": [
+     "OpenAI"
+    ],
+    "score": 2,
+    "alertes": [],
+    "deja": null,
+    "nouveau": true,
+    "vu_le": "2026-12-18T06:23+00:00"
+   },
+   {
+    "source": "presse",
     "media": "Pixels (Le Monde)",
     "titre": "Tuerie de Tumbler Ridge, au Canada : OpenAI mène une bataille judiciaire pour faire rejeter les poursuites engagées contre la firme aux Etats-Unis",
     "url": "https://www.lemonde.fr/international/article/2026/12/17/tuerie-de-tumbler-ridge-au-canada-openai-mene-une-bataille-judiciaire-pour-faire-rejeter-les-poursuites-engagees-contre-la-firme-aux-etats-unis_6822571_3210.html",
@@ -689,7 +1418,7 @@
     "score": 2,
     "alertes": [],
     "deja": null,
-    "nouveau": true,
+    "nouveau": false,
     "vu_le": "2026-12-17T16:23+00:00"
    },
    {
@@ -697,23 +1426,40 @@
     "media": "OpenAI · arrêts de modèles",
     "titre": "OpenAI · arrêts de modèles : la page a changé",
     "url": "https://developers.openai.com/api/docs/deprecations",
-    "date": "2026-12-17T06:23+00:00",
+    "date": "2026-12-18T06:23+00:00",
     "etiquette": "fin",
     "fournisseurs": [
      "OpenAI"
     ],
     "lignes": [
-     "The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on December 15, 2026 , ahead of the original January 6, 2027 cutoff for new jobs.",
-     "You can still list the models your project can access and use each fine-tuned model for inference until its base model shuts down.",
-     "Job history is no longer available. If you saved file IDs, use them to download available training, validation, and result files that you have permission to keep.",
-     "These endpoints under /v1/fine_tuning return HTTP 410:",
-     "Use existing models and manage checkpoint access"
+     "Outcomes",
+     "Managed authorization",
+     "Daybreak Red Team Quickstart"
     ],
     "score": 4,
     "alertes": [],
     "deja": "OpenAI (2027-01-14)",
     "nouveau": false,
     "vu_le": "2026-12-11T06:23+00:00"
+   },
+   {
+    "source": "page officielle",
+    "media": "Microsoft Azure · retraits de modèles",
+    "titre": "Microsoft Azure · retraits de modèles : la page a changé",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+    "date": "2026-12-18T06:23+00:00",
+    "etiquette": "fin",
+    "fournisseurs": [
+     "Microsoft"
+    ],
+    "lignes": [
+     "2027-03-01"
+    ],
+    "score": 4,
+    "alertes": [],
+    "deja": "Microsoft (2027-01-20)",
+    "nouveau": true,
+    "vu_le": "2026-12-18T06:23+00:00"
    }
   ],
   "comparateur": {
@@ -736,7 +1482,7 @@
    "suivie": null,
    "score": 3,
    "alertes": [],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-18T03:55+00:00"
   },
   {
@@ -828,7 +1574,7 @@
    "alertes": [
     "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
    ],
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-18T03:55+00:00"
   },
   {
@@ -860,6 +1606,20 @@
    ],
    "articles": [
     {
+     "titre": "Gemini pour les moins de 13 ans : des cadres de Google voulaient passer en mode \"hardcore\"",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-644965-gemini-pour-les-moins-de-13-ans-des-cadres-de-google-voulaient-passer-en-mode-hardcore.html",
+     "date": "2026-12-18",
+     "langue": "français"
+    },
+    {
+     "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+     "media": "LeMagIT",
+     "url": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
+     "date": "2026-12-18",
+     "langue": "français"
+    },
+    {
      "titre": "IA au travail en 2026 : l’adoption galope, la confiance, elle, piétine",
      "media": "IT for Business",
      "url": "https://www.itforbusiness.fr/ia-au-travail-adoption-confiance-shadow-ai-111210",
@@ -884,20 +1644,6 @@
      "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
      "media": "Le Monde Informatique",
      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
-     "date": "2026-12-16",
-     "langue": "français"
-    },
-    {
-     "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-     "media": "LeMagIT",
-     "url": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
-     "date": "2026-12-16",
-     "langue": "français"
-    },
-    {
-     "titre": "L’IA au travail, plus on l’utilise, moins on s’en inquiète ?",
-     "media": "Silicon.fr",
-     "url": "https://www.silicon.fr/data-ia-1372/ocde-ia-travail-231173",
      "date": "2026-12-16",
      "langue": "français"
     },
@@ -932,10 +1678,10 @@
    ],
    "articles": [
     {
-     "titre": "Cyberattaques : Des fuites de données annoncées chez les francs-maçons et les fans de Jacquie & Michel",
-     "media": "20 Minutes",
-     "url": "https://www.20minutes.fr/high-tech/4270826-20261217-cyberattaques-fuites-donnees-annoncees-chez-francs-macons-fans-jacquie-michel",
-     "date": "2026-12-17",
+     "titre": "Chronique d’une cyberattaque presque parfaite : 1Password raconte comment un faux recruteur LinkedIn a permis à des hackers d’infiltrer ses serveurs",
+     "media": "Numerama",
+     "url": "https://www.numerama.com/cyberguerre/2403989-chronique-dune-cyberattaque-presque-parfaite-1password-raconte-comment-un-faux-recruteur-linkedin-a-permis-a-des-hackers-dinfiltrer-ses-serveurs.html",
+     "date": "2026-12-18",
      "langue": "français"
     },
     {
@@ -956,13 +1702,6 @@
      "titre": "\"L'urgence est là\" : on vous explique le débat qui oppose Donald Trump, l'Europe et la Chine sur la régulation de l'IA",
      "media": "franceinfo Internet",
      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-urgence-est-la-on-vous-explique-le-debat-qui-oppose-donald-trump-l-europe-et-la-chine-sur-la-regulation-de-l-ia_8332068.html",
-     "date": "2026-12-16",
-     "langue": "français"
-    },
-    {
-     "titre": "REPORTAGE. \"Je n'ai jamais vraiment subi de cyberattaques\" : l'Estonie, le bon élève de l'Europe en matière de cybersécurité",
-     "media": "franceinfo Internet",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/reportage-je-n-ai-jamais-vraiment-subi-de-cyberattaques-l-estonie-le-bon-eleve-de-l-europe-en-matiere-de-cybersecurite_8330079.html",
      "date": "2026-12-16",
      "langue": "français"
     },
@@ -988,13 +1727,6 @@
      "langue": "français"
     },
     {
-     "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
-     "media": "franceinfo Internet",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html",
-     "date": "2026-12-16",
-     "langue": "français"
-    },
-    {
      "titre": "Déclaration d'entente : L'ANSSI et l'ACN renforce leur coopération",
      "media": "ANSSI",
      "url": "https://cyber.gouv.fr/actualites/declaration-anssi-acn/",
@@ -1014,6 +1746,20 @@
      "url": "https://www.lemondeinformatique.fr/it-direction/nis-2-la-france-adopte-enfin-son-projet-de-loi-sur-la-cybersecurite",
      "date": "2026-12-16",
      "langue": "français"
+    },
+    {
+     "titre": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+     "date": "2026-12-16",
+     "langue": "français"
+    },
+    {
+     "titre": "☕️ [MàJ] Cybersécurité (NIS2) : le projet de loi Résilience définitivement adopté au Parlement",
+     "media": "Next",
+     "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
+     "date": "2026-12-15",
+     "langue": "français"
     }
    ]
   },
@@ -1024,6 +1770,20 @@
     "une"
    ],
    "articles": [
+    {
+     "titre": "Mistral lance Mistral 5 Nano et Flash, deux modèles open weight pensés pour les agents",
+     "media": "Blog du Modérateur",
+     "url": "https://www.blogdumoderateur.com/mistral-5-nano-flash-deux-modeles-open-weight/",
+     "date": "2026-12-18",
+     "langue": "français"
+    },
+    {
+     "titre": "Anthropic unveils hundreds of potential biological AI discoveries",
+     "media": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+     "date": "2026-12-18",
+     "langue": "anglais"
+    },
     {
      "titre": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
      "media": "TechCrunch (IA)",
@@ -1093,20 +1853,6 @@
      "url": "https://www.silicon.fr/open-source-1375/open-source-contributions-ia-231203",
      "date": "2026-12-17",
      "langue": "français"
-    },
-    {
-     "titre": "Google launches Titanium, its first dedicated frontier cyber model",
-     "media": "TechCrunch (IA)",
-     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-     "date": "2026-12-16",
-     "langue": "anglais"
-    },
-    {
-     "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
-     "media": "Le Monde Informatique",
-     "url": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
-     "date": "2026-12-16",
-     "langue": "français"
     }
    ]
   },
@@ -1118,6 +1864,20 @@
     "tous_connectes"
    ],
    "articles": [
+    {
+     "titre": "Avec NemoChonks, Mistral veut rivaliser avec les champions chinois de l’IA ouverte",
+     "media": "Next",
+     "url": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/",
+     "date": "2026-12-18",
+     "langue": "français"
+    },
+    {
+     "titre": "Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce, face aux questions pressantes des sénateurs américains",
+     "media": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
+     "date": "2026-12-18",
+     "langue": "français"
+    },
     {
      "titre": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
      "media": "TechCrunch (IA)",
@@ -1185,20 +1945,6 @@
      "titre": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
      "media": "Data Center Dynamics",
      "url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
-     "date": "2026-12-17",
-     "langue": "anglais"
-    },
-    {
-     "titre": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
-     "media": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
-     "date": "2026-12-17",
-     "langue": "anglais"
-    },
-    {
-     "titre": "TeraWulf completes 168MW data center building at New York campus",
-     "media": "Data Center Dynamics",
-     "url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
      "date": "2026-12-17",
      "langue": "anglais"
     }
@@ -1512,8 +2258,8 @@
     "dollar",
     "milliard"
    ],
-   "medias": 5,
-   "titres": 9,
+   "medias": 6,
+   "titres": 10,
    "jours": 4,
    "du": "2026-12-15",
    "au": "2026-12-18",
@@ -1521,26 +2267,26 @@
    "exemples": [
     {
      "media": "Pixels (Le Monde)",
-     "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
+     "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
      "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
      "jour": "2026-12-18"
+    },
+    {
+     "media": "TechEBlog",
+     "titre": "Gamers Nexus Unpacks Its Twenty Thousand Dollar Industrial USB Duplicator Machine",
+     "url": "https://www.techeblog.com/gamers-nexus-industrial-usb-duplicator-machine/",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "Clubic",
+     "titre": "Feuilleton NVIDIA : des enquêteurs américains à bout face à 1,2 milliard de dollars de puces IA envolées via Taïwan",
+     "url": "https://www.clubic.com/actualite-644983-feuilleton-nvidia-des-enqueteurs-americains-a-bout-face-a-1-2-milliard-de-dollars-de-puces-ia-envolees-via-taiwan.html",
+     "jour": "2026-12-17"
     },
     {
      "media": "Siècle Digital",
      "titre": "Fleuron français de la publicité en ligne, Criteo s’apprête à passer sous pavillon américain pour 1,5 milliard de dollars",
      "url": "https://siecledigital.fr/2026/12/17/criteo-ancien-fleuron-de-la-french-tech-va-passer-sous-pavillon-americain-pour-15-milliard-de-dollars/",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "Siècle Digital",
-     "titre": "Google va payer un milliard de dollars pour avoir imposé son intelligence artificielle aux enfants",
-     "url": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "LeMagIT",
-     "titre": "Databricks lève 4 milliards de dollars et libère son ontologie",
-     "url": "https://www.lemagit.fr/actualites/366656037/Databricks-leve-4-milliards-de-dollars-et-libere-son-ontologie",
      "jour": "2026-12-17"
     }
    ]
@@ -1551,73 +2297,35 @@
     "reseaux"
    ],
    "medias": 7,
-   "titres": 13,
-   "jours": 3,
+   "titres": 15,
+   "jours": 4,
    "du": "2026-12-15",
-   "au": "2026-12-17",
+   "au": "2026-12-18",
    "deja_traite_le": "2026-12-11",
    "exemples": [
+    {
+     "media": "franceinfo Internet",
+     "titre": "\"Rêve niche\", \"passion niche\", \"comportement niche\" : pourquoi tout doit être \"niche\" sur les réseaux sociaux ?",
+     "url": "https://www.franceinfo.fr/replay-radio/l-il-de-julie/reve-niche-passion-niche-comportement-niche-pourquoi-tout-doit-etre-niche-sur-les-reseaux-sociaux_8313540.html",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "franceinfo Internet",
+     "titre": "Réseaux sociaux : la loi pour les moins de 15 ans pourrait être adoptée en avril 2027, que prévoit-elle ?",
+     "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/reseaux-sociaux-la-loi-pour-les-moins-de-15-ans-pourrait-etre-adoptee-en-avril-2027-que-prevoit-elle_8334609.html",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "Next",
+     "titre": "Calendrier serré pour le projet de loi sur l’interdiction des réseaux sociaux aux mineurs",
+     "url": "https://next.ink/274528/calendrier-serre-pour-le-projet-de-loi-sur-linterdiction-des-reseaux-sociaux-aux-mineurs/",
+     "jour": "2026-12-17"
+    },
     {
      "media": "franceinfo Internet",
      "titre": "Un nouveau projet de loi souhaite restreindre les usages des réseaux sociaux pour les moins de 15 ans",
      "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/un-nouveau-projet-de-loi-souhaite-restreindre-les-usages-des-reseaux-sociaux-pour-les-moins-de-15-ans_8333661.html",
      "jour": "2026-12-17"
-    },
-    {
-     "media": "franceinfo Internet",
-     "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement vise une généralisation de la mesure en août",
-     "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-vise-une-generalisation-de-la-mesure-en-aout_8333667.html",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "franceinfo Internet",
-     "titre": "Les réseaux sociaux interdits aux moins de 15 ans dès avril 2027 ? Le nouveau projet de loi présenté en Conseil des ministres ce jeudi",
-     "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/les-reseaux-sociaux-interdits-aux-moins-de-15-ans-des-avril-2027-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres-ce-jeudi_8333223.html",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "franceinfo Internet",
-     "titre": "Interdiction des réseaux sociaux aux moins de 15 ans : un nouveau texte présenté en Conseil des ministres pour \"cibler les réseaux sociaux nocifs\" -",
-     "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-un-nouveau-texte-presente-en-conseil-des-ministres-pour-cibler-les-reseaux-sociaux-nocifs_8333133.html",
-     "jour": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "mots": [
-    "cyberattaque",
-    "cybersecurite"
-   ],
-   "medias": 7,
-   "titres": 8,
-   "jours": 3,
-   "du": "2026-12-15",
-   "au": "2026-12-17",
-   "deja_traite_le": "2026-12-12",
-   "exemples": [
-    {
-     "media": "Pixels (Le Monde)",
-     "titre": "Ardian : la société de gestion victime d’une cyberattaque, qualifiée d’« incident majeur »",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/17/ardian-la-societe-de-gestion-victime-d-une-cyberattaque-qualifiee-d-incident-majeur_6822552_4408996.html",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "20 Minutes",
-     "titre": "Cyberattaques : Des fuites de données annoncées chez les francs-maçons et les fans de Jacquie & Michel",
-     "url": "https://www.20minutes.fr/high-tech/4270826-20261217-cyberattaques-fuites-donnees-annoncees-chez-francs-macons-fans-jacquie-michel",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "LeMagIT",
-     "titre": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
-     "url": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "franceinfo Internet",
-     "titre": "Cyberattaque massive chez Cdiscount : \"Les données étaient probablement déjà dans la nature\", indique un chercheur en cybersécurité",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-massive-chez-cdiscount-les-donnees-etaient-probablement-deja-dans-la-nature-indique-un-chercheur-en-cybersecurite_8331900.html",
-     "jour": "2026-12-16"
     }
    ]
   },
@@ -1631,18 +2339,12 @@
    "jours": 2,
    "du": "2026-12-15",
    "au": "2026-12-17",
-   "deja_traite_le": "2026-12-03",
+   "deja_traite_le": "2026-12-18",
    "exemples": [
     {
-     "media": "Le Monde Informatique",
-     "titre": "TikTok écope d'une amende de 1,91 Md€ pour sa conception jugée addictive",
-     "url": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "Siècle Digital",
-     "titre": "TikTok condamné à une amende de 1,9 milliard d’euros en Europe pour son application jugée trop addictive",
-     "url": "https://siecledigital.fr/2026/12/17/tiktok-condamne-a-une-amende-de-19-milliard-deuros-en-europe-pour-son-application-jugee-trop-addictive/",
+     "media": "Next",
+     "titre": "Bruxelles inflige 1,9 milliard d’euros d’amende à TikTok, l’entreprise conteste",
+     "url": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/",
      "jour": "2026-12-17"
     },
     {
@@ -1652,47 +2354,15 @@
      "jour": "2026-12-17"
     },
     {
-     "media": "Clubic",
-     "titre": "TikTok : une amende de 1,9 milliard infligée par Bruxelles pour l'application trop addictive",
-     "url": "https://www.clubic.com/actualite-644887-tiktok-une-amende-de-1-9-milliard-infligee-par-bruxelles-pour-l-application-trop-addictive.html",
-     "jour": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "mots": [
-    "nvidia",
-    "puces"
-   ],
-   "medias": 6,
-   "titres": 7,
-   "jours": 2,
-   "du": "2026-12-16",
-   "au": "2026-12-17",
-   "deja_traite_le": "2026-12-11",
-   "exemples": [
-    {
-     "media": "TechCrunch (IA)",
-     "titre": "Nvidia’s board told to testify publicly about chip smuggling next year",
-     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "media": "Siècle Digital",
+     "titre": "TikTok condamné à une amende de 1,9 milliard d’euros en Europe pour son application jugée trop addictive",
+     "url": "https://siecledigital.fr/2026/12/17/tiktok-condamne-a-une-amende-de-19-milliard-deuros-en-europe-pour-son-application-jugee-trop-addictive/",
      "jour": "2026-12-17"
     },
     {
-     "media": "Ars Technica",
-     "titre": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-     "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "BBC News",
-     "titre": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-     "jour": "2026-12-17"
-    },
-    {
-     "media": "Clubic",
-     "titre": "Feuilleton NVIDIA : des enquêteurs américains à bout face à 1,2 milliard de dollars de puces IA envolées via Taïwan",
-     "url": "https://www.clubic.com/actualite-644983-feuilleton-nvidia-des-enqueteurs-americains-a-bout-face-a-1-2-milliard-de-dollars-de-puces-ia-envolees-via-taiwan.html",
+     "media": "Le Monde Informatique",
+     "titre": "TikTok écope d'une amende de 1,91 Md€ pour sa conception jugée addictive",
+     "url": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive",
      "jour": "2026-12-17"
     }
    ]
@@ -1703,17 +2373,23 @@
     "charge"
    ],
    "medias": 6,
-   "titres": 6,
-   "jours": 3,
+   "titres": 8,
+   "jours": 4,
    "du": "2026-12-15",
-   "au": "2026-12-17",
+   "au": "2026-12-18",
    "deja_traite_le": "2026-12-10",
    "exemples": [
     {
-     "media": "Clubic",
-     "titre": "Des applications Mac sur votre PC Windows ? C'est le pari fou de ce logiciel gratuit",
-     "url": "https://www.clubic.com/actualite-642793-des-applications-mac-sur-votre-pc-windows-c-est-le-pari-fou-de-ce-logiciel-gratuit.html",
-     "jour": "2026-12-17"
+     "media": "Next",
+     "titre": "☕️ À cause d’une mise à jour, une réinstallation de Windows peut s’imposer",
+     "url": "https://next.ink/brief-article/a-cause-dune-mise-a-jour-une-reinstallation-de-windows-peut-simposer/",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "The Register",
+     "titre": "When changing a Windows network setting could set your laptop on fire",
+     "url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+     "jour": "2026-12-18"
     },
     {
      "media": "The Register",
@@ -1726,12 +2402,82 @@
      "titre": "Azure glisse une roue de secours dans ses VM Windows…",
      "url": "https://www.itforbusiness.fr/windows-remote-recovery-azure-vm-windows-111271",
      "jour": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "mots": [
+    "application",
+    "addictive"
+   ],
+   "medias": 6,
+   "titres": 7,
+   "jours": 4,
+   "du": "2026-12-15",
+   "au": "2026-12-18",
+   "deja_traite_le": "2026-12-12",
+   "exemples": [
+    {
+     "media": "Silicon.fr",
+     "titre": "Claude étend la dictée vocale à presque toutes les applications",
+     "url": "https://www.silicon.fr/workspace-1376/claude-etend-la-dictee-vocale-a-presque-toutes-les-applications-231242",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "Clubic",
+     "titre": "TikTok : une amende de 1,9 milliard infligée par Bruxelles pour l'application trop addictive",
+     "url": "https://www.clubic.com/actualite-644887-tiktok-une-amende-de-1-9-milliard-infligee-par-bruxelles-pour-l-application-trop-addictive.html",
+     "jour": "2026-12-17"
     },
     {
      "media": "Siècle Digital",
-     "titre": "Meta déploie son agent IA Muse sur Windows pour prendre en charge les tâches du quotidien",
-     "url": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
-     "jour": "2026-12-16"
+     "titre": "TikTok condamné à une amende de 1,9 milliard d’euros en Europe pour son application jugée trop addictive",
+     "url": "https://siecledigital.fr/2026/12/17/tiktok-condamne-a-une-amende-de-19-milliard-deuros-en-europe-pour-son-application-jugee-trop-addictive/",
+     "jour": "2026-12-17"
+    },
+    {
+     "media": "Clubic",
+     "titre": "Des applications Mac sur votre PC Windows ? C'est le pari fou de ce logiciel gratuit",
+     "url": "https://www.clubic.com/actualite-642793-des-applications-mac-sur-votre-pc-windows-c-est-le-pari-fou-de-ce-logiciel-gratuit.html",
+     "jour": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "mots": [
+    "quatre",
+    "developpement"
+   ],
+   "medias": 6,
+   "titres": 7,
+   "jours": 3,
+   "du": "2026-12-16",
+   "au": "2026-12-18",
+   "deja_traite_le": "2026-12-07",
+   "exemples": [
+    {
+     "media": "franceinfo Économie",
+     "titre": "\"Cent euros pour quatre heures, c'est énorme\" : le Conseil de Paris vote de nouveaux tarifs de stationnement pour les visiteurs ce vendredi",
+     "url": "https://www.franceinfo.fr/economie/transports/cent-euros-pour-quatre-heures-c-est-enorme-le-conseil-de-paris-vote-de-nouveaux-tarifs-de-stationnement-pour-les-visiteurs-ce-vendredi_8334744.html",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "ActuIA",
+     "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+     "url": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "Next",
+     "titre": "Quatre États US veulent faire suspendre le développement des IA les plus dangereuses",
+     "url": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
+     "jour": "2026-12-17"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Les théories conspirationnistes séduisent toujours près de trois Français sur quatre",
+     "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/les-theories-conspirationnistes-seduisent-toujours-pres-de-trois-francais-sur-quatre_8311947.html",
+     "jour": "2026-12-17"
     }
    ]
   }
