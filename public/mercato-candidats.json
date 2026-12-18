@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-12-17T16:23:22+00:00",
+ "genere_le": "2026-12-18T06:23:22+00:00",
  "flux": {
   "Le Monde Informatique": "ok (50)",
-  "Silicon.fr": "ok (24)",
-  "LeMagIT": "ok (17)",
-  "Journal du Net (IA)": "ok (37)",
+  "Silicon.fr": "ok (25)",
+  "LeMagIT": "ok (20)",
+  "Journal du Net (IA)": "ok (38)",
   "ZDNet France": "ok (50)",
   "Maddyness": "ok (10)",
   "L'Usine Digitale": "erreur (HTTPStatusError)",
@@ -13,20 +13,20 @@
   "Analytics India Magazine": "ok (50)",
   "Unite.AI": "ok (25)",
   "Computer Weekly": "ok (20)",
-  "Sifted": "ok (22)",
-  "OpenAI": "ok (14)",
-  "Google (blog IA)": "ok (6)",
+  "Sifted": "ok (21)",
+  "OpenAI": "ok (12)",
+  "Google (blog IA)": "ok (8)",
   "Next": "ok (50)",
   "Numerama": "ok (15)",
-  "Usbek & Rica": "ok (4)",
+  "Usbek & Rica": "ok (6)",
   "Pixels (Le Monde)": "ok (20)",
   "Le Grand Continent": "ok (10)",
-  "Reporterre": "ok (42)",
+  "Reporterre": "ok (44)",
   "Rest of World": "ok (2)",
-  "404 Media": "ok (12)",
+  "404 Media": "ok (14)",
   "Ars Technica": "ok (20)",
   "The Register": "ok (50)",
-  "franceinfo": "ok (27)",
+  "franceinfo": "ok (31)",
   "IT for Business": "ok (10)",
   "Ouest-France": "ok (10)",
   "Le Monde du Droit": "erreur (ParseError)",
@@ -35,13 +35,49 @@
   "ActuIA": "ok (10)",
   "Les Numériques": "ok (14)",
   "CNRS Le journal": "ok (3)",
-  "franceinfo Culture": "ok (19)",
+  "franceinfo Culture": "ok (17)",
   "20 Minutes": "ok (29)",
-  "Le Monde": "ok (14)",
+  "Le Monde": "ok (15)",
   "France 24": "ok (24)",
-  "BBC News": "ok (37)"
+  "BBC News": "ok (32)"
  },
  "candidats": [
+  {
+   "media": "The Register",
+   "titre": "Google coughs up $1B payout after switching Gemini on for kids",
+   "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+   "date": "2026-12-17T13:14+00:00",
+   "resume": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option",
+   "langue": "anglais",
+   "fournisseurs": [
+    "Google"
+   ],
+   "type": "changement",
+   "score": 3,
+   "alertes": [],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-17T16:23+00:00",
+   "choix": "retenu"
+  },
+  {
+   "media": "Le Monde Informatique",
+   "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
+   "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
+   "date": "2026-12-17T13:51+00:00",
+   "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements depuis une interface commune, avec des mécanismes de sécurité propres à chaque appareil.",
+   "langue": "français",
+   "fournisseurs": [
+    "Anthropic"
+   ],
+   "type": "nouveau client",
+   "score": 2,
+   "alertes": [],
+   "deja_au_mercato": null,
+   "nouveau": false,
+   "vu_le": "2026-12-17T16:23+00:00",
+   "choix": "retenu"
+  },
   {
    "media": "Analytics India Magazine",
    "titre": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
@@ -77,42 +113,6 @@
    "nouveau": false,
    "vu_le": "2026-12-15T11:23+00:00",
    "choix": "retenu"
-  },
-  {
-   "media": "The Register",
-   "titre": "Google coughs up $1B payout after switching Gemini on for kids",
-   "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
-   "date": "2026-12-17T13:14+00:00",
-   "resume": "FTC says under-13 rollout bypassed parental consent as proposed settlement promises chatbot-free Search option",
-   "langue": "anglais",
-   "fournisseurs": [
-    "Google"
-   ],
-   "type": "changement",
-   "score": 3,
-   "alertes": [],
-   "deja_au_mercato": null,
-   "nouveau": true,
-   "vu_le": "2026-12-17T16:23+00:00",
-   "choix": "nouveau"
-  },
-  {
-   "media": "Le Monde Informatique",
-   "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
-   "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
-   "date": "2026-12-17T13:51+00:00",
-   "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir et de contrôler différents équipements depuis une interface commune, avec des mécanismes de sécurité propres à chaque appareil.",
-   "langue": "français",
-   "fournisseurs": [
-    "Anthropic"
-   ],
-   "type": "nouveau client",
-   "score": 2,
-   "alertes": [],
-   "deja_au_mercato": null,
-   "nouveau": true,
-   "vu_le": "2026-12-17T16:23+00:00",
-   "choix": "nouveau"
   },
   {
    "media": "Google (blog IA)",
@@ -160,26 +160,6 @@
    "url": "https://openai.com/index/norad-tracks-santa-2026",
    "date": "2026-12-14T20:00+00:00",
    "resume": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "langue": "anglais",
-   "fournisseurs": [
-    "OpenAI"
-   ],
-   "type": "annonce du fournisseur",
-   "score": 1,
-   "alertes": [
-    "Annonce du fournisseur lui-même : vérifier que le client confirme, et ce qu'il quitte."
-   ],
-   "deja_au_mercato": null,
-   "nouveau": false,
-   "vu_le": "2026-12-15T06:23+00:00",
-   "choix": "nouveau"
-  },
-  {
-   "media": "OpenAI",
-   "titre": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "date": "2026-12-14T00:00+00:00",
-   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
    "langue": "anglais",
    "fournisseurs": [
     "OpenAI"
