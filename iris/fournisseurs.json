@@ -1,7 +1,31 @@
 {
  "_regles": "Côté fournisseurs : ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises. Jamais un lancement de produit. Cinq étiquettes : prix, fin (fin de service), donnees, alliance, confiance. date = le jour où le changement s'applique (ou de l'annonce, pour une alliance). Source officielle ou média reconnu, vérifiée par la rédaction. Lu en direct par le site : pas de redéploiement.",
- "mis_a_jour": "2026-12-17",
+ "mis_a_jour": "2026-12-18",
  "annonces": [
+  {
+   "date": "2027-02-10",
+   "etiquette": "fin",
+   "qui": "OpenAI",
+   "fait": "OpenAI arrête GPT Image 2 (gpt-image-2), son modèle de création d'images, dans son API le 10 février 2027. L'entreprise renvoie vers deux versions de GPT Image 2.6, « sunburst » et « flare ».",
+   "pour": "Les outils qui créent des visuels avec ce modèle cesseront de fonctionner. Avant de basculer, comparer le rendu et le prix des deux remplaçants, y compris chez les prestataires.",
+   "source": {
+    "media": "OpenAI, page des arrêts de modèles",
+    "url": "https://developers.openai.com/api/docs/deprecations",
+    "date": "2026-11-10"
+   }
+  },
+  {
+   "date": "2027-01-22",
+   "etiquette": "fin",
+   "qui": "Anthropic",
+   "fait": "Anthropic arrête Claude Opus 4.5 le 22 janvier 2027. Après cette date, les appels à ce modèle échoueront. L'entreprise renvoie vers Claude Opus 5.5. La date vaut aussi sur Microsoft Foundry ; Amazon Bedrock et l'offre gérée par Google ont leur propre calendrier.",
+   "pour": "Il reste un mois pour repérer les outils qui appellent encore ce modèle, y compris chez les prestataires, et tester le remplaçant. Ceux qui passent par Amazon ou Google doivent vérifier la date chez eux.",
+   "source": {
+    "media": "Anthropic, page des arrêts de modèles",
+    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "date": "2026-11-23"
+   }
+  },
   {
    "date": "2027-01-20",
    "etiquette": "fin",
