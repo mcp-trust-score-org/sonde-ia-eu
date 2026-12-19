@@ -1088,6 +1088,65 @@
  ],
  "tous_connectes": [
   {
+   "id": "20261219-un-faux-entretien-d-embauche-piege-1password-que-s",
+   "rubrique": "tous_connectes",
+   "date": "2026-12-19",
+   "tag": "Cybersécurité",
+   "tagClass": "flag-cream",
+   "img": "assets/photos/cyber.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Un faux entretien d'embauche piège 1Password.<br/>Que sait de vous <mark>votre coffre-fort ?</mark>",
+   "chapo": "1Password garde les mots de passe de ses clients dans un coffre chiffré. En novembre, un pirate lui a pris des données de comptes. L'entreprise vient de raconter comment : tout a commencé par un message sur LinkedIn.",
+   "fait": [
+    "Début novembre, un faux recruteur contacte un développeur de 1Password et lui propose un poste. Pour l'entretien, il lui fait télécharger un exercice sur son ordinateur personnel. L'exercice est piégé. De là, le pirate atteint son ordinateur de travail, puis les outils de l'entreprise.",
+    "Le 19 novembre, son programme tourne pendant 24 minutes dans un service de 1Password, le temps de copier des fiches de clients."
+   ],
+   "consequence": [
+    "Des noms, des adresses mail et des informations techniques sur les comptes sont partis. Les mots de passe, eux, non : 1Password dit n'avoir trouvé aucune preuve d'accès aux coffres, et ce qui a été copié ne permet pas de les ouvrir.",
+    "Seuls des comptes hébergés aux États-Unis, sur 1Password.com, sont concernés. Ceux de 1Password.eu ne le sont pas. Les clients touchés ont été prévenus, mais l'entreprise ne dit pas combien ils sont."
+   ],
+   "lien": [
+    "Le coffre a tenu, et c'est une bonne nouvelle : il est chiffré sur l'appareil du client, et 1Password n'en a pas la clé. Mais autour du coffre, il y a une fiche avec un nom et une adresse. De quoi écrire un faux message très crédible.",
+    "Et vous, si votre gestionnaire de mots de passe vous écrivait ce matin, comment sauriez-vous que c'est bien lui ?"
+   ],
+   "sources": [
+    {
+     "label": "1Password : les causes de l'incident (en anglais)",
+     "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+    },
+    {
+     "label": "1Password : les données concernées et les conseils aux clients (en anglais)",
+     "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+    },
+    {
+     "label": "BleepingComputer : le faux entretien d'embauche (en anglais)",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+     "label": "The Hacker News : la chronologie (en anglais)",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+     "label": "France Travail : reconnaître une fausse offre d'emploi",
+     "url": "https://www.francetravail.fr/candidat/soyez-vigilants/fausses-offres-d-emploi.html"
+    }
+   ],
+   "mini": {
+    "fait": "1Password explique qu'un faux recruteur sur LinkedIn est à l'origine du vol de données de novembre.",
+    "consequence": "Des noms et des adresses mail de clients ont été copiés ; aucun accès aux mots de passe n'a été constaté.",
+    "dependance": "Un coffre-fort numérique protège les mots de passe, pas la fiche client qui va avec."
+   },
+   "audience": "public",
+   "reflexes": [
+    "Un message parle de votre gestionnaire de mots de passe ? Ne cliquez pas. Ouvrez vous-même l'application, ou tapez l'adresse du site. 1Password rappelle qu'il ne demande jamais le mot de passe du compte ni la clé secrète.",
+    "Un recruteur vous écrit sans que vous ayez postulé ? Vérifiez que son adresse mail est bien celle de l'entreprise, et cherchez l'offre sur le site officiel avant de répondre.",
+    "On vous demande d'installer un programme ou d'ouvrir un fichier pour un entretien ? Ne le faites pas sur l'ordinateur où se trouvent vos comptes, et jamais sur celui du travail."
+   ],
+   "reflexes_intro": "Trois réflexes, que vous utilisiez 1Password ou non.",
+   "publie_le": "2026-12-19T16:18:41+00:00"
+  },
+  {
    "id": "20261218-l-europe-veut-couper-le-defilement-infini-de-tikto",
    "rubrique": "tous_connectes",
    "date": "2026-12-18",
@@ -2243,5 +2302,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-19T10:06:29+00:00"
+ "mis_a_jour": "2026-12-19T16:18:41+00:00"
 }
