@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-18T16:23:51+00:00",
+ "genere_le": "2026-12-19T06:24:04+00:00",
  "pages": {
   "OpenAI · arrêts de modèles": "ok",
   "Anthropic · arrêts de modèles": "ok",
@@ -44,41 +44,67 @@
   },
   {
    "source": "page officielle",
-   "media": "Microsoft Azure · retraits de modèles",
-   "titre": "Microsoft Azure · retraits de modèles : la page a changé",
-   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "date": "2026-12-18T06:23+00:00",
+   "media": "OpenAI · arrêts de modèles",
+   "titre": "OpenAI · arrêts de modèles : la page a changé",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "date": "2026-12-19T06:24+00:00",
    "etiquette": "fin",
    "fournisseurs": [
-    "Microsoft"
+    "OpenAI"
    ],
    "lignes": [
-    "2027-03-01"
+    "Prebuilt agents Code review agent",
+    "CI diagnosis agent",
+    "Security review agent"
    ],
    "score": 4,
    "alertes": [],
-   "deja": "Microsoft (2027-01-20)",
-   "nouveau": false,
-   "vu_le": "2026-12-18T06:23+00:00"
+   "deja": "OpenAI (2027-02-10)",
+   "nouveau": true,
+   "vu_le": "2026-12-19T06:24+00:00"
   },
   {
    "source": "page officielle",
    "media": "Anthropic · arrêts de modèles",
    "titre": "Anthropic · arrêts de modèles : la page a changé",
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "date": "2026-12-17T16:23+00:00",
+   "date": "2026-12-19T06:24+00:00",
    "etiquette": "fin",
    "fournisseurs": [
     "Anthropic"
    ],
    "lignes": [
-    " Discuss with Claude Open as Markdown  Share page Link copied"
+    "If you use a platform other than the Claude API, see which retirement dates apply ."
    ],
    "score": 4,
    "alertes": [],
    "deja": "Anthropic (2027-01-22)",
    "nouveau": false,
    "vu_le": "2026-12-17T16:23+00:00"
+  },
+  {
+   "source": "page officielle",
+   "media": "Microsoft Azure · retraits de modèles",
+   "titre": "Microsoft Azure · retraits de modèles : la page a changé",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "date": "2026-12-19T06:24+00:00",
+   "etiquette": "fin",
+   "fournisseurs": [
+    "Microsoft"
+   ],
+   "lignes": [
+    "Global and Data Zone: gpt-6-luna (2026-09-22)",
+    "Regional: gpt-5-mini (2025-08-07)",
+    "Regional: gpt-5.1 (2025-11-13)",
+    "3 The April 14, 2027 retirement covers all active customer-facing base-model inference offers for these four versions in all applicable Azure public cloud regions. Already-retired Regional Standard deployments remain retired. For fine-tuning training and deployment retirement dates, see the separate schedules below.",
+    "If you selected Auto-update to default , Azure automatically upgrades your deployment when the listed replacement becomes the default for your deployment type. For provisioned deployments, migrate to the listed replacement manually before retirement.",
+    "2026-12-16"
+   ],
+   "score": 4,
+   "alertes": [],
+   "deja": "Microsoft (2027-01-20)",
+   "nouveau": false,
+   "vu_le": "2026-12-18T06:23+00:00"
   }
  ],
  "comparateur": {
