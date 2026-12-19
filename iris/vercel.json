@@ -34,6 +34,18 @@
   ],
   "rewrites": [
     {
+      "source": "/a/:id",
+      "destination": "/api/partage?t=a&id=:id"
+    },
+    {
+      "source": "/h/:id",
+      "destination": "/api/partage?t=h&id=:id"
+    },
+    {
+      "source": "/s/:id",
+      "destination": "/api/partage?t=s&id=:id"
+    },
+    {
       "source": "/d/donnees/:fichier",
       "destination": "/api/d?chemin=donnees/:fichier"
     },

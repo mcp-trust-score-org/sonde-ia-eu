@@ -2469,3 +2469,10 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
 .art-video figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: #B5B5B5; }
 .art-video figcaption a { color: var(--cream); }
 @media (max-width: 640px) { .av-post iframe { height: 680px; } }
+
+/* Partager un article, une histoire, un scénario (adresse /a/, /h/, /s/ : voir api/partage.js) */
+.partage { margin: 22px 0 4px; }
+.btn-partager { display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px; border: 2px solid var(--yellow); border-radius: 99px; background: transparent; color: var(--yellow); font: 700 15px/1 var(--f-body); cursor: pointer; transition: background .15s, color .15s; }
+.btn-partager svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.btn-partager:hover, .btn-partager:focus-visible { background: var(--yellow); color: #0A0A0A; }
+.pa-une-milieu .partage { margin-top: 14px; }

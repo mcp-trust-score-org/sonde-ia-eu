@@ -325,6 +325,23 @@ document.addEventListener("click", (e) => {
   f.focus();
 });
 
+/* ---------- Partager un contenu ----------
+   L'adresse partagée (/a/…, /h/…, /s/…, voir api/partage.js) donne aux réseaux sociaux le bon titre,
+   le bon résumé et la bonne image, puis emmène le lecteur sur la page. */
+function boutonPartager(type, id, titre, quoi) {
+  return `<div class="partage"><button type="button" class="btn-partager" data-partager="/${type}/${encodeURIComponent(id)}" data-titre="${htmlSur(String(titre || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim())}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg>Partager ${quoi}</button></div>`;
+}
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("[data-partager]");
+  if (!b) return;
+  const url = location.origin + b.dataset.partager;
+  const titre = b.dataset.titre || "Iris";
+  if (navigator.share) {
+    try { await navigator.share({ title: titre, url }); return; } catch (x) { if (x && x.name === "AbortError") return; }
+  }
+  try { await navigator.clipboard.writeText(url); toast("Lien copié : collez-le où vous voulez."); }
+  catch (x) { toast(url); }
+});
 function renderArticle(id) {
   const a = ARTICLES[id];
   const el = document.getElementById("article");
@@ -368,6 +385,7 @@ function renderArticle(id) {
       ${pub ? bonReflexe : `<p class="ess-sonde" data-plan="premium"><b>Ce que la sonde a mesuré :</b> ${a.impact.status}.</p>`}
       <button type="button" class="btn-entier" data-mode="long">${ICONE_LIVRE}Lire en entier · ${a.time}</button>
       <p class="ess-note">Votre choix se règle dans la cloche. Il reste sur cet appareil : Iris ne sait rien de vous.</p>
+      ${boutonPartager("a", id, a.title, "l'article")}
     </div>`;
     poserSuite(id);
     return true;
@@ -376,6 +394,7 @@ function renderArticle(id) {
     ? `${bonReflexe}
       ${suivi ? suivi.premium + suivi.standard : ""}
       ${srcHtml}
+      ${boutonPartager("a", id, a.title, "l'article")}
       ${a.audience === "public" ? `<a class="bridge" href="#une"><span>Vous êtes une entreprise ?</span><b>La même dépendance existe chez vos fournisseurs. Voir l'édition pro →</b></a>` : ""}`
     : `<section class="impact impact-${a.impact.level}" data-plan="premium">
         <p class="impact-kicker">Ce que la sonde a mesuré</p>
@@ -391,7 +410,8 @@ function renderArticle(id) {
         <div class="impact-ctas"><button type="button" class="btn btn-yellow" data-set-plan="premium">★ Passer en Pro</button></div>
       </section>`}
       ${suivi ? suivi.premium : ""}
-      ${srcHtml}`;
+      ${srcHtml}
+      ${boutonPartager("a", id, a.title, "l'article")}`;
   el.innerHTML = `
     <div class="art-haut"><a href="${backTo[0]}" class="back">← ${backTo[1]}</a>${bascule}</div>
     <header class="art-head">
@@ -1737,7 +1757,7 @@ function plusLecture(id) {
     if (e) poserFil("#plus-meteo-" + e.id, boite);
   } else {
     const a = (PLUS.et_si || []).find((x) => "etsi-" + x.id === id);
-    boite.innerHTML = a ? etSiComplet(a) : `<p class="muted">Cet article n'existe pas ou n'est plus en ligne.</p>`;
+    boite.innerHTML = a ? etSiComplet(a) + boutonPartager("s", a.id, a.question, "le scénario") : `<p class="muted">Cet article n'existe pas ou n'est plus en ligne.</p>`;
     if (a) poserFil("#plus-etsi-" + a.id, boite);
   }
   window.scrollTo(0, 0);
@@ -1909,6 +1929,7 @@ function paEpisode(ep) {
         <p class="pa-une-chapo">${echap(ep.chapo)}</p>
         ${paLecteur(ep)}
         <p class="pa-mention">Voix générées par IA avec NotebookLM, à partir des sources de l'épisode. Texte et faits vérifiés par Iris.</p>
+        ${boutonPartager("h", ep.id, ep.titre, "l'histoire")}
       </div>
     </section>
     ${ep.credit ? `<p class="pa-credit">${echap(ep.credit)}${/^https:\/\/creativecommons\.org\//.test(ep.credit_url || "") ? ` <a href="${echap(ep.credit_url)}" target="_blank" rel="noopener license">Voir la licence</a>` : ""}</p>` : ""}
