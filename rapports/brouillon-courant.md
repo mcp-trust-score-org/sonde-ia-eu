@@ -1,6 +1,6 @@
 # Les fournisseurs d'IA européens à l'épreuve de DORA
 
-*Brouillon généré automatiquement le 19/12/2026. Période mesurée : 2026-11-19 → 2026-12-19. 1023 appels mesurés, 4 hébergeur(s).*
+*Brouillon généré automatiquement le 19/12/2026. Période mesurée : 2026-11-20 → 2026-12-19. 1014 appels mesurés, 4 hébergeur(s).*
 
 > À relire avant publication. Les chiffres viennent des mesures ; les passages [À COMMENTER] sont à écrire.
 
@@ -16,8 +16,8 @@ Les entités financières européennes doivent surveiller en continu leurs prest
 
 | Hébergeur | Modèle | Disponibilité | Plus longue série d'échecs | Offre mesurée |
 |---|---|---|---|---|
-| OVHcloud AI Endpoints | gpt-oss-120b | 88.46 % | 1 h | anonyme |
-| OVHcloud AI Endpoints | llama-3.3-70b | 97.6 % | 1 h | anonyme |
+| OVHcloud AI Endpoints | gpt-oss-120b | 88.66 % | 1 h | anonyme |
+| OVHcloud AI Endpoints | llama-3.3-70b | 97.58 % | 1 h | anonyme |
 | OVHcloud AI Endpoints | mistral-small-3.2 | 99.43 % | 1 h | anonyme |
 
 [À COMMENTER]
@@ -35,9 +35,9 @@ Portée : ces relevés décrivent l'entrée réseau des API, pas le lieu exact d
 
 ## 3. Les modèles changent-ils sans prévenir ?
 
-- OVHcloud AI Endpoints · gpt-oss-120b : 63 empreintes, 0 alerte(s) de changement
-- OVHcloud AI Endpoints · llama-3.3-70b : 63 empreintes, 0 alerte(s) de changement
-- OVHcloud AI Endpoints · mistral-small-3.2 : 63 empreintes, 37 alerte(s) de changement
+- OVHcloud AI Endpoints · gpt-oss-120b : 64 empreintes, 0 alerte(s) de changement
+- OVHcloud AI Endpoints · llama-3.3-70b : 64 empreintes, 0 alerte(s) de changement
+- OVHcloud AI Endpoints · mistral-small-3.2 : 64 empreintes, 38 alerte(s) de changement
 
 [À COMMENTER]
 
