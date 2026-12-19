@@ -1,6 +1,72 @@
 {
  "une": [
   {
+   "id": "20261219-un-hebergeur-francais-pirate-ses-clients-doivent-c",
+   "rubrique": "une",
+   "date": "2026-12-19",
+   "tag": "Cybersécurité",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cyber.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Un hébergeur français piraté.<br/>Ses clients doivent <mark>changer toutes leurs clés.</mark>",
+   "chapo": "alwaysdata héberge des sites, des bases de données et des e-mails. Un pirate y est resté plus de trente heures et en est reparti avec des mots de passe et des clés. Certaines ouvrent des services qui n'ont rien à voir avec alwaysdata.",
+   "fait": [
+    "L'intrusion commence le 15 décembre, tôt le matin. L'hébergeur la repère trois heures plus tard, mais ne pense avoir neutralisé le pirate que le lendemain, en début d'après-midi. Entre-temps, toutes les données hébergées lui étaient accessibles, ainsi que les coordonnées et les IBAN des clients.",
+    "alwaysdata dit n'avoir constaté aucune copie de sites, de bases de données ou d'e-mails. L'enquête continue. Le nombre de clients touchés et la faille utilisée ne sont pas publics."
+   ],
+   "consequence": [
+    "Le pirate cherchait surtout des « secrets » : les mots de passe et les clés que les applications gardent dans leurs fichiers. L'hébergeur demande de considérer comme compromis tous ceux qui se trouvaient sur ses serveurs, y compris ceux d'autres services. Cela peut concerner un outil de paiement, d'envoi d'e-mails ou d'IA.",
+    "Le premier message public est arrivé plus de vingt-cinq heures après la détection, et le bulletin détaillé le 18 décembre. alwaysdata a renouvelé lui-même ses propres jetons d'accès. Pour tout le reste, c'est à chaque client de le faire, service par service."
+   ],
+   "lien": [
+    "Confier son site à un hébergeur, c'est souvent lui confier aussi les clés du reste. L'attaque touche un prestataire, mais le travail de réparation s'étend à tous ceux qui lui sont reliés. Et les clients qui traitent des données personnelles doivent vérifier s'ils ont, eux aussi, des personnes à prévenir.",
+    "Combien d'entreprises ont une liste à jour des clés qu'elles ont laissées chez leur hébergeur ?"
+   ],
+   "sources": [
+    {
+     "label": "alwaysdata : le bulletin de sécurité du 18 décembre",
+     "url": "https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/"
+    },
+    {
+     "label": "Clubic : l'hébergeur piraté, ses clients appelés à agir",
+     "url": "https://www.clubic.com/actualite-645079-cyberattaque-chez-alwaysdata-l-hebergeur-francais-pirate-mots-de-passe-cles-ssh-et-jetons-api-derobes.html"
+    },
+    {
+     "label": "Cyberattaque.org : la chronologie et ce qu'on ignore encore",
+     "url": "https://www.cyberattaque.org/alwaysdata-lintegralite-des-donnees-hebergees-exposee-apres-une-cyberattaque/"
+    }
+   ],
+   "mini": {
+    "fait": "L'hébergeur français alwaysdata a été piraté : des mots de passe et des clés ont été volés.",
+    "consequence": "Les clients d'alwaysdata doivent renouveler tous leurs accès, y compris ceux d'autres services.",
+    "dependance": "Un hébergeur garde souvent, avec le site, les clés des autres services de ses clients."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Notre sonde n'a pas mesuré cet événement"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-19T10:06:29+00:00"
+  },
+  {
    "id": "20261218-ardian-attaque-son-portail-clients-coupe-les-pirat",
    "rubrique": "une",
    "date": "2026-12-18",
@@ -2177,5 +2243,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-18T08:27:07+00:00"
+ "mis_a_jour": "2026-12-19T10:06:29+00:00"
 }
