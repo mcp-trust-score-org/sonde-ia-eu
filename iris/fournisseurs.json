@@ -1,6 +1,6 @@
 {
  "_regles": "Côté fournisseurs : ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises. Jamais un lancement de produit. Cinq étiquettes : prix, fin (fin de service), donnees, alliance, confiance. date = le jour où le changement s'applique (ou de l'annonce, pour une alliance). Source officielle ou média reconnu, vérifiée par la rédaction. Lu en direct par le site : pas de redéploiement.",
- "mis_a_jour": "2026-12-18",
+ "mis_a_jour": "2026-12-19",
  "annonces": [
   {
    "date": "2027-02-10",
@@ -15,11 +15,23 @@
    }
   },
   {
+   "date": "2027-02-03",
+   "etiquette": "fin",
+   "qui": "Microsoft",
+   "fait": "Sur Azure (Foundry), Microsoft retire le 3 février 2027 plusieurs modèles de Meta (Llama 3.3 70B, Llama 4 Maverick et Llama 4 Scout) et de xAI (Grok 4 et Grok Code Fast 1). Le calendrier n'indique aucun remplaçant.",
+   "pour": "Les entreprises qui utilisent ces modèles par Azure ont six semaines pour les repérer, y compris chez les prestataires, et choisir elles-mêmes un autre modèle ou un autre hébergeur.",
+   "source": {
+    "media": "Microsoft Learn, calendrier des retraits de modèles",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+    "date": "2026-11-24"
+   }
+  },
+  {
    "date": "2027-01-22",
    "etiquette": "fin",
    "qui": "Anthropic",
-   "fait": "Anthropic arrête Claude Opus 4.5 le 22 janvier 2027. Après cette date, les appels à ce modèle échoueront. L'entreprise renvoie vers Claude Opus 5.5. La date vaut aussi sur Microsoft Foundry ; Amazon Bedrock et l'offre gérée par Google ont leur propre calendrier.",
-   "pour": "Il reste un mois pour repérer les outils qui appellent encore ce modèle, y compris chez les prestataires, et tester le remplaçant. Ceux qui passent par Amazon ou Google doivent vérifier la date chez eux.",
+   "fait": "Anthropic arrête Claude Opus 4.5 le 22 janvier 2027. Après cette date, les appels à ce modèle échoueront. L'entreprise renvoie vers Claude Opus 5.5. Selon Anthropic, la date vaut aussi sur Microsoft Foundry, mais le calendrier de Microsoft affiche le 22 février 2027. Amazon Bedrock et l'offre gérée par Google ont leur propre calendrier.",
+   "pour": "Il reste un mois pour repérer les outils qui appellent encore ce modèle, y compris chez les prestataires, et tester le remplaçant. Ceux qui passent par Microsoft ont intérêt à retenir la date la plus proche ; chez Amazon ou Google, la vérifier sur place.",
    "source": {
     "media": "Anthropic, page des arrêts de modèles",
     "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
