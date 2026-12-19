@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-18T10:13:55+00:00",
+ "genere_le": "2026-12-19T03:54:13+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -31,7 +30,7 @@
    "titre": "Cloudflare : Increased HTTP Response Times",
    "type": "incident_amont",
    "debut": "2026-12-17T17:15+00:00",
-   "fin": null,
+   "fin": "2026-12-18T17:12+00:00",
    "gravite": "minor",
    "sources": [
     {
@@ -150,12 +149,15 @@
    "debut": "2026-12-14T08:15+00:00",
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg"
-  },
-  {
-   "titre": "Cloudflare : Elevated R2 error rates in Eastern North America region",
-   "debut": "2026-12-11T16:15+00:00",
-   "raison": "service non utilisé par nos fournisseurs",
-   "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 0,
+  "sans_acteur": 0,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
