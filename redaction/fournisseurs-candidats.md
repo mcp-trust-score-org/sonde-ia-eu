@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-19 à 11:23 UTC.
+Dernier passage : 2026-12-19 à 16:23 UTC.
 
 ## Côté fournisseurs : à valider
 
@@ -24,7 +24,7 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
    ↳ nouveau sur la page : « If you selected Auto-update to default , Azure automatically upgrades your deployment when the listed replacement becomes the default for your deployment type. For provisioned deployments, migrate to the listed replaceme »
    ↳ nouveau sur la page : « 2026-12-16 »
    ↳ déjà dans Côté fournisseurs : Microsoft (2027-02-03). Vérifier s'il y a du nouveau.
-6. 🆕 2026-12-19 · **prix** · Google · Clubic : [Gemini Helium remplace Hydrogen dans l'application Gemini, gratuitement en mode Auto et au même prix pour les développeurs](https://www.clubic.com/actualite-645169-gemini-helium-remplace-hydrogen-application-gemini-mode-auto-meme-prix.html)
+6. 2026-12-19 · **prix** · Google · Clubic : [Gemini Helium remplace Hydrogen dans l'application Gemini, gratuitement en mode Auto et au même prix pour les développeurs](https://www.clubic.com/actualite-645169-gemini-helium-remplace-hydrogen-application-gemini-mode-auto-meme-prix.html)
    ↳ déjà dans Côté fournisseurs : Google (2026-12-15). Vérifier s'il y a du nouveau.
 
 _Pages officielles non lues : Google Gemini · journal des modifications (page vide pour un robot (contenu chargé par JavaScript ?))._
