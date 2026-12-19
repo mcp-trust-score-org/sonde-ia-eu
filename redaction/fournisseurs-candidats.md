@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-19 à 06:24 UTC.
+Dernier passage : 2026-12-19 à 11:23 UTC.
 
 ## Côté fournisseurs : à valider
 
@@ -8,7 +8,7 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
 
 1. 2026-12-16 · **prix** · DeepSeek · ActuIA : [DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé](https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/)
 2. 2026-12-17 · **confiance** · OpenAI · Pixels (Le Monde) : [Tuerie de Tumbler Ridge, au Canada : OpenAI mène une bataille judiciaire pour faire rejeter les poursuites engagées contre la firme aux Etats-Unis](https://www.lemonde.fr/international/article/2026/12/17/tuerie-de-tumbler-ridge-au-canada-openai-mene-une-bataille-judiciaire-pour-faire-rejeter-les-poursuites-engagees-contre-la-firme-aux-etats-unis_6822571_3210.html)
-3. 🆕 2026-12-19 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
+3. 2026-12-19 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
    ↳ nouveau sur la page : « Prebuilt agents Code review agent »
    ↳ nouveau sur la page : « CI diagnosis agent »
    ↳ nouveau sur la page : « Security review agent »
@@ -23,7 +23,9 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
    ↳ nouveau sur la page : « 3 The April 14, 2027 retirement covers all active customer-facing base-model inference offers for these four versions in all applicable Azure public cloud regions. Already-retired Regional Standard deployments remain ret »
    ↳ nouveau sur la page : « If you selected Auto-update to default , Azure automatically upgrades your deployment when the listed replacement becomes the default for your deployment type. For provisioned deployments, migrate to the listed replaceme »
    ↳ nouveau sur la page : « 2026-12-16 »
-   ↳ déjà dans Côté fournisseurs : Microsoft (2027-01-20). Vérifier s'il y a du nouveau.
+   ↳ déjà dans Côté fournisseurs : Microsoft (2027-02-03). Vérifier s'il y a du nouveau.
+6. 🆕 2026-12-19 · **prix** · Google · Clubic : [Gemini Helium remplace Hydrogen dans l'application Gemini, gratuitement en mode Auto et au même prix pour les développeurs](https://www.clubic.com/actualite-645169-gemini-helium-remplace-hydrogen-application-gemini-mode-auto-meme-prix.html)
+   ↳ déjà dans Côté fournisseurs : Google (2026-12-15). Vérifier s'il y a du nouveau.
 
 _Pages officielles non lues : Google Gemini · journal des modifications (page vide pour un robot (contenu chargé par JavaScript ?))._
 
