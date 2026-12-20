@@ -1,6 +1,72 @@
 {
  "une": [
   {
+   "id": "20261220-claude-refusera-une-partie-de-la-recherche-en-ia-s",
+   "rubrique": "une",
+   "date": "2026-12-20",
+   "tag": "IA, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/ia.jpg",
+   "theme": "ia",
+   "time": "4 min",
+   "title": "Claude refusera une partie de la recherche en IA.<br/>Sauf <mark>chez Anthropic.</mark>",
+   "chapo": "Anthropic vend Claude, une IA que des entreprises branchent sur leurs propres outils. L'entreprise annonce que son prochain modèle Opus refusera certains travaux : ceux qui servent à fabriquer d'autres IA du même genre. Ses propres équipes, elles, gardent des outils sans ces limites.",
+   "fait": [
+    "L'annonce date du 18 décembre. Le futur modèle bloquera les travaux sur la préparation des données, l'architecture et l'entraînement de base des grands modèles de langage, quelle que soit leur taille. Les autres usages, comme la finance ou la détection de fraude, ne sont pas visés. Anthropic prévient toutefois que le filtre fera des erreurs.",
+    "L'entreprise invoque la sécurité : une IA qui accélère la recherche en IA pourrait, selon elle, échapper au contrôle. Des critiques, dont le patron d'Epic Games, y voient surtout une façon de gêner les concurrents. Par transparence : cet article a été préparé avec l'aide de Claude, l'IA dont il est question."
+   ],
+   "consequence": [
+    "Le client sera averti du blocage. Dans les applications d'Anthropic, un modèle plus ancien prendra le relais tout seul. Pour les entreprises qui branchent Claude sur leurs propres outils, ce relais ne sera pas automatique : il faudra l'activer.",
+    "Une autre limite, moins visible, existe déjà. Depuis Claude Fable 5.2, sorti en novembre, les nouveaux modèles publics sont entraînés pour progresser moins vite dans ce domaine. Anthropic reconnaît ne pas l'avoir expliqué en détail au lancement. Et en juin, un premier filtre affaiblissait des réponses sans le dire : un mauvais choix, admet l'entreprise."
+   ],
+   "lien": [
+    "Peu d'entreprises fabriquent leur propre modèle de langage. Mais la décision rappelle une règle valable pour toutes : quand une IA est louée, c'est le fournisseur qui fixe la liste des tâches permises, et il peut la changer d'une version à l'autre. Le service n'est pas en panne. Il ne fait simplement plus la même chose.",
+    "Quand un fournisseur d'IA change ce que son outil accepte de faire, qui s'en aperçoit dans l'entreprise, et au bout de combien de temps ?"
+   ],
+   "sources": [
+    {
+     "label": "Anthropic : l'annonce du 18 décembre (en anglais)",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "label": "TechCrunch : sécurité ou gêne pour les concurrents ? (en anglais)",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+     "label": "ActuIA : ce que les freins changent déjà pour les clients",
+     "url": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"
+    }
+   ],
+   "mini": {
+    "fait": "Anthropic annonce que son prochain modèle Opus refusera les travaux de base servant à créer de grands modèles de langage.",
+    "consequence": "Les clients d'Anthropic seront renvoyés vers un modèle plus ancien ; les équipes internes n'ont pas ces limites.",
+    "dependance": "Louer une IA, c'est accepter que le fournisseur décide des tâches permises et change la liste."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Sans objet : ce sujet ne vient pas d'une panne."
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-20T11:33:06+00:00"
+  },
+  {
    "id": "20261219-un-hebergeur-francais-pirate-ses-clients-doivent-c",
    "rubrique": "une",
    "date": "2026-12-19",
@@ -2302,5 +2368,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-19T16:18:41+00:00"
+ "mis_a_jour": "2026-12-20T11:33:06+00:00"
 }
