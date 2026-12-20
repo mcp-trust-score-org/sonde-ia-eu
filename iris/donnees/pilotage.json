@@ -1,37 +1,7 @@
 {
- "genere_le": "2026-12-20T22:51:01+00:00",
+ "genere_le": "2026-12-20T23:01:44+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
-  {
-   "date": "2026-12-07",
-   "aujourdhui": false,
-   "redaction_lancee": true,
-   "lignes": [
-    {
-     "rubrique": "une",
-     "nom": "À la une",
-     "quoi": "Bilan de la semaine",
-     "optionnel": false,
-     "etat": "publié",
-     "titre": "Trois de nos IA sans un raté. OVHcloud a coupé cinq fois."
-    },
-    {
-     "rubrique": "tous_connectes",
-     "nom": "Tous connectés",
-     "quoi": "Sujet du jour + réflexe de la semaine",
-     "optionnel": false,
-     "etat": "non publié",
-     "brouillons": 1
-    },
-    {
-     "rubrique": "et_si",
-     "nom": "Et si… ? (Le Récit de la semaine)",
-     "quoi": "Nouveau « Et si… ? »",
-     "optionnel": false,
-     "etat": "publié"
-    }
-   ]
-  },
   {
    "date": "2026-12-08",
    "aujourdhui": false,
@@ -323,7 +293,7 @@
   },
   {
    "date": "2026-12-20",
-   "aujourdhui": true,
+   "aujourdhui": false,
    "redaction_lancee": true,
    "lignes": [
     {
@@ -352,7 +322,7 @@
   },
   {
    "date": "2026-12-21",
-   "aujourdhui": false,
+   "aujourdhui": true,
    "redaction_lancee": false,
    "lignes": [
     {
@@ -360,14 +330,14 @@
      "nom": "À la une",
      "quoi": "Bilan de la semaine",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour + réflexe de la semaine",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     }
    ]
   },
@@ -475,11 +445,32 @@
      "etat": "à venir"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "aujourdhui": false,
+   "redaction_lancee": false,
+   "lignes": [
+    {
+     "rubrique": "une",
+     "nom": "À la une",
+     "quoi": "À chaud, s'il y a un incident",
+     "optionnel": true,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "meteo_semaine",
+     "nom": "La météo (Le Récit de la semaine)",
+     "quoi": "Météo de la semaine (brouillon du dimanche : relire, puis Publier un brouillon → La météo de la semaine)",
+     "optionnel": false,
+     "etat": "à venir"
+    }
+   ]
   }
  ],
  "sonde": {
   "veille": {
-   "derniere": "2026-12-20T22:50+00:00",
+   "derniere": "2026-12-20T23:01+00:00",
    "etat": "ok",
    "prevue": "toutes les 10 minutes"
   },
@@ -489,13 +480,6 @@
    "prevue": "toutes les heures"
   },
   "jours": [
-   {
-    "date": "2026-12-14",
-    "veille": 168,
-    "veille_prevue": 144,
-    "mesures": 24,
-    "mesures_prevues": 24
-   },
    {
     "date": "2026-12-15",
     "veille": 158,
@@ -537,12 +521,19 @@
     "veille_prevue": 144,
     "mesures": 7,
     "mesures_prevues": 24
+   },
+   {
+    "date": "2026-12-21",
+    "veille": 1,
+    "veille_prevue": 144,
+    "mesures": 0,
+    "mesures_prevues": 24
    }
   ],
   "interruptions": []
  },
  "site": {
-  "donnees_meteo": "2026-12-20T22:50:57+00:00",
+  "donnees_meteo": "2026-12-20T23:01:40+00:00",
   "articles_mis_a_jour": "2026-12-20T17:16:40+00:00",
   "derniers": {
    "une": {
