@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-19T09:49:56+00:00",
+ "genere_le": "2026-12-20T03:54:48+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -25,6 +25,26 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-t5adk43k0vij",
+   "titre": "Cloudflare : PagerDuty Alert Delivery Delays",
+   "type": "incident_amont",
+   "debut": "2026-12-19T14:46+00:00",
+   "fin": "2026-12-19T15:48+00:00",
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij",
+     "titre": "PagerDuty Alert Delivery Delays"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-kd9clyqk8rp5",
    "titre": "Cloudflare : Increased HTTP Response Times",
@@ -108,6 +128,12 @@
  ],
  "angles_morts_sonde": [],
  "ecartes_pages_de_statut": [
+  {
+   "titre": "Cloudflare : Network Performance Issues in São Paulo, Brazil",
+   "debut": "2026-12-19T19:35+00:00",
+   "raison": "localisé hors de nos zones",
+   "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
+  },
   {
    "titre": "Cloudflare : Incorrect geo location for some Cloudflare WARP users",
    "debut": "2026-12-18T07:25+00:00",

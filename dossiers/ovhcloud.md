@@ -1,6 +1,6 @@
 # Dossier de surveillance – OVHcloud AI Endpoints
 
-Période : 2026-11-20 → 2026-12-19 · généré le 2026-12-19 09:49 UTC
+Période : 2026-11-20 → 2026-12-20 · généré le 2026-12-20 03:54 UTC
 
 > Ce dossier rassemble des mesures externes indépendantes. Il aide à documenter la surveillance d'un prestataire TIC ; il ne constitue ni une évaluation des risques de l'entité, ni un audit, ni un avis juridique. Les correspondances réglementaires sont indicatives.
 
@@ -28,22 +28,22 @@ Période : 2026-11-20 → 2026-12-19 · généré le 2026-12-19 09:49 UTC
 
 | Modèle | Appels | Disponibilité | 1er mot médian | 1er mot p95 | Heures avec échec | Plus longue série d'échecs | Offre mesurée |
 |---|---|---|---|---|---|---|---|
-| gpt-oss-120b | 335 | 88.66 % | 782 ms | 1,3 s | 37 | 1 h | anonyme |
-| llama-3.3-70b | 331 | 97.58 % | 708 ms | 1,4 s | 8 | 1 h | anonyme |
-| mistral-small-3.2 | 348 | 99.43 % | 305 ms | 23,0 s | 2 | 1 h | anonyme |
+| gpt-oss-120b | 332 | 88.55 % | 783 ms | 1,3 s | 37 | 1 h | anonyme |
+| llama-3.3-70b | 328 | 97.56 % | 708 ms | 1,3 s | 8 | 1 h | anonyme |
+| mistral-small-3.2 | 345 | 99.42 % | 304 ms | 23,5 s | 2 | 1 h | anonyme |
 
 Les mesures en offre gratuite ou anonyme subissent des limites de débit propres à ces offres : elles ne reflètent pas forcément le service contractuel d'un client payant.
 
 ## 2. Chemin réseau observé
 
-**Constat au 2026-12-19 : Entrées réseau opérées et localisées dans l'UE/EEE**
+**Constat au 2026-12-20 : Entrées réseau opérées et localisées dans l'UE/EEE**
 
 - Toutes les entrées réseau observées sont opérées et localisées dans l'UE/EEE
 
 - Pays des points d'entrée observés : FR
 - Opérateurs réseau : OVHcloud
 - Intermédiaires visibles : aucun
-- Relevés sur la période : 64 · constats distincts : ue_observe
+- Relevés sur la période : 65 · constats distincts : ue_observe
 
 Portée : ce relevé montre l'infrastructure par laquelle les requêtes entrent. Il ne prouve pas à lui seul le lieu de traitement du modèle, à confirmer contractuellement (champ B_02.02.0160).
 
@@ -51,9 +51,9 @@ Portée : ce relevé montre l'infrastructure par laquelle les requêtes entrent.
 
 | Modèle | Empreintes | Similarité avec la référence | Alertes de changement | Changements d'identifiant |
 |---|---|---|---|---|
-| gpt-oss-120b | 64 | référence en cours | 0 | 0 |
-| llama-3.3-70b | 64 | 0.58 | 0 | 0 |
-| mistral-small-3.2 | 64 | 0.73 | 38 | 0 |
+| gpt-oss-120b | 65 | référence en cours | 0 | 0 |
+| llama-3.3-70b | 65 | 0.66 | 0 | 0 |
+| mistral-small-3.2 | 65 | 0.73 | 39 | 0 |
 - 2026-11-21 16:43 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-11-21 17:11 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-11-21 19:49 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
@@ -92,6 +92,7 @@ Portée : ce relevé montre l'infrastructure par laquelle les requêtes entrent.
 - 2026-12-14 04:40 · mistral-small-3.2 : changement probable (similarité 0.71 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-12-14 20:03 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-12-19 09:41 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
+- 2026-12-20 03:46 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 
 ## 4. Substituabilité : alternatives mesurées
 
