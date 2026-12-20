@@ -2647,13 +2647,19 @@ function rendreBarre(d, jour = new Date()) {
   const tampon = x.annonce === "entreprise" ? '<span class="mx-tampon mx-officiel">Officiel</span>'
     : x.annonce === "presse" ? '<span class="mx-tampon mx-presse">Presse</span>' : "";
   const verbe = (x.quitte || []).length ? `passe${x.en_partie ? " en partie" : ""} à` : "signe avec";
-  return `<button type="button" class="mxb-cadre mxb-direct" data-ouvrir-mercato>${image}
+  // Le décor (illustration, fin du soleil, grain, biseau noir) : voir .mxb-direct dans styles.css.
+  // Noms longs (« Samsung Electronics (division DX) », « Son propre modèle, bâti sur… ») : version compacte,
+  // pour que le tampon reste au-dessus de la bande noire. Le cas habituel garde les tailles de la maquette.
+  const long = String(x.entreprise || "").length > 22 || String(x.entreprise || "").length + String(x.pour || "").length > 45;
+  return `<button type="button" class="mxb-cadre mxb-direct${long ? " mxb-long" : ""}" data-ouvrir-mercato>
+      <span class="mxb-soleil" aria-hidden="true"></span><span class="mxb-image" aria-hidden="true"></span><span class="mxb-biseau" aria-hidden="true"></span>
       <span class="mxb-titre">${enDirect ? '<span class="mxb-etiquette"><i aria-hidden="true"></i>En direct</span>'
-        : `<span class="mxb-etiquette mxb-date">Annoncé le ${new Date(dateMouvement(x) + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "short" })}</span>`}<span class="mxb-grand">Le mercato<br/>de l'IA</span>${eclats}</span>
+        : `<span class="mxb-etiquette mxb-date">Annoncé le ${new Date(dateMouvement(x) + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "short" })}</span>`}<span class="mxb-grand"><span>Le mercato</span><span class="mxb-jaune">de l’IA</span></span></span>
       <span class="mxb-trait" aria-hidden="true"></span>
       <span class="mxb-milieu">
         <span class="mxb-petit">${age >= 0 && age <= 2 ? '<span class="mxb-nouveau">Nouveau</span>' : ""}Dernier mouvement</span>
-        <span class="mxb-mouvement"><b>${htmlSur(x.entreprise)}</b> <small>${verbe}</small> <mark>${htmlSur(x.pour).replace(/-/g, "\u2011")}</mark> ${tampon}</span>
+        <span class="mxb-mouvement"><b>${htmlSur(x.entreprise)}</b> <small>${verbe}</small> <mark>${htmlSur(x.pour).replace(/-/g, "\u2011")}</mark></span>
+        ${tampon ? `<span class="mxb-tampon-ligne">${tampon}</span>` : ""}
       </span>
       <span class="mxb-actions"><span class="mxb-bouton">Voir le tableau complet ${FLECHE}</span></span>
     </button>`;

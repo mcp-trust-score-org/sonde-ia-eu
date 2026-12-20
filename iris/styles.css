@@ -2476,3 +2476,70 @@ a.fu-carte:hover .fu-fleche { filter: brightness(.95); transform: translateX(2px
 .btn-partager svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .btn-partager:hover, .btn-partager:focus-visible { background: var(--yellow); color: #0A0A0A; }
 .pa-une-milieu .partage { margin-top: 14px; }
+
+/* ---------- La barre du mercato, version de la semaine (décembre 2026, maquette d'Emmanuelle) ----------
+   Sur ordinateur et tablette, le fond EST la maquette (mercato-bandeau-fond.jpg) : le titre, « Dernier mouvement »,
+   le trait et le bouton sont ceux de l'image, à l'identique. Seuls la date et le dernier mouvement (entreprise,
+   fournisseur, tampon) sont du texte, posés aux positions mesurées sur la maquette (2620 × 862), en % et en cqw.
+   Les textes de l'image restent dans la page pour les lecteurs d'écran (.mxb-lu). Le vendredi ne change pas. */
+.mxb { container-type: inline-size; }
+.mxb-cadre.mxb-direct { display: block; position: relative; aspect-ratio: 2620 / 862; height: auto; min-height: 0; padding: 0; gap: 0; border-radius: 0;
+  background: #F5F1EC url("assets/photos/mercato-bandeau-fond.jpg") center / 100% 100% no-repeat; color: #0A0A0A; text-align: left; }
+button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
+.mxb-direct .mxb-image, .mxb-direct .mxb-soleil, .mxb-direct .mxb-biseau, .mxb-direct .mxb-trait { display: none; }
+.mxb-direct .mxb-grand, .mxb-direct .mxb-petit, .mxb-direct .mxb-actions {
+  position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.mxb-direct .mxb-titre { position: static; transform: none; margin: 0; }
+/* l'étiquette de date : même boîte que la maquette (penchée de 6,5°, bord gauche à 30,2 % / 27 %) */
+.mxb-direct .mxb-etiquette { position: absolute; left: 30.24%; top: 27%; transform: translateY(-50%) rotate(-6.48deg); transform-origin: 0 50%;
+  display: flex; align-items: center; height: 3.98cqw; padding: 0 1.02cqw; margin: 0; box-sizing: border-box; white-space: nowrap;
+  background: #0A0A0A; color: #F6CD46; font-family: var(--f-display); font-style: normal; font-weight: 800; font-size: 2.2cqw; letter-spacing: .015em; }
+.mxb-direct .mxb-etiquette i { width: .8cqw; height: .8cqw; margin-right: .6cqw; }
+/* le dernier mouvement */
+.mxb-direct .mxb-milieu { position: absolute; left: 57.94%; top: 25.4%; width: 21.45%; gap: 0; padding: 0; display: block; }
+.mxb-direct .mxb-mouvement { font-size: 2.94cqw; line-height: 1.1; }
+.mxb-direct .mxb-mouvement b { font-weight: 800; letter-spacing: -.005em; }
+.mxb-direct .mxb-mouvement small { font-size: 2.12cqw; font-family: var(--f-display); font-weight: 600; text-transform: none; }
+.mxb-direct .mxb-mouvement small::after { content: "\A"; white-space: pre; }   /* le fournisseur sur sa propre ligne */
+.mxb-direct .mxb-mouvement mark { display: inline; font-size: 2.1cqw; line-height: 1.38; background: #F6CD46; color: #0A0A0A; padding: .14em .22em;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.mxb-tampon-ligne { display: block; }
+.mxb-direct .mxb-tampon-ligne { margin-top: 1.1cqw; padding-left: 1.3cqw; }
+.mxb-direct .mxb-tampon-ligne .mx-tampon { display: inline-block; font-size: 2cqw; padding: .1em .42em; border-width: .2cqw; letter-spacing: .03em; transform: rotate(-8deg); }
+
+/* noms longs : un peu plus petit, même place */
+.mxb-long .mxb-milieu { top: 24.2%; }
+.mxb-long .mxb-mouvement { font-size: 2.3cqw; }
+.mxb-long .mxb-mouvement small { font-size: 1.8cqw; }
+.mxb-long .mxb-mouvement mark { font-size: 1.82cqw; }
+.mxb-long .mxb-tampon-ligne { margin-top: .8cqw; }
+.mxb-long .mxb-tampon-ligne .mx-tampon { font-size: 1.7cqw; }
+
+/* Téléphone : le haut de la maquette (robot, soleil, titre de l'image) avec la date posée au même endroit ;
+   dessous, le même crème granuleux, le dernier mouvement, le bouton, et la bande noire en biais. */
+@container (max-width: 599px) {
+  .mxb-cadre.mxb-direct { display: block; aspect-ratio: auto; padding: 0 0 15cqw; overflow: hidden; filter: none;
+    background-color: #F5F1EC;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+    background-size: auto; background-position: 0 0; background-repeat: repeat; }
+  /* le haut : 1450 × 700 de la maquette ; la date garde ses mesures, rapportées à cette largeur (× 2620 / 1450) */
+  .mxb-direct .mxb-image { display: block; position: relative; width: 100%; aspect-ratio: 1450 / 700; height: auto; margin: 0;
+    background: url("assets/photos/mercato-bandeau-mobile.jpg") center / 100% 100% no-repeat;
+    -webkit-mask-image: linear-gradient(#000 84%, transparent); mask-image: linear-gradient(#000 84%, transparent); }
+  .mxb-direct .mxb-etiquette { left: 54.64%; top: 16.06cqw; height: 7.19cqw; padding: 0 2.35cqw; font-size: 3.98cqw; }
+  .mxb-direct .mxb-etiquette i { width: 1.4cqw; height: 1.4cqw; margin-right: 1cqw; }
+  .mxb-direct .mxb-petit, .mxb-direct .mxb-actions { position: relative !important; width: auto; height: auto; margin: 0; overflow: visible; clip: auto; white-space: normal; }
+  .mxb-direct .mxb-milieu { position: relative; left: auto; top: auto; z-index: 1; width: auto; padding: 2cqw 5cqw 0; }
+  .mxb-direct .mxb-petit { display: block; font-size: 13px; margin-bottom: 8px; }
+  .mxb-direct .mxb-mouvement { font-size: 25px; line-height: 1.15; }
+  .mxb-direct .mxb-mouvement small { font-size: 18px; }
+  .mxb-direct .mxb-mouvement mark { font-size: 20px; }
+  .mxb-direct .mxb-tampon-ligne { margin-top: 10px; padding-left: 8px; }
+  .mxb-direct .mxb-tampon-ligne .mx-tampon { font-size: 16px; border-width: 3px; }
+  .mxb-direct .mxb-actions { display: block; z-index: 1; padding: 16px 5cqw 0; }
+  .mxb-direct .mxb-bouton { width: 100%; height: auto; min-height: 52px; font-size: 19px; gap: 10px; }
+  .mxb-direct .mxb-bouton svg { width: 22px; height: 22px; }
+  .mxb-direct .mxb-biseau { display: block; position: absolute; inset: auto 0 0 0; height: 30cqw; z-index: 0; pointer-events: none;
+    background: #111 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+    clip-path: polygon(0 100%, 0 78%, 100% 30%, 100% 100%); }
+}
