@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "genere_le": "2026-12-20T09:59:03+00:00",
+ "genere_le": "2026-12-20T03:55:35+00:00",
  "statut": "a_relire",
  "propositions": [
   {
@@ -8,193 +8,217 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
+   "auteur": "Claude (revue du matin)",
    "theme": "ia",
    "image": "assets/photos/ia.jpg",
    "article": {
     "tag": "IA, À chaud",
-    "title": "Anthropic impose de nouvelles <mark>restrictions</mark>. Les chercheurs s’indignent.",
-    "chapo": "Anthropic a annoncé vendredi de nouvelles limites d’utilisation de ses modèles d’IA pour la recherche. Le co‑fondateur Sam McCandlish a prévenu que l’initiative serait « impopulaire ». La réaction sur les réseaux montre à quel point la communauté scientifique dépend de ces outils.",
+    "title": "Claude refusera une partie de la recherche en IA.<br/>Sauf <mark>chez Anthropic.</mark>",
+    "chapo": "Anthropic vend Claude, une IA que des entreprises branchent sur leurs propres outils. L'entreprise annonce que son prochain modèle Opus refusera certains travaux : ceux qui servent à fabriquer d'autres IA du même genre. Ses propres équipes, elles, gardent des outils sans ces limites.",
     "fait": [
-     "Le 19 décembre, Anthropic a communiqué des restrictions sur l’usage de ses modèles pour la recherche en IA.",
-     "Cette annonce, attendue comme impopulaire, a immédiatement suscité des critiques sur les plateformes sociales."
+     "L'annonce date du 18 décembre. Le futur modèle bloquera les travaux sur la préparation des données, l'architecture et l'entraînement de base des grands modèles de langage, quelle que soit leur taille. Les autres usages, comme la finance ou la détection de fraude, ne sont pas visés. Anthropic prévient toutefois que le filtre fera des erreurs.",
+     "L'entreprise invoque la sécurité : une IA qui accélère la recherche en IA pourrait, selon elle, échapper au contrôle. Des critiques, dont le patron d'Epic Games, y voient surtout une façon de gêner les concurrents. Par transparence : cet article a été préparé avec l'aide de Claude, l'IA dont il est question."
     ],
     "consequence": [
-     "Des chercheurs ont dénoncé la mesure, la qualifiant d’obstacle à leurs projets.",
-     "Cette opposition souligne le poids que les fournisseurs d’IA exercent sur l’avancement scientifique."
+     "Le client sera averti du blocage. Dans les applications d'Anthropic, un modèle plus ancien prendra le relais tout seul. Pour les entreprises qui branchent Claude sur leurs propres outils, ce relais ne sera pas automatique : il faudra l'activer.",
+     "Une autre limite, moins visible, existe déjà. Depuis Claude Fable 5.2, sorti en novembre, les nouveaux modèles publics sont entraînés pour progresser moins vite dans ce domaine. Anthropic reconnaît ne pas l'avoir expliqué en détail au lancement. Et en juin, un premier filtre affaiblissait des réponses sans le dire : un mauvais choix, admet l'entreprise."
     ],
     "lien": [
-     "Lorsque l’accès à une technologie clé devient conditionné, les activités de recherche et les développements d’entreprise se retrouvent exposés aux décisions du fournisseur.",
-     "Quel impact ces restrictions auront‑elles sur vos projets d’IA à moyen terme ?"
+     "Peu d'entreprises fabriquent leur propre modèle de langage. Mais la décision rappelle une règle valable pour toutes : quand une IA est louée, c'est le fournisseur qui fixe la liste des tâches permises, et il peut la changer d'une version à l'autre. Le service n'est pas en panne. Il ne fait simplement plus la même chose.",
+     "Quand un fournisseur d'IA change ce que son outil accepte de faire, qui s'en aperçoit dans l'entreprise, et au bout de combien de temps ?"
     ],
     "une_mini": {
-     "fait": "Anthropic a annoncé de nouvelles restrictions d’usage de ses modèles pour la recherche.",
-     "consequence": "Les chercheurs ont critiqué ces limites, jugeant la mesure impopulaire.",
-     "dependance": "Cette décision montre la vulnérabilité des projets IA qui dépendent d’Anthropic."
+     "fait": "Anthropic annonce que son prochain modèle Opus refusera les travaux de base servant à créer de grands modèles de langage.",
+     "consequence": "Les clients d'Anthropic seront renvoyés vers un modèle plus ancien ; les équipes internes n'ont pas ces limites.",
+     "dependance": "Louer une IA, c'est accepter que le fournisseur décide des tâches permises et change la liste."
     },
     "sources": [
      {
-      "label": "TechCrunch (IA) : article du 19 décembre 2026",
+      "label": "Anthropic : l'annonce du 18 décembre (en anglais)",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+     },
+     {
+      "label": "TechCrunch : sécurité ou gêne pour les concurrents ? (en anglais)",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
      },
      {
-      "label": "Numerama : appel au boycott du mathématicien d’Anthropic",
-      "url": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html"
+      "label": "ActuIA : ce que les freins changent déjà pour les clients",
+      "url": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"
      }
     ],
-    "a_verifier": [
-     "Confirmer le libellé exact des restrictions annoncées par Anthropic.",
-     "Vérifier que le texte de Numerama traite bien de la dépendance aux modèles Anthropic."
-    ]
+    "a_verifier": []
    },
    "fiche": {
-    "sujet": "Anthropic",
-    "dependance": "La dépendance croissante des entreprises et de la recherche aux modèles d'IA d'Anthropic rend leurs activités vulnérables aux restrictions imposées par le fournisseur",
+    "sujet": "Conditions d'usage de l'IA",
+    "dependance": "Le fournisseur décide des tâches que son IA accepte",
     "articles_de_presse": [
      {
-      "media": "TechCrunch (IA)",
-      "titre": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "titre": "Anthropic : l'annonce du 18 décembre (en anglais)",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "etat": "lu"
+     },
+     {
+      "titre": "TechCrunch : sécurité ou gêne pour les concurrents ? (en anglais)",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "etat": "lu",
-      "texte": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.”\nHis expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior. (AI engineer Tejas Kumar actually tallied up 374 responses across X, Hacker News, and Reddit; by his count, 291 posts were against Anthropic’s decision and only eight were for it.)\nIn his announcement, McCandlish said that in the next version of Opus — one of Anthropic’s most advanced models — the company “will block research on pretraining, the first stage of building large language models.”\nUsers will be told when their work is blocked, McCandlish said, and they’ll have the option to continue that work using an older model. He also claimed that the company isn’t “blocking all AI research” — so if you’re trying to build financial models or fraud prevention tools, that shouldn’t be blocked, though he acknowledged, “the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training.”\nMcCandlish said that with these blocks, along with previously announced restrictions on the training of Claude Fable, the company is hoping to “keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5” when it comes to AI research.\nWhy is that necessary? McCandlish suggested that AI research could help find “compute multipliers,” which could make an AI model more powerful, “so that it can do the same work with fewer chips.” In his argument, that could lead to the spread of “dangerous models,” accelerate AI development beyond human control, or allow China to catch up in the AI race.\n“I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control,” McCandlish wrote. “I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.”\nHe said Anthropic is taking these steps voluntarily, but that the company would “prefer” that the government pass laws “that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”\nIn many ways, this announcement is in line with Anthropic’s public stance on AI risks and regulation, with CEO Dario Amodei publishing multiple posts about “pacing the frontier” and giving interviews warning of the technology’s dangers. (Saturday Night Live satirized his argument as, “I urge you to urge me to stop.”) The company also recently shared that in a survey of 490,074 Claude and Claude Code users, the biggest request was to develop AI more safely.\nBut this also comes after viral accusations that Anthropic was sabotaging users’ work led a company spokesperson to respond publicly, insisting that Anthropic does not “degrade answers about AI research at serving time.”\nIn his new announcement, McCandlish said that while the company doesn’t “train Claude to sabotage work, hide its abilities, or mislead people,” there are people who “suspect otherwise.” He acknowledged that this is “partly” Anthropic’s fault, because it previously “launched a safeguard that weakened Claude’s responses without telling users when it affected their requests.”\n“We did this so that we could target the safeguard more narrowly and launch more quickly with fewer false positives,” he said. “We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.”\nMcCandlish’s attempts to preemptively respond to criticism do not appear to have done much to assuage critics’ concerns.\nFor example, Epic Games CEO Tim Sweeney, whose company has waged a long legal battle over Apple’s App Store restrictions, wrote that this decision is “absolutely not a safety feature and nobody buys claims that it has anything to do with safety.”\n“When Apple made its products shitty to pump up their revenues and kneecap competition, they got away with it for a decade before everyone wised up to what was really happening,” Sweeney posted. “Anthropic won’t have such a grace period. Everyone knows exactly what you’re doing, right now.”\nAnother commentator on X, Mark Krestchmann, was even more scathing, writing that Anthropic is “rapidly becoming one of the greatest threats to scientific freedom and technological progress in the world.”\nKrestchmann noted that Anthropic is not imposing similar limitations when it uses these models internally: “Recursive self-improvement is apparently a grave existential threat to humanity, unless it’s happening inside Anthropic’s own offices.” (McCandlish tried to defend this distinction by saying, “When our models help us find a compute multiplier, we can guard it, test the models we build with it, and slow down if we need to. When a released model helps someone else find one, we can’t do any of that.”)\nSimilarly, the VC/podcaster/Trump administration official David Sacks (who has long criticized Anthropic as a “woke” AI company) wrote that “the greatest trick Anthropic pulled was defining competition (‘racing’) as a core safety problem.”\n“Once that frame is locked in, every anti-competitive move becomes a safety measure by definition,” Sacks said. “Their monopoly is necessary for your protection.\nAnd on Bluesky, biologist Carl T. Bergstrom wrote that Anthropic’s stance appears to be “obvious anti-competitive activity.”\n“I’ve long suspected that the sudden and extraordinary prophesies of AI-doom from Anthropic and OpenAI are not just the cult of [AI researcher Eliezer] Yudkowsky run amok, but also an attempt to preserve an R&D advantage via governmental regulation,” Bergstrom said. “Anthropic’s most recent announcement does nothing to dispel that view.”\nWhen you purchase through links in our articles, we may earn a small commissio"
+      "etat": "lu"
      },
      {
-      "media": "Numerama",
-      "titre": "Appel au boycott du mathématicien d'Anthropic, 2,3 millions d'hypothèses en biologie à vérifier, course au « Soleil artificiel »",
-      "url": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html",
-      "etat": "lu",
-      "texte": "Zéro publicité, fonctions avancées de lecture, articles résumés par l'I.A, contenus exclusifs et plus encore.\nTout le monde n'a pas les moyens de payer pour l'information. C'est pourquoi nous maintenons notre journalisme ouvert à tous.\nMais si vous le pouvez, voici trois bonnes raisons de soutenir notre travail :\nSi vous croyez en un web gratuit et à une information de qualité accessible au plus grand nombre, rejoignez Numerama+.\nAjoutez Numerama à votre écran d'accueil et restez connectés au futur !\nAnticipez le futur en vous inscrivant gratuitement à ToujoursPlus, la newsletter tech de référence."
-     },
-     {
-      "media": "Hacker News",
-      "titre": "X",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "etat": "texte trop court (article payant ou page protégée ?)",
-      "texte": null
+      "titre": "ActuIA : ce que les freins changent déjà pour les clients",
+      "url": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+      "etat": "lu"
      }
     ],
-    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
-    "sujets": {
-     "sujets_repris_par_la_presse": [
-      {
-       "nom": "Anthropic",
-       "medias": [
-        "Hacker News",
-        "Numerama",
-        "TechCrunch (IA)"
-       ],
-       "articles": [
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-         "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-         "date": "2026-12-19T20:05+00:00",
-         "resume": "Anthropic said, \"We expect this approach to be unpopular.\""
-        },
-        {
-         "media": "Numerama",
-         "titre": "Appel au boycott du mathématicien d’Anthropic, 2,3 millions d’hypothèses en biologie à vérifier, course au « Soleil artificiel » – le récap’ sciences de la semaine",
-         "url": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html",
-         "date": "2026-12-19T18:15+00:00",
-         "resume": "Plus de 300 signataires appellent au boycott des travaux du mathématicien Levent Alpöge, membre d'Anthropic. Anthropic, justement, propose jusqu’à 100 millions de dollars pour vérifier des millions de pistes de recherche en biologie identifiées par Claude. La course au « Soleil artificiel » s'accélère en France et en Chine. C'est le récap' sciences de la semaine sur Numerama !"
-        },
-        {
-         "media": "Hacker News",
-         "titre": "Anthropic is becoming one of the greatest threats to scientific freedom",
-         "url": "https://twitter.com/mark_k/status/2134189805395120497",
-         "date": "2026-12-19T14:06+00:00",
-         "resume": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2423 # Comments: 818"
-        },
-        {
-         "media": "Hacker News",
-         "titre": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-         "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-         "date": "2026-12-19T13:39+00:00",
-         "resume": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 334 # Comments: 216"
-        },
-        {
-         "media": "Numerama",
-         "titre": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses propres laboratoires",
-         "url": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html",
-         "date": "2026-12-19T11:00+00:00",
-         "resume": "Depuis plusieurs semaines, des développeurs soupçonnent Claude de saboter délibérément leurs travaux de recherche en intelligence artificielle. Si Anthropic réfute ces accusations, l’entreprise américaine assume de limiter les capacités de son IA dans ce domaine et entend même aller plus loin avec son prochain modèle."
-        },
-        {
-         "media": "Numerama",
-         "titre": "« Il est temps que j’écrive quelque chose de compréhensible » : visé par un appel au boycott, le mathématicien d’Anthropic qui a démontré l’hypothèse de Riemann s’excuse",
-         "url": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
-         "date": "2026-12-19T09:47+00:00",
-         "resume": "Accusé de publier des démonstrations mathématiques incompréhensibles, Levent Alpöge a présenté ses excuses le 18 décembre. Le chercheur affirme avoir rencontré d’importantes difficultés avec les garde-fous de l’intelligence artificielle de son propre employeur."
-        }
-       ]
-      }
-     ],
-     "deja_en_ligne": [
-      "Un hébergeur français piraté.<br/>Ses clients doivent <mark>changer toutes leurs clés.</mark>",
-      "Ardian attaqué, son portail clients coupé.<br/>Les pirates ont <mark>parlé les premiers.</mark>",
-      "Une intrusion chez Linxo.<br/>Jusqu'à <mark>400 000 clients</mark> potentiellement touchés.",
-      "La loi sur la cybersécurité est votée.<br/>Une attaque devra se signaler <mark>en 24 heures.</mark>",
-      "Des matchs piratés devant la justice.<br/>Un annuaire du web <mark>s'éteint en Belgique.</mark>",
-      "Une panne de nuit chez Microsoft.<br/>En Inde, <mark>plus de 250 vols</mark> annulés.",
-      "L'IA fissure le chiffrement.<br/>La finance doit <mark>changer de serrures</mark>.",
-      "La loi Résilience touche au but.<br/><mark>Plus de 15 000 organisations</mark> concernées."
-     ]
-    }
+    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne."
    },
-   "alertes_charte": [
-    "L'essentiel en 2 min : « La dépendance » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Article non lu (texte trop court (article payant ou page protégée ?)) : https://twitter.com/mark_k/status/2134189805395120497 — vérifier à la main ce qui en vient.",
-    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « intelligence artificielle », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
-   ]
+   "alertes_charte": []
+  },
+  {
+   "rubrique": "tous_connectes",
+   "auteur": "Claude (revue du matin)",
+   "theme": "societe",
+   "image": "assets/photos/societe.jpg",
+   "article": {
+    "tag": "Société · Noël",
+    "title": "Des jouets vus des millions de fois.<br/>Certains <mark>n'existent qu'en vidéo.</mark>",
+    "chapo": "Un chien robot plus vrai que nature, un dessin qui devient sculpture sous un sèche-cheveux. Ces vidéos tournent sur TikTok, Instagram et Facebook. À quelques jours de Noël, l'enseigne JouéClub prévient : elles sont fabriquées par une IA.",
+    "fait": [
+     "Le 17 décembre, JouéClub a publié une alerte. Des publicités vantent des jouets aux pouvoirs exagérés ou inventés, et certaines affichent le logo de l'enseigne, qui n'y est pour rien. Des familles viennent en magasin demander ces jouets.",
+     "JouéClub vend des jouets, et a donc intérêt à défendre ses magasins. Mais le constat n'est pas isolé : en février, Que Choisir avait déjà commandé une peluche de ce genre."
+    ],
+    "consequence": [
+     "La publicité de Que Choisir montrait un chiot qui marche comme un vrai, « fabriqué à Lyon ». Le colis est arrivé de Chine : un petit jouet à piles qui avance, recule et piaille sans s'arrêter.",
+     "Avant, filmer une fausse démonstration demandait du temps et de l'argent. Selon le magazine, l'IA permet de monter en quelques heures un site de vente crédible, avec les animations, les faux avis et les publicités. Les réseaux sociaux se chargent de la diffusion."
+    ],
+    "lien": [
+     "On a longtemps cru une vidéo parce qu'on voyait le produit fonctionner. Ce réflexe ne suffit plus. Et le nombre de vues n'aide pas : il dit que la vidéo a plu, pas que le jouet existe.",
+     "Et vous, le dernier cadeau repéré sur votre fil, l'avez-vous vu ailleurs que dans sa publicité ?"
+    ],
+    "une_mini": {
+     "fait": "JouéClub alerte sur des publicités de jouets fabriquées par IA, vues des millions de fois sur les réseaux sociaux.",
+     "consequence": "Les acheteurs risquent de recevoir un jouet sans rapport avec la vidéo, ou de ne rien recevoir.",
+     "dependance": "Nos achats de Noël dépendent de vidéos que plus rien n'oblige à montrer un vrai produit."
+    },
+    "reflexes_intro": "Trois réflexes avant de payer, et un recours si c'est déjà fait.",
+    "reflexes": [
+     "Cherchez le jouet ailleurs que dans la publicité : sur le site officiel de la marque ou de l'enseigne affichée, ou en magasin. S'il n'y est pas, passez votre chemin.",
+     "Tapez le nom du site ou du jouet avec le mot « arnaque » dans un moteur de recherche, et lisez les mentions légales : nom, adresse, contact. Hors d'Europe, vos droits, comme celui de changer d'avis, ne sont pas garantis.",
+     "Déjà payé, et rien ne vient ou le jouet n'a rien à voir ? Appelez vite votre banque, puis signalez le vendeur sur SignalConso, le site de la répression des fraudes."
+    ],
+    "sources": [
+     {
+      "label": "Clubic : l'alerte de JouéClub et les conseils",
+      "url": "https://www.clubic.com/actualite-645010-joueclub-fausses-publicites-jouets-ia-noel.html"
+     },
+     {
+      "label": "Planet.fr : les réseaux et les marques concernés",
+      "url": "https://www.planet.fr/derniers-achats-de-noel-cette-enseigne-alerte-sur-les-fausses-publicites-generees-par-ia.3000939.817030.html"
+     },
+     {
+      "label": "Que Choisir : la peluche commandée en février",
+      "url": "https://www.quechoisir.org/actualite-chien-en-peluche-video-les-arnaques-dopees-a-l-intelligence-artificielle-debarquent-n174282/"
+     },
+     {
+      "label": "Ministère de l'Économie : acheter en ligne en toute sécurité",
+      "url": "https://www.economie.gouv.fr/particuliers/acheter-en-ligne-en-toute-securite"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "sujet": "Fausses publicités de jouets",
+    "dependance": "On achète sur la foi d'une vidéo",
+    "articles_de_presse": [
+     {
+      "titre": "Clubic : l'alerte de JouéClub et les conseils",
+      "url": "https://www.clubic.com/actualite-645010-joueclub-fausses-publicites-jouets-ia-noel.html",
+      "etat": "lu"
+     },
+     {
+      "titre": "Planet.fr : les réseaux et les marques concernés",
+      "url": "https://www.planet.fr/derniers-achats-de-noel-cette-enseigne-alerte-sur-les-fausses-publicites-generees-par-ia.3000939.817030.html",
+      "etat": "lu"
+     },
+     {
+      "titre": "Que Choisir : la peluche commandée en février",
+      "url": "https://www.quechoisir.org/actualite-chien-en-peluche-video-les-arnaques-dopees-a-l-intelligence-artificielle-debarquent-n174282/",
+      "etat": "lu"
+     },
+     {
+      "titre": "Ministère de l'Économie : acheter en ligne en toute sécurité",
+      "url": "https://www.economie.gouv.fr/particuliers/acheter-en-ligne-en-toute-securite",
+      "etat": "lu"
+     }
+    ]
+   },
+   "alertes_charte": []
   },
   {
    "rubrique": "meteo_semaine",
-   "auteur": "openai/gpt-oss-120b",
+   "auteur": "Claude (revue du matin)",
    "entree": {
     "id": "2026-12-20",
     "publie_le": "2026-12-20",
     "du": "2026-12-14",
     "au": "2026-12-19",
-    "titre": "Bulletin météo du 14‑19 décembre : quelques orages et averses.",
-    "chapo": "Cette semaine, les services cloud ont connu des perturbations ponctuelles. Le tableau montre où les mesures ont échoué et les coupures associées.",
+    "titre": "Trois fournisseurs au beau fixe, OVHcloud dans la brume.",
+    "chapo": "Mistral, Scaleway et IONOS ont répondu à toutes nos mesures du 14 au 19 décembre. Chez OVHcloud, quelques échecs brefs du lundi au jeudi. Mais la brume vient aussi de nous : en fin de semaine, notre sonde n'y voyait presque plus.",
     "temps": [
-     "Le lundi 14 décembre a été marqué par un orage : OVHcloud a enregistré 2 échecs sur 111 mesures et une coupure de 17 h 20 à 17 h 50. Les autres fournisseurs (Mistral, Scaleway, IONOS) étaient en plein soleil avec 168 mesures réussies chacun. Le mardi 15 décembre, une averse a touché OVHcloud (1 échec sur 86 mesures) avec une interruption de 15 h 51 à 16 h 01, tandis que les autres restent ensoleillés.",
-     "Le mercredi 16 décembre a connu une nouvelle averse : OVHcloud a de nouveau 1 échec sur 48 mesures, interrompu de 14 h 10 à 14 h 20, puis une seconde coupure nocturne de 0 h 02 à 0 h 31. Le jeudi 17 décembre, l’orage est revenu : 2 échecs sur 35 mesures, coupure de 23 h 20 à 0 h 01 le lendemain. Le vendredi 18 décembre, le soleil a repris : tous les fournisseurs, y compris OVHcloud (32 mesures), ont fonctionné sans incident."
+     "Mistral, Scaleway et IONOS sont restés au beau fixe : 936 mesures chacun, aucun échec. Pour eux, notre sonde vérifie que la porte du service répond, pas chaque modèle d'IA derrière.",
+     "OVHcloud a connu cinq passages gris. Lundi, deux mesures de suite ont échoué entre 17 h 20 et 17 h 50. Ensuite, un seul échec à chaque fois : mardi vers 15 h 50, mercredi vers 14 h 10, jeudi juste après minuit, puis jeudi vers 23 h 20. Nous ne savons pas combien de temps les deux derniers ont vraiment duré : la mesure réussie suivante n'est venue qu'une demi-heure à quarante minutes plus tard.",
+     "Au total, 6 mesures sur 336 ont échoué chez OVHcloud. Ce total est bien plus petit que la semaine précédente, où nous en avions environ 700. Depuis mercredi, l'accès gratuit qu'utilise notre sonde est refusé la plupart du temps, parce qu'il a atteint sa limite. Ces refus ne sont pas des pannes et nous ne les comptons pas. Samedi, il ne restait que 24 mesures utilisables sur 144. Vendredi et samedi, nous n'avons vu aucun échec, mais nous avons peu regardé : une coupure brève a pu nous échapper."
     ],
     "touche": [
      {
-      "titre": "Cloudflare : Increased HTTP Response Times",
-      "texte": "Temps de réponse HTTP augmentés entre le jeudi 17 à 18 h 15 et le vendredi 18 à 18 h 12.",
+      "titre": "De jeudi à vendredi, des sites plus lents derrière Cloudflare.",
+      "texte": "Du jeudi 17 à 18 h 15 au vendredi 18 à 18 h 12, Cloudflare a signalé des réponses plus lentes dans plusieurs de ses centres de données. Pendant la réparation, certaines pages pouvaient mettre de 2 à 10 secondes à s'afficher. Cloudflare ne dit pas quelles régions étaient concernées. Beaucoup de sites passent par lui sans que leurs visiteurs le sachent.",
       "source": {
-       "label": "Increased HTTP Response Times",
+       "label": "Cloudflare : page de l'incident (en anglais)",
        "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5"
       },
       "marque": "Cloudflare"
      },
      {
-      "titre": "Cloudflare : AI Gateway Meta models returning 503 errors",
-      "texte": "Erreurs 503 sur les modèles AI Gateway entre le mardi 15 à 17 h 23 et le mercredi 16 à 0 h 22.",
+      "titre": "Vendredi, un modèle d'IA en difficulté chez Scaleway.",
+      "texte": "Scaleway a déclaré des erreurs plus fréquentes sur un seul modèle de son catalogue, DeepSeek v4.1 Flash. Le problème était réglé à 17 h 28. Notre sonde ne teste pas ce modèle : elle n'a rien vu.",
       "source": {
-       "label": "AI Gateway Meta models returning 503 errors",
-       "url": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6"
+       "label": "Scaleway : page de l'incident (en anglais)",
+       "url": "https://status.scaleway.com/incidents/51yd1lgghd51"
       },
-      "marque": "Cloudflare"
+      "marque": "Scaleway"
      }
     ],
-    "prevision": "Nous n'avons pas trouvé de maintenance annoncée pour la période.",
-    "geste": "Prévoyez une solution de secours ou un fournisseur alternatif pour les services critiques.",
+    "prevision": "Nous n'avons pas trouvé de maintenance annoncée sur les services d'IA de Mistral, Scaleway et OVHcloud pour les prochains jours.",
+    "geste": "Un accès gratuit peut se fermer sans prévenir quand sa limite est atteinte : c'est arrivé à notre propre sonde cette semaine. Si un de vos outils s'appuie sur une offre gratuite, vérifiez sa limite, et ce qui se passe quand elle est dépassée.",
     "essentiel": [
      {
-      "categorie": "Réseau",
+      "categorie": "IA",
       "icone": "reseau",
-      "texte": "OVHcloud a enregistré 5 coupures sur la semaine, dont deux orages."
+      "texte": "Mistral, Scaleway et IONOS au beau fixe toute la semaine."
+     },
+     {
+      "categorie": "IA",
+      "icone": "ia",
+      "texte": "OVHcloud : cinq passages gris du lundi au jeudi, puis peu de mesures en fin de semaine."
+     },
+     {
+      "categorie": "Réseau",
+      "icone": "services",
+      "texte": "De jeudi à vendredi, des sites plus lents derrière Cloudflare."
+     },
+     {
+      "categorie": "Prévision",
+      "icone": "prevision",
+      "texte": "Pas de maintenance annoncée trouvée."
      }
     ],
     "coup_doeil": [
      {
-      "chiffre": "5",
-      "texte": "coupures chez OVHcloud entre le 14 et le 17 décembre."
+      "chiffre": "3",
+      "texte": "fournisseurs européens d'IA sur 4 suivis, sans aucun échec mesuré"
+     },
+     {
+      "chiffre": "6",
+      "texte": "mesures en échec chez OVHcloud, sur 336"
      }
     ],
     "image": "assets/photos/meteo-semaine.jpg",
@@ -536,27 +560,27 @@
   {
    "titre": "Cloudflare : PagerDuty Alert Delivery Delays",
    "tag_interne": "Aucune anomalie",
-   "score": 8.4
+   "score": 8.9
   },
   {
    "titre": "Cloudflare : Increased HTTP Response Times",
    "tag_interne": "Aucune anomalie",
-   "score": 4.6
+   "score": 5.1
   },
   {
    "titre": "Cloudflare : Cloudflare Workers API Error",
    "tag_interne": "Aucune anomalie",
-   "score": 0.7
+   "score": 1.2
   },
   {
    "titre": "Cloudflare : AI Gateway Meta models returning 503 errors",
    "tag_interne": "Aucune anomalie",
-   "score": 0.5
+   "score": 1.0
   },
   {
    "titre": "Cloudflare : Network Performance Issues in Paris, France",
    "tag_interne": "Aucune anomalie",
-   "score": -3.9
+   "score": -3.4
   }
  ],
  "sources_tendances": {
@@ -566,15 +590,15 @@
   },
   "Presse grand public (flux RSS)": {
    "etat": "ok",
-   "nombre": 152
+   "nombre": 151
   },
   "Détour (flux RSS)": {
    "etat": "ok",
-   "nombre": 246
+   "nombre": 252
   },
   "Thème : IA et travail": {
    "etat": "ok",
-   "nombre": 125
+   "nombre": 129
   },
   "Thème : Risques et conformité": {
    "etat": "ok",
@@ -617,18 +641,7 @@
    "resultat": "ok"
   }
  ],
- "pistes_reflexion": [
-  {
-   "titre": "Deux livres reviennent sur le destin tragique de Corinne Luchaire, actrice et fille du journaliste collaborationniste Jean Luchaire",
-   "url": "https://www.lemonde.fr/livres/article/2026/12/20/deux-livres-reviennent-sur-le-destin-tragique-de-corinne-luchaire-actrice-et-fille-du-journaliste-collaborationniste-jean-luchaire_6823719_3260.html",
-   "media": "Le Monde",
-   "date": "2026-12-20T08:00+00:00",
-   "themes": [
-    "usages",
-    "stratégies"
-   ]
-  }
- ],
+ "pistes_reflexion": [],
  "marches_publics": [],
  "mercato_candidats": [
   {
@@ -1037,10 +1050,17 @@
    ],
    "articles": [
     {
-     "titre": "E.Leclerc confirme une cyberattaque sur sa carte de fidélité, avec noms, adresses, téléphones et dates de naissance de clients exposés",
-     "media": "Clubic",
-     "url": "https://www.clubic.com/actualite-645211-e-leclerc-cyberattaque-carte-fidelite-donnees-clients-exposees.html",
-     "date": "2026-12-20",
+     "titre": "Le site Internet du « Journal du Dimanche » victime d’une cyberattaque depuis plusieurs jours",
+     "media": "20 Minutes",
+     "url": "https://www.20minutes.fr/arts-stars/medias/4271125-20261219-site-internet-journal-dimanche-victime-cyberattaque-depuis-plusieurs-jours",
+     "date": "2026-12-19",
+     "langue": "français"
+    },
+    {
+     "titre": "Neuf mises en examen après la cyberattaque ayant coûté 220 millions d’euros au Crédit mutuel Arkéa",
+     "media": "20 Minutes",
+     "url": "https://www.20minutes.fr/economie/4271114-20261219-neuf-mises-examen-apres-cyberattaque-coute-220-millions-euros-credit-mutuel-arkea",
+     "date": "2026-12-19",
      "langue": "français"
     },
     {
@@ -1111,13 +1131,6 @@
      "media": "ANSSI",
      "url": "https://cyber.gouv.fr/actualites/declaration-anssi-acn/",
      "date": "2026-12-16",
-     "langue": "français"
-    },
-    {
-     "titre": "☕️ [MàJ] Cybersécurité (NIS2) : le projet de loi Résilience définitivement adopté au Parlement",
-     "media": "Next",
-     "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
-     "date": "2026-12-15",
      "langue": "français"
     }
    ]
@@ -1224,13 +1237,6 @@
    ],
    "articles": [
     {
-     "titre": "L'Occitanie veut une IA souveraine pour son administration et noter chaque projet de data center avant de l'aider",
-     "media": "Clubic",
-     "url": "https://www.clubic.com/actualite-645214-ia-l-occitanie-investit-62-millions-d-euros-pour-sa-souverainete-numerique.html",
-     "date": "2026-12-20",
-     "langue": "français"
-    },
-    {
      "titre": "Les habitants n'ont pas eu le droit de laver leur voiture à cause de la sécheresse, quatre gigantesques centres de données doivent pourtant sortir de terre près de chez eux",
      "media": "Les Numériques",
      "url": "https://www.lesnumeriques.com/intelligence-artificielle/les-habitants-n-ont-pas-eu-le-droit-de-laver-leur-voiture-a-cause-de-la-secheresse-quatre-gigantesques-centres-de-donnees-doivent-pourtant-sortir-de-terre-pres-de-chez-eux-n269784.html",
@@ -1241,6 +1247,13 @@
      "titre": "Soupçonnée d'avoir fait passer des puces NVIDIA en Chine, Megaspeed voit sa filiale indonésienne placée sur la liste noire américaine avec 46 autres entités",
      "media": "Clubic",
      "url": "https://www.clubic.com/actualite-645175-megaspeed-filiale-indonesienne-liste-noire-puces-nvidia-chine.html",
+     "date": "2026-12-19",
+     "langue": "français"
+    },
+    {
+     "titre": "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html",
      "date": "2026-12-19",
      "langue": "français"
     },
@@ -1318,22 +1331,15 @@
    ],
    "articles": [
     {
-     "titre": "Un étudiant utilise ChatGPT pour reconstituer 182 documents déchiquetés de l'affaire Epstein en quelques heures, là où le FBI avait échoué en grande partie",
-     "media": "Les Numériques",
-     "url": "https://www.lesnumeriques.com/intelligence-artificielle/un-etudiant-utilise-chatgpt-pour-reconstituer-182-documents-dechiquetes-de-l-affaire-epstein-en-quelques-heures-la-ou-le-fbi-avait-echoue-en-grande-partie-n269860.html",
-     "date": "2026-12-20",
-     "langue": "français"
-    },
-    {
-     "titre": "VRAI OU FAUX. La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
-     "media": "franceinfo Internet",
+     "titre": "La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
+     "media": "franceinfo",
      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/vrai-ou-faux-la-nouvelle-ia-d-openai-peut-elle-deviner-le-code-de-votre-smartphone-en-analysant-les-mouvements-de-vos-doigts_8332197.html",
      "date": "2026-12-19",
      "langue": "français"
     },
     {
      "titre": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
-     "media": "franceinfo Internet",
+     "media": "franceinfo",
      "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html",
      "date": "2026-12-19",
      "langue": "français"
@@ -1570,7 +1576,13 @@
    "dates": "du 2026-12-01 au 2026-12-24",
    "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
    "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
-   "titres_de_presse": [],
+   "titres_de_presse": [
+    {
+     "titre": "À l’approche de Noël, gare aux fausses pubs de jouets générées par intelligence artificielle",
+     "media": "20 Minutes",
+     "url": "https://www.20minutes.fr/high-tech/by-the-web/4271084-20261219-approche-noel-gare-fausses-pubs-jouets-generees-intelligence-artificielle"
+    }
+   ],
    "etudes_du_panier": [
     {
      "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
@@ -1635,6 +1647,44 @@
  "sujets_qui_montent": [
   {
    "mots": [
+    "dollar",
+    "milliard"
+   ],
+   "medias": 6,
+   "titres": 7,
+   "jours": 3,
+   "du": "2026-12-17",
+   "au": "2026-12-19",
+   "deja_traite_le": null,
+   "exemples": [
+    {
+     "media": "Clubic",
+     "titre": "Disney obtient une licence de 20 millions de dollars sur la technologie de Character.AI, la plateforme de chatbots qu'il accusait de nuire aux enfants",
+     "url": "https://www.clubic.com/actualite-645172-disney-licence-20-millions-dollars-technologie-character-ai.html",
+     "jour": "2026-12-19"
+    },
+    {
+     "media": "Pixels (Le Monde)",
+     "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "franceinfo Internet",
+     "titre": "Anthropic publie des pistes de découvertes en biologie et offre 100 millions de dollars pour les tester",
+     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/anthropic-publie-des-pistes-de-decouvertes-en-biologie-et-offre-100-millions-de-dollars-pour-les-tester_8334477.html",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "Next",
+     "titre": "☕️ AppLovin propose 1,5 milliard de dollars pour racheter Criteo",
+     "url": "https://next.ink/brief-article/applovin-propose-15-milliard-de-dollars-pour-racheter-criteo/",
+     "jour": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "mots": [
     "flash",
     "mistral"
    ],
@@ -1645,6 +1695,12 @@
    "au": "2026-12-18",
    "deja_traite_le": null,
    "exemples": [
+    {
+     "media": "Silicon.fr",
+     "titre": "Mistral lance Mistral 5 Nano et Flash, développés avec Nvidia",
+     "url": "https://www.silicon.fr/data-ia-1372/mistral-ai-lance-mistral-5-nano-et-flash-deux-modeles-231261",
+     "jour": "2026-12-18"
+    },
     {
      "media": "Blog du Modérateur",
      "titre": "Mistral lance Mistral 5 Nano et Flash, deux modèles open weight pensés pour les agents",
@@ -1661,50 +1717,6 @@
      "media": "LeMagIT",
      "titre": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
      "url": "https://www.lemagit.fr/actualites/366656112/Avec-Mistral-5-Flash-et-Nano-Mistral-AI-saffiche-en-expert-de-loptimisation-des-LLM",
-     "jour": "2026-12-18"
-    },
-    {
-     "media": "Le Monde Informatique",
-     "titre": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
-     "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
-     "jour": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "mots": [
-    "center",
-    "donnee"
-   ],
-   "medias": 5,
-   "titres": 18,
-   "jours": 4,
-   "du": "2026-12-17",
-   "au": "2026-12-20",
-   "deja_traite_le": null,
-   "exemples": [
-    {
-     "media": "Clubic",
-     "titre": "L'Occitanie veut une IA souveraine pour son administration et noter chaque projet de data center avant de l'aider",
-     "url": "https://www.clubic.com/actualite-645214-ia-l-occitanie-investit-62-millions-d-euros-pour-sa-souverainete-numerique.html",
-     "jour": "2026-12-20"
-    },
-    {
-     "media": "Data Center Dynamics",
-     "titre": "Sponsored: Rethinking the inner workings of the data center",
-     "url": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
-     "jour": "2026-12-19"
-    },
-    {
-     "media": "Data Center Dynamics",
-     "titre": "Unified telemetry strategy for data centers",
-     "url": "https://www.datacenterdynamics.com/en/whitepapers/unified-telemetry-strategy-for-data-centers/",
-     "jour": "2026-12-18"
-    },
-    {
-     "media": "Data Center Dynamics",
-     "titre": "Sponsored: Is your data center site network Ready?",
-     "url": "https://www.datacenterdynamics.com/en/opinions/is-your-data-center-site-network-ready/",
      "jour": "2026-12-18"
     }
    ]
@@ -1748,22 +1760,54 @@
   },
   {
    "mots": [
+    "amende",
+    "tiktok"
+   ],
+   "medias": 5,
+   "titres": 5,
+   "jours": 2,
+   "du": "2026-12-17",
+   "au": "2026-12-18",
+   "deja_traite_le": "2026-12-18",
+   "exemples": [
+    {
+     "media": "franceinfo Internet",
+     "titre": "L'UE inflige une amende de près de 2 milliards d'euros à TikTok",
+     "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-ue-inflige-une-amende-de-pres-de-2-milliards-d-euros-a-tiktok_8335131.html",
+     "jour": "2026-12-18"
+    },
+    {
+     "media": "Le Monde Informatique",
+     "titre": "TikTok écope d'une amende de 1,91 Md€ pour sa conception jugée addictive",
+     "url": "https://www.lemondeinformatique.fr/applications-developpement/tiktok-ecope-de-1-91-md-d-amende-pour-sa-conception-jugee-addictive",
+     "jour": "2026-12-17"
+    },
+    {
+     "media": "Siècle Digital",
+     "titre": "TikTok condamné à une amende de 1,9 milliard d’euros en Europe pour son application jugée trop addictive",
+     "url": "https://siecledigital.fr/2026/12/17/tiktok-condamne-a-une-amende-de-19-milliard-deuros-en-europe-pour-son-application-jugee-trop-addictive/",
+     "jour": "2026-12-17"
+    },
+    {
+     "media": "Pixels (Le Monde)",
+     "titre": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+     "jour": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "mots": [
     "decembre",
     "mobilisation"
    ],
    "medias": 5,
-   "titres": 6,
-   "jours": 4,
+   "titres": 5,
+   "jours": 3,
    "du": "2026-12-17",
-   "au": "2026-12-20",
+   "au": "2026-12-19",
    "deja_traite_le": "2026-12-16",
    "exemples": [
-    {
-     "media": "franceinfo Économie",
-     "titre": "En raison de la mobilisation du 19 décembre, \"les centres-villes ont été désertés par les consommateurs\", regrette la Confédération des commerçants de France",
-     "url": "https://www.franceinfo.fr/economie/commerce/en-raison-de-la-mobilisation-du-19-decembre-les-centres-villes-ont-ete-desertes-par-les-consommateurs-regrette-la-confederation-des-commercants-de-france_8337282.html",
-     "jour": "2026-12-20"
-    },
     {
      "media": "franceinfo",
      "titre": "Comment les autorités comptent-elles sécuriser les centres-villes, les centres commerciaux et les gares lors de la mobilisation du 19 décembre ?",
@@ -1781,81 +1825,50 @@
      "titre": "Comment s'organise la mobilisation du 19 décembre sur les réseaux sociaux ?",
      "url": "https://www.franceinfo.fr/societe/manifestations/comment-s-organise-la-mobilisation-du-19-decembre-sur-les-reseaux-sociaux_8335227.html",
      "jour": "2026-12-18"
+    },
+    {
+     "media": "LeMagIT",
+     "titre": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente",
+     "url": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
+     "jour": "2026-12-18"
     }
    ]
   },
   {
    "mots": [
-    "credit"
+    "quatre",
+    "developpement"
    ],
    "medias": 5,
    "titres": 5,
-   "jours": 4,
-   "du": "2026-12-17",
-   "au": "2026-12-20",
-   "deja_traite_le": "2026-12-17",
-   "exemples": [
-    {
-     "media": "TechEBlog",
-     "titre": "Arduview Puts a See Through OLED Screen Inside a Credit Card-Sized Console",
-     "url": "https://www.techeblog.com/arduview-see-through-transparent-handheld-console/",
-     "jour": "2026-12-20"
-    },
-    {
-     "media": "franceinfo Économie",
-     "titre": "Le gouvernement pourrait geler de nouveaux crédits début 2027 si la situation économique se dégrade, affirme le ministre des Comptes publics",
-     "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027-si-la-situation-economique-se-degrade-affirme-le-ministre-des-comptes-publics_8337216.html",
-     "jour": "2026-12-20"
-    },
-    {
-     "media": "franceinfo",
-     "titre": "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de malfaiteurs et blanchiment aggravé",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html",
-     "jour": "2026-12-19"
-    },
-    {
-     "media": "IT for Business",
-     "titre": "Aldrick Zappellini (Crédit Agricole) : « Pour accélérer, il fallait mutualiser davantage certains actifs technologiques data et IA »",
-     "url": "https://www.itforbusiness.fr/aldrick-zappellini-credit-agricole-societe-ia-111274",
-     "jour": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "mots": [
-    "application",
-    "gemini"
-   ],
-   "medias": 4,
-   "titres": 6,
    "jours": 3,
    "du": "2026-12-17",
    "au": "2026-12-19",
-   "deja_traite_le": "2026-12-12",
+   "deja_traite_le": "2026-12-07",
    "exemples": [
     {
-     "media": "Clubic",
-     "titre": "On a demandé à Gemini si le Père Noël existe, l'application vend la mèche en français sur smartphone",
-     "url": "https://www.clubic.com/actualite-645178-gemini-pere-noel-n-existe-pas-test-francais-smartphone.html",
+     "media": "Les Numériques",
+     "titre": "Les habitants n'ont pas eu le droit de laver leur voiture à cause de la sécheresse, quatre gigantesques centres de données doivent pourtant sortir de terre près de chez eux",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/les-habitants-n-ont-pas-eu-le-droit-de-laver-leur-voiture-a-cause-de-la-secheresse-quatre-gigantesques-centres-de-donnees-doivent-pourtant-sortir-de-terre-pres-de-chez-eux-n269784.html",
      "jour": "2026-12-19"
     },
     {
-     "media": "Clubic",
-     "titre": "Gemini Helium remplace Hydrogen dans l'application Gemini, gratuitement en mode Auto et au même prix pour les développeurs",
-     "url": "https://www.clubic.com/actualite-645169-gemini-helium-remplace-hydrogen-application-gemini-mode-auto-meme-prix.html",
-     "jour": "2026-12-19"
-    },
-    {
-     "media": "Silicon.fr",
-     "titre": "Claude étend la dictée vocale à presque toutes les applications",
-     "url": "https://www.silicon.fr/workspace-1376/claude-etend-la-dictee-vocale-a-presque-toutes-les-applications-231242",
+     "media": "franceinfo",
+     "titre": "Un des \"principaux réseaux\" de trafic de stupéfiants sur le dark web démantelé, quatre personnes mises en examen",
+     "url": "https://www.franceinfo.fr/societe/drogue/un-des-principaux-reseaux-de-trafic-de-stupefiants-sur-le-dark-web-demantele-quatre-personnes-mises-en-examen_8335188.html",
      "jour": "2026-12-18"
     },
     {
-     "media": "Clubic",
-     "titre": "Ne jetez surtout pas votre vieux smartphone Android : cette application gratuite lui donne une seconde vie",
-     "url": "https://www.clubic.com/actualite-643141-ne-jetez-surtout-pas-votre-vieux-smartphone-android-cette-application-gratuite-lui-donne-une-seconde-vie.html",
+     "media": "ActuIA",
+     "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+     "url": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
      "jour": "2026-12-18"
+    },
+    {
+     "media": "Le Monde Informatique",
+     "titre": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+     "jour": "2026-12-17"
     }
    ]
   }
