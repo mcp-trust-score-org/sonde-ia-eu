@@ -1,9 +1,10 @@
 name: Relevés quotidiens
 
+# Réveillée à 4 h 41 (heure de Paris) par cron-job.org (réveil « IRIS · Relevés quotidiens »).
+# Plus d'horaire GitHub ici : il partait avec des heures de retard (vers 11 h) et réécrivait les brouillons du jour,
+# même déjà relus. Secours si cron-job.org ne passe pas : Vercel (iris/api/declencher.js), vers 5 h.
 on:
-  schedule:
-    - cron: "41 3 * * *"   # chaque jour à 3 h 41 UTC (4 h 41 à Paris en hiver) : brouillons prêts au réveil
-  workflow_dispatch: {}
+  workflow_dispatch: {}     # cron-job.org, Vercel, ou le bouton « Run workflow »
 
 permissions:
   contents: write
