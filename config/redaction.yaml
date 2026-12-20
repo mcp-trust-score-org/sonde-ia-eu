@@ -388,3 +388,17 @@ fournisseurs_veille:
     - { nom: "Mistral · journal des modifications", fournisseur: Mistral AI, url: "https://docs.mistral.ai/getting-started/changelog/" }
     - { nom: "Microsoft Azure · retraits de modèles", fournisseur: Microsoft, etiquette: fin, url: "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule" }
     - { nom: "Google Gemini · journal des modifications", fournisseur: Google, url: "https://ai.google.dev/gemini-api/docs/changelog" }
+
+# ---------------------------------------------------------------------------
+# L'annonce du jour (sonde/annonce_du_jour.py, à chaque passage de la veille du mercato) : quand un fournisseur
+# bloque ou limite un usage, change un prix, arrête un service ou touche aux données, un brouillon d'À la une est
+# écrit le jour même et la rédaction est prévenue. Rien n'est publié sans elle.
+# Les blogs marqués `fournisseur` dans mercato_veille (OpenAI, Google) sont suivis aussi.
+# ---------------------------------------------------------------------------
+annonce_du_jour:
+  actif: true
+  max_par_jour: 2               # brouillons par jour, au plus
+  max_lectures: 8               # annonces ouvertes par passage, au plus
+  budget_s: 420                 # 7 minutes d'essais au plus pour le rédacteur
+  pages:
+    - { nom: Anthropic, fournisseur: Anthropic, url: "https://www.anthropic.com/news", motif: "/news/[a-z0-9-]+", langue: anglais, max: 12 }
