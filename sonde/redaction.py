@@ -1229,7 +1229,10 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
     client = client or httpx.Client(timeout=90)
     redacteur = Redacteur(conf.get("redacteur") or {}, charte, client, env, attendre)
     lecture = conf.get("lecture") or {}
-    propositions, reserve_une = _Liste(), []
+    # Un brouillon « annonce du jour » (sonde/annonce_du_jour.py) déjà là survit à un passage tardif ou relancé.
+    avant = _lire(racine / "redaction" / "propositions" / f"{jour.date().isoformat()}.json", {})
+    propositions = _Liste(p for p in avant.get("propositions") or [] if p.get("origine") == "jour_meme")
+    reserve_une = []
     etat = {"jour": jour, "maintenant": maintenant, "propositions": propositions, "reserve_une": reserve_une,
             "tend": tend, "redacteur": redacteur, "racine": racine, "deja": deja, "chemin_deja": chemin_deja}
     propositions.apres_ajout = lambda: enregistrer(etat, "en_cours")
@@ -1363,7 +1366,10 @@ def enregistrer(etat: dict, statut: str) -> dict:
     """Écrit les brouillons tels qu'ils sont. Appelé à chaque étape : un passage coupé laisse quand même
     un fichier qui dit où il s'est arrêté."""
     sortie = {"date": etat["jour"].date().isoformat(), "genere_le": etat["maintenant"].isoformat(timespec="seconds"),
-              "statut": statut, "propositions": etat["propositions"], "reserve_une": etat["reserve_une"],
+              "statut": statut,
+              # L'annonce du jour garde son numéro (celui donné à la rédaction) : elle reste en tête.
+              "propositions": sorted(etat["propositions"], key=lambda p: p.get("origine") != "jour_meme"),
+              "reserve_une": etat["reserve_une"],
               "sources_tendances": etat["tend"].get("sources"), "journal_redacteur": etat["redacteur"].journal,
               "pistes_reflexion": etat.get("pistes") or [], "marches_publics": etat.get("marches") or [],
               "mercato_candidats": etat.get("mercato") or [],
@@ -1407,6 +1413,8 @@ def en_markdown(s: dict) -> str:
         entete = f"## {NOMS[p['rubrique']]}" + (f" · {FORMATS.get(p.get('format'), '')}" if p.get("format") else "")
         if p.get("origine") == "hors_panne":
             entete += " · Sujet du jour (hors panne, repris par la presse)"
+        if p.get("origine") == "jour_meme":
+            entete += " · Annonce du jour (un fournisseur change ses règles)"
         l += [entete, ""]
         meta = [f"Rédigé par : {p['auteur']}"]
         if p.get("tag_interne"):

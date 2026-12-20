@@ -381,6 +381,12 @@ def main(argv: list[str] | None = None) -> int:
                 elif n2:
                     notif["titre"] = f"Veille : {notif['titre'].split(' : ')[-1]} au mercato, {n2['titre'].split(' : ')[-1]} côté fournisseurs"
                     notif["elements"] = (notif.get("elements") or []) + n2["elements"]
+                # Un fournisseur impose quelque chose à ses clients : un brouillon d'À la une tout de suite.
+                from .annonce_du_jour import notification as notif_annonce, preparer as preparer_annonce
+                brouillon = preparer_annonce(conf, RACINE, cf["candidats"], res.get("_articles") or [])
+                if brouillon:
+                    print(f"  → annonce du jour : À la une n° {brouillon['numero']} · {brouillon['titre']}")
+                    notif = notif_annonce(brouillon, notif)
             except Exception as e:   # une veille en panne ne bloque pas celle du mercato
                 print(f"  ⚠ veille de Côté fournisseurs en panne : {type(e).__name__}: {e}")
         (RACINE / "public" / "mercato-notification.json").write_text(json.dumps(notif or {}, ensure_ascii=False), encoding="utf-8")

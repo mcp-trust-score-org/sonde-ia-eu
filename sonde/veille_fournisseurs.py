@@ -30,6 +30,14 @@ import httpx
 from .actualites import ENTETES, _plat
 from .veille_mercato import FOURNISSEURS, HORS_SUJET, PARTENARIAT, RUMEUR, fournisseurs_cites
 
+# Ce qu'un fournisseur bloque, limite ou interdit à ses clients (dans un titre).
+USAGES = (r"\brestrict\w*|\bbrid(e|er|era|ent)\b|\bblock(s|ing)?\b|\bbloqu(e|er|era|ent|eront)\b|\binterdi(t|ra|re|sent)\b|"
+          r"\bprohibit\w*|\bban(s|ning)\b|\blimit(e|er|era|s|ing)\b|\brefus(e|er|era|es|ing)\b|\bsafeguards?\b|\bgarde-fous?\b|"
+          r"\busage polic\w*|\bregles d.usage\b|\bn.autorise\w* plus\b|\bno longer (allow|available|support)\w*|"
+          r"\bcuts? off\b|\bcoupe l.acces\b|\bsupported (countries|regions)\b")
+# Là, c'est le fournisseur qui subit (« ChatGPT bloqué par l'Italie ») : pas un changement imposé à ses clients.
+USAGES_SUBIS = r"\b(bloque|interdit|restreint|blocked|banned|restricted)\w* (par|by|en|in)\b"
+
 # Ce qui change, dans l'ordre où on le cherche (le premier trouvé donne l'étiquette).
 ETIQUETTES = {
     "fin": (r"\bdeprecat\w*|\bretire\w*|\bretirement\b|\bsunset\w*|\bshut(s|ting)? down\b|\bshutdown\b|\bend[- ]of[- ]life\b|"
@@ -48,10 +56,11 @@ ETIQUETTES = {
                   r"\blawsuits?\b|\bsued\b|\bpoursuit\w*|\bamendes?\b|\bfined\b|\bsanction\w*|\bcnil\b|\bcertifi\w*|"
                   r"\bsoc ?2\b|\biso ?27001\b|\bsub-?processors?\b|\bsous-traitants?\b|\bconditions d.utilisation\b|"
                   r"\bterms of (service|use)\b|\bprivacy policy\b|\bpolitique de confidentialite\b|\bcloud act\b"),
+    "usages": USAGES,
     "alliance": PARTENARIAT + (r"|\bacqui(res?|red|sition)\b|\brach[eè]t\w*|\brachat\b|\bmerg\w*|\bfusion\w*|\balliance\b|"
                                r"\bs.allie\w*|\bjoint venture\b"),
 }
-POIDS = {"fin": 3, "prix": 3, "donnees": 3, "confiance": 2, "alliance": 1}
+POIDS = {"fin": 3, "prix": 3, "donnees": 3, "usages": 3, "confiance": 2, "alliance": 1}
 # Un lancement de produit n'est jamais une annonce de Côté fournisseurs (sauf s'il change un prix, arrête un
 # service ou touche aux données : « OpenAI lance… et arrête GPT-5 »).
 LANCEMENT = (r"\blance\w*|\blaunch\w*|\bunveil\w*|\bdevoile\w*|\bintroduc\w*|\bnouveau modele\b|\bnew model\b|"
@@ -167,6 +176,10 @@ def analyser(article: dict) -> dict | None:
         return None
     if re.search(LANCEMENT, titre) and e not in ("fin", "prix", "donnees"):
         return None
+    # Un usage limité : il faut que ce soit le fournisseur qui limite (il est nommé avant le verbe).
+    if e == "usages" and (re.search(USAGES_SUBIS, titre) or not any(
+            re.search(f"(?:{_motifs_fournisseurs()[n]}).{{0,80}}?(?:{USAGES})", titre, re.I) for n in fz)):
+        return None
     # Une alliance, c'est entre deux fournisseurs (OVHcloud × Qwant × Shadow). Un client qui signe avec un
     # fournisseur, c'est le mercato.
     if e == "alliance" and len(fz) < 2:
@@ -182,7 +195,12 @@ def analyser(article: dict) -> dict | None:
 
 
 def deja_publie(c: dict, annonces: dict) -> str | None:
-    """Une annonce déjà dans iris/fournisseurs.json qui parle du même fournisseur avec la même étiquette."""
+    """Une annonce déjà dans iris/fournisseurs.json : même source, ou même fournisseur avec la même étiquette."""
+    for a in annonces.get("annonces") or []:
+        if c.get("url") and (a.get("source") or {}).get("url") == c["url"] and c.get("source") != "page officielle":
+            return f"{a.get('qui')} ({a.get('date')})"
+    if c.get("source") == "annonce officielle":
+        return None                       # une nouvelle annonce du même fournisseur reste une nouvelle
     for a in annonces.get("annonces") or []:
         if a.get("etiquette") != c.get("etiquette"):
             continue
@@ -272,9 +290,18 @@ def veiller(conf: dict, racine: Path, articles: list[dict], client: httpx.Client
                                   "etiquette": p.get("etiquette") or (etiquette_de(" ".join(neuves)) or "fin"),
                                   "fournisseurs": [p.get("fournisseur") or p["nom"]], "lignes": neuves,
                                   "score": 4, "alertes": []})
+        # 2 bis. Les annonces des fournisseurs, ouvertes une par une : le titre ne dit pas toujours ce qui change.
+        if (conf.get("annonce_du_jour") or {}).get("actif"):
+            from .annonce_du_jour import annonces_officielles
+            neuves, pages["_annonces"], e2 = annonces_officielles(client, conf, articles, pages_avant.get("_annonces") or {}, maintenant)
+            etats.update(e2)
+            adresses = {c["url"] for c in neuves}
+            candidats = [c for c in candidats if c["url"] not in adresses] + neuves
+        elif "_annonces" in pages_avant:
+            pages["_annonces"] = pages_avant["_annonces"]
         # Une page modifiée reste signalée 7 jours (le temps que la rédaction la lise).
         for c in avant.get("candidats") or []:
-            if c.get("source") == "page officielle" and c.get("url") not in {x["url"] for x in candidats}:
+            if c.get("source") in ("page officielle", "annonce officielle") and c.get("url") not in {x["url"] for x in candidats}:
                 vu = c.get("vu_le") or c.get("date") or ""
                 try:
                     recent = maintenant - datetime.fromisoformat(vu) < timedelta(days=7)
@@ -336,7 +363,8 @@ def veiller(conf: dict, racine: Path, articles: list[dict], client: httpx.Client
     return sortie
 
 
-NOMS = {"prix": "prix", "fin": "fin de service", "donnees": "données", "alliance": "alliance", "confiance": "confiance"}
+NOMS = {"prix": "prix", "fin": "fin de service", "donnees": "données", "alliance": "alliance", "confiance": "confiance",
+        "usages": "usages limités"}
 
 
 def lignes_candidats(candidats: list[dict]) -> list[str]:
