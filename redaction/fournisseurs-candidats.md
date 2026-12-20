@@ -1,13 +1,13 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-20 à 16:23 UTC.
+Dernier passage : 2026-12-20 à 21:58 UTC.
 
 ## Côté fournisseurs : à valider
 
 _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sans lecture de la source. Jamais un lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Pour en ajouter un, donnez son numéro à Claude. 🆕 = apparu depuis le passage précédent._
 
-1. 🆕 2026-12-19 · **usages limités** · Anthropic · TechCrunch (IA) : [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (en anglais)
-2. 🆕 2026-12-19 · **usages limités** · Anthropic · Unite.AI : [Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus](https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/) (en anglais)
+1. 2026-12-19 · **usages limités** · Anthropic · TechCrunch (IA) : [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (en anglais)
+2. 2026-12-19 · **usages limités** · Anthropic · Unite.AI : [Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus](https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/) (en anglais)
 3. 2026-12-17 · **confiance** · OpenAI · Pixels (Le Monde) : [Tuerie de Tumbler Ridge, au Canada : OpenAI mène une bataille judiciaire pour faire rejeter les poursuites engagées contre la firme aux Etats-Unis](https://www.lemonde.fr/international/article/2026/12/17/tuerie-de-tumbler-ridge-au-canada-openai-mene-une-bataille-judiciaire-pour-faire-rejeter-les-poursuites-engagees-contre-la-firme-aux-etats-unis_6822571_3210.html)
 4. 2026-12-19 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
    ↳ nouveau sur la page : « Prebuilt agents Code review agent »
