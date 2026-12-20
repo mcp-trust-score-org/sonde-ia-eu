@@ -1,7 +1,19 @@
 {
  "_regles": "Côté fournisseurs : ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises. Jamais un lancement de produit. Cinq étiquettes : prix, fin (fin de service), donnees, alliance, confiance. date = le jour où le changement s'applique (ou de l'annonce, pour une alliance). Source officielle ou média reconnu, vérifiée par la rédaction. Lu en direct par le site : pas de redéploiement.",
- "mis_a_jour": "2026-12-19",
+ "mis_a_jour": "2026-12-20",
  "annonces": [
+  {
+   "date": "2027-04-14",
+   "etiquette": "fin",
+   "qui": "Microsoft",
+   "fait": "Sur Azure, Microsoft arrête GPT-4o (versions d'août et de novembre 2024), GPT-4o mini, GPT-4.1 et GPT-4.1 mini le 14 avril 2027, trois mois plus tard que dans l'API d'OpenAI. Exception : la toute première version de GPT-4o, celle de mai 2024, s'arrête sur Azure dès le 14 janvier.",
+   "pour": "Le même modèle n'a pas la même date de fin selon l'endroit où il est loué. Vérifier par où passe chaque outil, et quelle version de GPT-4o il appelle : la plus ancienne n'a plus que quelques semaines.",
+   "source": {
+    "media": "Microsoft Learn, calendrier des retraits de modèles",
+    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+    "date": "2026-12-16"
+   }
+  },
   {
    "date": "2027-02-10",
    "etiquette": "fin",
@@ -96,6 +108,18 @@
     "media": "Cloudflare, blog officiel",
     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
     "date": "2026-12-10"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "etiquette": "confiance",
+   "qui": "Anthropic",
+   "fait": "Anthropic annonce que son prochain modèle Opus refusera les travaux de base sur les grands modèles de langage : données d'entraînement, architecture, optimisation. Le blocage sera signalé au client, qui pourra continuer sur un modèle plus ancien. Les modèles de recherche internes d'Anthropic n'ont pas ces limites.",
+   "pour": "Les équipes qui créent leurs propres modèles de langage avec Claude doivent prévoir un autre outil. Par l'API, le passage automatique à l'ancien modèle n'est pas activé d'office. Les autres usages ne sont pas visés, mais des blocages par erreur sont possibles.",
+   "source": {
+    "media": "Anthropic, annonce officielle",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "date": "2026-12-18"
    }
   },
   {
