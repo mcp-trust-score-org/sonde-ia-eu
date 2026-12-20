@@ -113,6 +113,8 @@ Elles viennent de la banque de photos par catégorie (`iris/assets/photos/`) : l
 - Les pannes et ralentissements des fournisseurs eux-mêmes.
 - Les intermédiaires cachés, par exemple Cloudflare derrière Mistral.
 
+**L'annonce du jour** : quand un fournisseur d'IA impose quelque chose à ses clients (un usage bloqué ou limité, un prix, un arrêt, le sort des données), on le traite **le jour même**. La veille ouvre ses nouvelles annonces, prépare un brouillon d'À la une et prévient la rédaction, qui relit et publie. Jamais pour un lancement de produit.
+
 **Les titres** sont factuels et racontent à distance, avec le contraste entre un fait banal et sa conséquence. Ils n'interpellent pas le lecteur (pas de « vous » dans le titre).
 
 Exemples validés :
