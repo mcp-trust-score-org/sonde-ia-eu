@@ -4,19 +4,19 @@
     "nom": "OVHcloud AI Endpoints",
     "pays": "FR"
   },
-  "genere_le": "2026-12-20T09:56:24+00:00",
+  "genere_le": "2026-12-21T03:54:34+00:00",
   "periode": {
-    "debut": "2026-11-20T17:46:50+00:00",
-    "fin": "2026-12-20T09:56:23+00:00"
+    "debut": "2026-11-21T07:02:00+00:00",
+    "fin": "2026-12-21T03:54:33+00:00"
   },
   "performance": [
     {
       "modele": "gpt-oss-120b",
-      "appels": 329,
-      "disponibilite_pct": 88.45,
-      "ttft_median_ms": 782,
-      "ttft_p95_ms": 1341,
-      "heures_avec_echec": 37,
+      "appels": 332,
+      "disponibilite_pct": 88.25,
+      "ttft_median_ms": 781,
+      "ttft_p95_ms": 1317,
+      "heures_avec_echec": 38,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
         "anonyme"
@@ -24,10 +24,10 @@
     },
     {
       "modele": "llama-3.3-70b",
-      "appels": 325,
-      "disponibilite_pct": 97.54,
-      "ttft_median_ms": 706,
-      "ttft_p95_ms": 1234,
+      "appels": 328,
+      "disponibilite_pct": 97.56,
+      "ttft_median_ms": 703,
+      "ttft_p95_ms": 1213,
       "heures_avec_echec": 8,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -36,10 +36,10 @@
     },
     {
       "modele": "mistral-small-3.2",
-      "appels": 342,
+      "appels": 345,
       "disponibilite_pct": 99.42,
       "ttft_median_ms": 304,
-      "ttft_p95_ms": 23939,
+      "ttft_p95_ms": 23720,
       "heures_avec_echec": 2,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -48,7 +48,7 @@
     }
   ],
   "reseau": {
-    "dernier_releve": "2026-12-20T09:43:31+00:00",
+    "dernier_releve": "2026-12-21T03:41:44+00:00",
     "point_de_mesure": "GitHub Actions (runner hébergé, région non garantie)",
     "verdict": "ue_observe",
     "constats": [
@@ -64,27 +64,27 @@
     "verdicts_sur_periode": [
       "ue_observe"
     ],
-    "releves": 66
+    "releves": 65
   },
   "stabilite": [
     {
       "modele": "gpt-oss-120b",
-      "empreintes": 66,
+      "empreintes": 65,
       "derniere_similarite": null,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "llama-3.3-70b",
-      "empreintes": 66,
-      "derniere_similarite": 0.5799,
+      "empreintes": 65,
+      "derniere_similarite": 0.6611,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "mistral-small-3.2",
-      "empreintes": 66,
-      "derniere_similarite": 0.7273,
+      "empreintes": 65,
+      "derniere_similarite": 0.7125,
       "alertes": [
         {
           "horodatage": "2026-11-21T16:43:28+00:00",
@@ -245,6 +245,10 @@
         {
           "horodatage": "2026-12-20T09:47:52+00:00",
           "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
+        },
+        {
+          "horodatage": "2026-12-21T03:46:02+00:00",
+          "raison": "similarité 0.71 sous la variation normale (médiane 1.00, limite 0.96)"
         }
       ],
       "changements_identifiant": []
@@ -266,10 +270,6 @@
     }
   ],
   "preuves": [
-    {
-      "manifeste": "2026-11-25.json",
-      "ancrage_ots": true
-    },
     {
       "manifeste": "2026-11-26.json",
       "ancrage_ots": true
@@ -384,6 +384,10 @@
     },
     {
       "manifeste": "2026-12-19.json",
+      "ancrage_ots": true
+    },
+    {
+      "manifeste": "2026-12-20-1001.json",
       "ancrage_ots": true
     },
     {
