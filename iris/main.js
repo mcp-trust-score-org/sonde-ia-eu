@@ -2579,12 +2579,18 @@ function rendreLigue(L) {
     <section class="lg-continents lg-tg" aria-label="Le tournoi des géants">
       <div class="tg-tete"><h3 class="tg-titre">Le tournoi<br/><span class="tg-ligne">des géants<span class="tg-trait" aria-hidden="true"></span></span></h3>
         <p class="tg-sous">Qui attire le plus d'entreprises aujourd'hui&nbsp;?</p></div>
-      <div class="lg-score">
-        ${CONT.map((k) => `<div class="lg-eq ${ORIG[k][1]}${moi && moi.genre === "camp" && moi.nom === k ? " lg-eq-moi" : ""}"><span class="tg-nom">${ORIG[k][0]}</span><b>${L.score[k]}</b><small>${moi && moi.genre === "camp" && moi.nom === k ? "<span class=\"lg-eq-mien\">Ma région</span> · " : ""}${L.gagnes[k]} mois gagné${L.gagnes[k] > 1 ? "s" : ""}</small></div>`).join("")}
-      </div>
+      ${carteTournoi(L.score)}
       <div class="tg-recit">${L.recit.filter((x) => !/^Au tournoi/.test(x)).length ? `<p>${L.recit.filter((x) => !/^Au tournoi/.test(x)).join(" ")}</p>` : ""}<button type="button" class="tg-voir" data-onglet="stats">Voir l'évolution →</button></div>
+      <p class="tg-iceberg"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 21 L13 9 L18 14 L23 6 L36 21 Z" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linejoin="round"/><path d="M4 21 H36 L27 30 L20 37 L13 29 Z" fill="#0A0A0A"/></svg><b>La partie visible de l'iceberg.</b><span>Ces mouvements ne reflètent qu'une fraction du marché réel de l'IA en entreprise.</span></p>
     </section>
     <p class="cft-pied lg-pied"><span>Méthode : +3 points par arrivée, −3 par départ. Une entreprise qui choisit plusieurs fournisseurs compte pour chacun. « = » : à égalité de points, d'arrivées et de départs. Les flèches comparent avec le classement du mois d'avant.</span><span>${L.t.length} mouvements en ${L.annee}</span></p>`;
+}
+// Le tournoi des géants en carte : l'image de la direction artistique (assets/tournoi-carte.jpg), sans étiquettes.
+// Les chiffres restent lisibles pour les lecteurs d'écran.
+function carteTournoi(score) {
+  const N = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
+  const dit = Object.entries(N).map(([r, nom]) => `${nom} ${score[r] || 0}`).join(", ");
+  return `<div class="tg-carte"><img src="assets/tournoi-carte.jpg?v=2" width="1045" height="470" alt="Carte : les entreprises attirées par les États-Unis, l'Europe et la Chine (${dit})"/></div>`;
 }
 // Les transferts rangés par mois, du plus récent au plus ancien.
 function journeesMercato(t) {
