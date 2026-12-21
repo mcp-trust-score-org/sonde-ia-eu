@@ -353,6 +353,190 @@
      }
     ]
    }
+  },
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "origine": "hors_panne",
+   "tag_interne": "Non mesuré",
+   "auteur": "Claude (revue du matin)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
+   "article": {
+    "tag": "Suite · Cybersécurité",
+    "title": "Les clés du web deviennent trop courtes.<br/>Chrome en refusera <mark>dès mars 2027.</mark>",
+    "chapo": "Il y a deux semaines, l'ANSSI ne voyait pas de menace immédiate sur le chiffrement. Elle n'en annonce toujours pas, mais elle demande maintenant de rallonger les clés, par précaution. Les navigateurs, eux, ont déjà fixé leurs dates.",
+    "fait": [
+     "Vendredi, l'agence française de cybersécurité a publié un nouvel avis. Les progrès de l'IA dans l'analyse du chiffrement font douter de la solidité de certaines clés très répandues. En attendant une cryptographie conçue pour résister aux ordinateurs quantiques, elle recommande de prendre des clés plus longues. Elle ne décrit aucune attaque réussie.",
+     "Chaque site sécurisé présente un certificat, une sorte de carte d'identité, signé par un organisme reconnu. Une partie de ces organismes signent avec une clé appelée P-256. Windows cessera de leur faire confiance le 23 février, selon Cloudflare. Chrome, Edge et Apple suivront le 15 mars."
+    ],
+    "consequence": [
+     "Passé cette date, un site resté sur l'ancienne chaîne ne sera pas en panne. Mais Chrome affichera un avertissement en pleine page à la place de l'accueil. Pour un visiteur, la différence est mince.",
+     "Beaucoup d'entreprises n'auront rien à faire : Cloudflare, par exemple, remplace lui-même les certificats qu'il gère. Le risque se trouve ailleurs, chez celles qui gèrent elles-mêmes leur certificat. Dans Chrome, les certificats purement internes à une entreprise ne sont pas visés."
+    ],
+    "lien": [
+     "Microsoft dit suivre un avis de la NSA, une agence américaine. Quelques éditeurs de navigateurs et de systèmes, américains eux aussi, fixent la date, et les sites du monde entier doivent s'aligner. L'ANSSI, elle, conseille de faire l'inventaire sans attendre, et de contacter ses prestataires.",
+     "Dans l'entreprise, qui sait dire aujourd'hui par qui chaque certificat a été signé ?"
+    ],
+    "une_mini": {
+     "fait": "L'ANSSI recommande d'allonger les clés de chiffrement, et Chrome refusera certaines anciennes clés dès mars 2027.",
+     "consequence": "Un site resté sur l'ancienne chaîne de certificats affichera un avertissement en pleine page dans Chrome.",
+     "dependance": "Quelques éditeurs de navigateurs décident quels sites restent accessibles sans alerte."
+    },
+    "sources": [
+     {
+      "label": "ANSSI : courbes elliptiques et transition post-quantique, avis du 18 décembre",
+      "url": "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/"
+     },
+     {
+      "label": "Google : ce qui change dans Chrome (en anglais)",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+     },
+     {
+      "label": "Microsoft : ce qui change dans Edge (en anglais)",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/"
+     },
+     {
+      "label": "Cloudflare : le calendrier et les certificats remplacés (en anglais)",
+      "url": "https://blog.cloudflare.com/pq-your-domain/"
+     },
+     {
+      "label": "Le Monde Informatique : l'ANSSI recommande de renforcer RSA et ECC",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "sujet": "Clés et certificats du web",
+    "dependance": "Quelques éditeurs de navigateurs décident quels sites restent accessibles sans alerte.",
+    "articles_de_presse": [
+     {
+      "titre": "ANSSI : courbes elliptiques et transition post-quantique, avis du 18 décembre",
+      "url": "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/",
+      "etat": "lu"
+     },
+     {
+      "titre": "Google : ce qui change dans Chrome (en anglais)",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "etat": "lu"
+     },
+     {
+      "titre": "Microsoft : ce qui change dans Edge (en anglais)",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+      "etat": "lu"
+     },
+     {
+      "titre": "Cloudflare : le calendrier et les certificats remplacés (en anglais)",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "etat": "lu"
+     },
+     {
+      "titre": "Le Monde Informatique : l'ANSSI recommande de renforcer RSA et ECC",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+      "etat": "lu"
+     }
+    ]
+   },
+   "alertes_charte": []
+  },
+  {
+   "rubrique": "tous_connectes",
+   "auteur": "Claude (revue du matin)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
+   "article": {
+    "tag": "Cybersécurité · Noël",
+    "title": "La poste belge piratée avant Noël.<br/>Des colis prêts, <mark>mais sans étiquette.</mark>",
+    "chapo": "Tout le week-end, les facteurs ont roulé et les colis déjà partis sont arrivés. Pourtant, des centaines de boutiques en ligne belges ne pouvaient plus rien envoyer par la poste. Il leur manquait un simple autocollant.",
+    "fait": [
+     "Vendredi soir, bpost, la poste belge, constate que des inconnus sont entrés dans une partie de ses systèmes. Un outil cesse de répondre : Shipping Manager, avec lequel des petits et moyens commerçants impriment les étiquettes de leurs colis.",
+     "Lundi, le service revient peu à peu. Les bureaux de poste et les points colis peuvent de nouveau imprimer, et une partie des boutiques en ligne aussi. Les autres attendent encore. Ce week-end, bpost disait ne pas savoir si des données personnelles avaient été volées."
+    ],
+    "consequence": [
+     "Selon bpost, un quart de ses colis était touché, au moment où il en traite plus d'un demi-million par jour. L'entreprise se veut rassurante : un colis qui a déjà son code de suivi devrait, en principe, arriver à temps pour Noël.",
+     "Sans étiquette, une boutique ne peut pas confier son paquet à bpost. Il peut être emballé, payé, posé près de la porte : il ne part pas."
+    ],
+    "lien": [
+     "On imagine un colis en retard coincé dans un camion ou un entrepôt. Ici, tout ce qui se voit fonctionne. C'est un logiciel, que les clients ne connaissent pas, qui décide si le cadeau part ou non.",
+     "Et vous, si votre dernier colis n'arrive pas, avez-vous une idée pour le 24 au soir ?"
+    ],
+    "une_mini": {
+     "fait": "La poste belge, bpost, a été piratée : des centaines de boutiques en ligne n'ont pas pu imprimer leurs étiquettes.",
+     "consequence": "Un quart des colis de bpost était touché, selon l'entreprise ; le service revient peu à peu depuis lundi.",
+     "dependance": "Nos cadeaux commandés en ligne dépendent d'un logiciel d'étiquettes que personne ne voit."
+    },
+    "reflexes_intro": "Vous attendez un colis, de Belgique ou d'ailleurs ?",
+    "reflexes": [
+     "Regardez le suivi de près. Un numéro peut exister avant que le colis ait quitté le vendeur. Si aucune prise en charge n'apparaît, écrivez à la boutique et demandez si un autre transporteur est possible.",
+     "Pour le cadeau qui compte vraiment, prévoyez une solution de secours : un retrait en magasin, une carte cadeau, ou une jolie enveloppe avec la photo de ce qui va arriver.",
+     "Un SMS parle d'un colis bloqué et demande quelques euros ? Ne cliquez pas. Allez vous-même sur le site du transporteur et tapez votre numéro de suivi. En France, transférez le SMS au 33700, c'est gratuit."
+    ],
+    "sources": [
+     {
+      "label": "L'Avenir : les services progressivement rétablis, lundi 21 décembre",
+      "url": "https://www.lavenir.net/actu/belgique/2026/12/21/cyberattaque-chez-bpost-les-services-de-bpost-progressivement-retablis-IYXIBAGXGZB2HAO3SRDOSJDYJU/"
+     },
+     {
+      "label": "RTBF : le point de dimanche soir",
+      "url": "https://www.rtbf.be/article/cyberattaque-chez-bpost-pas-encore-de-vue-claire-sur-la-fin-des-problemes-11833125"
+     },
+     {
+      "label": "RTBF : les services touchés et la question des données",
+      "url": "https://www.rtbf.be/article/une-attaque-informatique-perturbe-les-services-en-ligne-de-bpost-11832707"
+     },
+     {
+      "label": "BX1 : pas encore de retour à la normale",
+      "url": "https://bx1.be/categories/news/bpost-touche-par-une-cyberattaque-pas-encore-de-retour-a-la-normale/"
+     },
+     {
+      "label": "iPhonote : les conseils pour les colis de Noël",
+      "url": "https://www.iphonote.com/actu/391641/bpost-cyberattaque-colis-noel"
+     },
+     {
+      "label": "Ministère de l'Économie : reconnaître un faux SMS de livraison",
+      "url": "https://www.economie.gouv.fr/particuliers/numerique-et-cybersecurite/smishing-comment-reagir-face-aux-sms-frauduleux-de-livraison-de-colis"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "sujet": "Piratage de bpost",
+    "dependance": "Nos cadeaux commandés en ligne dépendent d'un logiciel d'étiquettes que personne ne voit.",
+    "articles_de_presse": [
+     {
+      "titre": "L'Avenir : les services progressivement rétablis, lundi 21 décembre",
+      "url": "https://www.lavenir.net/actu/belgique/2026/12/21/cyberattaque-chez-bpost-les-services-de-bpost-progressivement-retablis-IYXIBAGXGZB2HAO3SRDOSJDYJU/",
+      "etat": "lu"
+     },
+     {
+      "titre": "RTBF : le point de dimanche soir",
+      "url": "https://www.rtbf.be/article/cyberattaque-chez-bpost-pas-encore-de-vue-claire-sur-la-fin-des-problemes-11833125",
+      "etat": "lu"
+     },
+     {
+      "titre": "RTBF : les services touchés et la question des données",
+      "url": "https://www.rtbf.be/article/une-attaque-informatique-perturbe-les-services-en-ligne-de-bpost-11832707",
+      "etat": "lu"
+     },
+     {
+      "titre": "BX1 : pas encore de retour à la normale",
+      "url": "https://bx1.be/categories/news/bpost-touche-par-une-cyberattaque-pas-encore-de-retour-a-la-normale/",
+      "etat": "lu"
+     },
+     {
+      "titre": "iPhonote : les conseils pour les colis de Noël",
+      "url": "https://www.iphonote.com/actu/391641/bpost-cyberattaque-colis-noel",
+      "etat": "lu"
+     },
+     {
+      "titre": "Ministère de l'Économie : reconnaître un faux SMS de livraison",
+      "url": "https://www.economie.gouv.fr/particuliers/numerique-et-cybersecurite/smishing-comment-reagir-face-aux-sms-frauduleux-de-livraison-de-colis",
+      "etat": "lu"
+     }
+    ]
+   },
+   "alertes_charte": []
   }
  ],
  "reserve_une": [
