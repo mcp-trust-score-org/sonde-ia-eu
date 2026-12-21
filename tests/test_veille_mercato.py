@@ -98,7 +98,7 @@ def test_veiller(tmp_path):
     assert notification(s) is None                       # premier passage : on ne prévient pas pour le stock
     n = notification(s2)
     assert n["action"] == "signaler" and n["titre"] == "Mercato : un candidat à vérifier" and "Orange" in n["texte"]
-    assert n["url"] == "/pilotage.html#veille" and n["elements"][0]["url"].endswith("orange")   # rangé dans la boîte Veille
+    assert n["url"] == "/pilotage.html#notifications" and n["silencieux"] and n["elements"][0]["url"].endswith("orange")   # rangé dans la boîte Veille
 
     # La rédaction écarte la SNCF et retient Orange dans le pilotage : la SNCF disparaît, Orange passe en tête.
     (tmp_path / "public" / "mercato-boite.json").write_text(json.dumps({"boite": [
