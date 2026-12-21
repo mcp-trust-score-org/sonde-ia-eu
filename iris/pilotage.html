@@ -106,7 +106,7 @@
   <div class="cle" id="rappels" style="margin-top:12px"></div>
 
   <h2 id="rythme">Rythme de publication</h2>
-  <p class="aide">Les rendez-vous promis aux lecteurs. Ceux qui dépendent de vous passent en orange dix jours avant (un jour pour les rendez-vous de la semaine), en rouge s'ils sont manqués. Le reste tourne tout seul.</p>
+  <p class="aide">Les rendez-vous promis aux lecteurs. Chaque jour, le lecteur gratuit a environ 20 minutes : l'À la une et le Tous connectés le matin, un lien du Détour l'après-midi, et le fil d'Iris. Un rendez-vous du jour passe en orange tant qu'il n'est pas publié, en rouge s'il a été manqué la veille ; les rendez-vous de la semaine et du mois passent en orange quelques jours avant. Le reste tourne tout seul.</p>
   <table id="rythme-table"><thead><tr><th>Rendez-vous</th><th>Qui</th><th>Prochain</th><th>Dernière publication</th><th>État</th></tr></thead><tbody><tr><td class="muted" colspan="5">Chargement…</td></tr></tbody></table>
 
   <h2 id="fils">Le fil d'Iris</h2>
@@ -244,15 +244,26 @@ function rythme(p) {
   const sem = (w, sens) => { const x = new Date(ajd); x.setDate(x.getDate() + (sens > 0 ? (w - x.getDay() + 7) % 7 : -((x.getDay() - w + 7) % 7))); return x; };
   const date = (iso) => (iso ? new Date(String(iso).length === 10 ? iso + "T12:00:00" : iso) : null);
   const court = (x) => x.toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" });
+  const hier = new Date(ajd); hier.setDate(hier.getDate() - 1);
+  // Rythme quotidien (21/12/2026) : 2 articles le matin + 1 lien du Détour l'après-midi, environ 20 min de lecture gratuite.
   const RDV = [
+    { nom: "À la une", qui: "Revue du matin (6 h 13), vous publiez", quand: "chaque jour, le matin", prochain: ajd, precedent: hier, dernier: date((d.une || {}).publie_le), prep: 0, depuis: "2026-12-22" },
+    { nom: "Tous connectés", qui: "Revue du matin (6 h 13), vous publiez", quand: "chaque jour, le matin", prochain: ajd, precedent: hier, dernier: date((d.tous_connectes || {}).publie_le), prep: 0, depuis: "2026-12-22" },
+    { nom: "Le Détour", qui: "Tâche de 14 h 30, vous publiez", quand: "chaque jour, l'après-midi · 1 lien", prochain: ajd, precedent: hier, dernier: date((d.detour || {}).publie_le), prep: 0, depuis: "2026-12-22" },
+    { nom: "Sujet fort du soir", qui: "Revue du soir (17 h 52)", quand: "seulement s'il y en a un", prochain: ajd, auto: "vous êtes prévenue" },
     { nom: "Un scénario à explorer", qui: "Vous", quand: "le 1er du mois", prochain: mois(1, 1), precedent: mois(1, -1), dernier: date((ip.et_si || {}).publie_le), prep: 10 },
-    { nom: "Une histoire à écouter", qui: "Vous", quand: "le 15 du mois", prochain: mois(15, 1), precedent: mois(15, -1), dernier: null, prep: 10, passe: true },
-    { nom: "Tous connectés", qui: "La veille prépare, vous validez", quand: "chaque mardi", prochain: sem(2, 1), precedent: sem(2, -1), dernier: date((d.tous_connectes || {}).publie_le), prep: 1 },
-    { nom: "Le Détour", qui: "Vous", quand: "chaque mercredi", prochain: sem(3, 1), precedent: sem(3, -1), dernier: date((d.detour || {}).publie_le), prep: 1 },
+    { nom: "Une histoire à écouter", qui: "Vous (fiche préparée ici, podcast NotebookLM)", quand: "chaque mercredi", prochain: sem(3, 1), precedent: sem(3, -1), dernier: null, prep: 7, passe: true, depuis: "2027-01-06" },
     { nom: "Point mercato", qui: "Automatique, votre feu vert", quand: "chaque vendredi", prochain: sem(5, 1), auto: "feu vert dans Notifications" },
     { nom: "Bilan de la semaine", qui: "Automatique", quand: "chaque dimanche", prochain: sem(0, 1), precedent: sem(0, -1), dernier: date((ip.meteo || {}).publie_le), auto: "automatique" },
     { nom: "La Ligue IA", qui: "Automatique", quand: "le 1er du mois", prochain: mois(1, 1), auto: "automatique" },
   ];
+  // Un rendez-vous qui démarre plus tard (« depuis ») : pas de retard avant, et le premier rendez-vous est cette date.
+  RDV.forEach((r) => {
+    if (!r.depuis) return;
+    const debut = date(r.depuis);
+    if (r.precedent && jj(r.precedent) < jj(debut)) r.precedent = null;
+    if (jj(r.prochain) < jj(debut)) r.prochain = debut;
+  });
   const dessiner = () => {
     const alertes = [];
     const lignes = RDV.map((r) => {
