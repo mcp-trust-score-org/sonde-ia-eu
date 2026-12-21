@@ -273,542 +273,86 @@
      }
     ]
    },
-   "alertes_charte": [],
-   "statut": "publie",
-   "publie_le": "2026-12-21T08:33:47+00:00"
+   "alertes_charte": []
   },
   {
    "rubrique": "tous_connectes",
-   "auteur": "fiche",
-   "article": {},
+   "auteur": "Claude (revue du matin)",
+   "theme": "ia",
+   "image": "assets/photos/ia.jpg",
+   "article": {
+    "tag": "IA",
+    "title": "Un pouce filmé, l'écran caché.<br/>Une IA devine <mark>le code du téléphone.</mark>",
+    "chapo": "On cache l'écran pour taper son code. Mais le pouce, lui, reste visible. Un test récent montre qu'une IA peut s'en servir pour retrouver le code, sans jamais voir l'écran.",
+    "fait": [
+     "DesignArena, une plateforme qui compare les modèles d'IA, a filmé de dos des personnes en train de déverrouiller un iPhone, l'écran invisible. Elle a montré ces cinq courtes vidéos à GPT-6.3 Astra, la nouvelle IA d'OpenAI, en lui demandant les codes les plus probables.",
+     "Dans quatre cas sur cinq, le bon code figurait parmi ses dix premières propositions. Les vidéos avaient été tournées avec la caméra d'un ordinateur portable."
+    ],
+    "consequence": [
+     "Le test reste petit, et il ne portait que sur des codes à quatre chiffres. Il ne prouve pas qu'une IA devine n'importe quel code, dans la rue, à tous les coups. Deviner le code ne suffit pas non plus : il faut encore avoir le téléphone en main.",
+     "Mais le geste n'a plus besoin d'être vu de près par quelqu'un. Une simple vidéo, prise dans un transport ou pendant un appel en visio, pourrait suffire à une machine pour faire le travail."
+    ],
+    "lien": [
+     "Notre téléphone garde nos photos, nos messages et l'accès à notre banque, et une bonne partie de cette protection tient à un code court. Cacher l'écran était le bon réflexe. Il protège moins qu'on ne le croyait.",
+     "Et vous, combien de fois par jour tapez-vous votre code devant les autres ?"
+    ],
+    "une_mini": {
+     "fait": "Une IA d'OpenAI a retrouvé des codes de téléphone en regardant seulement le pouce, écran caché.",
+     "consequence": "Le test de DesignArena est petit, mais une simple vidéo peut aider à deviner un code court.",
+     "dependance": "Un code de quatre chiffres protège photos, messages et banque, et un geste filmé peut le trahir."
+    },
+    "reflexes_intro": "Trois réflexes, à faire tout de suite.",
+    "reflexes": [
+     "Passez à un code plus long. Sur iPhone : Réglages, « Face ID et code », « Changer le code », puis « Options de code ». Six chiffres, c'est le minimum ; un code avec des lettres, c'est mieux. Sur Android, regardez dans les réglages de sécurité.",
+     "En public, déverrouillez plutôt avec le visage ou l'empreinte. Le code ne sert alors qu'en secours, et on le tape moins souvent devant les autres.",
+     "Quand vous devez taper le code, couvrez votre main, pas seulement l'écran, surtout si quelqu'un filme ou si une caméra est tournée vers vous."
+    ],
+    "sources": [
+     {
+      "label": "Next : l'IA d'OpenAI devine les codes des iPhone",
+      "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/"
+     },
+     {
+      "label": "The Register : le détail du test et ses limites (en anglais)",
+      "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+     },
+     {
+      "label": "DesignArena : la publication d'origine (en anglais)",
+      "url": "https://x.com/Intelligence_ai/status/2132995321836052915"
+     },
+     {
+      "label": "Apple : choisir un code plus sûr",
+      "url": "https://support.apple.com/fr-afri/guide/personal-safety/ipsd0a253dd5/web"
+     }
+    ],
+    "a_verifier": []
+   },
+   "alertes_charte": [],
    "fiche": {
-    "tendances_wikipedia": [
+    "sujet": "Code de téléphone deviné par une IA",
+    "articles_de_presse": [
      {
-      "sujet": "William Sheller",
-      "langue": "fr",
-      "rang_wikipedia": 1,
-      "page": "https://fr.wikipedia.org/wiki/William_Sheller",
-      "titres_de_presse": []
+      "titre": "Next : l'IA d'OpenAI devine les codes des iPhone",
+      "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
+      "etat": "lu"
      },
      {
-      "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
-      "langue": "fr",
-      "rang_wikipedia": 2,
-      "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-      "titres_de_presse": []
+      "titre": "The Register : le détail du test et ses limites (en anglais)",
+      "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+      "etat": "lu"
      },
      {
-      "sujet": "Geneviève Bujold",
-      "langue": "fr",
-      "rang_wikipedia": 3,
-      "page": "https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_Bujold",
-      "titres_de_presse": [
-       {
-        "titre": "Geneviève Bujold, la légende du cinéma canadien révélée par \"La Guerre est finie\" et \"Anne des mille jours\", est morte à 84 ans",
-        "media": "franceinfo Culture",
-        "url": "https://www.franceinfo.fr/culture/cinema/genevieve-bujold-la-legende-du-cinema-canadien-revelee-par-la-guerre-est-finie-et-anne-des-mille-jours-est-morte-a-84-ans_8336922.html"
-       }
-      ]
+      "titre": "DesignArena : la publication d'origine (en anglais)",
+      "url": "https://x.com/Intelligence_ai/status/2132995321836052915",
+      "etat": "lu"
      },
      {
-      "sujet": "La Saint-Pierre de Milizac",
-      "langue": "fr",
-      "rang_wikipedia": 4,
-      "page": "https://fr.wikipedia.org/wiki/La_Saint-Pierre_de_Milizac",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "General Sherman (arbre)",
-      "langue": "fr",
-      "rang_wikipedia": 5,
-      "page": "https://fr.wikipedia.org/wiki/General_Sherman_%28arbre%29",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "David Lisnard",
-      "langue": "fr",
-      "rang_wikipedia": 6,
-      "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Richard Kolinka",
-      "langue": "fr",
-      "rang_wikipedia": 7,
-      "page": "https://fr.wikipedia.org/wiki/Richard_Kolinka",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Adkin",
-      "langue": "fr",
-      "rang_wikipedia": 8,
-      "page": "https://fr.wikipedia.org/wiki/Adkin",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Ginette Kolinka",
-      "langue": "fr",
-      "rang_wikipedia": 9,
-      "page": "https://fr.wikipedia.org/wiki/Ginette_Kolinka",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "JonBenét Ramsey",
-      "langue": "fr",
-      "rang_wikipedia": 10,
-      "page": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Avengers: Doomsday",
-      "langue": "fr",
-      "rang_wikipedia": 11,
-      "page": "https://fr.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Sarah Knafo",
-      "langue": "fr",
-      "rang_wikipedia": 12,
-      "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "N'oubliez pas les paroles !",
-      "langue": "fr",
-      "rang_wikipedia": 13,
-      "page": "https://fr.wikipedia.org/wiki/N%27oubliez_pas_les_paroles_%21",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Mike Horn",
-      "langue": "fr",
-      "rang_wikipedia": 14,
-      "page": "https://fr.wikipedia.org/wiki/Mike_Horn",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Isabelle Nanty",
-      "langue": "fr",
-      "rang_wikipedia": 15,
-      "page": "https://fr.wikipedia.org/wiki/Isabelle_Nanty",
-      "titres_de_presse": [
-       {
-        "titre": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "media": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
-       },
-       {
-        "titre": "William drags Christmas tree as family laugh in festive photos",
-        "media": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro"
-       }
-      ]
-     },
-     {
-      "sujet": "XNXX",
-      "langue": "fr",
-      "rang_wikipedia": 16,
-      "page": "https://fr.wikipedia.org/wiki/XNXX",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Timothée Chalamet",
-      "langue": "fr",
-      "rang_wikipedia": 17,
-      "page": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Vanessa Paradis",
-      "langue": "fr",
-      "rang_wikipedia": 18,
-      "page": "https://fr.wikipedia.org/wiki/Vanessa_Paradis",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Sylvain Durif",
-      "langue": "fr",
-      "rang_wikipedia": 19,
-      "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Sylvester Stallone",
-      "langue": "fr",
-      "rang_wikipedia": 20,
-      "page": "https://fr.wikipedia.org/wiki/Sylvester_Stallone",
-      "titres_de_presse": [
-       {
-        "titre": "\"I Play Rocky\" : dans les coulisses du premier film de Sylvester Stallone incarné par un Anthony Ippolito plus vrai que nature",
-        "media": "franceinfo Culture",
-        "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/i-play-rocky-dans-les-coulisses-du-premier-film-de-sylvester-stallone-incarne-par-un-anthony-ippolito-plus-vrai-que-nature_8319006.html"
-       }
-      ]
-     },
-     {
-      "sujet": "Léa Salamé",
-      "langue": "fr",
-      "rang_wikipedia": 21,
-      "page": "https://fr.wikipedia.org/wiki/L%C3%A9a_Salam%C3%A9",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Christian Clavier",
-      "langue": "fr",
-      "rang_wikipedia": 22,
-      "page": "https://fr.wikipedia.org/wiki/Christian_Clavier",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Dune, troisième partie",
-      "langue": "fr",
-      "rang_wikipedia": 23,
-      "page": "https://fr.wikipedia.org/wiki/Dune%2C_troisi%C3%A8me_partie",
-      "titres_de_presse": []
-     },
-     {
-      "sujet": "Dune (film, 2021)",
-      "langue": "fr",
-      "rang_wikipedia": 24,
-      "page": "https://fr.wikipedia.org/wiki/Dune_%28film%2C_2021%29",
-      "titres_de_presse": [
-       {
-        "titre": "\"Il fallait choisir entre les deux\" : entre \"Dune\" et \"Avengers\", la bataille du box-office est lancée",
-        "media": "franceinfo",
-        "url": "https://www.franceinfo.fr/culture/cinema/il-fallait-choisir-entre-les-deux-entre-dune-et-avengers-la-bataille-du-box-office-est-lancee_8337330.html"
-       }
-      ]
-     },
-     {
-      "sujet": "Le Goût des autres",
-      "langue": "fr",
-      "rang_wikipedia": 25,
-      "page": "https://fr.wikipedia.org/wiki/Le_Go%C3%BBt_des_autres",
-      "titres_de_presse": []
-     }
-    ],
-    "presse_grand_public": [
-     {
-      "titre": "L'équipe de France sacrée championne d'Europe de handball après un récital contre l'Allemagne en finale",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html"
-     },
-     {
-      "titre": "Vagues hautes de 20 m, rafales de vent dépassant 110 km/h… La tempête Diane a balayé le littoral atlantique",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/en-images-vagues-hautes-de-20-m-rafales-de-vent-depassant-110-km-h-la-tempete-diane-a-balaye-le-littoral-atlantique_8337324.html"
-     },
-     {
-      "titre": "Marseille Endoume hérite de l'OL, Concarneau affrontera le PSG, un derby breton Brest-Rennes… Découvrez les affiches des 16es de finale de la Coupe de France",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/marseille-endoume-herite-de-l-ol-concarneau-affrontera-le-psg-un-derby-breton-brest-rennes-decouvrez-les-affiches-des-16es-de-finale-de-la-coupe-de-france_8337903.html"
-     },
-     {
-      "titre": "\"Il faut beaucoup de courage pour faire ce qu'elle a fait\" : en Iran, la vidéo d'une adolescente sans voile dans un stade de football devient virale",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/iran/en-iran-le-courage-d-une-jeune-fille-dans-un-stade-de-football-bouleverse-le-pays_8337876.html"
-     },
-     {
-      "titre": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html"
-     },
-     {
-      "titre": "Quatre bébés sont morts de froid à Gaza depuis novembre, selon le ministère de la Santé palestinien",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/palestine/gaza/quatre-bebes-sont-morts-de-froid-a-gaza-depuis-novembre-selon-le-ministere-de-la-sante-palestinien_8337738.html"
-     },
-     {
-      "titre": "Coupe de France : Sochaux surprend le Paris FC, les autres cadors de Ligue 1 qualifiés, la belle histoire pour Endoume",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html"
-     },
-     {
-      "titre": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html"
-     },
-     {
-      "titre": "En Ukraine, le maire de Sloviansk exhorte les familles à évacuer la ville pendant la trêve de Noël entre Kiev et Moscou",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-evacuer-la-ville-pendant-la-treve-de-noel-entre-kiev-et-moscou_8337657.html"
-     },
-     {
-      "titre": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html"
-     },
-     {
-      "titre": "En Équateur, les habitants désemparés face aux inondations provoquées par \"super El Niño\" et inquiets pour l'avenir",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/reportage-en-equateur-les-habitants-desempares-face-aux-inondations-provoquees-par-super-el-nino-et-inquiets-pour-l-avenir_8336712.html"
-     },
-     {
-      "titre": "En visite en Israël, Jean-Noël Barrot appelle au \"retrait des forces israéliennes\" du Liban",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/israel/en-visite-en-israel-le-chef-de-la-diplomatie-francaise-appelle-au-retrait-des-forces-israeliennes-du-liban_8337639.html"
-     },
-     {
-      "titre": "Touché aux cervicales, le joueur du rugby du Stade français Tanginoa Halaifonua \"a quasiment tout récupéré\", rassure le comité médical de la Fédération",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/rugby/top-14/touche-aux-cervicales-le-joueur-du-rugby-du-stade-francais-tanginoa-halaifonua-a-quasiment-tout-recupere-rassure-le-comite-medical-de-la-federation_8337603.html"
-     },
-     {
-      "titre": "\"Il fallait choisir entre les deux\" : entre \"Dune\" et \"Avengers\", la bataille du box-office est lancée",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/culture/cinema/il-fallait-choisir-entre-les-deux-entre-dune-et-avengers-la-bataille-du-box-office-est-lancee_8337330.html"
-     },
-     {
-      "titre": "L'ancien sénateur et maire de Nice Jacques Peyrat est mort à l'âge de 95 ans",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/nice/l-ancien-senateur-et-maire-de-nice-jacques-peyrat-est-mort-a-l-age-de-95-ans_8337546.html"
-     },
-     {
-      "titre": "\"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html"
-     },
-     {
-      "titre": "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html"
-     },
-     {
-      "titre": "\"Ça a été une forme de masterclass\", salue le directeur technique national après la victoire des Bleues à l'Euro de handball",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/handball/ca-a-ete-une-forme-de-masterclass-salue-le-directeur-technique-national-apres-la-victoire-des-bleues-a-l-euro-de-handball_8337861.html"
-     },
-     {
-      "titre": "Un homme porté disparu en Espagne et des perturbations en France après le passage de la tempête Diane",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/un-homme-porte-disparu-en-espagne-et-des-perturbations-en-france-apres-la-tempete-diane_8337780.html"
-     },
-     {
-      "titre": "Qui est Elizabeth Holmes, la milliardaire emprisonnée pour escroquerie qui fait l'objet d'un documentaire ?",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/cinema/qui-est-elizabeth-holmes-la-milliardaire-emprisonnee-pour-escroquerie-qui-fait-l-objet-d-un-documentaire_8337918.html"
-     },
-     {
-      "titre": "Christophe Willem face à la frénésie des modes",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/christophe-willem-face-a-la-frenesie-des-modes_8294294.html"
-     },
-     {
-      "titre": "\"Mix Tape\", le conte de Noël par excellence",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/mix-tape-le-conte-de-noel-par-excellence_8294297.html"
-     },
-     {
-      "titre": "Marc Lazar : \"Écoutez-vous les uns les autres\"",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/l-invite-culture/marc-lazar-ecoutez-vous-les-uns-les-autres_8294270.html"
-     },
-     {
-      "titre": "Geneviève Bujold, la légende du cinéma canadien révélée par \"La Guerre est finie\" et \"Anne des mille jours\", est morte à 84 ans",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/culture/cinema/genevieve-bujold-la-legende-du-cinema-canadien-revelee-par-la-guerre-est-finie-et-anne-des-mille-jours-est-morte-a-84-ans_8336922.html"
-     },
-     {
-      "titre": "Dans les coulisses du spectacle \"Shrek, le musical\", avec la chanteuse Anaïs Delva",
-      "media": "franceinfo Culture",
-      "url": "https://www.franceinfo.fr/replay-radio/france-info-junior/dans-les-coulisses-du-spectacle-shrek-le-musical-avec-la-chanteuse-anais-delva_8294291.html"
-     }
-    ],
-    "ecartes_hors_ligne": 21,
-    "deja_en_ligne": [
-     "La carte de fidélité E.Leclerc piratée. Le vrai prix de nos réductions ?",
-     "Des jouets vus des millions de fois. Certains n'existent qu'en vidéo.",
-     "Un faux entretien d'embauche piège 1Password. Que sait de vous votre coffre-fort ?",
-     "L'Europe veut couper le défilement infini de TikTok. Qui décide quand on s'arrête ?",
-     "Google promet aux écoles une recherche sans IA. Et chez vous ?",
-     "Quatre papiers passés au destructeur. Une IA les aurait recollés en 20 minutes.",
-     "Des mots de passe peut-être captés chez Cdiscount. Le vôtre sert-il ailleurs ?",
-     "Une prise de sang au laboratoire. Et un numéro de Sécu chez un prestataire .",
-     "Siri parle français. Sauf aux Français.",
-     "Des polices d'écriture pour piéger les IA. Mais pas sans dégâts.",
-     "Les ministères du Travail et de la Santé piratés. Une seule plateforme, plusieurs applications touchées.",
-     "Obligés de parler à l'IA 200 fois par mois. Près d'un tiers des questions ne servaient à rien.",
-     "Pas de licenciements massifs. Mais des annonces qui ne paraissent plus .",
-     "Le doudou de Noël a une IA dans le ventre. Et il écoute tout .",
-     "On laisse l'IA comparer les prix. Pas acheter à notre place.",
-     "On demande tout à l'IA. Un sur cinq vérifie ses réponses à chaque fois.",
-     "Le CHU de Guadeloupe paralysé par une cyberattaque. Des soins programmés reportés jusqu'au 27 novembre .",
-     "GTA VI sort aujourd'hui. Sa version sans disque inquiète les joueurs.",
-     "1 700 distributeurs ont disparu en 2025. Votre plan B est-il toujours là ?",
-     "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
-     "Une peluche affole la planète. Les robots achètent avant vous."
-    ],
-    "rendez_vous_du_calendrier": [
-     {
-      "rendez_vous": "Les achats de Noël et les cadeaux connectés",
-      "phase": "pendant",
-      "dates": "du 2026-12-01 au 2026-12-24",
-      "angle": "Le jouet qui demande une appli, le cadeau qui ne marche qu'avec un compte ou un abonnement, l'enceinte qui écoute, la livraison promise avant le 24.",
-      "ou_chercher": "Fevad (bilan des ventes en ligne de fin d'année), UFC-Que Choisir et CNIL (jouets connectés), Médiamétrie.",
-      "titres_de_presse": [],
-      "etudes_du_panier": [
-       {
-        "titre": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde.",
-        "media": "Journal du Geek",
-        "url": "https://www.journaldugeek.com/2026/09/02/cette-peluche-dopee-a-lia-qui-enregistre-tout-veut-devenir-la-star-de-vos-enfants-et-ce-nest-que-le-debut/",
-        "note": "La peluche à IA (ELO Cat, Lexibook) annoncée comme cadeau de Noël 2026 : un chatbot dans le ventre, qui écoute et enregistre. CNIL et DGCCRF mettent en garde."
-       },
-       {
-        "titre": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes.",
-        "media": "CNIL",
-        "url": "https://cnil.fr/fr/enfants-et-ados/jouets-et-objets-connectes",
-        "note": "Les conseils officiels de la CNIL sur les jouets et montres connectés pour enfants : base des 3 bons réflexes."
-       },
-       {
-        "titre": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux).",
-        "media": "Leptidigital",
-        "url": "https://www.leptidigital.fr/e-commerce/achats-noel-pourquoi-novembre-devient-mois-cle-marques-etude-havas-market-99065/",
-        "note": "Baromètre Havas Market avec YouGov (1 004 personnes, en ligne, 6-7 octobre 2026) : des INTENTIONS d'achat, pas des ventes. Déjà cité pour le Black Friday : ne garder que ce qui est neuf (l'IA pour choisir ses cadeaux)."
-       }
-      ]
-     }
-    ],
-    "themes_suivis_par_la_redaction": [
-     {
-      "theme": "IA et travail",
-      "articles": [
-       {
-        "titre": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-        "media": "LeMagIT",
-        "url": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
-        "date": "2026-12-18",
-        "langue": "français"
-       },
-       {
-        "titre": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-        "media": "Le Monde Informatique",
-        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-        "date": "2026-12-17",
-        "langue": "français"
-       },
-       {
-        "titre": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
-        "media": "Siècle Digital",
-        "url": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
-        "date": "2026-12-16",
-        "langue": "français"
-       },
-       {
-        "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
-        "media": "Le Monde Informatique",
-        "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
-        "date": "2026-12-16",
-        "langue": "français"
-       },
-       {
-        "titre": "Réseau, transmission, IA : comment « Générations EFAP » prépare ses étudiants au marché de l’emploi",
-        "media": "Blog du Modérateur",
-        "url": "https://www.blogdumoderateur.com/reseau-transmission-ia-comment-generations-efap-prepare-etudiants-marche-emploi/",
-        "date": "2026-12-14",
-        "langue": "français"
-       }
-      ]
-     },
-     {
-      "theme": "Données et géopolitique",
-      "articles": [
-       {
-        "titre": "US Senate passes new chip export controls",
-        "media": "TechCrunch (IA)",
-        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-        "date": "2026-12-20",
-        "langue": "anglais"
-       },
-       {
-        "titre": "Back to the future: Are we designing data centers for tomorrow or yesterday?",
-        "media": "Data Center Dynamics",
-        "url": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/",
-        "date": "2026-12-20",
-        "langue": "anglais"
-       },
-       {
-        "titre": "L'Occitanie veut une IA souveraine pour son administration et noter chaque projet de data center avant de l'aider",
-        "media": "Clubic",
-        "url": "https://www.clubic.com/actualite-645214-ia-l-occitanie-investit-62-millions-d-euros-pour-sa-souverainete-numerique.html",
-        "date": "2026-12-20",
-        "langue": "français"
-       },
-       {
-        "titre": "Les habitants n'ont pas eu le droit de laver leur voiture à cause de la sécheresse, quatre gigantesques centres de données doivent pourtant sortir de terre près de chez eux",
-        "media": "Les Numériques",
-        "url": "https://www.lesnumeriques.com/intelligence-artificielle/les-habitants-n-ont-pas-eu-le-droit-de-laver-leur-voiture-a-cause-de-la-secheresse-quatre-gigantesques-centres-de-donnees-doivent-pourtant-sortir-de-terre-pres-de-chez-eux-n269784.html",
-        "date": "2026-12-19",
-        "langue": "français"
-       },
-       {
-        "titre": "Soupçonnée d'avoir fait passer des puces NVIDIA en Chine, Megaspeed voit sa filiale indonésienne placée sur la liste noire américaine avec 46 autres entités",
-        "media": "Clubic",
-        "url": "https://www.clubic.com/actualite-645175-megaspeed-filiale-indonesienne-liste-noire-puces-nvidia-chine.html",
-        "date": "2026-12-19",
-        "langue": "français"
-       },
-       {
-        "titre": "Une IA peut-elle recracher des données personnelles apprises à l'entraînement ?",
-        "media": "Clubic",
-        "url": "https://www.clubic.com/dossier-642523-une-ia-peut-elle-recracher-des-donnees-personnelles-apprises-a-l-entrainement.html",
-        "date": "2026-12-19",
-        "langue": "français"
-       }
-      ]
-     },
-     {
-      "theme": "L'IA fait tomber une protection",
-      "articles": [
-       {
-        "titre": "Comment donner à l'IA le bon sens d'un enfant de 4 ans ? Décryptage d'un pari à un milliard de dollars",
-        "media": "Clubic",
-        "url": "https://www.clubic.com/dossier-645184-comment-donner-a-l-ia-le-bon-sens-d-un-enfant-de-4-ans-decryptage-d-un-pari-a-un-milliard-de-dollars.html",
-        "date": "2026-12-20",
-        "langue": "français"
-       },
-       {
-        "titre": "Un étudiant utilise ChatGPT pour reconstituer 182 documents déchiquetés de l'affaire Epstein en quelques heures, là où le FBI avait échoué en grande partie",
-        "media": "Les Numériques",
-        "url": "https://www.lesnumeriques.com/intelligence-artificielle/un-etudiant-utilise-chatgpt-pour-reconstituer-182-documents-dechiquetes-de-l-affaire-epstein-en-quelques-heures-la-ou-le-fbi-avait-echoue-en-grande-partie-n269860.html",
-        "date": "2026-12-20",
-        "langue": "français"
-       },
-       {
-        "titre": "VRAI OU FAUX. La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
-        "media": "franceinfo Internet",
-        "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/vrai-ou-faux-la-nouvelle-ia-d-openai-peut-elle-deviner-le-code-de-votre-smartphone-en-analysant-les-mouvements-de-vos-doigts_8332197.html",
-        "date": "2026-12-19",
-        "langue": "français"
-       },
-       {
-        "titre": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
-        "media": "franceinfo Internet",
-        "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html",
-        "date": "2026-12-19",
-        "langue": "français"
-       },
-       {
-        "titre": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
-        "media": "The Register",
-        "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
-        "date": "2026-12-17",
-        "langue": "anglais"
-       },
-       {
-        "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
-        "media": "Next",
-        "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
-        "date": "2026-12-16",
-        "langue": "français"
-       }
-      ]
+      "titre": "Apple : choisir un code plus sûr",
+      "url": "https://support.apple.com/fr-afri/guide/personal-safety/ipsd0a253dd5/web",
+      "etat": "lu"
      }
     ]
-   },
-   "alertes_charte": [
-    "Le rédacteur n'a pas répondu (openai/gpt-oss-120b : HTTPStatusError: Client error '413 Payload Too Large' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/413 ; openai/gpt-oss-20b : HTTPStatusError: Client error '413 Payload Too Large' for url 'https://api.groq.com/openai/v1/chat/completions'\nFor more information check: https://develo) : choisir un sujet dans la fiche."
-   ]
+   }
   }
  ],
  "reserve_une": [
