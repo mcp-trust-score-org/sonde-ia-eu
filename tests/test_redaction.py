@@ -521,3 +521,18 @@ def test_calendrier_de_tous_connectes(tmp_path):
     assert fiche["rendez_vous_du_calendrier"][0]["rendez_vous"] == "Soldes"
     import json
     json.dumps(fiche)                                                            # pas de date brute dans la fiche
+
+
+def test_charte_pour_retire_les_sujets_qui_font_reflechir():
+    """Tous connectés dépassait la limite de Groq (413) : la partie mercato/panier n'est plus envoyée au rédacteur."""
+    from pathlib import Path
+    from sonde.redaction import Redacteur
+    charte = (Path(__file__).parent.parent / "redaction" / "CHARTE.md").read_text(encoding="utf-8")
+    r = Redacteur({}, charte, None, {})
+    for rub in ("une", "tous_connectes", "detour"):
+        t = r.charte_pour(rub)
+        assert "### Les sujets qui font réfléchir" not in t
+        assert "### Le style d'écriture" in t and "### L'essentiel en 2 minutes" in t and "## 5." in t
+    assert len(r.charte_pour("tous_connectes")) < 12000
+    assert "### Les sujets qui font réfléchir" in r.charte_pour("et_si")
+    assert r.charte_pour(None) == charte
