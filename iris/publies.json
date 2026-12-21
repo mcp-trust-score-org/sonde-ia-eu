@@ -1,6 +1,80 @@
 {
  "une": [
   {
+   "id": "20261221-les-cles-du-web-deviennent-trop-courtes-chrome-en-",
+   "rubrique": "une",
+   "date": "2026-12-21",
+   "tag": "Suite · Cybersécurité",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cyber.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Les clés du web deviennent trop courtes.<br/>Chrome en refusera <mark>dès mars 2027.</mark>",
+   "chapo": "Il y a deux semaines, l'ANSSI ne voyait pas de menace immédiate sur le chiffrement. Elle n'en annonce toujours pas, mais elle demande maintenant de rallonger les clés, par précaution. Les navigateurs, eux, ont déjà fixé leurs dates.",
+   "fait": [
+    "Vendredi, l'agence française de cybersécurité a publié un nouvel avis. Les progrès de l'IA dans l'analyse du chiffrement font douter de la solidité de certaines clés très répandues. En attendant une cryptographie conçue pour résister aux ordinateurs quantiques, elle recommande de prendre des clés plus longues. Elle ne décrit aucune attaque réussie.",
+    "Chaque site sécurisé présente un certificat, une sorte de carte d'identité, signé par un organisme reconnu. Une partie de ces organismes signent avec une clé appelée P-256. Windows cessera de leur faire confiance le 23 février, selon Cloudflare. Chrome, Edge et Apple suivront le 15 mars."
+   ],
+   "consequence": [
+    "Passé cette date, un site resté sur l'ancienne chaîne ne sera pas en panne. Mais Chrome affichera un avertissement en pleine page à la place de l'accueil. Pour un visiteur, la différence est mince.",
+    "Beaucoup d'entreprises n'auront rien à faire : Cloudflare, par exemple, remplace lui-même les certificats qu'il gère. Le risque se trouve ailleurs, chez celles qui gèrent elles-mêmes leur certificat. Dans Chrome, les certificats purement internes à une entreprise ne sont pas visés."
+   ],
+   "lien": [
+    "Microsoft dit suivre un avis de la NSA, une agence américaine. Quelques éditeurs de navigateurs et de systèmes, américains eux aussi, fixent la date, et les sites du monde entier doivent s'aligner. L'ANSSI, elle, conseille de faire l'inventaire sans attendre, et de contacter ses prestataires.",
+    "Dans l'entreprise, qui sait dire aujourd'hui par qui chaque certificat a été signé ?"
+   ],
+   "sources": [
+    {
+     "label": "ANSSI : courbes elliptiques et transition post-quantique, avis du 18 décembre",
+     "url": "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/"
+    },
+    {
+     "label": "Google : ce qui change dans Chrome (en anglais)",
+     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    },
+    {
+     "label": "Microsoft : ce qui change dans Edge (en anglais)",
+     "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/"
+    },
+    {
+     "label": "Cloudflare : le calendrier et les certificats remplacés (en anglais)",
+     "url": "https://blog.cloudflare.com/pq-your-domain/"
+    },
+    {
+     "label": "Le Monde Informatique : l'ANSSI recommande de renforcer RSA et ECC",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc"
+    }
+   ],
+   "mini": {
+    "fait": "L'ANSSI recommande d'allonger les clés de chiffrement, et Chrome refusera certaines anciennes clés dès mars 2027.",
+    "consequence": "Un site resté sur l'ancienne chaîne de certificats affichera un avertissement en pleine page dans Chrome.",
+    "dependance": "Quelques éditeurs de navigateurs décident quels sites restent accessibles sans alerte."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Notre sonde n'a pas mesuré cet événement"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-21T14:00:45+00:00"
+  },
+  {
    "id": "20261221-un-reseau-electrique-americain-craint-l-ete-2027-l",
    "rubrique": "une",
    "date": "2026-12-21",
@@ -2670,5 +2744,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-21T13:58:07+00:00"
+ "mis_a_jour": "2026-12-21T14:00:45+00:00"
 }
