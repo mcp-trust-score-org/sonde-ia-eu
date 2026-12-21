@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T16:24:03+00:00",
+ "genere_le": "2026-12-21T21:23:45+00:00",
  "pages": {
   "OpenAI · arrêts de modèles": "ok",
   "Anthropic · arrêts de modèles": "ok",
@@ -9,6 +9,23 @@
   "Anthropic · annonces": "ok"
  },
  "candidats": [
+  {
+   "source": "presse",
+   "media": "Les Numériques",
+   "titre": "“Il est temps de déclauder” : Claude bridé par Anthropic, les développeurs ripostent et lui interdisent leur code",
+   "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-est-temps-de-declauder-claude-bride-par-anthropic-les-developpeurs-ripostent-et-lui-interdisent-leur-code-n269896.html",
+   "date": "2026-12-21T17:25+00:00",
+   "langue": "français",
+   "etiquette": "usages",
+   "fournisseurs": [
+    "Anthropic"
+   ],
+   "score": 3,
+   "alertes": [],
+   "deja": null,
+   "nouveau": true,
+   "vu_le": "2026-12-21T21:23+00:00"
+  },
   {
    "source": "presse",
    "media": "Next",
@@ -23,7 +40,7 @@
    "score": 3,
    "alertes": [],
    "deja": null,
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-21T16:24+00:00"
   },
   {
@@ -74,7 +91,7 @@
    "score": 2,
    "alertes": [],
    "deja": null,
-   "nouveau": true,
+   "nouveau": false,
    "vu_le": "2026-12-21T16:24+00:00"
   },
   {
@@ -82,18 +99,17 @@
    "media": "OpenAI · arrêts de modèles",
    "titre": "OpenAI · arrêts de modèles : la page a changé",
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "date": "2026-12-21T06:23+00:00",
+   "date": "2026-12-21T21:23+00:00",
    "etiquette": "fin",
    "fournisseurs": [
     "OpenAI"
    ],
    "lignes": [
-    "A model_not_found error alone doesn’t confirm retirement. Check model availability . If the API confirms that the model has retired, stop retrying that ID.",
-    "The listed text-to-speech replacement can’t run on /v1/audio/speech . If you choose this replacement, use the Realtime API . Check the voice, audio format, and data retention requirements. The generated speech may not match your text word for word. If you need an exact reading, compare the complete recording with the source text.",
-    "For jobs that send requests in parallel, test the replacement before resuming the queue.",
-    "Choose a replacement model explicitly and check its pricing .",
-    "Run one pending item with the credentials, organization, project, endpoint, and settings the updated job will use. If the job lacks access to that model, leave the remaining items queued.",
-    "Wait for a complete, usable result. Keep the result and resume only the unfinished items."
+    "Promptfoo Get started",
+    "OpenAI-hosted setup",
+    "Red team scans",
+    "Findings and reports",
+    "Web-based agent collaboration with dots"
    ],
    "score": 4,
    "alertes": [],
@@ -106,13 +122,18 @@
    "media": "Anthropic · arrêts de modèles",
    "titre": "Anthropic · arrêts de modèles : la page a changé",
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "date": "2026-12-19T06:24+00:00",
+   "date": "2026-12-21T21:23+00:00",
    "etiquette": "fin",
    "fournisseurs": [
     "Anthropic"
    ],
    "lignes": [
-    "If you use a platform other than the Claude API, see which retirement dates apply ."
+    "Not sooner than December 21, 2027",
+    "claude-opus-5-6",
+    "claude-sonnet-5-6",
+    "claude-opus-5-6 or claude-opus-5-5",
+    "Move to Claude Opus 5.6. If your organization can’t meet that model’s data retention requirement , move to Claude Opus 5.5 instead. The Claude Opus 5.6 migration guide lists what to change. Most of those changes also apply to Claude Opus 5.5. For how the two differ, see What’s new in Claude Opus 5.6 .",
+    "To migrate, see the Claude Sonnet 5.6 migration guide ."
    ],
    "score": 4,
    "alertes": [],
