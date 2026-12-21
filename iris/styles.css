@@ -2577,3 +2577,17 @@ button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
 }
 /* L'iceberg à la couleur exacte de l'image du tournoi (le fond de la bande reste celui de la page). */
 .lg-tg .tg-iceberg { background: #FEEBBA; }
+
+/* « À retenir ce mois-ci » : en bas du tournoi, une phrase par région, calculée à partir du mercato. */
+.lg-tg .tg-retenir { grid-column: 1 / -1; display: grid; grid-template-columns: auto repeat(3, minmax(0, 1fr)); align-items: center; gap: 12px 0; margin-top: 18px; padding: 16px 0 2px !important;
+  border-left: 0 !important; border-top: 1px solid #DDD3C3; }
+.tg-ret-titre { background: #F6C531; color: #0A0A0A; font: 700 15px "Times New Roman", Times, serif; letter-spacing: .02em; text-transform: uppercase;
+  padding: 8px 16px; border-radius: 3px; margin-right: 26px; }
+.tg-retenir p { display: flex; align-items: center; gap: 12px; margin: 0; padding: 4px 20px; border-left: 1.4px solid #D8CDBA;
+  font: 400 17px "Times New Roman", Times, "Liberation Serif", serif; color: #1A1A1A; }
+.tg-retenir svg { width: 28px; height: 28px; flex: none; fill: none; stroke: #0A0A0A; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 900px) {
+  .lg-tg .tg-retenir { grid-template-columns: 1fr; justify-items: start; }
+  .tg-ret-titre { margin: 0 0 4px; }
+  .tg-retenir p { border-left: 0; padding: 2px 0; }
+}

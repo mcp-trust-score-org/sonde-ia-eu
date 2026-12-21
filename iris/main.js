@@ -2405,7 +2405,7 @@ function ligueMercato(tous, jour = new Date()) {
     const tete = CONT.filter((k) => c[k] === max);
     const issue = max === 0 ? "vide" : tete.length > 1 ? "egal" : tete[0];
     if (CONT.includes(issue)) gagnes[issue]++;
-    mois.push({ m, issue });
+    mois.push({ m, issue, c });
   }
   const issue = mois.length ? mois[mois.length - 1].issue : "vide";
   const AUX = { usa: "aux États-Unis", europe: "à l'Europe", chine: "à la Chine" };
@@ -2580,10 +2580,49 @@ function rendreLigue(L) {
       <div class="tg-tete"><h3 class="tg-titre">Le tournoi<br/><span class="tg-ligne">des géants<span class="tg-trait" aria-hidden="true"></span></span></h3>
         <p class="tg-sous">Qui attire le plus d'entreprises aujourd'hui&nbsp;?</p></div>
       ${carteTournoi(L.score)}
-      <div class="tg-recit">${L.recit.filter((x) => !/^Au tournoi/.test(x)).length ? `<p>${L.recit.filter((x) => !/^Au tournoi/.test(x)).join(" ")}</p>` : ""}<button type="button" class="tg-voir" data-onglet="stats">Voir l'évolution →</button></div>
+      <div class="tg-recit"><button type="button" class="tg-voir" data-onglet="stats">Voir l'évolution →</button></div>
       <p class="tg-iceberg"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 21 L13 9 L18 14 L23 6 L36 21 Z" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linejoin="round"/><path d="M4 21 H36 L27 30 L20 37 L13 29 Z" fill="#0A0A0A"/></svg><b>La partie visible de l'iceberg.</b><span>Ces mouvements ne reflètent qu'une fraction du marché réel de l'IA en entreprise.</span></p>
+      ${retenirTournoi(L)}
     </section>
     <p class="cft-pied lg-pied"><span>Méthode : +3 points par arrivée, −3 par départ. Une entreprise qui choisit plusieurs fournisseurs compte pour chacun. « = » : à égalité de points, d'arrivées et de départs. Les flèches comparent avec le classement du mois d'avant.</span><span>${L.t.length} mouvements en ${L.annee}</span></p>`;
+}
+// « À retenir ce mois-ci » sous le tournoi : une phrase par région, écrite à partir des mouvements du mois (jamais à la main),
+// pour commenter les chiffres. Le dernier mois qui compte au moins un mouvement ; « en novembre » si ce n'est pas le mois en cours.
+function retenirTournoi(L) {
+  const R = ["usa", "europe", "chine"];
+  const i = L.mois.map((x) => x.issue !== "vide").lastIndexOf(true);
+  if (i < 0) return "";
+  const mm = L.mois[i];
+  const cumul = { usa: 0, europe: 0, chine: 0 };
+  L.mois.slice(0, i + 1).forEach((x) => R.forEach((r) => { cumul[r] += (x.c || {})[r] || 0; }));
+  const max = Math.max(...R.map((r) => cumul[r]));
+  const tete = R.filter((r) => cumul[r] === max);
+  const chef = tete.length === 1 ? tete[0] : null;
+  const P = {   // sujet, accords
+    usa: { le: "Les États-Unis", pour: "les États-Unis", pl: true },
+    europe: { le: "L'Europe", pour: "l'Europe", pl: false },
+    chine: { le: "La Chine", pour: "la Chine", pl: false },
+  };
+  const ICONES = {
+    hausse: '<path d="M6 18 L18 6 M9 6 H18 V15"/>',
+    stable: '<path d="M12 4 V20 M7 20 H17 M4 8 H20 M4 8 L1.5 14 H6.5 Z M20 8 L17.5 14 H22.5 Z"/>',
+    remonte: '<path d="M2 18 L9 11 L13 15 L21 7 M15 7 H21 V13"/>',
+  };
+  const phrase = (r) => {
+    const n = (mm.c || {})[r] || 0, p = P[r], v = (sg, pl) => (p.pl ? pl : sg);
+    const autres = Math.max(...R.filter((x) => x !== r).map((x) => (mm.c || {})[x] || 0));
+    if (n > 0 && r === chef) return n > autres ? ["hausse", `${p.le} ${v("renforce son", "renforcent leur")} avance.`] : ["stable", `${p.le} ${v("garde", "gardent")} la tête.`];
+    if (n > 0 && chef && n > ((mm.c || {})[chef] || 0)) return ["remonte", `${p.le} ${v("réduit", "réduisent")} l'écart.`];
+    if (n > 0) return ["remonte", `${p.le} ${v("gagne", "gagnent")} ${n} nouveau${n > 1 ? "x" : ""} client${n > 1 ? "s" : ""}.`];
+    if (r === chef) return ["stable", `${p.le} ${v("garde", "gardent")} la tête.`];
+    return ["stable", `${p.le} ${v("marque", "marquent")} le pas.`];
+  };
+  const courant = mm.m === L.journee;
+  const titre = courant ? "À retenir ce mois-ci" : `À retenir en ${NOMS_MOIS[mm.m - 1].toLowerCase()}`;
+  return `<div class="tg-retenir"><span class="tg-ret-titre">${titre}</span>${R.map((r) => {
+    const [ic, txt] = phrase(r);
+    return `<p><svg viewBox="0 0 24 24" aria-hidden="true">${ICONES[ic]}</svg>${txt}</p>`;
+  }).join("")}</div>`;
 }
 // Le tournoi des géants en carte : l'image de la direction artistique (assets/tournoi-carte.jpg), sans étiquettes.
 // Les chiffres restent lisibles pour les lecteurs d'écran.
