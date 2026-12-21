@@ -184,8 +184,8 @@ def test_propositions_du_lundi(tmp_path):
     produire_tendances(CONF, racine, client=client, maintenant=LUNDI, attendre=lambda s: None)
     res = rediger(CONF, racine, client=client, env={"MISTRAL_API_KEY": "x"}, maintenant=LUNDI, attendre=lambda s: None)
     rubriques = [(p["rubrique"], p.get("format")) for p in res["propositions"]]
-    # Lundi : le sujet du jour, le bilan de la semaine, et un sujet grand public. Pas de Détour.
-    assert rubriques == [("une", "a_chaud"), ("une", "bilan"), ("tous_connectes", "a_chaud")]
+    # Lundi : le sujet du jour, le bilan de la semaine, un sujet grand public, et le Détour (quotidien depuis le 21/12/2026).
+    assert rubriques == [("une", "a_chaud"), ("une", "bilan"), ("tous_connectes", "a_chaud"), ("detour", None)]
     une = res["propositions"][0]
     assert une["tag_interne"] in ("Confirmé", "Probable", "Possible", "Aucune anomalie", "Non mesuré")
     assert une["image"].startswith("assets/photos/")
@@ -213,6 +213,8 @@ def test_detour_du_vendredi_et_fiche_sans_cle(tmp_path):
     produire_tendances(CONF, racine, client=client, maintenant=VENDREDI, attendre=lambda s: None)
     sans_service_libre = {**CONF, "redacteur": {**CONF["redacteur"], "services": [
         sv for sv in CONF["redacteur"]["services"] if not sv.get("sans_cle")]}}
+    # Ce test vérifie le mélange des médias sur une sélection de 5 liens (le réglage réel en propose 3).
+    sans_service_libre["rythme"] = {**CONF["rythme"], "detour": {**CONF["rythme"]["detour"], "liens": 5}}
     res = rediger(sans_service_libre, racine, client=client, env={}, maintenant=VENDREDI, attendre=lambda s: None)
     detour = [p for p in res["propositions"] if p["rubrique"] == "detour"][0]
     medias = [l["media"] for l in detour["liens"]]
