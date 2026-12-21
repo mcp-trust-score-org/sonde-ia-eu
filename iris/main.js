@@ -1913,7 +1913,9 @@ function paCarte(ep) {
 function paTrier(liste) {
   const date = (x) => x.publie_le || "";
   const pub = liste.filter((x) => x.statut === "publie"), autres = liste.filter((x) => x.statut !== "publie");
-  pub.sort((a, b) => (PASSE_TRI === "ancien" ? date(a).localeCompare(date(b)) : date(b).localeCompare(date(a))));
+  // À date égale, le numéro décide (le plus grand d'abord, ou le plus petit en tri « ancien »).
+  const num = (x) => Number(x.numero) || 0;
+  pub.sort((a, b) => (PASSE_TRI === "ancien" ? date(a).localeCompare(date(b)) || num(a) - num(b) : date(b).localeCompare(date(a)) || num(b) - num(a)));
   autres.sort((a, b) => (a.numero || 0) - (b.numero || 0));
   return [...pub, ...autres];
 }
