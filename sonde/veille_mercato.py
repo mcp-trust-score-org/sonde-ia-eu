@@ -245,7 +245,7 @@ def a_signaler(racine: Path, n: int = 12) -> list[dict]:
 
 
 def notification(s: dict) -> dict | None:
-    """Le message pour le téléphone de la rédaction quand un passage trouve de NOUVEAUX candidats sérieux
+    """Les candidats à ranger (sans déranger la rédaction : « silencieux ») quand un passage trouve de NOUVEAUX candidats sérieux
     (ni rumeur, ni entreprise déjà au mercato, ni simple annonce d'un fournisseur). Sinon : rien."""
     neufs = [c for c in s.get("candidats") or []
              if c.get("nouveau") and not c.get("deja_au_mercato") and not c.get("alertes")]
@@ -257,4 +257,5 @@ def notification(s: dict) -> dict | None:
     if len(neufs) > 1:
         texte += f" (et {len(neufs) - 1} autre{'s' if len(neufs) > 2 else ''})"
     elements = [{k: c.get(k) for k in ("media", "titre", "url", "date", "type", "fournisseurs", "alertes")} for c in neufs]
-    return {"action": "signaler", "titre": titre, "texte": texte[:240], "url": "/pilotage.html#veille", "elements": elements}
+    return {"action": "signaler", "titre": titre, "texte": texte[:240], "url": "/pilotage.html#notifications", "elements": elements,
+            "silencieux": True}      # rangés sans notification : la revue du matin les vérifie d'abord
