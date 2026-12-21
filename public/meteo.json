@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-21T09:41:07+00:00",
- "phrase": "Temps calme sur les 4 fournisseurs.",
+ "genere_le": "2026-12-21T09:51:39+00:00",
+ "phrase": "Temps calme sur 3 fournisseurs, nuages sur Scaleway.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -15,9 +15,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 234,
+   "ttft_ms": 255,
    "reference_ttft_ms": 232,
-   "lenteur": 1.01,
+   "lenteur": 1.1,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -73,7 +73,7 @@
     {
      "heure": "2026-12-21T09:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 225,
+     "ttft_ms": 234,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-21T09:41:06+00:00",
+   "derniere_mesure": "2026-12-21T09:51:37+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -110,15 +110,15 @@
    "categorie": "fournisseur",
    "offre": "porte",
    "source": "veille",
-   "etat": "soleil",
-   "ciel": "Soleil",
-   "libelle": "Tout va bien",
+   "etat": "eclaircie",
+   "ciel": "Éclaircies",
+   "libelle": "Ça marche, un peu lent",
    "taux_erreur": 0.0,
-   "ttft_ms": 694,
+   "ttft_ms": 849,
    "reference_ttft_ms": 589,
-   "lenteur": 1.18,
-   "vigilance": "vert",
-   "raison": null,
+   "lenteur": 1.44,
+   "vigilance": "jaune",
+   "raison": "Temps de réponse 1,4 fois plus long que d'habitude",
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 100.0,
@@ -172,7 +172,7 @@
     {
      "heure": "2026-12-21T09:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 574,
+     "ttft_ms": 596,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-21T09:41:06+00:00",
+   "derniere_mesure": "2026-12-21T09:51:37+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -344,7 +344,7 @@
    ],
    "derniere_mesure": "2026-12-21T09:41:06+00:00",
    "modele_veille": "mistral-small-3.2",
-   "limites_de_debit_30j": 1408,
+   "limites_de_debit_30j": 1409,
    "acces_impossible": false,
    "derniere_erreur": "HTTP 504 · HTTP 504:"
   },
@@ -418,7 +418,7 @@
     {
      "heure": "2026-12-21T09:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 441,
+     "ttft_ms": 450,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -441,7 +441,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-21T09:41:06+00:00",
+   "derniere_mesure": "2026-12-21T09:51:37+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
