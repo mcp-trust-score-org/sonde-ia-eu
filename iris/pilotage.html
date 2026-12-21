@@ -89,6 +89,14 @@
   .nf-message { margin: 0 0 12px; padding: 12px 14px; border-radius: 12px; background: var(--yellow); color: #111; font-weight: 700; }
   .nf-message.erreur { background: #FF4A3D; color: #fff; }
   .nf-vide { color: var(--muted); }
+  .nf-groupe { margin: 22px 0 10px; font-size: 16px; }
+  .nf-ligne { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .nf-ligne > span:nth-child(2) { flex: 1 1 260px; }
+  .nf-lien { background: none; border: 0; padding: 4px 0; color: var(--muted); font: inherit; text-decoration: underline; cursor: pointer; }
+  .nf-actions { min-width: 0; } .nf-prog { flex-wrap: wrap; } .nf-prog label { min-width: 150px; } .nf-prog input { min-width: 0; width: 100%; box-sizing: border-box; }
+  .nf-pli { margin-top: 16px; } .nf-pli summary { cursor: pointer; color: var(--muted); padding: 6px 0; }
+  .prog { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } .prog table { width: 100%; }
+  @media (max-width: 860px) { .prog { grid-template-columns: minmax(0, 1fr); } }
   .tableau { overflow-x: auto; }
   @media (max-width: 860px) { .pastille { white-space: normal; } .cartes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .deux { grid-template-columns: minmax(0, 1fr); } table { font-size: 13.5px; } th, td { padding: 8px; } }
 </style>
@@ -105,19 +113,22 @@
   <ul class="afaire" id="afaire"></ul>
   <div class="cle" id="rappels" style="margin-top:12px"></div>
 
+  <h2 id="notifications">Notifications</h2>
+  <p class="aide">Chaque alerte ci-dessous est déjà vérifiée et rédigée. Vous choisissez : l'envoyer maintenant, ou la programmer.</p>
+  <div id="nf-liste"><p class="nf-vide">Chargement…</p></div>
+
   <h2 id="rythme">Rythme de publication</h2>
   <p class="aide">Les rendez-vous promis aux lecteurs. Chaque jour, le lecteur gratuit a environ 20 minutes : l'À la une et le Tous connectés le matin, un lien du Détour l'après-midi, et le fil d'Iris. Un rendez-vous du jour passe en orange tant qu'il n'est pas publié, en rouge s'il a été manqué la veille ; les rendez-vous de la semaine et du mois passent en orange quelques jours avant. Le reste tourne tout seul.</p>
   <table id="rythme-table"><thead><tr><th>Rendez-vous</th><th>Qui</th><th>Prochain</th><th>Dernière publication</th><th>État</th></tr></thead><tbody><tr><td class="muted" colspan="5">Chargement…</td></tr></tbody></table>
+
+  <h2 id="programme">Le programme</h2>
+  <p class="aide">Les prochains podcasts et scénarios, déjà datés. Un podcast dont l'audio est déposé s'ouvre tout seul le jour prévu.</p>
+  <div id="programme-liste"><p class="muted">Chargement…</p></div>
 
   <h2 id="fils">Le fil d'Iris</h2>
   <p class="aide">Les grandes histoires qui traversent Iris. En bas de chaque article, scénario, histoire et bilan, le lecteur voit trois lectures du même fil : un article, une histoire ou un scénario, puis ce qui bouge. Un fil sans Histoire ni scénario publié renvoie toujours vers les mêmes : c'est le prochain sujet à écrire. Pour modifier un fil (nom, mots, contenus ajoutés ou exclus), éditez <a href="https://github.com/mcp-trust-score-org/sonde-ia-eu/blob/main/iris/fils.json" target="_blank" rel="noopener">iris/fils.json</a> : le site le lit en direct.</p>
   <table id="fils-table"><thead><tr><th>Fil d'Iris</th><th>Articles</th><th>Histoires et scénarios</th><th>À écrire</th></tr></thead><tbody><tr><td class="muted" colspan="4">Chargement…</td></tr></tbody></table>
   <div id="fils-verif" style="margin-top:12px"></div>
-
-  <h2 id="notifications">Notifications</h2>
-  <p class="aide">Rien ne part vers les lecteurs sans votre feu vert : mercato et point du vendredi attendent ici. Testez sur votre téléphone, puis envoyez, programmez ou annulez. Les articles, eux, partent à la publication. L'onglet <b>Veille</b> garde les candidats au mercato repérés dans la presse, jusqu'à ce que vous les reteniez ou les écartiez.</p>
-  <div class="onglets" role="tablist" id="nf-onglets"></div>
-  <div id="nf-liste"><p class="nf-vide">Chargement…</p></div>
 
   <h2>Rédaction</h2>
   <p class="aide">Ce que la charte prévoit chaque jour, et où en est chaque article. Les brouillons sont dans <a href="https://github.com/mcp-trust-score-org/sonde-ia-eu/tree/main/redaction/propositions" target="_blank" rel="noopener">redaction/propositions</a> ; on publie avec <a href="https://github.com/mcp-trust-score-org/sonde-ia-eu/actions/workflows/publier.yml" target="_blank" rel="noopener">Actions → Publier un brouillon</a>.</p>
@@ -241,6 +252,8 @@ function rythme(p) {
   const jj = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate());
   const ecart = (a, b) => Math.round((jj(a) - jj(b)) / 864e5);
   const mois = (n, sens) => { let x = new Date(ajd.getFullYear(), ajd.getMonth(), n); if (sens > 0 && x < ajd) x = new Date(ajd.getFullYear(), ajd.getMonth() + 1, n); if (sens < 0 && x > ajd) x = new Date(ajd.getFullYear(), ajd.getMonth() - 1, n); return x; };
+  // Le premier lundi du mois (« Un scénario à explorer », comme config/et-si.yaml)
+  const lundi1 = (sens) => { const p = (k) => { const x = new Date(ajd.getFullYear(), ajd.getMonth() + k, 1); x.setDate(1 + (8 - x.getDay()) % 7); return x; }; const x = p(0); return sens > 0 ? (x < ajd ? p(1) : x) : (x > ajd ? p(-1) : x); };
   const sem = (w, sens) => { const x = new Date(ajd); x.setDate(x.getDate() + (sens > 0 ? (w - x.getDay() + 7) % 7 : -((x.getDay() - w + 7) % 7))); return x; };
   const date = (iso) => (iso ? new Date(String(iso).length === 10 ? iso + "T12:00:00" : iso) : null);
   const court = (x) => x.toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" });
@@ -251,7 +264,7 @@ function rythme(p) {
     { nom: "Tous connectés", qui: "Revue du matin (6 h 13), vous publiez", quand: "chaque jour, le matin", prochain: ajd, precedent: hier, dernier: date((d.tous_connectes || {}).publie_le), prep: 0, depuis: "2026-12-22" },
     { nom: "Le Détour", qui: "Tâche de 14 h 30, vous publiez", quand: "chaque jour, l'après-midi · 1 lien", prochain: ajd, precedent: hier, dernier: date((d.detour || {}).publie_le), prep: 0, depuis: "2026-12-22" },
     { nom: "Sujet fort du soir", qui: "Revue du soir (17 h 52)", quand: "seulement s'il y en a un", prochain: ajd, auto: "vous êtes prévenue" },
-    { nom: "Un scénario à explorer", qui: "Vous", quand: "le 1er du mois", prochain: mois(1, 1), precedent: mois(1, -1), dernier: date((ip.et_si || {}).publie_le), prep: 10 },
+    { nom: "Un scénario à explorer", qui: "Vous", quand: "le premier lundi du mois", prochain: lundi1(1), precedent: lundi1(-1), dernier: date((ip.et_si || {}).publie_le), prep: 10 },
     { nom: "Une histoire à écouter", qui: "Vous (fiche préparée ici, podcast NotebookLM)", quand: "chaque mercredi", prochain: sem(3, 1), precedent: sem(3, -1), dernier: null, prep: 7, passe: true, depuis: "2027-01-06" },
     { nom: "Point mercato", qui: "Automatique, votre feu vert", quand: "chaque vendredi", prochain: sem(5, 1), auto: "feu vert dans Notifications" },
     { nom: "Bilan de la semaine", qui: "Automatique", quand: "chaque dimanche", prochain: sem(0, 1), precedent: sem(0, -1), dernier: date((ip.meteo || {}).publie_le), auto: "automatique" },
@@ -288,7 +301,8 @@ function rythme(p) {
   // Le podcast : sa date vient de passe.json (lu en direct)
   fetch("/d/passe.json", { cache: "no-store" }).then((r) => (r.ok ? r : Promise.reject(r))).catch(() => fetch("passe.json", { cache: "no-store" }))
     .then((r) => r.json()).then((ps) => {
-      const dates = (ps.episodes || []).map((e) => e.publie_le).filter(Boolean).sort();
+      const auj = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
+      const dates = (ps.episodes || []).map((e) => e.publie_le || (e.audio && e.sortie_le && e.sortie_le <= auj ? e.sortie_le : null)).filter(Boolean).sort();
       RDV.find((r) => r.passe).dernier = dates.length ? date(dates[dates.length - 1]) : null;
       dessiner();
     }).catch(() => {});
@@ -395,14 +409,27 @@ async function rappels(action) {
 rappels();
 document.addEventListener("submit", () => setTimeout(() => rappels(), 50));
 
-/* ---------- Notifications : à valider, à venir, envoyées (/api/file, clé de pilotage) ---------- */
-const NF = { onglet: location.hash === "#veille" ? "veille" : "valider", donnees: null, marches: [] };
-const NF_GENRES = { changement: "Changement de fournisseur", "nouveau client": "Nouveau client", "annonce du fournisseur": "Annonce du fournisseur" };
+/* ---------- Le programme : podcasts et scénarios (iris/programme.json) ---------- */
+const lireFichier = (nom) => fetch("/d/" + nom, { cache: "no-store" }).then((r) => (r.ok ? r : Promise.reject(r))).catch(() => fetch(nom, { cache: "no-store" })).then((r) => (r.ok ? r.json() : Promise.reject(r)));
+lireFichier("programme.json").then((p) => {
+  const ajd = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
+  const table = (titre, liste, n) => {
+    const suite = (liste || []).filter((x) => x.date >= ajd);
+    const lignes = (l) => l.map((x) => `<tr><td style="white-space:nowrap">${jour(x.date)}</td><td><b>N° ${echap(x.numero)} · ${echap(x.titre)}</b>${x.fil ? `<br/><span class="rub">${echap(x.fil)}</span>` : ""}</td><td>${x.episode ? '<span class="pastille p-publie">audio prêt</span>' : ""}</td></tr>`).join("");
+    return `<div><table><thead><tr><th colspan="3">${titre}</th></tr></thead><tbody>${lignes(suite.slice(0, n)) || '<tr><td class="muted">Rien de prévu.</td></tr>'}</tbody></table>
+      ${suite.length > n ? `<details class="nf-pli"><summary>Voir la suite (${suite.length - n})</summary><table><tbody>${lignes(suite.slice(n))}</tbody></table></details>` : ""}</div>`;
+  };
+  document.getElementById("programme-liste").innerHTML = `<div class="prog">${table("Une histoire à écouter · le mercredi", p.podcasts, 4)}${table("Un scénario à explorer · le premier lundi du mois", p.scenarios, 4)}</div>`;
+}).catch(() => { document.getElementById("programme-liste").innerHTML = '<p class="muted">Programme indisponible.</p>'; });
+
+/* ---------- Notifications : à envoyer, programmées, envoyées (/api/file, clé de pilotage) ----------
+   Deux sources, une seule liste : les notifications préparées par le site (mercato, point du vendredi) et les alertes
+   vérifiées par Claude (iris/alertes.json). Les candidats bruts de la presse n'apparaissent pas : la revue du matin les trie. */
+const NF = { donnees: null, alertes: [] };
 const nfEchap = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const nfQuand = (iso) => new Date(iso).toLocaleString("fr-FR", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+const nfQuand = (iso) => new Date(iso).toLocaleString("fr-FR", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
 const NF_NOMS = { mistral: "Mistral AI", ovhcloud: "OVHcloud", scaleway: "Scaleway", ionos: "IONOS", anthropic: "Anthropic", openai: "OpenAI", google: "Google", meta: "Meta" };
-const NF_TYPES = { mercato: ["Mercato", ""], point: ["Point du vendredi", "bleu"], autre: ["Alerte", "gris"] };
-const nfIgnores = () => { try { return JSON.parse(localStorage.getItem("iris-marches-ignores") || "[]"); } catch (e) { return []; } };
+const NF_TYPES = { mercato: ["Mercato", ""], point: ["Point du vendredi", "bleu"], fournisseur: ["Côté fournisseurs", ""], autre: ["Alerte", "gris"] };
 function nfCle() { try { return localStorage.getItem("iris-pilotage") || ""; } catch (e) { return ""; } }
 async function nfAppel(methode, corps) {
   const r = await fetch("/api/file", { method: methode, cache: "no-store", headers: { Authorization: "Bearer " + nfCle(), "Content-Type": "application/json" }, body: corps ? JSON.stringify(corps) : undefined });
@@ -410,122 +437,83 @@ async function nfAppel(methode, corps) {
   if (!r.ok) throw new Error(j.erreur || "Erreur " + r.status);
   return j;
 }
-function nfDessiner(msg) {
-  const d = NF.donnees || { a_valider: [], a_venir: [], envoyees: [], boite: [] };
-  const boite = d.boite || [];
-  const marches = NF.marches.filter((a) => a.type === "attribution" && !nfIgnores().includes(a.id));
-  const nb = { valider: d.a_valider.length + marches.length, venir: d.a_venir.length, veille: boite.filter((b) => b.etat === "nouveau").length };
-  document.getElementById("nf-onglets").innerHTML = [["veille", `Veille · ${nb.veille}`], ["valider", `À valider · ${nb.valider}`], ["venir", `À venir · ${nb.venir}`], ["envoyees", "Envoyées"], ["rediger", "+ Nouvelle alerte"]]
-    .map(([k, t]) => `<button type="button" role="tab" data-onglet="${k}" aria-selected="${NF.onglet === k}">${t}</button>`).join("");
+// Les alertes du fichier qui n'ont pas encore été envoyées, programmées ou refusées.
+function nfPretes(d) {
+  const ajd = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
+  const connues = [...d.a_valider, ...d.a_venir, ...(d.traitees || [])];
+  return NF.alertes.filter((a) => a && a.cle && a.titre && a.texte && (!a.expire || a.expire >= ajd)
+    && !connues.some((k) => k.id === a.cle || k.titre === a.titre)
+    && !(d.envoyees || []).some((k) => k.titre === a.titre));
+}
+function nfDessiner(msg, erreur) {
   const liste = document.getElementById("nf-liste");
-  if (!nfCle()) { liste.innerHTML = `<p class="nf-vide">Entrez votre clé de pilotage (section Audience, plus bas) pour voir les notifications.</p>`; return; }
+  if (!nfCle()) { liste.innerHTML = `<p class="nf-vide">Entrez votre clé de pilotage (section Audience, plus bas) pour voir les alertes.</p>`; return; }
+  const bandeau = msg ? `<p class="nf-message${erreur ? " erreur" : ""}" role="status">${nfEchap(msg)}</p>` : "";
+  if (!NF.donnees) { liste.innerHTML = bandeau; return; }
+  const d = NF.donnees;
   const badge = (t) => { const [n, c] = NF_TYPES[t] || NF_TYPES.autre; return `<span class="nf-badge ${c}">${n}</span>`; };
-  const apercu = (it) => `<div class="nf-apercu"><b>${nfEchap(it.titre)}</b><br/><span>${nfEchap(it.texte)}</span></div>`;
-  let h = "";
-  if (NF.onglet === "veille") {
-    const carte = (b) => `<div class="nf${b.etat === "nouveau" ? " attend" : ""}" data-boite="${nfEchap(b.id)}"><div class="nf-corps">
-        <span class="nf-badge">Mercato · candidat</span>${b.etat === "retenu" ? `<span class="nf-badge gris">Retenu</span>` : ""}<span class="muted">${nfEchap(b.media)}${b.date ? " · " + nfEchap(String(b.date).slice(0, 10)) : ""} · reçu ${nfQuand(b.recu_le)}</span>
-        <p style="margin:10px 0 0;font-size:17px;line-height:1.35"><a href="${nfEchap(b.url)}" target="_blank" rel="noopener" style="color:var(--cream)"><b>${nfEchap(b.titre)}</b> ↗</a></p>
-        <p class="muted" style="margin:6px 0 0;font-size:14px">${nfEchap(NF_GENRES[b.type] || b.type || "")}${(b.fournisseurs || []).length ? " · " + b.fournisseurs.map(nfEchap).join(", ") : ""}</p>
-        ${(b.alertes || []).map((a) => `<p style="margin:6px 0 0;font-size:13px;color:var(--yellow)">⚠ ${nfEchap(a)}</p>`).join("")}
-        ${b.etat === "retenu" ? `<p class="muted" style="margin:8px 0 0;font-size:13px">Retenu ${b.trie_le ? nfQuand(b.trie_le) : ""} : Claude le vérifie à la source au prochain « on publie ? », et prépare la ligne du mercato si l'annonce est publique.</p>` : ""}</div>
-      <div class="nf-actions"><a class="nf-sec" href="${nfEchap(b.url)}" target="_blank" rel="noopener">Lire l'article ↗</a>
-        ${b.etat === "nouveau" ? `<button class="nf-envoyer" data-trier="retenu">Retenir pour le mercato</button>` : `<button class="nf-sec" data-trier="nouveau">Remettre à trier</button>`}
-        <button class="nf-annuler" data-trier="ecarte">Écarter</button></div></div>`;
-    const nouveaux = boite.filter((b) => b.etat === "nouveau"), retenus = boite.filter((b) => b.etat === "retenu");
-    h = (nouveaux.length ? nouveaux.map(carte).join("") : `<p class="nf-vide">Rien à trier. Quand la veille du mercato repère un candidat sérieux (7 h 23, 12 h 23, 17 h 23), il arrive ici et vous êtes prévenue sur votre téléphone.</p>`)
-      + (retenus.length ? `<p class="muted" style="margin:18px 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:700">Retenus · ${retenus.length}</p>` + retenus.map(carte).join("") : "");
-  } else if (NF.onglet === "valider") {
-    const demain8 = new Date(Date.now() + 864e5); demain8.setHours(8, 0, 0, 0);
-    const defaut = new Date(demain8.getTime() - demain8.getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
-    h = d.a_valider.map((it) => `<div class="nf attend" data-id="${nfEchap(it.id)}"><div class="nf-corps">${badge(it.type)}<span class="muted">Proposée ${nfQuand(it.cree_le)} · attend votre feu vert</span>
-        <p class="muted" style="margin:10px 0 0;font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:700">Ce que recevront les lecteurs</p>${apercu(it)}
-        <p class="muted" style="margin:8px 0 0;font-size:13px">Destinataires : ${it.sujet === "alertes" ? "abonnés Pro aux alertes" : "abonnés aux articles"}${(it.fournisseurs || []).length ? `, et suiveurs Iris Club de ${it.fournisseurs.map((f) => nfEchap(NF_NOMS[f] || f)).join(", ")}` : ""}.</p></div>
+  const local = (x) => new Date(x.getTime() - x.getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
+  const demain = new Date(Date.now() + 864e5); demain.setHours(9, 0, 0, 0);
+  const carte = (it, fichier) => {
+    const conseil = it.conseil && new Date(it.conseil) > new Date() ? it.conseil : "";
+    const pour = (it.sujet === "alertes" ? "les abonnés Pro aux alertes" : "tous les abonnés") + ((it.fournisseurs || []).length ? ` et ceux qui suivent ${it.fournisseurs.map((f) => nfEchap(NF_NOMS[f] || f)).join(", ")}` : "");
+    return `<div class="nf attend" data-${fichier ? "cle" : "id"}="${nfEchap(fichier ? it.cle : it.id)}"><div class="nf-corps">${badge(it.type)}<span class="muted">Pour ${pour}</span>
+        <div class="nf-apercu"><b>${nfEchap(it.titre)}</b><br/><span>${nfEchap(it.texte)}</span></div>
+        ${conseil ? `<p style="margin:10px 0 0;font-size:14px"><b>Conseil : ${nfEchap(nfQuand(conseil))}.</b> ${nfEchap(it.pourquoi || "")}</p>` : ""}
+        ${/^https:\/\//.test(it.source || "") ? `<p style="margin:6px 0 0;font-size:13px"><a href="${nfEchap(it.source)}" target="_blank" rel="noopener" style="color:var(--muted)">Voir la source ↗</a></p>` : ""}</div>
       <div class="nf-actions"><button class="nf-envoyer" data-action="envoyer">Envoyer maintenant</button>
-        <div class="nf-prog"><label>Programmer le<input type="datetime-local" value="${defaut}" /></label><button data-action="programmer">Programmer</button></div>
-        <button class="nf-sec" data-action="tester">Tester sur mon téléphone</button>
-        <button class="nf-annuler" data-action="annuler">Annuler cette notification</button></div></div>`).join("")
-      + marches.map((a) => `<div class="nf" data-marche="${nfEchap(a.id)}"><div class="nf-corps"><span class="nf-badge gris">Marché public</span><span class="muted">${nfEchap(a.base)} · attribué, publié le ${nfEchap(a.date)}</span>
-        <p style="margin:8px 0 0"><b>${nfEchap(a.acheteur)}</b> : ${nfEchap(a.objet)}${a.titulaire ? ` · titulaire : ${nfEchap(a.titulaire)}` : ""}${(a.fournisseurs || []).length ? ` · cite : <b>${a.fournisseurs.map(nfEchap).join(", ")}</b>` : ""}</p>
-        <p class="muted" style="margin:4px 0 0;font-size:13px">Proposé par la sonde. Lisez l'avis officiel avant d'en faire un mouvement du mercato : envoyez-en le lien à Claude, qui rédige la ligne.</p></div>
-      <div class="nf-actions"><a class="nf-sec" href="${nfEchap(a.url)}" target="_blank" rel="noopener">Lire l'avis ↗</a><button class="nf-annuler" data-action="ignorer">Ignorer</button></div></div>`).join("");
-    if (!h) h = `<p class="nf-vide">Rien à valider. Un mouvement ajouté au mercato, le point du vendredi ou un marché public attribué apparaîtront ici, et vous serez prévenue sur votre téléphone.</p>`;
-  } else if (NF.onglet === "rediger") {
-    h = `<form class="nf nf-form" id="nf-rediger"><div class="nf-corps">
-        <span class="nf-badge">Nouvelle alerte</span><span class="muted">Elle ira dans « À valider » : rien ne part avant votre feu vert.</span>
-        <label>Titre <span class="nf-compte" data-pour="nf-titre">0 / 120</span><input id="nf-titre" maxlength="120" required placeholder="Ex. : OpenAI arrête la personnalisation de modèles lundi" /></label>
-        <label>Texte <span class="nf-compte" data-pour="nf-texte">0 / 240</span><textarea id="nf-texte" maxlength="240" rows="3" required placeholder="Ce qui change, quand, et ce qu'il faut faire."></textarea></label>
-        <label>Page ouverte au clic<input id="nf-lien" value="/#fournisseurs" /></label>
-        <fieldset><legend>Qui la reçoit</legend>
-          <label class="nf-choix"><input type="radio" name="nf-sujet" value="articles" checked /> Tous les abonnés</label>
-          <label class="nf-choix"><input type="radio" name="nf-sujet" value="alertes" /> Abonnés Pro aux alertes seulement</label></fieldset>
-        <fieldset><legend>Fournisseurs concernés <span class="muted">(leurs suiveurs Iris Club la reçoivent aussi)</span></legend>
-          ${Object.entries(NF_NOMS).map(([k, n]) => `<label class="nf-choix"><input type="checkbox" name="nf-four" value="${k}" /> ${nfEchap(n)}</label>`).join("")}</fieldset></div>
-      <div class="nf-actions"><button class="nf-envoyer" type="submit">Mettre dans « À valider »</button>
-        <p class="muted" style="margin:0;font-size:13px">Ensuite : Tester sur votre téléphone, Envoyer ou Programmer, comme d'habitude.</p></div></form>`;
-  } else if (NF.onglet === "venir") {
-    h = d.a_venir.map((it) => `<div class="nf" data-id="${nfEchap(it.id)}"><div class="nf-corps">${badge(it.type)}<b>${nfQuand(it.quand)}</b>${apercu(it)}</div>
-      <div class="nf-actions"><button class="nf-envoyer" data-action="envoyer">Envoyer maintenant</button><button class="nf-sec" data-action="remettre">Reprendre (retour dans À valider)</button><button class="nf-annuler" data-action="annuler">Annuler</button></div></div>`).join("")
-      || `<p class="nf-vide">Rien de programmé. Les envois programmés partent à 15 minutes près.</p>`;
-  } else {
-    h = d.envoyees.length ? `<div class="tableau"><table><thead><tr><th>Envoyée</th><th>Quoi</th><th>Texte</th><th>Reçue par</th></tr></thead><tbody>${
-      d.envoyees.map((e) => `<tr><td><b>${nfQuand(e.quand)}</b></td><td>${nfEchap(e.type)}</td><td>${nfEchap(e.titre)}</td><td>${e.recus} appareil${e.recus > 1 ? "s" : ""}</td></tr>`).join("")}</tbody></table></div>`
-      : `<p class="nf-vide">L'historique commence avec ce nouveau système : les prochains envois apparaîtront ici.</p>`;
-  }
-  liste.innerHTML = (msg ? `<p class="nf-message${/^(Ça n'a pas marché|Impossible|Choisissez)/.test(msg) ? " erreur" : ""}" role="status">${nfEchap(msg)}</p>` : "") + h;
-  if (msg) { const m = liste.querySelector(".nf-message"); if (m && m.getBoundingClientRect().top < 0) m.scrollIntoView({ behavior: "smooth", block: "center" }); }
+        <div class="nf-prog"><label>Ou programmer le<input type="datetime-local" value="${nfEchap(conseil ? conseil.slice(0, 16) : local(demain))}" /></label><button data-action="programmer">Programmer</button></div>
+        <button class="nf-lien" data-action="annuler">Ne pas envoyer</button></div></div>`;
+  };
+  const cartes = [...d.a_valider.map((x) => carte(x, false)), ...nfPretes(d).sort((a, b) => String(a.conseil || "").localeCompare(String(b.conseil || ""))).map((x) => carte(x, true))];
+  liste.innerHTML = bandeau
+    + `<h3 class="nf-groupe">À envoyer · ${cartes.length}</h3>` + (cartes.join("") || `<p class="nf-vide">Rien à envoyer pour l'instant.</p>`)
+    + `<h3 class="nf-groupe">Programmées · ${d.a_venir.length}</h3>` + (d.a_venir.map((it) => `<div class="nf-ligne" data-id="${nfEchap(it.id)}"><b>${nfEchap(nfQuand(it.quand))}</b><span>${nfEchap(it.titre)}</span><button class="nf-lien" data-action="remettre">Changer la date</button><button class="nf-lien" data-action="annuler">Annuler</button></div>`).join("") || `<p class="nf-vide">Aucune.</p>`)
+    + `<details class="nf-pli"><summary>Déjà envoyées (${d.envoyees.length})</summary>${d.envoyees.map((e) => `<div class="nf-ligne"><span>${nfEchap(nfQuand(e.quand))}</span><span>${nfEchap(e.titre)}</span><span class="muted">${e.recus} appareil${e.recus > 1 ? "s" : ""}</span></div>`).join("") || `<p class="nf-vide">Aucune.</p>`}</details>
+      <details class="nf-pli"><summary>Écrire une alerte moi-même</summary><form class="nf nf-form" id="nf-rediger"><div class="nf-corps">
+        <label>Titre <span class="nf-compte" data-pour="nf-titre">0 / 120</span><input id="nf-titre" maxlength="120" required /></label>
+        <label>Texte <span class="nf-compte" data-pour="nf-texte">0 / 240</span><textarea id="nf-texte" maxlength="240" rows="3" required placeholder="Ce qui change, quand, et ce qu'il faut faire."></textarea></label></div>
+        <div class="nf-actions"><button class="nf-envoyer" type="submit">Ajouter à « À envoyer »</button></div></form></details>`;
+  if (msg) { const m = liste.querySelector(".nf-message"); if (m && m.getBoundingClientRect().top < 0) m.scrollIntoView({ block: "center" }); }
 }
 async function nfCharger(msg) {
+  if (!nfCle()) return nfDessiner();
   try {
-    const [d, m] = await Promise.all([nfCle() ? nfAppel("GET") : null, fetch("/d/marches.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}))]);
-    NF.donnees = d; NF.marches = (m && m.avis) || [];
+    const [d, a] = await Promise.all([nfAppel("GET"), lireFichier("alertes.json").catch(() => ({}))]);
+    NF.donnees = d; NF.alertes = (a && a.alertes) || [];
     nfDessiner(msg);
   } catch (e) {
     if (/401|Clé/.test(e.message)) { try { localStorage.removeItem("iris-pilotage"); } catch (x) { /* */ } }
-    NF.donnees = null; nfDessiner("Impossible de charger : " + e.message);
+    NF.donnees = null; nfDessiner("Impossible de charger : " + e.message, true);
   }
 }
 document.addEventListener("click", async (e) => {
-  const onglet = e.target.closest("[data-onglet]");
-  if (onglet) { NF.onglet = onglet.dataset.onglet; return nfDessiner(); }
-  const t = e.target.closest("#nf-liste [data-trier]");
-  if (t) {
-    const decision = t.dataset.trier, id = t.closest("[data-boite]").dataset.boite;
-    t.disabled = true;
-    try {
-      await nfAppel("POST", { action: "trier", id, decision });
-      return nfCharger({ retenu: "Retenu : Claude le vérifiera au prochain « on publie ? ».", ecarte: "Écarté.", nouveau: "Remis à trier." }[decision]);
-    } catch (err) { t.disabled = false; return nfDessiner("Ça n'a pas marché : " + err.message); }
-  }
   const b = e.target.closest("#nf-liste [data-action]");
   if (!b) return;
-  const action = b.dataset.action;
-  if (action === "ignorer") {
-    const id = b.closest("[data-marche]").dataset.marche;
-    try { localStorage.setItem("iris-marches-ignores", JSON.stringify([...nfIgnores(), id])); } catch (x) { /* */ }
-    return nfDessiner("Marché ignoré.");
-  }
-  const bloc = b.closest("[data-id]"), id = bloc.dataset.id;
-  if (action === "envoyer" && !confirm("Envoyer cette notification à tous les lecteurs concernés, maintenant ?")) return;
-  if (action === "annuler" && !confirm("Annuler cette notification ? Elle ne partira pas.")) return;
-  const corps = { action, id };
+  const action = b.dataset.action, bloc = b.closest("[data-id], [data-cle]");
+  const alerte = bloc.dataset.cle ? NF.alertes.find((a) => a.cle === bloc.dataset.cle) : null;
+  const corps = { action, id: bloc.dataset.id };
   if (action === "programmer") {
     const v = bloc.querySelector("input[type=datetime-local]").value;
-    if (!v) return nfDessiner("Choisissez d'abord le jour et l'heure, puis appuyez sur Programmer.");
-    if (new Date(v).getTime() < Date.now()) return nfDessiner("Choisissez une date à venir : celle-ci est déjà passée.");
+    if (!v || new Date(v).getTime() < Date.now()) return nfDessiner("Choisissez une date à venir.", true);
     corps.quand = new Date(v).toISOString();
   }
+  if (action === "envoyer" && !confirm("Envoyer cette alerte à vos lecteurs, maintenant ?")) return;
+  if (action === "annuler" && !confirm("Ne pas envoyer cette alerte ?")) return;
   b.disabled = true;
-  const avant = b.textContent;
-  if (action === "programmer") b.textContent = "Programmation…";
   try {
+    if (alerte) {      // une alerte du fichier : on l'enregistre d'abord dans la file, puis on applique le choix
+      const p = await nfAppel("POST", { action: "proposer", item: { cle: alerte.cle, type: alerte.type || "autre", titre: alerte.titre, texte: alerte.texte,
+        url: alerte.url || "/#fournisseurs", sujet: alerte.sujet || "articles", fournisseurs: alerte.fournisseurs || [] } });
+      corps.id = p.id || alerte.cle;
+    }
     const r = await nfAppel("POST", corps);
-    const msg = { envoyer: `Envoyée : reçue par ${r.envoyes} appareil${r.envoyes > 1 ? "s" : ""}.`, tester: `Test envoyé à vos appareils (${r.envoyes}).`,
-      programmer: `Programmée pour ${r.quand ? nfQuand(r.quand) : "l'heure choisie"}.`, annuler: "Annulée.", remettre: "Remise dans « À valider »." }[action];
-    if (action === "tester") { b.disabled = false; return nfDessiner(msg); }
-    if (action === "programmer") NF.onglet = "venir";        // on la montre là où elle est partie
-    await nfCharger(msg + (action === "programmer" ? " Elle est maintenant dans « À venir »." : ""));
-  } catch (err) { b.disabled = false; b.textContent = avant; nfDessiner("Ça n'a pas marché : " + err.message); }
+    await nfCharger({ envoyer: `C'est envoyé : ${r.envoyes} appareil${r.envoyes > 1 ? "s" : ""}.`, programmer: `C'est programmé : ${r.quand ? nfQuand(r.quand) : "à l'heure choisie"}.`,
+      annuler: "C'est noté : elle ne partira pas.", remettre: "Choisissez la nouvelle date, puis « Programmer »." }[action]);
+  } catch (err) {
+    const m = "Ça n'a pas marché : " + err.message;
+    await nfCharger(); nfDessiner(m, true);
+  }
 });
 document.addEventListener("input", (e) => {
   if (!e.target.closest("#nf-rediger")) return;
@@ -537,22 +525,16 @@ document.addEventListener("submit", async (e) => {
   if (!f) return;
   e.preventDefault();
   e.stopImmediatePropagation();
-  const val = (id) => f.querySelector("#" + id).value.trim();
-  const titre = val("nf-titre"), texte = val("nf-texte");
+  const titre = f.querySelector("#nf-titre").value.trim(), texte = f.querySelector("#nf-texte").value.trim();
   if (!titre || !texte) return;
-  const bouton = f.querySelector("button[type=submit]");
-  bouton.disabled = true;
-  const item = { cle: "alerte-" + new Date().toISOString().replace(/[^0-9]/g, "").slice(0, 12) + "-" + titre.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").slice(0, 40).replace(/^-|-$/g, ""),
-    type: "autre", titre, texte, url: val("nf-lien") || "/",
-    sujet: f.querySelector("input[name=nf-sujet]:checked").value,
-    fournisseurs: [...f.querySelectorAll("input[name=nf-four]:checked")].map((x) => x.value) };
+  f.querySelector("button[type=submit]").disabled = true;
+  const cle = "alerte-" + new Date().toISOString().replace(/[^0-9]/g, "").slice(0, 14);
   try {
-    await nfAppel("POST", { action: "proposer", item });
-    NF.onglet = "valider";
-    await nfCharger("Alerte ajoutée à « À valider ». Testez-la sur votre téléphone avant de l'envoyer.");
-  } catch (err) { bouton.disabled = false; nfDessiner("Ça n'a pas marché : " + err.message); }
+    await nfAppel("POST", { action: "proposer", item: { cle, type: "autre", titre, texte, url: "/#fournisseurs", sujet: "articles", fournisseurs: [] } });
+    await nfCharger("Ajoutée. Choisissez maintenant : envoyer ou programmer.");
+  } catch (err) { nfDessiner("Ça n'a pas marché : " + err.message, true); }
 }, true);
-nfCharger().then(() => { if (location.hash === "#veille") document.getElementById("notifications").scrollIntoView(); });
+nfCharger().then(() => { if (["#veille", "#notifications"].includes(location.hash)) document.getElementById("notifications").scrollIntoView(); });
 document.addEventListener("submit", () => setTimeout(() => nfCharger(), 80));
 
 </script>

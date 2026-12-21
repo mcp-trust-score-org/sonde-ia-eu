@@ -1,0 +1,421 @@
+{
+ "_lisez_moi": "Le programme d'IRIS raconte, affiché dans le pilotage. « podcasts » : un épisode chaque mercredi (plan des podcasts 2027) ; « episode » : son identifiant dans iris/passe.json quand il est prêt. « scenarios » : un par mois, le premier lundi ; à garder identique à config/et-si.yaml (« programme ») et à iris/plus.json (« prochains_et_si »).",
+ "mis_a_jour": "2026-12-21",
+ "podcasts": [
+  {
+   "date": "2027-01-06",
+   "numero": 5,
+   "titre": "Le Minitel, notre internet avant Internet",
+   "phrase": "La France a eu son réseau en ligne dès les années 1980, éteint en 2012.",
+   "fil": "L’IA à la maison",
+   "episode": "minitel-1982"
+  },
+  {
+   "date": "2027-01-13",
+   "numero": 6,
+   "titre": "Le jour où Google Reader a fermé",
+   "phrase": "En 2013, des millions de lecteurs perdent un outil gratuit du jour au lendemain.",
+   "fil": "Changer de fournisseur"
+  },
+  {
+   "date": "2027-01-20",
+   "numero": 7,
+   "titre": "Le bug de l’an 2000",
+   "phrase": "Le monde entier répare ses dates avant minuit, le 31 décembre 1999.",
+   "fil": "Quand tout s’arrête"
+  },
+  {
+   "date": "2027-01-27",
+   "numero": 8,
+   "titre": "Trois milliards de comptes Yahoo",
+   "phrase": "Le plus grand vol de comptes connu, révélé des années après.",
+   "fil": "Nos données en fuite"
+  },
+  {
+   "date": "2027-02-03",
+   "numero": 9,
+   "titre": "Quaero, le « Google européen »",
+   "phrase": "Le moteur de recherche que l’Europe voulait bâtir en 2005.",
+   "fil": "Une IA européenne"
+  },
+  {
+   "date": "2027-02-10",
+   "numero": 10,
+   "titre": "ELIZA, la première machine à qui on s’est confié",
+   "phrase": "En 1966, un programme tout simple, et des gens persuadés qu’il les comprend.",
+   "fil": "Les promesses de l’IA"
+  },
+  {
+   "date": "2027-02-17",
+   "numero": 11,
+   "titre": "Le PC d’IBM et le système de Microsoft",
+   "phrase": "En 1981, IBM fait le PC, et Microsoft garde le logiciel.",
+   "fil": "Les géants gardent la main"
+  },
+  {
+   "date": "2027-02-24",
+   "numero": 12,
+   "titre": "Les canuts de Lyon",
+   "phrase": "Les tisserands face aux métiers automatiques, en 1831.",
+   "fil": "L’IA au travail"
+  },
+  {
+   "date": "2027-03-03",
+   "numero": 13,
+   "titre": "Quand les puces ont manqué",
+   "phrase": "En 2021, des usines de voitures s’arrêtent faute de puces.",
+   "fil": "Qui tient les machines"
+  },
+  {
+   "date": "2027-03-10",
+   "numero": 14,
+   "titre": "L’incendie du datacenter de Strasbourg",
+   "phrase": "Dans la nuit du 9 au 10 mars 2021, des milliers de sites disparaissent. Anniversaire.",
+   "fil": "Quand tout s’arrête"
+  },
+  {
+   "date": "2027-03-17",
+   "numero": 15,
+   "titre": "SAFARI, ou la chasse aux Français",
+   "phrase": "Un fichier géant révélé en mars 1974, à l’origine de la CNIL. Anniversaire le 21 mars.",
+   "fil": "La loi rattrape la tech"
+  },
+  {
+   "date": "2027-03-24",
+   "numero": 16,
+   "titre": "Tay, l’IA qui a dérapé en un jour",
+   "phrase": "En mars 2016, Microsoft retire son robot de conversation en quelques heures. Anniversaire.",
+   "fil": "Les promesses de l’IA"
+  },
+  {
+   "date": "2027-03-31",
+   "numero": 17,
+   "titre": "Le Plan Calcul",
+   "phrase": "Dans les années 1960, la France veut ses propres ordinateurs.",
+   "fil": "Une IA européenne"
+  },
+  {
+   "date": "2027-04-07",
+   "numero": 18,
+   "titre": "Le premier appel d’un téléphone portable",
+   "phrase": "En avril 1973, un ingénieur appelle depuis un trottoir de New York. Anniversaire.",
+   "fil": "L’IA à la maison"
+  },
+  {
+   "date": "2027-04-14",
+   "numero": 19,
+   "titre": "La fin de Windows XP",
+   "phrase": "En avril 2014, des millions d’ordinateurs ne reçoivent plus de mises à jour. Anniversaire.",
+   "fil": "Changer de fournisseur"
+  },
+  {
+   "date": "2027-04-21",
+   "numero": 20,
+   "titre": "Le piratage du réseau PlayStation",
+   "phrase": "En avril 2011, des dizaines de millions de comptes exposés et un service coupé des semaines. Anniversaire.",
+   "fil": "Nos données en fuite"
+  },
+  {
+   "date": "2027-04-28",
+   "numero": 21,
+   "titre": "Apple ouvre l’iTunes Store",
+   "phrase": "En avril 2003, une seule entreprise devient le disquaire du monde. Anniversaire.",
+   "fil": "Les géants gardent la main"
+  },
+  {
+   "date": "2027-05-05",
+   "numero": 22,
+   "titre": "Le virus ILOVEYOU",
+   "phrase": "En mai 2000, une lettre d’amour par e-mail bloque des millions d’ordinateurs. Anniversaire.",
+   "fil": "Quand tout s’arrête"
+  },
+  {
+   "date": "2027-05-12",
+   "numero": 23,
+   "titre": "WannaCry",
+   "phrase": "En mai 2017, un logiciel de rançon paralyse des hôpitaux et des usines. Anniversaire.",
+   "fil": "Nos données en fuite"
+  },
+  {
+   "date": "2027-05-19",
+   "numero": 24,
+   "titre": "Le Micral N, l’ordinateur personnel français",
+   "phrase": "En 1973, une petite société française vend l’un des tout premiers micro-ordinateurs.",
+   "fil": "Une IA européenne"
+  },
+  {
+   "date": "2027-05-26",
+   "numero": 25,
+   "titre": "Le RGPD entre en vigueur",
+   "phrase": "Le 25 mai 2018, l’Europe impose ses règles sur nos données au monde entier. Anniversaire.",
+   "fil": "La loi rattrape la tech"
+  },
+  {
+   "date": "2027-06-02",
+   "numero": 26,
+   "titre": "Watson gagne à Jeopardy!",
+   "phrase": "En 2011, la machine d’IBM gagne à la télé, puis promet de soigner le cancer.",
+   "fil": "Les promesses de l’IA"
+  },
+  {
+   "date": "2027-06-09",
+   "numero": 27,
+   "titre": "Snowden et la surveillance de masse",
+   "phrase": "En juin 2013, on découvre ce que les géants du web transmettaient aux services américains. Anniversaire.",
+   "fil": "Nos données en fuite"
+  },
+  {
+   "date": "2027-06-16",
+   "numero": 28,
+   "titre": "Les humains cachés derrière l’IA",
+   "phrase": "Depuis 2005, Amazon Mechanical Turk paie des milliers de petites mains pour nourrir les machines.",
+   "fil": "L’IA au travail"
+  },
+  {
+   "date": "2027-06-23",
+   "numero": 29,
+   "titre": "Turing : « Les machines peuvent-elles penser ? »",
+   "phrase": "En 1950, la question qui lance l’IA. Anniversaire de Turing le 23 juin.",
+   "fil": "Les promesses de l’IA"
+  },
+  {
+   "date": "2027-06-30",
+   "numero": 30,
+   "titre": "Le cloud souverain à la française",
+   "phrase": "Andromède, Cloudwatt, Numergy : le cloud que la France voulait bâtir.",
+   "fil": "Une IA européenne"
+  },
+  {
+   "date": "2027-07-07",
+   "numero": 31,
+   "titre": "La panne géante d’Orange",
+   "phrase": "En juillet 2012, des millions d’abonnés privés de téléphone pendant des heures. Anniversaire.",
+   "fil": "Quand tout s’arrête"
+  },
+  {
+   "date": "2027-07-14",
+   "numero": 32,
+   "titre": "Le jour où Amazon a effacé « 1984 » des Kindle",
+   "phrase": "En juillet 2009, un livre acheté disparaît à distance des liseuses. Anniversaire.",
+   "fil": "Changer de fournisseur"
+  },
+  {
+   "date": "2027-07-21",
+   "numero": 33,
+   "titre": "La panne CrowdStrike",
+   "phrase": "Le 19 juillet 2024, une mise à jour fait planter des millions d’ordinateurs Windows. Anniversaire.",
+   "fil": "Quand tout s’arrête"
+  },
+  {
+   "date": "2027-07-28",
+   "numero": 34,
+   "titre": "Pokémon Go et nos déplacements",
+   "phrase": "À l’été 2016, un jeu sait où marchent des dizaines de millions de joueurs.",
+   "fil": "Nos données en fuite"
+  },
+  {
+   "date": "2027-08-04",
+   "numero": 35,
+   "titre": "Le premier site web, né au CERN",
+   "phrase": "En août 1991, le web est inventé en Europe et offert au monde. Anniversaire.",
+   "fil": "Une IA européenne"
+  },
+  {
+   "date": "2027-08-11",
+   "numero": 36,
+   "titre": "Le droit à l’oubli",
+   "phrase": "En 2014, la justice européenne oblige Google à effacer des résultats.",
+   "fil": "La loi rattrape la tech"
+  },
+  {
+   "date": "2027-08-18",
+   "numero": 37,
+   "titre": "Le premier câble sous l’Atlantique",
+   "phrase": "En août 1858, un message traverse l’océan, et le câble lâche quelques semaines plus tard. Anniversaire.",
+   "fil": "Qui tient les machines"
+  },
+  {
+   "date": "2027-08-25",
+   "numero": 38,
+   "titre": "Windows 95",
+   "phrase": "En août 1995, un logiciel lancé comme un concert s’installe sur presque tous les PC. Anniversaire.",
+   "fil": "Les géants gardent la main"
+  },
+  {
+   "date": "2027-09-01",
+   "numero": 39,
+   "titre": "Le premier « bug »",
+   "phrase": "En septembre 1947, une vraie mite bloque un ordinateur de Harvard. Anniversaire.",
+   "fil": "Quand tout s’arrête"
+  },
+  {
+   "date": "2027-09-08",
+   "numero": 40,
+   "titre": "Google naît dans un garage",
+   "phrase": "En septembre 1998, deux étudiants créent l’entreprise qui va ranger le web. Anniversaire.",
+   "fil": "Les géants gardent la main"
+  },
+  {
+   "date": "2027-09-15",
+   "numero": 41,
+   "titre": "Le logiciel qui trichait (dieselgate)",
+   "phrase": "En septembre 2015, on découvre des moteurs programmés pour tromper les contrôles. Anniversaire.",
+   "fil": "La loi rattrape la tech"
+  },
+  {
+   "date": "2027-09-22",
+   "numero": 42,
+   "titre": "Theranos, la prise de sang miracle",
+   "phrase": "Une start-up promet des centaines d’analyses avec une goutte de sang.",
+   "fil": "Les promesses de l’IA"
+  },
+  {
+   "date": "2027-09-29",
+   "numero": 43,
+   "titre": "Les demoiselles du téléphone",
+   "phrase": "Les standardistes remplacées par les centraux automatiques.",
+   "fil": "L’IA au travail"
+  },
+  {
+   "date": "2027-10-06",
+   "numero": 44,
+   "titre": "Facebook disparaît six heures",
+   "phrase": "Le 4 octobre 2021, Facebook, Instagram et WhatsApp s’éteignent en même temps. Anniversaire.",
+   "fil": "Quand tout s’arrête"
+  },
+  {
+   "date": "2027-10-13",
+   "numero": 45,
+   "titre": "Le Turc mécanique",
+   "phrase": "En 1770, un automate joueur d’échecs bluffe l’Europe : un humain était caché dedans.",
+   "fil": "Les promesses de l’IA"
+  },
+  {
+   "date": "2027-10-20",
+   "numero": 46,
+   "titre": "La fuite d’Equifax",
+   "phrase": "En 2017, les données de près de la moitié des Américains volées chez une agence de crédit.",
+   "fil": "Nos données en fuite"
+  },
+  {
+   "date": "2027-10-27",
+   "numero": 47,
+   "titre": "Le premier message d’Internet",
+   "phrase": "Le 29 octobre 1969, ARPANET envoie deux lettres, puis plante. Anniversaire.",
+   "fil": "Qui tient les machines"
+  },
+  {
+   "date": "2027-11-03",
+   "numero": 48,
+   "titre": "Le ver Morris",
+   "phrase": "Le 2 novembre 1988, un programme d’étudiant paralyse une partie d’Internet. Anniversaire.",
+   "fil": "Quand tout s’arrête"
+  },
+  {
+   "date": "2027-11-10",
+   "numero": 49,
+   "titre": "La carte à puce, une invention française",
+   "phrase": "En 1974, Roland Moreno invente la puce de nos cartes bancaires.",
+   "fil": "L’IA à la maison"
+  },
+  {
+   "date": "2027-11-17",
+   "numero": 50,
+   "titre": "La panne de Galileo",
+   "phrase": "En juillet 2019, le GPS européen s’arrête près d’une semaine.",
+   "fil": "Une IA européenne"
+  },
+  {
+   "date": "2027-11-24",
+   "numero": 51,
+   "titre": "ChatGPT, deux mois qui ont tout changé",
+   "phrase": "Le 30 novembre 2022, un robot de conversation gratuit change nos habitudes. Anniversaire.",
+   "fil": "Les promesses de l’IA"
+  },
+  {
+   "date": "2027-12-01",
+   "numero": 52,
+   "titre": "Le premier SMS",
+   "phrase": "En décembre 1992, « Merry Christmas » part d’un ordinateur vers un téléphone. Anniversaire.",
+   "fil": "L’IA à la maison"
+  },
+  {
+   "date": "2027-12-08",
+   "numero": 53,
+   "titre": "Kodak invente la photo numérique",
+   "phrase": "En 1975, Kodak crée l’appareil numérique, et le range dans un tiroir.",
+   "fil": "Les géants gardent la main"
+  },
+  {
+   "date": "2027-12-15",
+   "numero": 54,
+   "titre": "Le transistor",
+   "phrase": "Le 16 décembre 1947, trois chercheurs inventent la pièce de base de toutes nos puces. Anniversaire.",
+   "fil": "Qui tient les machines"
+  },
+  {
+   "date": "2027-12-22",
+   "numero": 55,
+   "titre": "AlphaFold et les protéines",
+   "phrase": "En 2020, une IA tient une promesse : prédire la forme des protéines.",
+   "fil": "Les promesses de l’IA"
+  },
+  {
+   "date": "2027-12-29",
+   "numero": 56,
+   "titre": "La fin de MSN Messenger",
+   "phrase": "En 2013, des millions d’utilisateurs doivent quitter leur messagerie pour Skype.",
+   "fil": "Changer de fournisseur"
+  }
+ ],
+ "scenarios": [
+  {
+   "date": "2027-01-04",
+   "numero": 3,
+   "id": "sans-mot-de-passe",
+   "titre": "Et si vous n'aviez plus jamais de mot de passe ?"
+  },
+  {
+   "date": "2027-02-01",
+   "numero": 4,
+   "id": "satellite",
+   "titre": "Et si votre téléphone captait le réseau par satellite, partout ?"
+  },
+  {
+   "date": "2027-03-01",
+   "numero": 5,
+   "id": "cable-sous-marin",
+   "titre": "Et si un câble sous-marin était coupé ?"
+  },
+  {
+   "date": "2027-04-05",
+   "numero": 6,
+   "id": "prix-double",
+   "titre": "Et si votre fournisseur d'IA doublait ses prix demain ?"
+  },
+  {
+   "date": "2027-05-03",
+   "numero": 7,
+   "id": "sans-gps",
+   "titre": "Et si le GPS s'arrêtait une journée ?"
+  },
+  {
+   "date": "2027-06-07",
+   "numero": 8,
+   "id": "agent-achats",
+   "titre": "Et si votre assistant faisait vos achats à votre place ?"
+  },
+  {
+   "date": "2027-07-05",
+   "numero": 9,
+   "id": "centres-de-donnees-chaleur",
+   "titre": "Et si une canicule éteignait le cloud ?"
+  },
+  {
+   "date": "2027-08-02",
+   "numero": 10,
+   "id": "bulle-ia",
+   "titre": "Et si la bulle de l'IA éclatait demain ?"
+  }
+ ]
+}

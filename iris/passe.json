@@ -1,5 +1,5 @@
 {
-  "_lisez_moi": "Dans le passé (IRIS raconte, abonnement Membre). Un épisode par entrée, le plus récent en premier. statut : « bientot » (affiché sans lien) ou « publie » (audio, texte et sources ouverts aux membres). image : une vraie photo d'archives sous licence libre, retouchée dans le style Iris, sans logo de marque, avec son crédit. audio : fichier produit avec NotebookLM, toujours signalé comme voix générées par IA. image_position : la partie de l'image à garder quand elle est recadrée (par exemple « 75% 30% »). visuel_haut : le collage du haut de page (iris/assets/photos/…). extrait : le court résumé affiché à droite de l'épisode à la une. credit : affiché sous l'image (une illustration générée par IA le dit toujours) ; credit_url : le lien vers la licence, quand elle l'exige. Pour remplacer une image déjà en ligne, changer aussi son « ?v= » : les navigateurs gardent les images en mémoire un an. Même chose si une image ou un audio a été annoncé ici avant d'être déposé : l'« introuvable » reste en mémoire, changer son « ?v= » le répare.",
+  "_lisez_moi": "Dans le passé (IRIS raconte, abonnement Membre). Un épisode par entrée, le plus récent en premier. statut : « bientot » (affiché sans lien) ou « publie » (audio, texte et sources ouverts aux membres). sortie_le : la date de sortie ; un épisode « bientot » s'ouvre tout seul ce jour-là, à minuit (heure de Paris). image : une vraie photo d'archives sous licence libre, retouchée dans le style Iris, sans logo de marque, avec son crédit. audio : fichier produit avec NotebookLM, toujours signalé comme voix générées par IA. image_position : la partie de l'image à garder quand elle est recadrée (par exemple « 75% 30% »). visuel_haut : le collage du haut de page (iris/assets/photos/…). extrait : le court résumé affiché à droite de l'épisode à la une. credit : affiché sous l'image (une illustration générée par IA le dit toujours) ; credit_url : le lien vers la licence, quand elle l'exige. Pour remplacer une image déjà en ligne, changer aussi son « ?v= » : les navigateurs gardent les images en mémoire un an. Même chose si une image ou un audio a été annoncé ici avant d'être déposé : l'« introuvable » reste en mémoire, changer son « ?v= » le répare.",
   "visuel_haut": "assets/photos/passe-haut.jpg",
   "visuel_haut_alt": "Collage : une statue antique sur un soleil jaune, une fusée, une antenne, des lampes à vide et un ordinateur des années 1980",
   "episodes": [
@@ -248,6 +248,7 @@
       "numero": 5,
       "annee": 1982,
       "statut": "bientot",
+      "sortie_le": "2027-01-06",
       "audio": "assets/audio/passe-minitel-1982.m4a",
       "duree_min": 9,
       "titre": "Le Minitel, notre internet avant Internet",

@@ -14,7 +14,7 @@ const DEFAUT = {
 // type -> [fichier du dépôt, où trouver le contenu, adresse sur le site]
 const TYPES = {
   a: ["iris/publies.json", (d, id) => [...(d.une || []), ...(d.tous_connectes || [])].find((x) => x && x.id === id), (id) => `/#article-${id}`],
-  h: ["iris/passe.json", (d, id) => (d.episodes || []).find((x) => x && x.id === id && x.statut === "publie"), (id) => `/#passe-${id}`],
+  h: ["iris/passe.json", (d, id) => (d.episodes || []).find((x) => x && x.id === id && (x.statut === "publie" || (x.sortie_le && x.sortie_le <= new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" })))), (id) => `/#passe-${id}`],
   s: ["iris/plus.json", (d, id) => (d.et_si || []).find((x) => x && x.id === id), (id) => `/#plus-etsi-${id}`],
 };
 const RUBRIQUE = { a: "Iris", h: "Iris · Une histoire à écouter", s: "Iris · Un scénario à explorer" };

@@ -1,0 +1,42 @@
+{
+ "_lisez_moi": "Les alertes déjà vérifiées et rédigées par Claude, affichées dans le pilotage (« À envoyer »). Rien ne part tout seul : la rédaction choisit « Envoyer maintenant » ou « Programmer ». type : fournisseur, mercato ou autre. titre : 120 caractères au plus ; texte : 240 au plus. conseil : jour et heure proposés (heure de Paris). pourquoi : une phrase. expire : après cette date, l'alerte disparaît. cle : unique, jamais réutilisée. Les mouvements ajoutés à iris/mercato.json n'ont pas besoin d'être ici : leur notification est préparée toute seule.",
+ "alertes": [
+  {
+   "cle": "openai-voix-2027-01-06",
+   "type": "fournisseur",
+   "titre": "OpenAI arrête ses voix de synthèse mercredi 6 janvier",
+   "texte": "Les outils vocaux bâtis sur tts-1, tts-1-hd ou gpt-4o-mini-tts cesseront de fonctionner. À vérifier aussi chez vos prestataires.",
+   "conseil": "2027-01-04T09:00",
+   "pourquoi": "L'arrêt a lieu deux jours après.",
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "fournisseurs": [
+    "openai"
+   ],
+   "expire": "2027-01-06"
+  },
+  {
+   "cle": "cloudflare-belgique-2027-01-09",
+   "type": "fournisseur",
+   "titre": "Cloudflare coupe son annuaire Internet en Belgique samedi 9 janvier",
+   "texte": "Un site ou des équipes en Belgique ? Vérifiez les routeurs, serveurs et objets réglés sur 1.1.1.1 : ils n'ouvriront plus ni sites ni applications.",
+   "conseil": "2027-01-06T09:00",
+   "pourquoi": "La coupure a lieu trois jours après. La date a été reportée du 2 au 9 janvier.",
+   "source": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "fournisseurs": [],
+   "expire": "2027-01-09"
+  },
+  {
+   "cle": "openai-gpt4o-2027-01-14",
+   "type": "fournisseur",
+   "titre": "GPT-4o et GPT-4.1 s'arrêtent jeudi 14 janvier chez OpenAI",
+   "texte": "Les outils qui appellent encore ces modèles, ou leurs versions mini, par l'API d'OpenAI cesseront de fonctionner. OpenAI renvoie vers GPT-6 Luna.",
+   "conseil": "2027-01-11T09:00",
+   "pourquoi": "L'arrêt a lieu trois jours après.",
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "fournisseurs": [
+    "openai"
+   ],
+   "expire": "2027-01-14"
+  }
+ ]
+}

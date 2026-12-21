@@ -8,7 +8,7 @@ const NOM = "[A-Za-z0-9._-]+";
 // [motif du chemin demandé, chemin dans le dépôt, type, cache CDN en secondes]
 const PERMIS = [
   [new RegExp(`^donnees/${NOM}\\.json$`), (c) => `iris/${c}`, JSON_, 60],
-  [/^(publies|plus|passe|mercato|comparateur|fournisseurs|themes|mentions|fils)\.json$/, (c) => `iris/${c}`, JSON_, 60],
+  [/^(publies|plus|passe|mercato|comparateur|fournisseurs|themes|mentions|fils|programme|alertes)\.json$/, (c) => `iris/${c}`, JSON_, 60],
   [/^marches\.json$/, () => "public/marches.json", JSON_, 60],
   [new RegExp(`^cartes/${NOM}\\.jpg$`), (c) => `iris/${c}`, "image/jpeg", 3600],
   [new RegExp(`^dossiers/${NOM}\\.md$`), (c) => c, "text/plain; charset=utf-8", 300],

@@ -34,7 +34,7 @@ const lireBoite = async () => {
   }
   return items.sort((a, b) => String(b.recu_le).localeCompare(String(a.recu_le)));
 };
-const TYPES = { mercato: "Mercato", point: "Point du vendredi", autre: "Notification" };
+const TYPES = { mercato: "Mercato", fournisseur: "Côté fournisseurs", point: "Point du vendredi", autre: "Notification" };
 
 const lire = async () => {
   const plat = (await stockage.commande("HGETALL", FILE)) || [];
@@ -92,6 +92,7 @@ module.exports = async (req, res) => {
         a_valider: items.filter((i) => i.etat === "a_valider"),
         a_venir: items.filter((i) => i.etat === "programme").sort((a, b) => a.quand.localeCompare(b.quand)),
         envoyees,
+        traitees: items.filter((i) => ["envoye", "annule"].includes(i.etat)).map((i) => ({ id: i.id, titre: i.titre })),
         boite: (await lireBoite()).filter((b) => b.etat !== "ecarte"),
       });
     }
@@ -115,6 +116,8 @@ module.exports = async (req, res) => {
             recu_le: new Date().toISOString(), etat: "nouveau" }));
         }
       }
+      // Des candidats bruts, pas encore triés : ils sont rangés, sans déranger la rédaction. La revue du matin les vérifie.
+      if (c.silencieux) return res.status(200).json({ ok: true, recus: 0 });
       const r = await envoyer({ titre: String(c.titre || "IRIS").slice(0, 120), texte: String(c.texte || "").slice(0, 240),
         url: c.url || "/pilotage.html", sujet: "redaction" }, { journal: false });
       return res.status(200).json({ ok: true, recus: r.envoyes });
@@ -124,7 +127,7 @@ module.exports = async (req, res) => {
       // GitHub (mercato, point du vendredi, « Proposer une alerte ») ou la rédaction elle-même (« Nouvelle alerte » du pilotage).
       const x = c.item || {};
       const id = String(x.cle || crypto.randomUUID()).replace(/[^a-z0-9-]/gi, "-").slice(0, 100);
-      if (await stockage.commande("HEXISTS", FILE, id)) return res.status(200).json({ ok: true, deja: true });
+      if (await stockage.commande("HEXISTS", FILE, id)) return res.status(200).json({ ok: true, deja: true, id });
       const it = { id, type: TYPES[x.type] ? x.type : "autre", titre: String(x.titre || "").slice(0, 120), texte: String(x.texte || "").slice(0, 240),
         url: x.url || "/", sujet: x.sujet || "articles", fournisseurs: Array.isArray(x.fournisseurs) ? x.fournisseurs : [],
         equipes: Array.isArray(x.equipes) ? x.equipes.slice(0, 20).map((e) => String(e).slice(0, 40)) : [],
@@ -133,7 +136,7 @@ module.exports = async (req, res) => {
       if (!github) return res.status(200).json({ ok: true, id });   // écrite depuis le pilotage : inutile de la prévenir
       // La rédaction est prévenue sur son téléphone (rappels de pilotage activés).
       const court = it.titre.replace(/^Le mercato de l'IA · /, "");
-      await envoyer({ titre: `À valider · ${TYPES[it.type]}`, texte: `${court}. Envoyer, programmer ou annuler dans le pilotage.`,
+      await envoyer({ titre: `Prête à envoyer · ${TYPES[it.type]}`, texte: `${court}. Maintenant, ou programmée ? À vous de choisir.`,
         url: "/pilotage.html#notifications", sujet: "redaction" }, { journal: false }).catch(() => null);
       return res.status(200).json({ ok: true, id });
     }

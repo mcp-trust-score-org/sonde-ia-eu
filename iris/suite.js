@@ -71,9 +71,10 @@
     (pub.une || []).forEach((a) => a && a.id && article(a, a.id));
     (pub.tous_connectes || []).forEach((a) => a && a.id && article({ ...a, rubrique: "tous_connectes" }, a.id));
     Object.entries(articlesEnPlus || {}).forEach(([id, a]) => a && !a.demo && a.title && article(a, id));
+    const ajd = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
     ((d.passe && d.passe.episodes) || []).forEach((e) => ajoute({
       id: "histoire-" + e.id, type: "histoire", titre: brut(e.titre), img: e.image || "", pos: e.image_position || "", lien: `#passe-${e.id}`, temps: +e.duree_min || 0,
-      date: String(e.publie_le || "").slice(0, 10), acces: "membre", publie: e.statut === "publie",
+      date: String(e.publie_le || e.sortie_le || "").slice(0, 10), acces: "membre", publie: e.statut === "publie" || !!(e.audio && e.sortie_le && e.sortie_le <= ajd),
       _t: norm([e.titre, e.chapo, e.extrait].join(" ")), _titre: norm(e.titre),
     }));
     const plus = d.plus || {};

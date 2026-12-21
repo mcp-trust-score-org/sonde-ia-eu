@@ -1907,7 +1907,7 @@ function paCarte(ep) {
   const corps = `${paVisuel(ep, "pa-vignette")}
       <div class="pa-corps"><span class="pa-kicker pa-kicker-sombre">Épisode ${echap(ep.numero)} · ${echap(ep.annee)}</span>
         <b class="pa-titre">${echap(ep.titre)}</b><span class="pa-chapo">${echap(ep.chapo)}</span>
-        <span class="pa-pied">${pret ? `<span>${PA_ICONE_PLAY} Écouter · Lire</span>` : `<span class="pa-pied-bientot">Bientôt</span>`}<span class="pa-duree">${ep.duree_min ? ep.duree_min + " min" : ""}</span></span></div>`;
+        <span class="pa-pied">${pret ? `<span>${PA_ICONE_PLAY} Écouter · Lire</span>` : `<span class="pa-pied-bientot">${ep.sortie_le ? "Le " + new Date(ep.sortie_le + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : "Bientôt"}</span>`}<span class="pa-duree">${ep.duree_min ? ep.duree_min + " min" : ""}</span></span></div>`;
   return pret ? `<a class="pa-carte" href="#passe-${echap(ep.id)}">${corps}</a>` : `<div class="pa-carte pa-carte-bientot">${corps}</div>`;
 }
 function paTrier(liste) {
@@ -2041,8 +2041,14 @@ function passeAfficher(id) {
     if (d) d.disabled = car.scrollLeft + car.clientWidth > car.scrollWidth - 4;
   }, true);
 })();
+// Un épisode « bientot » dont la date de sortie est arrivée s'ouvre tout seul (heure de Paris).
+function passeOuvrir(d) {
+  const ajd = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
+  ((d && d.episodes) || []).forEach((e) => { if (e.statut === "bientot" && e.audio && e.sortie_le && e.sortie_le <= ajd) { e.statut = "publie"; e.publie_le = e.publie_le || e.sortie_le; } });
+  return d;
+}
 frais("passe.json").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
-  PASSE = d || { episodes: [] };
+  PASSE = passeOuvrir(d) || { episodes: [] };
   if (PASSE_ATTENTE !== null) { passeAfficher(PASSE_ATTENTE); PASSE_ATTENTE = null; }
   else if ((location.hash || "").slice(1).startsWith("passe")) passeAfficher((location.hash || "").slice(7));
 });
