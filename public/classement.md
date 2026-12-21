@@ -18,7 +18,7 @@ Erreurs : ovhcloud (anonyme) – réponse vide (7)
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 63 | 100 % | 282 ms / 5309 ms | 615 ms | 58.5 | 77.8 % | – |
+| 1 | ovhcloud (anonyme) | 62 | 100 % | 276 ms / 5389 ms | 604 ms | 58.7 | 77.4 % | – |
 
 ## Modèles absents du catalogue
 
