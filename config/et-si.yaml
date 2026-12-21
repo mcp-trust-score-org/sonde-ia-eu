@@ -23,6 +23,13 @@ reglages:
   programme:
     "2026-12-07": post-quantique
     "2027-01-04": sans-mot-de-passe
+    "2027-02-01": satellite
+    "2027-03-01": cable-sous-marin
+    "2027-04-05": prix-double
+    "2027-05-03": sans-gps
+    "2027-06-07": agent-achats
+    "2027-07-05": centres-de-donnees-chaleur
+    "2027-08-02": bulle-ia
 
 sujets:
   - id: edge
@@ -78,4 +85,16 @@ sujets:
     question: "Et si le GPS s'arrêtait une journée ?"
     angle: "Brouillage, panne, tempête solaire : tout ce qui dépend du positionnement par satellite, bien au-delà de la carte sur le téléphone."
     mots_cles: [gps, galileo, brouillage, géolocalisation, tempête solaire]
+    sources_de_base: []
+
+  - id: prix-double
+    question: "Et si votre fournisseur d'IA doublait ses prix demain ?"
+    angle: "Les prix de l'IA changent sans que le client ait son mot à dire : ce qu'on peut négocier, ce que coûte un changement de fournisseur, et ce qu'on a déjà vu."
+    mots_cles: [hausse de prix, double ses prix, prix de l'api, changer de fournisseur, réversibilité, price hike]
+    sources_de_base: []
+
+  - id: bulle-ia
+    question: "Et si la bulle de l'IA éclatait demain ?"
+    angle: "Si des fournisseurs d'IA disparaissaient ou coupaient leurs offres gratuites : quels outils du quotidien s'arrêteraient, et lesquels resteraient. Jamais un conseil de placement ni un article de Bourse."
+    mots_cles: [bulle de l'ia, bulle ia, ai bubble, faillite, fin de l'offre gratuite]
     sources_de_base: []
