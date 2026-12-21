@@ -454,7 +454,13 @@ class Redacteur:
             # avec la consigne de rédaction. Sans cela, la requête dépasse la limite de Groq.
             return "".join(m for m in morceaux if not m.startswith("## ") or m.startswith(("## 0.", "## 2.")))
         garde = {"une": "## 2.", "tous_connectes": "## 3.", "detour": "## 4.", "et_si": "## 6."}[rubrique]
-        return "".join(m for m in morceaux if not m.startswith("## ") or m.startswith(("## 0.", "## 1.", "## 5.", garde)))
+        texte = "".join(m for m in morceaux if not m.startswith("## ") or m.startswith(("## 0.", "## 1.", "## 5.", garde)))
+        if rubrique != "et_si":
+            # « Les sujets qui font réfléchir » (mercato, marchés publics, panier) ne sert pas à écrire un article
+            # du jour : ces pistes sont repérées par le code. Sans ce retrait, la consigne de Tous connectés
+            # dépasse la limite de Groq (erreur 413 tous les jours depuis le 12 décembre 2026). Et si… la garde.
+            texte = re.sub(r"(?ms)^### Les sujets qui font réfléchir\b.*?(?=^### |^## |\Z)", "", texte)
+        return texte
 
     def ecrire(self, consigne: str, fiche: dict, rubrique: str | None = None) -> dict:
         """Essaie le modèle qui a répondu en dernier, puis les autres dans l'ordre ; garde celui qui répond."""
