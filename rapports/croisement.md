@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-21T15:24:30Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-21T15:11:00Z
+Généré le 2026-12-21T16:24:30Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-21T16:11:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -19,7 +19,7 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 
 ### Cloudflare : Increased HTTP Errors in Amsterdam — Mistral
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 7
+- Mesures dans la fenêtre : 14
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Cloudflare : PagerDuty Alert Delivery Delays — Mistral

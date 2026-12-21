@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T15:22:17+00:00",
+ "genere_le": "2026-12-21T16:22:18+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -129,16 +130,16 @@
  "angles_morts_sonde": [],
  "ecartes_pages_de_statut": [
   {
-   "titre": "Cloudflare : Network Performance Issues in São Paulo, Brazil",
-   "debut": "2026-12-19T19:35+00:00",
-   "raison": "localisé hors de nos zones",
-   "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
-  },
-  {
    "titre": "Cloudflare : Incorrect geo location for some Cloudflare WARP users",
    "debut": "2026-12-18T07:25+00:00",
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721"
+  },
+  {
+   "titre": "Cloudflare : Network Performance Issues in São Paulo, Brazil",
+   "debut": "2026-12-19T19:35+00:00",
+   "raison": "localisé hors de nos zones",
+   "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
   },
   {
    "titre": "Cloudflare : Increased latency and packet loss in Mumbai and New Delhi.",
@@ -170,14 +171,5 @@
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl"
   }
- ],
- "tri_presse": {
-  "articles": 1,
-  "sans_acteur": 1,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
