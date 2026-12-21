@@ -12,13 +12,13 @@ Erreurs : ovhcloud (anonyme) – réponse vide (7)
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 60 | 100 % | 710 ms / 2398 ms | 910 ms | 55.4 | 90 % | – |
+| 1 | ovhcloud (anonyme) | 59 | 100 % | 708 ms / 2404 ms | 935 ms | 54.6 | 89.8 % | – |
 
 ## mistral-small-3.2
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 66 | 100 % | 295 ms / 6632 ms | 622 ms | 55.3 | 77.3 % | – |
+| 1 | ovhcloud (anonyme) | 65 | 100 % | 298 ms / 6709 ms | 629 ms | 53.1 | 76.9 % | – |
 
 ## Modèles absents du catalogue
 
