@@ -2545,3 +2545,15 @@ button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
     background: #111 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
     clip-path: polygon(0 100%, 0 78%, 100% 30%, 100% 100%); }
 }
+
+/* Tous les épisodes : un carrousel de 3 cartes, avec des flèches. Pas de défilement automatique. */
+.pa-liste-outils { display: flex; align-items: center; gap: 14px; }
+.pa-fleches { display: inline-flex; gap: 8px; }
+.pa-fleche { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid #141414; background: transparent; color: #141414; font: 700 18px var(--f-body); cursor: pointer; }
+.pa-fleche:hover:not(:disabled) { background: #141414; color: var(--yellow); }
+.pa-fleche:disabled { opacity: .3; cursor: default; }
+.pa-grille.pa-carrousel { display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 2px 2px 8px; margin: -2px -2px 0; }
+.pa-carrousel::-webkit-scrollbar { display: none; }
+.pa-carrousel .pa-carte { flex: 0 0 calc((100% - 44px) / 3); scroll-snap-align: start; }
+@media (max-width: 1000px) { .pa-carrousel .pa-carte { flex-basis: calc((100% - 22px) / 2); } }
+@media (max-width: 600px) { .pa-carrousel .pa-carte { flex-basis: 82%; } .pa-fleches { display: none; } }

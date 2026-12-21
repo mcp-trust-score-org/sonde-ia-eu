@@ -1955,8 +1955,15 @@ function passeAfficher(id) {
   const eps = PASSE.episodes || [];
   const ep = id && eps.find((x) => x.id === id && x.statut === "publie");
   if (ep) { boite.innerHTML = paEpisode(ep); poserFil("#passe-" + ep.id, boite); window.scrollTo(0, 0); return; }
+  // La une ne dépend pas du tri choisi : c'est toujours le dernier épisode publié.
+  const triAvant = PASSE_TRI; PASSE_TRI = "recent";
   const une = paTrier(eps)[0];
-  const reste = paTrier(eps.filter((x) => x !== une));
+  PASSE_TRI = triAvant;
+  // La liste suit l'ordre des épisodes (numéros) ; les épisodes « bientôt » viennent toujours après.
+  const num = (x) => Number(x.numero) || 0;
+  const autres = eps.filter((x) => x !== une);
+  const reste = [...autres.filter((x) => x.statut === "publie").sort((a, b) => (PASSE_TRI === "ancien" ? num(a) - num(b) : num(b) - num(a))),
+    ...autres.filter((x) => x.statut !== "publie").sort((a, b) => num(a) - num(b))];
   const haut = /^[\w\-./]+$/.test(PASSE.visuel_haut || "") ? PASSE.visuel_haut : "";
   boite.innerHTML = `
     <header class="pa-tete${haut ? " pa-tete-sombre" : ""}">
@@ -1968,8 +1975,9 @@ function passeAfficher(id) {
     </header>
     ${une ? paUne(une) : `<p class="muted">Le premier épisode arrive bientôt.</p>`}
     ${reste.length ? `<div class="pa-liste-tete"><h2 class="pa-h2">Tous les épisodes</h2>
-      <label class="pa-tri">Trier : <select data-pa-tri><option value="recent"${PASSE_TRI === "recent" ? " selected" : ""}>Du plus récent</option><option value="ancien"${PASSE_TRI === "ancien" ? " selected" : ""}>Du plus ancien</option></select></label></div>
-      <div class="pa-grille">${reste.map(paCarte).join("")}</div>` : ""}
+      <div class="pa-liste-outils"><label class="pa-tri">Trier : <select data-pa-tri><option value="recent"${PASSE_TRI === "recent" ? " selected" : ""}>Du plus récent</option><option value="ancien"${PASSE_TRI === "ancien" ? " selected" : ""}>Du plus ancien</option></select></label>
+        ${reste.length > 3 ? `<span class="pa-fleches"><button type="button" class="pa-fleche" data-pa-defile="-1" aria-label="Épisodes précédents" disabled>←</button><button type="button" class="pa-fleche" data-pa-defile="1" aria-label="Épisodes suivants">→</button></span>` : ""}</div></div>
+      <div class="pa-grille pa-carrousel" tabindex="0" aria-label="Tous les épisodes, à faire défiler">${reste.map(paCarte).join("")}</div>` : ""}
     <p class="pa-pied-page"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zm16 0h-3v6h2a1 1 0 0 0 1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
       Avec l'abonnement Membre, inclus dans l'offre Pro. Un nouvel épisode chaque semaine. Rien n'est raconté sans source.</p>
     <p class="pa-mentions">Illustrations générées par IA, signalées comme telles ; photos d'archives créditées dans chaque épisode. Voix des épisodes générées par IA avec NotebookLM.</p>`;
@@ -1989,6 +1997,12 @@ function passeAfficher(id) {
         p.toggleAttribute("inert", cache);
         if (cache) p.setAttribute("aria-hidden", "true"); else p.removeAttribute("aria-hidden");
       });
+      return;
+    }
+    const fleche = ev.target.closest("[data-pa-defile]");
+    if (fleche) {
+      const car = page.querySelector(".pa-carrousel"), carte = car && car.querySelector(".pa-carte");
+      if (car && carte) car.scrollBy({ left: Number(fleche.dataset.paDefile) * (carte.getBoundingClientRect().width + 22), behavior: "smooth" });
       return;
     }
     const play = ev.target.closest("[data-pa-play]");
@@ -2019,6 +2033,13 @@ function passeAfficher(id) {
   page.addEventListener("change", (ev) => {
     if (ev.target.matches("[data-pa-tri]")) { PASSE_TRI = ev.target.value; passeAfficher(""); }
   });
+  page.addEventListener("scroll", (ev) => {
+    const car = ev.target;
+    if (!car.classList || !car.classList.contains("pa-carrousel")) return;
+    const [g, d] = page.querySelectorAll("[data-pa-defile]");
+    if (g) g.disabled = car.scrollLeft < 4;
+    if (d) d.disabled = car.scrollLeft + car.clientWidth > car.scrollWidth - 4;
+  }, true);
 })();
 frais("passe.json").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
   PASSE = d || { episodes: [] };
