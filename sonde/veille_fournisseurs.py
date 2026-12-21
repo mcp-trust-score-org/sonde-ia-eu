@@ -442,4 +442,5 @@ def notification(s: dict) -> dict | None:
              else f"Côté fournisseurs : {len(neufs)} annonces à vérifier")
     texte = f"{p['media']} · {p['titre']}" + (f" (et {len(neufs) - 1} autre{'s' if len(neufs) > 2 else ''})" if len(neufs) > 1 else "")
     return {"action": "signaler", "titre": titre, "texte": texte[:240], "url": "/pilotage.html#veille",
-            "elements": [{k: c.get(k) for k in ("media", "titre", "url", "date", "etiquette", "fournisseurs")} for c in neufs]}
+            "elements": [{k: c.get(k) for k in ("media", "titre", "url", "date", "etiquette", "fournisseurs")} for c in neufs],
+            "silencieux": True}      # rangés sans notification : la revue du matin les vérifie d'abord, comme pour le mercato
