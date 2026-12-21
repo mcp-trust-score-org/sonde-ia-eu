@@ -191,6 +191,91 @@
    ]
   },
   {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "origine": "hors_panne",
+   "tag_interne": "Non mesuré",
+   "auteur": "Claude (revue du matin)",
+   "theme": "energie",
+   "image": "assets/photos/energie.jpg",
+   "article": {
+    "tag": "Énergie, À chaud",
+    "title": "Un réseau électrique américain craint l'été 2027.<br/>Les data centers coupés <mark>en premier ?</mark>",
+    "chapo": "PJM fait circuler l'électricité dans treize États américains et à Washington. Son message du 16 décembre est clair : il faut se préparer à de possibles coupures, temporaires et contrôlées. Et il aimerait que les centres de données passent avant les foyers dans l'ordre des coupures.",
+    "fait": [
+     "Selon PJM, la demande augmente plus vite que les centrales et les lignes. Les centres de données y sont pour beaucoup : ils consomment presque autant à toute heure, toute l'année. Le risque pourrait apparaître dès l'été 2027 dans certaines parties du Maryland, de Washington et de la Virginie du Nord.",
+     "PJM parle d'un risque, pas d'une certitude. Couper des clients resterait un dernier recours."
+    ],
+    "consequence": [
+     "Le gestionnaire demande donc un nouvel outil : pouvoir réduire la consommation des nouveaux centres de données, ou les faire passer sur leurs groupes de secours, avant de toucher aux habitants. Aujourd'hui, il ne peut le faire que sous des ordres d'urgence fédéraux, au tout dernier moment. Une première proposition a déjà été refusée par le régulateur américain de l'énergie.",
+     "La Virginie du Nord n'est pas un endroit comme un autre : elle concentre une part importante des centres de données de la planète. Amazon y fait tourner les commandes centrales de plusieurs services utilisés partout, dont la gestion des accès."
+    ],
+    "lien": [
+     "Une entreprise française peut donc héberger ses données en Europe et dépendre quand même de cette région. Amazon l'écrit dans sa documentation : si elle a un problème, créer ou modifier un accès peut devenir impossible, même si l'existant est conçu pour continuer. Le règlement européen DORA impose aux acteurs financiers un registre de leurs prestataires informatiques et des sous-traitants : un bon point de départ pour repérer ce genre de dépendance.",
+     "Dans les plans de continuité, qui a déjà posé la question de l'électricité à ses fournisseurs de cloud ?"
+    ],
+    "une_mini": {
+     "fait": "PJM, grand réseau électrique américain, alerte sur de possibles coupures contrôlées dès l'été 2027.",
+     "consequence": "PJM veut pouvoir réduire les nouveaux centres de données avant de couper les foyers.",
+     "dependance": "Des services cloud utilisés partout gardent leurs commandes centrales en Virginie du Nord."
+    },
+    "sources": [
+     {
+      "label": "PJM : le message de son directeur des opérations (en anglais)",
+      "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/"
+     },
+     {
+      "label": "Le Monde Informatique : la demande électrique des data centers menace les réseaux",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux"
+     },
+     {
+      "label": "TechTarget : le refus du régulateur et le conflit avec les États (en anglais)",
+      "url": "https://www.techtarget.com/news/pjm-states-take-governance-fight-to-ferc-as-data-center-demand-grows/886368/"
+     },
+     {
+      "label": "Amazon Web Services : les services qui dépendent de la Virginie du Nord (en anglais)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/global-services.html"
+     },
+     {
+      "label": "AMF : ce que DORA demande sur les prestataires informatiques",
+      "url": "https://www.amf-france.org/fr/actualites-publications/dossiers-thematiques/dora"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "sujet": "Réseau électrique et centres de données",
+    "articles_de_presse": [
+     {
+      "titre": "PJM : le message de son directeur des opérations (en anglais)",
+      "url": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads/",
+      "etat": "lu"
+     },
+     {
+      "titre": "Le Monde Informatique : la demande électrique des data centers menace les réseaux",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux",
+      "etat": "lu"
+     },
+     {
+      "titre": "TechTarget : le refus du régulateur et le conflit avec les États (en anglais)",
+      "url": "https://www.techtarget.com/news/pjm-states-take-governance-fight-to-ferc-as-data-center-demand-grows/886368/",
+      "etat": "lu"
+     },
+     {
+      "titre": "Amazon Web Services : les services qui dépendent de la Virginie du Nord (en anglais)",
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/global-services.html",
+      "etat": "lu"
+     },
+     {
+      "titre": "AMF : ce que DORA demande sur les prestataires informatiques",
+      "url": "https://www.amf-france.org/fr/actualites-publications/dossiers-thematiques/dora",
+      "etat": "lu"
+     }
+    ]
+   },
+   "alertes_charte": []
+  },
+  {
    "rubrique": "tous_connectes",
    "auteur": "fiche",
    "article": {},
