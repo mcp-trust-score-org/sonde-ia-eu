@@ -11,9 +11,7 @@ const NOMS = { une: "À la une", tous_connectes: "Tous connectés", detour: "Le 
 // Même rythme que config/redaction.yaml (0 = lundi … 6 = dimanche). À changer aux deux endroits.
 function prevus(jourSemaine, quantieme) {
   const r = [];
-  if (jourSemaine === 0) r.push("une");                       // bilan de la semaine
-  if ([0, 2, 4, 5].includes(jourSemaine)) r.push("tous_connectes");
-  if ([1, 4].includes(jourSemaine)) r.push("detour");
+  r.push("une", "tous_connectes", "detour");                  // tous les jours depuis le 21/12/2026
   if (jourSemaine === 0 && quantieme <= 7) r.push("et_si");
   return r;
 }
