@@ -13,11 +13,11 @@ rythme:
     par_jour: 1
     bilan_le: 0                 # bilan de la semaine chaque lundi
   tous_connectes:
-    jours: [0, 2, 4, 5]         # 4 sujets par semaine : lundi, mercredi, vendredi, samedi
+    jours: [0, 1, 2, 3, 4, 5, 6]  # tous les jours (21/12/2026) : avec l'À la une, 2 articles par jour, ~20 min de lecture gratuite
     reflexe_de_la_semaine: 0    # le lundi
   detour:
-    jours: [1, 4]               # le mardi et le vendredi : le Détour bouge tous les 3 ou 4 jours
-    liens: 5                    # 5 propositions ; la rédaction garde celles qu'elle veut (« liens à garder »)
+    jours: [0, 1, 2, 3, 4, 5, 6]  # tous les jours (21/12/2026) : 3 candidats la nuit, UN lien publié l'après-midi
+    liens: 3                    # 3 candidats ; la tâche de l'après-midi en choisit un seul (« liens à garder »)
   meteo_semaine:
     jour: 6                     # le dimanche : la météo de la semaine (lundi → samedi), à publier le jour même
   sujet_du_jour:                # À la une hors panne : le sujet tech le plus repris par la presse (9/12/2026)
