@@ -1,0 +1,29 @@
+{
+  "_lisez_moi": "L'observatoire « Où va l'argent de l'IA » (La Ligue IA, onglet « L'argent », bouton « Voir l'évolution » du tournoi des géants). Lu en direct par le site : pas de redéploiement. « serie » : l'investissement privé dans l'IA, en milliards de dollars de 2021 (corrigés de l'inflation), par année et par région ; « monde » est le total, « reste du monde » est calculé. Source : AI Index (Stanford HAI), via Our World in Data. À mettre à jour une fois par an, à chaque nouvelle édition de l'AI Index (avril) : ajouter l'année, changer « mis_a_jour ». « levees » : les levées d'un milliard ou plus, la plus récente en premier ; « r » = usa, europe ou chine (le siège de l'entreprise) ; chaque levée a sa source, ouverte et lue avant d'entrer. « mercato_annee » : l'année des chiffres du mercato rappelés sur la page.",
+  "mis_a_jour": "2026-12-21",
+  "unite": "milliards de dollars de 2021",
+  "serie": {
+    "2016": { "usa": 11.46, "europe": 1.39, "chine": 5.10, "monde": 19.34 },
+    "2017": { "usa": 15.55, "europe": 2.86, "chine": 7.31, "monde": 28.43 },
+    "2018": { "usa": 22.72, "europe": 3.24, "chine": 15.07, "monde": 46.51 },
+    "2019": { "usa": 33.99, "europe": 6.71, "chine": 14.90, "monde": 61.66 },
+    "2020": { "usa": 46.29, "europe": 6.49, "chine": 17.87, "monde": 77.25 },
+    "2021": { "usa": 86.86, "europe": 14.65, "chine": 25.89, "monde": 145.40 },
+    "2022": { "usa": 56.65, "europe": 13.69, "chine": 13.95, "monde": 104.64 },
+    "2023": { "usa": 64.35, "europe": 10.80, "chine": 8.42, "monde": 92.79 },
+    "2024": { "usa": 94.63, "europe": 16.87, "chine": 8.11, "monde": 130.85 },
+    "2025": { "usa": 240.61, "europe": 17.61, "chine": 10.45, "monde": 290.09 }
+  },
+  "sources": {
+    "serie": { "label": "AI Index (Stanford HAI), via Our World in Data", "url": "https://ourworldindata.org/grapher/private-investment-in-artificial-intelligence" },
+    "chine": { "label": "AI Index 2026", "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy", "texte": "Ces chiffres sous-estiment la Chine : ses fonds publics d'orientation auraient placé environ 184 Md$ dans l'IA entre 2000 et 2023." },
+    "ocde": { "label": "OCDE", "url": "https://www.oecd.org/fr/about/news/announcements/2026/02/ai-firms-capture-61-percent-of-global-venture-capital-in-2025.html", "texte": "Selon l'OCDE, 61 % du capital-risque mondial est allé à des entreprises d'IA en 2025, contre 30 % en 2022." }
+  },
+  "mercato_annee": 2026,
+  "levees": [
+    { "r": "europe", "date": "2026-09-08", "qui": "Mistral AI", "quoi": "lève 3 Md€, menée par Samsung, avec le Scaleup Europe Fund.", "montant": "+3 Md€", "source": "Euronews", "url": "https://fr.euronews.com/2026/09/08/mistral-ai-leve-un-montant-record-de-3-milliards-deuros-lors-dun-tour-mene-par-samsung" },
+    { "r": "chine", "date": "2026-07-29", "qui": "Moonshot AI (Kimi)", "quoi": "lève 3,5 Md$ et vaut 35 Md$.", "montant": "+3,5 Md$", "source": "Dealroom", "url": "https://dealroom.co/news/141770-moonshot-ai-hits-35b-valuation-on-3-5b-raise-eyes-50b-ahead-of-ipo/" },
+    { "r": "usa", "date": "2026-06", "date_texte": "2e trim.", "qui": "Anthropic", "quoi": "boucle une série H de 65 Md$.", "montant": "+65 Md$", "source": "Paperjam, d'après PitchBook", "url": "https://paperjam.lu/article/ia-le-financement-senvole-pousse-par-les-megatransactions" },
+    { "r": "usa", "date": "2026-03-31", "qui": "OpenAI", "quoi": "finalise une levée de 122 Md$.", "montant": "+122 Md$", "source": "OpenAI", "url": "https://openai.com/fr-FR/index/accelerating-the-next-phase-ai/" }
+  ]
+}

@@ -2591,3 +2591,101 @@ button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
   .tg-ret-titre { margin: 0 0 4px; }
   .tg-retenir p { border-left: 0; padding: 2px 0; }
 }
+
+/* ---------- L'observatoire « Où va l'argent de l'IA » (onglet « L'argent » de la Ligue IA, 21/12/2026) ----------
+   La carte du tournoi des géants, des filtres région et période, le total, l'évolution, les grandes levées,
+   et le fil d'Iris « La carte des puissances » en carrousel (3 cartes à l'affiche). */
+.ob { --ob-trait: #E3D9C8; color: #0A0A0A; }
+.ob-attente { color: #6B655C; padding: 30px 0; }
+.ob-tete { display: flex; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-top: 8px; }
+.ob-sur { margin: 0 0 6px; font: 800 12.5px var(--f-body); letter-spacing: .24em; text-transform: uppercase; }
+.ob-titre { margin: 0; font: 700 clamp(32px, 4.4vw, 52px)/1 var(--f-analyse); }
+.ob-trait { display: inline-block; width: 46px; height: 7px; border-radius: 4px; background: #FFCC00; vertical-align: middle; margin-left: 14px; }
+.ob-chapo { margin: 8px 0 0; font: 19px/1.35 var(--f-analyse); }
+.ob-maj { margin: 0 0 0 auto; font-size: 14px; border-left: 1.4px solid #CFC6B6; padding-left: 16px; } .ob-maj b { display: block; }
+.ob-filtres { position: sticky; top: 72px; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 18px 0 0; padding: 10px 0;
+  background: rgba(247, 241, 233, .94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--ob-trait); }
+.ob-filtres > span { font: 800 12px var(--f-body); letter-spacing: .14em; text-transform: uppercase; }
+.ob-seg { display: inline-flex; flex-wrap: wrap; gap: 2px; background: #EDE5D8; border-radius: 99px; padding: 4px; }
+.ob-seg button { font: 700 14.5px var(--f-body); color: #0A0A0A; border: 0; background: transparent; padding: 9px 16px; min-height: 40px; border-radius: 99px; cursor: pointer; }
+.ob-seg button:hover { background: #E2D8C7; }
+.ob-seg button[aria-pressed="true"] { background: #0A0A0A; color: #FFCC00; }
+.ob-seg button:focus-visible, .ob-etiq:focus-visible, .ob-nav button:focus-visible { outline: 3px solid #FFCC00; outline-offset: 2px; }
+.ob-seg i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 7px; }
+.ob-grille { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 16px; margin-top: 18px; align-items: start; }
+.ob-col { display: grid; gap: 16px; min-width: 0; }
+.ob-boite { background: #FBF6EE; border: 1px solid var(--ob-trait); border-radius: 18px; padding: 18px 20px; min-width: 0; }
+.ob-dt { margin: 0 0 10px; font: 800 12.5px var(--f-body); letter-spacing: .18em; text-transform: uppercase; }
+.ob-note { margin: 10px 0 0; font-size: 12.5px; line-height: 1.45; color: #4A4540; }
+.ob a { color: inherit; } .ob-note a, .ob-lv a { color: #6B655C; }
+.ob-carte-boite { padding: 0 0 12px; overflow: hidden; }
+.ob-carte { position: relative; }
+.ob-carte img { display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(#000 80%, transparent); mask-image: linear-gradient(#000 80%, transparent); }
+.ob-fils { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ob-fils path { fill: none; stroke: #0A0A0A; stroke-width: 2; transition: opacity .25s; }
+.ob-etiq { position: absolute; width: 20%; background: #FBF3E4; color: #0A0A0A; border: 1.6px solid #0A0A0A; border-radius: 14px; padding: 8px 12px 9px; text-align: left; cursor: pointer;
+  font: inherit; transition: opacity .25s, transform .2s, background .25s; }
+.ob-etiq:hover { transform: translateY(-2px); }
+.ob-n { display: block; font: 700 clamp(12px, 1.3vw, 17px) var(--f-analyse); }
+.ob-m { display: block; font: 700 clamp(15px, 2vw, 28px)/1.05 var(--f-analyse); white-space: nowrap; }
+.ob-s { display: block; margin-top: 2px; font-size: 12px; }
+.ob-etiq.ob-actif { background: #0A0A0A; color: #FFF; } .ob-etiq.ob-actif .ob-m { color: #FFCC00; }
+.ob-etiq.ob-eteint { opacity: .28; }
+.ob-legende { margin: 4px 16px 0; font-size: 12px; color: #4A4540; }
+.ob-entete { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.ob-entete h4 { margin: 0; font: 700 26px var(--f-analyse); } .ob-entete span { font-size: 13px; color: #4A4540; }
+.ob-lv { display: grid; grid-template-columns: 14px 64px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid var(--ob-trait); font-size: 14.5px; }
+.ob-o { width: 12px; height: 12px; border: 2.5px solid #FFCC00; border-radius: 50%; }
+.ob-montant { background: #FCE7A3; border-radius: 8px; padding: 3px 9px; font-weight: 800; white-space: nowrap; }
+.ob-lv a { font-size: 12px; }
+.ob-vide { margin: 0; padding: 10px 0; border-top: 1px solid var(--ob-trait); color: #6B655C; font-size: 14px; }
+.ob-total { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; } .ob-total > b { font: 700 clamp(42px, 5vw, 62px)/1 var(--f-analyse); }
+.ob-pastille { background: #FCE7A3; border-radius: 10px; padding: 6px 10px; font-size: 12.5px; line-height: 1.25; } .ob-pastille b { display: block; font-size: 19px; }
+.ob-barres { display: flex; align-items: flex-end; gap: 6px; height: 220px; border-bottom: 1px solid #CFC6B6; }
+.ob-an { flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; transition: opacity .25s; }
+.ob-an em { font-style: normal; font-size: 11px; color: #4A4540; } .ob-an small { font-size: 11px; margin-top: 4px; }
+.ob-hors { opacity: .25; }
+.ob-pile { width: 76%; height: calc(100% - 36px); display: flex; flex-direction: column; justify-content: flex-end; } .ob-pile i { display: block; transition: height .35s; }
+.ob-bu { background: #0A0A0A; } .ob-be { background: #FFCC00; } .ob-bk { background: #B7AC98; } .ob-br { background: #E6DED0; }
+.ob-leg { display: flex; flex-wrap: wrap; gap: 14px; margin: 10px 0 0; font-size: 12.5px; } .ob-leg i { display: inline-block; width: 11px; height: 11px; margin-right: 6px; vertical-align: -1px; }
+/* Le fil d'Iris en carrousel : les cartes du site (.sl-carte), 3 à l'affiche */
+.ob-fil { margin-top: 28px; }
+.ob-fil-tete { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+.ob-fil-titre { margin: 0; font: 800 italic clamp(28px, 4vw, 44px)/1 var(--f-display); text-transform: uppercase; }
+.ob-nav { display: flex; align-items: center; gap: 10px; } .ob-nav p { margin: 0 6px 0 0; font-size: 14px; color: #4A4540; } .ob-nav p b { color: #0A0A0A; }
+.ob-nav button { width: 44px; height: 44px; border-radius: 50%; border: 1.6px solid #0A0A0A; background: transparent; color: #0A0A0A; font-size: 20px; cursor: pointer; }
+.ob-nav button:disabled { opacity: .3; cursor: default; }
+.ob-rail { list-style: none; margin: 16px 0 0; padding: 0 0 4px; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 32px) / 3); gap: 16px;
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.ob-rail::-webkit-scrollbar { display: none; }
+.ob-rail li { display: flex; min-width: 0; scroll-snap-align: start; }
+.ob-rail .sl-carte { width: 100%; }
+.ob-min { display: inline-block; background: #FFCC00; color: #0A0A0A; font-weight: 800; font-size: 11px; padding: 2px 7px; border-radius: 4px; }
+.ob-points { display: flex; justify-content: center; gap: 6px; margin-top: 12px; } .ob-points i { width: 8px; height: 8px; border-radius: 50%; background: #D8CDBA; }
+.ob-points i.ob-on { width: 22px; border-radius: 4px; background: #0A0A0A; }
+.ob-temps { margin-top: 24px; background: #FBF0D2; border-radius: 18px; display: grid; grid-template-columns: 1.1fr 1fr 1fr 1fr; padding: 22px 6px; }
+.ob-temps > * { padding: 0 20px; margin: 0; } .ob-temps > * + * { border-left: 1.4px solid #DCCB9F; }
+.ob-temps h4 { font: 700 26px/1.1 var(--f-analyse); }
+.ob-temps span { background: #FFCC00; font: 800 12px var(--f-body); padding: 4px 9px; border-radius: 4px; text-transform: uppercase; }
+.ob-temps b { display: block; margin: 10px 0 6px; font: 700 20px var(--f-analyse); } .ob-temps p { margin: 0; font-size: 14px; line-height: 1.45; }
+@media (max-width: 960px) {
+  .ob-grille { grid-template-columns: minmax(0, 1fr); }
+  .ob-rail { grid-auto-columns: 78%; }
+  .ob-temps { grid-template-columns: 1fr; gap: 14px; } .ob-temps > * + * { border-left: 0; border-top: 1.4px solid #DCCB9F; padding-top: 14px; }
+  .ob-etiq { width: 27%; padding: 5px 7px; border-radius: 9px; } .ob-s { display: none; }
+  .ob-filtres { top: 56px; }
+}
+@media (prefers-reduced-motion: reduce) { .ob-etiq, .ob-an, .ob-pile i, .ob-fils path { transition: none; } }
+/* Dans la page crème de la Ligue : titres en noir, cartes du fil comme sur le site (texte clair sur fond sombre). */
+.ob h3, .ob h4, .ob .ob-total > b { color: #0A0A0A; }
+.ob .sl-carte, .ob .sl-carte .sl-t { color: #F4F1EA; }
+.ob-etiq { width: 22%; }
+.ob-m { font-size: clamp(14px, 1.8vw, 26px); }
+@media (max-width: 700px) {
+  .ob-lv { grid-template-columns: 14px minmax(0, 1fr) auto; grid-template-areas: "o d m" ". t t"; row-gap: 4px; }
+  .ob-lv .ob-o { grid-area: o; } .ob-lv .ob-date { grid-area: d; font-weight: 700; } .ob-lv .ob-montant { grid-area: m; } .ob-lv > span:nth-child(3) { grid-area: t; }
+  .ob-rail { grid-auto-columns: 82%; }
+  .ob-rail .sl-carte { flex-direction: column; }
+  .ob-rail .sl-img { width: 100%; height: auto; aspect-ratio: 16 / 10; flex: none; }
+  .ob-filtres { position: static; }
+}

@@ -2631,6 +2631,189 @@ function carteTournoi(score) {
   const dit = Object.entries(N).map(([r, nom]) => `${nom} ${score[r] || 0}`).join(", ");
   return `<div class="tg-carte"><img src="assets/tournoi-carte.jpg?v=2" width="1045" height="470" alt="Carte : les entreprises attirées par les États-Unis, l'Europe et la Chine (${dit})"/></div>`;
 }
+/* ---------- L'observatoire : « Où va l'argent de l'IA » (onglet « L'argent » de la Ligue IA) ----------
+   Les montants viennent d'iris/argent.json (AI Index via Our World in Data, en dollars de 2021), lu en direct.
+   La carte est celle du tournoi des géants (assets/tournoi-carte.jpg) ; ses étiquettes filtrent toute la page.
+   En bas, le fil d'Iris « La carte des puissances » (fils.json), en carrousel : 3 cartes à l'affiche. */
+const OB = { r: "tous", p: 1, d: null };
+const OB_NOMS = { tous: "Monde", usa: "États-Unis", europe: "Europe", chine: "Chine" };
+const OB_COUL = { usa: "ob-bu", europe: "ob-be", chine: "ob-bk" };
+// La région d'une lecture du fil, d'après son titre (sans région : elle reste visible partout).
+const OB_REGIONS = {
+  chine: /(^|[^a-zà-ÿ])chin(e|ois)|shanghai|p[ée]kin|huawei|deepseek|alibaba|moonshot|kimi|ta[ïi]wan/i,
+  europe: /europ|france|fran[çc]ais|mistral|ovh|minitel|scaleway|bruxelles|asml|allemagne/i,
+  usa: /am[ée]ric|[ée]tats-unis|washington|nvidia|openai|google|microsoft|anthropic|amazon|meta|alexnet|deep blue|ibm|xerox|apple|silicon/i,
+};
+function obFormat(v) {
+  return (v >= 100 ? Math.round(v).toLocaleString("fr-FR") : v.toLocaleString("fr-FR", { minimumFractionDigits: 1, maximumFractionDigits: 1 })) + " Md$";
+}
+function remplirObservatoire(page, mercato) {
+  const el = page.querySelector("[data-observatoire]");
+  if (!el) return;
+  const pret = OB.d ? Promise.resolve(OB.d) : frais("argent.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  pret.then((d) => {
+    if (!d || !d.serie) { el.innerHTML = `<p class="ob-attente">L'observatoire n'est pas disponible pour l'instant.</p>`; return; }
+    OB.d = d;
+    const annee = d.mercato_annee || new Date().getFullYear();
+    OB.mercato = { usa: 0, europe: 0, chine: 0 };
+    ((mercato && mercato.transferts) || []).filter((x) => String(x.date || "").startsWith(String(annee))).forEach((x) => { if (x.pour_origine in OB.mercato) OB.mercato[x.pour_origine]++; });
+    el.innerHTML = obSquelette(d);
+    obDessiner(el);
+    if (window.IrisSuite) IrisSuite.charger(ARTICLES).then(() => obFil(el)).catch(() => {});
+  });
+}
+function obSquelette(d) {
+  const maj = d.mis_a_jour ? new Date(d.mis_a_jour + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }) : "";
+  const src = (s) => (s ? `<a href="${echap(s.url)}" target="_blank" rel="noopener">${echap(s.label)} ↗</a>` : "");
+  const S = d.sources || {};
+  const puce = (k, v, nom, extra = "") => `<button type="button" data-ob-${k}="${v}" aria-pressed="false">${extra}${nom}</button>`;
+  return `<div class="ob-tete">
+      <div><p class="ob-sur">Observatoire de l'IA en entreprise</p><h3 class="ob-titre">Où va l'argent de l'IA<span class="ob-trait" aria-hidden="true"></span></h3>
+      <p class="ob-chapo">Qui investit, où, et comment les rapports de force évoluent.</p></div>
+      ${maj ? `<p class="ob-maj"><b>Dernière mise à jour</b>${maj}</p>` : ""}
+    </div>
+    <div class="ob-filtres" role="group" aria-label="Filtrer l'observatoire">
+      <span>Région</span><div class="ob-seg">${puce("r", "tous", "Monde")}${["usa", "europe", "chine"].map((r) => puce("r", r, OB_NOMS[r], `<i class="${OB_COUL[r]}"></i>`)).join("")}</div>
+      <span>Période</span><div class="ob-seg">${puce("p", 1, Object.keys(d.serie).slice(-1)[0])}${puce("p", 5, "5 ans")}${puce("p", 10, "10 ans")}</div>
+    </div>
+    <div class="ob-grille">
+      <div class="ob-col">
+        <div class="ob-boite ob-carte-boite">
+          <div class="ob-carte">
+            <img src="assets/tournoi-carte.jpg?v=2" width="1045" height="470" alt="Carte : un cône par région, les États-Unis, l'Europe et la Chine">
+            <svg class="ob-fils" viewBox="0 0 1045 470" preserveAspectRatio="none" aria-hidden="true">
+              <path data-ob-l="usa" d="M145,348 C150,230 180,150 209,118"/><path data-ob-l="europe" d="M572,328 C585,240 605,170 627,128"/><path data-ob-l="chine" d="M893,382 C870,340 800,300 752,268"/>
+            </svg>
+            <button type="button" class="ob-etiq" data-ob-r="usa" style="left:20%;top:5%"></button>
+            <button type="button" class="ob-etiq" data-ob-r="europe" style="left:60%;top:7%"></button>
+            <button type="button" class="ob-etiq" data-ob-r="chine" style="left:72%;top:36%"></button>
+          </div>
+          <p class="ob-legende" data-ob="legende"></p>
+        </div>
+        <div class="ob-boite"><div class="ob-entete"><h4>Les grandes levées</h4><span>Les fournisseurs du mercato</span></div><div data-ob="levees"></div></div>
+      </div>
+      <div class="ob-col">
+        <div class="ob-boite"><p class="ob-dt" data-ob="total-titre"></p>
+          <div class="ob-total"><b data-ob="total"></b><span class="ob-pastille" data-ob="evol"></span></div>
+          <p class="ob-note" data-ob="total-note"></p></div>
+        <div class="ob-boite"><p class="ob-dt">Évolution, année par année (Md$)</p><div class="ob-barres" data-ob="barres"></div>
+          <p class="ob-leg"><span><i class="ob-bu"></i>États-Unis</span><span><i class="ob-be"></i>Europe</span><span><i class="ob-bk"></i>Chine</span><span><i class="ob-br"></i>reste du monde</span></p>
+          <p class="ob-note">En ${echap(d.unite || "milliards de dollars")} (corrigés de l'inflation). Source : ${src(S.serie)}.${S.chine ? ` ${echap(S.chine.texte)} (${src(S.chine)})` : ""}</p></div>
+      </div>
+    </div>
+    <section class="ob-fil" data-ob="fil" hidden>
+      <div class="ob-fil-tete"><div><p class="ob-sur">Le fil d'Iris</p><h3 class="ob-fil-titre" data-ob="fil-titre">La carte des puissances</h3></div>
+        <div class="ob-nav"><p data-ob="fil-duree"></p><button type="button" data-ob-nav="-1" aria-label="Lectures précédentes">←</button><button type="button" data-ob-nav="1" aria-label="Lectures suivantes">→</button></div></div>
+      <ol class="ob-rail" data-ob="rail" tabindex="0" aria-label="Le fil d'Iris, à faire défiler"></ol>
+      <div class="ob-points" data-ob="points" aria-hidden="true"></div>
+    </section>
+    <div class="ob-temps">
+      <h4>Comment ça se maintient dans le temps&nbsp;?</h4>
+      <div><span>À chaque grande levée</span><b>Le fil des levées</b><p>La revue du matin repère les levées d'un milliard ou plus et vérifie la source ; la rédaction l'ajoute.</p></div>
+      <div><span>Chaque mois</span><b>Le lien avec le mercato</b><p>Le 1er du mois, avec la Ligue : qui lève de l'argent, et qui gagne des clients.</p></div>
+      <div><span>Chaque année</span><b>Le bilan des flux</b><p>Les montants et le graphique, à chaque nouvelle édition de l'AI Index (avril).</p></div>
+    </div>`;
+}
+function obDessiner(el) {
+  const d = OB.d, S = d.sources || {}, toutes = Object.keys(d.serie).map(Number).sort((a, b) => a - b);
+  const ans = toutes.slice(-OB.p), der = toutes[toutes.length - 1];
+  const val = (r, a) => +((d.serie[a] || {})[r === "tous" ? "monde" : r] || 0);
+  const somme = (r, l) => l.reduce((s, a) => s + val(r, a), 0);
+  const periode = OB.p === 1 ? `en ${der}` : `de ${ans[0]} à ${der}`;
+  const $ = (k) => el.querySelector(`[data-ob="${k}"]`);
+  el.querySelectorAll("[data-ob-r]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.obR === OB.r)));
+  el.querySelectorAll("[data-ob-p]").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.obP === OB.p)));
+  // Les étiquettes de la carte
+  el.querySelectorAll(".ob-etiq").forEach((b) => {
+    const r = b.dataset.obR;
+    b.innerHTML = `<span class="ob-n">${OB_NOMS[r]}</span><span class="ob-m">${obFormat(somme(r, ans))}</span><span class="ob-s">investis ${periode}</span>`;
+    b.classList.toggle("ob-actif", OB.r === r);
+    b.classList.toggle("ob-eteint", OB.r !== "tous" && OB.r !== r);
+    const l = el.querySelector(`[data-ob-l="${r}"]`);
+    if (l) l.style.opacity = OB.r === "tous" || OB.r === r ? 1 : 0.15;
+  });
+  $("legende").textContent = `Investissement privé dans l'IA ${periode}, en dollars de 2021. Cliquez sur une région pour filtrer la page.`;
+  // Le total, et l'évolution par rapport à la période d'avant
+  const tot = somme(OB.r, ans), avant = toutes.filter((a) => a < ans[0]).slice(-OB.p);
+  $("total-titre").textContent = `Investissement privé · ${OB_NOMS[OB.r]} · ${OB.p === 1 ? der : ans[0] + "–" + der}`;
+  $("total").textContent = obFormat(tot);
+  const ev = $("evol");
+  if (avant.length === OB.p && somme(OB.r, avant) > 0) {
+    const pct = Math.round((tot / somme(OB.r, avant) - 1) * 100);
+    ev.innerHTML = `<b>${pct >= 0 ? "+" : "−"}${Math.abs(pct)} %</b>par rapport à ${OB.p === 1 ? avant[0] : avant[0] + "–" + avant[avant.length - 1]}`;
+    ev.hidden = false;
+  } else ev.hidden = true;
+  const part = OB.r === "tous" ? "" : ` Soit ${Math.round((tot / somme("tous", ans)) * 100)} % du total mondial. Au mercato ${d.mercato_annee || ""}, ${OB.mercato[OB.r]} entreprise${OB.mercato[OB.r] > 1 ? "s ont" : " a"} choisi un modèle de cette région (<a href="#ligue" data-onglet="classement">le tournoi des géants</a>).`;
+  $("total-note").innerHTML = `En dollars de 2021.${part}${S.ocde ? ` ${echap(S.ocde.texte)} (<a href="${echap(S.ocde.url)}" target="_blank" rel="noopener">${echap(S.ocde.label)} ↗</a>)` : ""}`;
+  // Les barres : toutes les années, la période choisie en clair, la région choisie seule
+  const max = Math.max(...toutes.map((a) => val(OB.r, a))) || 1;
+  $("barres").innerHTML = toutes.map((a) => {
+    const x = d.serie[a], v = val(OB.r, a);
+    const parts = OB.r === "tous" ? [[x.monde - x.usa - x.europe - x.chine, "ob-br"], [x.chine, "ob-bk"], [x.europe, "ob-be"], [x.usa, "ob-bu"]] : [[v, OB_COUL[OB.r]]];
+    return `<div class="ob-an${ans.includes(a) ? "" : " ob-hors"}" title="${a} : ${obFormat(v)}"><em>${v >= 10 ? Math.round(v) : v.toFixed(1).replace(".", ",")}</em>
+      <span class="ob-pile">${parts.map(([h, c]) => `<i class="${c}" style="height:${Math.max(0, (h / max) * 100).toFixed(2)}%"></i>`).join("")}</span><small>${a === der ? a : "’" + String(a).slice(2)}</small></div>`;
+  }).join("");
+  // Les grandes levées
+  const MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+  const quand = (l) => l.date_texte || (/^\d{4}-\d{2}-\d{2}$/.test(l.date) ? `${+l.date.slice(8)} ${MOIS[+l.date.slice(5, 7) - 1]}` : l.date);
+  const lv = (d.levees || []).filter((l) => OB.r === "tous" || l.r === OB.r);
+  $("levees").innerHTML = lv.length ? lv.map((l) => `<div class="ob-lv"><span class="ob-o" aria-hidden="true"></span><span class="ob-date">${echap(quand(l))}</span>
+      <span><b>${echap(l.qui)}</b> ${echap(l.quoi)} <a href="${echap(l.url)}" target="_blank" rel="noopener">${echap(l.source)} ↗</a></span><span class="ob-montant">${echap(l.montant)}</span></div>`).join("")
+    : `<p class="ob-vide">Pas encore de levée d'un milliard ou plus suivie ici pour cette région.</p>`;
+  obFil(el);
+}
+function obFil(el) {
+  const c = window.IrisSuite && IrisSuite.carte();
+  const sec = el.querySelector('[data-ob="fil"]');
+  if (!c || !sec) return;
+  const fil = (c.fils || []).find((f) => f.cle === "puissances");
+  const tous = (c.noeuds || []).filter((n) => (n.fils || []).includes("puissances") && (n.type !== "histoire" || n.publie || n.date))
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  const n = tous.filter((x) => OB.r === "tous" || !Object.values(OB_REGIONS).some((re) => re.test(x.titre)) || OB_REGIONS[OB.r].test(x.titre));
+  if (!fil || !n.length) { sec.hidden = true; return; }
+  sec.hidden = false;
+  el.querySelector('[data-ob="fil-titre"]').textContent = fil.nom + (OB.r === "tous" ? "" : " · " + OB_NOMS[OB.r]);
+  const min = n.reduce((s, x) => s + (x.temps || 0), 0);
+  el.querySelector('[data-ob="fil-duree"]').innerHTML = min ? `<b>+${min} min</b> de lecture et d'écoute` : "";
+  const img = (x) => x.img || "assets/photos/geopolitique.jpg";
+  const rail = el.querySelector('[data-ob="rail"]');
+  rail.innerHTML = n.map((x) => {
+    const bientot = x.type === "histoire" && !x.publie;
+    return `<li class="sl-${x.type}"><a class="sl-carte" href="${echap(x.lien)}">
+      <span class="sl-img" style="background-image:url('${echap(img(x))}')${x.pos ? `;background-position:${echap(x.pos)}` : ""}"></span>
+      <span class="sl-corps"><span class="sl-rub">${echap(SL_RUBRIQUE[x.type] || "À lire")}${x.acces === "membre" ? ' <em class="sl-membre" data-acces="sans-plus">Membre</em>' : ""}</span>
+      <span class="sl-t">${echap(x.titre)}</span>
+      <span class="sl-meta">${bientot ? `Bientôt${x.date ? " · le " + new Date(x.date + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : ""}` : x.temps ? `<span class="ob-min">+${x.temps} min</span>` : ""}</span></span></a></li>`;
+  }).join("");
+  rail.scrollLeft = 0;
+  requestAnimationFrame(() => obNav(el));
+}
+function obNav(el) {
+  const rail = el.querySelector('[data-ob="rail"]');
+  if (!rail) return;
+  const c = rail.firstElementChild, pas = c ? c.getBoundingClientRect().width + 16 : 1;
+  const fin = rail.scrollWidth - rail.clientWidth - 2;
+  el.querySelectorAll("[data-ob-nav]").forEach((b) => { b.disabled = b.dataset.obNav === "-1" ? rail.scrollLeft <= 2 : rail.scrollLeft >= fin; });
+  const vus = Math.max(1, Math.round(rail.clientWidth / pas)), pages = Math.max(1, rail.children.length - vus + 1), ici = Math.round(rail.scrollLeft / pas);
+  el.querySelector('[data-ob="points"]').innerHTML = pages > 1 ? Array.from({ length: pages }, (_, i) => `<i class="${i === ici ? "ob-on" : ""}"></i>`).join("") : "";
+}
+document.addEventListener("click", (e) => {
+  const el = e.target.closest("[data-observatoire]");
+  if (!el || !OB.d) return;
+  const r = e.target.closest("[data-ob-r]"), p = e.target.closest("[data-ob-p]"), nav = e.target.closest("[data-ob-nav]");
+  if (r) { OB.r = r.classList.contains("ob-etiq") && OB.r === r.dataset.obR ? "tous" : r.dataset.obR; obDessiner(el); }
+  else if (p) { OB.p = +p.dataset.obP; obDessiner(el); }
+  else if (nav) { const rail = el.querySelector('[data-ob="rail"]'), c = rail.firstElementChild; if (c) rail.scrollBy({ left: +nav.dataset.obNav * (c.getBoundingClientRect().width + 16), behavior: "smooth" }); }
+});
+document.addEventListener("scroll", (e) => { const rail = e.target.closest && e.target.closest('[data-ob="rail"]'); if (rail) requestAnimationFrame(() => obNav(rail.closest("[data-observatoire]"))); }, true);
+document.addEventListener("keydown", (e) => {
+  const rail = e.target.closest && e.target.closest('[data-ob="rail"]');
+  if (!rail || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
+  const c = rail.firstElementChild;
+  if (c) rail.scrollBy({ left: (e.key === "ArrowRight" ? 1 : -1) * (c.getBoundingClientRect().width + 16), behavior: "smooth" });
+  e.preventDefault();
+});
+window.addEventListener("resize", () => document.querySelectorAll("[data-observatoire]").forEach((el) => obNav(el)));
 // Les transferts rangés par mois, du plus récent au plus ancien.
 function journeesMercato(t) {
   const parMois = {};
@@ -2667,8 +2850,7 @@ function rendreMercato(d, complet = false) {
     </div>`;
   // Le tableau complet : la Ligue IA (classement), les transferts mois par mois et les stats (le bilan en graphiques).
   const L = ligueMercato(t);
-  const stats = bilanMercato(t);
-  const onglets = [L && ["classement", "Classement"], ["journees", "Transferts"], stats && ["stats", "Stats"]].filter(Boolean);
+  const onglets = [L && ["classement", "Classement"], ["journees", "Transferts"], ["stats", "L'argent"]].filter(Boolean);
   const ouvert = onglets[0][0];
   const panneau = (id, html) => `<div class="lg-panneau" data-panneau="${id}" role="tabpanel"${id === ouvert ? "" : " hidden"}>${html}</div>`;
   return `<div class="mxc-filigrane" aria-hidden="true"></div>
@@ -2681,7 +2863,7 @@ function rendreMercato(d, complet = false) {
     ${panneau("journees", `<p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
       <ol class="mx-list">${journeesMercato(t)}</ol>
       <p class="mx-pied">Une entreprise, c'est une anecdote. Plusieurs, une tendance. Chaque transfert a sa source : un changement annoncé publiquement ou rapporté par un média reconnu. « Ce qu'elle dit » est ce que l'entreprise affirme, pas un fait vérifié par Iris.${maj ? ` <span>Mis à jour le ${maj}.</span>` : ""}</p>`)}
-    ${stats ? panneau("stats", stats + BOUTON_DIAPO("mercato-stats", "Exporter pour une présentation")) : ""}
+    ${panneau("stats", `<div class="ob" data-observatoire><p class="ob-attente">Chargement de l'observatoire…</p></div>`)}
     </div>`;
 }
 /* ---------- La barre du mercato, en haut de l'accueil ----------
@@ -3154,6 +3336,7 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
     el.after(favori);
     const rendrePage = () => {
       if (page && d) page.innerHTML = `<div class="mxc-cadre lg-carte">${rendreMercato(d, true)}</div>`;
+      if (page && d) remplirObservatoire(page, d);
       favori.innerHTML = d ? rendreFavori(ligueMercato(d.transferts || [])) : "";
     };
     rendrePage();
