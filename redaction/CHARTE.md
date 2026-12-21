@@ -142,7 +142,7 @@ L'article se termine par l'encadré « Ce que la sonde a mesuré » :
 
 **Pour qui** : tout le monde, sans connaissances techniques.
 
-**Rythme** : 3 ou 4 sujets par semaine, plus le bon réflexe de la semaine.
+**Rythme** : un sujet par jour, plus le bon réflexe de la semaine. Avec l'À la une, le lecteur gratuit a deux nouveaux articles chaque jour, soit environ 20 minutes de lecture avec le fil d'Iris.
 
 **Les sujets** : tout ce qui passionne les gens. Pop culture (jeux vidéo, musique, cinéma, séries), phénomènes d'achat, faits de société, le monde. Pas de filtre par thème.
 
@@ -192,7 +192,7 @@ Puis : **Le bon réflexe** (3 conseils concrets, faisables tout de suite), les *
 
 **Pour qui** : les curieux qui veulent aller plus loin.
 
-**Rythme** : deux sélections par semaine, le mardi et le vendredi. Le rédacteur propose 5 liens ; la rédaction garde ceux qu'elle valide (« liens à garder » dans le formulaire de publication, par exemple 1, 3, 4). Un épisode de « 24 h chez… » toutes les deux semaines, choisi à la main.
+**Rythme** : un lien par jour, publié l'après-midi pour donner une raison de revenir. Le rédacteur propose 3 candidats dans la nuit ; la tâche de l'après-midi en vérifie un et la rédaction le publie (« liens à garder » dans le formulaire de publication, par exemple 2). Un épisode de « 24 h chez… » toutes les deux semaines, choisi à la main.
 
 **Toujours frais** : un lien de moins de 3 jours porte le badge « Nouveau » ; un lien de plus de 30 jours disparaît ; la page en montre 9 au plus, le plus récent en grand. Un lien proposé n'est jamais reproposé.
 
