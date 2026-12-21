@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-20T21:58:51+00:00",
+ "genere_le": "2026-12-21T06:23:44+00:00",
  "pages": {
   "OpenAI · arrêts de modèles": "ok",
   "Anthropic · arrêts de modèles": "ok",
@@ -65,15 +65,18 @@
    "media": "OpenAI · arrêts de modèles",
    "titre": "OpenAI · arrêts de modèles : la page a changé",
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "date": "2026-12-19T06:24+00:00",
+   "date": "2026-12-21T06:23+00:00",
    "etiquette": "fin",
    "fournisseurs": [
     "OpenAI"
    ],
    "lignes": [
-    "Prebuilt agents Code review agent",
-    "CI diagnosis agent",
-    "Security review agent"
+    "A model_not_found error alone doesn’t confirm retirement. Check model availability . If the API confirms that the model has retired, stop retrying that ID.",
+    "The listed text-to-speech replacement can’t run on /v1/audio/speech . If you choose this replacement, use the Realtime API . Check the voice, audio format, and data retention requirements. The generated speech may not match your text word for word. If you need an exact reading, compare the complete recording with the source text.",
+    "For jobs that send requests in parallel, test the replacement before resuming the queue.",
+    "Choose a replacement model explicitly and check its pricing .",
+    "Run one pending item with the credentials, organization, project, endpoint, and settings the updated job will use. If the job lacks access to that model, leave the remaining items queued.",
+    "Wait for a complete, usable result. Keep the result and resume only the unfinished items."
    ],
    "score": 4,
    "alertes": [],

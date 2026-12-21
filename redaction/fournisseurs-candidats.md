@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-20 à 21:58 UTC.
+Dernier passage : 2026-12-21 à 06:23 UTC.
 
 ## Côté fournisseurs : à valider
 
@@ -9,10 +9,13 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
 1. 2026-12-19 · **usages limités** · Anthropic · TechCrunch (IA) : [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (en anglais)
 2. 2026-12-19 · **usages limités** · Anthropic · Unite.AI : [Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus](https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/) (en anglais)
 3. 2026-12-17 · **confiance** · OpenAI · Pixels (Le Monde) : [Tuerie de Tumbler Ridge, au Canada : OpenAI mène une bataille judiciaire pour faire rejeter les poursuites engagées contre la firme aux Etats-Unis](https://www.lemonde.fr/international/article/2026/12/17/tuerie-de-tumbler-ridge-au-canada-openai-mene-une-bataille-judiciaire-pour-faire-rejeter-les-poursuites-engagees-contre-la-firme-aux-etats-unis_6822571_3210.html)
-4. 2026-12-19 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
-   ↳ nouveau sur la page : « Prebuilt agents Code review agent »
-   ↳ nouveau sur la page : « CI diagnosis agent »
-   ↳ nouveau sur la page : « Security review agent »
+4. 2026-12-21 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
+   ↳ nouveau sur la page : « A model_not_found error alone doesn’t confirm retirement. Check model availability . If the API confirms that the model has retired, stop retrying that ID. »
+   ↳ nouveau sur la page : « The listed text-to-speech replacement can’t run on /v1/audio/speech . If you choose this replacement, use the Realtime API . Check the voice, audio format, and data retention requirements. The generated speech may not ma »
+   ↳ nouveau sur la page : « For jobs that send requests in parallel, test the replacement before resuming the queue. »
+   ↳ nouveau sur la page : « Choose a replacement model explicitly and check its pricing . »
+   ↳ nouveau sur la page : « Run one pending item with the credentials, organization, project, endpoint, and settings the updated job will use. If the job lacks access to that model, leave the remaining items queued. »
+   ↳ nouveau sur la page : « Wait for a complete, usable result. Keep the result and resume only the unfinished items. »
    ↳ déjà dans Côté fournisseurs : OpenAI (2027-02-10). Vérifier s'il y a du nouveau.
 5. 2026-12-19 · **fin de service** · Anthropic · Anthropic · arrêts de modèles : [Anthropic · arrêts de modèles : la page a changé](https://platform.claude.com/docs/en/about-claude/model-deprecations)
    ↳ nouveau sur la page : « If you use a platform other than the Claude API, see which retirement dates apply . »
