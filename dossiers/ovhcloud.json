@@ -4,19 +4,19 @@
     "nom": "OVHcloud AI Endpoints",
     "pays": "FR"
   },
-  "genere_le": "2026-12-21T03:54:34+00:00",
+  "genere_le": "2026-12-22T03:54:34+00:00",
   "periode": {
-    "debut": "2026-11-21T07:02:00+00:00",
-    "fin": "2026-12-21T03:54:33+00:00"
+    "debut": "2026-11-22T11:05:43+00:00",
+    "fin": "2026-12-22T03:54:33+00:00"
   },
   "performance": [
     {
       "modele": "gpt-oss-120b",
-      "appels": 332,
-      "disponibilite_pct": 88.25,
-      "ttft_median_ms": 781,
-      "ttft_p95_ms": 1317,
-      "heures_avec_echec": 38,
+      "appels": 338,
+      "disponibilite_pct": 88.17,
+      "ttft_median_ms": 782,
+      "ttft_p95_ms": 1312,
+      "heures_avec_echec": 39,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
         "anonyme"
@@ -24,11 +24,11 @@
     },
     {
       "modele": "llama-3.3-70b",
-      "appels": 328,
-      "disponibilite_pct": 97.56,
-      "ttft_median_ms": 703,
-      "ttft_p95_ms": 1213,
-      "heures_avec_echec": 8,
+      "appels": 337,
+      "disponibilite_pct": 97.92,
+      "ttft_median_ms": 705,
+      "ttft_p95_ms": 1239,
+      "heures_avec_echec": 7,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
         "anonyme"
@@ -36,10 +36,10 @@
     },
     {
       "modele": "mistral-small-3.2",
-      "appels": 345,
-      "disponibilite_pct": 99.42,
-      "ttft_median_ms": 304,
-      "ttft_p95_ms": 23720,
+      "appels": 354,
+      "disponibilite_pct": 99.44,
+      "ttft_median_ms": 302,
+      "ttft_p95_ms": 23422,
       "heures_avec_echec": 2,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -48,7 +48,7 @@
     }
   ],
   "reseau": {
-    "dernier_releve": "2026-12-21T03:41:44+00:00",
+    "dernier_releve": "2026-12-22T03:41:37+00:00",
     "point_de_mesure": "GitHub Actions (runner hébergé, région non garantie)",
     "verdict": "ue_observe",
     "constats": [
@@ -64,44 +64,28 @@
     "verdicts_sur_periode": [
       "ue_observe"
     ],
-    "releves": 65
+    "releves": 58
   },
   "stabilite": [
     {
       "modele": "gpt-oss-120b",
-      "empreintes": 65,
+      "empreintes": 58,
       "derniere_similarite": null,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "llama-3.3-70b",
-      "empreintes": 65,
-      "derniere_similarite": 0.6611,
+      "empreintes": 58,
+      "derniere_similarite": 0.6622,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "mistral-small-3.2",
-      "empreintes": 65,
-      "derniere_similarite": 0.7125,
+      "empreintes": 58,
+      "derniere_similarite": 0.7273,
       "alertes": [
-        {
-          "horodatage": "2026-11-21T16:43:28+00:00",
-          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
-        },
-        {
-          "horodatage": "2026-11-21T17:11:58+00:00",
-          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
-        },
-        {
-          "horodatage": "2026-11-21T19:49:03+00:00",
-          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
-        },
-        {
-          "horodatage": "2026-11-21T20:11:43+00:00",
-          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
-        },
         {
           "horodatage": "2026-11-23T13:41:14+00:00",
           "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
@@ -249,6 +233,10 @@
         {
           "horodatage": "2026-12-21T03:46:02+00:00",
           "raison": "similarité 0.71 sous la variation normale (médiane 1.00, limite 0.96)"
+        },
+        {
+          "horodatage": "2026-12-22T03:46:01+00:00",
+          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
         }
       ],
       "changements_identifiant": []
@@ -270,10 +258,6 @@
     }
   ],
   "preuves": [
-    {
-      "manifeste": "2026-11-26.json",
-      "ancrage_ots": true
-    },
     {
       "manifeste": "2026-11-27.json",
       "ancrage_ots": true
@@ -392,6 +376,10 @@
     },
     {
       "manifeste": "2026-12-20.json",
+      "ancrage_ots": true
+    },
+    {
+      "manifeste": "2026-12-21.json",
       "ancrage_ots": true
     }
   ],
