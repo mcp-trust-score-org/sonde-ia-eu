@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-22T12:21:04+00:00",
- "phrase": "Temps calme sur les 4 fournisseurs.",
+ "genere_le": "2026-12-22T12:24:59+00:00",
+ "phrase": "Temps calme sur 3 fournisseurs, nuages sur OVHcloud.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -15,9 +15,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 242,
+   "ttft_ms": 200,
    "reference_ttft_ms": 237,
-   "lenteur": 1.02,
+   "lenteur": 0.84,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -73,7 +73,7 @@
     {
      "heure": "2026-12-22T12:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 242,
+     "ttft_ms": 200,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-22T12:21:02+00:00",
+   "derniere_mesure": "2026-12-22T12:24:58+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -114,9 +114,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 709,
+   "ttft_ms": 565,
    "reference_ttft_ms": 589,
-   "lenteur": 1.2,
+   "lenteur": 0.96,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -172,7 +172,7 @@
     {
      "heure": "2026-12-22T12:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 709,
+     "ttft_ms": 565,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-22T12:21:02+00:00",
+   "derniere_mesure": "2026-12-22T12:24:58+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -209,19 +209,19 @@
    "categorie": "fournisseur",
    "offre": "anonyme",
    "source": "horaire",
-   "etat": "soleil",
-   "ciel": "Soleil",
-   "libelle": "Tout va bien",
-   "taux_erreur": 0.0,
-   "ttft_ms": 208,
-   "reference_ttft_ms": 847,
-   "lenteur": 0.25,
-   "vigilance": "vert",
-   "raison": null,
+   "etat": "nuage",
+   "ciel": "Nuageux",
+   "libelle": "Ça ralentit",
+   "taux_erreur": 0.333,
+   "ttft_ms": 11097,
+   "reference_ttft_ms": 839,
+   "lenteur": 13.22,
+   "vigilance": "orange",
+   "raison": "33 % d'échecs sur les dernières minutes",
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 100.0,
-    "7j": 98.131,
+    "7j": 98.122,
     "30j": 98.572
    },
    "incidents_30j": [
@@ -325,9 +325,9 @@
     },
     {
      "heure": "2026-12-22T13:00+00:00",
-     "etat": "inconnu",
+     "etat": "nuage",
      "nature": "prevision",
-     "certitude": "rien d'annoncé"
+     "certitude": "situation actuelle prolongée"
     },
     {
      "heure": "2026-12-22T14:00+00:00",
@@ -441,7 +441,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-22T12:21:02+00:00",
+   "derniere_mesure": "2026-12-22T12:24:58+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
