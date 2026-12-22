@@ -1,0 +1,259 @@
+{
+ "identifiant": "IRIS-20261222-2021-ovhcloud",
+ "version": "2026-12-22T22:21:27+00:00",
+ "statut": "en cours",
+ "fournisseur": "ovhcloud",
+ "nom": "OVHcloud AI Endpoints",
+ "page_statut": "https://public-cloud.status-ovhcloud.com",
+ "service": "AI Endpoints (mode Base)",
+ "debut": "2026-12-22T20:21:02+00:00",
+ "dernier_echec": "2026-12-22T20:21:02+00:00",
+ "retour": null,
+ "retour_duree_ms": null,
+ "duree_min": 120,
+ "plus_longue_min": 120,
+ "echecs": 1,
+ "mesures_pendant": 1,
+ "seuil_min": 120,
+ "seuil_atteint": true,
+ "erreurs": {
+  "HTTP 504:": 1
+ },
+ "attaque": false,
+ "modele": "Mistral-Small-3.2-24B-Instruct-2506",
+ "hote": "oai.endpoints.kepler.ai.cloud.ovh.net",
+ "point": "GitHub Actions (région non garantie)",
+ "intervalle_min": 10,
+ "alternatives": [
+  {
+   "fournisseur": "mistral",
+   "mesures": 15,
+   "reussies": 15
+  },
+  {
+   "fournisseur": "scaleway",
+   "mesures": 15,
+   "reussies": 15
+  },
+  {
+   "fournisseur": "ionos",
+   "mesures": 15,
+   "reussies": 15
+  }
+ ],
+ "recurrence": [
+  "2026-12-16T13:10+00:00",
+  "2026-12-16T23:02+00:00",
+  "2026-12-17T22:20+00:00"
+ ],
+ "mesures": [
+  {
+   "h": "2026-12-22T19:23:21+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"f1309d408733550a722c9c279c3",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T19:31:17+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"c6766c6c9f5d362b342f2f7d8bf",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T19:41:05+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"1222293192977169ab9c585d1bb",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T19:52:16+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"19c1876201a6f10a4704206932f",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T20:03:45+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"40821e50b629314bfce9d101936",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T20:11:41+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"31ec9f301e155b2f7689e925b26",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T20:21:02+00:00",
+   "succes": false,
+   "statut_http": 504,
+   "erreur": "HTTP 504:",
+   "duree_ms": null,
+   "compte": true
+  },
+  {
+   "h": "2026-12-22T20:24:29+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"139992550275de77c9c4f12b480",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T20:31:55+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"9213e67e9f0f6b728f605818a61",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T20:42:05+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"5d86737b702d432920a1242c1cf",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T20:52:12+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"9c683d6c9165f8046a1aa573a5b",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T21:02:27+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"fc396a326bec1401cf7a91018b8",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T21:11:12+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"f031cf5e1c51a10ed4157150e97",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T21:21:03+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"8d8e2f644538041c789e2d746e5",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T21:24:43+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"52cb8d326b3ac651a20b2761a8d",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T21:31:32+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"3eaba82ce20c22230c4c4f39fd8",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T21:42:01+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"c9bab60d509dbe2d667adb51cff",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T21:51:09+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"b03aab144410b319c0e9f52f400",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T22:02:46+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"aa8bf7001388416e4d67e73bdd5",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T22:11:00+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"2269a676272e1835c8bc8d53e8d",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T22:21:23+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"81af4067731841253a07a745a5a",
+   "duree_ms": null,
+   "compte": false
+  }
+ ],
+ "preuves": {
+  "immediates": [
+   {
+    "sceau": "preuves/incidents/2026-12-22-2021.json",
+    "echecs": 1,
+    "ots": "preuves/incidents/2026-12-22-2021.json.ots",
+    "bitcoin": true
+   }
+  ],
+  "quotidiennes": [
+   {
+    "fichier": "veille/2026-12-22.jsonl",
+    "manifeste": null
+   }
+  ]
+ },
+ "contrat": {
+  "engagement_pct": 99.5,
+  "periode": "mois",
+  "paliers": [
+   {
+    "sous_pct": 99.5,
+    "avoir_pct": 10
+   },
+   {
+    "sous_pct": 99.0,
+    "avoir_pct": 20
+   },
+   {
+    "sous_pct": 95.0,
+    "avoir_pct": 30
+   }
+  ]
+ },
+ "avertissement": "Ce document ne déclare rien à votre place. Iris apporte les faits mesurés et leurs preuves ; votre entité apporte son impact et sa décision. Il ne qualifie pas juridiquement l'incident et ne remplace ni votre propre surveillance, ni un avis juridique.",
+ "signale": [
+  "cree",
+  "seuil"
+ ],
+ "cree_le": "2026-12-22T22:21:27+00:00"
+}
