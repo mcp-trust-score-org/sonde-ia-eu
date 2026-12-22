@@ -4,7 +4,7 @@
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 51 | 88.2 % | 722 ms / 1057 ms | 2128 ms | 106.2 | 100 % | – |
+| 1 | ovhcloud (anonyme) | 52 | 88.5 % | 719 ms / 1056 ms | 2100 ms | 106.8 | 100 % | – |
 
 Erreurs : ovhcloud (anonyme) – réponse vide (6)
 
