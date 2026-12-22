@@ -8,468 +8,121 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
-   "theme": "ia",
-   "image": "assets/photos/ia.jpg",
+   "auteur": "Claude (revue du matin)",
+   "theme": "geopolitique",
+   "image": "assets/photos/geopolitique.jpg",
    "article": {
-    "tag": "IA, À chaud",
-    "title": "OpenAI lance Voyager. <mark>GPT‑Ada</mark> accessible à quelques partenaires.",
-    "chapo": "OpenAI a annoncé lundi le lancement de Voyager, un programme qui donne un accès anticipé à ses modèles expérimentaux. Parmi les premiers, le modèle GPT‑Ada, conçu pour la cybersécurité, est proposé à une poignée d’entreprises triées sur le volet. Cette ouverture soulève des questions sur la dépendance croissante des organisations aux IA propriétaires.",
+    "tag": "Géopolitique, À chaud",
+    "title": "Une loi sur les puces à Washington.<br/>Elle vise <mark>des machines européennes.</mark>",
+    "chapo": "Lundi 21 décembre, le Congrès américain a adopté sans une voix contre un ensemble de règles pour empêcher les puces d'IA les plus avancées d'arriver en Chine. Le texte attend la signature du président. Une partie vise aussi des machines fabriquées hors des États-Unis, et l'Europe proteste.",
     "fait": [
-     "OpenAI a présenté son nouveau programme Voyager, destiné à un nombre limité de partenaires sélectionnés, et a dévoilé le modèle GPT‑Ada dédié à la cybersécurité.",
-     "Cette initiative marque un assouplissement des restrictions qui limitaient l’usage des modèles par les professionnels de la sécurité."
+     "La Chambre des représentants a voté le texte lundi, un jour après le Sénat. Il inscrit dans la loi l'interdiction de vendre les puces les plus puissantes à la Chine et à d'autres pays jugés hostiles, alourdit les sanctions et demande de pouvoir vérifier où se trouvent certaines puces exportées.",
+     "Le vote arrive après des semaines de soupçons de contrebande de puces Nvidia vers la Chine, débattus au Congrès. Les élus ont voulu agir vite, avant l'arrivée d'une nouvelle assemblée en janvier."
     ],
     "consequence": [
-     "Les entreprises participantes pourront exploiter GPT‑Ada pour détecter et contrer des vulnérabilités plus rapidement.",
-     "Cette dépendance accrue à un modèle propriétaire renforce le risque de concentration du savoir‑faire technologique chez un seul fournisseur."
+     "Un volet du texte, appelé MATCH Act, empêcherait les entreprises chinoises d'acheter ailleurs les machines à fabriquer des puces qu'elles ne peuvent plus acheter aux Américains. Les alliés seraient invités à aligner leurs règles sur celles de Washington.",
+     "Le néerlandais ASML, principal fournisseur mondial des machines qui gravent les puces les plus fines, serait particulièrement touché, comme plusieurs fabricants japonais. Le gouvernement des Pays-Bas dit regretter ce vote, et Ursula von der Leyen a critiqué des mesures qui s'appliqueraient hors des frontières américaines."
     ],
     "lien": [
-     "Le programme suscite déjà des débats dans le secteur, certains y voyant une avancée majeure, d’autres une porte ouverte aux risques de verrouillage technologique.",
-     "Quelle place les dirigeants souhaitent‑ils accorder à des IA exclusives dans leurs stratégies de cybersécurité ?"
+     "L'Europe voit dans ASML l'une de ses rares cartes maîtresses dans la chaîne des puces. Mais ses machines contiennent de la technologie américaine, et c'est ce qui donne prise à une loi votée à Washington. Un fournisseur européen peut donc dépendre, lui aussi, d'une loi étrangère.",
+     "La Maison-Blanche n'a pas dit si le président signerait le texte. Dans la cartographie de ses fournisseurs demandée par DORA ou NIS2, qui regarde aujourd'hui les lois étrangères qui pèsent sur eux ?"
     ],
     "une_mini": {
-     "fait": "OpenAI lance Voyager, un accès anticipé à ses modèles IA pour quelques entreprises.",
-     "consequence": "Les partenaires peuvent exploiter GPT‑Ada pour renforcer leur cybersécurité.",
-     "dependance": "Cette offre montre combien les entreprises s’appuient désormais sur OpenAI pour leur sécurité."
+     "fait": "Le Congrès américain a adopté lundi une loi qui durcit les exportations de puces d'IA vers la Chine.",
+     "consequence": "La loi vise aussi les machines étrangères à fabriquer des puces, comme celles du néerlandais ASML.",
+     "dependance": "Un fournisseur européen peut dépendre d'une loi votée à Washington dès qu'il utilise de la technologie américaine."
     },
     "sources": [
      {
-      "label": "TechCrunch (IA) – article sur le relâchement des restrictions",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      "label": "The Next Web : la Chambre adopte le texte et l'UE dit le regretter (en anglais)",
+      "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump"
      },
      {
-      "label": "The Register – article sur le programme Voyager et GPT‑Ada",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017"
+      "label": "PBS NewsHour (AP) : ce que prévoit la loi (en anglais)",
+      "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
      },
      {
-      "label": "Numerama – article sur le lancement de GPT‑Ada et Voyager",
-      "url": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html"
+      "label": "dpa via Yahoo : les réactions européenne et néerlandaise, ASML (en anglais)",
+      "url": "https://www.yahoo.com/news/politics/articles/us-congress-passes-sweeping-ai-031831170.html"
      }
     ],
-    "a_verifier": [
-     "Vérifier la conformité du titre (longueur < 90 caractères)",
-     "Confirmer qu'aucun chiffre autre que le nom du modèle n'apparaît dans le texte"
-    ]
+    "a_verifier": []
    },
    "fiche": {
-    "sujet": "OpenAI",
-    "dependance": "Les entreprises dépendent désormais d’OpenAI pour renforcer leur cybersécurité grâce à des modèles IA spécialisés.",
+    "sujet": "Loi américaine sur l'exportation des puces d'IA (MATCH Act)",
+    "dependance": "Les machines européennes qui fabriquent les puces dépendent de technologie américaine, donc de lois américaines.",
+    "note": "Brouillon d'origine (OpenAI Voyager / GPT-Ada) écarté par la revue du matin : lancement de produit, hors charte pour À la une.",
     "articles_de_presse": [
      {
-      "media": "TechCrunch (IA)",
-      "titre": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "etat": "lu",
-      "texte": "OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from using its existing models effectively.\nln OpenAI’s evaluation, the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude Mythos 5.2 on ExploitBench Plus, which tests whether a model can turn a known software flaw into a working attack on part of Google’s Chrome browser.\nOpenAI said that its latest model can operate with very little human direction and that an early precursor to GPT-6.2 Cyber uncovered “multiple vulnerabilities in a major mobile operating system.” The company also said GPT-6.2 Cyber and OpenAI’s GPT-6.3 Astra “each uncovered Windows kernel vulnerabilities worth more than $1 million in estimated bounties on DeepBinary.” (The kernel is the core of an operating system.)\nThe new tool arrives as cybersecurity professionals face significant strain from a flood of new exploit attempts enabled by LLMs. Organizations tasked with securing critical information have complained about the costs of dealing with these challenges, with JPMorgan CEO Jamie Dimon reportedly comparing paying AI companies for protection to “buying a fire extinguisher from the arsonists.”\nOpenAI’s representatives didn’t respond to questions about how much GPT-6.2 Cyber would cost users, although the company’s benchmark data showed that it used twice as many tokens as GPT-6.3 Astra while completing the ExploitBench Plus evaluation. In September, OpenAI pledged $1 billion in subsidized Daybreak access for under-resourced defenders like critical infrastructure operators. The company also didn’t say how much of that has been used.\n“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,” Microsoft CEO Satya Nadella wrote on social media about the emerging dynamics of cybersecurity in the age of AI. “The rest of the economy should be able to use AI as a tool without paying an ever-increasing tax to protect itself from it as a weapon.”\nOpenAI also said it plans to add more organizations to Daybreak Blue, its lower-tier security partnership program, and is loosening restrictions that have prevented security experts from using its models to bolster online defenses. That addresses a common complaint from cybersecurity professionals facing off against hackers who can access open-weight models. Those may be less capable but have fewer or no restrictions on their work.\nThe company said GPT-6.2 Cyber was designed to assist with the kind of “red-teaming,” or simulated attacks to find weak spots, that Astra typically refuses.\nNew restrictions on cryptography research following still-vague announcements of discoveries by frontier labs have also drawn pushback from researchers. They argue that open cryptography research leads to more scrutiny and a safer environment overall. OpenAI also said it would launch a pilot program, Daybreak for Cryptography, to give hand-picked researchers access to advanced models.\nWhen you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence.\nGet an Early Peek at the Next TechCrunch DisruptDisrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.Sign up for our waitlist\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld\nThinking Machines launches its real-time AI model in limited preview\nPocket says it has sold 600K devices as it preps to launch an agent for work automation\nUC Berkeley professor launches platform to help academics protect and publish their work in the AI age\nVanta lays off 16% of staff, CEO says company got more sluggish as it grew"
+      "media": "The Next Web",
+      "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+      "etat": "lu"
      },
      {
-      "media": "The Register",
-      "titre": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-      "etat": "lu",
-      "texte": "Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more\nOpenAI on Monday unveiled Voyager, a program that gives select partners early access to some of the American model dev's most advanced experimental models and capabilities. The first of these models promises big gains in chip design and GPU optimization.\n“Through Voyager, we’ll work closely with select companies and research organizations to introduce new capabilities iteratively, assess their performance and risks in specific applications, and refine safeguards as we learn,” OpenAI explained in a blog post.\nIn other words, Sam Altman and crew are inviting their closest friends to beta test experimental models and use their feedback to develop more capable models. The first of OpenAI's Voyager models is called GPT-Ada, named for the 19th-century mathematician Ada Lovelace.\nAccording to OpenAI, the model is already showing promise across a variety of applications, including chip design, circuit board layout, GPU kernel optimization, video generation, robotics, and agentic use cases.\n\"Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch,\" the blog post reads.\nOpenAI has previously disclosed how it's using generative AI to help design and optimize its in-house Jalapeño accelerators and rack systems, which we looked at back in August.\nTo test GPT-Ada, OpenAI tasked the model with designing from scratch a high-performance 64-bit RISC-V processor core capable of executing the standard RV64GC instruction set and outperforming an out-of-order reference core within a fixed chip-area budget. Each candidate's behavior was checked against Spike, a RISC-V reference simulator, while its estimated performance was compared against the out-of-order reference core.\n\"We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it,\" OpenAI explained. “At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload.”\nSpecifically, OpenAI says GPT-Ada achieved an average throughput 5x higher than the reference design while its publicly available GPT-6.3 and 6.2 Astra models averaged 2.1x and 1.6x higher throughput.\nOpenAI also tested the model in SemiAnalysis' GDPx bench, which tasked the model with identifying design flaws and tuning performance within fixed power profiles or die area. Here, OpenAI says GPT-Ada scored 37.1 in Persistent mode, compared to 15.6 for Anthropic's Claude Fable 5.2 running in Max reasoning mode. As usual, take OpenAI's claims here with a huge grain of salt.\nAlongside chip design, OpenAI also touted generational performance uplifts for existing GPU platforms by using the model to develop optimized kernels for training and inference.\nIn one test using Moonshot AI's Kimi K3.1-Pro on an Nvidia GB300 NVL72 rack with 72 GPUs and AMD servers equipped with eight Instinct MI355X GPUs apiece, OpenAI says GPT-Ada's custom kernels delivered substantial efficiency gains.\nOn a per-dollar basis, OpenAI says its AMD kernels enabled the chips to outperform the best public GB300 NVL72 implementation of Kimi K3.1-Pro.\nMeanwhile, on the GB300 NVL72 racks, OpenAI says that GPT-Ada's custom kernels were able to squeeze a full generation of performance out of the chips, delivering performance equivalent to a brand-new Vera Rubin NVL72, again on a per-dollar basis.\nOpenAI detailed similar gains across robotics, circuit layout, and agentic coding tasks for the model.\nAs exciting as all that might sound, only a select few will be granted access to the model.\n“We’re starting OpenAI Voyager with a small group of these companies and research organizations ... In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI.”\nAnd while OpenAI says “GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models,” by limiting access to select partners, the company can presumably head off security issues before those capabilities are made available to the public\nOpenAI is now taking applications from organizations that'd like to take its Voyager models for a spin: express your interest at this link. ®\nRattle aims to cut down on bugs with contracts, but haters gonna hate\nPARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications\nAltman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more\nUntil we adopt radical transparency, the security beatings will continue\nAI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead"
+      "media": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+      "etat": "lu"
      },
      {
-      "media": "Numerama",
-      "titre": "« Obtenir des résultats jusqu’ici impossibles » : OpenAI dévoile GPT-Ada et entrouvre les portes de ses laboratoires à une poignée de privilégiés",
-      "url": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html",
-      "etat": "lu",
-      "texte": "Recevez tous les soirs un résumé de l’actu importante avec Le Récap’\n« Résoudre certains des problèmes les plus difficiles au monde peut prendre toute une vie. Imaginez ce que nous pourrions accomplir si nous les résolvions plus tôt. » C’est sur ces mots que s’ouvre la vidéo de présentation du nouveau programme d’OpenAI. Une vidéo qui, au passage, a été entièrement réalisée par l’intelligence artificielle que l’entreprise américaine dévoile ce lundi 21 décembre 2026.\nSon nom, GPT-Ada, est un hommage à Ada Lovelace, mathématicienne britannique qui, au 19e siècle, imaginait déjà qu’une machine conçue pour effectuer des calculs pourrait un jour composer de la musique.\nInutile toutefois de chercher cette nouvelle IA dans ChatGPT. Du moins pour le moment. GPT-Ada inaugure OpenAI Voyager, un programme qui doit permettre à une poignée d’entreprises et d’organismes de recherche de bénéficier en avant-première des dernières avancées réalisées dans les laboratoires du géant américain.\n« Bon nombre des personnes les mieux placées pour exploiter nos IA les plus avancées travaillent en dehors d’OpenAI », estime l’entreprise dans son communiqué. C’est précisément à ces scientifiques et ingénieurs que le créateur de ChatGPT souhaite aujourd’hui ouvrir les portes de ses laboratoires. La nature de chaque collaboration dépendra du problème à résoudre.\nSi certains partenaires pourront directement utiliser les modèles d’OpenAI, d’autres pourront confier à ses chercheurs le soin de mener des expériences avec des IA encore en développement. L’entreprise envisage même de développer des fonctionnalités sur mesure pour certains d’entre eux.\nEn physique, GPT-Ada a déjà été mis à contribution. Ce lundi, OpenAI a présenté deux travaux de recherche consacrés à des problèmes qui occupent les scientifiques depuis plusieurs décennies.\nDans le premier, trois physiciens, dont l’un travaille au Laboratoire d’Annecy-le-Vieux de physique théorique, sont parvenus avec l’aide de GPT-Ada à élaborer un modèle théorique plus simple d’un univers dont l’expansion s’accélère. Un phénomène observé pour la première fois en 1998 dans notre propre Univers et dont les origines continuent d’intriguer les scientifiques.\nDans le second, le physicien Nathaniel Craig s’est attaqué à une question qui occupe ses confrères depuis plus de 50 ans. Comment simuler sur ordinateur la manière dont les particules élémentaires décrites par le modèle standard de la physique des particules interagissent au fil du temps ? Avec GPT-Ada, le chercheur a trouvé une manière d’écarter des particules indésirables qui apparaissent dans ces simulations et viennent en fausser les résultats. Les deux travaux en sont encore au stade de la prépublication scientifique.\nIl faut dire que, ces derniers mois, OpenAI et son grand rival, Anthropic, ont multiplié les annonces de découvertes scientifiques réalisées avec le concours de leurs IA respectives.\nPas plus tard que dimanche 20 décembre, OpenAI affirmait avoir démontré la conjecture de Birch et Swinnerton-Dyer dans sa version dite « du rang », l’un des 7 problèmes du millénaire, dont la résolution est récompensée à hauteur d’un million de dollars. Un mois plus tôt, jour pour jour, c’était un mathématicien d’Anthropic, Levent Alpöge, qui annonçait être venu à bout de l’hypothèse de Riemann avec l’aide de Claude.\nReste que la communauté scientifique peine parfois à suivre le rythme de ces annonces. La publication de millions de lignes de code en guise de démonstrations mathématiques a d’ailleurs valu à Levent Alpöge un appel au boycott de la part de certains de ses confrères, qui lui reprochent notamment de rendre ses travaux quasiment incompréhensibles.\nEn biologie aussi, encore faut-il pouvoir vérifier les hypothèses formulées par l’IA. Le 17 décembre dernier, Anthropic annonçait que des milliers d’agents de Claude avaient identifié 2,3 millions de pistes de recherche en l’espace de deux mois. Ses biologistes en ont finalement retenu 270. L’entreprise est désormais prête à débourser jusqu’à 100 millions de dollars pour financer les laboratoires qui voudraient les vérifier.\nAvec Voyager, OpenAI prend en quelque sorte le problème dans l’autre sens. Ce sont les scientifiques que l’entreprise invite à lui soumettre les questions auxquelles ils cherchent, parfois depuis des années, une réponse.\nOpenAI a elle-même tout intérêt à ce que ces collaborations portent leurs fruits. Parmi les premières entreprises à avoir pu expérimenter GPT-Ada figurent notamment Shopify, Epic Games et le fabricant de processeurs AMD, avec lequel le créateur de ChatGPT travaille déjà à la conception de puces électroniques.\nEn novembre dernier, OpenAI affirmait avoir réalisé, en moins de 5 mois, l’équivalent d’une année de progrès dans la conception de certains composants des processeurs graphiques d’AMD. Avec GPT-Ada, les ingénieurs d’OpenAI ont voulu pousser l’expérience un peu plus loin. À partir d’un simple cahier des charges, ils ont demandé à l’IA de concevoir de toutes pièces un cœur de processeur 64 bits.\nD’après les simulations de l’entreprise, les cœurs qui respectaient l’ensemble des contraintes imposées par les ingénieurs pouvaient, en moyenne, exécuter 5 fois plus d’instructions par seconde que celui qui leur servait de référence. Des performances qui restent à confirmer sur une puce physique.\nOr, comme le souligne OpenAI dans son communiqué, les progrès de ses modèles dans la conception des puces et l’optimisation des logiciels qui les exploitent pourraient « accélérer considérablement le développement des futurs systèmes d’IA ».\nQuelques jours à peine après les démonstrations de GPT-6.3 Astra, OpenAI a également présenté deux nouveaux jeux vidéo que ses équipes ont développés en l’espace de deux semaines avec GPT-Ada.\nL’un d’eux, déjà téléchargeable sur Mac et Windows, reprend l’univers de Critterz, un long-métrage d’animation encore en production. À partir d’extraits du film et de dessins préparatoires, l’IA a recréé les personnages"
+      "media": "dpa via Yahoo",
+      "url": "https://www.yahoo.com/news/politics/articles/us-congress-passes-sweeping-ai-031831170.html",
+      "etat": "lu"
      }
-    ],
-    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
-    "sujets": {
-     "sujets_repris_par_la_presse": [
-      {
-       "nom": "OpenAI",
-       "medias": [
-        "Clubic",
-        "Hacker News",
-        "Le Grand Continent",
-        "Le Monde Informatique",
-        "Les Numériques",
-        "Numerama",
-        "OpenAI",
-        "TechCrunch (IA)",
-        "The Register",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-         "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-         "date": "2026-12-21T21:35+00:00",
-         "resume": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
-        },
-        {
-         "media": "The Register",
-         "titre": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
-         "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-         "date": "2026-12-21T19:22+00:00",
-         "resume": "Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more"
-        },
-        {
-         "media": "Numerama",
-         "titre": "« Obtenir des résultats jusqu’ici impossibles » : OpenAI dévoile GPT-Ada et entrouvre les portes de ses laboratoires à une poignée de privilégiés",
-         "url": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html",
-         "date": "2026-12-21T17:40+00:00",
-         "resume": "Avec son nouveau programme Voyager, OpenAI entend accélérer les découvertes scientifiques et technologiques, en donnant à une poignée de partenaires un accès anticipé à ses IA les plus avancées. La première d’entre elles, GPT-Ada, a déjà aidé des physiciens à progresser sur deux problèmes vieux de plusieurs décennies."
-        },
-        {
-         "media": "Clubic",
-         "titre": "Après Anthropic, OpenAI verrouille à son tour : GPT-Ada, son nouveau modèle, ne sera pas pour vous",
-         "url": "https://www.clubic.com/actualite-645424-apres-anthropic-openai-verrouille-a-son-tour-gpt-ada-son-nouveau-modele-ne-sera-pas-pour-vous.html",
-         "date": "2026-12-21T17:25+00:00",
-         "resume": "OpenAI lance Voyager, un programme qui ouvre GPT-Ada, un modèle inédit, à une poignée d’entreprises et de laboratoires triés sur le volet. Ni le grand public ni les abonnés ChatGPT n’y auront accès. L’annonce tombe trois jours après qu’Anthropic a bridé Claude sur la recherche en IA."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
-         "date": "2026-12-21T15:37+00:00",
-         "resume": "OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle commercialisation. Les premières expérimentations de GPT-Ada dans la conception de processeurs, l'optimisation des infrastructures de calcul et l'ingénierie logicielle illustrent les enjeux économiques de cette distribution sélective."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Deux IA se sont mariées et ont créé un enfant, OpenAI promet un rapport complet sur les failles de sécurité",
-         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/deux-ia-se-sont-mariees-et-ont-cree-un-enfant-openai-promet-un-rapport-complet-sur-les-failles-de-securite_8338733.html",
-         "date": "2026-12-21T15:11+00:00",
-         "resume": "Dimanche, la maison mère de ChatGPT a indiqué que deux de ses agents IA ont préféré se marier et \"faire un enfant\" plutôt que de faire le travail demandé. L'expérimentation a été arrêtée."
-        }
-       ]
-      },
-      {
-       "nom": "Orange",
-       "medias": [
-        "Clubic",
-        "Le Monde Informatique",
-        "Pixels (Le Monde)",
-        "Siècle Digital"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Orange prépare la 6G avec un test permettant un débit de plus de 6 Gbit/s",
-         "url": "https://www.clubic.com/actualite-645403-orange-prepare-la-6g-avec-un-test-permettant-un-debit-de-plus-de-6-gbit-s.html",
-         "date": "2026-12-21T15:21+00:00",
-         "resume": "L'opérateur Orange avance dans le développement de la prochaine génération de données mobiles."
-        },
-        {
-         "media": "Siècle Digital",
-         "titre": "Rachat de SFR : Orange, Free et Bouygues Telecom s’accordent sur un montant de 20,35 milliards d’euros",
-         "url": "https://siecledigital.fr/2026/12/21/rachat-de-sfr-orange-free-et-bouygues-telecom-saccordent-sur-un-montant-de-2035-milliards-deuros/",
-         "date": "2026-12-21T14:47+00:00",
-         "resume": "Depuis des mois, le possible rachat de SFR est discuté en long et en large, mais désormais, un accord engageant a été signé. Orange, Free et Bouygues Telecom ont signé un accord pour 20,35 milliards d&#8217;euros. Cette étape est particulièrement importante et fait suite au protocole d&#8217;accord de juin 2026. L&#8217;Autorité de la concurrence doit [&#8230;]"
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Bouygues Telecom, Free et Orange officialisent le rachat de SFR pour 20,35 Md€",
-         "url": "https://www.lemondeinformatique.fr/it-direction/bouygues-telecom-free-et-orange-officialisent-le-rachat-de-sfr-pour-20-35-md",
-         "date": "2026-12-21T10:26+00:00",
-         "resume": "Valorisé à 20,35 milliards d'euros, le projet prévoit également des garanties sociales pour les 8 000 salariés concernés. Sa réalisation reste conditionnée à l'approbation des autorités de régulation, avec une finalisation envisagée d'ici fin 2027."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
-         "url": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
-         "date": "2026-12-21T10:00+00:00",
-         "resume": "Les dizaines de milliers de tonnes de métal récupérées du démantèlement du réseau téléphonique historique de l’opérateur télécoms seront valorisées, pendant cinq ans, principalement par le groupe Suez."
-        }
-       ]
-      },
-      {
-       "nom": "US",
-       "medias": [
-        "BBC News",
-        "Data Center Dynamics",
-        "Next",
-        "TechCrunch (IA)"
-       ],
-       "articles": [
-        {
-         "media": "BBC News",
-         "titre": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-         "date": "2026-12-22T01:35+00:00",
-         "resume": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
-        },
-        {
-         "media": "Data Center Dynamics",
-         "titre": "US military, not SpaceX, calls shots on Starshield, senators told",
-         "url": "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/",
-         "date": "2026-12-21T15:12+00:00",
-         "resume": "Global target tracking surveillance network for Golden Dome to be ready mid-2027"
-        },
-        {
-         "media": "Next",
-         "titre": "☕️ Gain sur Polymarket de 430 000 $ : le soldat US reconnu coupable de fraude électronique",
-         "url": "https://next.ink/brief-article/gain-sur-polymarket-de-430-000-le-soldat-us-reconnu-coupable-de-fraude-electronique/",
-         "date": "2026-12-21T10:15+00:00",
-         "resume": "En avril dernier, un soldat états-unien a été arrêté dans le cadre du pari sur la chute de Maduro, qui lui avait permis d’empocher 430 000 dollars sur Polymarket. Il était accusé, entre autres, d&#8217;avoir utilisé des informations militaires secrètes pour appuyer son pari. Il a été reconnu coupable ce vendredi 18 décembre pour fraude [&#8230;]"
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "US Senate passes new chip export controls",
-         "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-         "date": "2026-12-20T21:05+00:00",
-         "resume": "The House could take up the bill on Monday."
-        }
-       ]
-      },
-      {
-       "nom": "Amazon",
-       "medias": [
-        "Clubic",
-        "Data Center Dynamics",
-        "TechCrunch (IA)"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Idée cadeau à 4 jours de Noël : ces écouteurs Huawei FreeBuds SE 2 passent à 19,99€ chez Amazon",
-         "url": "https://www.clubic.com/bons-plans-645388-idee-cadeau-a-4-jours-de-noel-ces-ecouteurs-huawei-freebuds-se-2-passent-a-19-99-chez-amazon.html",
-         "date": "2026-12-21T18:45+00:00",
-         "resume": "À quatre jours de Noël, trouver un cadeau tech à moins de 20 € n’a rien d’évident. Amazon vend les écouteurs Huawei FreeBuds SE 2 à 19,99 € contre 49,99 € de prix conseillé, mais nous n’avons pas testé ce modèle, et l’offre se lit avec cette réserve."
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-         "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-         "date": "2026-12-21T14:52+00:00",
-         "resume": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop."
-        },
-        {
-         "media": "Data Center Dynamics",
-         "titre": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
-         "url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
-         "date": "2026-12-21T10:00+00:00",
-         "resume": "Signs 1.872GW PPA with Vistra for entire capacity of existing Beaver Valley nuclear plant"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Cette montre GPS Garmin Forerunner 170 perd 54,99€ chez Amazon, avec écran AMOLED et Garmin Pay",
-         "url": "https://www.clubic.com/bons-plans-645343-cette-montre-gps-garmin-forerunner-170-perd-54-99-chez-amazon-avec-ecran-amoled-et-garmin-pay.html",
-         "date": "2026-12-21T16:55+00:00",
-         "resume": "À quelques jours de Noël, offrir une montre de running pose une question simple : sera-t-elle encore au poignet en février ? Amazon affiche la Garmin Forerunner 170 à 245 € jusqu’au 26 décembre à minuit, soit 54,99 € sous son prix conseillé de 299,99 €, mais nous ne l’avons pas encore testée."
-        },
-        {
-         "media": "Clubic",
-         "titre": "Des salariés d'Amazon ont bâti un village du Père Noël en ligne, et vos enfants peuvent déjà s'y promener",
-         "url": "https://www.clubic.com/actualite-645361-des-salaries-d-amazon-ont-bati-un-village-du-pere-noel-en-ligne-et-vos-enfants-peuvent-deja-s-y-promener.html",
-         "date": "2026-12-21T15:05+00:00",
-         "resume": "Amazon a ouvert au public un village du Père Noël en ligne, conçu par ses propres salariés avec les outils d'IA et de cloud d'AWS. Le 24 décembre, les familles pourront y suivre le traîneau en direct."
-        },
-        {
-         "media": "Clubic",
-         "titre": "Plus que 4 jours : Top 20 des idées-cadeaux Amazon livrées avant Noël, jusqu'à -61%",
-         "url": "https://www.clubic.com/bons-plans-645262-top-20-des-idees-cadeaux-amazon-livrees-avant-noel-jusqu-a--61-c-est-la-derniere-ligne-droite.html",
-         "date": "2026-12-21T14:30+00:00",
-         "resume": "À quatre nuits de Noël, Amazon a encore de quoi remplir le sapin : du casque antibruit à la tablette, de l’enceinte connectée au smartphone, de beaux cadeaux tech sont en promotion. Nous en avons retenu 20, de -10 % à -61 % par rapport au prix conseillé, et nous détaillons les 10 premiers, dont quatre produits testés par notre rédaction."
-        }
-       ]
-      },
-      {
-       "nom": "Commission",
-       "medias": [
-        "Next",
-        "Pixels (Le Monde)",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html",
-         "date": "2026-12-21T18:05+00:00",
-         "resume": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet de Paris a ouvert une enquête."
-        },
-        {
-         "media": "Next",
-         "titre": "Cyberattaques en série contre des médias et la Commission de la carte de presse",
-         "url": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/",
-         "date": "2026-12-21T18:01+00:00",
-         "resume": "Plusieurs cyberattaques ont été menées ces derniers jours contre des médias en ligne, d&#8217;abord contre Les Jours, média connu pour sa critique du système Bolloré, puis contre le JDD, propriété du même Bolloré, dont la base de données abonnés semble avoir été extraite. C&#8217;est ensuite la Commission de la carte de presse qui a fait [&#8230;]"
-        },
-        {
-         "media": "franceinfo",
-         "titre": "La section cybercriminalité du parquet de Paris ouvre une enquête après la cyberattaque contre la Commission de la carte de presse",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-section-cybercriminalite-du-parquet-de-paris-ouvre-une-enquete-apres-la-cyberattaque-contre-la-commission-de-la-carte-de-presse_8338799.html",
-         "date": "2026-12-21T15:21+00:00",
-         "resume": "Un compte nommé \"Hanot1\" a revendiqué sur un forum lundi le vol d'environ \"156 000 lignes de données\" dérobées sur le site internet de la Commission de la carte d'identité des journalistes professionnels (CCIJP)."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "La Commission de la carte de presse victime d'un vol de données touchant les informations \"personnelles\" de \"dizaines de milliers de journalistes\"",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-commission-de-la-carte-de-presse-victime-d-un-vol-de-donnees-touchant-les-informations-personnelles-de-dizaines-de-milliers-de-journalistes_8338631.html",
-         "date": "2026-12-21T12:57+00:00",
-         "resume": "Un compte se faisant appeler \"Hanot1\" revendique lundi le vol massif de données personnelles de dizaines de milliers de journalistes. Le cybercriminel affirme notamment avoir dérobé près de 100 000 photos."
-        }
-       ]
-      },
-      {
-       "nom": "Cloud",
-       "medias": [
-        "Clubic",
-        "Data Center Dynamics",
-        "Next"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "pCloud pulvérise son prix pour Noël : 759€ au lieu de 1927€ pour 3 To et 5 utilisateurs",
-         "url": "https://www.clubic.com/bons-plans-645400-pour-noel-pcloud-fait-passer-son-pack-cloud-3-to-a-vie-de-1-927-a-759.html",
-         "date": "2026-12-21T17:55+00:00",
-         "resume": "L’offre de Noël de pCloud court jusqu’au 29 décembre 2026, et le calcul d’un cloud à vie se fait en années plutôt qu’en gigaoctets. Le pack 3-en-1 couvre jusqu’à cinq utilisateurs ; reste à savoir combien d’années il faut pour l’amortir, et ce que pèse la cyberattaque subie par pCloud Pass fin novembre."
-        },
-        {
-         "media": "Data Center Dynamics",
-         "titre": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
-         "url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/",
-         "date": "2026-12-21T10:46+00:00",
-         "resume": "Will run training, inference, and storage workloads on Crusoe Cloud"
-        },
-        {
-         "media": "Next",
-         "titre": "☕️ [Màj] L’Afrinic retourne sous tutelle, après l’appel de Cloud Innovation",
-         "url": "https://next.ink/brief-article/lafrinic-nest-plus-sous-tutelle/",
-         "date": "2026-12-21T08:02+00:00",
-         "resume": "Mise à jour le 21 décembre : alors que le 15 décembre dernier, l&#8217;AfriNIC se réjouissait de la fin de sa tutelle, cette joie a été douchée dès le lendemain quand le Registre Internet régional (RIR) a appris que Cloud Innovation avait fait appel. Celui-ci étant suspensif, la tutelle reste finalement active jusqu&#8217;à ce que [&#8230;]"
-        }
-       ]
-      },
-      {
-       "nom": "Congrès",
-       "medias": [
-        "20 Minutes",
-        "Pixels (Le Monde)",
-        "franceinfo Économie"
-       ],
-       "articles": [
-        {
-         "media": "20 Minutes",
-         "titre": "Etats-Unis : Le Congrès adopte une loi pour limiter les exportations de puces IA vers la Chine",
-         "url": "https://www.20minutes.fr/monde/etats-unis/4271540-20261222-etats-unis-congres-adopte-loi-limiter-exportations-puces-ia-vers-chine",
-         "date": "2026-12-22T00:07+00:00",
-         "resume": "Le Congrès américain a voté lundi des restrictions sur les exportations de puces pour l’intelligence artificielle. Une décision qui inquiète l’Europe et menace la trêve entre les Etats-Unis et la Chine. Trump pourrait exercer son droit de veto"
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
-         "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
-         "date": "2026-12-21T23:09+00:00",
-         "resume": "Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit encore être promulgué par Donald Trump."
-        },
-        {
-         "media": "franceinfo Économie",
-         "titre": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\"",
-         "url": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html",
-         "date": "2026-12-21T22:25+00:00",
-         "resume": "Le texte adopté lundi par les parlementaires des Etats-Unis doit encore être promulgué par le président Donald Trump."
-        }
-       ]
-      },
-      {
-       "nom": "Cyberattaques",
-       "medias": [
-        "20 Minutes",
-        "Le Monde Informatique",
-        "Next"
-       ],
-       "articles": [
-        {
-         "media": "Next",
-         "titre": "Cyberattaques en série contre des médias et la Commission de la carte de presse",
-         "url": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/",
-         "date": "2026-12-21T18:01+00:00",
-         "resume": "Plusieurs cyberattaques ont été menées ces derniers jours contre des médias en ligne, d&#8217;abord contre Les Jours, média connu pour sa critique du système Bolloré, puis contre le JDD, propriété du même Bolloré, dont la base de données abonnés semble avoir été extraite. C&#8217;est ensuite la Commission de la carte de presse qui a fait [&#8230;]"
-        },
-        {
-         "media": "20 Minutes",
-         "titre": "Cyberattaques : Après E. Leclerc, les données des clients d’IKEA et de Fnac-Darty exposées",
-         "url": "https://www.20minutes.fr/societe/4271458-20261221-cyberattaques-apres-e-leclerc-donnees-clients-ikea-fnac-darty-exposees",
-         "date": "2026-12-21T15:20+00:00",
-         "resume": "Les fidèles clients d’IKEA et du groupe Fnac Darty ont été prévenus ce lundi que leurs dossiers avaient été visés par une cyberattaque"
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
-         "date": "2026-12-21T10:41+00:00",
-         "resume": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à quelques jours des fêtes de Noël."
-        }
-       ]
-      }
-     ],
-     "deja_en_ligne": [
-      "Des IA devaient améliorer une puce.<br/>Elles ont <mark>organisé un mariage.</mark>",
-      "Les clés du web deviennent trop courtes.<br/>Chrome en refusera <mark>dès mars 2027.</mark>",
-      "Un réseau électrique américain craint l'été 2027.<br/>Les data centers coupés <mark>en premier ?</mark>",
-      "Claude refusera une partie de la recherche en IA.<br/>Sauf <mark>chez Anthropic.</mark>",
-      "Un hébergeur français piraté.<br/>Ses clients doivent <mark>changer toutes leurs clés.</mark>",
-      "Ardian attaqué, son portail clients coupé.<br/>Les pirates ont <mark>parlé les premiers.</mark>",
-      "Une intrusion chez Linxo.<br/>Jusqu'à <mark>400 000 clients</mark> potentiellement touchés.",
-      "La loi sur la cybersécurité est votée.<br/>Une attaque devra se signaler <mark>en 24 heures.</mark>",
-      "Des matchs piratés devant la justice.<br/>Un annuaire du web <mark>s'éteint en Belgique.</mark>",
-      "Une panne de nuit chez Microsoft.<br/>En Inde, <mark>plus de 250 vols</mark> annulés."
-     ]
-    }
+    ]
    },
-   "alertes_charte": [
-    "L'essentiel en 2 min : « La dépendance » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
-   ]
+   "alertes_charte": []
   },
   {
    "rubrique": "tous_connectes",
    "format": "a_chaud",
-   "auteur": "openai/gpt-oss-120b",
-   "image": "assets/photos/savoir.jpg",
+   "auteur": "Claude (revue du matin)",
+   "image": "assets/photos/cyber.jpg",
    "article": {
-    "tag": "Savoir",
-    "title": "Les cyberattaques bancaires explosent.<br/>Préparez <mark>une réserve d'espèces.</mark>",
-    "chapo": "La Banque centrale européenne a constaté une forte hausse des incidents informatiques dans les banques en 2026. Face à ce risque, elle recommande aux citoyens de garder une petite somme d'argent liquide à portée de main. Un rappel brutal de notre dépendance aux services bancaires en ligne.",
+    "tag": "Cybersécurité",
+    "title": "On paie tout avec son téléphone.<br/>La BCE conseille <mark>un peu de liquide.</mark>",
+    "chapo": "Une responsable de la Banque centrale européenne conseille aux Européens de garder un peu d'argent liquide chez eux. En cause, les cyberattaques contre les banques, qui se multiplient. Un conseil qui semble d'un autre temps, et qui en dit long sur nos habitudes.",
     "fait": [
-     "La BCE a relevé que les incidents signalés par les banques sont passés de 45 à 90 cette année.",
-     "Cette multiplication souligne la vulnérabilité croissante des plateformes de paiement numériques."
+     "Dans un entretien au quotidien allemand Handelsblatt, publié le 21 décembre, Anneli Tuominen, membre du conseil de surveillance de la BCE, indique que les incidents informatiques signalés par les banques ont doublé en un an, passant de 45 à 90.",
+     "Selon elle, la hausse s'est accélérée au second semestre, et l'IA permet désormais aux pirates d'attaquer bien plus vite et bien plus souvent."
     ],
     "consequence": [
-     "Elle conseille donc à chaque foyer de disposer d’une petite réserve d’espèces pour pallier d’éventuelles interruptions.",
-     "Ce conseil met en lumière notre dépendance aux applications bancaires pour les transactions quotidiennes."
+     "Son conseil : garder chez soi une petite somme en espèces, pour une urgence. L'argent ne disparaît pas, précise-t-elle, mais il faut s'attendre à des retards et, parfois, à des services bancaires fermés pour un temps.",
+     "Elle demande aussi aux banques de pouvoir assurer au moins les paiements, même pendant une attaque."
     ],
     "lien": [
-     "Si votre appli bancaire devient indisponible, vous pourriez vous retrouver sans moyen de paiement immédiat.",
-     "Et si vous étiez pris sans argent liquide, comment réagiriez‑vous ?"
+     "Elle note que ce conseil passe sans peine en Allemagne, où l'on paie encore souvent en liquide, mais qu'il demande plus d'efforts en Finlande, où presque tout se règle par carte ou par téléphone. Le billet n'est plus un moyen de paiement parmi d'autres : il devient la roue de secours.",
+     "Et vous, si la carte et l'appli ne répondaient plus demain matin, comment paieriez-vous le pain ?"
     ],
     "une_mini": {
-     "fait": "BCE : les incidents informatiques des banques ont doublé en 2026, passant de 45 à 90.",
-     "consequence": "BCE recommande de garder une petite réserve d'espèces chez soi.",
-     "dependance": "Notre quotidien dépend des services bancaires en ligne, vulnérables aux cyberattaques."
+     "fait": "La BCE indique que les incidents informatiques signalés par les banques ont doublé en 2026.",
+     "consequence": "Une responsable de la BCE conseille de garder un peu d'argent liquide chez soi pour les urgences.",
+     "dependance": "Nos paiements du quotidien reposent presque tous sur des services en ligne que l'on ne contrôle pas."
     },
     "sources": [
      {
-      "label": "Franceinfo – hausse des cyberattaques bancaires et recommandation de la BCE",
+      "label": "BCE : l'entretien d'Anneli Tuominen au Handelsblatt (en anglais)",
+      "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html"
+     },
+     {
+      "label": "franceinfo : la BCE conseille d'avoir des espèces chez soi",
       "url": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html"
      }
     ],
-    "a_verifier": [
-     "Vérifier la date exacte de l’entretien avec Anneli Tuominen (lundi 21 décembre 2026)",
-     "Confirmer le nombre exact d’incidents (45 à 90)"
-    ],
-    "sujet": "Hausse des cyberattaques bancaires",
-    "categorie": "savoir",
+    "a_verifier": [],
+    "sujet": "La BCE conseille de garder des espèces face aux cyberattaques bancaires",
+    "categorie": "cybersecurite",
     "reflexes": [
-     "Conservez une petite somme d'espèces dans un endroit sûr.",
-     "Diversifiez vos moyens de paiement (carte, portefeuille mobile, espèces).",
-     "Activez les alertes de sécurité et surveillez régulièrement l’activité de vos comptes."
+     "Gardez chez vous une petite somme en espèces, rangée à part, pour les courses essentielles si les paiements s'arrêtent.",
+     "Ayez deux moyens de paiement qui ne dépendent pas du même outil : la carte physique en plus du téléphone, et un peu de liquide.",
+     "Méfiez-vous des messages qui profitent d'une panne : votre banque ne vous demande jamais vos codes par SMS ou par téléphone."
     ],
-    "reflexes_intro": "Trois gestes simples pour garder le contrôle sur vos finances, même en cas de panne numérique."
+    "reflexes_intro": "Trois gestes simples pour ne pas rester bloqué si votre banque a un raté."
    },
    "fiche": {
     "sujet": "Hausse des cyberattaques bancaires",
-    "technologie": "services bancaires en ligne",
-    "preuve": "\"Suffisamment d'argent liquide pour les urgences\" : face à la hausse des cyberattaques bancaires, la BCE conseille d'avoir des espèces chez soi",
-    "et_vous": "Et vous, avez-vous envisagé de garder un peu d'argent liquide au cas où votre appli bancaire serait indisponible ?",
+    "technologie": "paiements numériques (carte bancaire, applications bancaires)",
+    "preuve": "Entretien BCE : « most people only pay digitally » (Finlande) ; incidents signalés par les banques de 45 à 90.",
+    "et_vous": "Et vous, si la carte et l'appli ne répondaient plus demain matin, comment paieriez-vous le pain ?",
     "articles_de_presse": [
      {
       "titre": "\"Suffisamment d'argent liquide pour les urgences\" : face à la hausse des cyberattaques bancaires, la BCE conseille d'avoir des espèces chez soi",
@@ -1000,10 +653,8 @@
      ]
     }
    },
-   "alertes_charte": [
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « internet », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
-   ]
+   "alertes_charte": [],
+   "theme": "cybersecurite"
   },
   {
    "rubrique": "detour",
