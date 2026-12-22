@@ -1,0 +1,36 @@
+{
+  "genere_le": "2026-12-22T20:21:09+00:00",
+  "objet": "Échecs mesurés par la sonde Iris, scellés dès leur détection",
+  "methode": "Mesures recopiées telles quelles ; SHA-256 des N premières lignes de chaque fichier de veille",
+  "echecs": [
+    {
+      "cle": "ovhcloud|2026-12-22T20:21:02+00:00",
+      "fichier": "veille/2026-12-22.jsonl",
+      "ligne": 571,
+      "mesure": {
+        "type": "veille",
+        "horodatage": "2026-12-22T20:21:02+00:00",
+        "fournisseur": "ovhcloud",
+        "offre": "anonyme",
+        "point": "GitHub Actions (région non garantie)",
+        "modele": "mistral-small-3.2",
+        "modele_id": "Mistral-Small-3.2-24B-Instruct-2506",
+        "succes": false,
+        "statut_http": 504,
+        "erreur": "HTTP 504:",
+        "ttft_ms": null,
+        "duree_ms": null,
+        "hote": "oai.endpoints.kepler.ai.cloud.ovh.net",
+        "ip": [
+          "51.68.117.147"
+        ]
+      }
+    }
+  ],
+  "fichiers": {
+    "veille/2026-12-22.jsonl": {
+      "sha256": "f3690067765df3cbca2d260161a6b0b08612683feabc2b93f5e891b6beaf1c77",
+      "lignes": 572
+    }
+  }
+}
