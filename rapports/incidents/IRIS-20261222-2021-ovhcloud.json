@@ -1,6 +1,6 @@
 {
  "identifiant": "IRIS-20261222-2021-ovhcloud",
- "version": "2026-12-22T22:21:27+00:00",
+ "version": "2026-12-22T22:32:15+00:00",
  "statut": "en cours",
  "fournisseur": "ovhcloud",
  "nom": "OVHcloud AI Endpoints",
@@ -10,8 +10,8 @@
  "dernier_echec": "2026-12-22T20:21:02+00:00",
  "retour": null,
  "retour_duree_ms": null,
- "duree_min": 120,
- "plus_longue_min": 120,
+ "duree_min": 131,
+ "plus_longue_min": 131,
  "echecs": 1,
  "mesures_pendant": 1,
  "seuil_min": 120,
@@ -27,18 +27,18 @@
  "alternatives": [
   {
    "fournisseur": "mistral",
-   "mesures": 15,
-   "reussies": 15
+   "mesures": 17,
+   "reussies": 17
   },
   {
    "fournisseur": "scaleway",
-   "mesures": 15,
-   "reussies": 15
+   "mesures": 17,
+   "reussies": 17
   },
   {
    "fournisseur": "ionos",
-   "mesures": 15,
-   "reussies": 15
+   "mesures": 17,
+   "reussies": 17
   }
  ],
  "recurrence": [
@@ -212,6 +212,22 @@
    "succes": false,
    "statut_http": 429,
    "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"81af4067731841253a07a745a5a",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T22:23:23+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"71d5740dfe5758657a6e544f3b8",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-22T22:32:08+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"18a9cb127bde3b74f8a5a533a0c",
    "duree_ms": null,
    "compte": false
   }
