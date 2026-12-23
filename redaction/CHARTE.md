@@ -27,7 +27,7 @@ GitHub propose des brouillons dans `redaction/propositions/`. La rédaction choi
 
 ### Le style d'écriture
 
-- **Le titre** tient en deux phrases courtes : une situation banale, puis sa conséquence.
+- **Le titre** tient en **une seule phrase choc** (75 caractères au plus) : ce qui donne envie de cliquer vient en premier (l'enjeu le plus fort, avec un verbe fort, souvent une question ou un retournement), jamais un titre généraliste ou descriptif. Pas de deuxième phrase, pas de `<br/>` (choix du 22 décembre 2026, d'après les retours des lecteurs).
 - **Un seul élément surligné** dans le titre (balise `<mark>`) : un chiffre fort ou quelques mots.
 - **Le chapô** fait 2 ou 3 phrases et pose l'enjeu sans tout dire.
 - **Chaque étape** tient en deux paragraphes courts : d'abord le fait, puis une phrase qui prend du recul.
@@ -115,12 +115,15 @@ Elles viennent de la banque de photos par catégorie (`iris/assets/photos/`) : l
 
 **L'annonce du jour** : quand un fournisseur d'IA impose quelque chose à ses clients (un usage bloqué ou limité, un prix, un arrêt, le sort des données), on le traite **le jour même**. La veille ouvre ses nouvelles annonces, prépare un brouillon d'À la une et prévient la rédaction, qui relit et publie. Jamais pour un lancement de produit.
 
-**Les titres** sont factuels et racontent à distance, avec le contraste entre un fait banal et sa conséquence. Ils n'interpellent pas le lecteur (pas de « vous » dans le titre).
+**Les titres** tiennent en une phrase accrocheuse, qui donne envie de cliquer sans rien promettre que l'article ne tienne. Ils restent factuels et n'interpellent pas le lecteur (pas de « vous » dans le titre).
 
-Exemples validés :
-- « Une clim tombe en panne. Azure s'est tu <mark>47 minutes.</mark> »
-- « Une mise à jour de routine. <mark>8,5 millions</mark> d'écrans bleus. »
-- « Une pelleteuse coupe une fibre. Tout le nord <mark>ralentit.</mark> »
+Exemples (22 décembre 2026) : l'enjeu le plus fort d'abord (ce qui est menacé, qui gagne, qui perd, ce qui va changer pour les gens), avec un verbe fort. Fort, mais vrai.
+- « Une loi à Washington <mark>menace la souveraineté</mark> européenne » (plutôt que « Une loi sur les puces à Washington. Elle vise des machines européennes. »)
+- « Washington <mark>en guerre</mark> contre la souveraineté européenne »
+- « Panne d'électricité : les data centers <mark>débranchés en premier</mark> ? » (plutôt que « Un réseau électrique américain craint l'été 2027. »)
+- « Après l'euro numérique, la BCE conseille de garder du <mark>cash sur soi</mark> »
+
+**Les notifications** reprennent ce titre en gras, et c'est tout : dessous, seulement la rubrique et « 2 min ».
 
 **La structure**
 
