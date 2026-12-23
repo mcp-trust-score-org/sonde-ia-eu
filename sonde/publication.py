@@ -78,8 +78,12 @@ def _sans_accents(t: str) -> str:
 
 
 def image_detour(categorie: str | None, titre: str | None = None) -> str:
-    """L'image la plus parlante pour un lien du Détour : d'abord par sa catégorie, sinon par les mots de son titre."""
+    """L'image la plus parlante pour un lien du Détour : d'abord par sa catégorie, sinon par les mots de son titre.
+    Un titre qui parle de datacenters prend l'image du cloud, quelle que soit la catégorie (23/12/2026 : un lien
+    « Énergie » sur les datacenters avait eu l'image des pylônes)."""
     import re
+    if re.search(r" (datacenters?|data centers?|centres? de donnees) ", " " + re.sub(r"[^a-z0-9]+", " ", _sans_accents(titre or "")) + " "):
+        return "cloud"
     for texte in (categorie, titre):
         mots = " " + re.sub(r"[^a-z0-9]+", " ", _sans_accents(texte or "")) + " "
         for cles, image in IMAGES_DETOUR:
