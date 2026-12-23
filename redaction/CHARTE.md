@@ -123,7 +123,7 @@ Exemples (22 décembre 2026) : l'enjeu le plus fort d'abord (ce qui est menacé,
 - « Panne d'électricité : les data centers <mark>débranchés en premier</mark> ? » (plutôt que « Un réseau électrique américain craint l'été 2027. »)
 - « Après l'euro numérique, la BCE conseille de garder du <mark>cash sur soi</mark> »
 
-**Les notifications** reprennent ce titre en gras, et c'est tout : dessous, seulement la rubrique et « 2 min ».
+**Les notifications** : seulement le titre accrocheur, en entier, sous le nom « Iris » que le téléphone affiche déjà. Pas de ligne en gras : sur iPhone, elle tient sur une seule ligne et se coupe, alors que le texte va jusqu'à 4 lignes (23 décembre 2026).
 
 **La structure**
 
