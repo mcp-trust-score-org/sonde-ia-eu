@@ -14,7 +14,10 @@ self.addEventListener("push", (event) => {
     renotify: true,
   };
   if (d.deux_modes) options.actions = [{ action: "court", title: "2 min" }, { action: "long", title: "En entier" }];
-  event.waitUntil(self.registration.showNotification(d.titre || "Iris · nouvel article", options));
+  // Un article (23/12/2026) : pas de ligne en gras (sur iPhone, elle tient sur une ligne et se coupe),
+  // seulement la phrase accrocheuse, en entier, dans le texte. Le téléphone affiche déjà « Iris » au-dessus.
+  const titre = typeof d.titre === "string" ? d.titre : "Iris · nouvel article";
+  event.waitUntil(self.registration.showNotification(titre, options));
 });
 
 self.addEventListener("notificationclick", (event) => {

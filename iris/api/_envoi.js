@@ -18,7 +18,8 @@ async function envoyer(corps, { type = null, journal = true } = {}) {
   const sujet = SUJETS.includes(corps.sujet) ? corps.sujet : "articles";
   const message = JSON.stringify({
     tag: { alertes: "iris-alerte", plus: "iris-plus", redaction: "iris-redaction" }[sujet] || "iris-article",
-    titre: String(corps.titre || "Iris · nouvel article").slice(0, 120),
+    // un titre vide est voulu (un article, 23/12/2026 : seulement la phrase, en entier, dans le texte)
+    titre: (typeof corps.titre === "string" && (corps.titre || corps.texte) ? corps.titre : String(corps.titre || "Iris · nouvel article")).slice(0, 120),
     texte: String(corps.texte || "").slice(0, 240),
     url: /^\/[^/]/.test(corps.url || "") ? corps.url : "/",
     deux_modes: corps.deux_modes === true,   // un article : boutons « 2 min » / « En entier » (sw.js)
@@ -43,7 +44,7 @@ async function envoyer(corps, { type = null, journal = true } = {}) {
   }));
   if (journal && sujet !== "redaction") {
     const ligne = { quand: new Date().toISOString(), type: type || { alertes: "Alerte", plus: "Le Récit de la semaine" }[sujet] || "Article",
-      titre: String(corps.titre || "").slice(0, 160), texte: String(corps.texte || "").slice(0, 240), sujet, recus: envoyes };
+      titre: String(corps.titre || corps.texte || "").slice(0, 160), texte: String(corps.texte || "").slice(0, 240), sujet, recus: envoyes };
     try {
       await stockage.commande("LPUSH", "iris:envois", JSON.stringify(ligne));
       await stockage.commande("LTRIM", "iris:envois", 0, 49);
