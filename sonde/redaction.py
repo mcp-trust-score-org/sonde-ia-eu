@@ -45,6 +45,8 @@ CATEGORIE_PAR_TYPE = {"meteo": ("Météo", "meteo"), "energie": ("Énergie", "en
                       "cyberattaque": ("Cybersécurité", "cyberattaque"), "incident_fournisseur": ("IA", "ia"),
                       "incident_amont": ("Réseau", "reseau"), "logiciel": ("Logiciel", "logiciel")}
 CHAMPS_ARTICLE = ("tag", "title", "chapo", "fait", "consequence", "lien")
+# Le titre (choix du 22 décembre 2026) : une seule phrase accrocheuse, ce qui donne envie de cliquer d'abord.
+TITRE_ACCROCHE = ("UNE seule phrase choc (75 caractères au plus), qui donne envie de cliquer : l'enjeu le plus fort d'abord (ce qui est menacé, qui gagne, qui perd, ce qui va changer pour les gens), avec un verbe fort, souvent une question ou un retournement, jamais un titre généraliste ni descriptif. Modèles : « Une loi à Washington <mark>menace la souveraineté</mark> européenne », « Washington <mark>en guerre</mark> contre la souveraineté européenne », « Panne d'électricité : les data centers <mark>débranchés en premier</mark> ? », « Après l'euro numérique, la BCE conseille de garder du <mark>cash sur soi</mark> ». Un seul <mark>…</mark>, pas de <br/>, pas de point d'exclamation ; fort, mais vrai : rien que l'article ne tienne pas")
 
 
 # ---------------------------------------------------------------- utilitaires
@@ -277,7 +279,7 @@ def _sujet_hors_panne(redacteur, client, tend, deja, jour, maintenant, images, l
         "Rubrique : À la une (édition entreprises). Format : À chaud. Ce sujet vient de la presse, pas de notre sonde : "
         "ne parle d'aucune mesure. Écris l'article à partir des articles de presse de la fiche, reformulés avec tes mots, "
         "et cite-les en sources. Quand deux articles se contredisent, attribue chaque version à son média. Titre "
-        "factuel, sans « vous », en deux phrases courtes qui finissent par un point (90 caractères au plus). "
+        "sans « vous » : " + TITRE_ACCROCHE + ". "
         "Étape 3 : « La dépendance révélée »."), fiche_sujet, "une", "a_chaud",
         contexte={"date": jour.date(), "en_ligne": en_ligne})
     alertes += alertes_art
@@ -378,8 +380,10 @@ def controler(article: dict, rubrique: str, fiche: dict | None = None, contexte:
     titre_plat = re.sub(r"<[^>]+>", " ", titre).lower()
     if rubrique == "une" and re.search(r"\b(vous|votre|vos)\b", titre_plat):
         alertes.append("À la une : le titre ne doit pas interpeller le lecteur (pas de « vous »).")
-    if len(re.sub(r"\s+", " ", titre_plat).strip()) > 90:
-        alertes.append("Titre long (plus de 90 caractères) : deux phrases courtes.")
+    if len(re.sub(r"\s+", " ", titre_plat).strip()) > 80:
+        alertes.append("Titre long (plus de 80 caractères) : une seule phrase accrocheuse.")
+    if re.search(r"<br\s*/?>", titre, re.I) or re.search(r"[.?…]\s+\S", re.sub(r"\s+", " ", titre_plat).strip()):
+        alertes.append("Le titre doit tenir en une seule phrase accrocheuse (pas deux phrases, pas de <br/>).")
     corps = _texte(article)
     if "!" in titre + corps:
         alertes.append("Point d'exclamation : à retirer.")
@@ -621,7 +625,7 @@ def alleger(fiche, budget: int):
 FORMAT_ARTICLE = """Réponds avec ce JSON :
 {
  "tag": "catégorie, avec le format si besoin (ex. « Réseau », « Bilan · Réseau · semaine 47 »)",
- "title": "deux phrases courtes séparées par <br/>, un seul <mark>…</mark>",
+ "title": "une seule phrase accrocheuse, 75 caractères au plus, un seul <mark>…</mark>, sans <br/>",
  "chapo": "2 ou 3 phrases",
  "fait": ["paragraphe court", "phrase de recul"],
  "consequence": ["paragraphe court", "phrase de recul"],
@@ -1043,8 +1047,7 @@ def _tous_connectes(redacteur, client, tend, deja, tc, jour, images, lecture, en
         f"Nous sommes le {aujourd_hui}. "
         "Rubrique : Tous connectés (édition grand public). Écris l'article sur ce sujet à partir des articles de "
         "presse de la fiche, reformulés avec tes mots, et cite-les en sources. Le titre peut interpeller le lecteur ; "
-        "il tient en deux phrases courtes (90 caractères au plus), modèle : « L'Espagne s'éteint à 12 h 33.<br/>Plus "
-        "moyen de <mark>payer son pain.</mark> ». Si l'événement a déjà eu lieu, le titre le dit au passé "
+        "c'est " + TITRE_ACCROCHE + ". Si l'événement a déjà eu lieu, le titre le dit au passé "
         "(« est sorti jeudi », jamais « sort ce jeudi ») : vérifie la date dans les articles. Le tag commence par une majuscule (« Jeux vidéo », « Savoir »…). "
         "N'oublie aucun fait de contexte qui change la lecture (par exemple, qui est la personne citée). "
         "Le lien avec la technologie vient des articles : n'invente jamais un usage du numérique qui n'y figure pas, "
@@ -1266,10 +1269,9 @@ def rediger(conf: dict, racine: Path, client: httpx.Client | None = None, env: d
             art, auteur, alertes = _brouillon(redacteur, (
                 f"Nous sommes le {date_en_toutes_lettres(jour)}. Si l'événement a déjà eu lieu, dis-le au passé.\n"
                 "Rubrique : À la une (édition entreprises). Format : À chaud. Catégorie suggérée : " + label + ".\n"
-                "Écris l'article à partir de la fiche. Titre factuel, sans « vous », en deux phrases courtes qui finissent "
-                "par un point : une situation banale, puis sa conséquence (modèle : « Une clim tombe en panne.<br/>Azure "
-                "s'est tu <mark>47 minutes.</mark> »). Si la sonde n'a rien mesuré, dis-le honnêtement dans la "
-                "conséquence. Étape 3 : « La dépendance révélée »."), fiche, "une", "a_chaud",
+                "Écris l'article à partir de la fiche. Titre sans « vous » : " + TITRE_ACCROCHE + " (modèle pour une "
+                "panne : « Une clim en panne fait taire Azure <mark>47 minutes</mark> »). Si la sonde n'a rien mesuré, "
+                "dis-le honnêtement dans la conséquence. Étape 3 : « La dépendance révélée »."), fiche, "une", "a_chaud",
                 contexte={"date": jour.date(), "en_ligne": titres_en_ligne(racine, "une")})
             if art and lus:
                 alertes += _alertes_lecture(lus, art)

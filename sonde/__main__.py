@@ -164,7 +164,6 @@ def _commandes_direct(args, donnees: Path, preuves: Path) -> int:
     return 1
 
 
-QUESTION_MAX = 60   # au-delà, la question serait coupée en gras sur iPhone : on repasse au titre de l'article
 
 
 def _couper(t: str, n: int = 120) -> str:
@@ -172,19 +171,26 @@ def _couper(t: str, n: int = 120) -> str:
     return t if len(t) <= n else t[: n - 1].rsplit(" ", 1)[0] + "…"
 
 
+def accroche(titre: str) -> str:
+    """Le titre accrocheur d'un article, sans balises. Depuis le 22 décembre 2026, le titre tient en une phrase.
+    Un ancien titre en deux phrases : on garde la 2e (« Les data centers coupés en premier ? »), plus accrocheuse,
+    sauf si elle ne se lit pas seule (« Elle vise… ») : alors le titre entier."""
+    titre = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", titre or "")).replace(" .", ".").replace(" ?", " ?").strip()
+    m = re.match(r"^(.+?[.!?…])\s+(.+)$", titre)
+    if not m:
+        return titre
+    suite = m.group(2)
+    if re.match(r"(?i)^(il|elle|ils|elles|on|ce|cela|ça|c'|lui|leur|eux|son|sa|ses|celui|celle)\b", suite):
+        return titre
+    return suite
+
+
 def notification_article(res: dict) -> dict:
-    """La notification d'un article (À la une, Tous connectés). Deux styles, choisis le 5 décembre :
-    D · la question de l'article en gras (« Et chez vous, que reste-t-il… ? »), puis la 1re phrase du titre ;
-    B · si la question manque ou est trop longue : la 1re phrase du titre en gras, puis la suite, la rubrique et « 2 min ».
+    """La notification d'un article (À la une, Tous connectés), choix du 22 décembre 2026 : le titre accrocheur
+    en gras, et c'est tout ; dessous, seulement la rubrique et « 2 min ».
     « deux_modes » ajoute les boutons « 2 min » / « En entier » là où le téléphone les affiche (Android, ordinateur)."""
     rubrique = "À la une" if res["rubrique"] == "une" else "Tous connectés"
-    titre = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", res["titre"])).replace(" .", ".").strip()
-    m = re.match(r"^(.+?[.!?…])\s+(.+)$", titre)
-    tete, suite = (m.group(1), m.group(2)) if m else (titre, "")
-    q = re.sub(r"\s+", " ", res.get("question") or "").strip()
-    if q and len(q) <= QUESTION_MAX:
-        return {"titre": q, "texte": _couper(f"{titre} {rubrique}, l'essentiel en 2 min."), "url": res["url"], "deux_modes": True}
-    return {"titre": tete, "texte": _couper((suite + " · " if suite else "") + f"{rubrique} · 2 min"), "url": res["url"], "deux_modes": True}
+    return {"titre": _couper(accroche(res["titre"]), 110), "texte": f"{rubrique} · 2 min", "url": res["url"], "deux_modes": True}
 
 
 def notification_detour(res: dict) -> dict:
