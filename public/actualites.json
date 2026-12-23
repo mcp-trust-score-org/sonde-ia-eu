@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-23T15:22:33+00:00",
+ "genere_le": "2026-12-23T16:22:29+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -155,21 +156,6 @@
    "debut": "2026-12-16T18:10+00:00",
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg"
-  },
-  {
-   "titre": "Cloudflare : Magic Transit packet loss in São Paulo",
-   "debut": "2026-12-16T16:20+00:00",
-   "raison": "localisé hors de nos zones",
-   "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo"
   }
- ],
- "tri_presse": {
-  "articles": 1,
-  "sans_acteur": 1,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
