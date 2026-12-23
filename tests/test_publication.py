@@ -195,19 +195,20 @@ def test_notification_detour_mene_a_la_selection(tmp_path):
 
 
 def test_notifications_le_titre_accrocheur_et_c_est_tout():
-    """Notifications (choix du 22 décembre 2026) : le titre accrocheur en gras, puis seulement la rubrique et « 2 min »."""
+    """Notifications (choix du 23 décembre 2026) : seulement le titre accrocheur, en entier, sans ligne en gras."""
     from sonde.__main__ import notification_article, notification_detour
     n = notification_article({"rubrique": "une", "url": "/#article-x",
                               "titre": "Après l'euro numérique, la BCE conseille de garder du <mark>cash sur soi</mark>"})
-    assert n["titre"] == "Après l'euro numérique, la BCE conseille de garder du cash sur soi" and n["texte"] == "À la une · 2 min"
+    # sur iPhone, la ligne en gras tient sur une ligne : il n'y en a plus, la phrase va dans le texte, en entier
+    assert n["titre"] == "" and n["texte"] == "Après l'euro numérique, la BCE conseille de garder du cash sur soi"
     # un ancien titre en deux phrases : la 2e, plus accrocheuse…
     n = notification_article({"rubrique": "une", "url": "/#article-y",
                               "titre": "Un réseau électrique américain craint l'été 2027.<br/>Les data centers <mark>coupés en premier</mark> ?"})
-    assert n["titre"] == "Les data centers coupés en premier ?"
+    assert n["texte"] == "Les data centers coupés en premier ?"
     # … sauf si elle ne se lit pas seule
     n = notification_article({"rubrique": "tous_connectes", "url": "/#article-z",
                               "titre": "Une loi sur les puces à Washington.<br/>Elle vise des <mark>machines européennes</mark>."})
-    assert n["titre"] == "Une loi sur les puces à Washington. Elle vise des machines européennes." and n["texte"] == "Tous connectés · 2 min"
+    assert n["texte"] == "Une loi sur les puces à Washington. Elle vise des machines européennes." and n["titre"] == ""
     d = notification_detour({"nouveaux": 1, "url": "/#detour-selection", "source": "Journal du Net",
                              "premier": "D'une semaine à 20 minutes : comment le fabricant du Doliprane automatise son marketing grâce à l'IA"})
     assert d["titre"] == "D'une semaine à 20 minutes" and d["texte"].startswith("Comment le fabricant du Doliprane")
