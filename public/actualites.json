@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-23T01:22:25+00:00",
+ "genere_le": "2026-12-23T02:22:18+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -109,6 +110,12 @@
  "angles_morts_sonde": [],
  "ecartes_pages_de_statut": [
   {
+   "titre": "Cloudflare : Durable Objects and Downstream Service Errors in Western North America",
+   "debut": "2026-12-23T02:02+00:00",
+   "raison": "service non utilisé par nos fournisseurs",
+   "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g"
+  },
+  {
    "titre": "Cloudflare : Incorrect geo location for some Cloudflare WARP users",
    "debut": "2026-12-18T07:25+00:00",
    "raison": "service non utilisé par nos fournisseurs",
@@ -156,14 +163,5 @@
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl"
   }
- ],
- "tri_presse": {
-  "articles": 1,
-  "sans_acteur": 1,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
