@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-23T11:41:33+00:00",
- "phrase": "Temps calme sur les 4 fournisseurs.",
+ "genere_le": "2026-12-23T11:51:09+00:00",
+ "phrase": "Temps calme sur 3 fournisseurs, nuages sur OVHcloud.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -15,9 +15,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 258,
+   "ttft_ms": 255,
    "reference_ttft_ms": 238,
-   "lenteur": 1.09,
+   "lenteur": 1.07,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -73,7 +73,7 @@
     {
      "heure": "2026-12-23T11:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 290,
+     "ttft_ms": 272,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-23T11:41:32+00:00",
+   "derniere_mesure": "2026-12-23T11:51:05+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -114,9 +114,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 674,
+   "ttft_ms": 544,
    "reference_ttft_ms": 587,
-   "lenteur": 1.15,
+   "lenteur": 0.93,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -172,7 +172,7 @@
     {
      "heure": "2026-12-23T11:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 692,
+     "ttft_ms": 685,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-23T11:41:32+00:00",
+   "derniere_mesure": "2026-12-23T11:51:05+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -208,21 +208,21 @@
    "pays": "FR",
    "categorie": "fournisseur",
    "offre": "anonyme",
-   "source": "horaire",
-   "etat": "soleil",
-   "ciel": "Soleil",
-   "libelle": "Tout va bien",
+   "source": "veille",
+   "etat": "nuage",
+   "ciel": "Nuageux",
+   "libelle": "Ça ralentit",
    "taux_erreur": 0.0,
-   "ttft_ms": 824,
-   "reference_ttft_ms": 828,
-   "lenteur": 0.99,
-   "vigilance": "vert",
-   "raison": null,
+   "ttft_ms": 3688,
+   "reference_ttft_ms": 822,
+   "lenteur": 4.48,
+   "vigilance": "orange",
+   "raison": "Temps de réponse 4,5 fois plus long que d'habitude",
    "panne_en_cours": null,
    "disponibilite": {
-    "24h": 92.308,
+    "24h": 92.857,
     "7j": 97.419,
-    "30j": 98.526
+    "30j": 98.527
    },
    "incidents_30j": [
     {
@@ -318,16 +318,16 @@
     },
     {
      "heure": "2026-12-23T11:00+00:00",
-     "etat": "inconnu",
-     "ttft_ms": null,
-     "taux_erreur": null,
+     "etat": "nuage",
+     "ttft_ms": 3688,
+     "taux_erreur": 0.0,
      "nature": "mesure"
     },
     {
      "heure": "2026-12-23T12:00+00:00",
-     "etat": "inconnu",
+     "etat": "nuage",
      "nature": "prevision",
-     "certitude": "rien d'annoncé"
+     "certitude": "situation actuelle prolongée"
     },
     {
      "heure": "2026-12-23T13:00+00:00",
@@ -342,7 +342,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-23T05:20:54+00:00",
+   "derniere_mesure": "2026-12-23T11:51:05+00:00",
    "modele_veille": "mistral-small-3.2",
    "limites_de_debit_30j": 1726,
    "acces_impossible": false,
@@ -360,9 +360,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 465,
+   "ttft_ms": 453,
    "reference_ttft_ms": 444,
-   "lenteur": 1.05,
+   "lenteur": 1.02,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -418,7 +418,7 @@
     {
      "heure": "2026-12-23T11:00+00:00",
      "etat": "eclaircie",
-     "ttft_ms": 635,
+     "ttft_ms": 627,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -441,7 +441,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-23T11:41:32+00:00",
+   "derniere_mesure": "2026-12-23T11:51:05+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
