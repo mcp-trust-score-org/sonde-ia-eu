@@ -20,3 +20,9 @@ def test_puces():
     assert image_detour("Matériel") == "puces"
     assert image_detour(None, "Nvidia livre ses GPU aux clouds européens") == "puces"
     assert image_detour("IA") == "logiciel"
+
+
+def test_un_titre_sur_les_datacenters_prend_l_image_du_cloud():
+    from sonde.publication import image_detour
+    assert image_detour("Énergie", "Datacenters : après la course à l'énergie, la bataille de l'acceptabilité") == "cloud"
+    assert image_detour("Énergie", "Le prix de l'électricité grimpe") == "energie"
