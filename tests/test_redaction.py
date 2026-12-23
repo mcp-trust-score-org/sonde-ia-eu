@@ -126,7 +126,7 @@ PAGE_GTA = """<html><head><script>var x = "pas du texte";</script></head><body>
 
 
 ARTICLE_UNE = {
-    "tag": "IA", "title": "Un matin comme les autres.<br/>Une IA <mark>14 fois</mark> plus lente.",
+    "tag": "IA", "title": "Un matin comme les autres, une IA <mark>14 fois</mark> plus lente",
     "chapo": "Le modèle a hésité longuement avant chaque réponse.",
     "fait": ["OVHcloud signale un incident sur son service d'IA.", "Un message discret."],
     "consequence": ["La sonde mesure un fort ralentissement.", "Les autres modèles tiennent."],
@@ -136,7 +136,7 @@ ARTICLE_UNE = {
 }
 ARTICLE_TC = {
     "sujet": "Grand Theft Auto VI", "categorie": "jeux-video", "tag": "Jeux vidéo",
-    "title": "GTA VI sort aujourd'hui.<br/>Est-il vraiment <mark>à vous ?</mark>",
+    "title": "GTA VI sort aujourd'hui : est-il vraiment <mark>à vous ?</mark>",
     "chapo": "Le jeu arrive enfin.", "fait": ["Les serveurs saturent.", "Le jour de la sortie."],
     "consequence": ["Tout passe par des serveurs.", "Personne ne les voit."],
     "lien": ["Un jeu téléchargé dépend d'un compte.", "Et le vôtre, il est où ?"],
