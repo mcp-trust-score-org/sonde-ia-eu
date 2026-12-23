@@ -4,15 +4,15 @@
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 54 | 88.9 % | 740 ms / 1244 ms | 2100 ms | 104.9 | 100 % | – |
+| 1 | ovhcloud (anonyme) | 55 | 87.3 % | 740 ms / 1244 ms | 2100 ms | 104.9 | 100 % | – |
 
-Erreurs : ovhcloud (anonyme) – réponse vide (6)
+Erreurs : ovhcloud (anonyme) – réponse vide (7)
 
 ## llama-3.3-70b
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 54 | 98.1 % | 747 ms / 4451 ms | 923 ms | 61.2 | 88.7 % | – |
+| 1 | ovhcloud (anonyme) | 55 | 98.2 % | 750 ms / 4285 ms | 930 ms | 61.4 | 88.9 % | – |
 
 Erreurs : ovhcloud (anonyme) – HTTP 504:  (1)
 
@@ -20,7 +20,7 @@ Erreurs : ovhcloud (anonyme) – HTTP 504:  (1)
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 58 | 100 % | 240 ms / 674 ms | 518 ms | 63.4 | 75.9 % | – |
+| 1 | ovhcloud (anonyme) | 59 | 100 % | 235 ms / 618 ms | 511 ms | 63.6 | 74.6 % | – |
 
 ## Modèles absents du catalogue
 
