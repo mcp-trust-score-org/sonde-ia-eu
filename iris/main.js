@@ -17,7 +17,7 @@ const ARTICLES = {
     date: "2026-11-22",   // mise en ligne sur IRIS
     theme: "cybersecurite",   // CrowdStrike, un éditeur de cybersécurité : thème, étiquette et image de la cybersécurité (23/12/2026)
     tag: "Retour sur · Cybersécurité · juillet 2024", img: "assets/photos/cyber.jpg", time: "5 min", demo: false,
-    title: "Une mise à jour de routine.<br/><mark>8,5 millions</mark> d'écrans bleus.",
+    title: "Une mise à jour de routine, et <mark>8,5 millions</mark> d'écrans bleus",
     chapo: "En juillet 2024, un fichier de mise à jour d'un logiciel de sécurité a bloqué des millions d'ordinateurs Windows en quelques heures. Le rappel le plus spectaculaire de notre dépendance à un seul maillon.",
     fait: ["Le 19 juillet 2024, l'éditeur de cybersécurité CrowdStrike publie une mise à jour de contenu pour son agent Falcon.", "Une opération de routine, du genre qu'aucun dirigeant ne suit."],
     consequence: ["Le fichier est défectueux. Les ordinateurs Windows qui le reçoivent plantent et redémarrent en boucle : environ 8,5 millions de machines selon Microsoft.", "Compagnies aériennes, hôpitaux, banques, chaînes de télévision : pendant des heures, et des jours pour certains, l'activité s'arrête."],
@@ -33,7 +33,7 @@ const ARTICLES = {
     date: "2026-11-20",   // mise en ligne sur IRIS
     theme: "ia",
     tag: "Intelligence artificielle", tagClass: "flag-red", img: "assets/photos/ia.jpg", time: "4 min", demo: false,
-    title: "Un matin comme les autres.<br/>Une IA <mark>14 fois</mark> plus lente.",
+    title: "Sans panne ni alerte, l'IA d'OVHcloud devient <mark>14 fois</mark> plus lente",
     chapo: "Ce vendredi, le modèle d'IA qu'OVHcloud loue aux entreprises s'est mis à hésiter longuement avant chaque réponse. Pas d'écran noir, pas d'alerte : juste une attente. C'est souvent comme ça que commence une panne d'IA.",
     fait: ["Tôt le matin, OVHcloud signale un incident sur son service d'intelligence artificielle, celui qui fait tourner des modèles pour des milliers d'entreprises françaises.", "Un message discret, sur une page de statut que presque personne ne consulte."],
     consequence: ["Au même moment, notre sonde interroge le modèle Llama. D'habitude, il répond presque instantanément. Là, il fait attendre ses utilisateurs de longues secondes, parfois plus de deux minutes.", "Les autres modèles du même hébergeur répondent normalement. La panne ne touche qu'un rouage, mais il suffit : chatbot de service client, assistant interne, outil de rédaction… tout ce qui repose sur ce modèle se fige."],
@@ -50,7 +50,7 @@ const ARTICLES = {
     date: "2026-11-22",   // mise en ligne sur IRIS
     theme: "reseau",
     tag: "Bilan · Réseau · semaine 47", img: "assets/photos/reseau.jpg", time: "4 min", demo: false,
-    title: "Une semaine ordinaire sur Internet.<br/><mark>32 incidents</mark> chez un seul acteur.",
+    title: "<mark>32 incidents</mark> en une semaine chez celui qui transporte le web",
     chapo: "Cette semaine, Cloudflare, l'entreprise américaine qui transporte une large part du web, a signalé des incidents presque tous les jours. La plupart se sont produits loin d'ici. L'un d'eux, à Paris, rappelle un détail que peu d'entreprises connaissent : l'IA de Mistral passe par Cloudflare.",
     fait: ["Dans la nuit de mardi à mercredi, Cloudflare signale un ralentissement de son réseau parisien. Une heure plus tard, tout est rentré dans l'ordre.", "Le genre d'incident qui ne fait jamais la une."],
     consequence: ["Cloudflare se place entre les internautes et des milliers de services. Quand l'un de ses points de passage ralentit, tout ce qui transite par lui ralentit aussi.", "En traçant le chemin des requêtes vers Mistral, notre sonde a découvert qu'elles passaient par Cloudflare. Cette nuit-là, elle était entre deux relevés : impossible de dire si Mistral a été touché. Mais il pouvait l'être."],
@@ -67,7 +67,7 @@ const ARTICLES = {
     date: "2026-11-22",   // mise en ligne sur IRIS
     theme: "societe",
     audience: "public", tag: "Retour sur · Société · été 2025", tagClass: "flag-cream", img: "assets/photos/societe.jpg", time: "4 min",
-    title: "Une peluche affole la planète.<br/>Les robots <mark>achètent avant vous.</mark>",
+    title: "Labubu : les robots <mark>achètent avant les fans</mark>",
     chapo: "Les Labubu, petits monstres aux dents pointues vendus par le fabricant chinois Pop Mart, partent en quelques minutes à chaque sortie. Souvent pas dans les mains des fans.",
     fait: ["Une peluche porte-clés à l'air espiègle devient l'accessoire que tout le monde veut, des stars de la K-pop aux cours de récré.", "À chaque nouvelle série, files d'attente devant les boutiques et ruptures de stock en ligne. En Corée, Pop Mart a même suspendu ses ventes en magasin en juin 2025, après des bousculades entre clients."],
     consequence: ["Le site et l'application de Pop Mart ont cédé sous un afflux de visiteurs que l'entreprise n'avait pas prévu.", "Surtout, les revendeurs ne cliquent plus à la main : des robots surveillent les stocks et achètent automatiquement à la seconde où un produit apparaît. Comme le résume un revendeur : c'est devenu « des bots contre des bots »."],
@@ -78,7 +78,7 @@ const ARTICLES = {
     date: "2026-11-22",   // mise en ligne sur IRIS
     theme: "energie",
     audience: "public", tag: "Retour sur · Énergie · avril 2025", tagClass: "flag-cream", img: "assets/photos/energie.jpg", time: "5 min",
-    title: "L'Espagne s'éteint à 12 h 33.<br/>Plus moyen de <mark>payer son pain.</mark>",
+    title: "L'Espagne s'éteint, et plus moyen de <mark>payer son pain</mark>",
     chapo: "Le 28 avril 2025, une panne d'électricité géante a plongé l'Espagne et le Portugal dans le noir. En quelques secondes, tout ce qui passe par un écran s'est arrêté.",
     fait: ["Lundi 28 avril 2025, 12 h 33. En cinq secondes, le réseau espagnol perd 15 gigawatts, environ 60 % de la consommation du moment.", "L'Espagne, le Portugal et quelques communes du sud de la France se retrouvent sans courant. Le retour à la normale prendra jusqu'au lendemain matin."],
     consequence: ["Trains et métros à l'arrêt, feux de circulation éteints, internet et réseau mobile intermittents.", "Et une surprise pour beaucoup : impossible de payer. Les terminaux de carte ne répondent plus, les distributeurs de billets non plus. Sans espèces, plus moyen d'acheter à manger."],
@@ -89,7 +89,7 @@ const ARTICLES = {
     date: "2026-11-22",   // mise en ligne sur IRIS
     theme: "ia",
     audience: "detour", tag: "24 h chez… · IA · Épisode 1", img: "assets/photos/ia.jpg", time: "6 min",
-    title: "Ils font en un jour<br/>ce qui en prenait <mark>sept.</mark>",
+    title: "Ils font en un jour ce qui en prenait <mark>sept</mark>",
     chapo: "Dans « 24 h chez… », Iris passe une journée, par écran interposé, dans une entreprise qui vit de l'IA. Premier épisode : Harper, un courtier en assurance soutenu par Y Combinator.",
     fait: ["Harper est une société de courtage en assurance pour les PME, fondée par Dakotah Rice et Tushar Nair et soutenue par l'accélérateur Y Combinator. Elle a levé 47 millions de dollars.", "Sa promesse : trouver une assurance professionnelle en un ou deux jours, là où le courtage traditionnel en demande cinq à sept. La plateforme met en relation les entreprises avec plus de 160 assureurs et gagne environ 1 000 clients par mois."],
     consequence: ["Une journée chez Harper, c'est un briefing commercial, une revue des ventes, la correction d'un bug dans l'analyse automatique des devis, et le déploiement d'agents vocaux d'IA.", "Ici, l'IA n'est pas un outil parmi d'autres : c'est la chaîne de production. Si le modèle qui lit les devis se trompe, ou si le fournisseur qui fait parler les agents tombe, c'est le cœur du métier qui s'arrête."],
@@ -100,7 +100,7 @@ const ARTICLES = {
     date: "2026-11-27",   // mise en ligne sur IRIS
     theme: "ia",
     audience: "detour", tag: "24 h chez… · IA · Épisode 2", img: "assets/photos/puces.jpg", time: "5 min",
-    title: "La banque qui a ramené<br/>son IA <mark>à la maison.</mark>",
+    title: "La banque qui a ramené son IA <mark>à la maison</mark>",
     chapo: "Dans « 24 h chez… », Iris passe une journée, par écran interposé, dans une entreprise qui vit de l'IA. Deuxième épisode : Revolut, la banque en ligne, racontée par celui qui dirige ses opérations d'IA.",
     fait: ["Chez Revolut, 2 000 ingénieurs écrivent leur code avec l'aide de l'IA. Fin octobre, devant une conférence de développeurs, David Abitbol, qui dirige les opérations d'IA de la banque, a raconté comment elle s'y prend.", "Le grand changement : la banque ne loue plus l'essentiel de son IA aux grands laboratoires américains. Elle fait tourner GLM, un modèle ouvert conçu par le chinois Z.ai, sur ses propres serveurs équipés de cartes graphiques Nvidia. Selon Revolut, la facture est environ dix fois plus basse."],
     consequence: ["Une journée chez Revolut, vue de l'intérieur : des ingénieurs qui attendent une réponse de l'IA en quelques secondes, une équipe qui règle les machines pour aller plus vite avec le même matériel, et des contrôles pour rester dans les règles bancaires européennes.", "Tout ne passe pas par la maison : un aiguillage envoie encore certaines demandes, celles qui demandent par exemple de lire une image, vers les modèles de Google ou d'OpenAI."],
