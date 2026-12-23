@@ -1,36 +1,7 @@
 {
- "genere_le": "2026-12-23T22:52:01+00:00",
+ "genere_le": "2026-12-23T23:02:30+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
-  {
-   "date": "2026-12-10",
-   "aujourdhui": false,
-   "redaction_lancee": true,
-   "lignes": [
-    {
-     "rubrique": "une",
-     "nom": "À la une",
-     "quoi": "À chaud, s'il y a un incident",
-     "optionnel": true,
-     "etat": "publié",
-     "titre": "Faille Microsoft déjà exploitée : les serveurs maison en première ligne"
-    },
-    {
-     "rubrique": "tous_connectes",
-     "nom": "Tous connectés",
-     "quoi": "Sujet du jour",
-     "optionnel": false,
-     "etat": "aucun brouillon"
-    },
-    {
-     "rubrique": "detour",
-     "nom": "Le Détour",
-     "quoi": "Sélection de liens",
-     "optionnel": false,
-     "etat": "aucun brouillon"
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "aujourdhui": false,
@@ -410,7 +381,7 @@
   },
   {
    "date": "2026-12-23",
-   "aujourdhui": true,
+   "aujourdhui": false,
    "redaction_lancee": true,
    "lignes": [
     {
@@ -441,7 +412,7 @@
   },
   {
    "date": "2026-12-24",
-   "aujourdhui": false,
+   "aujourdhui": true,
    "redaction_lancee": false,
    "lignes": [
     {
@@ -449,21 +420,21 @@
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "à venir"
+     "etat": "rien (pas d'incident ?)"
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     },
     {
      "rubrique": "detour",
      "nom": "Le Détour",
      "quoi": "Sélection de liens",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     }
    ]
   },
@@ -613,11 +584,39 @@
      "etat": "à venir"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "aujourdhui": false,
+   "redaction_lancee": false,
+   "lignes": [
+    {
+     "rubrique": "une",
+     "nom": "À la une",
+     "quoi": "À chaud, s'il y a un incident",
+     "optionnel": true,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "tous_connectes",
+     "nom": "Tous connectés",
+     "quoi": "Sujet du jour",
+     "optionnel": false,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "detour",
+     "nom": "Le Détour",
+     "quoi": "Sélection de liens",
+     "optionnel": false,
+     "etat": "à venir"
+    }
+   ]
   }
  ],
  "sonde": {
   "veille": {
-   "derniere": "2026-12-23T22:51+00:00",
+   "derniere": "2026-12-23T23:02+00:00",
    "etat": "ok",
    "prevue": "toutes les 10 minutes"
   },
@@ -627,13 +626,6 @@
    "prevue": "toutes les heures"
   },
   "jours": [
-   {
-    "date": "2026-12-17",
-    "veille": 154,
-    "veille_prevue": 144,
-    "mesures": 10,
-    "mesures_prevues": 24
-   },
    {
     "date": "2026-12-18",
     "veille": 144,
@@ -675,12 +667,19 @@
     "veille_prevue": 144,
     "mesures": 24,
     "mesures_prevues": 24
+   },
+   {
+    "date": "2026-12-24",
+    "veille": 1,
+    "veille_prevue": 144,
+    "mesures": 0,
+    "mesures_prevues": 24
    }
   ],
   "interruptions": []
  },
  "site": {
-  "donnees_meteo": "2026-12-23T22:51:56+00:00",
+  "donnees_meteo": "2026-12-23T23:02:26+00:00",
   "articles_mis_a_jour": "2026-12-23T17:03:51+00:00",
   "derniers": {
    "une": {
