@@ -186,11 +186,12 @@ def accroche(titre: str) -> str:
 
 
 def notification_article(res: dict) -> dict:
-    """La notification d'un article (À la une, Tous connectés), choix du 23 décembre 2026 : seulement le titre
-    accrocheur, en entier. Sur iPhone, la ligne en gras tient sur une ligne et se coupe : il n'y en a plus (titre
-    vide, iris/sw.js l'accepte) ; la phrase va dans le texte, qui s'affiche jusqu'à 4 lignes, sous « Iris ».
+    """La notification d'un article (À la une, Tous connectés), choix du 23 décembre 2026 : en gras, la rubrique
+    et « 2 min » (court : sur iPhone, cette ligne tient sur une seule ligne et se coupe) ; dessous, le titre
+    accrocheur en entier (jusqu'à 4 lignes). Sans ligne en gras, l'iPhone affichait « Iris from Iris ».
     « deux_modes » ajoute les boutons « 2 min » / « En entier » là où le téléphone les affiche (Android, ordinateur)."""
-    return {"titre": "", "texte": _couper(accroche(res["titre"]), 170), "url": res["url"], "deux_modes": True}
+    rubrique = "À la une" if res["rubrique"] == "une" else "Tous connectés"
+    return {"titre": f"{rubrique} · 2 min", "texte": _couper(accroche(res["titre"]), 170), "url": res["url"], "deux_modes": True}
 
 
 def notification_detour(res: dict) -> dict:
