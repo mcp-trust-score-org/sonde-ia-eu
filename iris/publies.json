@@ -1,6 +1,72 @@
 {
  "une": [
   {
+   "id": "20261223-meme-prix-mais-le-nouveau-claude-garde-un-mois-les",
+   "rubrique": "une",
+   "date": "2026-12-23",
+   "tag": "IA, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/ia.jpg",
+   "theme": "ia",
+   "time": "4 min",
+   "title": "Même prix, mais le nouveau Claude <mark>garde un mois</mark> les échanges",
+   "chapo": "Anthropic a lancé le 21 décembre Claude Opus 5.6, la nouvelle version de son IA la plus puissante, sans changer ses tarifs. Mais les entreprises qui la branchent sur leurs outils doivent désormais accepter que leurs demandes et les réponses soient conservées un mois. La version précédente n'exigeait rien de tel.",
+   "fait": [
+    "La règle est écrite dans la documentation d'Anthropic : avec le nouveau modèle, les questions envoyées et les réponses produites sont gardées trente jours, puis effacées, sauf si un système automatique les a signalées. Une entreprise qui avait choisi de ne rien laisser stocker reçoit un message d'erreur tant qu'elle n'active pas cette conservation. Seules certaines organisations gardent l'option « zéro conservation », pour leur usage interne ou pour des produits où l'utilisateur final ne peut pas écrire à l'IA.",
+    "Anthropic invoque la sécurité : certaines attaques, comme des campagnes d'espionnage, ne se repèrent qu'en regardant de nombreuses demandes ensemble. Par défaut, aucun employé ne lit ces échanges ; une relecture humaine n'a lieu que sur alerte, et chaque accès est inscrit dans un journal. Par transparence : cet article a été préparé avec l'aide de Claude, l'IA dont il est question."
+   ],
+   "consequence": [
+    "Chez Amazon, Google ou Microsoft, qui revendent Claude, les données restent chez eux, mais il faut aussi activer la conservation, région par région ou abonnement par abonnement. Chez Microsoft, une entreprise qui a choisi de ne rien conserver doit ouvrir un abonnement séparé. Les abonnements grand public, eux, ne changent pas : ils conservaient déjà les échanges.",
+    "Le même modèle refuse aussi davantage de travaux en cryptographie, en mathématiques, en biologie et en recherche sur la fabrication des IA. Une demande refusée peut être confiée à la version précédente, si l'entreprise l'a prévu dans ses réglages."
+   ],
+   "lien": [
+    "Pour une direction des risques, la durée de conservation chez un fournisseur n'est pas un détail : elle figure dans les contrats, dans le registre des traitements et dans la cartographie des prestataires demandée par DORA. Ici, elle change avec un numéro de version, alors que le prix ne bouge pas. Passer à la version suivante, c'est parfois accepter d'autres conditions.",
+    "Dans l'entreprise, qui relit les conditions d'un modèle d'IA avant que les équipes passent à la version suivante ?"
+   ],
+   "sources": [
+    {
+     "label": "Anthropic, documentation : ce qui change avec Opus 5.6 (en anglais)",
+     "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6"
+    },
+    {
+     "label": "Anthropic, centre d'aide : la conservation des données des modèles concernés (en anglais)",
+     "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
+    },
+    {
+     "label": "LeMagIT : ce que changent Opus et Sonnet 5.6",
+     "url": "https://www.lemagit.fr/actualites/366656154/Claude-Opus-56-et-Sonnet-56-Anthropic-maitrise-un-peu-mieux-la-generation-de-tokens"
+    }
+   ],
+   "mini": {
+    "fait": "Anthropic a lancé le 21 décembre Claude Opus 5.6, au même prix que la version précédente.",
+    "consequence": "Claude Opus 5.6 exige que les demandes et les réponses des entreprises soient conservées un mois.",
+    "dependance": "Changer de version d'une IA louée peut changer le sort des données, sans changer le prix."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Fournisseur concerné",
+      "Anthropic"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-23T10:30:39+00:00"
+  },
+  {
    "id": "20261223-en-rachetant-pigment-sap-recupererait-ses-clients-",
    "rubrique": "une",
    "date": "2026-12-23",
@@ -3055,5 +3121,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-23T10:25:42+00:00"
+ "mis_a_jour": "2026-12-23T10:30:39+00:00"
 }
