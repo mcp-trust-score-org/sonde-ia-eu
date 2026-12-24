@@ -1,0 +1,32 @@
+name: Alerte Côté fournisseurs
+
+# À chaque dépôt de iris/fournisseurs.json : chaque NOUVELLE ligne devient une alerte prête,
+# rangée dans le pilotage (« Notifications → À valider »). Rien ne part aux abonnés tout seul :
+# la rédaction l'envoie, la programme ou l'annule. Une correction de texte n'envoie rien.
+on:
+  push:
+    branches: [main]
+    paths: ["iris/fournisseurs.json"]
+
+permissions:
+  contents: read
+
+jobs:
+  proposer:
+    runs-on: ubuntu-slim   # robot léger (1 processeur) : 3 fois moins cher en dépôt privé
+    timeout-minutes: 5
+    env:
+      NOTIF_SECRET: ${{ secrets.NOTIF_SECRET }}
+      SITE_URL: https://www.iris-club-media.com
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Comparer avec la version précédente et ranger les alertes dans « À valider »
+        run: |
+          git show HEAD~1:iris/fournisseurs.json > /tmp/fournisseurs-avant.json 2>/dev/null || echo '{"annonces": []}' > /tmp/fournisseurs-avant.json
+          python -m sonde.alerte_fournisseurs --avant /tmp/fournisseurs-avant.json
