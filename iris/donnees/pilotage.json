@@ -1,38 +1,7 @@
 {
- "genere_le": "2026-12-24T22:51:20+00:00",
+ "genere_le": "2026-12-24T23:01:36+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
-  {
-   "date": "2026-12-11",
-   "aujourdhui": false,
-   "redaction_lancee": true,
-   "lignes": [
-    {
-     "rubrique": "une",
-     "nom": "À la une",
-     "quoi": "À chaud, s'il y a un incident",
-     "optionnel": true,
-     "etat": "publié",
-     "titre": "Nvidia gardera ses machines et saura qui s'en sert"
-    },
-    {
-     "rubrique": "tous_connectes",
-     "nom": "Tous connectés",
-     "quoi": "Sujet du jour",
-     "optionnel": false,
-     "etat": "non publié",
-     "brouillons": 1
-    },
-    {
-     "rubrique": "detour",
-     "nom": "Le Détour",
-     "quoi": "Sélection de liens",
-     "optionnel": false,
-     "etat": "publié",
-     "titre": "2,9 Wh et 1 ml par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI"
-    }
-   ]
-  },
   {
    "date": "2026-12-12",
    "aujourdhui": false,
@@ -412,7 +381,7 @@
   },
   {
    "date": "2026-12-24",
-   "aujourdhui": true,
+   "aujourdhui": false,
    "redaction_lancee": true,
    "lignes": [
     {
@@ -443,7 +412,7 @@
   },
   {
    "date": "2026-12-25",
-   "aujourdhui": false,
+   "aujourdhui": true,
    "redaction_lancee": false,
    "lignes": [
     {
@@ -451,21 +420,21 @@
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "à venir"
+     "etat": "rien (pas d'incident ?)"
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     },
     {
      "rubrique": "detour",
      "nom": "Le Détour",
      "quoi": "Sélection de liens",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     }
    ]
   },
@@ -615,11 +584,39 @@
      "etat": "à venir"
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "aujourdhui": false,
+   "redaction_lancee": false,
+   "lignes": [
+    {
+     "rubrique": "une",
+     "nom": "À la une",
+     "quoi": "À chaud, s'il y a un incident",
+     "optionnel": true,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "tous_connectes",
+     "nom": "Tous connectés",
+     "quoi": "Sujet du jour",
+     "optionnel": false,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "detour",
+     "nom": "Le Détour",
+     "quoi": "Sélection de liens",
+     "optionnel": false,
+     "etat": "à venir"
+    }
+   ]
   }
  ],
  "sonde": {
   "veille": {
-   "derniere": "2026-12-24T22:51+00:00",
+   "derniere": "2026-12-24T23:01+00:00",
    "etat": "ok",
    "prevue": "toutes les 10 minutes"
   },
@@ -629,13 +626,6 @@
    "prevue": "toutes les heures"
   },
   "jours": [
-   {
-    "date": "2026-12-18",
-    "veille": 144,
-    "veille_prevue": 144,
-    "mesures": 0,
-    "mesures_prevues": 24
-   },
    {
     "date": "2026-12-19",
     "veille": 144,
@@ -677,12 +667,19 @@
     "veille_prevue": 144,
     "mesures": 24,
     "mesures_prevues": 24
+   },
+   {
+    "date": "2026-12-25",
+    "veille": 1,
+    "veille_prevue": 144,
+    "mesures": 0,
+    "mesures_prevues": 24
    }
   ],
   "interruptions": []
  },
  "site": {
-  "donnees_meteo": "2026-12-24T22:51:14+00:00",
+  "donnees_meteo": "2026-12-24T23:01:33+00:00",
   "articles_mis_a_jour": "2026-12-24T17:18:51+00:00",
   "derniers": {
    "une": {
