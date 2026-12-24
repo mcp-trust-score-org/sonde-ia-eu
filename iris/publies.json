@@ -1,6 +1,76 @@
 {
  "une": [
   {
+   "id": "20261224-alerte-de-l-anssi-l-interieur-coupe-la-gestion-de-",
+   "rubrique": "une",
+   "date": "2026-12-24",
+   "tag": "Suite · Cybersécurité",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cyber.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Alerte de l'Anssi : l'Intérieur <mark>coupe la gestion</mark> de ses mobiles de service",
+   "chapo": "Jeudi, veille de Noël, le ministère de l'Intérieur a coupé par précaution le système qui gère les téléphones professionnels d'une partie de ses agents. C'est l'Anssi, l'agence nationale de cybersécurité, qui y a repéré des connexions malveillantes. La veille, l'État demandait aux organisations de savoir se couper d'Internet face aux attaques menées avec l'IA.",
+   "fait": [
+    "Le système s'appelle Hesperis. Il pilote à distance les téléphones mobiles du ministère et donne accès aux boîtes mail depuis ces appareils, attribués pour la plupart à des agents administratifs, selon le communiqué de Beauvau. L'Anssi y a détecté des « connexions suspectes malveillantes » et a prévenu le ministère.",
+    "Le ministère a interrompu Hesperis le temps de le nettoyer et de le renforcer, et il a renouvelé les certificats de sécurité des comptes concernés. Selon lui, les moyens opérationnels des policiers et des gendarmes ne sont pas touchés."
+   ],
+   "consequence": [
+    "Ce qui reste inconnu compte autant que ce qui est dit. Le ministère ne parle ni d'intrusion réussie ni d'auteur, et la nature des données qui ont pu être consultées est encore en cours d'analyse. La justice a été saisie, une enquête est ouverte et la CNIL a été informée.",
+    "Le système coupé est justement celui qui permet de lire ses mails sur ces téléphones de service, et le communiqué ne donne pas de date de retour. Pour couper un risque, l'État a accepté de priver ses agents d'un outil de travail, en pleine période de fêtes."
+   ],
+   "lien": [
+    "Un téléphone de service n'est pas un appareil isolé : il dépend d'un logiciel central qui le configure, le surveille et lui ouvre la messagerie. Quand ce logiciel est menacé, la décision la plus sûre est de le couper, et tout le parc perd d'un coup ce qui passait par lui. La directive européenne NIS2 demande justement aux organisations de prévoir comment continuer à travailler en cas de crise.",
+    "Dans l'entreprise, que deviendraient les téléphones de l'équipe si l'outil qui les gère devait être coupé demain ?"
+   ],
+   "sources": [
+    {
+     "label": "Ministère de l'Intérieur : communiqué sur les connexions malveillantes visant Hesperis, 24 décembre 2026",
+     "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+    },
+    {
+     "label": "Presse-citron : alerte au ministère de l'Intérieur",
+     "url": "https://www.presse-citron.net/cybersecurite-alerte-au-ministere-de-linterieur-qui-confirme-des-connexions-suspectes-malveillantes/"
+    },
+    {
+     "label": "Ouest-France : un système d'information du ministère ciblé par des activités malveillantes",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/un-systeme-dinformation-du-ministere-de-linterieur-cible-par-des-activites-malveillantes-4ff3b604-ff7d-11f1-941a-fad2d65d6924"
+    },
+    {
+     "label": "IRIS, 23 décembre : face aux pirates dopés à l'IA, l'État demande de savoir couper Internet",
+     "url": "https://www.iris-club-media.com/#article-20261223-face-aux-pirates-dopes-a-l-ia-l-etat-demande-de-sa"
+    }
+   ],
+   "mini": {
+    "fait": "Le ministère de l'Intérieur a coupé Hesperis, qui gère les téléphones de ses agents, après une alerte de l'Anssi.",
+    "consequence": "Hesperis donnait accès aux mails sur ces téléphones ; les données consultées sont encore en cours d'analyse.",
+    "dependance": "Un parc de téléphones piloté par un seul logiciel perd ses fonctions d'un coup quand ce logiciel est coupé."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Notre sonde n'a pas mesuré cet événement"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-24T17:14:57+00:00"
+  },
+  {
    "id": "20261224-chez-anthropic-des-centaines-de-fausses-attaques-o",
    "rubrique": "une",
    "date": "2026-12-24",
@@ -3509,5 +3579,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-24T13:38:52+00:00"
+ "mis_a_jour": "2026-12-24T17:14:57+00:00"
 }
