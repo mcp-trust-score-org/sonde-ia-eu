@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-24T09:22:19+00:00",
+ "genere_le": "2026-12-24T10:22:19+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -26,6 +25,26 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-dhbos9v47xo3",
+   "titre": "Cloudflare : Increased HTTP 522 Errors in Frankfurt, Germany",
+   "type": "incident_amont",
+   "debut": "2026-12-24T09:28+00:00",
+   "fin": "2026-12-24T10:04+00:00",
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3",
+     "titre": "Increased HTTP 522 Errors in Frankfurt, Germany"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-hv3mif375if3",
    "titre": "Cloudflare : Elevated errors when creating Workers with static assets",
@@ -183,5 +202,14 @@
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 1,
+  "sans_acteur": 1,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 0,
+  "erreurs": []
+ }
 }
