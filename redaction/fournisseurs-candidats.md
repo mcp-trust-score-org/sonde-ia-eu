@@ -1,12 +1,12 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-23 à 21:23 UTC.
+Dernier passage : 2026-12-24 à 06:23 UTC.
 
 ## Côté fournisseurs : à valider
 
 _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sans lecture de la source. Jamais un lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Pour en ajouter un, donnez son numéro à Claude. 🆕 = apparu depuis le passage précédent._
 
-1. 🆕 2026-12-23 · **données** · Cohere, Aleph Alpha · ZDNet France : [IA souveraine : Cohere absorbe Aleph Alpha mais reste flou sur le maintien des modèles allemands et SecNumCloud](https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm)
+1. 2026-12-23 · **données** · Cohere, Aleph Alpha · ZDNet France : [IA souveraine : Cohere absorbe Aleph Alpha mais reste flou sur le maintien des modèles allemands et SecNumCloud](https://www.zdnet.fr/actualites/ia-souveraine-cohere-absorbe-aleph-alpha-pour-defier-les-geants-americains-en-europe-510846.htm)
 2. 2026-12-22 · **usages limités** · OpenAI, Anthropic · Next : [De nouveaux modèles d’IA chez Anthropic et OpenAI, avec toujours plus de restrictions](https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/)
 3. 2026-12-23 · **données** · Amazon (AWS) · ZDNet France : [Faute de SecNumCloud, AWS contourne le verrou français avec Outscale](https://www.zdnet.fr/actualites/faute-de-secnumcloud-aws-contourne-le-verrou-francais-avec-outscale-510833.htm)
 4. 2026-12-22 · **prix** · Moonshot (Kimi) · Next : [☕️ Kimi K3.2 Flash, moins puissant mais beaucoup moins cher](https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/)
