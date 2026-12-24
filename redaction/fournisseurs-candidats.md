@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-24 à 16:23 UTC.
+Dernier passage : 2026-12-24 à 21:23 UTC.
 
 ## Côté fournisseurs : à valider
 
@@ -31,11 +31,11 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
    ↳ nouveau sur la page : « If you selected Auto-update to default , Azure automatically upgrades your deployment when the listed replacement becomes the default for your deployment type. For provisioned deployments, migrate to the listed replaceme »
    ↳ nouveau sur la page : « 2026-12-16 »
    ↳ déjà dans Côté fournisseurs : Microsoft (2027-04-14). Vérifier s'il y a du nouveau.
-17. 🆕 2026-12-24 · **fin de service** · OpenAI · Le Monde Informatique : [OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel](https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel)
+17. 2026-12-24 · **fin de service** · OpenAI · Le Monde Informatique : [OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel](https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel)
    ↳ déjà dans Côté fournisseurs : OpenAI (2027-02-10). Vérifier s'il y a du nouveau.
 18. 2026-12-21 · **prix** · OpenAI · Journal du Net (IA) : [OpenAI invente l'abonnement qu'il vaut mieux ne pas utiliser](https://www.journaldunet.com/intelligence-artificielle/1560759-openai-invente-l-abonnement-qu-il-vaut-mieux-ne-pas-utiliser/)
    ↳ déjà dans Côté fournisseurs : OpenAI (2026-12-01). Vérifier s'il y a du nouveau.
-19. 🆕 2026-12-24 · **alliance** · Cohere, Aleph Alpha · Le Monde Informatique : [Cohere finalise sa fusion avec l'allemand Aleph Alpha](https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha)
+19. 2026-12-24 · **alliance** · Cohere, Aleph Alpha · Le Monde Informatique : [Cohere finalise sa fusion avec l'allemand Aleph Alpha](https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha)
    ↳ déjà dans Côté fournisseurs : Cohere, Aleph Alpha (2026-12-23). Vérifier s'il y a du nouveau.
 
 _Pages officielles non lues : Google Gemini · journal des modifications (page vide pour un robot (contenu chargé par JavaScript ?))._
