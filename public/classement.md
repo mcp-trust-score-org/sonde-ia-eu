@@ -4,7 +4,7 @@
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 63 | 87.3 % | 732 ms / 1149 ms | 1950 ms | 109.6 | 100 % | – |
+| 1 | ovhcloud (anonyme) | 64 | 87.5 % | 735 ms / 1192 ms | 1922 ms | 110 | 100 % | – |
 
 Erreurs : ovhcloud (anonyme) – réponse vide (8)
 
@@ -12,7 +12,7 @@ Erreurs : ovhcloud (anonyme) – réponse vide (8)
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 63 | 98.4 % | 727 ms / 3464 ms | 922 ms | 61.7 | 90.3 % | – |
+| 1 | ovhcloud (anonyme) | 64 | 98.4 % | 731 ms / 3446 ms | 923 ms | 60.7 | 90.5 % | – |
 
 Erreurs : ovhcloud (anonyme) – HTTP 504:  (1)
 
@@ -20,7 +20,7 @@ Erreurs : ovhcloud (anonyme) – HTTP 504:  (1)
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 63 | 100 % | 228 ms / 6868 ms | 511 ms | 70.4 | 76.2 % | – |
+| 1 | ovhcloud (anonyme) | 64 | 100 % | 227 ms / 6600 ms | 509 ms | 68.3 | 76.6 % | – |
 
 ## Modèles absents du catalogue
 
