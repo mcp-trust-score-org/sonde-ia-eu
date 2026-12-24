@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-24T16:22:52Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-24T16:10:00Z
+Généré le 2026-12-24T17:24:30Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-24T17:11:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -11,7 +11,6 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 | **Aucune anomalie** | Mistral | Cloudflare : Cloudflare Email Sending Setup Issues | 2026-12-22T21:01:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Increased HTTP Errors in Amsterdam | 2026-12-21T14:27:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : PagerDuty Alert Delivery Delays | 2026-12-19T14:46:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
-| **Aucune anomalie** | Mistral | Cloudflare : Increased HTTP Response Times | 2026-12-17T17:15:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017 | 2026-12-18T16:28:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative APIs] - Instabilities on GLM 5.3 model | 2026-12-09T11:21:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
@@ -41,11 +40,6 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 ### Cloudflare : PagerDuty Alert Delivery Delays — Mistral
 - Tag : **Aucune anomalie**
 - Mesures dans la fenêtre : 11
-- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
-
-### Cloudflare : Increased HTTP Response Times — Mistral
-- Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 149
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### [Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017 — Scaleway

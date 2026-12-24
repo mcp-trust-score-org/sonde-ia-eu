@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-24T16:22:23+00:00",
+ "genere_le": "2026-12-24T17:22:21+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -124,26 +125,6 @@
     "mistral"
    ],
    "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
-  },
-  {
-   "id": "cloudflare-kd9clyqk8rp5",
-   "titre": "Cloudflare : Increased HTTP Response Times",
-   "type": "incident_amont",
-   "debut": "2026-12-17T17:15+00:00",
-   "fin": "2026-12-18T17:12+00:00",
-   "gravite": "minor",
-   "sources": [
-    {
-     "type": "statut_fournisseur",
-     "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
-     "titre": "Increased HTTP Response Times"
-    }
-   ],
-   "source_auto": "cloudflare",
-   "fournisseurs": [
-    "mistral"
-   ],
-   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
   }
  ],
  "angles_morts_sonde": [],
@@ -196,14 +177,5 @@
    "raison": "localisé hors de nos zones",
    "url": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi"
   }
- ],
- "tri_presse": {
-  "articles": 1,
-  "sans_acteur": 1,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
