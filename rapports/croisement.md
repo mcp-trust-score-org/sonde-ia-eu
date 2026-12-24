@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-24T10:22:38Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-24T10:11:00Z
+Généré le 2026-12-24T11:22:38Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-24T11:11:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -20,7 +20,7 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 
 ### Cloudflare : Increased HTTP 522 Errors in Frankfurt, Germany — Mistral
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 7
+- Mesures dans la fenêtre : 10
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Cloudflare : Elevated errors when creating Workers with static assets — Mistral
