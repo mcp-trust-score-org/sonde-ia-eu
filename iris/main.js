@@ -1459,12 +1459,12 @@ frais("publies.json")
   const club = Array.from(document.querySelectorAll("[data-club]"));
   const lireClub = () => { try { return JSON.parse(localStorage.getItem("iris-fournisseurs") || "[]"); } catch (e) { return []; } };
   async function envoyerAbonnement(abo, sujets) {
-    // Mon équipe (La Ligue IA) : ses transferts arrivent en notification si le lecteur l'a demandé dans son profil.
-    let equipe = null;
-    try { if (JSON.parse(localStorage.getItem("iris-equipe-notif") || "false")) equipe = cleEquipe(lireEquipe()); } catch (e) { /* navigation privée */ }
+    // « Mon équipe » a été retiré le 25/12/2026 : equipe: null efface l'équipe que le site gardait pour cet appareil.
+    try { localStorage.removeItem("iris-equipe"); localStorage.removeItem("iris-equipe-notif"); } catch (e) { /* navigation privée */ }
+    const equipe = null;
     return fetch("/api/abonner", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...abo.toJSON(), sujets, fournisseurs: lireClub(), equipe }) });
   }
-  // Le profil redit au site ce que ce téléphone veut recevoir (après un changement d'équipe).
+  // Le profil redit au site ce que ce téléphone veut recevoir (après un changement de réglage).
   window.irisReabonner = async () => {
     const abo = enregistrement && await enregistrement.pushManager.getSubscription();
     return abo ? envoyerAbonnement(abo, lireSujets()) : null;
@@ -2413,67 +2413,6 @@ function ligueMercato(tous, jour = new Date()) {
   else if (issue === "egal") recit.push(`Au tournoi des géants, ${NOMS_MOIS[journee - 1]} se termine sur un ex æquo.`);
   return { annee, journee, t, lignes, recit, score, gagnes, mois };
 }
-/* ---------- Mon équipe (La Ligue IA) ----------
-   Le lecteur choisit, dans son profil, le fournisseur ou le camp qu'il supporte (gardé sur cet appareil :
-   localStorage « iris-equipe »). La Ligue le surligne et dit où il en est ; les Membres peuvent être prévenus de ses matchs. */
-function equipesPossibles() {
-  return {
-    fournisseurs: ["Mistral", "OVHcloud", "Google", "Anthropic", "OpenAI", "Meta", "Microsoft", "Nvidia", "Alibaba", "DeepSeek", "Moonshot", "Z.ai"],
-    camps: [["europe", "Europe"], ["usa", "États-Unis"], ["chine", "Chine"]],
-  };
-}
-function lireEquipe() {
-  try {
-    const e = JSON.parse(localStorage.getItem("iris-equipe") || "null");
-    const p = equipesPossibles();
-    if (e && e.genre === "f" && p.fournisseurs.includes(e.nom)) return e;
-    if (e && e.genre === "camp" && p.camps.some(([k]) => k === e.nom)) return e;
-  } catch (err) { /* navigation privée */ }
-  return null;
-}
-// La clé envoyée au site pour les notifications : « mistral », « z.ai », « camp:europe »…
-function cleEquipe(e) { return e ? (e.genre === "camp" ? "camp:" + e.nom : e.nom.toLowerCase()) : null; }
-function nomEquipe(e) { return e ? (e.genre === "camp" ? (equipesPossibles().camps.find(([k]) => k === e.nom) || [])[1] : e.nom) : ""; }
-// Où en est l'équipe : { titre, suite } en HTML, à partir du classement (ligueMercato).
-function situationEquipe(L, e) {
-  if (!L || !e) return null;
-  const ord = (n) => (n === 1 ? "1<sup>re</sup>" : `${n}<sup>e</sup>`);
-  const pts = (n) => `${n < 0 ? "−" + -n : n} point${Math.abs(n) > 1 ? "s" : ""}`;
-  const et = (l) => (l.length > 1 ? `${l.slice(0, -1).join(", ")} et ${l[l.length - 1]}` : l[0] || "");
-  if (e.genre === "camp") {
-    const CAMPS = { usa: "les États-Unis", europe: "l'Europe", chine: "la Chine" };
-    const s = L.score[e.nom];
-    const rang = 1 + Object.values(L.score).filter((v) => v > s).length;
-    const autres = Object.keys(L.score).filter((k) => k !== e.nom).sort((a, b) => L.score[b] - L.score[a]).map((k) => {
-      const d = s - L.score[k];
-      return d > 0 ? `${d} de plus que ${CAMPS[k]} (${L.score[k]})` : d < 0 ? `${-d} de moins que ${CAMPS[k]} (${L.score[k]})` : `à égalité avec ${CAMPS[k]}`;
-    });
-    const miens = L.lignes.filter((r) => r.origine === e.nom).slice(0, 3).map((r) => `${htmlSur(r.nom)} (${ord(r.rang)})`);
-    return { titre: `${ord(rang)} du tournoi des géants, ${s} entreprise${s > 1 ? "s" : ""}.`,
-      suite: `${et(autres)}. Mois gagnés : ${L.gagnes[e.nom]}.${miens.length ? ` Vos équipes : ${et(miens)}.` : ""}` };
-  }
-  const r = L.lignes.find((x) => x.nom === e.nom);
-  if (!r) return { titre: `${htmlSur(e.nom)} n'a pas encore joué cette saison.`, suite: "Aucun transfert public et sourcé ne le concerne depuis janvier." };
-  const titre = `${ord(r.rang)} place${r.egalite ? " ex æquo" : ""}, ${pts(r.pts)}.`;
-  let suite;
-  if (r.rang === 1) {
-    const autresTetes = L.lignes.filter((x) => x.rang === 1 && x !== r).map((x) => htmlSur(x.nom));
-    const suivant = L.lignes.find((x) => x.rang > 1);
-    suite = autresTetes.length ? `À égalité en tête avec ${et(autresTetes)}.`
-      : suivant ? `${pts(r.pts - suivant.pts)} d'avance sur ${et(L.lignes.filter((x) => x.rang === suivant.rang).slice(0, 3).map((x) => htmlSur(x.nom)))}, ${L.lignes.filter((x) => x.rang === suivant.rang).length > 1 ? "vos premiers poursuivants" : "votre premier poursuivant"}.` : "";
-  } else {
-    const tete = L.lignes[0];
-    suite = `${pts(tete.pts - r.pts)} derrière ${htmlSur(tete.nom)}, en tête.`;
-  }
-  const m = r.matchs[r.matchs.length - 1];
-  if (m) {
-    const quand = NOMS_MOIS[Number(moisDe(m.x).slice(5, 7)) - 1] || "";
-    const chez = arriveesDe(m.x).filter((f) => f !== r.nom);
-    suite += m.r === "V" ? ` Dernier transfert : ${htmlSur(m.x.entreprise)} l'a choisi${quand ? ` en ${quand}` : ""}.`
-      : ` Dernier transfert : ${htmlSur(m.x.entreprise)} est passé${chez.length ? ` chez ${et(chez.map(htmlSur))}` : " ailleurs"}${quand ? ` en ${quand}` : ""}.`;
-  }
-  return { titre, suite, ligne: r };
-}
 // Les drapeaux ronds des trois régions (dessinés ici : les drapeaux en emoji ne s'affichent pas sous Windows).
 function drapeau(k) {
   const etoile = (cx, cy, r) => Array.from({ length: 10 }, (_, i) => {
@@ -2499,44 +2438,47 @@ function drapeau(k) {
 const ICONES_LIGUE = {
   barres: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-9"/></svg>',
 };
-// La ligne « favoris » de l'À la une, façon Flashscore : l'équipe du lecteur d'un coup d'œil ; sans équipe, Team Europe.
-function rendreFavori(L) {
-  if (!L) return "";
-  const choisie = lireEquipe();
-  const e = choisie || { genre: "camp", nom: "europe" };
-  const ord = (n) => (n === 1 ? "1<sup>re</sup>" : `${n}<sup>e</sup>`);
-  const pts = (n) => `${n < 0 ? "−" + -n : n} pt${Math.abs(n) > 1 ? "s" : ""}`;
-  const rond = (v) => `<i class="fav-${v ? "V" : "D"}">${v ? "✓" : "✕"}</i>`;
-  const CAMP = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
-  const lien = choisie ? `<span class="fav-lien">Voir la Ligue IA →</span>` : `<span class="fav-lien">Choisir mon équipe →</span>`;
-  const href = choisie ? "#ligue" : "#profil";
-  if (e.genre === "camp") {
-    const s = L.score;
-    const rival = Object.keys(s).filter((k) => k !== e.nom).sort((a, b) => s[b] - s[a])[0];
-    const troisieme = Object.keys(s).find((k) => k !== e.nom && k !== rival);
-    // Un chiffre réel du mercato : la part des transferts de la saison vers la région en tête.
-    const tete = Object.keys(s).sort((a, b) => s[b] - s[a])[0];
-    const part = L.t.length ? Math.round((s[tete] / L.t.length) * 100) : 0;
-    return `<a class="fav" href="${href}"><span class="fav-sur">${choisie ? "Ma région" : "Team Europe"}</span><span class="fav-sep"></span>
-      <span class="fav-duel"><span class="fav-mien">${CAMP[e.nom]}</span> <b>${s[e.nom]}</b> <span class="fav-tiret">–</span> <b class="fav-rival">${s[rival]}</b> ${CAMP[rival]}</span><span class="fav-sep"></span>
-      <span class="fav-trois">${CAMP[troisieme]} <b>${s[troisieme]}</b></span>
-      ${part ? `<span class="fav-part">${ICONES_LIGUE.barres}<span><b>${part} %</b> vers des modèles ${{ usa: "américains", europe: "européens", chine: "chinois" }[tete]}</span></span>` : ""}
-      ${lien}</a>`;
-  }
-  const r = L.lignes.find((x) => x.nom === e.nom);
-  const ORIG = { usa: "États-Unis", europe: "Europe", chine: "Chine" };
-  const origine = r ? r.origine : ORIGINE_FOURNISSEUR[e.nom];
-  const tete = `<span class="fav-sur">Mon équipe</span><span class="fav-nom">${htmlSur(e.nom)}</span>${origine ? `<em class="fav-o fav-${origine}">${ORIG[origine]}</em>` : ""}`;
-  if (!r) return `<a class="fav" href="${href}">${tete}<span class="fav-petit">Aucun transfert cette saison.</span>${lien}</a>`;
-  const suivant = L.lignes.find((x) => x.rang > r.rang);
-  const ecart = r.rang === 1 && suivant ? `${r.pts - suivant.pts} d'avance sur ${htmlSur(suivant.nom)}`
-    : r.rang > 1 ? `${L.lignes[0].pts - r.pts} de retard sur ${htmlSur(L.lignes[0].nom)}` : "";
-  const m = r.matchs[r.matchs.length - 1];
-  const chez = m ? arriveesDe(m.x).filter((f) => f !== r.nom) : [];
-  const dm = m ? `<span class="fav-dm">Dernier transfert ${rond(m.r === "V")} ${htmlSur(m.x.entreprise)} ${m.r === "V" ? "l'a choisi" : chez.length ? `→ ${chez.map(htmlSur).join(", ")}` : "est parti"}</span>` : "";
-  return `<a class="fav" href="${href}">${tete}
-    <span class="fav-score"><b>${ord(r.rang)}</b><small>${pts(r.pts)}${ecart ? ` · ${ecart}` : ""}</small></span>${dm ? `<span class="fav-sep"></span>${dm}` : ""}${lien}</a>`;
+// Le fil en direct (25/12/2026), sous la une, à la place de la barre « Mon équipe » : les derniers contenus publiés
+// (À la une, Tous connectés, Le Détour) avec leur heure, et le dernier mouvement du mercato. Il défile ; chaque ligne
+// mène à sa page. Tout vient de publies.json et mercato.json : rien à saisir à la main.
+function remplirFilDirect(place, mercato) {
+  const pret = PUB ? Promise.resolve(PUB) : frais("publies.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  pret.then((pub) => {
+    if (!pub) { place.innerHTML = ""; return; }
+    const sans = (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    const items = [
+      ...(pub.une || []).map((a) => ({ q: a.publie_le, rub: "À la une", t: sans(a.title), l: `#article-${a.id}` })),
+      ...(pub.tous_connectes || []).map((a) => ({ q: a.publie_le, rub: "Tous connectés", t: sans(a.title), l: `#article-${a.id}` })),
+      ...(pub.detour || []).map((a) => ({ q: a.publie_le, rub: "Le Détour" + (a.source ? " · " + a.source : ""), t: sans(a.title), l: "#detour" })),
+    ].filter((x) => x.q && x.t).sort((a, b) => String(b.q).localeCompare(String(a.q))).slice(0, 8);
+    const m = ((mercato && mercato.transferts) || [])[0];
+    if (m && m.entreprise && m.pour) items.push({ q: "", rub: "Mercato", t: `${m.entreprise} choisit ${m.pour.replace(/\s*\(.*$/, "")}`, l: "#fournisseurs" });
+    if (!items.length) { place.innerHTML = ""; return; }
+    const auj = new Date().toDateString(), hier = new Date(Date.now() - 864e5).toDateString();
+    const quand = (q) => {
+      if (!q) return "";
+      const d = new Date(q);
+      if (isNaN(d)) return "";
+      if (d.toDateString() === auj) return d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+      if (d.toDateString() === hier) return "Hier";
+      return d.toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
+    };
+    const ligne = (x, cache) => `<a class="fd-it" href="${echap(x.l)}"${cache ? ' tabindex="-1" aria-hidden="true"' : ""}>${quand(x.q) ? `<time>${quand(x.q)}</time>` : ""}<span>${echap(x.rub)}</span><b>${echap(x.t)}</b></a>`;
+    place.innerHTML = `<section class="fd" aria-label="Le fil en direct">
+      <p class="fd-tete"><span class="fd-pt" aria-hidden="true"></span>Le fil en direct</p>
+      <div class="fd-rail"><div class="fd-piste" style="--fd-duree:${Math.max(40, items.length * 9)}s">${items.map((x) => ligne(x)).join("")}${items.map((x) => ligne(x, true)).join("")}</div></div>
+      <button type="button" class="fd-pause" aria-label="Mettre en pause le défilement" data-fd-pause>❚❚</button>
+    </section>`;
+  });
 }
+if (typeof document !== "undefined") document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-fd-pause]");
+  if (!b) return;
+  const piste = b.closest(".fd").querySelector(".fd-piste"), arret = !piste.classList.contains("fd-arret");
+  piste.classList.toggle("fd-arret", arret);
+  b.textContent = arret ? "▶" : "❚❚";
+  b.setAttribute("aria-label", arret ? "Relancer le défilement" : "Mettre en pause le défilement");
+});
 function rendreLigue(L) {
   const ORIG = { usa: ["États-Unis", "or-us"], europe: ["Europe", "or-eu"], chine: ["Chine", "or-cn"] };
   const signe = (n) => (n < 0 ? "−" + -n : String(n));
@@ -2547,11 +2489,9 @@ function rendreLigue(L) {
     : r.ev < 0 ? `<span class="lg-ev lg-dn" title="${-r.ev} rang(s) perdu(s)">▼${-r.ev}</span>` : '<span class="lg-ev">–</span>');
   const badge = (o) => (o ? `<em class="lg-o ${ORIG[o][1]}">${ORIG[o][0]}</em>` : "");
   const dernierRang = L.lignes.length ? L.lignes[L.lignes.length - 1].rang : 0;
-  const moi = lireEquipe();
-  const estMoi = (r) => moi && moi.genre === "f" && moi.nom === r.nom;
-  const ligne = (r) => `<div class="lg-l${r.rang === 1 ? " lg-tete" : ""}${r.rang === dernierRang && r.pts < 0 ? " lg-rouge" : ""}${estMoi(r) ? " lg-moi" : ""}">
+  const ligne = (r) => `<div class="lg-l${r.rang === 1 ? " lg-tete" : ""}${r.rang === dernierRang && r.pts < 0 ? " lg-rouge" : ""}">
       <span class="lg-r">${r.rang}${r.egalite ? "=" : ""}</span>${ev(r)}
-      <span class="lg-n">${htmlSur(r.nom)}${badge(r.origine)}${estMoi(r) ? '<span class="lg-moi-tag">Mon équipe</span>' : ""}</span>
+      <span class="lg-n">${htmlSur(r.nom)}${badge(r.origine)}</span>
       <span class="lg-c">${r.arr}</span><span class="lg-c">${r.dep}</span>
       <span class="lg-c lg-p">${signe(r.pts)}</span><span class="lg-forme">${forme(r)}</span></div>`;
   // Les « promus » (un seul transfert, une arrivée) : regroupés sur une ligne dès qu'ils sont trois.
@@ -2562,7 +2502,7 @@ function rendreLigue(L) {
     if (groupe && promus.includes(r)) {
       if (place) return;
       place = true;
-      corps += `<details class="lg-promus"${promus.some(estMoi) ? " open" : ""}><summary>
+      corps += `<details class="lg-promus"><summary>
         <span class="lg-r">${r.rang}=</span><span class="lg-ev">–</span>
         <span class="lg-n">Les promus <small>${promus.length} fournisseurs · 1 transfert chacun</small></span>
         <span class="lg-c">1</span><span class="lg-c">0</span><span class="lg-c lg-p">3</span>
@@ -3337,10 +3277,9 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
     const rendrePage = () => {
       if (page && d) page.innerHTML = `<div class="mxc-cadre lg-carte">${rendreMercato(d, true)}</div>`;
       if (page && d) remplirObservatoire(page, d);
-      favori.innerHTML = d ? rendreFavori(ligueMercato(d.transferts || [])) : "";
+      remplirFilDirect(favori, d);   // 25/12/2026 : le fil en direct remplace la barre « Mon équipe »
     };
     rendrePage();
-    window.addEventListener("iris-equipe", rendrePage);
     const h = rendreBarre(d);
     if (!h) return;
     donnees = d; el.innerHTML = h; el.hidden = false;
@@ -3426,13 +3365,10 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       <p class="pf-note">${notifs ? (mvt ? `Dernier mouvement chez vos fournisseurs : <b>${esc(mvt.entreprise)}</b> ${(mvt.quitte || []).length ? "passe à" : "signe avec"} ${esc(mvt.pour)}.` : "Vous êtes prévenu dès qu'une entreprise les rejoint ou les quitte.") : "Activez les notifications pour suivre vos fournisseurs."}</p>
       ${premium ? `<a class="pf-carte" href="#meteo"><span><b>Ma Météo</b><small>L'état de mes fournisseurs, heure par heure.</small></span><i aria-hidden="true">›</i></a>` : ""}` : ""}
 
-      ${blocEquipe(notifs)}
-
       <h2 class="pf-h2">Mes notifications</h2>
       <div class="pf-bloc">
         ${interrupteur("data-pf-activer", "1", "Les nouveaux articles", "À la une, Tous connectés, le Détour, le mercato.", notifs)}
         ${interrupteur("data-pf-sujet", "plus", "IRIS raconte", "Le bilan du dimanche, les « Et si… ? ».", notifs && sujets.includes("plus"), !abonne)}
-        ${interrupteur("data-pf-equipe-notif", "1", "Les transferts de mon équipe", lireEquipe() ? `Quand un transfert touche ${esc(nomEquipe(lireEquipe()))} : arrivée, départ, et ce que ça change à la Ligue IA.` : "Choisissez d'abord votre équipe, plus haut.", notifs && !!lireEquipe() && lire("iris-equipe-notif", false), !abonne)}
         ${interrupteur("data-pf-sujet", "alertes", "Les alertes de la sonde", "Une panne ou un ralentissement, dès que la sonde le voit.", notifs && sujets.includes("alertes"), !premium)}
       </div>
       <p class="pf-note" role="status">${esc(message) || (notifs ? "✓ Activées sur cet appareil." : "Désactivées sur cet appareil.")}</p>
@@ -3447,49 +3383,12 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       <p class="pf-pied">Iris n'est jamais financé par les fournisseurs qu'il mesure. Vos choix de fournisseurs restent privés.</p>`;
   }
 
-  // Mon équipe · La Ligue IA : ouvert à tous (le jeu est gratuit) ; ses notifications sont réservées aux Membres.
-  function blocEquipe() {
-    const e = lireEquipe();
-    const p = equipesPossibles();
-    const puce = (genre, cle, nom) => {
-      const on = !!(e && e.genre === genre && e.nom === cle);
-      return `<button type="button" class="pf-chip${on ? " on" : ""}" data-pf-equipe="${genre}:${esc(cle)}" aria-pressed="${on}">${esc(nom)}</button>`;
-    };
-    const L = mercato ? ligueMercato(mercato.transferts || []) : null;
-    const s = situationEquipe(L, e);
-    return `<h2 class="pf-h2">Mon équipe · La Ligue IA</h2>
-      <p class="pf-note pf-equipe-sous">Le camp ou le fournisseur que vous supportez. Iris vous dit où il en est, dès l'À la une.</p>
-      <p class="pf-equipe-g">Une région</p><div class="pf-club">${p.camps.map(([k, n]) => puce("camp", k, n)).join("")}</div>
-      <p class="pf-equipe-g">Ou un fournisseur, pour les plus mordus</p><div class="pf-club">${p.fournisseurs.map((n) => puce("f", n, n)).join("")}</div>
-      ${e ? `<p class="pf-equipe-res">${s ? `<b>${esc(nomEquipe(e))} : ${s.titre}</b> ` : ""}<a href="#ligue">Voir la Ligue IA →</a></p>` : ""}`;
-  }
-
   const plusTard = () => { rendre(); setTimeout(rendre, 800); setTimeout(rendre, 2500); };
   el.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
     message = "";
     const notifs = !!document.querySelector("[data-cloche].on");
-    if (b.dataset.pfEquipe) {
-      const [genre, nom] = b.dataset.pfEquipe.split(/:(.*)/s);
-      const e = lireEquipe();
-      const meme = e && e.genre === genre && e.nom === nom;
-      try { if (meme) localStorage.removeItem("iris-equipe"); else localStorage.setItem("iris-equipe", JSON.stringify({ genre, nom })); } catch (err) { /* navigation privée */ }
-      window.dispatchEvent(new Event("iris-equipe"));
-      if (window.irisReabonner) window.irisReabonner().catch(() => {});
-      rendre();
-      return;
-    }
-    if (b.hasAttribute("data-pf-equipe-notif")) {
-      if (!notifs) message = "Activez d'abord les nouveaux articles : c'est ce qui permet à Iris de vous prévenir.";
-      else if (!lireEquipe()) message = "Choisissez d'abord votre équipe.";
-      else {
-        ecrire("iris-equipe-notif", !lire("iris-equipe-notif", false));
-        if (window.irisReabonner) window.irisReabonner().catch(() => { message = "Ça n'a pas marché. Réessayez dans un instant."; });
-      }
-      plusTard();
-      return;
-    }
     if (b.dataset.pfPlan) {
       const moi = lire("iris-profil", {});
       if (!moi.depuis) ecrire("iris-profil", { ...moi, depuis: `${MOIS_PROFIL[new Date().getMonth()]} ${new Date().getFullYear()}` });
