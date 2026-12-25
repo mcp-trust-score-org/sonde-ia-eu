@@ -8,888 +8,208 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
-   "theme": "ia",
-   "image": "assets/photos/ia.jpg",
+   "auteur": "Claude (revue du matin)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
    "article": {
-    "tag": "IA, À chaud",
-    "title": "Nvidia mise sur les modèles <mark>frontière</mark> alors que son CEO prépare un plan B",
-    "chapo": "Jensen Huang a déclaré que Nvidia se transforme en société de modèles d'IA de pointe, en misant sur cinq lignes d'open‑model et en proposant la location de ses puces. En même temps, le conseil d'administration a mis en place une équipe de crise intérimaire pour assurer la continuité en cas d'absence du dirigeant.",
+    "tag": "Cybersécurité, À chaud",
+    "title": "Fuite des amendes : l'État pointe <mark>un prestataire</mark> du paiement en ligne",
+    "chapo": "Jeudi, veille de Noël, le paiement en ligne des amendes a été suspendu par précaution, après la diffusion revendiquée sur un forum pirate de plus de 2,7 millions de références d'amendes. Le ministère de l'Intérieur assure que son propre système n'est pas en cause : les données seraient hébergées chez un prestataire chargé du télépaiement. Un intermédiaire dont presque aucun usager n'avait entendu parler.",
     "fait": [
-     "Jensen Huang a annoncé que Nvidia se positionne désormais comme une société de modèles d'IA de pointe, en misant sur cinq lignes d'open‑model et en proposant de louer ses puces plutôt que de les vendre.",
-     "Ce virage marque une nouvelle façon pour les entreprises d’accéder aux GPU, en dépendant davantage d’un service plutôt que d’un produit."
+     "Un pirate a diffusé jeudi sur un forum cybercriminel une archive qu'il dit avoir tirée d'amendes.gouv.fr. Selon le site spécialisé FrenchBreaches, elle couvre plus de vingt ans d'infractions : numéros d'amende, montants, historiques de paiement et, pour plus d'un million de dossiers, un numéro de carte bancaire partiellement masqué. Aucun numéro complet n'a été repéré.",
+     "L'authenticité de chaque fichier n'est pas établie, mais le parquet de Paris a confirmé à Ouest-France la compromission de données de l'Antai, l'agence qui traite les infractions. Le nombre de personnes concernées reste inconnu : un même conducteur peut avoir reçu plusieurs amendes."
     ],
     "consequence": [
-     "Parallèlement, le conseil d’administration a créé une équipe de crise intérimaire pour garantir la continuité si le dirigeant venait à être indisponible.",
-     "Cette mesure souligne la fragilité d’un écosystème où la plupart des modèles d’IA avancés reposent sur les puces Nvidia."
+     "Le ministère a suspendu le paiement en ligne « à titre conservatoire » et le site affichait jeudi soir une page de maintenance. Il affirme que rien ne prouve un accès non autorisé à son propre système d'information, et que les données en cause sont hébergées chez un prestataire de l'Antai chargé du télépaiement, sans le nommer. Une plainte va être déposée.",
+     "En attendant, l'État renvoie vers le chèque, le serveur vocal, les buralistes et les terminaux de la Française des Jeux. Quand le doute porte sur un sous-traitant que l'usager ne voit jamais, c'est tout le service en ligne qui s'arrête."
     ],
     "lien": [
-     "Pour les organisations qui s’appuient sur les GPU Nvidia, ces deux annonces révèlent une dépendance accrue à la fois au modèle économique de location et à la stabilité du leadership de l’entreprise.",
-     "Les entreprises sont‑elles prêtes à diversifier leurs fournisseurs de puces ?"
+     "Une adresse en .gouv.fr inspire confiance, mais le paiement qu'elle propose peut passer par une autre entreprise, avec ses propres serveurs et ses propres failles. C'est ce que la directive européenne NIS2 demande de surveiller : la sécurité de la chaîne d'approvisionnement, prestataires compris. En cas de fuite, la première question devient vite : qui détenait vraiment les données ?",
+     "Dans l'entreprise, sait-on quels prestataires conservent les données de paiement des clients, et qui serait prévenu en premier en cas de fuite ?"
     ],
     "une_mini": {
-     "fait": "Nvidia annonce qu’elle deviendra une société de modèles d’IA de <mark>frontière</mark> en louant ses puces.",
-     "consequence": "Le conseil crée une équipe de crise pour garantir la continuité si le CEO disparaît.",
-     "dependance": "Les entreprises dépendent des puces Nvidia pour faire tourner leurs modèles d’IA de pointe."
+     "fait": "Le paiement en ligne des amendes est suspendu après la diffusion revendiquée de plus de 2,7 millions de références d'amendes.",
+     "consequence": "Le ministère de l'Intérieur dit que les données en cause sont hébergées chez un prestataire de l'Antai chargé du télépaiement.",
+     "dependance": "Un service public en ligne peut dépendre d'un sous-traitant invisible pour l'usager, et s'arrêter avec lui."
     },
     "sources": [
      {
-      "label": "Hacker News – article sur la nouvelle orientation modèle d’IA de Nvidia",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      "label": "franceinfo : le paiement en ligne des contraventions suspendu « à titre conservatoire », 24 décembre 2026",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html"
      },
      {
-      "label": "The Register – article sur l’équipe de crise intérimaire de Nvidia",
-      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310"
-     }
-    ],
-    "a_verifier": [
-     "Confirmer la date exacte de l’interview de Jensen Huang sur le podcast No Priors",
-     "Vérifier la traduction exacte du terme « frontier » dans le contexte de Nvidia"
-    ]
-   },
-   "fiche": {
-    "sujet": "Nvidia (Jensen Huang)",
-    "dependance": "Les entreprises dépendent des puces Nvidia pour faire tourner leurs modèles d'IA de pointe",
-    "articles_de_presse": [
-     {
-      "media": "Hacker News",
-      "titre": "Huang: Nvidia Will Now Be a Frontier AI Model Company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "etat": "lu",
-      "texte": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.\nNvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems1,2.\n“There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”.\nHe counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”.\nThe language push runs through a coalition, not a consumer chatbot. “We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,” Huang said, naming Perplexity, Mistral and Cognition, and saying Nemotron-4 “is going to put us very close to the frontier”. The receipt is public: “Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,” he said. Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching the latest DeepSeek, GLM and Qwen models3[1].\nIt “doesn’t need to be a frontier general purpose model,” Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there — because Nvidia’s “goal is to be close, but through that post-training to be super,” where “the general purpose model can’t compete”. Baker argued a near-frontier run lets firms like Walmart, ExxonMobil and Ford post-train their own models — “every American company can be an intelligence company” — and Huang agreed: “Nemotron’s gotta stay close to it”. On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined4.\nThe same thesis anchors his cybersecurity doctrine: “ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models,” Huang argued — “One model attacking us should be defended by swarms of free models… you can’t have asymmetry unless one side of it is practically free”. He named CrowdStrike, Palo Alto Networks and Cisco as partners.\nThe declaration comes amid a security rebuild. Nvidia will have a chief compliance officer whose organization “reports directly to the board,” Huang said, and has hired veterans of the intelligence community as employees “for the very first time” — “a small team that’s gonna grow” — to share information with the US government on end-use concerns. Business Insider reported this month that Nvidia is building an intelligence team for chip tracking5. Physical security escalates too: Nvidia now holds “assets that we will have to keep an eye on for decades, including all the way through its disposition”.\nOn chip control he went past tracking. “Wherever there are questions, we will retain ownership of our technology through the entire supply chain,” he said. “Rather than selling the product, we’re essentially going to be renting the product” — monitored for its entire life, a shift he hopes builds “one of the largest recurring revenues businesses in the world”[2].\nThe interview opened with the scandal. “I’ve made deep mistakes, deep personal mistakes in my life. I was unfaithful to my wife,” Huang said, adding that “because of who Nvidia is, my personal mistakes didn’t stay personal”; he later declared himself “100% back”. In a year-end letter to employees seen by the South China Morning Post, he apologized for “personal failings,” pledged tighter technology safeguards and called recent weeks “incredibly difficult” and “humbling”. On Monday, Congress sent three chip export-control bills to the president’s desk on a 331-0 House vote after unanimous Senate passage, The Verge reported6[3].\nSuccession got machinery too: Huang said he worked with the board to create an “interim chief operating team” — the sales force, the supply chain across chips and systems, and the chief financial officer — set in advance “in the event I’m hit by a bus, and recently it felt like I was”.\nANALYSIS The declaration turns Nvidia’s open-model work from a sideline into a stated ambition: define the frontier everywhere but language, and sit close enough in language that specialized post-training wins anyway. If it holds, the near-frontier becomes a commodity layer Nvidia supplies — partially competing with the frontier labs that are also its biggest customers.\n“The pace of innovation at Nvidia is actually accelerating,” Huang said."
+      "label": "FrenchBreaches : l'analyse des données diffusées et la précision du ministère sur le prestataire",
+      "url": "https://frenchbreaches.com/alertes/amendes-gouv-fr-antai-piratage-fuite-donnees-contraventions-my1nmgwwq8p34lcet4"
      },
      {
-      "media": "The Register",
-      "titre": "Nvidia appoints interim crisis team for the next time something goes Huang",
-      "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-      "etat": "lu",
-      "texte": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running\nNvidia is infamous for having no designated successor to CEO Jensen Huang, a problem that bit the AI arms dealer when he briefly resigned. Now, the company's board is at least getting ready for the possibility it could be without him again.\n\"Recently, I worked with the board and we created a new idea called the interim chief operating team,\" Huang said as the next stop on his humiliation tour saw him appear on the No Priors podcast this week.\nHuang said that \"in the event I'm hit by a bus,\" this crisis team would be responsible for keeping \"the company executing on the quarters, executing on the business, executing on everything that it's executing on without missing a heartbeat.\"\nThe formation of this team follows a roller coaster ride for Wall Street that began when revelations of Huang's extramarital affairs with employees and business partners, including a woman US authorities suspected of spying for Beijing, led to his resignation in November.\nThe turmoil sent the company's share price into a nosedive, and while Huang was reinstated just 11 days after Nvidia announced his resignation, succession planning remains a concern among shareholders.\nThe team would be designated in advance to maintain continuity if Huang were no longer able to carry out his duties.\nThis crisis team, Huang noted, isn't a replacement for a succession plan. Speaking before the Senate Banking Committee earlier this month, Huang argued the company didn't need to name his successor in advance, essentially because Nvidia is just built different.\nSpeaking on the No Priors podcast this week, he argued that designating an heir apparent wasn't the right model for Nvidia.\n\"Nobody today can determine years from now or even several years from now what would be the best CEO for the company for the next 10, 20 years,\" he said.\nInstead, Huang argued that Nvidia's board should be creating the conditions so that when the time comes, there is a large pool of internal and external candidates who could step in.\n\"Hopefully, when I finally go, I could tell the board a year in advance, and we can all work together to create the conditions … to find the next CEO,\" he said.\nBut while Huang believes this is the right way to think about succession planning, he admits he's still working with the board to ensure Nvidia has a \"world-class succession planning system.\" ®\nAI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests\nOh, you thought this was good news for memory pricing? Check back in three to five years\nPARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.\nUntil we adopt radical transparency, the security beatings will continue\nTeenage trundlebot likes a nap or two, but still sending home the science"
+      "label": "Le Monde Informatique : un pirate revendique la fuite de 2,7 millions d'amendes",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
+     },
+     {
+      "label": "Ouest-France : le parquet de Paris confirme la compromission (en partie payant)",
+      "url": "https://www.ouest-france.fr/societe/cyberattaque/des-millions-de-contraventions-exposees-basee-a-rennes-lagence-nationale-qui-gere-les-amendes-victime-dune-cyberattaque-ecba1f9e-ffcf-11f1-83ca-55352d6cd7ec"
      }
     ],
-    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
-    "sujets": {
-     "sujets_repris_par_la_presse": [
-      {
-       "nom": "Meta",
-       "medias": [
-        "404 Media",
-        "Hacker News",
-        "Le Monde Informatique",
-        "Next",
-        "Siècle Digital",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "The Register",
-         "titre": "Dutch court bans Meta 'pervert glasses'",
-         "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
-         "date": "2026-12-24T19:46+00:00",
-         "resume": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it"
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "La justice néerlandaise ordonne à Meta de suspendre la vente de ses lunettes connectées",
-         "url": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees",
-         "date": "2026-12-24T16:00+00:00",
-         "resume": "Le tribunal d'Amsterdam estime que les lunettes connectées de Meta ne protègent pas suffisamment les personnes susceptibles d'être filmées à leur insu. Il interdit également au groupe d'exploiter certains enregistrements, notamment pour entraîner ses modèles d'intelligence artificielle, en l'absence de base juridique valable. Plusieurs pays cherchent parallèlement à mieux encadrer ces équipements."
-        },
-        {
-         "media": "Next",
-         "titre": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
-         "url": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
-         "date": "2026-12-24T14:03+00:00",
-         "resume": "La justice néerlandaise a remis à Meta un cadeau empoisonné en cette veille de Noël : l’interdiction de vendre ses lunettes connectées. La décision, rendue en référé, est provisoire mais elle pourrait bien donner des idées aux défenseurs de la vie privée dans le reste de l’Union européenne. Atteintes massives et systématiques à la vie [&#8230;]"
-        },
-        {
-         "media": "404 Media",
-         "titre": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-         "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-         "date": "2026-12-24T14:00+00:00",
-         "resume": "Social media companies are not just incentivizing AI slop, it is now actively helping advertisers make it."
-        },
-        {
-         "media": "Siècle Digital",
-         "titre": "Meta aurait participé à la plus grande opération de piratage de livres de l’histoire des États-Unis",
-         "url": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
-         "date": "2026-12-24T13:32+00:00",
-         "resume": "Meta n&#8217;aurait pas seulement téléchargé des millions de livres pour entraîner ses modèles d&#8217;IA, mais aurait aussi participé à ce que les plaignants présentent comme la plus grande opération de partage non autorisé d&#8217;œuvres protégées par le droit d&#8217;auteur de l&#8217;histoire des États-Unis. Meta a utilisé des millions de livres pour entraîner ses modèles d&#8217;IA [&#8230;]"
-        },
-        {
-         "media": "Hacker News",
-         "titre": "Meta Glasses Banned in the Netherlands",
-         "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
-         "date": "2026-12-24T11:45+00:00",
-         "resume": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 576 # Comments: 4"
-        }
-       ]
-      },
-      {
-       "nom": "GTA",
-       "medias": [
-        "Clubic",
-        "Next",
-        "Pixels (Le Monde)",
-        "TechEBlog"
-       ],
-       "articles": [
-        {
-         "media": "TechEBlog",
-         "titre": "Gamer Streams Live GTA 6 Gameplay onto a Modified Clearblue Pregnancy Test",
-         "url": "https://www.techeblog.com/playing-gta-6-on-pregnancy-test-clearblue/",
-         "date": "2026-12-24T18:59+00:00",
-         "resume": "MORPH spent two days turning a standard Clearblue digital pregnancy test into a remote display for Grand Theft Auto VI. The game itself never ran inside the test. An Xbox Series X handled all the processing while a custom program called MicroStream moved the video over Wi-Fi to a replacement screen fitted inside the original [...]"
-        },
-        {
-         "media": "Clubic",
-         "titre": "GTA 6 n'est même pas encore sur PC qu'un ancien de Rockstar imagine déjà un « GTA-lite » d'ici à 18 mois grâce à l'IA",
-         "url": "https://www.clubic.com/actualite-645706-gta-6-n-est-meme-pas-encore-sur-pc-qu-un-ancien-de-rockstar-voit-deja-arriver-des-gta-lite-faits-par-l-ia-en-18-mois-seulement.html",
-         "date": "2026-12-24T10:48+00:00",
-         "resume": "Construire une ville entière pour un jeu vidéo demande des années de travail et une armée de développeurs. Un ancien de Rockstar est convaincu que l’IA mettra bientôt l’exercice à la portée d’une toute petite équipe."
-        },
-        {
-         "media": "Next",
-         "titre": "☕️ #LIDD : la meilleure manière de jouer à GTA VI",
-         "url": "https://next.ink/brief-article/lidd-la-meilleure-maniere-de-jouer-a-gta-vi/",
-         "date": "2026-12-24T06:50+00:00",
-         "resume": "Morph, youtubeur-bricoleur-codeur de son état, a trouvé comment profiter pleinement du souci maladif du détail des développeurs de Rockstar : en jouant à GTA VI sur un écran minuscule, placé dans un test de grossesse. Le test en question, de marque Clearblue, manque (étonnamment !) un peu de puissance pour faire tourner le jeu. C&#8217;est [&#8230;]"
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
-         "url": "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html",
-         "date": "2026-12-23T19:00+00:00",
-         "resume": "Xavier de Rosnay et Gaspard Augé, qui ont composé « Grand Theft Auto VI : Original Score », la bande originale du très populaire jeu vidéo, se sont hissés en tête des écoutes des plateformes de musique streaming grâce au single « Flower in a Hurricane »."
-        }
-       ]
-      },
-      {
-       "nom": "Huang",
-       "medias": [
-        "Clubic",
-        "Hacker News",
-        "Le Monde Informatique",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Scandale NVIDIA : Megaspeed, la société d'Alice Huang, sur le point d'être inculpée à Singapour",
-         "url": "https://www.clubic.com/actualite-645748-scandale-nvidia-megaspeed-la-societe-d-alice-huang-inculpee-a-singapour.html",
-         "date": "2026-12-24T18:03+00:00",
-         "resume": "Megaspeed voit la pression s'accroître sur elle. Une procédure d'inculpation judiciaire est sur le point de lui tomber dessus à Singapour !"
-        },
-        {
-         "media": "Hacker News",
-         "titre": "Jensen Huang says Nvidia will now be a frontier AI model company",
-         "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-         "date": "2026-12-24T11:33+00:00",
-         "resume": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1120 # Comments: 685"
-        },
-        {
-         "media": "The Register",
-         "titre": "Nvidia appoints interim crisis team for the next time something goes Huang",
-         "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-         "date": "2026-12-23T18:29+00:00",
-         "resume": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running"
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Nvidia prépare une direction collégiale en cas de départ de Jensen Huang",
-         "url": "https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang",
-         "date": "2026-12-23T16:11+00:00",
-         "resume": "La démission temporaire de Jensen Huang en novembre a conduit Nvidia à revoir son plan de succession. Une équipe de dirigeants assurera la continuité des activités en cas de départ soudain de son cofondateur. Le fabricant précise également son projet de conserver la propriété de ses systèmes d'IA fournis à certains clients, alors que S&P abaisse sa note de crédit."
-        }
-       ]
-      },
-      {
-       "nom": "Megaspeed",
-       "medias": [
-        "Clubic",
-        "Data Center Dynamics",
-        "Pixels (Le Monde)",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Scandale NVIDIA : Megaspeed, la société d'Alice Huang, sur le point d'être inculpée à Singapour",
-         "url": "https://www.clubic.com/actualite-645748-scandale-nvidia-megaspeed-la-societe-d-alice-huang-inculpee-a-singapour.html",
-         "date": "2026-12-24T18:03+00:00",
-         "resume": "Megaspeed voit la pression s'accroître sur elle. Une procédure d'inculpation judiciaire est sur le point de lui tomber dessus à Singapour !"
-        },
-        {
-         "media": "Data Center Dynamics",
-         "titre": "Megaspeed to face criminal charges in Singapore - report",
-         "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
-         "date": "2026-12-24T10:51+00:00",
-         "resume": "Firm has been linked to illegal supply of Nvidia GPUs to China"
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Singapour : la société Megaspeed bientôt inculpée pour détournement de puces Nvidia vers la Chine",
-         "url": "https://www.lemonde.fr/international/article/2026/12/24/singapour-la-societe-megaspeed-bientot-inculpee-pour-detournement-de-puces-nvidia-vers-la-chine_6825054_3210.html",
-         "date": "2026-12-24T08:15+00:00",
-         "resume": "Une enquête porte sur de possibles détournements de puces liées à l’intelligence artificielle, en violation des contrôles américains à l’exportation de semi-conducteurs « avancés »."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "La société Megaspeed va être inculpée à Singapour pour détournement de puces Nvidia",
-         "url": "https://www.franceinfo.fr/internet/nvidia/la-societe-megaspeed-va-etre-inculpee-a-singapour-pour-detournement-de-puces-nvidia_8342519.html",
-         "date": "2026-12-24T07:40+00:00",
-         "resume": "L'entreprise fera face à deux chefs d'accusation au titre d'une loi portant sur la corruption et d'autres infractions graves."
-        }
-       ]
-      },
-      {
-       "nom": "Altman",
-       "medias": [
-        "Le Monde Informatique",
-        "Les Numériques",
-        "TechCrunch (IA)"
-       ],
-       "articles": [
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
-         "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
-         "date": "2026-12-24T14:17+00:00",
-         "resume": "Les laboratoires développant les modèles d'IA les plus avancés devraient démontrer leur capacité à en maîtriser les risques avant de franchir certains seuils de performance. Le directeur général d'OpenAI souhaite également soumettre leurs activités de recherche à des inspections fédérales."
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-         "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-         "date": "2026-12-23T22:19+00:00",
-         "resume": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "Sam Altman : le patron de ChatGPT s'aménage un ranch à 30 millions de dollars pour se préparer à la fin du monde",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/sam-altman-le-patron-de-chatgpt-s-amenage-un-ranch-a-30-millions-de-dollars-pour-se-preparer-a-la-fin-du-monde-n269984.html",
-         "date": "2026-12-23T16:26+00:00",
-         "resume": "Panneaux solaires, générateurs de secours, réserves de propane et sous-sols en béton renforcé : l'homme qui a mis l'intelligence artificielle dans toutes les poches s'est aménagé un refuge capable de tourner sans le reste du monde. Il refuse simplement qu'on l'appelle un bunker."
-        }
-       ]
-      },
-      {
-       "nom": "Commission",
-       "medias": [
-        "Clubic",
-        "Pixels (Le Monde)",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Un suspect de 19 ans a été interpellé à Tours après le vol des données de 156 839 comptes de la Commission de la carte de presse",
-         "url": "https://www.clubic.com/actualite-645688-carte-de-presse-piratage-ccijp-suspect-19-ans-interpelle-tours.html",
-         "date": "2026-12-24T06:29+00:00",
-         "resume": "Les policiers ont interpellé mardi à Tours un homme de 19 ans, soupçonné d'être à l'origine de la fuite de données de la Commission de la carte de presse. Si vous avez un espace personnel sur son site, avec ou sans carte, vos informations font partie des 156 839 comptes touchés."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "\"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiète de nombreux journalistes",
-         "url": "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html",
-         "date": "2026-12-23T18:45+00:00",
-         "resume": "La CCIJP a été victime d'une cyberattaque et des dizaines de milliers de données, dont des adresses personnelles, ont été mises en ligne par l'auteur du piratage. Un suspect a été interpellé mardi dans le cadre de l'enquête ouverte par la section de lutte contre la cybercriminalité du parquet de Paris."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Piratage de la Commission de la carte de presse : un homme de 19 ans interpellé à Tours",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html",
-         "date": "2026-12-23T16:21+00:00",
-         "resume": "L’individu est soupçonné d’être à l’origine de la fuite de données dont a été victime, lundi, l’instance qui délivre chaque année leur carte aux journalistes professionnels."
-        }
-       ]
-      }
-     ],
-     "deja_en_ligne": [
-      "Alerte de l'Anssi : l'Intérieur <mark>coupe la gestion</mark> de ses mobiles de service",
-      "Chez Anthropic, <mark>des centaines de fausses attaques</mark> ont échappé aux humains",
-      "Fondu dans Cohere, Aleph Alpha <mark>ne dit rien</mark> du sort de ses modèles",
-      "Face aux pirates dopés à l'IA, l'État demande de savoir <mark>couper Internet</mark>",
-      "En rachetant Pigment, SAP <mark>récupérerait ses clients</mark> sans leur avis",
-      "Le cloud souverain de Dassault bientôt <mark>vendu par Amazon</mark>",
-      "Le nouveau Claude garde <mark>un mois</mark> les échanges des entreprises",
-      "Une loi à Washington <mark>menace la souveraineté</mark> européenne",
-      "Chargées d'une puce, des IA d'OpenAI <mark>ont organisé un mariage</mark>",
-      "Chrome refusera les clés du web trop courtes <mark>dès mars 2027</mark>",
-      "Pénurie d'électricité : les data centers <mark>coupés en premier</mark> ?",
-      "Claude bloquera la recherche en IA, <mark>sauf chez Anthropic</mark>",
-      "Hébergeur piraté : ses clients doivent <mark>changer toutes leurs clés</mark>",
-      "Ardian attaqué : les pirates <mark>ont parlé avant lui</mark>"
-     ]
-    }
+    "a_verifier": []
    },
-   "alertes_charte": [
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « intelligence artificielle », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
-   ]
+   "alertes_charte": []
+  },
+  {
+   "rubrique": "une",
+   "format": "suite",
+   "origine": "hors_panne",
+   "tag_interne": "Non mesuré",
+   "auteur": "Claude (revue du matin)",
+   "theme": "geopolitique",
+   "image": "assets/photos/geopolitique.jpg",
+   "article": {
+    "tag": "Suite · Géopolitique",
+    "title": "Pas de veto de Trump : la loi sur les puces <mark>rattrape l'Europe</mark>",
+    "chapo": "Après plusieurs jours de doute, Donald Trump a annoncé jeudi qu'il signerait la loi votée sans opposition par le Congrès pour durcir les exportations de puces d'IA. Il la dit porteuse de « beaucoup de problèmes », mais renonce au veto. Pour l'Europe, l'enjeu tient dans un volet précis : celui qui vise les machines à fabriquer des puces.",
+    "fait": [
+     "Mardi, le président répondait encore « on verra », puis il s'inquiétait publiquement d'une guerre commerciale avec la Chine. Jeudi, il a déclaré à NBC News qu'il signerait le texte dès qu'il lui serait transmis.",
+     "Le texte avait été adopté à l'unanimité dans les deux chambres, une majorité assez large pour passer outre un veto. La signature annoncée met fin au suspense, et le calendrier prévu pour les pays alliés peut maintenant s'enclencher."
+    ],
+    "consequence": [
+     "Ce volet, le MATCH Act, laisse aux alliés environ cinq mois pour aligner leurs propres règles d'exportation sur celles de Washington, avec un délai supplémentaire possible. Sans accord, les États-Unis pourraient restreindre eux-mêmes certaines machines fabriquées à l'étranger, y compris des modèles plus anciens, et exiger une licence pour entretenir celles déjà installées dans certaines usines chinoises.",
+     "Le néerlandais ASML, principal fabricant mondial de ces machines, dit qu'il n'y a pas de changement immédiat mais redoute des perturbations. Le président du Conseil européen, António Costa, rappelle que les États membres décident seuls de leurs contrôles, et note qu'il reste du temps pour discuter."
+    ],
+    "lien": [
+     "Le 22 décembre, IRIS racontait comment une loi votée à Washington pouvait toucher un champion européen. Avec la signature annoncée, ce n'est plus une hypothèse : l'Europe a quelques mois pour négocier ou s'aligner. La leçon dépasse les puces : un fournisseur européen n'échappe pas aux lois étrangères dès qu'il dépend de technologies américaines.",
+     "Dans la cartographie des prestataires demandée par DORA, qui suit les lois étrangères capables de changer les règles d'un fournisseur en quelques mois ?"
+    ],
+    "une_mini": {
+     "fait": "Donald Trump a annoncé qu'il signerait la loi américaine qui durcit les exportations de puces d'IA.",
+     "consequence": "Le MATCH Act, volet de cette loi, presse les alliés d'aligner leurs règles, sous peine de restrictions sur leurs machines.",
+     "dependance": "Un fournisseur européen comme ASML peut voir ses règles changer par une loi votée à Washington."
+    },
+    "sources": [
+     {
+      "label": "CBS News : Trump dit qu'il signera la loi sur les contrôles à l'exportation, 24 décembre 2026 (en anglais)",
+      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+     },
+     {
+      "label": "Latin Times : ce que prévoit le MATCH Act et les réactions européennes (en anglais)",
+      "url": "https://www.latintimes.com/house-passes-match-act-chip-export-package-603303"
+     },
+     {
+      "label": "PBS NewsHour (AP) : l'UE et les Pays-Bas contestent, ce que dit ASML (en anglais)",
+      "url": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions"
+     },
+     {
+      "label": "IRIS, 22 décembre : une loi à Washington menace la souveraineté européenne",
+      "url": "https://www.iris-club-media.com/#article-20261222-une-loi-sur-les-puces-a-washington-elle-vise-des-m"
+     }
+    ],
+    "a_verifier": []
+   },
+   "alertes_charte": []
   },
   {
    "rubrique": "tous_connectes",
    "format": "a_chaud",
-   "auteur": "openai/gpt-oss-120b",
-   "image": "assets/photos/societe.jpg",
+   "auteur": "Claude (revue du matin)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
    "article": {
-    "tag": "Savoir",
-    "title": "Paiement des contraventions <mark>suspendu</mark> : que faire ?",
-    "chapo": "Le ministère de l'Intérieur a suspendu, à titre conservatoire, le paiement en ligne des contraventions après la suspicion d’une cyberattaque visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées. Les usagers devront désormais se déplacer pour régler leurs infractions.",
+    "tag": "Cybersécurité",
+    "title": "Site des amendes coupé : le SMS qui vous relance <mark>est un piège</mark>",
+    "chapo": "Depuis jeudi, impossible de payer une amende sur amendes.gouv.fr : le paiement en ligne est suspendu après une fuite de données revendiquée par un pirate. Des millions de références d'amendes circuleraient, parfois avec un morceau de numéro de carte. De quoi rendre plus crédibles les faux messages de relance, qui circulaient déjà.",
     "fait": [
-     "Le service de paiement en ligne des contraventions a été interrompu suite à une suspicion de fuite de données touchant l’Agence nationale de traitement automatisé des infractions (ANTAI).",
-     "Cette mesure préventive vise à protéger les données des contrevenants tant que l’incident n’est pas clarifié."
+     "Le ministère de l'Intérieur a suspendu le paiement en ligne des contraventions par précaution, et le site affichait jeudi soir une page de maintenance. Un pirate affirme avoir récupéré une base de plus de 2,7 millions de références d'amendes, avec les montants, les paiements et, pour une partie, un numéro de carte bancaire masqué en partie.",
+     "Le ministère assure qu'aucune donnée personnelle n'est concernée et que les fichiers viendraient d'un prestataire chargé du paiement en ligne. Rien n'est encore confirmé, et une plainte va être déposée."
     ],
     "consequence": [
-     "Les automobilistes ne peuvent plus régler leurs amendes sur internet et doivent se rendre physiquement dans les points de paiement ou envoyer un chèque.",
-     "Cette contrainte rallonge les démarches administratives et peut entraîner des retards de paiement ou des majorations."
+     "Pour payer, il reste le chèque, le serveur vocal, les buralistes et les terminaux de la Française des Jeux, indique le ministère. Le geste devenu automatique, payer son amende en deux minutes sur son téléphone, n'est plus possible pour l'instant.",
+     "Le vrai risque se joue ailleurs : un faux message qui citerait une vraie amende paraîtrait bien plus sérieux. Or l'Antai, l'agence qui gère les amendes, le rappelle depuis longtemps : elle n'envoie jamais de SMS."
     ],
     "lien": [
-     "Cette suspension montre à quel point nos services publics en ligne restent vulnérables aux cybermenaces, rappelant que la dépendance au numérique n’est jamais totale.",
-     "Et vous, avez-vous prévu une alternative pour régler vos contraventions en cas de nouvelle interruption du service ?"
+     "On a pris l'habitude de tout régler en ligne, au point de faire confiance à un message parce qu'il ressemble à l'administration. Quand le vrai site est fermé, c'est justement le moment où un faux lien a le plus de chances d'être cliqué.",
+     "Et vous, sauriez-vous retrouver la seule adresse officielle pour payer une amende, sans passer par un lien reçu ?"
     ],
     "une_mini": {
-     "fait": "Le paiement en ligne des contraventions est suspendu après une suspicion de cyberattaque.",
-     "consequence": "Les usagers doivent se déplacer ou envoyer un chèque pour régler leurs amendes.",
-     "dependance": "Cette panne révèle notre dépendance aux services numériques pour les démarches administratives."
+     "fait": "Le paiement en ligne des amendes est suspendu depuis jeudi après une fuite de données revendiquée par un pirate.",
+     "consequence": "Le ministère de l'Intérieur renvoie vers le chèque, le serveur vocal, les buralistes ou les bornes de la Française des Jeux.",
+     "dependance": "Le site des amendes fermé, les faux SMS de relance deviennent plus tentants, alors que l'Antai n'en envoie jamais."
     },
     "sources": [
      {
-      "label": "Franceinfo – article sur la suspension du paiement en ligne des contraventions",
+      "label": "franceinfo : le paiement en ligne des contraventions suspendu « à titre conservatoire », 24 décembre 2026",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html"
+     },
+     {
+      "label": "Le Monde Informatique : un pirate revendique la fuite de 2,7 millions d'amendes",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
+     },
+     {
+      "label": "Antai : attention aux SMS, courriels et sites frauduleux",
+      "url": "https://www.antai.gouv.fr/en/node/203/"
+     },
+     {
+      "label": "Cybermalveillance.gouv.fr : les fausses amendes et que faire si l'on s'est fait piéger",
+      "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/campagne-de-messages-frauduleux-reclamant-le-paiement-dune-contravention"
      }
     ],
-    "a_verifier": [
-     "Vérifier la date de publication de l’article Franceinfo",
-     "Confirmer que la suspension est toujours en vigueur au moment de la publication"
-    ],
-    "sujet": "Suspension du paiement en ligne des contraventions",
-    "categorie": "societe",
-    "reflexes_intro": "Voici trois gestes simples pour éviter d’être bloqué en cas de nouvelle interruption du service :",
+    "a_verifier": [],
+    "sujet": "La suspension du paiement en ligne des amendes après une fuite revendiquée, et le risque de faux SMS de relance",
+    "categorie": "cybersecurite",
+    "reflexes_intro": "Trois gestes, le temps que le site rouvre.",
     "reflexes": [
-     "Consultez régulièrement le site du ministère de l’Intérieur pour vérifier l’état du service de paiement en ligne.",
-     "Préparez un moyen de paiement alternatif (chèque, espèces) afin de pouvoir régler vos amendes rapidement si le service est à nouveau suspendu.",
-     "Conservez vos avis de contravention et payez dès la réouverture du service pour éviter les majorations."
+     "Ne payez jamais une amende depuis un lien reçu par SMS : l'Antai n'en envoie pas. Tapez vous-même amendes.gouv.fr, le seul site officiel, et attendez sa réouverture si rien ne presse.",
+     "Pressé ? Le ministère indique que l'on peut payer par chèque, par serveur vocal, chez un buraliste ou sur un terminal de la Française des Jeux.",
+     "Vous avez donné votre carte sur un site douteux ? Faites opposition tout de suite auprès de votre banque, puis signalez le SMS en le transférant gratuitement au 33700."
     ]
    },
-   "fiche": {
-    "sujet": "Suspension du paiement en ligne des contraventions",
-    "technologie": "paiement en ligne des contraventions",
-    "preuve": "« Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur »",
-    "et_vous": "Vous ne pourrez plus régler vos contraventions en ligne, ce qui vous oblige à vous déplacer.",
-    "articles_de_presse": [
+   "alertes_charte": []
+  },
+  {
+   "rubrique": "tous_connectes",
+   "format": "a_chaud",
+   "auteur": "Claude (revue du matin)",
+   "theme": "ia",
+   "image": "assets/photos/ia.jpg",
+   "article": {
+    "tag": "IA",
+    "title": "Vos anciennes conversations Copilot <mark>ne suivront plus</mark> après le 31 décembre",
+    "chapo": "Microsoft remplace son application Copilot par une version unifiée. Pour garder l'historique de l'ancienne, les utilisateurs d'un compte personnel doivent se connecter à la nouvelle avant le 31 décembre. Passé cette date, ce qui n'a pas été transféré ne pourra plus l'être.",
+    "fait": [
+     "Sur sa page d'aide, Microsoft explique que les comptes personnels, qu'ils soient ouverts avec une adresse Microsoft, Google ou Apple, sont déplacés vers la nouvelle application, avec leurs conversations. La condition tient en une ligne : se connecter à la version mise à jour avant la fin de l'année pour préserver les conversations et contenus « éligibles ».",
+     "Ce dernier mot compte. Certaines choses ne suivent déjà plus, comme les conversations de groupe ou la mémoire de l'outil Tasks, dont les liens partagés cesseront aussi de fonctionner."
+    ],
+    "consequence": [
+     "Microsoft ne dit pas ce que deviendra l'historique resté en arrière, seulement qu'il ne pourra plus être migré. Des mois de recherches, de brouillons ou de questions personnelles peuvent donc rester bloqués dans l'ancienne version.",
+     "Les comptes professionnels et scolaires, eux, ne voient surtout qu'une nouvelle icône et quelques changements d'affichage, selon Microsoft."
+    ],
+    "lien": [
+     "On confie à un assistant d'IA des recherches, des listes, parfois des confidences, comme on les noterait dans un carnet. Mais ce carnet appartient à l'application : quand elle change de version, c'est elle qui décide de ce qui suit et de ce qui reste.",
+     "Et vous, savez-vous où sont rangées vos conversations avec une IA, et comment les récupérer ?"
+    ],
+    "une_mini": {
+     "fait": "Microsoft demande aux utilisateurs de Copilot avec un compte personnel de se connecter à la nouvelle appli avant le 31 décembre.",
+     "consequence": "Les conversations Copilot non transférées à cette date ne pourront plus l'être, prévient Microsoft.",
+     "dependance": "L'historique confié à un assistant d'IA dépend de l'application, qui décide de ce qui suit d'une version à l'autre."
+    },
+    "sources": [
      {
-      "titre": "Suspicion de cyberattaque du système de traitement des contraventions : le paiement en ligne des contraventions suspendu \"à titre conservatoire\"",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
-      "etat": "lu",
-      "texte": "Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.\nPour sauvegarder cet article, connectez-vous ou créez un compte franceinfo\nLe paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de fuite de données touchant l'Agence nationale de traitement automatisé des infractions (ANTAI), indique ce jeudi le ministère de l'Intérieur à l'Agence Radio France.\nCes outils IA détournés pour faciliter et accélérer les cyberattaques\nPlus tôt dans la journée, un pirate a revendiqué sur un forum cybercriminel un vol de données sur le portail amendes.gouv.fr, d'après le site spécialisé FrenchBreaches. Selon son analyse, la base de données récupérée par le pirate comportait \"2,7 millions de références d'amendes distinctes, des informations bancaires partielles et plus de 21 ans d'historique\".\nSelon l'analyse menée par Frenchbreaches, cette base de données est susceptible de contenir des numéros d'amende, des dates d'infractions, les montants des contraventions, des numéros de cartes bancaires partiels. Le nombre de personnes physiques concernées est inconnu, un même contrevenant pouvant avoir été verbalisé plusieurs fois.\nLe ministère de l'Intérieur indique avoir lancé \"des investigations techniques\" après avoir été informé de cette fuite. Il affirme que \"les éléments disponibles ne permettent pas d’établir que les informations publiées proviennent d’un accès non autorisé à son système d’information\". Il affirme qu'\"aucune donnée personnelle n’est concernée\" et que les données en ligne sont abritées par un prestataire de l'ANTAI.\nCe jeudi soir, le site amendes.gouv.fr est inaccessible, a constaté l'Agence Radio France. Un message indique que le \"site est actuellement en cours de maintenance\". Le ministère de l'Intérieur appelle les contrevenants à régler leurs contraventions ou leurs amendes par chèque. Il indique également que le paiement est possible \"par serveur vocal interactif, auprès des buralistes ou sur les terminaux de la Française des Jeux\".\nLe ministère de l'Intérieur affirme que \"ses services suivent attentivement la situation\" et qu'un dépôt de plainte \"va être effectué\".\nVous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?\nLe paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur\nLe site français de paiement des amendes piraté : quelles sont les données dérobées par les hackers ?\nCes outils IA détournés pour faciliter et accélérer les cyberattaques\n\"Il faut rehausser notre doctrine en matière de cybersécurité\", affirme l'un des rapporteurs de la loi cybersécurité\nLe suspect de la cyberattaque de la commission de la carte de presse sera jugé en février 2027\n\"I play Rocky\" : comment Sylvester Stallone est devenu le mythique boxeur ?\nLa dernière super Lune de l'année illumine le ciel à travers le monde\nUne puissante tempête hivernale frappe le nord des États-Unis et perturbe les transports\nUn homme défenestre les deux bébés de son ex-compagne, l'un d'eux meurt\nDates de l'élection présidentielle : Emmanuel Macron avait-il vraiment le choix ?\n25 ouvriers secourus après l'inondation d'une mine en Bolivie\nFaux parfums : une usine clandestine découverte en Seine-Saint-Denis\nLes virements bancaires classiques interrompus pendant les fêtes\nL'une des jumelles de 3 mois défenestrées à Pantin est m0rte\nDeux bébés de 3 mois jetés du 3e étage d'un immeuble, le suspect en garde à vue\nLycéen éborgné à Tours : ses parents \"sous le choc\" face à l'attitude des policiers\nLes dates de l’élection présidentielle avancées aux 11 et 25 avril\nCancer du pancréas : un traitement novateur bloqué en France\nPrésidentielle : ce que changent les nouvelles dates pour vous ?\n\"Si je suis à mon meilleur niveau, il n'y a que lui qui me bat\" : Tadej Pogacar, l'adversaire ultime pour Remco Evenepoel\nActivez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo.\nFrance Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"L’actu à 18h30\" et elle est susceptible d'être personnalisée. En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants. En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports. Ces traceurs nous informent notamment de l'ouverture de vos courriels, des liens cliqués et de certaines informations relatives à votre terminal. Ce consentement peut être retiré à tout moment via le lien en bas de chaque newsletter. France Télévisions utilise aussi les pixels de suivi et les liens traçants pour garder la date de dernière ouverture des courriels afin de vous désinscrire automatiquement en cas d'inactivité. Vous pouvez vous désinscrire de ces newsletters à tout moment via le lien en bas de ces newsletters."
+      "label": "Microsoft : les changements de l'application Copilot (en anglais)",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+     },
+     {
+      "label": "Office Watch : se connecter avant le 31 décembre, et comment vérifier (en anglais)",
+      "url": "https://office-watch.com/2026/old-copilot-chats-deadline/"
      }
     ],
-    "tendances": {
-     "tendances_wikipedia": [
-      {
-       "sujet": "Clint Eastwood",
-       "langue": "fr",
-       "rang_wikipedia": 1,
-       "page": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
-       "titres_de_presse": [
-        {
-         "titre": "Mort de Clint Eastwood : le réalisateur qui ne disait ni \"action\" ni \"coupez\"",
-         "media": "franceinfo",
-         "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-le-realisateur-qui-ne-disait-ni-action-ni-coupez_8343158.html"
-        },
-        {
-         "titre": "Mort de Clint Eastwood : les cowboys du Texas lui tirent leur chapeau tout comme les habitants de la ville californienne de Carmel dont il fut le maire",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-les-cowboys-du-texas-lui-tirent-leur-chapeau-tout-comme-les-habitants-de-la-ville-californienne-de-carmel-dont-il-fut-le-maire_8343164.html"
-        }
-       ]
-      },
-      {
-       "sujet": "Filmographie de Clint Eastwood",
-       "langue": "fr",
-       "rang_wikipedia": 2,
-       "page": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Le Bon, la Brute et le Truand",
-       "langue": "fr",
-       "rang_wikipedia": 3,
-       "page": "https://fr.wikipedia.org/wiki/Le_Bon%2C_la_Brute_et_le_Truand",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
-       "langue": "fr",
-       "rang_wikipedia": 4,
-       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Cédric Doumbè",
-       "langue": "fr",
-       "rang_wikipedia": 5,
-       "page": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A8",
-       "titres_de_presse": [
-        {
-         "titre": "Boxe : Cédric Doumbé met K.-O. l’influenceur Jake Paul avec un violent crochet du droit",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/sport/boxe/4272063-20261225-boxe-cedric-doumbe-met-k-o-influenceur-jake-paul-violent-crochet-droit"
-        }
-       ]
-      },
-      {
-       "sujet": "Lee Van Cleef",
-       "langue": "fr",
-       "rang_wikipedia": 6,
-       "page": "https://fr.wikipedia.org/wiki/Lee_Van_Cleef",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Jake Paul",
-       "langue": "fr",
-       "rang_wikipedia": 7,
-       "page": "https://fr.wikipedia.org/wiki/Jake_Paul",
-       "titres_de_presse": [
-        {
-         "titre": "Boxe : Cédric Doumbé met K.-O. l’influenceur Jake Paul avec un violent crochet du droit",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/sport/boxe/4272063-20261225-boxe-cedric-doumbe-met-k-o-influenceur-jake-paul-violent-crochet-droit"
-        }
-       ]
-      },
-      {
-       "sujet": "Eli Wallach",
-       "langue": "fr",
-       "rang_wikipedia": 8,
-       "page": "https://fr.wikipedia.org/wiki/Eli_Wallach",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sylvain Durif",
-       "langue": "fr",
-       "rang_wikipedia": 9,
-       "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sondra Locke",
-       "langue": "fr",
-       "rang_wikipedia": 10,
-       "page": "https://fr.wikipedia.org/wiki/Sondra_Locke",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "David Lisnard",
-       "langue": "fr",
-       "rang_wikipedia": 11,
-       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Les Nouvelles Mésaventures de Cliff Booth",
-       "langue": "fr",
-       "rang_wikipedia": 12,
-       "page": "https://fr.wikipedia.org/wiki/Les_Nouvelles_M%C3%A9saventures_de_Cliff_Booth",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Scott Eastwood",
-       "langue": "fr",
-       "rang_wikipedia": 13,
-       "page": "https://fr.wikipedia.org/wiki/Scott_Eastwood",
-       "titres_de_presse": [
-        {
-         "titre": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
-         "media": "franceinfo",
-         "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html"
-        },
-        {
-         "titre": "A Berlin, un stade de foot se transforme depuis 24 ans en chorale géante pour Noël",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/a-berlin-un-stade-de-foot-se-transforme-depuis-24-ans-en-chorale-geante-pour-noel_8342849.html"
-        }
-       ]
-      },
-      {
-       "sujet": "Mon oncle Benjamin (film, 1969)",
-       "langue": "fr",
-       "rang_wikipedia": 14,
-       "page": "https://fr.wikipedia.org/wiki/Mon_oncle_Benjamin_%28film%2C_1969%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Marguerite (chanteuse)",
-       "langue": "fr",
-       "rang_wikipedia": 15,
-       "page": "https://fr.wikipedia.org/wiki/Marguerite_%28chanteuse%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "William Sheller",
-       "langue": "fr",
-       "rang_wikipedia": 16,
-       "page": "https://fr.wikipedia.org/wiki/William_Sheller",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "XNXX",
-       "langue": "fr",
-       "rang_wikipedia": 17,
-       "page": "https://fr.wikipedia.org/wiki/XNXX",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sarah Knafo",
-       "langue": "fr",
-       "rang_wikipedia": 18,
-       "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sur la route de Madison",
-       "langue": "fr",
-       "rang_wikipedia": 19,
-       "page": "https://fr.wikipedia.org/wiki/Sur_la_route_de_Madison",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "George Michael",
-       "langue": "fr",
-       "rang_wikipedia": 21,
-       "page": "https://fr.wikipedia.org/wiki/George_Michael",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "007 Spectre",
-       "langue": "fr",
-       "rang_wikipedia": 22,
-       "page": "https://fr.wikipedia.org/wiki/007_Spectre",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Catherine Pollard",
-       "langue": "fr",
-       "rang_wikipedia": 23,
-       "page": "https://fr.wikipedia.org/wiki/Catherine_Pollard",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "General Sherman (arbre)",
-       "langue": "fr",
-       "rang_wikipedia": 24,
-       "page": "https://fr.wikipedia.org/wiki/General_Sherman_%28arbre%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Josey Wales hors-la-loi",
-       "langue": "fr",
-       "rang_wikipedia": 25,
-       "page": "https://fr.wikipedia.org/wiki/Josey_Wales_hors-la-loi",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Claude Jade",
-       "langue": "fr",
-       "rang_wikipedia": 26,
-       "page": "https://fr.wikipedia.org/wiki/Claude_Jade",
-       "titres_de_presse": []
-      }
-     ],
-     "presse_grand_public": [
-      {
-       "titre": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html"
-      },
-      {
-       "titre": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html"
-      },
-      {
-       "titre": "Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible \"dès janvier\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html"
-      },
-      {
-       "titre": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html"
-      },
-      {
-       "titre": "Bethléem a donné le coup d'envoi des célébrations de Noël, dans l'espoir de jours meilleurs",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html"
-      },
-      {
-       "titre": "Donald Trump affirme qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html"
-      },
-      {
-       "titre": "Guerre en Ukraine : un Noël particulier sur le front",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html"
-      },
-      {
-       "titre": "A Lisieux, un homme placé en détention provisoire après une agression raciste d'enfants",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/racisme/a-lisieux-un-homme-place-en-detention-provisoire-apres-une-agression-raciste-d-enfants_8343374.html"
-      },
-      {
-       "titre": "Combien \"All I Want for Christmas Is You\" rapporte-t-il chaque année à Mariah Carey ?",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/combien-all-i-want-for-christmas-is-you-rapporte-t-il-chaque-annee-a-mariah-carey_8341967.html"
-      },
-      {
-       "titre": "La Russie et l'Ukraine s'accusent mutuellement de \"violations\" de la trêve de Noël",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/voldymyr-zelensky-propose-de-prolonger-la-treve-de-noel-en-ukraine-occasion-unique-pour-une-paix-plus-durable-juge-l-ue_8342582.html"
-      },
-      {
-       "titre": "Des politiciens sur écoute, un logiciel espion, le Premier ministre dans la tourmente… On vous résume le \"Predatorgate\", le scandale qui secoue la Grèce",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/grece/des-politiciens-sur-ecoute-un-logiciel-espion-le-premier-ministre-dans-la-tourmente-on-vous-resume-le-predatorgate-le-scandale-qui-secoue-la-grece_8342801.html"
-      },
-      {
-       "titre": "En Syrie, l'explosion d'une voiture à Damas fait trois morts et sept blessés",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/en-syrie-l-explosion-d-une-voiture-a-damas-fait-trois-morts-et-sept-blesses_8343326.html"
-      },
-      {
-       "titre": "Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/venezuela/au-venezuela-le-double-seisme-de-juin-a-fait-34-800-morts-selon-une-etude-probabiliste_8343359.html"
-      },
-      {
-       "titre": "Mort de Clint Eastwood : le réalisateur qui ne disait ni \"action\" ni \"coupez\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-le-realisateur-qui-ne-disait-ni-action-ni-coupez_8343158.html"
-      },
-      {
-       "titre": "SpaceX reconnaît avoir volontairement restreint l'accès de l'armée ukrainienne à Starlink",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/spacex-reconnait-avoir-volontairement-restreint-l-acces-de-l-armee-ukrainienne-a-starlink_8343155.html"
-      },
-      {
-       "titre": "\"Je me suis senti extrêmement seul et impuissant\" : Ivan, victime d'une \"violente agression homophobe\" à Paris",
-       "media": "franceinfo",
-       "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/temoignage-je-me-suis-senti-extremement-seul-et-impuissant-ivan-victime-d-une-violente-agression-homophobe-a-paris-3471296.html"
-      },
-      {
-       "titre": "La trêve de Noël en Ukraine est une \"occasion unique\" pour une paix plus durable avec la Russie, jugent l'UE et cinq grandes puissances européennes",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-en-ukraine-est-une-occasion-unique-pour-une-paix-plus-durable-avec-la-russie-jugent-l-ue-et-cinq-grandes-puissances-europeennes_8343056.html"
-      },
-      {
-       "titre": "\"Une gifle au pied du sapin pour les familles\" : colère des parents après l'annonce d'une remise en liberté d'un animateur du périscolaire",
-       "media": "franceinfo",
-       "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/une-gifle-au-pied-du-sapin-pour-les-familles-colere-des-parents-apres-l-annonce-d-une-remise-en-liberte-d-un-animateur-du-periscolaire-3471356.html"
-      },
-      {
-       "titre": "\"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiète de nombreux journalistes",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html"
-      },
-      {
-       "titre": "\"Les temps sont durs\" : quand les appels à la solidarité familiale remplacent les listes de cadeaux pour Noël",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-les-temps-sont-durs-quand-les-appels-a-la-solidarite-familiale-remplacent-les-listes-de-cadeaux-pour-noel_8325303.html"
-      },
-      {
-       "titre": "\"Je n'arrive pas à réaliser\" : Valérie Paecht, atteinte d'un cancer du pancréas, va recevoir un accès accéléré au Rasonque",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/cancer/je-n-arrive-pas-a-realiser-valerie-paecht-atteinte-d-un-cancer-du-pancreas-va-recevoir-un-acces-accelere-au-rasonque_8343386.html"
-      },
-      {
-       "titre": "Comment le peintre Maurice Utrillo a sublimé Montmartre sous la neige",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/culture/arts-expos/peinture/comment-le-peintre-maurice-utrillo-a-sublime-montmartre-sous-la-neige_8343446.html"
-      },
-      {
-       "titre": "\"I play Rocky\" : comment Sylvester Stallone est devenu le mythique boxeur ?",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/culture/cinema/i-play-rocky-comment-sylvester-stallone-est-devenu-le-mythique-boxeur_8342945.html"
-      },
-      {
-       "titre": "Réveillon de Noël : pourquoi il est déconseillé de faire goûter de l'alcool aux adolescents",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/decouverte/noel/reveillon-de-noel-pourquoi-il-est-deconseille-de-faire-gouter-de-l-alcool-aux-adolescents_8343431.html"
-      },
-      {
-       "titre": "\"Quatre mois, c'est trop court\" : aux Philippines, le Noël le plus long du monde commence en septembre",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/decouverte/noel/quatre-mois-c-est-trop-court-aux-philippines-le-noel-le-plus-long-du-monde-commence-en-septembre_8343410.html"
-      }
-     ],
-     "ecartes_hors_ligne": 11,
-     "deja_en_ligne": [
-      "Filmer sans être vu : un juge interdit les lunettes de Meta aux Pays-Bas",
-      "Votre virement de Noël attendra lundi , sauf s'il est instantané",
-      "Peluche à IA sous le sapin : marchera-t-elle sans Internet ?",
-      "Une panne Xbox et vos jeux achetés refusent de démarrer",
-      "Face aux cyberattaques, la BCE conseille de garder du liquide chez soi",
-      "La poste belge piratée : des colis prêts mais sans étiquette",
-      "Une IA devine votre code de téléphone en filmant votre pouce",
-      "Carte Leclerc piratée : le vrai prix de vos réductions ?",
-      "Vus des millions de fois, certains jouets n'existent pas",
-      "1Password piégé par un faux recruteur sur LinkedIn",
-      "L'Europe veut couper le défilement infini de TikTok",
-      "Google promet une recherche sans IA aux écoles, et chez vous ?",
-      "Une IA aurait recollé quatre papiers déchiquetés en 20 minutes",
-      "Cdiscount a pu laisser filer votre mot de passe : sert-il ailleurs ?",
-      "Une prise de sang, et votre numéro de Sécu chez un prestataire piraté",
-      "Siri parle français, sauf aux Français",
-      "Des polices d'écriture pour piéger les IA, mais pas sans dégâts",
-      "Ministères du Travail et de la Santé piratés par la même porte",
-      "Obligés de parler à l'IA : près d'un tiers des questions pour rien",
-      "Pas de licenciements massifs, mais des annonces qui ne paraissent plus",
-      "Le doudou de Noël a une IA dans le ventre, et il écoute tout",
-      "On laisse l'IA comparer les prix, pas acheter à notre place",
-      "Tout le monde demande à l'IA, un sur cinq vérifie à chaque fois",
-      "Cyberattaque : le CHU de Guadeloupe passe en plan blanc",
-      "GTA VI sort aujourd'hui, mais sans disque dans la boîte",
-      "1 700 distributeurs disparus en 2025 : votre plan B tient-il ?",
-      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
-      "Une peluche affole la planète. Les robots achètent avant vous."
-     ],
-     "rendez_vous_du_calendrier": [
-      {
-       "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
-       "phase": "pendant",
-       "dates": "du 2026-12-25 au 2026-12-31",
-       "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
-       "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
-       "titres_de_presse": [],
-       "etudes_du_panier": []
-      }
-     ],
-     "themes_suivis_par_la_redaction": [
-      {
-       "theme": "IA et travail",
-       "articles": [
-        {
-         "titre": "Huit façons d’apprendre avec l’IA au travail",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "How grassroots workers are taking back AI power",
-         "media": "Rest of World",
-         "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/",
-         "date": "2026-12-23",
-         "langue": "anglais"
-        },
-        {
-         "titre": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
-         "date": "2026-12-23",
-         "langue": "français"
-        },
-        {
-         "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
-         "date": "2026-12-23",
-         "langue": "français"
-        },
-        {
-         "titre": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
-         "media": "Blog du Modérateur",
-         "url": "https://www.blogdumoderateur.com/comment-rester-a-niveau-metiers-digital-evoluent-sans-cesse/",
-         "date": "2026-12-23",
-         "langue": "français"
-        },
-        {
-         "titre": "AI layoffs could deprive the UK of enough tax to pay all the bills",
-         "media": "The Register",
-         "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-         "date": "2026-12-22",
-         "langue": "anglais"
-        }
-       ]
-      },
-      {
-       "theme": "Données et géopolitique",
-       "articles": [
-        {
-         "titre": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
-         "media": "Le Monde",
-         "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "C'est signé, Orange ne sera plus seul aux commandes de cinq de ses data centers en France",
-         "media": "Clubic",
-         "url": "https://www.clubic.com/actualite-645739-c-est-signe-orange-ne-sera-plus-seul-aux-commandes-de-cinq-de-ses-data-centers-en-france.html",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "Meta aurait participé à la plus grande opération de piratage de livres de l’histoire des États-Unis",
-         "media": "Siècle Digital",
-         "url": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
-         "media": "Data Center Dynamics",
-         "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
-         "date": "2026-12-24",
-         "langue": "anglais"
-        },
-        {
-         "titre": "Google laisse désormais Gemini fouiller dans vos SMS sous Android 17, mais tout n’est pas rassurant pour votre vie privée",
-         "media": "Clubic",
-         "url": "https://www.clubic.com/actualite-645697-google-laisse-desormais-gemini-fouiller-dans-vos-sms-sous-android-17-mais-tout-n-est-pas-rassurant-pour-votre-vie-privee.html",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "Singapour : la société Megaspeed bientôt inculpée pour détournement de puces Nvidia vers la Chine",
-         "media": "Pixels (Le Monde)",
-         "url": "https://www.lemonde.fr/international/article/2026/12/24/singapour-la-societe-megaspeed-bientot-inculpee-pour-detournement-de-puces-nvidia-vers-la-chine_6825054_3210.html",
-         "date": "2026-12-24",
-         "langue": "français"
-        }
-       ]
-      },
-      {
-       "theme": "L'IA fait tomber une protection",
-       "articles": [
-        {
-         "titre": "Claude peut désormais enregistrer vos mots de passe, mais méfiez-vous avant de le laisser faire",
-         "media": "Clubic",
-         "url": "https://www.clubic.com/actualite-645643-claude-ajoute-une-fonction-ultra-pratique-pour-retrouver-tous-vos-identifiants-enregistres.html",
-         "date": "2026-12-23",
-         "langue": "français"
-        },
-        {
-         "titre": "Un étudiant utilise ChatGPT pour reconstituer 182 documents déchiquetés de l'affaire Epstein en quelques heures, là où le FBI avait échoué en grande partie",
-         "media": "Les Numériques",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/un-etudiant-utilise-chatgpt-pour-reconstituer-182-documents-dechiquetes-de-l-affaire-epstein-en-quelques-heures-la-ou-le-fbi-avait-echoue-en-grande-partie-n269860.html",
-         "date": "2026-12-20",
-         "langue": "français"
-        }
-       ]
-      }
-     ]
-    }
+    "a_verifier": [],
+    "sujet": "La date limite du 31 décembre pour garder l'historique de l'ancienne application Copilot",
+    "categorie": "ia",
+    "reflexes_intro": "Trois gestes, avant le réveillon.",
+    "reflexes": [
+     "Connectez-vous sur copilot.com, ou dans l'application à jour, avec le même compte et la même façon de vous connecter qu'avant, puis ouvrez quelques anciennes conversations pour vérifier qu'elles sont là.",
+     "Vous utilisez plusieurs comptes personnels ? Connectez-vous avec chacun d'eux avant le 31 décembre.",
+     "Une conversation compte vraiment ? Copiez-la dans un document à vous, plutôt que de la laisser seulement dans l'application."
+    ]
    },
-   "alertes_charte": [
-    "L'essentiel en 2 min : « La dépendance » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « numérique », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles.",
-    "2 passage(s) recopié(s) d'un article (12 mots identiques ou plus) : à reformuler. Exemple : « visant l antai jusqu a 2 7 millions de references d amendes »"
-   ]
+   "alertes_charte": []
   },
   {
    "rubrique": "detour",
