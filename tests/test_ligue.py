@@ -97,37 +97,8 @@ def test_podium_nouveau_leader_et_montee():
     assert n["texte"].startswith("Ligue IA : Alibaba prend la tête")
 
 
-def test_mon_equipe_situation():
-    r = _node("""
-      const t = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).transferts;
-      const L = ligueMercato(t, new Date("2026-12-09T12:00"));
-      const nu = (s) => s && (s.titre + " " + s.suite).replace(/<[^>]+>/g, "");
-      console.log(JSON.stringify({
-        mistral: nu(situationEquipe(L, { genre: "f", nom: "Mistral" })),
-        openai: nu(situationEquipe(L, { genre: "f", nom: "OpenAI" })),
-        europe: nu(situationEquipe(L, { genre: "camp", nom: "europe" })),
-        cles: [cleEquipe({ genre: "f", nom: "Z.ai" }), cleEquipe({ genre: "camp", nom: "europe" })],
-      }));
-    """, str(RACINE / "iris" / "mercato.json"))
-    assert r["mistral"].startswith("1re place, 33 points. 21 points d'avance sur Anthropic")
-    assert "Dernier transfert : Qwant est passé chez OVHcloud en novembre." in r["mistral"]
-    assert r["openai"].startswith("6e place, 3 points. 30 points derrière Mistral")
-    assert r["europe"].startswith("2e du tournoi des géants, 14 entreprises. 3 de moins que les États-Unis (17) et 10 de plus que la Chine (4). Mois gagnés : 2. Vos équipes : Mistral (1re), OVHcloud (7e) et Scaleway (7e).")
-    assert r["cles"] == ["z.ai", "camp:europe"]
-
-
-def test_les_equipes_d_un_mouvement():
-    from sonde.mercato import equipes_de
-    x = {"entreprise": "Qwant", "date": "2026-11", "pour": "Olala (OVHcloud, France)", "pour_fournisseurs": ["OVHcloud"],
-         "quitte": ["Mistral AI"], "pour_origine": "europe"}
-    assert equipes_de([x]) == ["mistral", "ovhcloud", "camp:europe"]
-    y = {"entreprise": "Revolut", "date": "2026-10", "pour": "GLM-5.3 (Z.ai, Chine)", "pour_fournisseurs": ["Z.ai"],
-         "quitte": ["Anthropic", "OpenAI"], "pour_origine": "chine"}
-    assert equipes_de([y]) == ["anthropic", "openai", "z.ai", "camp:chine", "camp:usa"]
-
-
-def test_le_site_garde_l_equipe_du_lecteur():
-    """api/abonner.js : une équipe connue est gardée, une inconnue refusée, null l'enlève."""
+def test_le_site_ne_garde_plus_d_equipe():
+    """« Mon équipe » retiré (25/12/2026) : api/abonner.js ne garde plus aucune équipe, même si un vieux téléphone en envoie une."""
     script = r"""
       const path = require("path");
       const dossier = path.join(process.argv[1], "iris", "api");
@@ -140,31 +111,14 @@ def test_le_site_garde_l_equipe_du_lecteur():
       const abo = { endpoint: "https://push.example/1", keys: { p256dh: "a", auth: "b" }, sujets: ["articles"] };
       (async () => {
         const vu = [];
-        await appel({ ...abo, equipe: "z.ai" }); vu.push(base[abo.endpoint].equipe);
-        await appel({ ...abo, equipe: "<script>" }); vu.push(base[abo.endpoint].equipe);
-        await appel({ ...abo }); vu.push(base[abo.endpoint].equipe);
+        await appel({ ...abo, equipe: "z.ai" }); vu.push(base[abo.endpoint].equipe || null);
+        await appel({ ...abo, equipe: "<script>" }); vu.push(base[abo.endpoint].equipe || null);
+        await appel({ ...abo }); vu.push(base[abo.endpoint].equipe || null);
         await appel({ ...abo, equipe: null }); vu.push(base[abo.endpoint].equipe || null);
-        await appel({ ...abo, equipe: "camp:europe" }); vu.push(base[abo.endpoint].equipe);
+        await appel({ ...abo, equipe: "camp:europe" }); vu.push(base[abo.endpoint].equipe || null);
         console.log(JSON.stringify(vu));
       })();
     """
     sortie = subprocess.run(["node", "-e", script, str(RACINE)], capture_output=True, text=True)
     assert sortie.returncode == 0, sortie.stderr[-800:]
-    assert json.loads(sortie.stdout) == ["z.ai", "z.ai", "z.ai", None, "camp:europe"]
-
-
-def test_la_ligne_favoris_de_l_a_la_une():
-    r = _node("""
-      const t = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).transferts;
-      const L = ligueMercato(t, new Date("2026-12-09T12:00"));
-      const nu = (h) => h.replace(/<sup>/g, "").replace(/<[^>]+>/g, " ").replace(/\\s+/g, " ").trim();
-      global.localStorage = { v: null, getItem() { return this.v; } };
-      const defaut = nu(rendreFavori(L));
-      localStorage.v = JSON.stringify({ genre: "f", nom: "Mistral" });
-      const mistral = nu(rendreFavori(L));
-      console.log(JSON.stringify({ defaut, mistral }));
-    """, str(RACINE / "iris" / "mercato.json"))
-    assert r["defaut"] == ("Team Europe Europe 14 – 17 États-Unis Chine 4 "
-                           "49 % vers des modèles américains Choisir mon équipe →")
-    assert r["mistral"].startswith("Mon équipe Mistral Europe 1re 33 pts · 21 d'avance sur Anthropic")
-    assert "Dernier transfert ✕ Qwant → OVHcloud" in r["mistral"] and r["mistral"].endswith("Voir la Ligue IA →")
+    assert json.loads(sortie.stdout) == [None, None, None, None, None]
