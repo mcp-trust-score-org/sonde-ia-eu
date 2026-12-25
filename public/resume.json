@@ -3,12 +3,12 @@
     {
       "modele": "gpt-oss-120b",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 84,
-      "disponibilite_pct": 88.1,
-      "ttft_p50_ms": 725,
-      "ttft_p95_ms": 1117,
-      "duree_p50_ms": 1766,
-      "jetons_par_s_median": 117.8,
+      "appels": 85,
+      "disponibilite_pct": 88.2,
+      "ttft_p50_ms": 723,
+      "ttft_p95_ms": 1114,
+      "duree_p50_ms": 1759,
+      "jetons_par_s_median": 118.5,
       "qualite_pct": 100.0,
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {
@@ -18,13 +18,13 @@
     {
       "modele": "llama-3.3-70b",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 83,
+      "appels": 84,
       "disponibilite_pct": 97.6,
-      "ttft_p50_ms": 764,
-      "ttft_p95_ms": 3126,
-      "duree_p50_ms": 977,
-      "jetons_par_s_median": 57.2,
-      "qualite_pct": 90.1,
+      "ttft_p50_ms": 758,
+      "ttft_p95_ms": 3079,
+      "duree_p50_ms": 978,
+      "jetons_par_s_median": 56.9,
+      "qualite_pct": 90.2,
       "cout_moyen_eur_par_1000_taches": null,
       "principales_erreurs": {
         "HTTP 504: ": 2
@@ -33,15 +33,17 @@
     {
       "modele": "mistral-small-3.2",
       "fournisseur": "ovhcloud (anonyme)",
-      "appels": 81,
-      "disponibilite_pct": 100.0,
+      "appels": 82,
+      "disponibilite_pct": 98.8,
       "ttft_p50_ms": 218,
       "ttft_p95_ms": 7405,
       "duree_p50_ms": 473,
       "jetons_par_s_median": 82.4,
       "qualite_pct": 76.5,
       "cout_moyen_eur_par_1000_taches": null,
-      "principales_erreurs": {}
+      "principales_erreurs": {
+        "HTTP 504: ": 1
+      }
     }
   ],
   "changements_catalogue": [],
@@ -53,8 +55,8 @@
   ],
   "incidents_catalogue": {},
   "periode_jours": 7,
-  "genere_le": "2026-12-25T20:22:18+00:00",
-  "total_mesures": 1200,
+  "genere_le": "2026-12-25T21:22:21+00:00",
+  "total_mesures": 1203,
   "premiere_mesure": "2026-11-26T02:49:49+00:00",
   "fournisseurs_mesures": [
     "ovhcloud"
