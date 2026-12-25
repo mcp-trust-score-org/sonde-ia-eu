@@ -105,35 +105,11 @@ def changement_podium(ancien: dict | None, nouveau: dict, jour: date) -> str | N
     return None
 
 
-# Le camp de chaque fournisseur (comme ORIGINE_FOURNISSEUR dans iris/main.js), pour « Mon équipe » en camp.
-ORIGINE_FOURNISSEUR = {
-    "Mistral": "europe", "OVHcloud": "europe", "Scaleway": "europe", "Aleph Alpha": "europe",
-    "Anthropic": "usa", "OpenAI": "usa", "Google": "usa", "Meta": "usa", "Microsoft": "usa", "Nvidia": "usa", "xAI": "usa",
-    "Amazon": "usa", "IBM": "usa", "Perplexity": "usa",
-    "Alibaba": "chine", "DeepSeek": "chine", "Moonshot": "chine", "Z.ai": "chine",
-}
-
-
-def equipes_de(ajouts: list[dict]) -> list[str]:
-    """Les équipes de la Ligue IA concernées par ces mouvements (Mon équipe) : les fournisseurs rejoints ou quittés,
-    en minuscules (« mistral », « z.ai »), et les camps (« camp:europe ») : celui du modèle choisi, ceux des fournisseurs quittés."""
-    noms, camps = set(), set()
-    for x in ajouts:
-        arrivees, departs = arrivees_ligue(x), _garde(x.get("quitte") or [])
-        noms.update(n.lower() for n in arrivees + departs)
-        if x.get("pour_origine") in ("usa", "europe", "chine"):
-            camps.add(x["pour_origine"])
-        camps.update(ORIGINE_FOURNISSEUR[n] for n in arrivees + departs if n in ORIGINE_FOURNISSEUR)
-    return sorted(noms) + sorted("camp:" + c for c in camps)
-
-
 def notification(ajouts: list[dict], ligue: str | None = None) -> dict | None:
     """La notification d'un ou plusieurs mouvements, avec la signature d'Iris « C'est signé ». `cle` et `type` servent
     à la file de validation (une même cle n'est jamais proposée deux fois). `ligue` : la phrase de changement_podium,
     ajoutée en tête du texte quand le haut du classement bouge."""
     n = _notification(ajouts)
-    if n:
-        n["equipes"] = equipes_de(ajouts)
     if n and ligue:
         n["texte"] = f"{ligue} {n['texte']}"
     return n
