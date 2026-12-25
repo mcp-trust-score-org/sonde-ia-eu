@@ -1,6 +1,76 @@
 {
  "une": [
   {
+   "id": "20261225-fuite-des-amendes-l-etat-pointe-un-prestataire-du-",
+   "rubrique": "une",
+   "date": "2026-12-25",
+   "tag": "Cybersécurité, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cyber.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Fuite des amendes : l'État pointe <mark>un prestataire</mark> du paiement en ligne",
+   "chapo": "Jeudi, veille de Noël, le paiement en ligne des amendes a été suspendu par précaution, après la diffusion revendiquée sur un forum pirate de plus de 2,7 millions de références d'amendes. Le ministère de l'Intérieur assure que son propre système n'est pas en cause : les données seraient hébergées chez un prestataire chargé du télépaiement. Un intermédiaire dont presque aucun usager n'avait entendu parler.",
+   "fait": [
+    "Un pirate a diffusé jeudi sur un forum cybercriminel une archive qu'il dit avoir tirée d'amendes.gouv.fr. Selon le site spécialisé FrenchBreaches, elle couvre plus de vingt ans d'infractions : numéros d'amende, montants, historiques de paiement et, pour plus d'un million de dossiers, un numéro de carte bancaire partiellement masqué. Aucun numéro complet n'a été repéré.",
+    "L'authenticité de chaque fichier n'est pas établie, mais le parquet de Paris a confirmé à Ouest-France la compromission de données de l'Antai, l'agence qui traite les infractions. Le nombre de personnes concernées reste inconnu : un même conducteur peut avoir reçu plusieurs amendes."
+   ],
+   "consequence": [
+    "Le ministère a suspendu le paiement en ligne « à titre conservatoire » et le site affichait jeudi soir une page de maintenance. Il affirme que rien ne prouve un accès non autorisé à son propre système d'information, et que les données en cause sont hébergées chez un prestataire de l'Antai chargé du télépaiement, sans le nommer. Une plainte va être déposée.",
+    "En attendant, l'État renvoie vers le chèque, le serveur vocal, les buralistes et les terminaux de la Française des Jeux. Quand le doute porte sur un sous-traitant que l'usager ne voit jamais, c'est tout le service en ligne qui s'arrête."
+   ],
+   "lien": [
+    "Une adresse en .gouv.fr inspire confiance, mais le paiement qu'elle propose peut passer par une autre entreprise, avec ses propres serveurs et ses propres failles. C'est ce que la directive européenne NIS2 demande de surveiller : la sécurité de la chaîne d'approvisionnement, prestataires compris. En cas de fuite, la première question devient vite : qui détenait vraiment les données ?",
+    "Dans l'entreprise, sait-on quels prestataires conservent les données de paiement des clients, et qui serait prévenu en premier en cas de fuite ?"
+   ],
+   "sources": [
+    {
+     "label": "franceinfo : le paiement en ligne des contraventions suspendu « à titre conservatoire », 24 décembre 2026",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html"
+    },
+    {
+     "label": "FrenchBreaches : l'analyse des données diffusées et la précision du ministère sur le prestataire",
+     "url": "https://frenchbreaches.com/alertes/amendes-gouv-fr-antai-piratage-fuite-donnees-contraventions-my1nmgwwq8p34lcet4"
+    },
+    {
+     "label": "Le Monde Informatique : un pirate revendique la fuite de 2,7 millions d'amendes",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
+    },
+    {
+     "label": "Ouest-France : le parquet de Paris confirme la compromission (en partie payant)",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/des-millions-de-contraventions-exposees-basee-a-rennes-lagence-nationale-qui-gere-les-amendes-victime-dune-cyberattaque-ecba1f9e-ffcf-11f1-83ca-55352d6cd7ec"
+    }
+   ],
+   "mini": {
+    "fait": "Le paiement en ligne des amendes est suspendu après la diffusion revendiquée de plus de 2,7 millions de références d'amendes.",
+    "consequence": "Le ministère de l'Intérieur dit que les données en cause sont hébergées chez un prestataire de l'Antai chargé du télépaiement.",
+    "dependance": "Un service public en ligne peut dépendre d'un sous-traitant invisible pour l'usager, et s'arrêter avec lui."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Notre sonde n'a pas mesuré cet événement"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-25T10:55:15+00:00"
+  },
+  {
    "id": "20261224-alerte-de-l-anssi-l-interieur-coupe-la-gestion-de-",
    "rubrique": "une",
    "date": "2026-12-24",
@@ -3634,5 +3704,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-24T17:18:51+00:00"
+ "mis_a_jour": "2026-12-25T10:55:15+00:00"
 }
