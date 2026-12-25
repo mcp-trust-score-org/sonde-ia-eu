@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-25T14:24:29+00:00",
- "phrase": "Temps calme sur les 4 fournisseurs.",
+ "genere_le": "2026-12-25T14:31:29+00:00",
+ "phrase": "Temps calme sur 3 fournisseurs, nuages sur IONOS.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -16,7 +16,7 @@
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
    "ttft_ms": 256,
-   "reference_ttft_ms": 246,
+   "reference_ttft_ms": 247,
    "lenteur": 1.04,
    "vigilance": "vert",
    "raison": null,
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-25T14:24:28+00:00",
+   "derniere_mesure": "2026-12-25T14:31:27+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-25T14:24:28+00:00",
+   "derniere_mesure": "2026-12-25T14:31:27+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -344,7 +344,7 @@
    ],
    "derniere_mesure": "2026-12-25T13:21:00+00:00",
    "modele_veille": "mistral-small-3.2",
-   "limites_de_debit_30j": 2049,
+   "limites_de_debit_30j": 2051,
    "acces_impossible": false,
    "derniere_erreur": "délai dépassé"
   },
@@ -356,15 +356,15 @@
    "categorie": "fournisseur",
    "offre": "porte",
    "source": "veille",
-   "etat": "soleil",
-   "ciel": "Soleil",
-   "libelle": "Tout va bien",
+   "etat": "eclaircie",
+   "ciel": "Éclaircies",
+   "libelle": "Ça marche, un peu lent",
    "taux_erreur": 0.0,
-   "ttft_ms": 616,
+   "ttft_ms": 650,
    "reference_ttft_ms": 448,
-   "lenteur": 1.37,
-   "vigilance": "vert",
-   "raison": null,
+   "lenteur": 1.45,
+   "vigilance": "jaune",
+   "raison": "Temps de réponse 1,4 fois plus long que d'habitude",
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 100.0,
@@ -441,7 +441,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-25T14:24:28+00:00",
+   "derniere_mesure": "2026-12-25T14:31:27+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
