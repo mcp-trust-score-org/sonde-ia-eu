@@ -1,6 +1,6 @@
 {
  "_regles": "Côté fournisseurs : ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises. Jamais un lancement de produit. Cinq étiquettes : prix, fin (fin de service), donnees, alliance, confiance. date = le jour où le changement s'applique (ou de l'annonce, pour une alliance). Source officielle ou média reconnu, vérifiée par la rédaction. Lu en direct par le site : pas de redéploiement.",
- "mis_a_jour": "2026-12-24",
+ "mis_a_jour": "2026-12-25",
  "annonces": [
   {
    "date": "2027-04-14",
@@ -63,6 +63,18 @@
    }
   },
   {
+   "date": "2027-01-15",
+   "etiquette": "fin",
+   "qui": "OpenAI",
+   "fait": "OpenAI cesse le 15 janvier 2027 le support officiel, sur les Mac à processeur Intel, de l'application de bureau ChatGPT, de Codex en ligne de commande et de l'extension Codex pour éditeurs de code, y compris dans les espaces Enterprise et Edu. Les installations ne seront pas désactivées, mais sans garantie de compatibilité ni de correctifs. L'ancienne application, ChatGPT Classic, doit être retirée le 30 janvier 2027 sur macOS et Windows.",
+   "pour": "Recenser les Mac Intel qui font tourner ChatGPT ou Codex, y compris les tâches automatiques : les mises à jour de Codex se vérifient à part. Sur ces machines, le navigateur reste la voie prise en charge pour les conversations.",
+   "source": {
+    "media": "OpenAI, centre d'aide : fin du support des Mac Intel",
+    "url": "https://help.openai.com/en/articles/20001756",
+    "date": "2026-12-18"
+   }
+  },
+  {
    "date": "2027-01-14",
    "etiquette": "fin",
    "qui": "OpenAI",
@@ -108,6 +120,18 @@
     "media": "OpenAI, page des arrêts de modèles",
     "url": "https://developers.openai.com/api/docs/deprecations",
     "date": "2026-10-01"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "etiquette": "donnees",
+   "qui": "Microsoft",
+   "fait": "Les utilisateurs de Copilot avec un compte personnel (Microsoft, Google ou Apple) doivent se connecter à la nouvelle application avant le 31 décembre 2026 pour garder leurs conversations et contenus « éligibles ». Ce qui n'est pas migré à cette date ne pourra plus l'être. Les comptes professionnels et scolaires ne voient surtout qu'un changement d'icône.",
+   "pour": "Des salariés utilisent parfois Copilot avec un compte personnel pour le travail : cet historique peut disparaître sans que l'entreprise le sache. Un rappel interne avant le 31 décembre, et une règle claire sur les comptes personnels.",
+   "source": {
+    "media": "Microsoft, page d'aide : les changements de l'application Copilot",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
+    "date": "2026-12-02"
    }
   },
   {
