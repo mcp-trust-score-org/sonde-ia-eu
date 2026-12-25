@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-24 à 21:23 UTC.
+Dernier passage : 2026-12-25 à 06:23 UTC.
 
 ## Côté fournisseurs : à valider
 
@@ -23,19 +23,11 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
 15. 2026-12-22 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
    ↳ nouveau sur la page : « Meetings »
    ↳ déjà dans Côté fournisseurs : OpenAI (2027-02-10). Vérifier s'il y a du nouveau.
-16. 2026-12-19 · **fin de service** · Microsoft · Microsoft Azure · retraits de modèles : [Microsoft Azure · retraits de modèles : la page a changé](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule)
-   ↳ nouveau sur la page : « Global and Data Zone: gpt-6-luna (2026-09-22) »
-   ↳ nouveau sur la page : « Regional: gpt-5-mini (2025-08-07) »
-   ↳ nouveau sur la page : « Regional: gpt-5.1 (2025-11-13) »
-   ↳ nouveau sur la page : « 3 The April 14, 2027 retirement covers all active customer-facing base-model inference offers for these four versions in all applicable Azure public cloud regions. Already-retired Regional Standard deployments remain ret »
-   ↳ nouveau sur la page : « If you selected Auto-update to default , Azure automatically upgrades your deployment when the listed replacement becomes the default for your deployment type. For provisioned deployments, migrate to the listed replaceme »
-   ↳ nouveau sur la page : « 2026-12-16 »
-   ↳ déjà dans Côté fournisseurs : Microsoft (2027-04-14). Vérifier s'il y a du nouveau.
-17. 2026-12-24 · **fin de service** · OpenAI · Le Monde Informatique : [OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel](https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel)
+16. 2026-12-24 · **fin de service** · OpenAI · Le Monde Informatique : [OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel](https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel)
    ↳ déjà dans Côté fournisseurs : OpenAI (2027-02-10). Vérifier s'il y a du nouveau.
-18. 2026-12-21 · **prix** · OpenAI · Journal du Net (IA) : [OpenAI invente l'abonnement qu'il vaut mieux ne pas utiliser](https://www.journaldunet.com/intelligence-artificielle/1560759-openai-invente-l-abonnement-qu-il-vaut-mieux-ne-pas-utiliser/)
+17. 2026-12-21 · **prix** · OpenAI · Journal du Net (IA) : [OpenAI invente l'abonnement qu'il vaut mieux ne pas utiliser](https://www.journaldunet.com/intelligence-artificielle/1560759-openai-invente-l-abonnement-qu-il-vaut-mieux-ne-pas-utiliser/)
    ↳ déjà dans Côté fournisseurs : OpenAI (2026-12-01). Vérifier s'il y a du nouveau.
-19. 2026-12-24 · **alliance** · Cohere, Aleph Alpha · Le Monde Informatique : [Cohere finalise sa fusion avec l'allemand Aleph Alpha](https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha)
+18. 2026-12-24 · **alliance** · Cohere, Aleph Alpha · Le Monde Informatique : [Cohere finalise sa fusion avec l'allemand Aleph Alpha](https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha)
    ↳ déjà dans Côté fournisseurs : Cohere, Aleph Alpha (2026-12-23). Vérifier s'il y a du nouveau.
 
 _Pages officielles non lues : Google Gemini · journal des modifications (page vide pour un robot (contenu chargé par JavaScript ?))._
