@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-26T19:24:26+00:00",
- "phrase": "Temps calme sur les 4 fournisseurs.",
+ "genere_le": "2026-12-26T19:31:21+00:00",
+ "phrase": "Temps calme sur 3 fournisseurs, nuages sur OVHcloud.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -15,9 +15,9 @@
    "ciel": "Soleil",
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
-   "ttft_ms": 280,
+   "ttft_ms": 275,
    "reference_ttft_ms": 248,
-   "lenteur": 1.13,
+   "lenteur": 1.11,
    "vigilance": "vert",
    "raison": null,
    "panne_en_cours": null,
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-26T19:24:25+00:00",
+   "derniere_mesure": "2026-12-26T19:31:19+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -115,7 +115,7 @@
    "libelle": "Tout va bien",
    "taux_erreur": 0.0,
    "ttft_ms": 599,
-   "reference_ttft_ms": 581,
+   "reference_ttft_ms": 582,
    "lenteur": 1.03,
    "vigilance": "vert",
    "raison": null,
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-26T19:24:25+00:00",
+   "derniere_mesure": "2026-12-26T19:31:19+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -208,21 +208,21 @@
    "pays": "FR",
    "categorie": "fournisseur",
    "offre": "anonyme",
-   "source": "horaire",
-   "etat": "soleil",
-   "ciel": "Soleil",
-   "libelle": "Tout va bien",
+   "source": "veille",
+   "etat": "eclaircie",
+   "ciel": "Éclaircies",
+   "libelle": "Ça marche, un peu lent",
    "taux_erreur": 0.0,
-   "ttft_ms": 649,
-   "reference_ttft_ms": 828,
-   "lenteur": 0.78,
-   "vigilance": "vert",
-   "raison": null,
+   "ttft_ms": 1267,
+   "reference_ttft_ms": 842,
+   "lenteur": 1.51,
+   "vigilance": "jaune",
+   "raison": "Temps de réponse 1,5 fois plus long que d'habitude",
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 100.0,
     "7j": 97.647,
-    "30j": 98.494
+    "30j": 98.495
    },
    "incidents_30j": [
     {
@@ -318,9 +318,9 @@
     },
     {
      "heure": "2026-12-26T19:00+00:00",
-     "etat": "inconnu",
-     "ttft_ms": null,
-     "taux_erreur": null,
+     "etat": "eclaircie",
+     "ttft_ms": 1267,
+     "taux_erreur": 0.0,
      "nature": "mesure"
     },
     {
@@ -342,9 +342,9 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-26T15:51:03+00:00",
+   "derniere_mesure": "2026-12-26T19:31:19+00:00",
    "modele_veille": "mistral-small-3.2",
-   "limites_de_debit_30j": 2241,
+   "limites_de_debit_30j": 2242,
    "acces_impossible": false,
    "derniere_erreur": "délai dépassé"
   },
@@ -441,7 +441,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-26T19:24:25+00:00",
+   "derniere_mesure": "2026-12-26T19:31:19+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
