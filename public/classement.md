@@ -20,7 +20,7 @@ Erreurs : ovhcloud (anonyme) – HTTP 504:  (2)
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 83 | 98.8 % | 219 ms / 7137 ms | 482 ms | 80.6 | 76.8 % | – |
+| 1 | ovhcloud (anonyme) | 84 | 98.8 % | 219 ms / 6868 ms | 490 ms | 78.7 | 75.9 % | – |
 
 Erreurs : ovhcloud (anonyme) – HTTP 504:  (1)
 
