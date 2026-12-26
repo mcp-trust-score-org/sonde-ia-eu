@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T19:22:18+00:00",
+ "genere_le": "2026-12-26T20:22:13+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,7 +16,8 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "ok"
+   "etat": "erreur",
+   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
   }
  },
  "dependances": {
@@ -133,25 +134,10 @@
    "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g"
   },
   {
-   "titre": "Cloudflare : Network Performance Issues in São Paulo, Brazil",
-   "debut": "2026-12-19T19:35+00:00",
-   "raison": "localisé hors de nos zones",
-   "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c"
-  },
-  {
    "titre": "Cloudflare : Elevated R2 error rates in Europe",
    "debut": "2026-12-21T18:12+00:00",
    "raison": "service non utilisé par nos fournisseurs",
    "url": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m"
   }
- ],
- "tri_presse": {
-  "articles": 1,
-  "sans_acteur": 1,
-  "sans_incident": 0,
-  "hors_sujet": 0,
-  "doublons": 0,
-  "retenus": 0,
-  "erreurs": []
- }
+ ]
 }
