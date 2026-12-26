@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-26T22:24:21Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-26T22:11:00Z
+Généré le 2026-12-26T23:22:51Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-26T23:11:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -19,7 +19,7 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 
 ### Cloudflare : Dashboard unavailable for some users — Mistral
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 4
+- Mesures dans la fenêtre : 9
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Cloudflare : Increased HTTP 522 Errors in Frankfurt, Germany — Mistral
