@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T21:22:14+00:00",
+ "genere_le": "2026-12-26T22:22:15+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -26,6 +26,26 @@
   ]
  },
  "evenements": [
+  {
+   "id": "cloudflare-51k7cxbjprwx",
+   "titre": "Cloudflare : Dashboard unavailable for some users",
+   "type": "incident_amont",
+   "debut": "2026-12-26T21:54+00:00",
+   "fin": null,
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx",
+     "titre": "Dashboard unavailable for some users"
+    }
+   ],
+   "source_auto": "cloudflare",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
+  },
   {
    "id": "cloudflare-dhbos9v47xo3",
    "titre": "Cloudflare : Increased HTTP 522 Errors in Frankfurt, Germany",
