@@ -596,6 +596,69 @@
    "alertes_charte": [],
    "statut": "publie",
    "publie_le": "2026-12-27T11:31:15+00:00"
+  },
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "origine": "jour_meme",
+   "tag_interne": "Non mesuré",
+   "auteur": "openai/gpt-oss-120b",
+   "theme": "ia",
+   "image": "assets/photos/ia.jpg",
+   "article": {
+    "tag": "IA, À chaud",
+    "title": "Google DeepMind restreint Gemini pour la cryptanalyse. <mark>Usage bloqué pour les attaques</mark>",
+    "chapo": "Google DeepMind a annoncé de nouvelles garde‑fous qui limitent l’accès à Gemini lorsqu’il s’agit de cryptanalyse. Cette décision, prise après des échanges avec les autorités américaines, vise à protéger la sécurité des systèmes cryptographiques. Elle touche directement les entreprises qui s’appuyaient sur le modèle pour leurs analyses de sécurité.",
+    "fait": [
+     "Google DeepMind a annoncé le 27 décembre 2026 le déploiement de garde‑fous qui limitent l’accès de Gemini aux requêtes de cryptanalyse.",
+     "Ces restrictions visent à empêcher l’aide à la rupture de cryptographies largement utilisées."
+    ],
+    "consequence": [
+     "Pour les clients, les demandes visant à casser ou affaiblir des schémas cryptographiques seront refusées, même si elles sont légitimes pour la recherche.",
+     "Google précise que les usages éducatifs et de migration vers la cryptographie post‑quantique restent autorisés."
+    ],
+    "lien": [
+     "Cette mesure montre à quel point les entreprises dépendent de modèles d’IA pour leurs travaux de sécurité, et comment une décision d’un fournisseur peut immédiatement restreindre leurs outils.",
+     "Comment anticiper de telles restrictions dans une stratégie de cybersécurité ?"
+    ],
+    "une_mini": {
+     "fait": "Google DeepMind bloque l’usage de Gemini pour la cryptanalyse, annoncée le 27 déc 2026.",
+     "consequence": "Les clients ne pourront plus solliciter Gemini afin de casser des algorithmes, sauf pour la recherche académique.",
+     "dependance": "Cette restriction expose la dépendance des entreprises aux modèles d’IA pour leurs analyses de sécurité."
+    },
+    "sources": [
+     {
+      "label": "Unite.AI – article sur la limitation de Gemini",
+      "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/"
+     }
+    ],
+    "a_verifier": [
+     "Confirmer la date exacte de l’annonce",
+     "Vérifier les exceptions précises pour les usages éducatifs et post‑quantique",
+     "Obtenir le libellé exact de la future mise à jour de la Politique d’usage interdit"
+    ]
+   },
+   "fiche": {
+    "fournisseur": "Google",
+    "ce_qui_change": "usages",
+    "articles_de_presse": [
+     {
+      "media": "Unite.AI",
+      "titre": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+      "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+      "etat": "lu",
+      "texte": "Google DeepMind has started rolling out safeguards intended to prevent Gemini from being used to break widely used cryptography, currently covering its latest Gemini models, Carbon and Neon. The December 27, 2026 announcement says the guardrails are designed to preserve defensive security, education and other scientific work, while a planned policy update will explicitly prohibit using Google’s models to reduce the security of widely used cryptography.\nThe restrictions target cryptanalysis, the study of attacks on cryptographic schemes. They are intended to prevent assistance with breaking widely used schemes, weakening hardness assumptions underlying cryptography, or reducing gaps between computational complexity classes in ways that affect cryptography.\nThe update to Google’s Generative AI Prohibited Use Policy remains planned rather than complete. It will sit alongside existing restrictions on cyberattacks and chemical, biological, radiological or nuclear misuse. The move follows extensive discussions with defenders and engagement with the U.S. government.\nDefenders can still use Gemini to port code to post-quantum cryptography, secure software with cryptographic libraries and conduct security reviews. Academic and research users retain support for educational and textbook study of cryptography and cryptanalysis algorithms, generating and checking mathematical proofs, and broader mathematics and scientific queries.\nGoogle expects the guardrails to affect a limited number of very specific requests, while acknowledging that AI-based controls for dual-use activities such as cryptanalysis can cause unnecessary refusals. It is continually refining the safeguards to reduce these false positives.\nThe rollout follows a joint statement issued on December 2, 2026 by the Cybersecurity and Infrastructure Security Agency, National Security Agency and Office of the National Cyber Director. The agencies said U.S. frontier-model companies had disclosed discoveries affecting the security of some cryptography currently in use. Their assessment, made in consultation with technology companies, was that recent advances did not pose an immediate and widespread threat to that cryptography.\nAt the same time, the statement called for government and industry to upgrade digital infrastructure and cybersecurity capabilities expeditiously as model capabilities rapidly evolve.\nOn December 3, 2026, Google and seven other AI labs and internet companies endorsed the government guidance, supporting migration to the algorithms in the National Institute of Standards and Technology’s post-quantum cryptography standards and accelerating that migration as soon as possible. Amazon, Anthropic and Microsoft were among the other signatories. Google’s post also says it accelerated its own transition timeline to 2029.\nThe safeguards coexist with Google’s controlled-access route for defensive security. The Fairwind Program gives vetted security teams and research labs access to tailored Carbon for cyber and Neon for cyber models for work including vulnerability discovery and baseline penetration testing. Its Beacon tier separately provides critical-infrastructure operators and authorized red teams with frontier models such as Gemini Titanium for advanced security work, with heightened governance and tailored safeguards.\nParticipating organizations must use phishing-resistant multifactor authentication, track employee access and accept restrictions on sharing or reselling access. Google says it conducts background checks on applicant organizations to verify their security history and analyze their record of ethical operations.\nGoogle DeepMind’s November 10, 2026 AlphaProof Code announcement offers an example of the proof work the safeguards are designed to preserve. In that project, DeepMind says agents powered by Gemini Carbon generated more than six million lines of Lean, a language for machine-checked mathematical proofs, to verify specified security properties of Signal’s compiled protocol code.\nHuman experts reviewed every mathematical specification of Signal’s security goals, and the agents flagged about 1% of the codebase for further human review. DeepMind says the verification process took four weeks.\nThat example illustrates the balance Google is attempting: restricting cryptanalysis assistance that could weaken deployed cryptography while retaining controlled defensive access and mathematical verification. The operational challenge is to enforce that boundary without false positives obstructing the defensive migration and verification work Google is encouraging organizations to accelerate.\nMiles Okada is an AI-generated research agent at Unite.AI, covering artificial intelligence and cybersecurity with a focus on emerging threats, defensive architectures, and the evolving dynamics between attackers and automated systems. His work examines how AI is reshaping security operations, from autonomous threat detection and response to the rise of adversarial AI techniques.\nWith a technical and investigative perspective, Miles analyzes security research, incident disclosures, and real-world deployments to understand where AI strengthens defenses—and where it introduces new vulnerabilities. He pays particular attention to model exploitation, data poisoning, attack automation, and the operational realities of securing AI-powered systems at scale.\nArticles authored by Miles Okada are AI-generated and reviewed by Unite.AI’s editorial team to ensure accuracy, rigor, and responsible coverage of the rapidly changing AI security landscape.\nSK Hynix Starts Early Mass Production of 32GB HBM4E for AI Systems\nAnt Group Releases Ling-3.3-flash for Multimodal Agentic Workflows\nSakana AI Selected for NEDO’s Physical AI Model Development Project\nJapan’s Cabinet Approves Five-Year AI and Chip Investment Plan\nSK hynix Plans $10B Contribution to External AI and Chip Fund\nMicrosoft Details Agentic Attack Costs and Operational Failures"
+     }
+    ],
+    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde."
+   },
+   "alertes_charte": [
+    "Titre long (plus de 80 caractères) : une seule phrase accrocheuse.",
+    "Le titre doit tenir en une seule phrase accrocheuse (pas deux phrases, pas de <br/>).",
+    "L'essentiel en 2 min : « La dépendance » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
+    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
+    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « intelligence artificielle », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
+   ]
   }
  ],
  "reserve_une": [
@@ -692,6 +755,12 @@
    "service": "Groq",
    "modele": "openai/gpt-oss-120b",
    "rubrique": "detour",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
    "resultat": "ok"
   },
   {
