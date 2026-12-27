@@ -441,8 +441,8 @@ function renderArticle(id) {
 
 /* ---------- Le dessous : le cercle jaune devient une loupe ----------
    dessous.json (facultatif) donne, pour un article : ce qu'on voit, ce qu'il y a dessous, et l'image cachée.
-   La surface est l'image de l'article en noir et blanc ; le cercle révèle l'image du dessous, posée au
-   même cadrage, en dessous de la surface. Il s'ouvre quand l'image arrive à l'écran, suit la souris, s'ouvre au toucher. */
+   La surface est l'image de l'article, telle quelle ; le cercle révèle l'image du dessous, posée au
+   même cadrage, en dessous de la surface. Il s'ouvre quand l'image arrive à l'écran, suit la souris, et se fait glisser au doigt. */
 let DESSOUS = {};
 const att = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 function loupeHtml(a, ds) {
@@ -459,22 +459,53 @@ function loupeHtml(a, ds) {
 function armerLoupe(racine) {
   const el = racine && racine.querySelector(".ds-loupe");
   if (!el) return;
-  const x0 = el.dataset.x, y0 = el.dataset.y;
-  let ouvert = false;
+  const x0 = +el.dataset.x, y0 = +el.dataset.y;
+  let ouvert = false, r = 0, cx = x0, cy = y0, image = 0, glisse = false, bouge = false;
   const rayon = () => { const b = el.getBoundingClientRect(); return Math.round(Math.min(b.height * 0.4, b.width * 0.22)); };
-  const placer = (x, y) => { el.style.setProperty("--x", x + "%"); el.style.setProperty("--y", y + "%"); };
+  const borne = (v) => Math.max(0, Math.min(100, v));
+  // Une seule mise à jour par image affichée : le rond suit le doigt sans à-coups.
+  const placer = (x, y) => {
+    cx = borne(x); cy = borne(y);
+    if (image) return;
+    image = requestAnimationFrame(() => { image = 0; el.style.setProperty("--x", cx.toFixed(1) + "%"); el.style.setProperty("--y", cy.toFixed(1) + "%"); });
+  };
   const ouvrir = (o) => {
-    ouvert = o;
+    ouvert = o; r = o ? rayon() : 0;
     el.classList.add("anim"); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove("anim"), 600);
     el.classList.toggle("ouvert", o);
-    el.style.setProperty("--r", o ? rayon() + "px" : "0px");
+    el.style.setProperty("--r", r + "px");
   };
-  const ici = (e) => { const b = el.getBoundingClientRect(); placer(((e.clientX - b.left) / b.width * 100).toFixed(1), ((e.clientY - b.top) / b.height * 100).toFixed(1)); };
-  el.addEventListener("pointermove", (e) => { if (e.pointerType !== "mouse") return; ici(e); if (!ouvert) ouvrir(true); });
+  const versPct = (X, Y) => { const b = el.getBoundingClientRect(); return [(X - b.left) / b.width * 100, (Y - b.top) / b.height * 100]; };
+  const dansLeRond = (X, Y) => {
+    if (!ouvert) return false;
+    const b = el.getBoundingClientRect();
+    return Math.hypot(X - (b.left + b.width * cx / 100), Y - (b.top + b.height * cy / 100)) <= r * 1.2;
+  };
+  // Souris : le rond suit le pointeur.
+  el.addEventListener("pointermove", (e) => { if (e.pointerType !== "mouse") return; placer(...versPct(e.clientX, e.clientY)); if (!ouvert) ouvrir(true); });
   el.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") placer(x0, y0); });
-  el.addEventListener("pointerup", (e) => { if (e.pointerType === "mouse") return; if (ouvert) ouvrir(false); else { ici(e); ouvrir(true); } });
+  // Doigt : posé sur le rond, on le fait glisser (la page ne défile pas) ; ailleurs, la page défile normalement.
+  el.addEventListener("touchstart", (e) => {
+    if (e.touches.length !== 1) { glisse = false; return; }
+    const t = e.touches[0]; bouge = false;
+    glisse = dansLeRond(t.clientX, t.clientY);
+  }, { passive: true });
+  el.addEventListener("touchmove", (e) => {
+    if (!glisse || e.touches.length !== 1) return;
+    e.preventDefault(); bouge = true;
+    const t = e.touches[0]; placer(...versPct(t.clientX, t.clientY));
+  }, { passive: false });
+  el.addEventListener("touchend", () => { glisse = false; }, { passive: true });
+  el.addEventListener("touchcancel", () => { glisse = false; }, { passive: true });
+  // Toucher sans glisser : le rond s'ouvre (ou vient) à cet endroit.
+  el.addEventListener("pointerup", (e) => {
+    if (e.pointerType === "mouse" || bouge) { bouge = false; return; }
+    if (dansLeRond(e.clientX, e.clientY)) return;
+    placer(...versPct(e.clientX, e.clientY));
+    if (!ouvert) ouvrir(true);
+  });
   el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); placer(x0, y0); ouvrir(!ouvert); } });
-  window.addEventListener("resize", () => { if (ouvert) el.style.setProperty("--r", rayon() + "px"); });
+  window.addEventListener("resize", () => { if (ouvert) { r = rayon(); el.style.setProperty("--r", r + "px"); } });
   if ("IntersectionObserver" in window) {
     const vu = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { setTimeout(() => ouvrir(true), 300); vu.disconnect(); } }), { threshold: 0.5 });
     vu.observe(el);
