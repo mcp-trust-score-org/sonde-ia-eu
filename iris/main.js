@@ -1905,11 +1905,26 @@ function futurAfficher() {
     </div>
     ${liste.length ? `<section class="fu-autres">
       <div class="fu-autres-tete"><h2 class="fu-h2">Autres futurs à explorer</h2>
-        <label class="pa-tri">Trier : <select data-fu-tri><option value="recent"${FUTUR_TRI === "recent" ? " selected" : ""}>Les plus récents</option><option value="ancien"${FUTUR_TRI === "ancien" ? " selected" : ""}>Les plus anciens</option></select></label></div>
-      <div class="fu-grille">${liste.map(futurCarte).join("")}</div>
+        <div class="pa-liste-outils"><label class="pa-tri">Trier : <select data-fu-tri><option value="recent"${FUTUR_TRI === "recent" ? " selected" : ""}>Les plus récents</option><option value="ancien"${FUTUR_TRI === "ancien" ? " selected" : ""}>Les plus anciens</option></select></label>
+        ${liste.length > 3 ? `<span class="pa-fleches"><button type="button" class="pa-fleche" data-fu-defile="-1" aria-label="Futurs précédents" disabled>←</button><button type="button" class="pa-fleche" data-fu-defile="1" aria-label="Futurs suivants">→</button></span>` : ""}</div></div>
+      <div class="fu-grille fu-carrousel" tabindex="0" aria-label="Autres futurs, à faire défiler">${liste.map(futurCarte).join("")}</div>
     </section>` : ""}`;
 }
 document.addEventListener("change", (ev) => { if (ev.target.matches("[data-fu-tri]")) { FUTUR_TRI = ev.target.value; futurAfficher(); } });
+// Les autres futurs : un carrousel de 3 cartes, avec des flèches (comme les histoires à écouter).
+document.addEventListener("click", (ev) => {
+  const fleche = ev.target.closest("[data-fu-defile]");
+  if (!fleche) return;
+  const car = document.querySelector("#futur-page .fu-carrousel"), carte = car && car.querySelector(".fu-carte");
+  if (car && carte) car.scrollBy({ left: Number(fleche.dataset.fuDefile) * (carte.getBoundingClientRect().width + 18), behavior: "smooth" });
+});
+document.addEventListener("scroll", (ev) => {
+  const car = ev.target;
+  if (!car.classList || !car.classList.contains("fu-carrousel")) return;
+  const [g, d] = document.querySelectorAll("#futur-page [data-fu-defile]");
+  if (g) g.disabled = car.scrollLeft < 4;
+  if (d) d.disabled = car.scrollLeft + car.clientWidth > car.scrollWidth - 4;
+}, true);
 
 // Les thèmes d'IRIS (iris/themes.json) : le nom court s'affiche dans l'étiquette du « Et si… ? ».
 var THEMES_IRIS = [];
@@ -2534,15 +2549,18 @@ function remplirFilDirect(place, mercato) {
   pret.then((pub) => {
     if (!pub) { place.innerHTML = ""; return; }
     const sans = (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    // Seulement les nouvelles d'hier et d'aujourd'hui (heure de l'appareil).
+    const auj = new Date().toDateString(), hier = new Date(Date.now() - 864e5).toDateString();
+    const recent = (q) => { const d = new Date(q); return !isNaN(d) && (d.toDateString() === auj || d.toDateString() === hier); };
     const items = [
       ...(pub.une || []).map((a) => ({ q: a.publie_le, rub: "À la une", t: sans(a.title), l: `#article-${a.id}` })),
       ...(pub.tous_connectes || []).map((a) => ({ q: a.publie_le, rub: "Tous connectés", t: sans(a.title), l: `#article-${a.id}` })),
       ...(pub.detour || []).map((a) => ({ q: a.publie_le, rub: "Le Détour" + (a.source ? " · " + a.source : ""), t: sans(a.title), l: "#detour" })),
-    ].filter((x) => x.q && x.t).sort((a, b) => String(b.q).localeCompare(String(a.q))).slice(0, 8);
-    const m = ((mercato && mercato.transferts) || [])[0];
-    if (m && m.entreprise && m.pour) items.push({ q: "", rub: "Mercato", t: `${m.entreprise} choisit ${m.pour.replace(/\s*\(.*$/, "")}`, l: "#fournisseurs" });
+    ].filter((x) => x.q && x.t && recent(x.q)).sort((a, b) => String(b.q).localeCompare(String(a.q))).slice(0, 16);
+    // Le mercato n'entre que s'il est daté au jour près, d'hier ou d'aujourd'hui.
+    const m = ((mercato && mercato.transferts) || []).find((t) => t && /^\d{4}-\d{2}-\d{2}/.test(t.date || "") && recent(t.date));
+    if (m && m.entreprise && m.pour) items.push({ q: m.date, rub: "Mercato", t: `${m.entreprise} choisit ${m.pour.replace(/\s*\(.*$/, "")}`, l: "#fournisseurs" });
     if (!items.length) { place.innerHTML = ""; return; }
-    const auj = new Date().toDateString(), hier = new Date(Date.now() - 864e5).toDateString();
     const quand = (q) => {
       if (!q) return "";
       const d = new Date(q);
