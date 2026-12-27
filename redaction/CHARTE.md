@@ -84,6 +84,10 @@ Chaque article d'À la une et de Tous connectés a un résumé en trois lignes (
 - **tient en une phrase**, 140 caractères au plus ;
 - **dit la même chose que l'article**, sans chiffre ou fait qui n'y serait pas.
 
+### Le dessous (la loupe sur la photo)
+
+Chaque article a aussi un **dessous** : ce que l'actualité cache. Le rond jaune s'ouvre sur la photo et révèle un objet (une clé de la liste du format, jamais un autre), avec une **phrase-choc** au tutoiement : un contraste, un chiffre ou un nom tiré de l'article. Fort, mais vrai : rien que l'article et ses sources ne prouvent. Exemple : « Tu as payé le jeu. Il ne démarre pas sans la permission de Microsoft. »
+
 ### Les images
 
 Elles viennent de la banque de photos par catégorie (`iris/assets/photos/`) : les mains pour l'IA et le logiciel, la borne d'arcade pour les jeux vidéo, l'antenne pour le réseau, le nuage pour le cloud et le bilan, les bureaux pour le travail, le quantique pour la science, etc. Chaque contenu a un thème (`iris/themes.json`). Jamais de logo, de produit de marque ni de personnage connu.
