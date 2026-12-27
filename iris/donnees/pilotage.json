@@ -1,37 +1,7 @@
 {
- "genere_le": "2026-12-27T22:51:17+00:00",
+ "genere_le": "2026-12-27T23:01:34+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
-  {
-   "date": "2026-12-14",
-   "aujourdhui": false,
-   "redaction_lancee": true,
-   "lignes": [
-    {
-     "rubrique": "une",
-     "nom": "À la une",
-     "quoi": "Bilan de la semaine",
-     "optionnel": false,
-     "etat": "publié",
-     "titre": "L'IA fissure le chiffrement : la finance doit changer de serrures"
-    },
-    {
-     "rubrique": "tous_connectes",
-     "nom": "Tous connectés",
-     "quoi": "Sujet du jour + réflexe de la semaine",
-     "optionnel": false,
-     "etat": "publié",
-     "titre": "Siri parle français, sauf aux Français"
-    },
-    {
-     "rubrique": "detour",
-     "nom": "Le Détour",
-     "quoi": "Sélection de liens",
-     "optionnel": false,
-     "etat": "aucun brouillon"
-    }
-   ]
-  },
   {
    "date": "2026-12-15",
    "aujourdhui": false,
@@ -408,7 +378,7 @@
   },
   {
    "date": "2026-12-27",
-   "aujourdhui": true,
+   "aujourdhui": false,
    "redaction_lancee": true,
    "lignes": [
     {
@@ -446,7 +416,7 @@
   },
   {
    "date": "2026-12-28",
-   "aujourdhui": false,
+   "aujourdhui": true,
    "redaction_lancee": false,
    "lignes": [
     {
@@ -454,21 +424,21 @@
      "nom": "À la une",
      "quoi": "Bilan de la semaine",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour + réflexe de la semaine",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     },
     {
      "rubrique": "detour",
      "nom": "Le Détour",
      "quoi": "Sélection de liens",
      "optionnel": false,
-     "etat": "à venir"
+     "etat": "rédaction pas lancée"
     }
    ]
   },
@@ -611,11 +581,46 @@
      "etat": "à venir"
     }
    ]
+  },
+  {
+   "date": "2027-01-03",
+   "aujourdhui": false,
+   "redaction_lancee": false,
+   "lignes": [
+    {
+     "rubrique": "une",
+     "nom": "À la une",
+     "quoi": "À chaud, s'il y a un incident",
+     "optionnel": true,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "tous_connectes",
+     "nom": "Tous connectés",
+     "quoi": "Sujet du jour",
+     "optionnel": false,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "detour",
+     "nom": "Le Détour",
+     "quoi": "Sélection de liens",
+     "optionnel": false,
+     "etat": "à venir"
+    },
+    {
+     "rubrique": "meteo_semaine",
+     "nom": "La météo (Le Récit de la semaine)",
+     "quoi": "Météo de la semaine (brouillon du dimanche : relire, puis Publier un brouillon → La météo de la semaine)",
+     "optionnel": false,
+     "etat": "à venir"
+    }
+   ]
   }
  ],
  "sonde": {
   "veille": {
-   "derniere": "2026-12-27T22:51+00:00",
+   "derniere": "2026-12-27T23:01+00:00",
    "etat": "ok",
    "prevue": "toutes les 10 minutes"
   },
@@ -625,13 +630,6 @@
    "prevue": "toutes les heures"
   },
   "jours": [
-   {
-    "date": "2026-12-21",
-    "veille": 168,
-    "veille_prevue": 144,
-    "mesures": 24,
-    "mesures_prevues": 24
-   },
    {
     "date": "2026-12-22",
     "veille": 167,
@@ -673,12 +671,19 @@
     "veille_prevue": 144,
     "mesures": 24,
     "mesures_prevues": 24
+   },
+   {
+    "date": "2026-12-28",
+    "veille": 1,
+    "veille_prevue": 144,
+    "mesures": 0,
+    "mesures_prevues": 24
    }
   ],
   "interruptions": []
  },
  "site": {
-  "donnees_meteo": "2026-12-27T22:51:13+00:00",
+  "donnees_meteo": "2026-12-27T23:01:31+00:00",
   "articles_mis_a_jour": "2026-12-27T17:29:29+00:00",
   "derniers": {
    "une": {
