@@ -441,8 +441,8 @@ function renderArticle(id) {
 
 /* ---------- Le dessous : le cercle jaune devient une loupe ----------
    dessous.json (facultatif) donne, pour un article : ce qu'on voit, ce qu'il y a dessous, et l'image cachée.
-   La surface est l'image de l'article en noir et blanc ; le cercle révèle l'image du dessous, centrée sur son
-   sujet (fx, fy en % de l'image). Il s'ouvre quand l'image arrive à l'écran, suit la souris, s'ouvre au toucher. */
+   La surface est l'image de l'article en noir et blanc ; le cercle révèle l'image du dessous, posée au
+   même cadrage, en dessous de la surface. Il s'ouvre quand l'image arrive à l'écran, suit la souris, s'ouvre au toucher. */
 let DESSOUS = {};
 const att = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 function loupeHtml(a, ds) {
@@ -451,7 +451,7 @@ function loupeHtml(a, ds) {
   return `<figure class="ds-loupe" tabindex="0" data-x="${x}" data-y="${y}" style="--x:${x}%;--y:${y}%;--r:0px"
       aria-label="${att("Image de l'article. Dans la loupe, ce qu'il y a dessous : " + (ds.loupe || ds.dessous))}">
       <div class="lp-surf" style="background-image:url('${att(a.img)}')"></div>
-      <div class="lp-dess"><div style="background-image:url('${att(ds.img)}');--fx:${n(ds.fx, 50)};--fy:${n(ds.fy, 50)}"></div></div>
+      <div class="lp-dess"><div style="background-image:url('${att(ds.img)}')"></div></div>
       <span class="lp-anneau" aria-hidden="true"></span>
       <figcaption class="lp-etiq"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe || ""}</span></figcaption>
     </figure>`;

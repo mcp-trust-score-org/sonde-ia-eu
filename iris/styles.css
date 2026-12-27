@@ -2668,8 +2668,7 @@ button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
 .ds-loupe { position: relative; margin: 30px 0 10px; aspect-ratio: 16 / 7; border-radius: 12px; overflow: hidden; background: #0A0A0A; cursor: crosshair; touch-action: pan-y; }
 .ds-loupe .lp-surf { position: absolute; inset: 0; background-size: cover; background-position: center; filter: grayscale(1) contrast(1.05) brightness(.8); }
 .ds-loupe .lp-dess { position: absolute; inset: 0; clip-path: circle(var(--r) at var(--x) var(--y)); background: #0A0A0A; }
-.ds-loupe .lp-dess > div { position: absolute; left: var(--x); top: var(--y); width: 70%; aspect-ratio: 16 / 9; background-size: cover; background-position: center;
-  transform: translate(calc(var(--fx) * -1%), calc(var(--fy) * -1%)); }
+.ds-loupe .lp-dess > div { position: absolute; inset: 0; background-size: cover; background-position: center; }
 .ds-loupe .lp-anneau { position: absolute; left: var(--x); top: var(--y); width: calc(var(--r) * 2); height: calc(var(--r) * 2); transform: translate(-50%, -50%);
   border: 5px solid #FFCC00; border-radius: 50%; box-shadow: 0 10px 40px rgba(0,0,0,.55); pointer-events: none; opacity: 0; }
 .ds-loupe.ouvert .lp-anneau { opacity: 1; }
