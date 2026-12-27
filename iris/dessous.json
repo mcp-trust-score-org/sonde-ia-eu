@@ -1,5 +1,5 @@
 {
-  "_lisez_moi": "Le dessous d'Iris (test). Pour un article (clé = son id) : « voit » = ce qu'on voit, « dessous » = la dépendance que l'article révèle (une phrase prouvée dans l'article), « etage » = l'étage du dessous, « loupe » = l'étiquette dans la loupe (45 caractères au plus), « img » = l'image cachée, « x »/« y » = où la loupe s'ouvre d'abord (en %), là où se trouve le sujet de l'image cachée. Un article absent d'ici s'affiche comme avant.",
+  "_lisez_moi": "Le dessous d'Iris (test). Pour un article (clé = son id) : « voit » = ce qu'on voit, « dessous » = la dépendance que l'article révèle (une phrase prouvée dans l'article), « etage » = l'étage du dessous, « loupe » = l'étiquette dans la loupe (45 caractères au plus), « img » = l'image cachée, « x »/« y » = où la loupe s'ouvre d'abord (en %), là où se trouve le sujet de l'image cachée. « une_x »/« une_y » = pareil, sur la photo du grand titre de l'accueil. Un article absent d'ici s'affiche comme avant.",
   "articles": {
     "20261227-gemini-peut-lire-vos-sms-et-ceux-de-vos-amis": {
       "etage": "les serveurs",
@@ -8,7 +8,20 @@
       "loupe": "vos SMS gardés 18 mois chez Google",
       "img": "assets/photos/cloud.jpg",
       "x": 76,
-      "y": 62
+      "y": 62,
+      "une_x": 62,
+      "une_y": 72
+    },
+    "20261227-intrusion-chez-mistral-des-clients-prevenus-50-jou": {
+      "etage": "les serveurs",
+      "voit": "Une intrusion chez Mistral, et des clients prévenus près de deux mois après.",
+      "dessous": "Le code, les fichiers et les clés confiés à l'assistant vivent dans le cloud de Mistral.",
+      "loupe": "vos clés d'accès dans le cloud de Mistral",
+      "img": "assets/photos/cloud.jpg",
+      "x": 70,
+      "y": 55,
+      "une_x": 62,
+      "une_y": 72
     }
   }
 }

@@ -457,11 +457,12 @@ function loupeHtml(a, ds) {
     </figure>`;
 }
 function armerLoupe(racine) {
-  const el = racine && racine.querySelector(".ds-loupe");
-  if (!el) return;
+  const el = racine && (racine.matches && racine.matches(".ds-zone") ? racine : racine.querySelector(".ds-loupe"));
+  if (!el || el.dataset.arme) return;
+  el.dataset.arme = "1";
   const x0 = +el.dataset.x, y0 = +el.dataset.y;
   let ouvert = false, r = 0, cx = x0, cy = y0, image = 0, glisse = false, bouge = false;
-  const rayon = () => { const b = el.getBoundingClientRect(); return Math.round(Math.min(b.height * 0.4, b.width * 0.22)); };
+  const rayon = () => { const b = el.getBoundingClientRect(); return Math.round(Math.min(b.height * 0.4, b.width * (el.classList.contains("ds-zone") ? 0.32 : 0.22))); };
   const borne = (v) => Math.max(0, Math.min(100, v));
   // Une seule mise à jour par image affichée : le rond suit le doigt sans à-coups.
   const placer = (x, y) => {
@@ -505,17 +506,41 @@ function armerLoupe(racine) {
     if (!ouvert) ouvrir(true);
   });
   el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); placer(x0, y0); ouvrir(!ouvert); } });
-  window.addEventListener("resize", () => { if (ouvert) { r = rayon(); el.style.setProperty("--r", r + "px"); } });
+  // La taille change (fenêtre, onglet affiché après coup) : le rond suit.
+  const retailler = () => { if (ouvert) { r = rayon(); el.style.setProperty("--r", r + "px"); } };
+  if ("ResizeObserver" in window) new ResizeObserver(retailler).observe(el); else window.addEventListener("resize", retailler);
   if ("IntersectionObserver" in window) {
     const vu = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { setTimeout(() => ouvrir(true), 300); vu.disconnect(); } }), { threshold: 0.5 });
     vu.observe(el);
   } else ouvrir(true);
+}
+// Le grand titre : si son article a un dessous, la photo devient une loupe (même procédé que dans l'article).
+function loupesUne() {
+  if (typeof document === "undefined") return;
+  document.querySelectorAll(".une-hero").forEach((h) => {
+    const img = h.querySelector(".une-hero-img"), lien = h.querySelector("a.read");
+    const id = lien && (lien.getAttribute("href") || "").replace(/^#article-/, "");
+    const ds = id && DESSOUS[id];
+    if (!img || !ds || !ds.img || img.classList.contains("ds-zone")) return;
+    const n = (v, d) => (Number.isFinite(+v) ? +v : d);
+    const x = n(ds.une_x, 58), y = n(ds.une_y, 42);
+    img.classList.add("ds-zone");
+    img.dataset.x = x; img.dataset.y = y;
+    img.style.setProperty("--x", x + "%"); img.style.setProperty("--y", y + "%"); img.style.setProperty("--r", "0px");
+    img.setAttribute("role", "img"); img.tabIndex = 0;
+    img.setAttribute("aria-label", "Photo du grand titre. Dans la loupe, ce qu'il y a dessous : " + (ds.loupe || ds.dessous));
+    img.insertAdjacentHTML("beforeend", `<div class="lp-dess"><div style="background-image:url('${att(ds.img)}')"></div></div>
+      <span class="lp-anneau" aria-hidden="true"></span>
+      <span class="lp-etiq"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe || ""}</span></span>`);
+    armerLoupe(img);
+  });
 }
 if (typeof document !== "undefined") {
   frais("dessous.json").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
     DESSOUS = (d && d.articles) || {};
     const id = (location.hash.match(/^#article-(.+)$/) || [])[1];
     if (id && DESSOUS[id] && ARTICLES[id]) renderArticle(id);
+    loupesUne();
   });
 }
 
@@ -1477,6 +1502,7 @@ frais("publies.json")
       if (tete && ancien) {
         cartes += carteDepuisGrandTitre(ancien, "Lire l'analyse →");
         ancien.outerHTML = une(tete);
+        loupesUne();
       }
       cartesUne.insertAdjacentHTML("afterbegin", cartes);
     }
@@ -1495,6 +1521,7 @@ frais("publies.json")
       if (tete && ancien) {
         cartes += carteDepuisGrandTitre(ancien);
         ancien.outerHTML = une(tete, true);
+        loupesUne();
       }
       grille.insertAdjacentHTML("afterbegin", cartes);
       daterCartes(grille);
