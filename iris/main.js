@@ -350,11 +350,11 @@ function renderArticle(id) {
   const paras = (arr) => arr.map((p) => `<p>${p}</p>`).join("");
   const pub = a.audience === "public" || a.audience === "detour";
   const backTo = a.audience === "public" ? ["#vies", "Tous connectés"] : a.audience === "detour" ? ["#detour", "Le Détour"] : ["#une", "À la une"];
-  const ds = DESSOUS[id] || null;   // « Le dessous » : facultatif, lu dans dessous.json
+  const ds = DESSOUS[id] || a.dessous || null;   // « Le dessous » : dans l'article publié, ou dans dessous.json (anciens)
   const visual = ds && ds.img ? loupeHtml(a, ds) : `<div class="art-img${a.img.includes("/photos/") ? " art-photo" : ""}" style="background-image:url('${a.img}')"></div>`;
   const voit = ds ? `<section class="voit" aria-label="Ce qu'on voit, ce qu'il y a dessous">
         <p><span class="voit-k">Ce qu'on voit</span>${ds.voit}</p>
-        <p class="voit-d"><span class="voit-k"><i aria-hidden="true"></i>Dessous${ds.etage ? " · " + ds.etage : ""}</span>${ds.dessous}</p>
+        <p class="voit-d"><span class="voit-k"><i aria-hidden="true"></i>Dessous${ds.etage ? " · " + ds.etage : ""}</span>${ds.dessous}${ds.source || ds.ia ? `<small class="voit-src">${ds.source ? "Source : " + ds.source : ""}${ds.source && ds.ia ? " · " : ""}${ds.ia ? "image du dessous créée avec un outil d'IA" : ""}</small>` : ""}</p>
       </section>` : "";
   const srcList = a.sources || (a.source ? [a.source] : []);
   const srcHtml = srcList.length ? `<div class="art-source"><b>${srcList.length > 1 ? "Sources" : "Source"}</b>${srcList.map((x) => `<a href="${x.url}" target="_blank" rel="noopener">${x.label} ↗</a>`).join("")}</div>` : "";
@@ -447,8 +447,9 @@ let DESSOUS = {};
 const att = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 function loupeHtml(a, ds) {
   const n = (v, d) => (Number.isFinite(+v) ? +v : d);
-  const x = n(ds.x, 66), y = n(ds.y, 46);
-  return `<figure class="ds-loupe" tabindex="0" data-x="${x}" data-y="${y}" style="--x:${x}%;--y:${y}%;--r:0px"
+  const x = n(ds.fx, n(ds.x, 66)), y = n(ds.fy, n(ds.y, 46));
+  const foyer = Number.isFinite(+ds.fx) ? ` data-fx="${+ds.fx}" data-fy="${+ds.fy}"` : "";
+  return `<figure class="ds-loupe" tabindex="0" data-x="${x}" data-y="${y}"${foyer} style="--x:${x}%;--y:${y}%;--r:0px"
       aria-label="${att("Image de l'article. Dans la loupe, ce qu'il y a dessous : " + (ds.loupe || ds.dessous))}">
       <div class="lp-surf" style="background-image:url('${att(a.img)}')"></div>
       <div class="lp-dess"><div style="background-image:url('${att(ds.img)}')"></div></div>
@@ -464,6 +465,18 @@ function armerLoupe(racine) {
   let ouvert = false, r = 0, cx = x0, cy = y0, image = 0, glisse = false, bouge = false;
   const rayon = () => { const b = el.getBoundingClientRect(); return Math.round(Math.min(b.height * 0.4, b.width * (el.classList.contains("ds-zone") ? 0.32 : 0.22))); };
   const borne = (v) => Math.max(0, Math.min(100, v));
+  // Où s'ouvre le rond : sur l'objet caché (fx, fy dans l'image 16/9), quel que soit le cadrage de la photo.
+  const repos = () => {
+    const fx = +el.dataset.fx, fy = +el.dataset.fy, b = el.getBoundingClientRect();
+    if (!Number.isFinite(fx) || !el.dataset.fx || !b.width || !b.height) return [x0, y0];
+    const R = 16 / 9, br = b.width / b.height;
+    let x = fx, y = fy;
+    if (el.classList.contains("ds-zone")) {   // grand titre : l'image cachée est posée entière (contain)
+      if (br > R) x = 50 + (fx - 50) * (b.height * R) / b.width; else y = 50 + (fy - 50) * (b.width / R) / b.height;
+    } else if (br > R) { const h = b.width / R; y = (fy / 100 * h - (h - b.height) / 2) / b.height * 100; }
+    else { const w = b.height * R; x = (fx / 100 * w - (w - b.width) / 2) / b.width * 100; }
+    return [Math.max(12, Math.min(88, x)), Math.max(15, Math.min(85, y))];
+  };
   // Une seule mise à jour par image affichée : le rond suit le doigt sans à-coups.
   const placer = (x, y) => {
     cx = borne(x); cy = borne(y);
@@ -484,7 +497,7 @@ function armerLoupe(racine) {
   };
   // Souris : le rond suit le pointeur.
   el.addEventListener("pointermove", (e) => { if (e.pointerType !== "mouse") return; placer(...versPct(e.clientX, e.clientY)); if (!ouvert) ouvrir(true); });
-  el.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") placer(x0, y0); });
+  el.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") placer(...repos()); });
   // Doigt : posé sur le rond, on le fait glisser (la page ne défile pas) ; ailleurs, la page défile normalement.
   el.addEventListener("touchstart", (e) => {
     if (e.touches.length !== 1) { glisse = false; return; }
@@ -505,14 +518,14 @@ function armerLoupe(racine) {
     placer(...versPct(e.clientX, e.clientY));
     if (!ouvert) ouvrir(true);
   });
-  el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); placer(x0, y0); ouvrir(!ouvert); } });
+  el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); placer(...repos()); ouvrir(!ouvert); } });
   // La taille change (fenêtre, onglet affiché après coup) : le rond suit.
   const retailler = () => { if (ouvert) { r = rayon(); el.style.setProperty("--r", r + "px"); } };
   if ("ResizeObserver" in window) new ResizeObserver(retailler).observe(el); else window.addEventListener("resize", retailler);
   if ("IntersectionObserver" in window) {
-    const vu = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { setTimeout(() => ouvrir(true), 300); vu.disconnect(); } }), { threshold: 0.5 });
+    const vu = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { setTimeout(() => { placer(...repos()); ouvrir(true); }, 300); vu.disconnect(); } }), { threshold: 0.5 });
     vu.observe(el);
-  } else ouvrir(true);
+  } else { placer(...repos()); ouvrir(true); }
 }
 // Le grand titre : si son article a un dessous, la photo devient une loupe (même procédé que dans l'article).
 function loupesUne() {
@@ -520,12 +533,13 @@ function loupesUne() {
   document.querySelectorAll(".une-hero").forEach((h) => {
     const img = h.querySelector(".une-hero-img"), lien = h.querySelector("a.read");
     const id = lien && (lien.getAttribute("href") || "").replace(/^#article-/, "");
-    const ds = id && DESSOUS[id];
+    const ds = id && (DESSOUS[id] || (ARTICLES[id] && ARTICLES[id].dessous));
     if (!img || !ds || !ds.img || img.classList.contains("ds-zone")) return;
     const n = (v, d) => (Number.isFinite(+v) ? +v : d);
-    const x = n(ds.une_x, 58), y = n(ds.une_y, 42);
+    const x = n(ds.fx, n(ds.une_x, 58)), y = n(ds.fy, n(ds.une_y, 42));
     img.classList.add("ds-zone");
     img.dataset.x = x; img.dataset.y = y;
+    if (Number.isFinite(+ds.fx)) { img.dataset.fx = +ds.fx; img.dataset.fy = +ds.fy; }
     img.style.setProperty("--x", x + "%"); img.style.setProperty("--y", y + "%"); img.style.setProperty("--r", "0px");
     img.setAttribute("role", "img"); img.tabIndex = 0;
     img.setAttribute("aria-label", "Photo du grand titre. Dans la loupe, ce qu'il y a dessous : " + (ds.loupe || ds.dessous));

@@ -2695,6 +2695,7 @@ button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
 .voit p.voit-d { background: #FFCC00; color: #0A0A0A; font-weight: 600; }
 .voit .voit-k { display: flex; align-items: center; gap: 7px; margin-bottom: 5px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #8F8A82; }
 .voit p.voit-d .voit-k { color: #0A0A0A; }
+.voit .voit-src { display: block; margin-top: 6px; font-size: 12px; font-weight: 500; opacity: .7; }
 .voit .voit-k i { width: 12px; height: 12px; border-radius: 50%; border: 2.5px solid #0A0A0A; }
 .art-court .voit { margin-top: 0; }
 @media (max-width: 720px) {
@@ -2709,6 +2710,7 @@ button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
 .une-hero-img.ds-zone { cursor: crosshair; touch-action: pan-y; overflow: hidden; }
 .une-hero-img.ds-zone .lp-dess, .une-hero-img.ds-zone .lp-anneau, .une-hero-img.ds-zone .lp-etiq { z-index: 1; }
 .une-hero-img.ds-zone .lp-etiq { left: auto; right: 14px; }
-.une-hero-img.ds-zone .lp-dess > div { background-position: 85% 100%; }
+/* Sur la photo du grand titre (souvent plus haute que large), l'image cachée reste entière : l'objet n'est pas zoomé. */
+.une-hero-img.ds-zone .lp-dess > div { background-size: contain; background-repeat: no-repeat; background-color: #0A0A0A; }
 .une-hero-img.ds-zone:focus-visible { outline: 3px solid #FFCC00; outline-offset: -3px; }
 @media (max-width: 720px) { .une-hero-img.ds-zone .lp-etiq { top: 10px; bottom: auto; left: 10px; right: auto; font-size: 12.5px; } }
