@@ -1,6 +1,85 @@
 {
  "une": [
   {
+   "id": "20261227-intrusion-chez-mistral-des-clients-prevenus-50-jou",
+   "rubrique": "une",
+   "date": "2026-12-27",
+   "tag": "Cybersécurité, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cyber.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Intrusion chez Mistral : des clients prévenus <mark>50 jours après</mark>",
+   "chapo": "La veille de Noël, Mistral AI a écrit à des utilisateurs de son assistant Vibe : un inconnu a pu entrer dans certains de leurs espaces de travail en ligne, début novembre. Code, fichiers, clés d'accès : ce qu'on confie à un agent d'IA vit dans son cloud. Et l'alerte est arrivée près de deux mois plus tard.",
+   "fait": [
+    "Dans un courriel révélé par Fuites Infos et Cyberattaque.org, Mistral AI indique qu'un tiers non identifié a eu accès à « un nombre limité » de sandboxes de Vibe, l'assistant qui s'appelait Le Chat jusqu'au printemps. Ces sandboxes sont des ordinateurs temporaires, dans le cloud de Mistral, où les agents de Vibe travaillent sur le code et les documents des utilisateurs. Seuls des espaces créés sur deux jours, début novembre, sont concernés, selon le courriel.",
+    "Mistral dit avoir coupé l'accès et sécurisé son infrastructure, mais reconnaît ne pas savoir précisément ce que contenait chaque espace, ni ce qui a été copié. L'entreprise n'a publié aucun communiqué : ce dimanche, sa page consacrée à la sécurité ne mentionnait pas l'incident, selon ActuIA."
+   ],
+   "consequence": [
+    "Selon le courriel, ont pu être exposés le code des projets reliés à GitHub, les fichiers déposés, l'historique des sessions, et les mots de passe ou clés d'accès laissés dans ces espaces. Mistral demande de remplacer ces clés par précaution et de surveiller toute activité inhabituelle. ActuIA rapporte aussi le conseil de retirer à Mistral l'accès donné dans GitHub.",
+    "Une clé d'accès volée ne s'use pas : tant qu'elle n'est pas changée, elle ouvre la porte. Près de deux mois d'attente, c'est autant de temps où un intrus aurait pu s'en servir, si des clés ont bien été copiées, ce qui n'est pas établi."
+   ],
+   "lien": [
+    "Le RGPD demande de prévenir la CNIL au plus tard 72 heures après avoir pris connaissance d'une violation de données. Mistral n'a pas dit quand l'intrusion a été découverte : impossible de savoir si ce délai a été tenu. Les 50 jours se comptent depuis l'intrusion, pas depuis sa découverte.",
+    "Un agent d'IA n'est pas un simple logiciel : pour travailler, il reçoit le code, les documents et souvent les clés de l'entreprise. Les règles DORA et NIS2 demandent de surveiller ses prestataires, et un assistant d'IA en fait partie, même quand on l'a choisi pour garder ses données en Europe.",
+    "Dans l'entreprise, sait-on quels agents d'IA ont reçu des clés d'accès, et qui serait prévenu, et quand, si l'un d'eux était visité ?"
+   ],
+   "sources": [
+    {
+     "label": "Fuites Infos : Mistral AI, cyberattaque sur Vibe, des utilisateurs prévenus 50 jours après, 27 décembre 2026",
+     "url": "https://fuitesinfos.fr/article/2026-12-24-mistral-ai"
+    },
+    {
+     "label": "ActuIA : Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre, 27 décembre 2026",
+     "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/"
+    },
+    {
+     "label": "Cyberattaque.org : Mistral AI confirme une intrusion dans Vibe, 27 décembre 2026",
+     "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/"
+    },
+    {
+     "label": "FrenchBreaches : cyberattack at Mistral AI (en anglais), 27 décembre 2026",
+     "url": "https://frenchbreaches.com/en/blog/cyberattack-at-mistral-ai-the-french-artificial-intelligence-giant-alerts-its-users"
+    },
+    {
+     "label": "CNIL : violations de données personnelles, les règles à suivre",
+     "url": "https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre"
+    }
+   ],
+   "mini": {
+    "fait": "Mistral AI prévient des utilisateurs de Vibe qu'un inconnu a accédé à certains de leurs espaces de travail, début novembre.",
+    "consequence": "Le code, les fichiers et les clés d'accès confiés à l'assistant ont pu être exposés, sans que Mistral sache ce qui a été copié.",
+    "dependance": "Un agent d'IA reçoit le code et les clés de l'entreprise : sa sécurité devient celle de ses clients."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Fournisseur concerné",
+      "Mistral"
+     ],
+     [
+      "Ce que la sonde a vu",
+      "Sans objet : une intrusion n'est pas une panne. La sonde n'a vu aucune anomalie de disponibilité chez Mistral cette semaine."
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-27T17:29:29+00:00"
+  },
+  {
    "id": "20261227-des-pirates-menacent-de-publier-991-go-d-un-grand-",
    "rubrique": "une",
    "date": "2026-12-27",
@@ -4432,5 +4511,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-27T15:23:40+00:00"
+ "mis_a_jour": "2026-12-27T17:29:29+00:00"
 }
