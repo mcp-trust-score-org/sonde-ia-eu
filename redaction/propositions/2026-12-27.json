@@ -8,772 +8,165 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
-   "theme": "travail",
-   "image": "assets/photos/travail.jpg",
+   "auteur": "Claude (revue du matin)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
    "article": {
-    "tag": "Sécurité",
-    "title": "Google publie <mark>70 conseils</mark> pour sécuriser comptes perdus",
-    "chapo": "Google a mis en ligne une longue liste de recommandations destinées aux utilisateurs qui perdent leur smartphone. L’opération, annoncée fin décembre, vise à protéger les comptes Google, pilier quotidien des salariés et des entreprises.",
+    "tag": "Cybersécurité, À chaud",
+    "title": "Des pirates menacent de publier <mark>991 Go</mark> d'un grand cabinet d'avocats",
+    "chapo": "Un grand cabinet parisien de droit des affaires a confirmé samedi avoir été victime d'une cyberattaque. Un groupe de pirates dit détenir des dossiers de rachats d'entreprises, des contrats et des pactes d'actionnaires, et menace de tout publier en début de semaine. Le risque ne pèse pas seulement sur le cabinet, mais sur ses clients.",
     "fait": [
-     "Le 21 décembre, Google a publié sur son blog une liste de 70 recommandations pour les utilisateurs dont le téléphone est perdu, puis les a relayées sur X deux jours plus tard.",
-     "Cette initiative montre que les entreprises et leurs salariés dépendent du compte Google pour accéder à leurs outils professionnels."
+     "Le cabinet Darrois Villey Maillot Brochier a confirmé samedi à l'AFP un incident de cybersécurité. Il dit avoir porté plainte, pris les mesures nécessaires et prévenir directement ses clients, dont la protection des données est, assure-t-il, sa priorité.",
+     "Deux jours plus tôt, le groupe de pirates Anubis affirmait détenir 991 Go de documents : procédures pénales, contrats commerciaux, accords entre actionnaires, dossiers de fusions et de rachats. Il menace de les publier autour du 29 décembre. Le cabinet n'a pas dit si des documents avaient été volés, et la revendication n'est pas vérifiée."
     ],
     "consequence": [
-     "En cas de perte, l’accès à Gmail, Drive, Calendar ou aux applications internes peut être bloqué, interrompant immédiatement le travail.",
-     "Les organisations doivent donc prévoir des solutions de secours ou des méthodes d’authentification alternatives."
+     "Le cabinet conseille de grandes entreprises cotées. Un projet de rachat ou un pacte d'actionnaires contient ce qu'une entreprise a de plus confidentiel : un prix, des conditions, des intentions. Si ces documents sortent, c'est le client qui en subit les effets, pas seulement son avocat.",
+     "Le cas n'est pas isolé : un rapport de l'ANSSI recense une douzaine de cabinets d'avocats français touchés par des rançongiciels ces dernières années, dont l'un par l'intermédiaire de son propre prestataire informatique."
     ],
     "lien": [
-     "Le lancement récent du Pixel 10, vendu à 499 $, illustre l’intégration croissante du matériel Google dans les environnements professionnels, renforçant cette dépendance.",
-     "Votre organisation a-t-elle envisagé un plan de continuité en cas de perte de smartphone ?"
+     "Les entreprises apprennent à surveiller leurs prestataires informatiques : le règlement DORA l'impose à la finance, la directive NIS2 à de nombreux secteurs. Les avocats sont des prestataires d'un genre à part : ils ne gèrent pas l'informatique de l'entreprise, mais ils détiennent ses documents les plus sensibles. Le Conseil national des barreaux conseille d'ailleurs de vérifier par téléphone tout changement de RIB reçu par e-mail.",
+     "Dans l'entreprise, sait-on quels cabinets extérieurs gardent une copie des dossiers les plus confidentiels, et comment ils les protègent ?"
     ],
     "une_mini": {
-     "fait": "Google a publié 70 conseils pour sécuriser les comptes après la perte d’un smartphone.",
-     "consequence": "Une perte de téléphone peut bloquer l’accès aux outils Google, stoppant le travail.",
-     "dependance": "Cet incident révèle la forte dépendance des entreprises à l’écosystème Google."
+     "fait": "Le cabinet d'avocats d'affaires Darrois Villey Maillot Brochier confirme une cyberattaque et dit avoir porté plainte.",
+     "consequence": "Le groupe Anubis dit détenir des dossiers de rachats et des pactes d'actionnaires, et menace de les publier.",
+     "dependance": "Les cabinets d'avocats détiennent les documents les plus sensibles des entreprises, sans être vus comme des prestataires à risque."
     },
     "sources": [
      {
-      "label": "Numerama – article sur les 70 conseils de Google",
-      "url": "https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html"
+      "label": "Clubic : le cabinet Darrois porte plainte après une cyberattaque revendiquée par Anubis, 26 décembre 2026",
+      "url": "https://www.clubic.com/actualite-645823-darrois-cabinet-avocats-cyberattaque-anubis-plainte.html"
      },
      {
-      "label": "TechEBlog – présentation du Google Pixel 10",
-      "url": "https://www.techeblog.com/google-pixel-10-indigo-specs-price-review-unboxing-2026/"
+      "label": "Ouest-France (AFP) : un grand cabinet d'avocats parisien victime d'une cyberattaque, 26 décembre 2026",
+      "url": "https://www.ouest-france.fr/societe/cyberattaque/un-grand-cabinet-davocats-parisien-specialise-dans-le-droit-des-affaires-victime-dune-cyberattaque-909c3a3a-017d-11f2-8655-5e6c9321deed"
      }
     ],
-    "a_verifier": [
-     "Confirmer le nombre exact de recommandations (70) et la date de publication du blog Google (21 décembre 2026)",
-     "Vérifier le prix et la date de lancement du Pixel 10 mentionnés dans TechEBlog"
-    ]
+    "a_verifier": []
    },
    "fiche": {
-    "sujet": "Google",
-    "dependance": "La perte d’un smartphone montre à quel point les entreprises et leurs salariés dépendent de l’écosystème Google pour accéder à leurs comptes et outils quotidiens",
-    "articles_de_presse": [
-     {
-      "media": "Numerama",
-      "titre": "« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d'année, et certains peuvent sauver votre compte",
-      "url": "https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html",
-      "etat": "lu",
-      "texte": "Recevez tous les soirs un résumé de l’actu importante avec Le Récap’\nLa fin d’année est le temps des conseils. Alors que Boris Cherny, le créateur de Claude Code, a détaillé le 23 décembre 2026, en douze points, sa manière d’utiliser l’outil, Google a vu plus large avec une liste de pas moins de 70 recommandations, mise en ligne sur son blog le 21 décembre puis reprise sur X deux jours plus tard.\nL’entreprise la présente comme « un an de conseils réunis au même endroit ». Sans surprise, la plupart servent surtout à faire la promotion de Gemini et des services maison.\nNeuf conseils portent toutefois sur la sécurité, la lutte contre les arnaques et la protection des enfants. Le sujet n’a rien d’annexe à l’heure où Gemini peut, avec l’accord de l’utilisateur, consulter ses mails, son agenda, ses documents Drive ou son Google Wallet.\nLes trois premiers réflexes se règlent depuis les paramètres de son compte Google et limitent le risque de se le faire pirater ou d’en perdre l’accès. Les suivants aident plutôt à repérer les arnaques et les contenus trompeurs, sur son téléphone comme en ligne.\nDeux autres conseils s’adressent aux parents, qui peuvent limiter le temps d’écran et bloquer des applications dans les réglages d’Android 17, ou gérer l’appareil de leur enfant en langage courant avec Family Link.\nLe reste de la liste publiée par l’entreprise américaine relève davantage du quotidien. Google met en avant la traduction vocale dans Meet, disponible en 63 langues, la recherche d’abonnements oubliés dans Gmail ou encore les billets d’avion à prix réduit dénichés par Flights à partir d’une simple description. Google Photos peut de son côté retoucher une image sur demande.\nBeaucoup de ces fonctions deviennent plus utiles à mesure qu’on ouvre ses données à Gemini. Autant commencer par le Check-up Sécurité, que Google estime à deux minutes.\nZéro publicité, fonctions avancées de lecture, articles résumés par l'I.A, contenus exclusifs et plus encore.\nTout le monde n'a pas les moyens de payer pour l'information. C'est pourquoi nous maintenons notre journalisme ouvert à tous.\nMais si vous le pouvez, voici trois bonnes raisons de soutenir notre travail :\nSi vous croyez en un web gratuit et à une information de qualité accessible au plus grand nombre, rejoignez Numerama+.\nAjoutez Numerama à votre écran d'accueil et restez connectés au futur !\nPour ne rien manquer de l’actualité, suivez Numerama sur Google !"
-     },
-     {
-      "media": "Pixels (Le Monde)",
-      "titre": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
-      "etat": "illisible (HTTP 402)"
-     },
-     {
-      "media": "TechEBlog",
-      "titre": "Google Pixel 10 Delivers Advanced Camera and Software Features Against Higher End Rivals, Gets $300 Price Cut",
-      "url": "https://www.techeblog.com/google-pixel-10-indigo-specs-price-review-unboxing-2026/",
-      "etat": "lu",
-      "texte": "Google’s Pixel 10, priced at $499 (was $799), has a 6.3-inch OLED display with a maximum brightness of 3000 nits and refresh rates of up to 120Hz. Many users continue to compare it to higher-end devices such as the Apple iPhone 16 Pro and Samsung Galaxy S 25. Those phones usually emphasize raw speed or refined video, but the Pixel 10 includes a dedicated 5x optical telephoto lens with the base model, as well as valuable software capabilities for everyday use.\nA triple camera system consists of a 48MP primary lens, a 13MP ultra-wide angle lens, and a 10.8MP telephoto lens, enabling 5x optical zoom; Super Res Zoom extends this to 20x magnification while retaining relevant image information. The regular iPhone 16 has only two cameras (no telephoto), and users must crop photographs to see distant things. Some Galaxy S25 phones include a telephoto lens, but only offer 3x optical zoom. Google’s ‘Auto finest Take’ tool provides additional image enhancement by automatically selecting the finest facial expression from a series of images to produce an optimized shot. Sale Google Pixel 10 - Unlocked Smartphone with Gemini - Indigo - 128 GB | Android phone, advanced triple rear... Google Pixel 10 is the everyday phone unlike anything else; it has Google Tensor G5, Pixel’s most powerful chip, an incredible camera, and advanced...Unlocked Android phone gives you the flexibility to change carriers and choose your own data plan[2]; it works with Google Fi, Verizon, T-Mobile...Unlocked Android phone gives you the flexibility to change carriers and choose your own data plan[2]; it works - Google Fi, Verizon, T-Mobile, AT&T... $799.00 −$300.00 $499.00 Buy on Amazon The Pixel 10 includes seven years of support for the operating system and essential features, which goes above and beyond what many other Android devices offer and equals or exceeds Apple’s declared service durations for its most recent iPhones. The Tensor G5 also supports strong local processing, allowing ‘Magic Cue’ to extract information from e-mails, calendars, and chats for use during phone and messaging discussions (without the need for a separate search). Before shooting a photo, ‘Camera Coach’ analyzes the scene and recommends the best ways to frame and brighten it. These features operate with little or no dependency on cloud services and hence remain accessible independent of connectivity. The battery has a capacity of 4970mAh and can be recharged at 30W, providing approximately 55% charge in about 30 minutes when using a suitable charger. Pixelsnap also supports 15W wireless charging using Qi2 technology, making it simple to securely affix phone covers and holders. Certain iPhone 16 Pro versions provide faster wireless charging, yet their smaller batteries frequently provide equivalent usage times to Pixels when display brightness and usage patterns are taken into account. The Galaxy S25 phones operate well with Snapdragon processors, however the more compact variant has a smaller battery and fewer years of guaranteed updates in several areas. People who prefer better zoom capabilities, longer-lasting support, and useful features will discover that the Pixel 10 meets their needs without the need to move to pricier flagship phones. The screen luminance performs well in bright situations, and both the metal body and Gorilla Glass Victus 2 withstand normal wear and tear. Plus, the phone is waterproof and dustproof (IP68 grade).\nA technology, gadget and video game enthusiast that loves covering the latest industry news. Favorite trade show? Mobile World Congress in Barcelona."
-     }
-    ],
-    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
-    "sujets": {
-     "sujets_repris_par_la_presse": [
-      {
-       "nom": "Google",
-       "medias": [
-        "Les Numériques",
-        "Numerama",
-        "Pixels (Le Monde)",
-        "TechEBlog"
-       ],
-       "articles": [
-        {
-         "media": "TechEBlog",
-         "titre": "Google Pixel 10 Delivers Advanced Camera and Software Features Against Higher End Rivals, Gets $300 Price Cut",
-         "url": "https://www.techeblog.com/google-pixel-10-indigo-specs-price-review-unboxing-2026/",
-         "date": "2026-12-26T22:23+00:00",
-         "resume": "Google&#8217;s Pixel 10, priced at $499 (was $799), has a 6.3-inch OLED display with a maximum brightness of 3000 nits and refresh rates of up to 120Hz. Many users continue to compare it to higher-end devices such as the Apple iPhone 16 Pro and Samsung Galaxy S 25. Those phones usually emphasize raw speed or [...]"
-        },
-        {
-         "media": "Numerama",
-         "titre": "« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d’année, et certains peuvent sauver votre compte",
-         "url": "https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html",
-         "date": "2026-12-26T10:36+00:00",
-         "resume": "Google a réuni 70 astuces pour mieux utiliser ses outils, de Gemini à Maps. Neuf d'entre elles concernent la sécurité, et certaines ne prennent que quelques minutes à appliquer."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
-         "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
-         "date": "2026-12-26T09:00+00:00",
-         "resume": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données."
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "Google dévoile ses 70 astuces et prompts de 2026 à connaître (Gemini, Gmail, Chrome, Maps…)",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/google-devoile-ses-70-astuces-et-prompts-de-2026-a-connaitre-gemini-gmail-chrome-maps-n270022.html",
-         "date": "2026-12-25T16:15+00:00",
-         "resume": "À l’issue d’une année riche en nouveautés IA, Google a compilé ses 70 meilleures astuces et prompts de 2026. Voici les conseils les plus utiles à adopter au jour le jour, que ce soit avec Gemini ou les autres services de la firme."
-        }
-       ]
-      },
-      {
-       "nom": "Alpine",
-       "medias": [
-        "Clubic",
-        "TechEBlog",
-        "franceinfo Économie"
-       ],
-       "articles": [
-        {
-         "media": "TechEBlog",
-         "titre": "Alpine Armoring Condor T Turns a Ford F-600 Chassis Into an Armored Luxury Pickup",
-         "url": "https://www.techeblog.com/alpine-armoring-condor-t-armored-luxury-pickup-vehicle/",
-         "date": "2026-12-26T06:56+00:00",
-         "resume": "Photo credit: Alpine Armoring Alpine Armoring Condor T places a heavily protected cabin on a Ford F-600 four-wheel-drive chassis and adds luxury seating for four. Virginia-based Alpine Armoring has spent more than thirty years building armored vehicles for government agencies and law enforcement. The company now offers this pickup version for private buyers who want [...]"
-        },
-        {
-         "media": "franceinfo Économie",
-         "titre": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
-         "url": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html",
-         "date": "2026-12-26T06:52+00:00",
-         "resume": "Les voitures électriques A390 de la marque Alpine sont à l'arrêt forcé. Un an après le début de sa commercialisation, le luxueux modèle fait l'objet d'une campagne de rappel en raison d'un risque incendie"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Alpine demande aux propriétaires de 1 783 A390 en France de ne plus conduire leur voiture électrique à cause d'un risque d'incendie",
-         "url": "https://www.clubic.com/actualite-645793-alpine-a390-rappel-risque-incendie-onduleur-ne-plus-rouler.html",
-         "date": "2026-12-26T06:00+00:00",
-         "resume": "Alpine a lancé un rappel de sa voiture électrique A390 et demande aux propriétaires de 1 783 exemplaires en France de ne plus la conduire. Si vous en avez une, vous risquez une panne sur la route, voire un incendie du moteur arrière, et la vérification sera gratuite."
-        }
-       ]
-      },
-      {
-       "nom": "Netflix",
-       "medias": [
-        "20 Minutes",
-        "Clubic",
-        "Numerama"
-       ],
-       "articles": [
-        {
-         "media": "20 Minutes",
-         "titre": "« La Chronique des Bridgerton » : Netflix dévoile la date de sortie de la saison 5 et réserve une bonne surprise",
-         "url": "https://www.20minutes.fr/arts-stars/serie/4272142-20261226-chronique-bridgerton-netflix-devoile-date-sortie-saison-5-reserve-bonne-surprise",
-         "date": "2026-12-26T11:36+00:00",
-         "resume": "La plateforme de streaming a profité de Noël pour dévoiler les premières images de la cinquième saison de sa série à succès, consacrée à l’histoire d’amour entre Francesca et Michaela"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Sur Netflix, deux personnages ont disparu du film de David Fincher avec Brad Pitt après des soupçons d'images générées par IA",
-         "url": "https://www.clubic.com/actualite-645790-netflix-cliff-booth-david-fincher-plan-charrette-ia-retouche.html",
-         "date": "2026-12-26T10:35+00:00",
-         "resume": "La version de Cliff Booth que vous pouvez regarder sur Netflix diffère de celle projetée en IMAX. Deux hommes assis dos à leur cheval ont été effacés d'un plan que des spectateurs pensaient généré par IA, et le film de David Fincher est arrivé directement en streaming en France."
-        },
-        {
-         "media": "Numerama",
-         "titre": "Prévoyez une nuit blanche : la saison 5 de La Chronique des Bridgerton arrivera en un seul bloc sur Netflix, voici les premières images et la date de sortie",
-         "url": "https://www.numerama.com/pop-culture/2408405-prevoyez-une-nuit-blanche-la-saison-5-de-la-chronique-des-bridgerton-arrivera-en-un-seul-bloc-sur-netflix-voici-les-premieres-images-et-la-date-de-sortie.html",
-         "date": "2026-12-26T08:19+00:00",
-         "resume": "Netflix a profité de Noël pour présenter le nouveau couple de sa romance en costumes. La plateforme annonce aussi un changement bienvenu, avec huit épisodes disponibles dès le premier jour."
-        }
-       ]
-      },
-      {
-       "nom": "Sarkozy",
-       "medias": [
-        "20 Minutes",
-        "Clubic",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Le cabinet d'avocats de Pavel Durov et de Nicolas Sarkozy a porté plainte après une cyberattaque revendiquée par le groupe Anubis",
-         "url": "https://www.clubic.com/actualite-645823-darrois-cabinet-avocats-cyberattaque-anubis-plainte.html",
-         "date": "2026-12-26T20:16+00:00",
-         "resume": "Le cabinet Darrois Villey Maillot Brochier a confirmé samedi être victime d'un « incident de cybersécurité » et dit informer directement ses clients. Des pirates affirment détenir des documents judiciaires et des contrats confidentiels, qu'ils menacent de publier autour du 29 décembre."
-        },
-        {
-         "media": "20 Minutes",
-         "titre": "Paris : Un grand cabinet d’avocats, qui compte Sarkozy parmi ses clients, victime d’une cyberattaque",
-         "url": "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque",
-         "date": "2026-12-26T18:23+00:00",
-         "resume": "Les hackers disent avoir volé jeudi des documents confidentiels et menacent de les publier mardi 29 décembre"
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Le cabinet d'avocat de Nicolas Sarkozy, François Bayrou ou Pavel Durov, victime d'une cyberattaque",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html",
-         "date": "2026-12-26T18:20+00:00",
-         "resume": "Le cabinet Darrois Villey Maillot Brochier, très connu dans le domaine du droit des affaires, a déposé plainte et informé ses clients."
-        }
-       ]
-      }
-     ],
-     "deja_en_ligne": [
-      "Pour une trentaine de dollars, des pirates <mark>lancent l'IA contre la finance</mark>",
-      "Un sous-traitant de La Poste piraté <mark>fait fuiter l'aéroport de Nice</mark>",
-      "Cyberattaque : Suez éteint d'un coup <mark>24 sites de services d'eau</mark>",
-      "Pas de veto de Trump : la loi sur les puces <mark>rattrape l'Europe</mark>",
-      "Fuite des amendes : l'État pointe <mark>un prestataire</mark> du paiement en ligne",
-      "Alerte de l'Anssi : l'Intérieur <mark>coupe la gestion</mark> de ses mobiles de service",
-      "Chez Anthropic, <mark>des centaines de fausses attaques</mark> ont échappé aux humains",
-      "Fondu dans Cohere, Aleph Alpha <mark>ne dit rien</mark> du sort de ses modèles",
-      "Face aux pirates dopés à l'IA, l'État demande de savoir <mark>couper Internet</mark>",
-      "En rachetant Pigment, SAP <mark>récupérerait ses clients</mark> sans leur avis",
-      "Le cloud souverain de Dassault bientôt <mark>vendu par Amazon</mark>",
-      "Le nouveau Claude garde <mark>un mois</mark> les échanges des entreprises",
-      "Une loi à Washington <mark>menace la souveraineté</mark> européenne",
-      "Chargées d'une puce, des IA d'OpenAI <mark>ont organisé un mariage</mark>",
-      "Chrome refusera les clés du web trop courtes <mark>dès mars 2027</mark>"
-     ]
-    }
+    "sujet": "Cyberattaque contre le cabinet d'avocats d'affaires Darrois Villey Maillot Brochier, revendiquée par Anubis",
+    "note": "Rédigé par Claude à partir des sources lues (Clubic, Ouest-France). franceinfo et 20 Minutes non lus (accès refusé)."
    },
-   "alertes_charte": [
-    "Trop de chiffres dans le texte (4) : en garder 3 au plus, le détail va dans l'encadré Pro.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Article non lu (illisible (HTTP 402)) : https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html — vérifier à la main ce qui en vient."
-   ]
+   "alertes_charte": []
   },
   {
    "rubrique": "tous_connectes",
    "format": "a_chaud",
-   "auteur": "openai/gpt-oss-120b",
-   "image": "assets/photos/savoir.jpg",
+   "auteur": "Claude (revue du matin)",
+   "theme": "culture",
+   "image": "assets/photos/pop-culture-cinema.jpg",
    "article": {
-    "tag": "Savoir",
-    "title": "L'IA <mark>remplace les métiers du numérique</mark> ?",
-    "chapo": "Les effets de l’intelligence artificielle se font déjà sentir dans le secteur du numérique, mais aucun consensus n’affirme la disparition totale des emplois. Le débat a même animé les tables de Noël, comme le montre la question de Jules, élève du collège Raoul Dufy au Havre, qui s’interroge sur l’avenir de son métier.",
+    "tag": "Cinéma · Streaming",
+    "title": "Sur Netflix, le nouveau Fincher <mark>n'est plus celui du cinéma</mark>",
+    "chapo": "Le nouveau film de David Fincher avec Brad Pitt est arrivé sur Netflix cette semaine, après un passage en salles. Un plan très moqué, que des internautes prenaient pour une erreur d'IA, a été retouché entre-temps. Personne ne l'a annoncé : ce sont des spectateurs qui l'ont remarqué.",
     "fait": [
-     "L’article de Franceinfo rappelle que, si l’IA transforme le quotidien, elle ne supprime pas encore tous les métiers du numérique.",
-     "Il est toutefois impossible de prédire avec certitude l’évolution à long terme du marché du travail."
+     "Les Nouvelles Mésaventures de Cliff Booth est sorti fin novembre dans les salles IMAX, puis sur Netflix mercredi. Un plan avait fait beaucoup parler, jusque dans la bande-annonce : deux hommes assis à l'envers sur une charrette, le dos au cheval.",
+     "Dans la version Netflix, les deux hommes ont disparu : la charrette avance vide. Le site spécialisé What's on Netflix l'a montré images à l'appui le jour même, et la presse l'a repris, de Clubic à Digital Trends. Ni Netflix ni le réalisateur n'ont expliqué ce changement."
     ],
     "consequence": [
-     "Cette incertitude pousse les professionnels à se former continuellement pour rester pertinents.",
-     "Elle souligne aussi que notre dépendance croissante à l’IA ne rend pas les compétences humaines superflues."
+     "Rien ne prouve que ce plan venait d'une IA : des spécialistes des effets visuels penchent pour plusieurs prises réelles assemblées, peut-être retouchées. Fincher a en revanche reconnu s'être servi de l'IA pour d'autres retouches, et avoir terminé le film dans l'urgence avant sa sortie en salles.",
+     "Le plus frappant est ailleurs : la correction est passée sans un mot. Sur une plateforme, un film peut changer après sa sortie, et ce que l'on regarde est la version que la plateforme diffuse ce jour-là."
     ],
     "lien": [
-     "Face à ces interrogations, il est essentiel d’examiner comment l’IA s’intègre réellement à nos activités quotidiennes.",
-     "Et vous, dépendrez‑vous bientôt d’une IA pour exercer votre métier ?"
+     "Un DVD garde la version que l'on a achetée. En streaming, on ne possède rien : l'œuvre se met à jour comme une application, sans date ni note de version. Ici, la retouche corrige un défaut ; la prochaine pourrait toucher une scène, un dialogue ou une fin, et on ne le saurait que si quelqu'un compare.",
+     "Et vous, sauriez-vous dire si le film que vous regardez ce soir est celui qui est sorti au cinéma ?"
     ],
     "une_mini": {
-     "fait": "Franceinfo indique que l’IA influence déjà le secteur du numérique, sans éliminer tous les postes.",
-     "consequence": "Cette incertitude incite les salariés à se former continuellement pour rester employables.",
-     "dependance": "Notre dépendance à l’IA grandit, mais les compétences humaines restent indispensables."
+     "fait": "Netflix diffuse le film de Fincher Les Nouvelles Mésaventures de Cliff Booth sans un plan très moqué, visible en salles.",
+     "consequence": "Netflix n'a ni annoncé ni expliqué la retouche : des spectateurs l'ont repérée en comparant les images.",
+     "dependance": "Un film en streaming peut changer après sa sortie, sans prévenir, comme une application qui se met à jour."
     },
     "sources": [
      {
-      "label": "Franceinfo Internet – Le Vrai du Faux Junior",
-      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html"
+      "label": "What's on Netflix : la charrette de Cliff Booth discrètement modifiée (en anglais), 23 décembre 2026",
+      "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/"
+     },
+     {
+      "label": "Clubic : deux personnages disparus du film de David Fincher sur Netflix, 26 décembre 2026",
+      "url": "https://www.clubic.com/actualite-645790-netflix-cliff-booth-david-fincher-plan-charrette-ia-retouche.html"
+     },
+     {
+      "label": "Digital Trends : Netflix a retouché un plan du film de Fincher (en anglais)",
+      "url": "https://digitaltrends.com/computing/netflix-removed-ai-glitches-in-david-fincher-movie"
      }
     ],
-    "a_verifier": [
-     "Date de publication de l’article Franceinfo",
-     "Citation exacte de Jules au collège Raoul Dufy"
-    ],
-    "sujet": "L'IA qui pourrait remplacer les métiers du numérique",
-    "categorie": "savoir",
-    "reflexes_intro": "Trois gestes simples pour garder le contrôle sur votre carrière à l’ère de l’IA.",
+    "a_verifier": [],
+    "sujet": "Netflix a retouché sans le dire un plan très moqué du film de David Fincher, visible en salles",
+    "categorie": "culture",
+    "reflexes_intro": "Trois gestes pour savoir quelle version d'un film on regarde.",
     "reflexes": [
-     "Suivez des formations en compétences numériques pour rester à jour.",
-     "Restez informé des évolutions de l’IA via des sources fiables.",
-     "Diversifiez vos compétences en combinant technique et créativité."
+     "Pour un film qui compte pour vous, gardez une copie physique (DVD ou Blu-ray) : elle ne changera pas après l'achat.",
+     "Si une scène ne ressemble pas à vos souvenirs, cherchez le titre avec « version modifiée » : des sites spécialisés comparent souvent les images.",
+     "Notez quelle version vous voyez (cinéma, version longue, montage plateforme) : en streaming, c'est le service qui choisit."
     ]
    },
    "fiche": {
-    "sujet": "L'IA qui pourrait remplacer les métiers du numérique",
-    "technologie": "intelligence artificielle générative appliquée au travail",
-    "preuve": "« Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ? » (Franceinfo Économie)",
-    "et_vous": "Et vous, dépendrez‑vous bientôt d’une IA pour exercer votre métier ?",
-    "articles_de_presse": [
+    "sujet": "Retouche silencieuse d'un plan du film Les Nouvelles Mésaventures de Cliff Booth sur Netflix",
+    "note": "Rédigé par Claude à partir des sources lues (What's on Netflix, Clubic, Digital Trends)."
+   },
+   "alertes_charte": []
+  },
+  {
+   "rubrique": "tous_connectes",
+   "format": "a_chaud",
+   "auteur": "Claude (revue du matin)",
+   "theme": "ia",
+   "image": "assets/photos/ia.jpg",
+   "article": {
+    "tag": "IA · Vie privée",
+    "title": "Gemini peut lire vos SMS, <mark>et ceux de vos amis</mark>",
+    "chapo": "Juste avant Noël, Google a commencé à tester un nouveau branchement : son assistant Gemini peut désormais fouiller les SMS d'un téléphone Android. C'est facultatif et réservé pour l'instant aux États-Unis. Mais une conversation se fait à plusieurs, et ceux qui écrivent n'ont rien à décider.",
+    "fait": [
+     "Google relie Gemini à l'application Google Messages, celle qui gère les SMS de nombreux téléphones Android. Une fois branché, l'assistant peut chercher dans les conversations, les résumer, y retrouver une adresse ou un rendez-vous, et même répondre à la place de l'utilisateur. Il croise ces messages avec Gmail, l'agenda ou les photos.",
+     "Pour l'instant, c'est une version d'essai, en anglais, réservée aux États-Unis et aux téléphones haut de gamme sous Android 17. Rien ne se fait sans accord : la connexion est coupée par défaut, et il faut l'activer soi-même."
+    ],
+    "consequence": [
+     "Pour que cela marche, l'historique de Gemini doit être activé, et ce que l'assistant utilise y rejoint les conversations. Par défaut, Google garde cet historique 18 mois. Couper la connexion plus tard ne supprime pas ce qui a déjà été transmis.",
+     "Surtout, en branchant ses SMS, on ouvre aussi à l'IA les messages de ses proches : une adresse, un rendez-vous, une confidence. Eux n'ont rien accepté, et ne sauront pas que leurs messages passent par un assistant."
+    ],
+    "lien": [
+     "La fonction n'est pas encore proposée en France. Mais Gemini lit déjà les e-mails, l'agenda ou les photos de ceux qui l'y autorisent, et les SMS en sont la suite logique. Le texto, qu'on croyait une affaire entre deux personnes, devient une source de plus pour l'assistant du téléphone, chez soi comme chez ses correspondants.",
+     "Et vous, accepteriez-vous qu'une IA lise vos conversations, sachant que vos amis n'auront pas leur mot à dire ?"
+    ],
+    "une_mini": {
+     "fait": "Google teste aux États-Unis un branchement qui permet à Gemini de fouiller, résumer et répondre aux SMS d'un téléphone Android.",
+     "consequence": "Le service Gemini garde ces échanges dans son historique, et se déconnecter n'efface pas ce qui a déjà été lu.",
+     "dependance": "Brancher ses SMS sur Gemini ouvre à l'IA les messages de ses proches, qui n'ont rien choisi."
+    },
+    "sources": [
      {
-      "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
-      "media": "franceinfo Internet",
-      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html",
-      "etat": "lu",
-      "texte": "Si les effets de l'IA se font déjà sentir, on ne peut pas dire que tous les métiers numériques vont disparaître dans les années à venir.\nPour sauvegarder cet article, connectez-vous ou créez un compte franceinfo\nC'est sûrement un sujet dont on a parlé à table, à Noël. Jules, du collège Raoul Dufy au Havre en Seine-Maritime se demande \"si c'est vrai que l'IA va prendre tous les métiers du numérique et que nous, à partir de maintenant, on ne doit faire que des métiers manuels ?\".\nIl est difficile de répondre de manière définitive à cette question. On ne peut pas prédire ce qui va se passer dans les années à venir. Mais en l'état non, tous les métiers du numérique ne vont pas disparaître à cause de l'IA.\nLes offres d'emploi décrochent dans les métiers les plus exposés à l'IA\nCependant, il faut admettre que l'intelligence artificielle bouscule déjà le monde du travail notamment pour les plus jeunes. Ce n'est pas qu'une impression, il existe des chiffres de la Banque de France. Selon une étude récente qu'elle a menée, le recrutement des jeunes diplômés a chuté de près de 30% en 3 ans dans les métiers les exposés à l'IA. C'est l'équivalent, selon la Banque de France, de 75 000 embauches en moins par an.\nLes métiers les plus touchés pour l'instant sont notamment les développeurs informatiques, les traducteurs, les journalistes ou encore des techniciens d'opérations bancaires. Plus globalement, 1 emploi sur 4 dans le monde est potentiellement exposé à l’intelligence artificielle générative, c'est ce que dit une étude de l'OIT, l'organisation internationale du travail, publié l'an dernier. Mais, paradoxalement, dans certains métiers, l'IA peut même être un atout. Selon une étude de France Travail, les employeurs recherchent aussi des salariés qui savent utiliser l'intelligence artificielle, ou qui ont envie de se former. Cela devient même un critère de recrutement.\nPour répondre complètement à Jules, est-ce qu'on peut dire que les métiers manuels sont davantage protégés de l'intelligence artificielle ? À première vue, oui, d'après plusieurs études : les infirmiers, les plombiers, les assistantes maternelles ou encore les coiffeurs sont moins exposés à l'IA. C'est donc vrai aujourd'hui, cependant ça ne garantit pas de trouver du travail. Et encore faut-il espérer ne pas être rattrapé dans les années à venir par l'IA.\nDes robots en formation pour réaliser les tâches du quotidien\nEn chine, par exemple, des entreprises coachent des robots. Des travailleurs répètent devant eux des gestes; comme plier le linge, servir le café ou faire le ménage. L'objectif est que les machines puissent ensuite mimer à la perfection un geste humain. Ces robots pourraient être commercialisés d'ici deux à trois ans pour des tâches ménagères.\nDans le Vrai ou Faux on a aussi parlé récemment de l'entreprise américaine Tesla, qui appartient à Elon Musk. Elle a annoncé, ces derniers mois, avoir démarré la production de son robot Optimus, sans date encore de commercialisation.\nVous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?\nUn quiz interactif proposé par le festival Vrai ou Faux pour tester vos réflexes face à la désinformation.\nLe syndicat des chercheurs scientifiques dénonce \"une situation critique\", face à la baisse du budget du CNRS\nMi-drones, mi-hélicoptères, bientôt des taxis volants pour se déplacer à Los Angeles ?\nL'Europe veut mieux protéger les voitures connectées contre les risques d'actes malveillants\nLes jumeaux du groupe Tokio Hotel reviennent sur leur adolescence\nMeurthe-et-Moselle : où est Joy Valentin, 15 ans, disparue depuis jeudi ?\nL'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté à un juge d'instruction\nEmportés par une avalanche, deux jeunes sauvent la vie de skieurs\nDans sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine\nCancer du pancréas : Emmanuel Macron annonce l’accès accéléré au Rasonque\n\"Je n'arrive pas à réaliser\" : la joie d'une patiente atteinte d'un cancer du pancréas après l'autorisation du Rasonque\nEn Ukraine, des robots acheminent des cadeaux de Noël sur le front\n\"I play Rocky\" : comment Sylvester Stallone est devenu le mythique boxeur ?\nLa dernière super Lune de l'année illumine le ciel à travers le monde\nActivez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo.\nChaque jour, ne ratez rien des meilleurs rendez-vous matinaux de la radio\nChaque jour, ne ratez rien des meilleurs rendez-vous matinaux de la radio\nFrance Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"La Quotidienne Radio\" et elle est susceptible d'être personnalisée. En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants. En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports. Ces traceurs nous informent notamment de l'ouverture de vos courriels, des liens cliqués et de certaines informations relatives à votre terminal. Ce consentement peut être retiré à tout moment via le lien en bas de chaque newsletter. France Télévisions utilise aussi les pixels de suivi et les liens traçants pour garder la date de dernière ouverture des courriels afin de vous désinscrire automatiquement en cas d'inactivité. Vous pouvez vous désinscrire de ces newsletters à tout moment via le lien en bas de ces newsletters."
+      "label": "Google : connecter Google Messages à Gemini, page d'aide (en anglais)",
+      "url": "https://support.google.com/gemini/answer/19072376?hl=fr"
+     },
+     {
+      "label": "Google : centre de confidentialité des applications Gemini",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=fr"
+     },
+     {
+      "label": "Clubic : Gemini peut fouiller vos SMS sous Android 17, 24 décembre 2026",
+      "url": "https://www.clubic.com/actualite-645697-google-laisse-desormais-gemini-fouiller-dans-vos-sms-sous-android-17-mais-tout-n-est-pas-rassurant-pour-votre-vie-privee.html"
+     },
+     {
+      "label": "9to5Google : activer le lien entre Gemini et Google Messages (en anglais), 22 décembre 2026",
+      "url": "https://9to5google.com/2026/12/22/gemini-integration-google-mes"
      }
     ],
-    "tendances": {
-     "tendances_wikipedia": [
-      {
-       "sujet": "Clint Eastwood",
-       "langue": "fr",
-       "rang_wikipedia": 1,
-       "page": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
-       "titres_de_presse": [
-        {
-         "titre": "Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end",
-         "media": "franceinfo",
-         "url": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html"
-        },
-        {
-         "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
-         "media": "franceinfo Internet",
-         "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html"
-        }
-       ]
-      },
-      {
-       "sujet": "Harry Potter (série télévisée)",
-       "langue": "fr",
-       "rang_wikipedia": 2,
-       "page": "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
-       "titres_de_presse": [
-        {
-         "titre": "Dominic McLaughlin, le nouveau Harry Potter, choisi parmi des milliers de candidats",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/dominic-mclaughlin-le-nouveau-harry-potter-choisi-parmi-des-milliers-de-candidats_8314305.html"
-        },
-        {
-         "titre": "\"Pour nous, c'est culte\" : près de 30 ans après la sortie du premier livre, la magie de Harry Potter opère toujours",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/culture/livres/harry-potter/pour-nous-c-est-culte-pres-de-30-ans-apres-la-sortie-du-premier-livre-la-magie-de-harry-potter-opere-toujours_8344649.html"
-        }
-       ]
-      },
-      {
-       "sujet": "Filmographie de Clint Eastwood",
-       "langue": "fr",
-       "rang_wikipedia": 3,
-       "page": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "La Mule (film, 2018)",
-       "langue": "fr",
-       "rang_wikipedia": 4,
-       "page": "https://fr.wikipedia.org/wiki/La_Mule_%28film%2C_2018%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Cédric Doumbè",
-       "langue": "fr",
-       "rang_wikipedia": 5,
-       "page": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A8",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Jake Paul",
-       "langue": "fr",
-       "rang_wikipedia": 6,
-       "page": "https://fr.wikipedia.org/wiki/Jake_Paul",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
-       "langue": "fr",
-       "rang_wikipedia": 7,
-       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Cry Macho",
-       "langue": "fr",
-       "rang_wikipedia": 8,
-       "page": "https://fr.wikipedia.org/wiki/Cry_Macho",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sylvain Durif",
-       "langue": "fr",
-       "rang_wikipedia": 9,
-       "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Mourir peut attendre",
-       "langue": "fr",
-       "rang_wikipedia": 10,
-       "page": "https://fr.wikipedia.org/wiki/Mourir_peut_attendre",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Le Bon, la Brute et le Truand",
-       "langue": "fr",
-       "rang_wikipedia": 11,
-       "page": "https://fr.wikipedia.org/wiki/Le_Bon%2C_la_Brute_et_le_Truand",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "George Michael",
-       "langue": "fr",
-       "rang_wikipedia": 12,
-       "page": "https://fr.wikipedia.org/wiki/George_Michael",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Les Nouvelles Mésaventures de Cliff Booth",
-       "langue": "fr",
-       "rang_wikipedia": 13,
-       "page": "https://fr.wikipedia.org/wiki/Les_Nouvelles_M%C3%A9saventures_de_Cliff_Booth",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Nick Frost",
-       "langue": "fr",
-       "rang_wikipedia": 14,
-       "page": "https://fr.wikipedia.org/wiki/Nick_Frost",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Alison Eastwood",
-       "langue": "fr",
-       "rang_wikipedia": 16,
-       "page": "https://fr.wikipedia.org/wiki/Alison_Eastwood",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "N'oubliez pas les paroles !",
-       "langue": "fr",
-       "rang_wikipedia": 17,
-       "page": "https://fr.wikipedia.org/wiki/N%27oubliez_pas_les_paroles_%21",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "David Lisnard",
-       "langue": "fr",
-       "rang_wikipedia": 18,
-       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Chantons sous la pluie",
-       "langue": "fr",
-       "rang_wikipedia": 19,
-       "page": "https://fr.wikipedia.org/wiki/Chantons_sous_la_pluie",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Dominic McLaughlin",
-       "langue": "fr",
-       "rang_wikipedia": 20,
-       "page": "https://fr.wikipedia.org/wiki/Dominic_McLaughlin",
-       "titres_de_presse": [
-        {
-         "titre": "Dominic McLaughlin, le nouveau Harry Potter, choisi parmi des milliers de candidats",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/dominic-mclaughlin-le-nouveau-harry-potter-choisi-parmi-des-milliers-de-candidats_8314305.html"
-        }
-       ]
-      },
-      {
-       "sujet": "Sarah Knafo",
-       "langue": "fr",
-       "rang_wikipedia": 21,
-       "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "La Belle et la Bête (film, 1946)",
-       "langue": "fr",
-       "rang_wikipedia": 22,
-       "page": "https://fr.wikipedia.org/wiki/La_Belle_et_la_B%C3%AAte_%28film%2C_1946%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Astérix : Le Domaine des dieux",
-       "langue": "fr",
-       "rang_wikipedia": 23,
-       "page": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix_%3A_Le_Domaine_des_dieux",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sondra Locke",
-       "langue": "fr",
-       "rang_wikipedia": 24,
-       "page": "https://fr.wikipedia.org/wiki/Sondra_Locke",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Gene Kelly",
-       "langue": "fr",
-       "rang_wikipedia": 25,
-       "page": "https://fr.wikipedia.org/wiki/Gene_Kelly",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "XNXX",
-       "langue": "fr",
-       "rang_wikipedia": 26,
-       "page": "https://fr.wikipedia.org/wiki/XNXX",
-       "titres_de_presse": []
-      }
-     ],
-     "presse_grand_public": [
-      {
-       "titre": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html"
-      },
-      {
-       "titre": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html"
-      },
-      {
-       "titre": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html"
-      },
-      {
-       "titre": "Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end",
-       "media": "franceinfo",
-       "url": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html"
-      },
-      {
-       "titre": "Luka toujours introuvable : \"on est convaincus qu'il est vivant\", les recherches se poursuivent deux semaines après sa disparition",
-       "media": "franceinfo",
-       "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/luka-toujours-introuvable-on-est-convaincus-qu-il-est-vivant-les-recherches-se-poursuivent-deux-semaines-apres-sa-disparition-3471830.html"
-      },
-      {
-       "titre": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html"
-      },
-      {
-       "titre": "\"La voix du diable\" : le roman graphique qui raconte la genèse et la fabrication de \"L'Exorciste\", un film qui a \"terrorisé le monde\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/bd/la-voix-du-diable-le-roman-graphique-qui-raconte-la-genese-et-la-fabrication-de-l-exorciste-un-film-qui-a-terrorise-le-monde_8342090.html"
-      },
-      {
-       "titre": "Suez visé par une cyberattaque, plusieurs sites du gestionnaire d'eau indisponibles en France",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html"
-      },
-      {
-       "titre": "Un homme soupçonné d'avoir assassiné son ex-compagne mis en examen et placé en détention provisoire à La Réunion",
-       "media": "franceinfo",
-       "url": "https://la1ere.franceinfo.fr/reunion/feminicide-presume-a-saint-joseph-le-principal-suspect-fabrice-hoarau-reconnait-les-faits-et-est-place-en-detention-1770761.html"
-      },
-      {
-       "titre": "Le cabinet d'avocat de Nicolas Sarkozy, François Bayrou ou Pavel Durov, victime d'une cyberattaque",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html"
-      },
-      {
-       "titre": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html"
-      },
-      {
-       "titre": "Neige en abondance dans les Pyrénées et risque d'avalanche marqué pour quatre départements",
-       "media": "franceinfo",
-       "url": "https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/neige-en-abondance-dans-les-pyrenees-et-risque-d-avalanche-marque-pour-quatre-departements-3471806.html"
-      },
-      {
-       "titre": "L'épidémie d'Ebola a fait plus de 7 000 morts en Republique démocratique du Congo",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html"
-      },
-      {
-       "titre": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
-       "media": "franceinfo",
-       "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html"
-      },
-      {
-       "titre": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/l-etat-de-catastrophe-naturelle-en-raison-de-la-secheresse-de-2026-reconnu-pour-plus-de-2-000-nouvelles-communes-en-france_8345240.html"
-      },
-      {
-       "titre": "La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html"
-      },
-      {
-       "titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html"
-      },
-      {
-       "titre": "Deux astronautes vont à nouveau sortir dans l'espace, dimanche, pour réparer une panne sur la Station spatiale internationale",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html"
-      },
-      {
-       "titre": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html"
-      },
-      {
-       "titre": "Chaleur, sécheresse, incendies… Le phénomène El Niño provoque des records de température en Colombie",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/chaleur-secheresse-incendies-le-phenomene-el-nino-provoque-des-records-de-temperature-en-colombie_8345054.html"
-      },
-      {
-       "titre": "\"J'en ai regardé 40\" : comment les films de Noël sont devenus incontournables pendant les fêtes",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/culture/j-en-ai-regarde-40-comment-les-films-de-noel-sont-devenus-incontournables-pendant-les-fetes_8345525.html"
-      },
-      {
-       "titre": "125 hectares de bâtiments en glace : en Chine, le festival de Harbin dresse un village enchanté aux airs de conte de fées",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/monde/chine/125-hectares-de-batiments-en-glace-en-chine-le-festival-de-harbin-dresse-un-village-enchante-aux-airs-de-conte-de-fees_8345522.html"
-      },
-      {
-       "titre": "À Mossoul, Français et Irakiens s'entraident pour faire revivre le patrimoine détruit par Daesh",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/irak/a-mossoul-francais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine-detruit-par-daesh_8345510.html"
-      },
-      {
-       "titre": "Ces chansons qui font les fêtes : Comment les Beatles ont pris le pouvoir dans le studio",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ces-chansons-qui-font-les-fetes-comment-les-beatles-ont-pris-le-pouvoir-dans-le-studio_8314314.html"
-      },
-      {
-       "titre": "Quand la couleur or inonde les périodes festives",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-la-couleur-or-inonde-les-periodes-festives_8314296.html"
-      }
-     ],
-     "ecartes_hors_ligne": 13,
-     "deja_en_ligne": [
-      "Sans bouton pour refuser, les joueurs PlayStation peuvent nourrir l'IA",
-      "Insistez un peu, et l'IA retire son conseil médical",
-      "Votre ancienne mutuelle peut encore exposer votre numéro de Sécu",
-      "Vos anciennes conversations Copilot ne suivront plus après le 31 décembre",
-      "Site des amendes coupé : le SMS qui vous relance est un piège",
-      "Filmer sans être vu : un juge interdit les lunettes de Meta aux Pays-Bas",
-      "Votre virement de Noël attendra lundi , sauf s'il est instantané",
-      "Peluche à IA sous le sapin : marchera-t-elle sans Internet ?",
-      "Une panne Xbox et vos jeux achetés refusent de démarrer",
-      "Face aux cyberattaques, la BCE conseille de garder du liquide chez soi",
-      "La poste belge piratée : des colis prêts mais sans étiquette",
-      "Une IA devine votre code de téléphone en filmant votre pouce",
-      "Carte Leclerc piratée : le vrai prix de vos réductions ?",
-      "Vus des millions de fois, certains jouets n'existent pas",
-      "1Password piégé par un faux recruteur sur LinkedIn",
-      "L'Europe veut couper le défilement infini de TikTok",
-      "Google promet une recherche sans IA aux écoles, et chez vous ?",
-      "Une IA aurait recollé quatre papiers déchiquetés en 20 minutes",
-      "Cdiscount a pu laisser filer votre mot de passe : sert-il ailleurs ?",
-      "Une prise de sang, et votre numéro de Sécu chez un prestataire piraté",
-      "Siri parle français, sauf aux Français",
-      "Des polices d'écriture pour piéger les IA, mais pas sans dégâts",
-      "Ministères du Travail et de la Santé piratés par la même porte",
-      "Obligés de parler à l'IA : près d'un tiers des questions pour rien",
-      "Pas de licenciements massifs, mais des annonces qui ne paraissent plus",
-      "Le doudou de Noël a une IA dans le ventre, et il écoute tout",
-      "On laisse l'IA comparer les prix, pas acheter à notre place",
-      "Tout le monde demande à l'IA, un sur cinq vérifie à chaque fois",
-      "Cyberattaque : le CHU de Guadeloupe passe en plan blanc",
-      "GTA VI sort aujourd'hui, mais sans disque dans la boîte",
-      "1 700 distributeurs disparus en 2025 : votre plan B tient-il ?",
-      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
-      "Une peluche affole la planète. Les robots achètent avant vous."
-     ],
-     "rendez_vous_du_calendrier": [
-      {
-       "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
-       "phase": "pendant",
-       "dates": "du 2026-12-25 au 2026-12-31",
-       "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
-       "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
-       "titres_de_presse": [],
-       "etudes_du_panier": []
-      }
-     ],
-     "themes_suivis_par_la_redaction": [
-      {
-       "theme": "IA et travail",
-       "articles": [
-        {
-         "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
-         "media": "franceinfo Économie",
-         "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html",
-         "date": "2026-12-26",
-         "langue": "français"
-        },
-        {
-         "titre": "Huit façons d’apprendre avec l’IA au travail",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
-         "date": "2026-12-23",
-         "langue": "français"
-        },
-        {
-         "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
-         "date": "2026-12-23",
-         "langue": "français"
-        },
-        {
-         "titre": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
-         "media": "Blog du Modérateur",
-         "url": "https://www.blogdumoderateur.com/comment-rester-a-niveau-metiers-digital-evoluent-sans-cesse/",
-         "date": "2026-12-23",
-         "langue": "français"
-        },
-        {
-         "titre": "AI layoffs could deprive the UK of enough tax to pay all the bills",
-         "media": "The Register",
-         "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-         "date": "2026-12-22",
-         "langue": "anglais"
-        }
-       ]
-      },
-      {
-       "theme": "Données et géopolitique",
-       "articles": [
-        {
-         "titre": "Lost our home in Georgia to eminent domain for a data center",
-         "media": "Hacker News",
-         "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-         "date": "2026-12-26",
-         "langue": "anglais"
-        },
-        {
-         "titre": "Le stationnement résidentiel de Lyon a subi une cyberattaque qui a compromis des données personnelles, mais aucune donnée bancaire",
-         "media": "Clubic",
-         "url": "https://www.clubic.com/actualite-645811-lyon-stationnement-residentiel-cyberattaque-prestataire-mot-de-passe.html",
-         "date": "2026-12-26",
-         "langue": "français"
-        },
-        {
-         "titre": "J’ai testé la conduite assistée de Volkswagen en Chine : loin d’être larguée, elle ose même forcer le passage comme un local",
-         "media": "Numerama",
-         "url": "https://www.numerama.com/vroom/2406879-jai-teste-la-conduite-assistee-de-volkswagen-en-chine-loin-detre-larguee-elle-ose-meme-forcer-le-passage-comme-un-local.html",
-         "date": "2026-12-25",
-         "langue": "français"
-        },
-        {
-         "titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
-         "media": "franceinfo Économie",
-         "url": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html",
-         "date": "2026-12-25",
-         "langue": "français"
-        },
-        {
-         "titre": "C'est signé, Orange ne sera plus seul aux commandes de cinq de ses data centers en France",
-         "media": "Clubic",
-         "url": "https://www.clubic.com/actualite-645739-c-est-signe-orange-ne-sera-plus-seul-aux-commandes-de-cinq-de-ses-data-centers-en-france.html",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "Meta aurait participé à la plus grande opération de piratage de livres de l’histoire des États-Unis",
-         "media": "Siècle Digital",
-         "url": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
-         "date": "2026-12-24",
-         "langue": "français"
-        }
-       ]
-      }
-     ]
-    }
+    "a_verifier": [],
+    "sujet": "Google teste un branchement qui permet à Gemini de lire et résumer les SMS, y compris ceux des correspondants",
+    "categorie": "ia",
+    "reflexes_intro": "Trois gestes avant de confier ses SMS à une IA.",
+    "reflexes": [
+     "Si la fonction arrive chez vous, ne l'activez pas d'un geste : elle se branche dans l'application Gemini, parmi les applications connectées, et se coupe au même endroit.",
+     "Dans les réglages de Gemini, regardez combien de temps l'historique est gardé : 18 mois par défaut, mais on peut choisir plus court.",
+     "Avant d'envoyer une information sensible par SMS, pensez que votre correspondant a peut-être branché une IA sur ses messages."
+    ]
    },
-   "alertes_charte": [
-    "L'essentiel en 2 min : « La conséquence » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
-   ]
+   "fiche": {
+    "sujet": "Connecteur Gemini et Google Messages (bêta, États-Unis)",
+    "note": "Rédigé par Claude à partir des pages d'aide de Google, de Clubic et de 9to5Google."
+   },
+   "alertes_charte": []
   },
   {
    "rubrique": "detour",
@@ -817,51 +210,71 @@
   },
   {
    "rubrique": "meteo_semaine",
-   "auteur": "openai/gpt-oss-120b",
+   "auteur": "openai/gpt-oss-120b, revu par Claude (revue du matin)",
    "entree": {
     "id": "2026-12-27",
     "publie_le": "2026-12-27",
     "du": "2026-12-21",
     "au": "2026-12-26",
-    "titre": "Semaine du 21 au 25 décembre : deux averses chez OVHcloud.",
-    "chapo": "La sonde Iris a suivi les fournisseurs du 21 au 25 décembre. La plupart des services ont fonctionné sans incident, mais OVHcloud a connu deux courtes averses. Ces interruptions soulignent l'importance d'une redondance cloud pour les petites entreprises.",
+    "titre": "Beau fixe chez trois fournisseurs, deux gouttes chez OVHcloud.",
+    "chapo": "Du lundi 21 au samedi 26 décembre, Mistral, Scaleway et IONOS ont répondu à toutes nos mesures. Chez OVHcloud, deux mesures isolées ont échoué, mardi et mercredi soir. Mais nous l'avons très peu regardé : la plupart de nos tentatives ont été refusées, faute d'accès gratuit suffisant.",
     "temps": [
-     "Du 21 au 25 décembre, le tableau météo montre un soleil dominant, avec seulement deux jours d'averse chez OVHcloud. Le 21, 24 et 25 restent entièrement ensoleillés, aucune mesure en échec. Le 22 et le 23 affichent une averse, chaque jour une mesure en échec chez OVHcloud.",
-     "Le 22, l'averse s'est traduite par une coupure de 21 h 21 à 23 h 40, soit 1 mesure en échec sur 17. Le 23, une seconde coupure a duré de 18 h 21 à 19 h 21, 1 mesure en échec sur 10. Les autres fournisseurs (Mistral, Scaleway, IONOS) restent ensoleillés toute la semaine."
+     "Mistral, Scaleway et IONOS sont restés au beau fixe : 1 008 mesures chacun sur six jours, aucun échec. Pour eux, notre sonde vérifie que la porte du service répond, pas chaque modèle d'IA derrière.",
+     "Chez OVHcloud, deux échecs isolés. Mardi 22 vers 21 h 20, le service a renvoyé une erreur de passerelle (code 504) ; mercredi 23 vers 18 h 20, notre demande est restée sans réponse. Chaque fois, la mesure suivante a réussi, mais tard : une heure après mercredi, plus de deux heures après mardi. Nous ne savons donc pas combien de temps ces trous ont duré, ni s'il s'agissait d'une vraie coupure.",
+     "Pourquoi si peu de recul ? Sur environ 170 tentatives par jour chez OVHcloud, presque toutes ont été refusées parce que l'accès gratuit qu'utilise notre sonde avait atteint sa limite. Ces refus ne sont pas des pannes et nous ne les comptons pas. Il ne restait que 68 mesures utilisables sur la semaine, et cinq seulement samedi."
     ],
     "touche": [
      {
-      "titre": "Cloudflare : Increased HTTP Errors in Amsterdam",
-      "texte": "Incidents mineurs signalés par Cloudflare le 21 décembre à Amsterdam.",
+      "titre": "Jeudi matin, des erreurs à Francfort chez Cloudflare.",
+      "texte": "Jeudi 24, de 10 h 28 à 11 h 04, Cloudflare a signalé davantage d'erreurs 522 à Francfort : des sites qui passent par lui n'arrivaient plus à joindre leur propre serveur. Cloudflare ne dit pas combien de sites ont été touchés.",
       "source": {
-       "label": "Increased HTTP Errors in Amsterdam",
-       "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve"
+       "label": "Cloudflare : page de l'incident (en anglais)",
+       "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3"
       },
       "marque": "Cloudflare"
      },
      {
-      "titre": "Cloudflare : Dashboard unavailable for some users",
-      "texte": "Incidents mineurs signalés par Cloudflare le 26 décembre, tableau indisponible.",
+      "titre": "Samedi soir, la console de Cloudflare inaccessible pour certains.",
+      "texte": "Samedi 26 vers 22 h 54, une partie des clients de Cloudflare n'a plus pu ouvrir son tableau de bord, le temps d'une demi-heure environ. Les sites eux-mêmes ont continué de fonctionner, précise Cloudflare. Gênant pour qui voulait changer un réglage en urgence ce soir-là.",
       "source": {
-       "label": "Dashboard unavailable for some users",
+       "label": "Cloudflare : page de l'incident (en anglais)",
        "url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx"
       },
       "marque": "Cloudflare"
      }
     ],
-    "prevision": "Nous n'en avons pas trouvé.",
-    "geste": "Prévoyez une solution de secours ou une redondance pour vos services cloud afin de limiter l'impact de courtes coupures comme celles d'OVHcloud.",
+    "prevision": "Jeudi 31 décembre, dernier jour pour garder ses anciennes conversations Copilot quand on l'utilise avec un compte personnel : il faut s'être connecté à la nouvelle application. Mercredi 6 janvier, OpenAI arrête ses voix de synthèse dans son API.",
+    "geste": "Avant jeudi, demandez aux équipes qui se servent de Copilot avec un compte personnel de s'y reconnecter, ou décidez ensemble que ces conversations peuvent disparaître.",
     "essentiel": [
+     {
+      "categorie": "IA",
+      "icone": "ia",
+      "texte": "Mistral, Scaleway et IONOS au beau fixe toute la semaine."
+     },
+     {
+      "categorie": "IA",
+      "icone": "ia",
+      "texte": "OVHcloud : deux échecs isolés mardi et mercredi soir, sur très peu de mesures."
+     },
      {
       "categorie": "Réseau",
       "icone": "reseau",
-      "texte": "OVHcloud a connu deux courtes coupures, rappelant la dépendance aux fournisseurs cloud."
+      "texte": "Jeudi matin, des erreurs à Francfort chez Cloudflare."
+     },
+     {
+      "categorie": "Prévision",
+      "icone": "prevision",
+      "texte": "Copilot : dernier jour jeudi 31 pour garder ses anciennes conversations."
      }
     ],
     "coup_doeil": [
      {
+      "chiffre": "3",
+      "texte": "fournisseurs européens d'IA sur 4 suivis, sans aucun échec mesuré"
+     },
+     {
       "chiffre": "2",
-      "texte": "coupures chez OVHcloud durant la semaine"
+      "texte": "mesures en échec chez OVHcloud, sur 68 utilisables"
      }
     ],
     "image": "assets/photos/meteo-semaine.jpg",
