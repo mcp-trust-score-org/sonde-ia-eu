@@ -350,7 +350,12 @@ function renderArticle(id) {
   const paras = (arr) => arr.map((p) => `<p>${p}</p>`).join("");
   const pub = a.audience === "public" || a.audience === "detour";
   const backTo = a.audience === "public" ? ["#vies", "Tous connectés"] : a.audience === "detour" ? ["#detour", "Le Détour"] : ["#une", "À la une"];
-  const visual = `<div class="art-img${a.img.includes("/photos/") ? " art-photo" : ""}" style="background-image:url('${a.img}')"></div>`;
+  const ds = DESSOUS[id] || null;   // « Le dessous » : facultatif, lu dans dessous.json
+  const visual = ds && ds.img ? loupeHtml(a, ds) : `<div class="art-img${a.img.includes("/photos/") ? " art-photo" : ""}" style="background-image:url('${a.img}')"></div>`;
+  const voit = ds ? `<section class="voit" aria-label="Ce qu'on voit, ce qu'il y a dessous">
+        <p><span class="voit-k">Ce qu'on voit</span>${ds.voit}</p>
+        <p class="voit-d"><span class="voit-k"><i aria-hidden="true"></i>Dessous${ds.etage ? " · " + ds.etage : ""}</span>${ds.dessous}</p>
+      </section>` : "";
   const srcList = a.sources || (a.source ? [a.source] : []);
   const srcHtml = srcList.length ? `<div class="art-source"><b>${srcList.length > 1 ? "Sources" : "Source"}</b>${srcList.map((x) => `<a href="${x.url}" target="_blank" rel="noopener">${x.label} ↗</a>`).join("")}</div>` : "";
   const suivi = suiviFournisseurs(a);
@@ -374,6 +379,7 @@ function renderArticle(id) {
       <p class="art-meta">L'essentiel en 2 min${a.audience === "public" ? " · Édition grand public" : ""}</p>
     </header>
     <div class="art-body art-court">
+      ${voit}
       <section class="essentiel" aria-label="L'essentiel">
         <p class="ess-kicker">L'essentiel</p>
         <ol>
@@ -421,14 +427,65 @@ function renderArticle(id) {
       <p class="art-meta">${a.time} de lecture${a.audience === "public" ? " · Édition grand public" : ""}${a.demo ? " · Article de démonstration" : ""}</p>
     </header>
     ${visual}
+    ${voit}
     <div class="art-body">
       <section class="step"><span class="step-n">01</span><div><h2>Le fait inattendu</h2>${paras(a.fait)}${blocVideo(a)}</div></section>
       <section class="step"><span class="step-n">02</span><div><h2>La conséquence technologique</h2>${paras(a.consequence)}</div></section>
       <section class="step"><span class="step-n">03</span><div><h2>${pub ? "Et vous ?" : "La dépendance révélée"}</h2>${paras(a.lien)}</div></section>
       ${ending}
     </div>`;
+  armerLoupe(el);
   poserSuite(id);
   return true;
+}
+
+/* ---------- Le dessous : le cercle jaune devient une loupe ----------
+   dessous.json (facultatif) donne, pour un article : ce qu'on voit, ce qu'il y a dessous, et l'image cachée.
+   La surface est l'image de l'article en noir et blanc ; le cercle révèle l'image du dessous, centrée sur son
+   sujet (fx, fy en % de l'image). Il s'ouvre quand l'image arrive à l'écran, suit la souris, s'ouvre au toucher. */
+let DESSOUS = {};
+const att = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+function loupeHtml(a, ds) {
+  const n = (v, d) => (Number.isFinite(+v) ? +v : d);
+  const x = n(ds.x, 66), y = n(ds.y, 46);
+  return `<figure class="ds-loupe" tabindex="0" data-x="${x}" data-y="${y}" style="--x:${x}%;--y:${y}%;--r:0px"
+      aria-label="${att("Image de l'article. Dans la loupe, ce qu'il y a dessous : " + (ds.loupe || ds.dessous))}">
+      <div class="lp-surf" style="background-image:url('${att(a.img)}')"></div>
+      <div class="lp-dess"><div style="background-image:url('${att(ds.img)}');--fx:${n(ds.fx, 50)};--fy:${n(ds.fy, 50)}"></div></div>
+      <span class="lp-anneau" aria-hidden="true"></span>
+      <figcaption class="lp-etiq"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe || ""}</span></figcaption>
+    </figure>`;
+}
+function armerLoupe(racine) {
+  const el = racine && racine.querySelector(".ds-loupe");
+  if (!el) return;
+  const x0 = el.dataset.x, y0 = el.dataset.y;
+  let ouvert = false;
+  const rayon = () => { const b = el.getBoundingClientRect(); return Math.round(Math.min(b.height * 0.4, b.width * 0.22)); };
+  const placer = (x, y) => { el.style.setProperty("--x", x + "%"); el.style.setProperty("--y", y + "%"); };
+  const ouvrir = (o) => {
+    ouvert = o;
+    el.classList.add("anim"); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove("anim"), 600);
+    el.classList.toggle("ouvert", o);
+    el.style.setProperty("--r", o ? rayon() + "px" : "0px");
+  };
+  const ici = (e) => { const b = el.getBoundingClientRect(); placer(((e.clientX - b.left) / b.width * 100).toFixed(1), ((e.clientY - b.top) / b.height * 100).toFixed(1)); };
+  el.addEventListener("pointermove", (e) => { if (e.pointerType !== "mouse") return; ici(e); if (!ouvert) ouvrir(true); });
+  el.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") placer(x0, y0); });
+  el.addEventListener("pointerup", (e) => { if (e.pointerType === "mouse") return; if (ouvert) ouvrir(false); else { ici(e); ouvrir(true); } });
+  el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); placer(x0, y0); ouvrir(!ouvert); } });
+  window.addEventListener("resize", () => { if (ouvert) el.style.setProperty("--r", rayon() + "px"); });
+  if ("IntersectionObserver" in window) {
+    const vu = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { setTimeout(() => ouvrir(true), 300); vu.disconnect(); } }), { threshold: 0.5 });
+    vu.observe(el);
+  } else ouvrir(true);
+}
+if (typeof document !== "undefined") {
+  frais("dessous.json").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
+    DESSOUS = (d && d.articles) || {};
+    const id = (location.hash.match(/^#article-(.+)$/) || [])[1];
+    if (id && DESSOUS[id] && ARTICLES[id]) renderArticle(id);
+  });
 }
 
 /* ---------- Même hauteur de une pour toutes les éditions ----------
