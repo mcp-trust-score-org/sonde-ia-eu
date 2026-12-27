@@ -33,6 +33,7 @@ from zoneinfo import ZoneInfo
 from .themes import etiquette_avec_theme, theme_de
 from .coherence import doublon, titre_perime, titres_en_ligne
 from .flux import ecrire_flux
+from .dessous import pour_le_site as dessous_pour_le_site
 
 PARIS = ZoneInfo("Europe/Paris")
 RUBRIQUES = {"une": "une", "a la une": "une", "à la une": "une", "tous_connectes": "tous_connectes",
@@ -182,6 +183,9 @@ def vers_le_site(p: dict, date: str, liens_a_garder: str | None = None) -> dict:
         "sources": [{"label": s.get("label") or s.get("url"), "url": s["url"]} for s in a.get("sources") or [] if s.get("url")],
         "mini": a.get("une_mini") or {},
     }
+    dessous = dessous_pour_le_site(a.get("dessous"), art["img"])   # la loupe sur la photo (iris/main.js)
+    if dessous:
+        art["dessous"] = dessous
     video = a.get("video") or {}
     if video.get("url"):       # lue par iris/main.js (blocVideo), chargée seulement après un clic du lecteur
         if not VIDEO_ACCEPTEE.match(video["url"]):
