@@ -2121,10 +2121,13 @@ a.pa-carte:hover { border-color: #141414; }
 .fu-h2::after { content: ""; width: 28px; height: 4px; background: var(--yellow); border-radius: 2px; }
 .fu-grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 18px; }
 /* Les autres futurs en carrousel : 3 cartes à l'affiche, des flèches, on fait glisser au doigt (27/12/2026). */
-.fu-grille.fu-carrousel { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 2px 2px 8px; margin: -2px -2px 0; }
+.fu-grille.fu-carrousel { display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 2px 2px 8px; margin: -2px -2px 0; }
 .fu-carrousel::-webkit-scrollbar { display: none; }
-.fu-carrousel .fu-carte { flex: 0 0 calc((100% - 36px) / 3); min-width: 0; scroll-snap-align: start; }
-@media (max-width: 1000px) { .fu-carrousel .fu-carte { flex-basis: calc((100% - 18px) / 2); } }
+.fu-carrousel .fu-carte { flex: 0 0 calc((100% - 44px) / 3); min-width: 0; scroll-snap-align: start; }
+.fu-carrousel .pa-carte .pa-vignette { background-position: center; }
+.fu-carrousel .pa-pied svg { width: 16px; height: 16px; }
+.fu-carrousel .pa-carte-bientot .pa-vignette { opacity: .85; }
+@media (max-width: 1000px) { .fu-carrousel .fu-carte { flex-basis: calc((100% - 22px) / 2); } }
 @media (max-width: 600px) { .fu-carrousel .fu-carte { flex-basis: 82%; } .fu-autres .pa-fleches { display: none; } }
 .fu-carte { display: flex; flex-direction: column; color: #141414; text-decoration: none; }
 .fu-vignette { aspect-ratio: 16 / 5.2; border-radius: 14px; background-size: cover; background-position: center; background-color: #1C1C1C; }

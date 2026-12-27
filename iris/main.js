@@ -1864,13 +1864,22 @@ function futurImage(x) {
   return t && /^[\w\-.]+$/.test(t.image || "") ? "assets/photos/" + t.image : "";
 }
 function futurCarte(x) {
+  // Même carte que les épisodes d'« Une histoire à écouter » (.pa-carte) : image, étiquette, titre, résumé, pied.
   const pret = !!x.publie_le;
   const img = futurImage(x);
-  const sous = pret ? paCourt(x.chapo || "", 70) : (x.date ? `Bientôt · ${dateMini(x.date)}` : "Bientôt");
-  const corps = `<div class="fu-vignette${img ? "" : " pa-soleil"}"${img ? ` style="background-image:url('${echap(img)}')"` : ""} aria-hidden="true"></div>
-    <div class="fu-carte-pied"><div><b class="fu-carte-titre">${echap(x.question)}</b><span class="fu-carte-sous">${echap(sous)}</span></div>
-    ${pret ? `<span class="fu-fleche">${FU_FLECHE}</span>` : ""}</div>`;
-  return pret ? `<a class="fu-carte" href="#plus-etsi-${echap(x.id)}" aria-label="${echap(x.question)}">${corps}</a>` : `<div class="fu-carte fu-carte-bientot">${corps}</div>`;
+  const jour = (d) => (d ? new Date(String(d).slice(0, 10) + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : "");
+  const theme = themeCourt(x.theme);
+  const kicker = pret ? ["Scénario", theme, jour(x.publie_le)].filter(Boolean).join(" · ") : ["Bientôt", theme].filter(Boolean).join(" · ");
+  const chapo = pret ? paCourt(x.chapo || "", 120) : paCourt(x.chapo || "", 120) || "Un nouveau futur à explorer, raconté pas à pas, sources à l'appui.";
+  const audio = /^[\w\-./]+$/.test(x.audio || "");
+  const pied = pret
+    ? `<span>${audio ? PA_ICONE_PLAY + " Écouter · Lire" : "Lire le scénario " + FU_FLECHE}</span><span class="pa-duree">${echap(x.temps_lecture || "")}</span>`
+    : `<span class="pa-pied-bientot">${x.date ? "Le " + echap(jour(x.date)) : "Bientôt"}</span><span class="pa-duree"></span>`;
+  const corps = `<div class="pa-vignette${img ? "" : " pa-soleil"}"${img ? ` style="background-image:url('${echap(img)}')"` : ""} aria-hidden="true"></div>
+      <div class="pa-corps"><span class="pa-kicker pa-kicker-sombre">${echap(kicker)}</span>
+        <b class="pa-titre">${echap(x.question)}</b><span class="pa-chapo">${echap(chapo)}</span>
+        <span class="pa-pied">${pied}</span></div>`;
+  return pret ? `<a class="pa-carte fu-carte" href="#plus-etsi-${echap(x.id)}" aria-label="${echap(x.question)}">${corps}</a>` : `<div class="pa-carte fu-carte pa-carte-bientot">${corps}</div>`;
 }
 function futurAfficher() {
   const boite = document.getElementById("futur-page");
@@ -1916,7 +1925,7 @@ document.addEventListener("click", (ev) => {
   const fleche = ev.target.closest("[data-fu-defile]");
   if (!fleche) return;
   const car = document.querySelector("#futur-page .fu-carrousel"), carte = car && car.querySelector(".fu-carte");
-  if (car && carte) car.scrollBy({ left: Number(fleche.dataset.fuDefile) * (carte.getBoundingClientRect().width + 18), behavior: "smooth" });
+  if (car && carte) car.scrollBy({ left: Number(fleche.dataset.fuDefile) * (carte.getBoundingClientRect().width + 22), behavior: "smooth" });
 });
 document.addEventListener("scroll", (ev) => {
   const car = ev.target;
