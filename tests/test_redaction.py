@@ -133,6 +133,8 @@ ARTICLE_UNE = {
     "lien": ["On dépend d'un modèle précis.", "Combien de temps avant que quelqu'un s'en aperçoive ?"],
     "une_mini": {"fait": "…", "consequence": "…", "dependance": "…"},
     "sources": [{"label": "OVHcloud : page de statut", "url": "https://stspg.io/vlkf6x66jncd"}],
+    "dessous": {"voit": "Une IA plus lente.", "choc": "Pas de panne, pas d'alerte : juste 14 fois plus lent.",
+                "source": "Sonde Iris", "loupe": "un seul modèle, aucun plan B", "objet": "sablier"},
 }
 ARTICLE_TC = {
     "sujet": "Grand Theft Auto VI", "categorie": "jeux-video", "tag": "Jeux vidéo",
@@ -144,6 +146,8 @@ ARTICLE_TC = {
     "reflexe_de_la_semaine": {"titre": "Activez la double authentification.", "texte": "C'est votre bibliothèque."},
     "sources": [{"label": "Exemple : serveurs saturés", "url": "https://exemple.fr/gta"}],
     "une_mini": {"fait": "GTA VI sort aujourd'hui.", "consequence": "Les joueurs attendent.", "dependance": "Le jeu dépend d'un compte."},
+    "dessous": {"voit": "GTA VI sort.", "choc": "La boîte est vendue. Le disque n'y est pas.", "source": "Rockstar",
+                "loupe": "le jeu reste sur les serveurs", "objet": "manette"},
 }
 
 
