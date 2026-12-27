@@ -529,24 +529,15 @@ function armerLoupe(racine) {
 }
 // Le grand titre : si son article a un dessous, la photo devient une loupe (même procédé que dans l'article).
 function loupesUne() {
+  // Le grand titre (À la une, Tous connectés) : pas de rond sur la photo, seulement la petite étiquette « Dessous ».
   if (typeof document === "undefined") return;
   document.querySelectorAll(".une-hero").forEach((h) => {
     const img = h.querySelector(".une-hero-img"), lien = h.querySelector("a.read");
     const id = lien && (lien.getAttribute("href") || "").replace(/^#article-/, "");
     const ds = id && (DESSOUS[id] || (ARTICLES[id] && ARTICLES[id].dessous));
-    if (!img || !ds || !ds.img || img.classList.contains("ds-zone")) return;
-    const n = (v, d) => (Number.isFinite(+v) ? +v : d);
-    const x = n(ds.fx, n(ds.une_x, 58)), y = n(ds.fy, n(ds.une_y, 42));
-    img.classList.add("ds-zone");
-    img.dataset.x = x; img.dataset.y = y;
-    if (Number.isFinite(+ds.fx)) { img.dataset.fx = +ds.fx; img.dataset.fy = +ds.fy; }
-    img.style.setProperty("--x", x + "%"); img.style.setProperty("--y", y + "%"); img.style.setProperty("--r", "0px");
-    img.setAttribute("role", "img"); img.tabIndex = 0;
-    img.setAttribute("aria-label", "Photo du grand titre. Dans la loupe, ce qu'il y a dessous : " + (ds.loupe || ds.dessous));
-    img.insertAdjacentHTML("beforeend", `<div class="lp-dess"><div style="background-image:url('${att(ds.img)}')"></div></div>
-      <span class="lp-anneau" aria-hidden="true"></span>
-      <span class="lp-etiq"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe || ""}</span></span>`);
-    armerLoupe(img);
+    if (!img || !ds || !ds.loupe || img.classList.contains("ds-zone")) return;
+    img.classList.add("ds-zone", "ouvert");
+    img.insertAdjacentHTML("beforeend", `<span class="lp-etiq"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe}</span></span>`);
   });
 }
 if (typeof document !== "undefined") {

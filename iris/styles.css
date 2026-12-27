@@ -2706,11 +2706,6 @@ button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
 }
 @media (prefers-reduced-motion: reduce) { :is(.ds-loupe, .ds-zone).anim .lp-dess, :is(.ds-loupe, .ds-zone).anim .lp-anneau, :is(.ds-loupe, .ds-zone) .lp-etiq { transition: none; } }
 
-/* La loupe sur la photo du grand titre (27/12/2026) : le dessous passe au-dessus du dégradé sombre. */
-.une-hero-img.ds-zone { cursor: crosshair; touch-action: pan-y; overflow: hidden; }
-.une-hero-img.ds-zone .lp-dess, .une-hero-img.ds-zone .lp-anneau, .une-hero-img.ds-zone .lp-etiq { z-index: 1; }
-.une-hero-img.ds-zone .lp-etiq { left: auto; right: 14px; }
-/* Sur la photo du grand titre (souvent plus haute que large), l'image cachée reste entière : l'objet n'est pas zoomé. */
-.une-hero-img.ds-zone .lp-dess > div { background-size: contain; background-repeat: no-repeat; background-color: #0A0A0A; }
-.une-hero-img.ds-zone:focus-visible { outline: 3px solid #FFCC00; outline-offset: -3px; }
-@media (max-width: 720px) { .une-hero-img.ds-zone .lp-etiq { top: 10px; bottom: auto; left: 10px; right: auto; font-size: 12.5px; } }
+/* Le grand titre : seulement l'étiquette « Dessous », en haut à droite de la photo (pas de rond). */
+.une-hero-img.ds-zone .lp-etiq { z-index: 1; left: auto; right: 14px; top: 14px; bottom: auto; max-width: min(420px, calc(100% - 28px)); }
+@media (max-width: 720px) { .une-hero-img.ds-zone .lp-etiq { top: 10px; left: 10px; right: auto; font-size: 12.5px; } }
