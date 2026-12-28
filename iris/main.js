@@ -3130,7 +3130,7 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
   const rangee = (x) => {
     const j = Math.round((Date.parse(x.date) - auj) / 864e5);
     return `<div class="cft-ligne" role="row" data-cf-etiquette="${htmlSur(x.etiquette)}">
-      <div class="cft-date" role="cell">${dateCf(x.date)}${j > 0 && j <= 60 ? `<span class="cft-j">J−${j}</span>` : ""}</div>
+      <div class="cft-date" role="cell">${dateCf(x.date)}${j > 0 && j <= 60 ? `<span class="cft-j">J−${j}</span>` : ""}${j > 0 ? boutonRappel(x) : ""}</div>
       <div class="cft-qui" role="cell">${htmlSur(x.qui)}</div>
       <div class="cft-type" role="cell"><span class="cft-tag cft-${htmlSur(x.etiquette)}">${htmlSur(CF_ETIQUETTES[x.etiquette] || x.etiquette)}</span></div>
       <div class="cft-fait" role="cell">${htmlSur(x.fait)} <a class="cft-source" href="${htmlSur(x.source.url)}" target="_blank" rel="noopener">Source : ${htmlSur(x.source.media)} ↗</a></div>
@@ -3141,6 +3141,17 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
       <div class="cft-tete" role="row"><span role="columnheader">Date</span><span role="columnheader">Fournisseur</span><span role="columnheader">Type</span><span role="columnheader">Ce qui change</span><span role="columnheader">Pour les entreprises</span></div>
       ${l.map(rangee).join("")}</div>`;
   const maj = f && f.mis_a_jour ? `Mis à jour le ${dateCf(f.mis_a_jour)} ${String(f.mis_a_jour).slice(0, 4)}` : "";
+  // La prochaine échéance, en compte à rebours (jusqu'à minuit, heure de Paris, le jour J)
+  const proche = liste.find((x) => Date.parse(x.date) > auj);
+  const premiere = (s) => { const m = String(s || "").match(/^.*?[.!?](\s|$)/); return (m ? m[0] : String(s || "")).trim(); };
+  const rebours = proche ? `<div class="cfr">
+      <div class="cfr-texte"><p class="cfr-sur">Prochaine échéance · ${dateCf(proche.date)}</p>
+        <h3 class="cfr-titre">${htmlSur(proche.qui)} <span class="cft-tag cft-${htmlSur(proche.etiquette)}">${htmlSur(CF_ETIQUETTES[proche.etiquette] || proche.etiquette)}</span></h3>
+        <p class="cfr-fait">${htmlSur(premiere(proche.pour || proche.fait))}</p></div>
+      <div class="cfr-droite"><div class="cfr-horloge" data-cf-rebours="${htmlSur(proche.date)}" aria-label="Temps restant avant le ${htmlSur(proche.date)}">
+        <div><b data-u="j">–</b><span>jours</span></div><div><b data-u="h">–</b><span>heures</span></div><div><b data-u="m">–</b><span>min</span></div><div><b data-u="s">–</b><span>s</span></div></div>
+        ${boutonRappel(proche, true)}</div>
+    </div>` : "";
   return `<section class="cf cf-tableau" aria-labelledby="cf-titre">
     <div class="cf-image" aria-hidden="true"></div>
     <div class="cf-entete">
@@ -3148,6 +3159,7 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
       <h2 class="cf-titre" id="cf-titre">Côté <br/>fournisseurs</h2>
       <p class="cf-chapo">Ce qui change chez ceux qui vendent l'IA, et ce que <mark>ça change pour les entreprises</mark> dans les prochaines semaines.</p>
     </div>
+    ${rebours}
     <div data-acces="plus">
       <div class="cf-filtres" role="group" aria-label="Filtrer par type de changement"><button type="button" class="cf-filtre" data-cf-filtre="" aria-pressed="true">Tout</button>${etiquettes}</div>
       ${tableau(liste)}
@@ -3161,6 +3173,60 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
         <button type="button" class="btn btn-yellow" data-set-plan="plus">Devenir Membre</button></div>
     </div>
   </section>`;
+}
+/* ---------- Le compte à rebours et les rappels (Côté fournisseurs) ----------
+   « Me le rappeler » : un rendez-vous dans l'agenda (fichier .ics, alerte la veille). La notification la veille viendra
+   ensuite (il faut garder les rappels côté serveur et les envoyer la veille au matin). */
+const CLOCHE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>';
+function lireRappels() { try { return JSON.parse(localStorage.getItem("iris-rappels") || "[]"); } catch (e) { return []; } }
+// Le titre du rendez-vous : le fournisseur et le début du fait (« Microsoft : Les utilisateurs de Copilot… »)
+function titreRappel(x) { const f = String(x.fait || "").split(/(?<=[.!?])\s/)[0]; return `${x.qui} : ${f.length > 90 ? f.slice(0, 88).replace(/\s+\S*$/, "") + "…" : f}`; }
+function boutonRappel(x, grand) {
+  const cle = `${x.date}|${x.qui}`, pris = lireRappels().includes(cle);
+  return `<span class="rap-place${grand ? " rap-grand" : ""}"><button type="button" class="rap${pris ? " ok" : ""}" data-rappel="${htmlSur(cle)}" data-titre="${htmlSur(titreRappel(x))}" aria-expanded="false">${pris ? "✓ Rappel prévu" : CLOCHE + (grand ? " Me le rappeler" : " Rappel")}</button></span>`;
+}
+function icsRappel(date, titre) {
+  const j = date.replace(/-/g, ""), f = new Date(date + "T12:00"); f.setDate(f.getDate() + 1);
+  const txt = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//IRIS//Echeances//FR", "BEGIN:VEVENT", `UID:${j}-${Math.random().toString(36).slice(2)}@iris-club-media.com`,
+    `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`, `DTSTART;VALUE=DATE:${j}`, `DTEND;VALUE=DATE:${f.toISOString().slice(0, 10).replace(/-/g, "")}`,
+    `SUMMARY:IRIS · ${titre}`, "DESCRIPTION:Échéance côté fournisseurs\\, repérée par IRIS. https://www.iris-club-media.com/#fournisseurs",
+    "BEGIN:VALARM", "TRIGGER:-P1D", "ACTION:DISPLAY", `DESCRIPTION:Demain : ${titre}`, "END:VALARM", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  return URL.createObjectURL(new Blob([txt], { type: "text/calendar;charset=utf-8" }));
+}
+if (typeof document !== "undefined") {
+  const fermerRappels = () => document.querySelectorAll(".rap-menu").forEach((m) => { const b = m.parentElement.querySelector("[data-rappel]"); if (b) b.setAttribute("aria-expanded", "false"); m.remove(); });
+  const marquer = (cle, oui) => {
+    const l = lireRappels().filter((c) => c !== cle); if (oui) l.push(cle);
+    try { localStorage.setItem("iris-rappels", JSON.stringify(l)); } catch (e) {}
+    document.querySelectorAll(`[data-rappel="${CSS.escape(cle)}"]`).forEach((b) => { b.classList.toggle("ok", oui); b.innerHTML = oui ? "✓ Rappel prévu" : CLOCHE + (b.closest(".rap-grand") ? " Me le rappeler" : " Rappel"); });
+  };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-rappel]");
+    if (b) {
+      const ouvert = b.getAttribute("aria-expanded") === "true"; fermerRappels(); if (ouvert) return;
+      const cle = b.dataset.rappel, date = cle.split("|")[0], titre = b.dataset.titre;
+      b.setAttribute("aria-expanded", "true");
+      b.insertAdjacentHTML("afterend", `<div class="rap-menu" role="menu">
+        <a role="menuitem" href="${icsRappel(date, titre)}" download="iris-${date}.ics" data-rappel-agenda="${htmlSur(cle)}">Ajouter à mon agenda<small>Apple, Google ou Outlook, avec une alerte la veille</small></a>
+        ${lireRappels().includes(cle) ? `<button type="button" role="menuitem" data-rappel-annuler="${htmlSur(cle)}">Annuler le rappel</button>` : ""}</div>`);
+      return;
+    }
+    const n = e.target.closest("[data-rappel-notif], [data-rappel-agenda]");
+    if (n) { const cle = n.dataset.rappelNotif || n.dataset.rappelAgenda; setTimeout(() => { fermerRappels(); marquer(cle, true); }, 60); return; }
+    const a = e.target.closest("[data-rappel-annuler]");
+    if (a) { fermerRappels(); marquer(a.dataset.rappelAnnuler, false); return; }
+    if (!e.target.closest(".rap-menu")) fermerRappels();
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") fermerRappels(); });
+  // Le compte à rebours : minuit, heure de Paris, le jour J (une seule minuterie pour la page)
+  const parisMinuit = (d) => { const m = +d.slice(5, 7); return Date.parse(`${d}T00:00:00${m >= 4 && m <= 10 ? "+02:00" : "+01:00"}`); };
+  const deux = (n) => String(n).padStart(2, "0");
+  setInterval(() => document.querySelectorAll("[data-cf-rebours]").forEach((h) => {
+    if (!h.offsetParent) return;
+    const s = Math.max(0, Math.floor((parisMinuit(h.dataset.cfRebours) - Date.now()) / 1000));
+    const v = { j: Math.floor(s / 86400), h: deux(Math.floor(s % 86400 / 3600)), m: deux(Math.floor(s % 3600 / 60)), s: deux(s % 60) };
+    h.querySelectorAll("[data-u]").forEach((b) => { b.textContent = v[b.dataset.u]; });
+  }), 1000);
 }
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-cf-filtre]");

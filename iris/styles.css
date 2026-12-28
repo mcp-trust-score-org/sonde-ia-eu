@@ -2721,3 +2721,39 @@ a.photo-card { position: relative; }
 .pc-dessous i { flex: none; width: 13px; height: 13px; border-radius: 50%; border: 2.5px solid #FFCC00; }
 .pc-dessous b { color: #FFCC00; margin-right: 3px; }
 @media (max-width: 600px) { .pc-dessous { font-size: 12px; left: 8px; top: 8px; max-width: calc(100% - 16px); } }
+
+/* Côté fournisseurs : le compte à rebours de la prochaine échéance et les rappels (28/12/2026) */
+.cfr { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px 28px; align-items: center; margin: 4px 0 22px; padding: 20px 22px;
+  background: #0A0A0A; color: #F4F1EA; border-radius: 14px; }
+.cfr-sur { margin: 0 0 8px; font-size: 13px; font-weight: 500; letter-spacing: .02em; text-transform: uppercase; color: #FFCC00; }
+.cfr-titre { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-family: var(--f-analyse); font-weight: 700; font-size: 26px; line-height: 1.1; color: #F4F1EA; }
+.cfr-titre .cft-tag { font-size: 12px; }
+.cfr-fait { margin: 10px 0 0; font-size: 15px; line-height: 1.45; color: #D6D1C8; max-width: 60ch; }
+.cfr-droite { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.cfr-horloge { display: flex; gap: 8px; }
+.cfr-horloge div { width: 70px; padding: 9px 0 7px; text-align: center; background: #171717; border: 1px solid #2A2A2A; border-radius: 10px; }
+.cfr-horloge b { display: block; font-family: Archivo, "Barlow Condensed", sans-serif; font-style: italic; font-stretch: 72%; font-weight: 900; font-size: 38px; line-height: 1; color: #FFCC00; font-variant-numeric: tabular-nums; }
+.cfr-horloge span { font-size: 11.5px; color: #A9A39A; }
+.rap-place { position: relative; display: inline-block; }
+.cft-date .rap-place { display: block; margin-top: 8px; }
+.rap { display: inline-flex; align-items: center; gap: 5px; font: 700 12px var(--f-body); color: #0A0A0A; background: transparent; border: 1px solid #0A0A0A; border-radius: 99px; padding: 4px 10px; cursor: pointer; white-space: nowrap; }
+.rap svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.rap:hover { background: #0A0A0A; color: #FFCC00; }
+.rap.ok { background: #FFCC00; border-color: #FFCC00; color: #0A0A0A; }
+.rap-grand .rap { font-size: 14px; padding: 8px 16px; color: #F4F1EA; border-color: #4A4A4A; }
+.rap-grand .rap svg { width: 16px; height: 16px; }
+.rap-grand .rap:hover { border-color: #FFCC00; color: #FFCC00; background: transparent; }
+.rap-grand .rap.ok { color: #0A0A0A; }
+.rap-menu { position: absolute; left: 0; top: calc(100% + 6px); z-index: 20; width: 250px; background: #1B1B1B; border: 1px solid #3a3a3a; border-radius: 12px; padding: 5px; box-shadow: 0 14px 40px rgba(0,0,0,.45); }
+.rap-grand .rap-menu { left: auto; right: 0; }
+.rap-menu button, .rap-menu a { display: block; width: 100%; text-align: left; font: 600 14px var(--f-body); color: #F4F1EA; background: none; border: 0; border-radius: 8px; padding: 9px 11px; cursor: pointer; text-decoration: none; white-space: normal; }
+.rap-menu button:hover, .rap-menu a:hover { background: #2A2A2A; }
+.rap-menu small { display: block; font-weight: 500; color: #A9A39A; font-size: 12px; margin-top: 2px; }
+@media (max-width: 760px) {
+  .cfr { grid-template-columns: minmax(0, 1fr); padding: 16px; }
+  .cfr-titre { font-size: 22px; }
+  .cfr-droite { align-items: flex-start; }
+  .cfr-horloge div { width: 62px; }
+  .cfr-horloge b { font-size: 30px; }
+  .rap-grand .rap-menu { left: 0; right: auto; }
+}
