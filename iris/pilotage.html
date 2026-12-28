@@ -184,10 +184,14 @@ fetch("/d/donnees/pilotage.json?t=" + Math.floor(Date.now() / 60000), { cache: "
   if (s.mesure.etat !== "ok") afaire.push({ c: "rouge", t: `La mesure horaire n'est pas passée depuis ${depuis(s.mesure.derniere).replace("il y a ", "")}. Regardez Actions → Mesure horaire.` });
   if (!auj.redaction_lancee) afaire.push({ c: "rouge", t: "La rédaction du jour n'a pas tourné : Actions → Relevés quotidiens → Run workflow." });
   (auj.lignes || []).filter((l) => ["brouillon prêt", "à vérifier"].includes(l.etat)).forEach((l) => afaire.push({ c: l.etat === "à vérifier" ? "" : "", t: `${l.nom} : un brouillon ${l.etat === "à vérifier" ? "avec des points à vérifier" : "est prêt"}. À relire puis publier.` }));
+  // Suites à vérifier : un article déjà publié dont le sujet continue de monter dans la presse (l'info a pu changer).
+  (p.suites || []).forEach((x) => afaire.push({ c: "", h: `<b>Suite à vérifier</b> : « ${echap(x.titre || "")} » (publié le ${jour(x.publie_le)}). ${x.medias} médias en reparlent depuis le ${jour(x.du)} : l'info a peut-être changé. `
+    + (x.exemples || []).map((e) => `<a href="${echap(e.url)}" target="_blank" rel="noopener">${echap(e.media)}</a>`).join(" · ")
+    + ` · <a href="https://www.iris-club-media.com/#article-${encodeURIComponent(x.id)}" target="_blank" rel="noopener">notre article</a>` }));
   const ratio = (s.jours.slice(-1)[0] || {});
   if (ratio.veille_prevue && ratio.veille / ratio.veille_prevue < 0.25) afaire.push({ c: "", t: `GitHub ne lance la veille que ${ratio.veille} fois sur ${ratio.veille_prevue} prévues aujourd'hui : les alertes peuvent arriver avec du retard.` });
   if (!afaire.length) afaire.push({ c: "ok", t: "Rien à signaler : tout tourne comme prévu." });
-  document.getElementById("afaire").innerHTML = afaire.map((x) => `<li class="${x.c}">${echap(x.t)}</li>`).join("");
+  document.getElementById("afaire").innerHTML = afaire.map((x) => `<li class="${x.c}">${x.h || echap(x.t)}</li>`).join("");
 
   rythme(p);
   fils();
