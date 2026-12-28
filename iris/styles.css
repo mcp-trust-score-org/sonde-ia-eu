@@ -1329,6 +1329,7 @@ button.mxb-cadre:hover { box-shadow: 0 0 0 3px var(--yellow); }
 /* Le Détour : la vedette en grand, puis le carrousel sur toute la largeur */
 .ext-grid > .carrousel, .ext-grid > .cards3 { grid-column: 1 / -1; }
 .ext-rangee > .ext-card { height: auto; }
+.ext-rangee { padding-top: 4px; margin-top: -4px; }   /* la carte monte de 3 px au survol : son contour jaune reste entier */
 .ext-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .ext-grid > .carrousel { min-width: 0; }
 @media (max-width: 1000px) { .ext-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
