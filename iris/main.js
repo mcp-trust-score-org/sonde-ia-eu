@@ -544,6 +544,14 @@ function loupesUne() {
     img.classList.add("ds-zone", "ouvert");
     img.insertAdjacentHTML("beforeend", `<span class="lp-etiq"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe}</span></span>`);
   });
+  // Les cartes d'articles (À la une, Tous connectés) : la même petite étiquette, sur l'image.
+  document.querySelectorAll("a.photo-card").forEach((c) => {
+    const id = (c.getAttribute("href") || "").replace(/^#article-/, "");
+    const ds = id && (DESSOUS[id] || (ARTICLES[id] && ARTICLES[id].dessous));
+    const img = c.querySelector(".pc-img");
+    if (!img || !ds || !ds.loupe || c.querySelector(".pc-dessous")) return;
+    img.insertAdjacentHTML("afterend", `<span class="pc-dessous"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe}</span></span>`);
+  });
 }
 if (typeof document !== "undefined") {
   frais("dessous.json").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
@@ -1515,6 +1523,7 @@ frais("publies.json")
         loupesUne();
       }
       cartesUne.insertAdjacentHTML("afterbegin", cartes);
+      loupesUne();
     }
     daterCartes(cartesUne);
 
@@ -1534,6 +1543,7 @@ frais("publies.json")
         loupesUne();
       }
       grille.insertAdjacentHTML("afterbegin", cartes);
+      loupesUne();
       daterCartes(grille);
     }
 
