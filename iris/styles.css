@@ -2709,3 +2709,7 @@ button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
 /* Le grand titre : seulement l'étiquette « Dessous », en haut à droite de la photo (pas de rond). */
 .une-hero-img.ds-zone .lp-etiq { z-index: 1; left: auto; right: 14px; top: 14px; bottom: auto; max-width: min(420px, calc(100% - 28px)); }
 @media (max-width: 720px) { .une-hero-img.ds-zone .lp-etiq { top: 10px; left: 10px; right: auto; font-size: 12.5px; } }
+
+/* Article corrigé après publication (28/12/2026) */
+.art-maj { margin: 14px 0 0; padding: 10px 14px; border-left: 4px solid #FFCC00; background: rgba(255, 204, 0, .08); border-radius: 0 8px 8px 0; font-size: 15px; line-height: 1.45; color: #D6D1C8; max-width: 70ch; }
+.art-maj b { color: #FFCC00; margin-right: 4px; }

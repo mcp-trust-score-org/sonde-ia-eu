@@ -352,6 +352,9 @@ function renderArticle(id) {
   const backTo = a.audience === "public" ? ["#vies", "Tous connectés"] : a.audience === "detour" ? ["#detour", "Le Détour"] : ["#une", "À la une"];
   const ds = DESSOUS[id] || a.dessous || null;   // « Le dessous » : dans l'article publié, ou dans dessous.json (anciens)
   const visual = ds && ds.img ? loupeHtml(a, ds) : `<div class="art-img${a.img.includes("/photos/") ? " art-photo" : ""}" style="background-image:url('${a.img}')"></div>`;
+  // Article corrigé après publication : la mise à jour est dite, en tête (publies.json, champ « mis_a_jour »).
+  const mj = a.mis_a_jour && a.mis_a_jour.texte ? a.mis_a_jour : null;
+  const majHtml = mj ? `<p class="art-maj"><b>Mis à jour le ${new Date(String(mj.date || "").slice(0, 10) + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}</b> ${mj.texte}</p>` : "";
   const voit = ds ? `<section class="voit" aria-label="Ce qu'on voit, ce qu'il y a dessous">
         <p><span class="voit-k">Ce qu'on voit</span>${ds.voit}</p>
         <p class="voit-d"><span class="voit-k"><i aria-hidden="true"></i>Dessous${ds.etage ? " · " + ds.etage : ""}</span>${ds.dessous}${ds.source || ds.ia ? `<small class="voit-src">${ds.source ? "Source : " + ds.source : ""}${ds.source && ds.ia ? " · " : ""}${ds.ia ? "image du dessous créée avec un outil d'IA" : ""}</small>` : ""}</p>
@@ -377,6 +380,7 @@ function renderArticle(id) {
       <span class="flag ${a.tagClass || ""}">${a.tag}</span>
       <h1 class="display art-title">${a.title}</h1>
       <p class="art-meta">L'essentiel en 2 min${a.audience === "public" ? " · Édition grand public" : ""}</p>
+      ${majHtml}
     </header>
     <div class="art-body art-court">
       ${voit}
@@ -425,6 +429,7 @@ function renderArticle(id) {
       <h1 class="display art-title">${a.title}</h1>
       <p class="art-chapo">${a.chapo}</p>
       <p class="art-meta">${a.time} de lecture${a.audience === "public" ? " · Édition grand public" : ""}${a.demo ? " · Article de démonstration" : ""}</p>
+      ${majHtml}
     </header>
     ${visual}
     ${voit}
