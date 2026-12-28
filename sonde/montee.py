@@ -85,7 +85,8 @@ def _jour(a: dict) -> str:
     return str(a.get("date") or a.get("vu_le") or "")[:10]
 
 
-def _deja_traites(publies: dict, depuis: str) -> list[tuple[str, set[str]]]:
+def _deja_traites(publies: dict, depuis: str) -> list[tuple[str, set[str], str, str]]:
+    """(date, mots, id, titre) de chaque article publié depuis `depuis`."""
     sortie = []
     for rubrique, liste in (publies or {}).items():
         if not isinstance(liste, list):
@@ -95,7 +96,8 @@ def _deja_traites(publies: dict, depuis: str) -> list[tuple[str, set[str]]]:
                 continue
             texte = " ".join(str(a.get(k) or "") for k in ("titre", "title", "chapo", "tag"))
             texte = re.sub(r"<[^>]+>", " ", texte)
-            sortie.append((str(a.get("date"))[:10], mots_du_titre(texte)))
+            titre = re.sub(r"<[^>]+>", "", str(a.get("title") or a.get("titre") or "")).strip()
+            sortie.append((str(a.get("date"))[:10], mots_du_titre(texte), str(a.get("id") or ""), titre))
     return sortie
 
 
@@ -163,10 +165,12 @@ def sujets_qui_montent(tend: dict, publies: dict | None, aujourd_hui: str, jours
                 mots.append(max(sorted(voisins), key=lambda m: voisins[m]))
         # Déjà traité : le mot le plus rare (celui qui fait le sujet) figure dans un article publié.
         rare = min(cle, key=lambda m: freq[m])
-        traite = next((d for d, mots_pub in deja if rare in mots_pub), None)
+        art = next(((d, i, t) for d, mots_pub, i, t in deja if rare in mots_pub), None)
+        traite = art[0] if art else None
         sujets.append({
             "mots": mots, "medias": medias, "titres": len(groupe), "jours": nb_jours,
             "du": jours_vus[0], "au": jours_vus[-1], "deja_traite_le": traite,
+            "article_traite": {"date": art[0], "id": art[1], "titre": art[2]} if art else None,
             "exemples": [{k: titres[i][k] for k in ("media", "titre", "url", "jour")} for i in groupe[:4]],
         })
         if len(sujets) >= n:

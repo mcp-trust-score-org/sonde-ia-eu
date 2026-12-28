@@ -226,6 +226,27 @@ def site(racine: Path) -> dict:
     }
 
 
+def suites(racine: Path, aujourd_hui: str) -> list[dict]:
+    """Un article déjà publié dont le sujet continue de monter dans la presse APRÈS sa publication : la suite est
+    peut-être à vérifier (l'info a pu changer, comme la loi sur les puces que Trump a finalement refusé de signer).
+    Lu dans les « sujets qui montent » du brouillon du jour ; un article corrigé depuis (mis_a_jour) n'est plus signalé."""
+    prop = _lire(racine / "redaction" / "propositions" / f"{aujourd_hui}.json", {}) or {}
+    publies = _lire(racine / "iris" / "publies.json", {}) or {}
+    corrige = {a.get("id"): str((a.get("mis_a_jour") or {}).get("date") or "") for k in ("une", "tous_connectes")
+               for a in publies.get(k) or [] if isinstance(a, dict)}
+    sortie, vus = [], set()
+    for s in prop.get("sujets_qui_montent") or []:
+        art = s.get("article_traite") or {}
+        if not art.get("id") or art["id"] in vus or not s.get("au") or s["au"] <= art.get("date", ""):
+            continue   # pas d'article, ou rien de nouveau depuis sa publication
+        if corrige.get(art["id"], "") >= s["au"]:
+            continue   # déjà mis à jour après les derniers titres
+        vus.add(art["id"])
+        sortie.append({"id": art["id"], "titre": art.get("titre"), "publie_le": art.get("date"), "medias": s.get("medias"),
+                       "du": s.get("du"), "au": s.get("au"), "mots": s.get("mots"), "exemples": (s.get("exemples") or [])[:3]})
+    return sortie
+
+
 def produire(racine: Path, sortie: Path, maintenant: datetime | None = None) -> dict:
     maintenant = maintenant or datetime.now(timezone.utc)
     try:
@@ -237,6 +258,7 @@ def produire(racine: Path, sortie: Path, maintenant: datetime | None = None) -> 
     depuis = str((conf.get("pilotage") or {}).get("suivi_depuis") or "") or None
     res = {"genere_le": maintenant.isoformat(timespec="seconds"), "suivi_depuis": depuis,
            "redaction": redaction(racine, maintenant.astimezone(PARIS).date(), rythme, suivi_depuis=depuis),
-           "sonde": sonde(racine, maintenant), "site": site(racine)}
+           "sonde": sonde(racine, maintenant), "site": site(racine),
+           "suites": suites(racine, maintenant.astimezone(PARIS).date().isoformat())}
     (sortie / "pilotage.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     return res
