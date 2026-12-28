@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-28T18:41:11+00:00",
+ "genere_le": "2026-12-28T18:51:20+00:00",
  "fournisseurs": {
   "mistral": {
    "type": "lien",
@@ -41,18 +41,18 @@
   "ovhcloud": {
    "type": "statuspage",
    "url": "https://public-cloud.status-ovhcloud.com",
-   "erreur": "page de statut illisible (ReadTimeout)"
-  },
-  "ionos": {
-   "type": "statuspage",
-   "url": "https://status.ionos.cloud",
    "etat_officiel": "Tout fonctionne",
    "gravite": 0,
    "incident_en_cours": null,
    "incidents_30j": [],
    "composants_suivis": [
-    "AI Model Hub"
+    "AI & Machine Learning || AI Endpoint"
    ]
+  },
+  "ionos": {
+   "type": "statuspage",
+   "url": "https://status.ionos.cloud",
+   "erreur": "page de statut illisible (ReadTimeout)"
   }
  }
 }
