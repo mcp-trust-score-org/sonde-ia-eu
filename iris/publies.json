@@ -1,6 +1,84 @@
 {
  "une": [
   {
+   "id": "20261228-google-ferme-gemini-aux-attaques-contre-le-chiffre",
+   "rubrique": "une",
+   "date": "2026-12-28",
+   "tag": "IA, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/ia.jpg",
+   "theme": "ia",
+   "time": "4 min",
+   "title": "Google <mark>ferme Gemini</mark> aux attaques contre le chiffrement",
+   "chapo": "Google DeepMind a annoncé dimanche des garde-fous qui empêchent ses derniers modèles Gemini d'aider à casser le chiffrement utilisé partout. C'est un usage de plus que le fournisseur décide seul de fermer. Et Google admet que son filtre refusera parfois des demandes légitimes.",
+   "fait": [
+    "Dans un billet publié dimanche, Google DeepMind explique que ses modèles les plus récents, Carbon et Neon, refuseront d'aider à casser des systèmes de chiffrement largement utilisés, ou à affaiblir les hypothèses mathématiques sur lesquelles ils reposent. Google ajoutera cette interdiction à sa politique d'usage de l'IA, sans dire quand.",
+    "L'entreprise invoque l'appel lancé début décembre par la NSA et d'autres agences américaines à passer vite au chiffrement post-quantique, et l'idée que l'IA rapproche le risque de voir ces protections tomber. Restent permis : la sécurité défensive, comme la migration vers le post-quantique ou les revues de sécurité, l'enseignement de la cryptographie et la vérification de preuves mathématiques."
+   ],
+   "consequence": [
+    "Le tri est automatique, et Google reconnaît qu'il produira à l'occasion des refus inutiles, qu'il dit vouloir réduire. Le billet ne décrit pas comment un client peut faire valoir un usage légitime ; il cite seulement un programme mené avec des spécialistes de la cyberdéfense.",
+    "Il ne précise pas non plus quels produits sont concernés : application, accès pour les développeurs ou offre cloud pour les entreprises. Pour un client, la règle change sans contrat renégocié ni date d'effet publiée."
+   ],
+   "lien": [
+    "Début décembre, Anthropic avait déjà restreint les travaux de cryptanalyse menés avec Claude. Deux grands fournisseurs fixent désormais eux-mêmes ce que l'on peut chercher en cryptographie avec leurs outils, au nom de la sécurité, et chacun avec ses propres règles.",
+    "Les banques et les assureurs doivent tester leur résilience, y compris par des attaques simulées, selon le règlement DORA. Si ces tests s'appuient sur un modèle d'IA, ce que le modèle accepte de faire dépend d'une politique que le fournisseur peut modifier du jour au lendemain.",
+    "Quand un outil d'IA refuse une tâche jugée sensible, l'entreprise sait-elle qui en décide, selon quelles règles, et vers quel autre outil se tourner ?"
+   ],
+   "sources": [
+    {
+     "label": "Google DeepMind : des garde-fous dédiés à la cryptanalyse pour Gemini (en anglais), 27 décembre 2026",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "label": "TechCrunch : Google ajoute des garde-fous pour empêcher Gemini d'affaiblir la cryptographie (en anglais), 27 décembre 2026",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+     "label": "Économie Matin : Anthropic bride son IA, le secteur financier doit accélérer",
+     "url": "https://www.economiematin.fr/ia-chiffrement-finance-transition-cryptographie-post-quantique"
+    }
+   ],
+   "mini": {
+    "fait": "Google DeepMind bloque l'aide de ses derniers modèles Gemini pour casser le chiffrement largement utilisé, annonce du 27 décembre.",
+    "consequence": "Google reconnaît que son filtre refusera parfois des demandes légitimes, sans dire quels produits sont touchés ni à quelle date.",
+    "dependance": "Gemini : ce qu'une entreprise peut y faire en sécurité dépend d'une règle que Google change seul."
+   },
+   "dessous": {
+    "voit": "Google bloque certaines demandes sur le chiffrement dans Gemini.",
+    "dessous": "Tu paies Gemini. Google décide seul de ce que tu as le droit d'y chercher.",
+    "source": "Google DeepMind",
+    "loupe": "le chiffrement, sous la règle de Google",
+    "objet": "cles",
+    "img": "assets/dessous/cles.jpg",
+    "fx": 55,
+    "fy": 50,
+    "ia": true
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Notre sonde n'a pas mesuré cet événement"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-28T10:16:01+00:00"
+  },
+  {
    "id": "20261228-par-crainte-des-pirates-des-banques-eteignent-elle",
    "rubrique": "une",
    "date": "2026-12-28",
@@ -4597,5 +4675,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-28T10:12:49+00:00"
+ "mis_a_jour": "2026-12-28T10:16:01+00:00"
 }
