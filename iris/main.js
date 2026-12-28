@@ -3145,7 +3145,7 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
   const proche = liste.find((x) => Date.parse(x.date) > auj);
   const premiere = (s) => { const m = String(s || "").match(/^.*?[.!?](\s|$)/); return (m ? m[0] : String(s || "")).trim(); };
   const rebours = proche ? `<div class="cfr">
-      <div class="cfr-texte"><p class="cfr-sur">Prochaine échéance · ${dateCf(proche.date)}</p>
+      <div class="cfr-texte"><p class="cfr-sur">Prochaine échéance · ${new Date(proche.date + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" })}</p>
         <h3 class="cfr-titre">${htmlSur(proche.qui)} <span class="cft-tag cft-${htmlSur(proche.etiquette)}">${htmlSur(CF_ETIQUETTES[proche.etiquette] || proche.etiquette)}</span></h3>
         <p class="cfr-fait">${htmlSur(premiere(proche.pour || proche.fait))}</p></div>
       <div class="cfr-droite"><div class="cfr-horloge" data-cf-rebours="${htmlSur(proche.date)}" aria-label="Temps restant avant le ${htmlSur(proche.date)}">
