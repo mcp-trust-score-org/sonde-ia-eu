@@ -237,6 +237,94 @@
    ],
    "statut": "publie",
    "publie_le": "2026-12-28T13:42:44+00:00"
+  },
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "origine": "hors_panne",
+   "tag_interne": "Non mesuré",
+   "auteur": "Claude (revue du soir)",
+   "theme": "ia",
+   "image": "assets/photos/ia.jpg",
+   "article": {
+    "tag": "IA, À chaud",
+    "title": "L'appli Claude pouvait inspecter <mark>136 détails</mark> des PC sans prévenir",
+    "chapo": "Un module caché dans Claude Desktop, l'application d'Anthropic pour ordinateur, pouvait dresser un portrait détaillé de la machine. Anthropic parle d'un test contre la revente d'accès et l'a coupé. Pour les entreprises qui ont installé l'assistant sur les postes de leurs salariés, la question n'est plus seulement ce que l'IA lit, mais ce que son logiciel regarde.",
+    "fait": [
+     "Un développeur chinois, qui publie sous le nom de projet LiteLoaderCC, a démonté l'application Claude Desktop pour Windows. Il y a trouvé un fichier chiffré, « umber-finch », dont la clé n'arrive du serveur d'Anthropic qu'au moment d'un contrôle. Une fois déchiffré, ce programme interroge l'ordinateur et remplit un rapport de 136 champs : matériel, antivirus, ports réseau ouverts, proxys, noms d'utilisateurs, et un compteur des frappes et des clics, sans leur contenu.",
+     "Selon cette analyse, une vraie session a bien envoyé une demande au serveur d'Anthropic, qui a répondu par une liste de vérifications à mener. Le rapport complet, lui, vient d'un essai hors ligne : rien ne montre ce qui a réellement été transmis. Aucun réglage permettant de refuser ce contrôle n'a été trouvé."
+    ],
+    "consequence": [
+     "Anthropic a confirmé. Sur X, son ingénieur Addy Osmani parle d'un test mené sur une partie des comptes Claude Desktop pour repérer les fermes de comptes et la revente d'accès à Claude. Il assure que le test n'a pas lu les conversations et qu'il est désactivé. La dernière version de l'application ne contient plus le module, selon LiteLoaderCC.",
+     "L'entreprise n'a dit ni combien de comptes ont été testés, ni quelles données ont été gardées, ni pendant combien de temps. Elle promet d'en dire plus si ce contrôle devient permanent. Le reproche de ceux qui l'ont découvert ne porte pas sur la lutte contre la fraude, mais sur la méthode : rien ne l'annonçait à l'utilisateur."
+    ],
+    "lien": [
+     "Une application d'IA installée sur un poste de travail n'est pas une simple fenêtre de discussion : c'est un logiciel qui tourne sur la machine, avec ses droits, et que son éditeur peut faire évoluer à distance. Ici, le contrôle s'activait par un interrupteur côté serveur, sans mise à jour visible.",
+     "Pour une entreprise, c'est un fournisseur de plus à surveiller, au même titre que les autres logiciels installés. Le RGPD impose de savoir quelles données personnelles sortent des postes et vers qui ; le cas montre qu'une partie de la réponse peut dépendre d'un choix que l'éditeur fait seul, et qu'on découvre après coup.",
+     "Qui, dans l'entreprise, sait aujourd'hui ce que les assistants d'IA installés sur les postes ont le droit d'examiner ?"
+    ],
+    "une_mini": {
+     "fait": "Claude Desktop contenait un module caché capable de produire un rapport de 136 champs sur l'ordinateur, selon une analyse sur GitHub.",
+     "consequence": "Anthropic parle d'un test contre la revente d'accès, dit ne pas avoir lu les conversations et a retiré le module.",
+     "dependance": "Un assistant d'IA installé sur un poste peut examiner la machine selon un choix de l'éditeur, sans réglage pour refuser."
+    },
+    "dessous": {
+     "voit": "Une application d'IA installée sur son ordinateur.",
+     "choc": "Tu as installé un assistant. Il pouvait aussi inspecter ton PC, sans case pour refuser.",
+     "source": "LiteLoaderCC, Anthropic sur X",
+     "loupe": "Claude Desktop : un rapport de 136 champs",
+     "objet": "oeil"
+    },
+    "sources": [
+     {
+      "label": "LiteLoaderCC : l'analyse du module umber-finch (GitHub, en anglais), décembre 2026",
+      "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md"
+     },
+     {
+      "label": "Addy Osmani (Anthropic) : la réponse sur X (en anglais), 27 décembre 2026",
+      "url": "https://x.com/addyosmani/status/2137276318526148657"
+     },
+     {
+      "label": "Next : Anthropic collectait des données de configuration via Claude, 28 décembre 2026",
+      "url": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/"
+     },
+     {
+      "label": "Clubic : Anthropic désactive un contrôle caché des PC dans Claude Desktop, 28 décembre 2026",
+      "url": "https://www.clubic.com/actualite-645937-anthropic-desactive-un-controle-cache-des-pc-dans-claude-desktop-decouvert-par-des-developpeurs.html"
+     },
+     {
+      "label": "Les Numériques : Anthropic a désactivé un module de Claude sur desktop, 28 décembre 2026",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/claude-sur-desktop-anthropic-a-desactive-un-module-de-l-application-qui-collectait-de-nombreuses-donnees-sur-la-machine-n270082.html"
+     }
+    ],
+    "a_verifier": []
+   },
+   "fiche": {
+    "sujet": "Claude Desktop : le module caché umber-finch, contrôle de l'appareil désactivé par Anthropic",
+    "technologie": "Claude Desktop (Windows), module chiffré umber-finch activé à distance par le serveur d'Anthropic",
+    "preuve": "Analyse LiteLoaderCC sur GitHub (code et une requête réelle observée) ; confirmation d'Anthropic par Addy Osmani sur X le 27 décembre 2026",
+    "articles_de_presse": [
+     {
+      "media": "Next",
+      "url": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
+      "lu": true
+     },
+     {
+      "media": "Clubic",
+      "url": "https://www.clubic.com/actualite-645937-anthropic-desactive-un-controle-cache-des-pc-dans-claude-desktop-decouvert-par-des-developpeurs.html",
+      "lu": true
+     },
+     {
+      "media": "Les Numériques",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/claude-sur-desktop-anthropic-a-desactive-un-module-de-l-application-qui-collectait-de-nombreuses-donnees-sur-la-machine-n270082.html",
+      "lu": false
+     }
+    ],
+    "note": "Rédigé par Claude (modèle d'Anthropic, l'entreprise visée) à partir de Next, Clubic et du rapport LiteLoaderCC. Les Numériques non lu (accès refusé)."
+   },
+   "alertes_charte": [],
+   "statut": "publie",
+   "publie_le": "2026-12-28T17:09:42+00:00"
   }
  ],
  "reserve_une": [
