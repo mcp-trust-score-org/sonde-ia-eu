@@ -2462,7 +2462,7 @@ button.mxb-cadre.mxb-direct:hover { filter: brightness(1.03); }
   background: #0A0A0A; color: #F6CD46; font-family: var(--f-display); font-style: normal; font-weight: 800; font-size: 2.2cqw; letter-spacing: .015em; }
 .mxb-direct .mxb-etiquette i { width: .8cqw; height: .8cqw; margin-right: .6cqw; }
 /* le dernier mouvement */
-.mxb-direct .mxb-milieu { position: absolute; left: 57.94%; top: 25.4%; width: 21.45%; gap: 0; padding: 0; display: block; }
+.mxb-direct .mxb-milieu { position: absolute; left: 57.94%; top: 25.4%; width: 21.45%; gap: 0; padding: 0; display: block; border-left: 0; }   /* le trait est déjà dans l'image : pas de second trait sur tablette */
 .mxb-direct .mxb-mouvement { font-size: 2.94cqw; line-height: 1.1; }
 .mxb-direct .mxb-mouvement b { font-weight: 800; letter-spacing: -.005em; }
 .mxb-direct .mxb-mouvement small { font-size: 2.12cqw; font-family: var(--f-display); font-weight: 600; text-transform: none; }
