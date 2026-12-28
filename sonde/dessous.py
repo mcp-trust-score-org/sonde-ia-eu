@@ -37,7 +37,10 @@ CONSIGNE = ("« dessous » : ce que l'actualité cache, pour la loupe jaune pos�
             "contraste (ce qu'on croit / ce qui se passe) ; modèles : « Tu as payé le jeu. Il ne démarre pas sans la "
             "permission de Microsoft. », « 24 villes. Un seul bouton « off ». » ; fort mais vrai : rien que l'article et ses "
             "sources ne prouvent, jamais plus loin que les faits. « source » : d'où vient le fait (organisme ou média, court). "
-            "« loupe » : l'étiquette dans la loupe, 45 caractères au plus. « objet » : UNE clé de cette liste, jamais une "
+            "« loupe » : l'étiquette sur la photo, 45 caractères au plus, qui doit se comprendre SEULE, sans l'article : "
+            "qui + quoi + un chiffre ou un nom (« 24 villes, un seul bouton « off » », « Netflix a modifié le film sans "
+            "prévenir ») ; jamais une formule vague ou abstraite (pas « un prestataire invisible », « le chiffrement est "
+            "chez les fournisseurs »). « objet » : UNE clé de cette liste, jamais une "
             "autre : " + " ; ".join(f"{k} = {v[4]}" for k, v in OBJETS.items()))
 
 FORMAT = (',\n "dessous": {"voit": "…", "choc": "…", "source": "…", "loupe": "45 caractères au plus", '
