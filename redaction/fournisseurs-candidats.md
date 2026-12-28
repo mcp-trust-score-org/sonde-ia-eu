@@ -1,19 +1,17 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-28 à 06:23 UTC.
+Dernier passage : 2026-12-28 à 11:24 UTC.
 
 ## Côté fournisseurs : à valider
 
 _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sans lecture de la source. Jamais un lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Pour en ajouter un, donnez son numéro à Claude. 🆕 = apparu depuis le passage précédent._
 
 1. 2026-12-27 · **usages limités** · Google · Unite.AI : [Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks](https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/) (en anglais)
-2. 2026-12-24 · **prix** · Anthropic · Les Numériques : [Claude : Anthropic double les quotas pour les fêtes, voici comment en profiter](https://www.lesnumeriques.com/intelligence-artificielle/claude-anthropic-double-les-quotas-pour-les-fetes-voici-comment-en-profiter-n270011.html)
+2. 🆕 2026-12-28 · **confiance** · Mistral AI · ZDNet France : [Cyberattaque chez Mistral AI : ce que l’on sait de la faille dans les sandbox de Vibe](https://www.zdnet.fr/actualites/mistral-pirate-les-utilisateurs-de-vibe-invites-a-changer-leurs-cles-510998.htm)
 3. 2026-12-27 · **confiance** · OpenAI · Les Numériques : [Il trouve l'avocat trop cher et prépare le procès de sa femme avec ChatGPT : le tribunal condamne l'assurance à rembourser toute l'opération](https://www.lesnumeriques.com/intelligence-artificielle/il-trouve-l-avocat-trop-cher-et-prepare-le-proces-de-sa-femme-avec-chatgpt-le-tribunal-condamne-l-assurance-a-rembourser-toute-l-operation-420-n270006.html)
-4. 2026-12-24 · **données** · Microsoft, Amazon (AWS) · ZDNet France : [ZDNET Morning 24/12/2026 : Une échéance importante pour Copilot au 31 décembre, AWS intègre les offres SecNumCloud d'Outscale, GPT 6.3 Astra vs. votre déchiqueteur de documents,....](https://www.zdnet.fr/actualites/zdnet-morning-24-12-2026-une-echeance-importante-pour-copilot-au-31-decembre-aws-integre-les-offres-secnumcloud-doutscale-gpt-6-3-astra-vs-votre-dechiqueteur-de-documents-510916.htm)
-   ↳ déjà dans Côté fournisseurs : Microsoft (2026-12-31). Vérifier s'il y a du nouveau.
-5. 2026-12-24 · **fin de service** · OpenAI · Le Monde Informatique : [OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel](https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel)
+4. 2026-12-24 · **fin de service** · OpenAI · Le Monde Informatique : [OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel](https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel)
    ↳ déjà dans Côté fournisseurs : OpenAI (2027-02-10). Vérifier s'il y a du nouveau.
-6. 2026-12-24 · **alliance** · Cohere, Aleph Alpha · Le Monde Informatique : [Cohere finalise sa fusion avec l'allemand Aleph Alpha](https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha)
+5. 2026-12-24 · **alliance** · Cohere, Aleph Alpha · Le Monde Informatique : [Cohere finalise sa fusion avec l'allemand Aleph Alpha](https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha)
    ↳ déjà dans Côté fournisseurs : Cohere, Aleph Alpha (2026-12-23). Vérifier s'il y a du nouveau.
 
 _Pages officielles non lues : Google Gemini · journal des modifications (page vide pour un robot (contenu chargé par JavaScript ?))._
