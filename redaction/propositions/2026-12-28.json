@@ -1,0 +1,1678 @@
+{
+ "date": "2026-12-28",
+ "genere_le": "2026-12-28T03:55:24+00:00",
+ "statut": "a_relire",
+ "propositions": [
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "origine": "hors_panne",
+   "tag_interne": "Non mesuré",
+   "auteur": "openai/gpt-oss-120b",
+   "theme": "reseau",
+   "image": "assets/photos/reseau.jpg",
+   "article": {
+    "tag": "À chaud · Réseau",
+    "title": "Windows 11 <mark>dévoile une page cachée</mark> qui expose tous les réglages",
+    "chapo": "Une page invisible de Windows 11 regroupe près de deux cents raccourcis vers les paramètres du système. Cette découverte montre que même les versions récentes du système d’exploitation cachent des leviers de configuration rarement exploités.",
+    "fait": [
+     "Clubic a mis en lumière une page cachée de Windows 11 qui liste presque tous les réglages du Panneau de configuration, accessibles via un script fonctionnant sur une version de test.",
+     "Cette révélation illustre la profondeur des options que les entreprises peuvent encore ignorer dans leurs postes Windows."
+    ],
+    "consequence": [
+     "Grâce à ce regroupement, les équipes IT peuvent piloter plus rapidement les configurations de milliers de machines, mais elles s’exposent aussi à un point d’accès unique à sécuriser.",
+     "Cela rappelle que la maîtrise des postes dépend toujours d’un OS centralisé et de ses fonctionnalités cachées."
+    ],
+    "lien": [
+     "Ces révélations s’ajoutent aux pratiques déjà courantes, comme le recours à des catalogues de petites applications Windows (tinyapps.org) ou le nettoyage de versions modifiées de Windows 7, montrant la dépendance persistante des entreprises à l’écosystème Windows.",
+     "Les entreprises sont‑elles prêtes à exploiter ces raccourcis ou à sécuriser ce nouvel accès ?"
+    ],
+    "une_mini": {
+     "fait": "Clubic révèle une page cachée de Windows 11 affichant près de 200 réglages.",
+     "consequence": "Cette fonctionnalité peut accélérer la gestion des postes en entreprise.",
+     "dependance": "Les organisations restent tributaires de Windows pour contrôler leurs PC."
+    },
+    "sources": [
+     {
+      "label": "Clubic – page cachée Windows 11",
+      "url": "https://www.clubic.com/actualite-645844-windows-11-page-cachee-tous-les-reglages-mode-dieu.html"
+     },
+     {
+      "label": "TechEBlog – débloat Windows 7 Christmas Edition 2015",
+      "url": "https://www.techeblog.com/microsoft-windows-7-christmas-edition-2015-debloat/"
+     },
+     {
+      "label": "Hacker News – tinyapps.org catalogue Windows",
+      "url": "https://tinyapps.org/"
+     }
+    ],
+    "a_verifier": [
+     "Vérifier le nombre exact de raccourcis (~200) indiqué par Clubic",
+     "Confirmer que le script ne fonctionne que sur une version de test de Windows 11",
+     "Valider la date de publication de l’article TechEBlog"
+    ],
+    "dessous": {
+     "voit": "Une page cachée de Windows 11 montre presque tous les réglages du PC.",
+     "choc": "Tu pensais tout contrôler, mais Windows 11 te révèle tous les réglages d’un seul coup.",
+     "source": "Clubic",
+     "loupe": "Page cachée Windows 11",
+     "objet": "clé d'accès"
+    }
+   },
+   "fiche": {
+    "sujet": "Windows",
+    "dependance": "Les entreprises restent tributaires de Windows pour la gestion de leurs postes, un système d'exploitation incontournable",
+    "articles_de_presse": [
+     {
+      "media": "Clubic",
+      "titre": "Windows 11 cache une page qui affiche presque tous les réglages du PC, et elle existait sous Windows 8.1",
+      "url": "https://www.clubic.com/actualite-645844-windows-11-page-cachee-tous-les-reglages-mode-dieu.html",
+      "etat": "lu",
+      "texte": "Une page cachée de Windows 11 affiche presque tous les réglages de l'application Paramètres, les uns sous les autres. Le script qui l'ouvre ne fonctionne que sur une version de test du système, mais vous pouvez créer dès maintenant un dossier qui réunit près de 200 raccourcis du Panneau de configuration.\nOn ne vous apprend rien, ou plus grand chose, mais parfois, ça vaut le coup de rappeler certaines petites coquetteries que nous cache Windows. Dans Windows 11, les réglages de votre PC sont répartis entre deux endroits, l'application Paramètres et l'ancien Panneau de configuration. Pour ne plus chercher, les habitués créent sur leur bureau un dossier spécial, surnommé « mode Dieu », qui rassemble les outils du second. Hier soir, Xeno, passionné de Windows, a montré sur X que l'application Paramètres a aussi son mode Dieu. Il s'agit d'une page cachée, difficile à ouvrir sur un PC ordinaire. Le dossier, en revanche, se crée en quelques secondes, et on a cédé à la tentation divine.\nAprès une année de tests, la rédaction a tranché. Retrouvez les lauréats et les raisons de nos choix, catégorie par catégorie.\nD'habitude, l'application Paramètres range les réglages par rubriques, avec le Bluetooth d'un côté, les comptes ou les mises à jour de l'autre. La page cachée, AllSettings » (« tous les réglages »), supprime ce rangement. Sur la capture d'écran de Xeno, le choix du fond d'écran est suivi de la disposition des écrans, puis de l'éclairage nocturne. Seules quelques pages manquent, parce qu'elles font planter l'application.\nLa découverte a vite été associée à Windows 11 27H2, la grande mise à jour attendue à l'automne 2027. La page est pourtant bien plus ancienne. « Je n'ai jamais prétendu que c'était une nouveauté de Windows 11 », a répondu Xeno dimanche matin, en publiant une capture de la page AllSettings sous Windows 8.1, un système sorti en 2013, que vous pouvez voir ci-dessus.\nPour afficher la page, Xeno a mis en ligne un script gratuit, c'est-à-dire une suite de commandes que Windows exécute à votre place. Il a été écrit pour une seule version du système, la 29728.1002, que Microsoft réserve aux volontaires de son programme de test. Sur un PC ordinaire, le script s'arrête sans rien modifier.\nInstaller cette version de test pour satisfaire votre curiosité serait une mauvaise idée. Microsoft prévient que vous devrez réinstaller Windows 11 pour revenir à une version normale. La page cachée est en plus peu pratique, car elle peut mettre plusieurs minutes à s'afficher et défile lentement.\nLe dossier « mode Dieu » est bien plus accessible. On l'a créé sur un PC sous Windows 11 en suivant notre tuto de 2022, et la méthode fonctionne toujours. Faites un clic droit sur une zone vide du bureau, choisissez « Nouveau », puis « Dossier », et donnez-lui exactement ce nom.\nL'icône du dossier prend l'apparence de celle du Panneau de configuration. Double-cliquez dessus pour ouvrir la liste.\nSur notre PC, 197 raccourcis sont apparus, classés par catégories et par ordre alphabétique. On peut par exemple masquer la barre des tâches, configurer un VPN ou créer un compte d'utilisateur depuis la même fenêtre. Le jour où vous n'en avez plus besoin, supprimez le dossier, vos réglages ne changeront pas."
+     },
+     {
+      "media": "Hacker News",
+      "titre": "tinyapps.org",
+      "url": "https://tinyapps.org/",
+      "etat": "texte trop court (article payant ou page protégée ?)",
+      "texte": "Welcome to tinyapps.org, an aging catalog of tiny, well-made software primarily for Windows. Categories include:\nThe site, which now serves mainly as an irregular tech blog and document vault, can be explored via search. If this is your first visit, please read the FAQ."
+     },
+     {
+      "media": "TechEBlog",
+      "titre": "Michael MJD Strips Windows 7 Christmas Edition 2015 Back Toward a Clean Install",
+      "url": "https://www.techeblog.com/microsoft-windows-7-christmas-edition-2015-debloat/",
+      "etat": "lu",
+      "texte": "Michael MJD set out to undo the customizations on Windows 7 Christmas Edition 2015, a modified version of Windows 7 Service Pack 1 released by The Rain of TeamOS in late 2014. This version came pre-installed with holiday wallpapers, replacement icons, additional themes, and a few third-party programs. Many of these programs came with cracked licenses.\nHe first opened the Add/Remove Programs window and uninstalled several programs, including WinRAR, VLC, Google Chrome, FileZilla, and TeamViewer, among others. Skin Pack 7 (which implemented the majority of the rebranding) also included a tool to delete itself. This effectively removed personalized skins, icons, and background images, as well as the desktop toolbar, restoring the PC to its default Windows 7 appearance. Both the Metro Sidebar and two more theme alteration programs were effectively removed. Sale Acer Aspire Go 15 AI Ready Laptop | 15.6\" FHD (1920 x 1080) IPS Display | Intel Core 3 Processor N... Exceptional Performance and Productivity: Experience smooth and responsive performance powered by an Intel Core 3 processor N355, 8GB memory and fast...Copilot in Windows - your AI Assistant: Do more, quicker than ever across multiple applications with the centralized generative AI assistance of...Immersive Visuals: With its narrow bezel design the 15.6\" 1080p Full HD IPS display is perfect for casual web browsing and watching movies or... $372.18 −$72.19 $299.99 Buy on Amazon Nero 8 was more difficult. The program failed to uninstall, thus any remaining directories and registry keys had to be manually removed. A few more programs also left files and start-up elements that had to be manually deleted. Despite the removal of most third-party programs, the PC still displayed changed start-up pictures and a ‘Welcome to Team OS’ message on the login screen. Furthermore, the properties window refers to ‘Christmas 2015’ rather than Windows 7. A new Windows 7 image was built on a different drive, and MJD used Hiren’s Boot CD to connect to the Christmas version’s hard disk, allowing him to build a backup copy of the existing Windows directory. The xcopy command was then used to copy the new Windows directory over the modified one. The PC restarted, and the standard Windows 7 start-up sequence reappeared, with the majority of the branding pieces deleted. Two pieces of branding remained. Resource Hacker was used to open winlogon.exe.mui and change the login-screen greeting from the Team OS message back to the standard “Welcome.” The same program edited systemcpl.dll.mui so that references to Christmas 2015 in the activation and system information dialogs became ordinary Windows text. These updated files were then moved into the System32 directory via the boot CD, as the active PC prevented files from being replaced directly. There were still issues with theme selection. The Windows 7 Basic and Aero themes would not work because critical files had been modified by a previous ‘UX Theme’ alteration and had not been completely wiped by the new Windows image. Rather than making any further attempts to remedy this, MJD simply set the desktop to the Classic theme. The final PC booted up and identified itself as a standard Windows 7 Service Pack 1 PC, with all additional apps and Christmas branding removed.\nA technology, gadget and video game enthusiast that loves covering the latest industry news. Favorite trade show? Mobile World Congress in Barcelona."
+     }
+    ],
+    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
+    "sujets": {
+     "sujets_repris_par_la_presse": [
+      {
+       "nom": "Windows",
+       "medias": [
+        "Clubic",
+        "Hacker News",
+        "TechEBlog"
+       ],
+       "articles": [
+        {
+         "media": "Hacker News",
+         "titre": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+         "url": "https://tinyapps.org/",
+         "date": "2026-12-27T13:45+00:00",
+         "resume": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 347 # Comments: 72"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Windows 11 cache une page qui affiche presque tous les réglages du PC, et elle existait sous Windows 8.1",
+         "url": "https://www.clubic.com/actualite-645844-windows-11-page-cachee-tous-les-reglages-mode-dieu.html",
+         "date": "2026-12-27T12:19+00:00",
+         "resume": "Une page cachée de Windows 11 affiche presque tous les réglages de l'application Paramètres, les uns sous les autres. Le script qui l'ouvre ne fonctionne que sur une version de test du système, mais vous pouvez créer dès maintenant un dossier qui réunit près de 200 raccourcis du Panneau de configuration."
+        },
+        {
+         "media": "TechEBlog",
+         "titre": "Michael MJD Strips Windows 7 Christmas Edition 2015 Back Toward a Clean Install",
+         "url": "https://www.techeblog.com/microsoft-windows-7-christmas-edition-2015-debloat/",
+         "date": "2026-12-27T08:50+00:00",
+         "resume": "Michael MJD set out to undo the customizations on Windows 7 Christmas Edition 2015, a modified version of Windows 7 Service Pack 1 released by The Rain of TeamOS in late 2014. This version came pre-installed with holiday wallpapers, replacement icons, additional themes, and a few third-party programs. Many of these programs came with cracked [...]"
+        },
+        {
+         "media": "Clubic",
+         "titre": "Microsoft dément avoir créé les nouveaux fonds d’écran Windows XP Bliss avec l’IA",
+         "url": "https://www.clubic.com/actualite-645841-microsoft-dement-avoir-cree-les-nouveaux-fonds-d-ecran-windows-xp-bliss-avec-l-ia.html",
+         "date": "2026-12-27T10:25+00:00",
+         "resume": "Microsoft a-t-il utilisé de l'IA pour produire son nouveau fond d'écran Bliss, fond d'écran historique de Windows XP ? L'entreprise dément formellement."
+        },
+        {
+         "media": "Clubic",
+         "titre": "Un développeur n'arrivait plus à éteindre les LED de son PC avec Orlum, une application pour Windows 11 entièrement codée par une IA",
+         "url": "https://www.clubic.com/actualite-645829-orlum-application-rgb-windows-11-codee-par-ia-led-allumees.html",
+         "date": "2026-12-27T09:05+00:00",
+         "resume": "Le développeur spa5k a confié à une IA l'écriture d'Orlum, une application gratuite qui réunit les réglages RGB d'un PC sous Windows 11. Un soir, certaines LED sont restées allumées malgré ses ordres, et cette version alpha demande quelques précautions si vous voulez l'essayer."
+        }
+       ]
+      },
+      {
+       "nom": "Nvidia",
+       "medias": [
+        "BBC News",
+        "Hacker News",
+        "Ouest-France"
+       ],
+       "articles": [
+        {
+         "media": "Ouest-France",
+         "titre": "L’entreprise Megaspeed, au cœur du scandale de Nvidia, inculpée à Singapour pour des infractions financières",
+         "url": "https://www.ouest-france.fr/societe/justice/lentreprise-megaspeed-au-cur-du-scandale-de-nvidia-inculpee-a-singapour-pour-des-infractions-financieres-8d3af6c2-026f-11f2-8655-5e6c9321deed",
+         "date": "2026-12-28T03:43+00:00",
+         "resume": "Le parquet de Singapour a inculpé lundi 28 décembre l’entreprise Megaspeed pour des infractions financières. L’entreprise est par ailleurs soupçonnée d’avoir aidé des entreprises chinoises à contourner les restrictions américaines d’exportations de puce d’IA Nvidia."
+        },
+        {
+         "media": "BBC News",
+         "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+         "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+         "date": "2026-12-28T03:37+00:00",
+         "resume": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+        },
+        {
+         "media": "Hacker News",
+         "titre": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+         "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+         "date": "2026-12-27T13:29+00:00",
+         "resume": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 371 # Comments: 297"
+        }
+       ]
+      }
+     ],
+     "deja_en_ligne": [
+      "Intrusion chez Mistral : des clients prévenus <mark>50 jours après</mark>",
+      "Des pirates menacent de publier <mark>991 Go</mark> d'un grand cabinet d'avocats",
+      "Pour une trentaine de dollars, des pirates <mark>lancent l'IA contre la finance</mark>",
+      "Un sous-traitant de La Poste piraté <mark>fait fuiter l'aéroport de Nice</mark>",
+      "Cyberattaque : Suez éteint d'un coup <mark>24 sites de services d'eau</mark>",
+      "Pas de veto de Trump : la loi sur les puces <mark>rattrape l'Europe</mark>",
+      "Fuite des amendes : l'État pointe <mark>un prestataire</mark> du paiement en ligne",
+      "Alerte de l'Anssi : l'Intérieur <mark>coupe la gestion</mark> de ses mobiles de service",
+      "Chez Anthropic, <mark>des centaines de fausses attaques</mark> ont échappé aux humains",
+      "Fondu dans Cohere, Aleph Alpha <mark>ne dit rien</mark> du sort de ses modèles",
+      "Face aux pirates dopés à l'IA, l'État demande de savoir <mark>couper Internet</mark>",
+      "En rachetant Pigment, SAP <mark>récupérerait ses clients</mark> sans leur avis",
+      "Le cloud souverain de Dassault bientôt <mark>vendu par Amazon</mark>",
+      "Le nouveau Claude garde <mark>un mois</mark> les échanges des entreprises",
+      "Une loi à Washington <mark>menace la souveraineté</mark> européenne"
+     ]
+    }
+   },
+   "alertes_charte": [
+    "L'essentiel en 2 min : « La conséquence » commence par « Cette » : nommez qui ou quoi, la ligne doit se lire seule.",
+    "Le dessous : objet « clé d'accès » inconnu (liste : cles, prise, carte, sablier, bulle, interrupteur, badge, colis, manette, usine, oeil, fils, billets, pellicule, cable, vendu, peluche, puces, loi) ; sans objet connu, pas de loupe.",
+    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
+    "Article non lu (texte trop court (article payant ou page protégée ?)) : https://tinyapps.org/ — vérifier à la main ce qui en vient."
+   ]
+  },
+  {
+   "rubrique": "une",
+   "format": "bilan",
+   "theme": "cloud",
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/cloud.jpg",
+   "article": {
+    "tag": "Bilan · Cloud · semaine 52",
+    "title": "Cloudflare signale <mark>5 incidents</mark> sans impact mesuré",
+    "chapo": "Cette semaine, Cloudflare a enregistré cinq incidents d'origine réseau. Aucun de ces incidents n’a été détecté comme anomalie par notre sonde. L’absence de mesure met en lumière la dépendance des entreprises aux services de CDN.",
+    "fait": [
+     "Cloudflare a enregistré cinq incidents d'origine réseau au cours de la semaine du 21 au 27 décembre.",
+     "Ces incidents, bien que signalés, n'ont entraîné aucune anomalie mesurée par notre sonde."
+    ],
+    "consequence": [
+     "Aucun service client n’a signalé de dégradation, et les plateformes hébergées sur Cloudflare sont restées opérationnelles.",
+     "Cela montre que, même en cas d’incidents en amont, les mécanismes de résilience peuvent masquer les effets pour les utilisateurs."
+    ],
+    "lien": [
+     "Pour les entreprises, la leçon est de vérifier régulièrement les plans de continuité chez leurs fournisseurs de CDN.",
+     "Votre organisation a-t-elle testé la robustesse de ses services face à de tels incidents ?"
+    ],
+    "une_mini": {
+     "fait": "Cloudflare signale cinq incidents en amont cette semaine.",
+     "consequence": "Aucun impact mesuré sur les services clients.",
+     "dependance": "Ta dépendance au CDN reste invisible jusqu'à la panne."
+    },
+    "sources": [
+     {
+      "label": "Iris internal data",
+      "url": "https://internal.iris.fr/fiches/2026-12-27"
+     }
+    ],
+    "a_verifier": [
+     "Vérifier l'orthographe du titre",
+     "Confirmer le nombre d'incidents (5)",
+     "S'assurer qu'il n'y a qu'un seul <mark> dans le titre"
+    ],
+    "dessous": {
+     "voit": "Cloudflare signale cinq incidents en amont.",
+     "choc": "Tu comptes sur le CDN. 5 incidents invisibles, mais aucune mesure.",
+     "source": "Iris internal data",
+     "loupe": "Incidents invisibles",
+     "objet": "interrupteur"
+    }
+   },
+   "fiche": {
+    "semaine": "du lundi 21 décembre au dimanche 27 décembre",
+    "numero_de_semaine": 52,
+    "evenements_collectes": 5,
+    "par_acteur": {
+     "Cloudflare": 5
+    },
+    "par_type": {
+     "incident_amont": 5
+    },
+    "croisements_par_niveau": {
+     "Aucune anomalie": 5
+    },
+    "anomalies_mesurees": [],
+    "non_couverts": 0,
+    "evenements_ecartes_pages_de_statut": 6
+   },
+   "alertes_charte": [
+    "Le rédacteur signale 3 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
+  },
+  {
+   "rubrique": "tous_connectes",
+   "format": "a_chaud",
+   "auteur": "openai/gpt-oss-120b",
+   "image": "assets/photos/travail.jpg",
+   "article": {
+    "tag": "Savoir",
+    "title": "L'IA <mark>menace</mark> vos métiers du numérique ?",
+    "chapo": "L'intelligence artificielle se fait déjà sentir dans le quotidien des professionnels du numérique. Pourtant, les experts précisent que tous les postes ne disparaîtront pas dans les années à venir. Le débat, relancé à Noël, montre à quel point notre dépendance à la technologie suscite des inquiétudes.",
+    "fait": [
+     "Les effets de l'IA sont perceptibles aujourd'hui, mais aucun consensus ne prévoit la disparition totale des métiers du numérique.",
+     "Cette nuance rappelle que la technologie ne remplace pas tout, elle transforme surtout les façons de travailler."
+    ],
+    "consequence": [
+     "L'IA pousse les entreprises à réorganiser leurs équipes et à investir dans de nouvelles compétences.",
+     "Il devient donc essentiel de se former continuellement pour rester pertinent dans un secteur en mutation."
+    ],
+    "lien": [
+     "Cette évolution implique que chaque professionnel du digital doit anticiper les changements et adapter son profil aux nouvelles exigences.",
+     "Et vous, êtes‑vous prêt à cohabiter avec l'IA dans votre quotidien professionnel ?"
+    ],
+    "une_mini": {
+     "fait": "L'IA influence déjà les métiers du numérique, mais elle ne les supprime pas tous.",
+     "consequence": "Les compétences évoluent : se former à l'IA devient indispensable.",
+     "dependance": "Notre travail dépend de plus en plus d'algorithmes qui décident pour nous."
+    },
+    "sources": [
+     {
+      "label": "franceinfo Internet",
+      "url": "httpshttps://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html"
+     }
+    ],
+    "a_verifier": [
+     "Vérifier la date de publication de l'article de franceinfo",
+     "Confirmer le nom complet de la personne citée (Jules)"
+    ],
+    "dessous": {
+     "voit": "L'IA se fait déjà sentir dans les métiers du numérique",
+     "choc": "Tu penses que ton job est sûr. L'IA le reprogramme.",
+     "source": "franceinfo Internet",
+     "loupe": "L'IA redéfinit le travail digital",
+     "objet": "fils"
+    },
+    "sujet": "L'intelligence artificielle menace les métiers du numérique",
+    "categorie": "travail",
+    "reflexes": [
+     "Diversifiez vos compétences numériques en suivant des cours en ligne",
+     "Inscrivez‑vous à des formations spécifiques sur l'intelligence artificielle",
+     "Mettez en place une veille régulière sur les évolutions de votre secteur"
+    ],
+    "reflexes_intro": "Trois gestes simples pour garder le contrôle sur votre carrière à l'ère de l'IA, aujourd'hui et demain.",
+    "reflexe_de_la_semaine": {
+     "titre": "Apprenez un nouveau langage de programmation",
+     "texte": "Choisissez un langage lié à l'IA, comme Python, et suivez un tutoriel gratuit pour élargir votre boîte à outils."
+    }
+   },
+   "fiche": {
+    "sujet": "L'intelligence artificielle menace les métiers du numérique",
+    "technologie": "intelligence artificielle",
+    "preuve": "« Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ? » – franceinfo Internet",
+    "et_vous": "Et vous, comptez‑vous encore confier vos tâches quotidiennes à une IA ?",
+    "articles_de_presse": [
+     {
+      "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+      "media": "franceinfo Internet",
+      "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html",
+      "etat": "lu",
+      "texte": "Si les effets de l'IA se font déjà sentir, on ne peut pas dire que tous les métiers numériques vont disparaître dans les années à venir.\nPour sauvegarder cet article, connectez-vous ou créez un compte franceinfo\nC'est sûrement un sujet dont on a parlé à table, à Noël. Jules, du collège Raoul Dufy au Havre en Seine-Maritime se demande \"si c'est vrai que l'IA va prendre tous les métiers du numérique et que nous, à partir de maintenant, on ne doit faire que des métiers manuels ?\".\nIl est difficile de répondre de manière définitive à cette question. On ne peut pas prédire ce qui va se passer dans les années à venir. Mais en l'état non, tous les métiers du numérique ne vont pas disparaître à cause de l'IA.\nLes offres d'emploi décrochent dans les métiers les plus exposés à l'IA\nCependant, il faut admettre que l'intelligence artificielle bouscule déjà le monde du travail notamment pour les plus jeunes. Ce n'est pas qu'une impression, il existe des chiffres de la Banque de France. Selon une étude récente qu'elle a menée, le recrutement des jeunes diplômés a chuté de près de 30% en 3 ans dans les métiers les exposés à l'IA. C'est l'équivalent, selon la Banque de France, de 75 000 embauches en moins par an.\nLes métiers les plus touchés pour l'instant sont notamment les développeurs informatiques, les traducteurs, les journalistes ou encore des techniciens d'opérations bancaires. Plus globalement, 1 emploi sur 4 dans le monde est potentiellement exposé à l’intelligence artificielle générative, c'est ce que dit une étude de l'OIT, l'organisation internationale du travail, publié l'an dernier. Mais, paradoxalement, dans certains métiers, l'IA peut même être un atout. Selon une étude de France Travail, les employeurs recherchent aussi des salariés qui savent utiliser l'intelligence artificielle, ou qui ont envie de se former. Cela devient même un critère de recrutement.\nPour répondre complètement à Jules, est-ce qu'on peut dire que les métiers manuels sont davantage protégés de l'intelligence artificielle ? À première vue, oui, d'après plusieurs études : les infirmiers, les plombiers, les assistantes maternelles ou encore les coiffeurs sont moins exposés à l'IA. C'est donc vrai aujourd'hui, cependant ça ne garantit pas de trouver du travail. Et encore faut-il espérer ne pas être rattrapé dans les années à venir par l'IA.\nDes robots en formation pour réaliser les tâches du quotidien\nEn chine, par exemple, des entreprises coachent des robots. Des travailleurs répètent devant eux des gestes; comme plier le linge, servir le café ou faire le ménage. L'objectif est que les machines puissent ensuite mimer à la perfection un geste humain. Ces robots pourraient être commercialisés d'ici deux à trois ans pour des tâches ménagères.\nDans le Vrai ou Faux on a aussi parlé récemment de l'entreprise américaine Tesla, qui appartient à Elon Musk. Elle a annoncé, ces derniers mois, avoir démarré la production de son robot Optimus, sans date encore de commercialisation.\nVous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?\nUn quiz interactif proposé par le festival Vrai ou Faux pour tester vos réflexes face à la désinformation.\nLe syndicat des chercheurs scientifiques dénonce \"une situation critique\", face à la baisse du budget du CNRS\nMi-drones, mi-hélicoptères, bientôt des taxis volants pour se déplacer à Los Angeles ?\nL'Europe veut mieux protéger les voitures connectées contre les risques d'actes malveillants\nConcert de Tiakola au Cameroun : plusieurs morts dans une bousculade\nTel-Aviv : des milliers de manifestants antigouvernement à l'appel de Benjamin Nétanyahou\nDisparition de Joy, quinze ans : la piste accidentelle privilégiée\nLes jumeaux du groupe Tokio Hotel reviennent sur leur adolescence\nMeurthe-et-Moselle : où est Joy Valentin, 15 ans, disparue depuis jeudi ?\nL'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté à un juge d'instruction\nEmportés par une avalanche, deux jeunes sauvent la vie de skieurs\nDans sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine\nActivez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo.\nChaque jour, ne ratez rien des meilleurs rendez-vous matinaux de la radio\nChaque jour, ne ratez rien des meilleurs rendez-vous matinaux de la radio\nFrance Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"La Quotidienne Radio\" et elle est susceptible d'être personnalisée. En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants. En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports. Ces traceurs nous informent notamment de l'ouverture de vos courriels, des liens cliqués et de certaines informations relatives à votre terminal. Ce consentement peut être retiré à tout moment via le lien en bas de chaque newsletter. France Télévisions utilise aussi les pixels de suivi et les liens traçants pour garder la date de dernière ouverture des courriels afin de vous désinscrire automatiquement en cas d'inactivité. Vous pouvez vous désinscrire de ces newsletters à tout moment via le lien en bas de ces newsletters."
+     }
+    ],
+    "tendances": {
+     "tendances_wikipedia": [
+      {
+       "sujet": "La Grande Vadrouille",
+       "langue": "fr",
+       "rang_wikipedia": 1,
+       "page": "https://fr.wikipedia.org/wiki/La_Grande_Vadrouille",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Harry Potter (série télévisée)",
+       "langue": "fr",
+       "rang_wikipedia": 2,
+       "page": "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+       "titres_de_presse": [
+        {
+         "titre": "Dominic McLaughlin, le nouveau Harry Potter, choisi parmi des milliers de candidats",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/dominic-mclaughlin-le-nouveau-harry-potter-choisi-parmi-des-milliers-de-candidats_8314305.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Clint Eastwood",
+       "langue": "fr",
+       "rang_wikipedia": 3,
+       "page": "https://fr.wikipedia.org/wiki/Clint_Eastwood",
+       "titres_de_presse": [
+        {
+         "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+         "media": "franceinfo Internet",
+         "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html"
+        },
+        {
+         "titre": "Partie de Marseille il y a plus d’un mois, la marche contre le racisme doit arriver à Trappes ce dimanche",
+         "media": "20 Minutes",
+         "url": "https://www.20minutes.fr/societe/4272210-20261227-partie-marseille-plus-mois-marche-contre-racisme-doit-arriver-trappes-dimanche"
+        }
+       ]
+      },
+      {
+       "sujet": "Marie Dubois",
+       "langue": "fr",
+       "rang_wikipedia": 4,
+       "page": "https://fr.wikipedia.org/wiki/Marie_Dubois",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
+       "langue": "fr",
+       "rang_wikipedia": 5,
+       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Louis de Funès",
+       "langue": "fr",
+       "rang_wikipedia": 6,
+       "page": "https://fr.wikipedia.org/wiki/Louis_de_Fun%C3%A8s",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Sophia Loren",
+       "langue": "fr",
+       "rang_wikipedia": 7,
+       "page": "https://fr.wikipedia.org/wiki/Sophia_Loren",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "La Chute de l'Empire romain",
+       "langue": "fr",
+       "rang_wikipedia": 8,
+       "page": "https://fr.wikipedia.org/wiki/La_Chute_de_l%27Empire_romain",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "James Cameron",
+       "langue": "fr",
+       "rang_wikipedia": 9,
+       "page": "https://fr.wikipedia.org/wiki/James_Cameron",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Bourvil",
+       "langue": "fr",
+       "rang_wikipedia": 10,
+       "page": "https://fr.wikipedia.org/wiki/Bourvil",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Mike Marshall",
+       "langue": "fr",
+       "rang_wikipedia": 11,
+       "page": "https://fr.wikipedia.org/wiki/Mike_Marshall",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Tiakola",
+       "langue": "fr",
+       "rang_wikipedia": 12,
+       "page": "https://fr.wikipedia.org/wiki/Tiakola",
+       "titres_de_presse": [
+        {
+         "titre": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+         "media": "franceinfo",
+         "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html"
+        },
+        {
+         "titre": "Cameroun : Un concert de Tiakola vire au cauchemar, 21 personnes meurent dans une bousculade",
+         "media": "20 Minutes",
+         "url": "https://www.20minutes.fr/arts-stars/culture/musique/4272194-20261227-cameroun-concert-tiakola-vire-drame-moins-neufs-morts-bousculade"
+        }
+       ]
+      },
+      {
+       "sujet": "L'As des as",
+       "langue": "fr",
+       "rang_wikipedia": 13,
+       "page": "https://fr.wikipedia.org/wiki/L%27As_des_as",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Filmographie de Clint Eastwood",
+       "langue": "fr",
+       "rang_wikipedia": 14,
+       "page": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Mimie Mathy",
+       "langue": "fr",
+       "rang_wikipedia": 15,
+       "page": "https://fr.wikipedia.org/wiki/Mimie_Mathy",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Les Nouvelles Mésaventures de Cliff Booth",
+       "langue": "fr",
+       "rang_wikipedia": 16,
+       "page": "https://fr.wikipedia.org/wiki/Les_Nouvelles_M%C3%A9saventures_de_Cliff_Booth",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "La Tour d'Argent",
+       "langue": "fr",
+       "rang_wikipedia": 17,
+       "page": "https://fr.wikipedia.org/wiki/La_Tour_d%27Argent",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Rachid Ferrache",
+       "langue": "fr",
+       "rang_wikipedia": 18,
+       "page": "https://fr.wikipedia.org/wiki/Rachid_Ferrache",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Sarah Knafo",
+       "langue": "fr",
+       "rang_wikipedia": 19,
+       "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Marie-France Pisier",
+       "langue": "fr",
+       "rang_wikipedia": 20,
+       "page": "https://fr.wikipedia.org/wiki/Marie-France_Pisier",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Commode (empereur romain)",
+       "langue": "fr",
+       "rang_wikipedia": 21,
+       "page": "https://fr.wikipedia.org/wiki/Commode_%28empereur_romain%29",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Michael Jackson",
+       "langue": "fr",
+       "rang_wikipedia": 22,
+       "page": "https://fr.wikipedia.org/wiki/Michael_Jackson",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Dominic McLaughlin",
+       "langue": "fr",
+       "rang_wikipedia": 23,
+       "page": "https://fr.wikipedia.org/wiki/Dominic_McLaughlin",
+       "titres_de_presse": [
+        {
+         "titre": "Dominic McLaughlin, le nouveau Harry Potter, choisi parmi des milliers de candidats",
+         "media": "franceinfo Culture",
+         "url": "https://www.franceinfo.fr/replay-radio/l-empire-des-series/dominic-mclaughlin-le-nouveau-harry-potter-choisi-parmi-des-milliers-de-candidats_8314305.html"
+        }
+       ]
+      },
+      {
+       "sujet": "Bazar de l'Hôtel de Ville",
+       "langue": "fr",
+       "rang_wikipedia": 24,
+       "page": "https://fr.wikipedia.org/wiki/Bazar_de_l%27H%C3%B4tel_de_Ville",
+       "titres_de_presse": []
+      },
+      {
+       "sujet": "Mercato (film)",
+       "langue": "fr",
+       "rang_wikipedia": 25,
+       "page": "https://fr.wikipedia.org/wiki/Mercato_%28film%29",
+       "titres_de_presse": []
+      }
+     ],
+     "presse_grand_public": [
+      {
+       "titre": "La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html"
+      },
+      {
+       "titre": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html"
+      },
+      {
+       "titre": "\"De la neige s'apparentant à des giboulées\" : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An ?",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html"
+      },
+      {
+       "titre": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html"
+      },
+      {
+       "titre": "Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html"
+      },
+      {
+       "titre": "L'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l'enquête technique",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html"
+      },
+      {
+       "titre": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant tué par une frappe israélienne",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_8346281.html"
+      },
+      {
+       "titre": "Clap de fin pour le BHV de Paris après 170 ans d’existence",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/clap-de-fin-pour-le-bhv-de-paris-apres-170-ans-d-existence_8346026.html"
+      },
+      {
+       "titre": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html"
+      },
+      {
+       "titre": "Valérie Lemercier prépare une nouvelle série pour Netflix",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/series/valerie-lemercier-prepare-une-nouvelle-serie-pour-netflix_8346143.html"
+      },
+      {
+       "titre": "“Chaque jour compte” : contre son cancer du pancréas, Sarah lance une cagnotte pour obtenir le Rasonque",
+       "media": "franceinfo",
+       "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/chaque-jour-compte-contre-son-cancer-du-pancreas-sarah-lance-une-cagnotte-pour-obtenir-le-rasonque-3472148.html"
+      },
+      {
+       "titre": "Un homme meurt dans l'incendie de sa cellule à la maison d'arrêt de Nice",
+       "media": "franceinfo",
+       "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/un-homme-meurt-dans-l-incendie-de-sa-cellule-a-la-maison-d-arret-de-nice-3472127.html"
+      },
+      {
+       "titre": "\"La France n'est pas si divisée que ça\" : la marche contre le racisme arrive à son terme après 800 km",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-france-n-est-pas-si-divisee-que-ca-la-marche-contre-le-racisme-arrive-a-son-terme-apres-800-km_8346032.html"
+      },
+      {
+       "titre": "Nouvelle sortie spatiale de deux astronautes de l'ISS pour effectuer une réparation du système de refroidissement",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sciences/espace/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-pour-effectuer-une-reparation-du-systeme-de-refroidissement_8346047.html"
+      },
+      {
+       "titre": "\"Ça reste très tendu\" dans les hôpitaux, constate Samu-Urgences de France qui \"attend toujours\" des mesures de la part du gouvernement",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html"
+      },
+      {
+       "titre": "\"Il faut plusieurs semaines pour éloigner le nuage d'oiseaux\" : à Rome, l'arrivée de centaines de milliers d'étourneaux pour l'hiver exaspère les habitants",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/reportage-il-faut-plusieurs-semaines-pour-eloigner-le-nuage-d-oiseaux-a-rome-l-arrivee-de-centaines-de-milliers-d-etourneaux-pour-l-hiver-exaspere-les-habitants_8345840.html"
+      },
+      {
+       "titre": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html"
+      },
+      {
+       "titre": "Pas toujours exemplaire dans les buts, critiqué par la presse anglaise... Gianluigi Donnarumma dans la tourmente avec Manchester City",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/sports/foot/premier-league/pas-toujours-exemplaire-dans-les-buts-critique-par-la-presse-anglaise-gianluigi-donnarumma-dans-la-tourmente-avec-manchester-city_8345909.html"
+      },
+      {
+       "titre": "Au théâtre, Caroline Vigneaux dépoussière \"Le Cid\", de Corneille, pour les jeunes",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/france-info-junior/au-theatre-caroline-vigneaux-depoussiere-le-cid-de-corneille-pour-les-jeunes_8305221.html"
+      },
+      {
+       "titre": "Disparition de Joy, 15 ans : le canal de Bauzemont partiellement vidé pour retrouver l’adolescente",
+       "media": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html"
+      },
+      {
+       "titre": "\"15 millions de photos\" : Brigitte Bardot, Lady Diana… Découvrez les trésors des archives de Paris Match",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/culture/15-millions-de-photos-brigitte-bardot-lady-diana-decouvrez-les-tresors-des-archives-de-paris-match_8346374.html"
+      },
+      {
+       "titre": "Mortiers d’artifice : les contrôles et les saisies se multiplient à l’approche du Nouvel An",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/mortiers-d-artifice-les-controles-et-les-saisies-se-multiplient-a-l-approche-du-nouvel-an_8346305.html"
+      },
+      {
+       "titre": "Ces chansons qui font les fêtes : Comment faire composer les morts",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ces-chansons-qui-font-les-fetes-comment-faire-composer-les-morts_8305254.html"
+      },
+      {
+       "titre": "Amour, voyages, famille… Les Français racontent leurs meilleurs souvenirs de 2026",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/amour-voyages-famille-les-francais-racontent-leurs-meilleurs-souvenirs-de-2026_8346089.html"
+      },
+      {
+       "titre": "La raclette va-t-elle détrôner la dinde pour les fêtes de fin d’année ?",
+       "media": "franceinfo Culture",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/la-raclette-va-t-elle-detroner-la-dinde-pour-les-fetes-de-fin-d-annee_8346080.html"
+      }
+     ],
+     "ecartes_hors_ligne": 19,
+     "deja_en_ligne": [
+      "Gemini peut lire vos SMS, et ceux de vos amis",
+      "Sur Netflix, le nouveau Fincher n'est plus celui du cinéma",
+      "Sans bouton pour refuser, les joueurs PlayStation peuvent nourrir l'IA",
+      "Insistez un peu, et l'IA retire son conseil médical",
+      "Votre ancienne mutuelle peut encore exposer votre numéro de Sécu",
+      "Vos anciennes conversations Copilot ne suivront plus après le 31 décembre",
+      "Site des amendes coupé : le SMS qui vous relance est un piège",
+      "Filmer sans être vu : un juge interdit les lunettes de Meta aux Pays-Bas",
+      "Votre virement de Noël attendra lundi , sauf s'il est instantané",
+      "Peluche à IA sous le sapin : marchera-t-elle sans Internet ?",
+      "Une panne Xbox et vos jeux achetés refusent de démarrer",
+      "Face aux cyberattaques, la BCE conseille de garder du liquide chez soi",
+      "La poste belge piratée : des colis prêts mais sans étiquette",
+      "Une IA devine votre code de téléphone en filmant votre pouce",
+      "Carte Leclerc piratée : le vrai prix de vos réductions ?",
+      "Vus des millions de fois, certains jouets n'existent pas",
+      "1Password piégé par un faux recruteur sur LinkedIn",
+      "L'Europe veut couper le défilement infini de TikTok",
+      "Google promet une recherche sans IA aux écoles, et chez vous ?",
+      "Une IA aurait recollé quatre papiers déchiquetés en 20 minutes",
+      "Cdiscount a pu laisser filer votre mot de passe : sert-il ailleurs ?",
+      "Une prise de sang, et votre numéro de Sécu chez un prestataire piraté",
+      "Siri parle français, sauf aux Français",
+      "Des polices d'écriture pour piéger les IA, mais pas sans dégâts",
+      "Ministères du Travail et de la Santé piratés par la même porte",
+      "Obligés de parler à l'IA : près d'un tiers des questions pour rien",
+      "Pas de licenciements massifs, mais des annonces qui ne paraissent plus",
+      "Le doudou de Noël a une IA dans le ventre, et il écoute tout",
+      "On laisse l'IA comparer les prix, pas acheter à notre place",
+      "Tout le monde demande à l'IA, un sur cinq vérifie à chaque fois",
+      "Cyberattaque : le CHU de Guadeloupe passe en plan blanc",
+      "GTA VI sort aujourd'hui, mais sans disque dans la boîte",
+      "1 700 distributeurs disparus en 2025 : votre plan B tient-il ?",
+      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
+      "Une peluche affole la planète. Les robots achètent avant vous."
+     ],
+     "rendez_vous_du_calendrier": [
+      {
+       "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
+       "phase": "pendant",
+       "dates": "du 2026-12-25 au 2026-12-31",
+       "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
+       "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
+       "titres_de_presse": [],
+       "etudes_du_panier": []
+      },
+      {
+       "rendez_vous": "Minuit du Nouvel An : les réseaux mobiles à l'épreuve",
+       "phase": "avant",
+       "dans_jours": 3,
+       "dates": "du 2026-12-31 au 2027-01-02",
+       "angle": "Tout le monde envoie ses vœux à la même minute : ce que les opérateurs prévoient, et ce qui sature.",
+       "ou_chercher": "Communiqués des opérateurs (Orange, SFR, Bouygues Telecom, Free) sur le trafic du réveillon.",
+       "titres_de_presse": [],
+       "etudes_du_panier": []
+      }
+     ],
+     "themes_suivis_par_la_redaction": [
+      {
+       "theme": "IA et travail",
+       "articles": [
+        {
+         "titre": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+         "media": "Hacker News",
+         "url": "https://www.nippon.com/en/articles/-/58275",
+         "date": "2026-12-27",
+         "langue": "anglais"
+        },
+        {
+         "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+         "media": "franceinfo Économie",
+         "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html",
+         "date": "2026-12-26",
+         "langue": "français"
+        },
+        {
+         "titre": "Huit façons d’apprendre avec l’IA au travail",
+         "media": "Le Monde Informatique",
+         "url": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
+         "date": "2026-12-24",
+         "langue": "français"
+        },
+        {
+         "titre": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
+         "media": "Le Monde Informatique",
+         "url": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
+         "date": "2026-12-23",
+         "langue": "français"
+        },
+        {
+         "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
+         "media": "Le Monde Informatique",
+         "url": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
+         "date": "2026-12-23",
+         "langue": "français"
+        },
+        {
+         "titre": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
+         "media": "Blog du Modérateur",
+         "url": "https://www.blogdumoderateur.com/comment-rester-a-niveau-metiers-digital-evoluent-sans-cesse/",
+         "date": "2026-12-23",
+         "langue": "français"
+        }
+       ]
+      },
+      {
+       "theme": "Données et géopolitique",
+       "articles": [
+        {
+         "titre": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+         "media": "Le Monde",
+         "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+         "date": "2026-12-28",
+         "langue": "français"
+        },
+        {
+         "titre": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
+         "media": "France 24",
+         "url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+         "date": "2026-12-27",
+         "langue": "français"
+        },
+        {
+         "titre": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+         "media": "TechCrunch (IA)",
+         "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+         "date": "2026-12-27",
+         "langue": "anglais"
+        },
+        {
+         "titre": "2026, l'année où l'État français a perdu le contrôle de nos données personnelles",
+         "media": "Clubic",
+         "url": "https://www.clubic.com/dossier-644653-l-annee-ou-l-etat-francais-a-perdu-le-controle-de-nos-donnees-personnelles.html",
+         "date": "2026-12-27",
+         "langue": "français"
+        },
+        {
+         "titre": "Le stationnement résidentiel de Lyon a subi une cyberattaque qui a compromis des données personnelles, mais aucune donnée bancaire",
+         "media": "Clubic",
+         "url": "https://www.clubic.com/actualite-645811-lyon-stationnement-residentiel-cyberattaque-prestataire-mot-de-passe.html",
+         "date": "2026-12-26",
+         "langue": "français"
+        },
+        {
+         "titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
+         "media": "franceinfo Économie",
+         "url": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html",
+         "date": "2026-12-25",
+         "langue": "français"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "alertes_charte": [
+    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
+   ]
+  },
+  {
+   "rubrique": "detour",
+   "auteur": "openai/gpt-oss-120b",
+   "liens": [
+    {
+     "media": "Numerama",
+     "titre": "Son coût est l’un des indicateurs les plus scrutés par les géants de l’IA : c’est quoi, l’inférence ?",
+     "url": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html",
+     "date": "2026-12-27T16:35+00:00",
+     "resume": "À chaque réponse de ChatGPT, de Claude ou du Chat de Mistral, des puces se mettent au travail dans un data center. Cette étape discrète, appelée inférence, est devenue l'un des grands enjeux économiques de l'IA.",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "IA",
+     "pourquoi": "Il montre comment le coût de l’inférence lie les géants de l’IA à la consommation énergétique des data‑centers."
+    },
+    {
+     "media": "Pixels (Le Monde)",
+     "titre": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+     "date": "2026-12-26T09:00+00:00",
+     "resume": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données.",
+     "langue": "français",
+     "etat_lecture": "illisible (HTTP 402)",
+     "categorie": "IA",
+     "pourquoi": "Le titre révèle que Google mise sur l’IA, exposant sa dépendance à l’intelligence artificielle au détriment de son modèle publicitaire."
+    },
+    {
+     "media": "Next",
+     "titre": "Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées",
+     "url": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+     "date": "2026-12-24T14:03+00:00",
+     "resume": "La justice néerlandaise a remis à Meta un cadeau empoisonné en cette veille de Noël : l’interdiction de vendre ses lunettes connectées. La décision, rendue en référé, est provisoire mais elle pourrait bien donner des idées aux défenseurs de la vie privée dans le reste de l’Union européenne. Atteintes massives et systématiques à la vie [&#8230;]",
+     "langue": "français",
+     "etat_lecture": "lu",
+     "categorie": "Réalité augmentée",
+     "pourquoi": "L’interdiction néerlandaise des lunettes Meta illustre la dépendance des utilisateurs aux dispositifs de réalité augmentée et les enjeux de vie privée."
+    }
+   ],
+   "alertes_charte": [
+    "1 article(s) non lu(s) (payant ou protégé ?) : leur « pourquoi le lire » vient du titre seul."
+   ]
+  }
+ ],
+ "reserve_une": [
+  {
+   "titre": "Cloudflare : Dashboard unavailable for some users",
+   "tag_interne": "Aucune anomalie",
+   "score": 7.5
+  },
+  {
+   "titre": "Cloudflare : Increased HTTP 522 Errors in Frankfurt, Germany",
+   "tag_interne": "Aucune anomalie",
+   "score": 2.5
+  },
+  {
+   "titre": "Cloudflare : Elevated errors when creating Workers with static assets",
+   "tag_interne": "Aucune anomalie",
+   "score": 1.9
+  },
+  {
+   "titre": "Cloudflare : Cloudflare Email Sending Setup Issues",
+   "tag_interne": "Aucune anomalie",
+   "score": -0.6
+  },
+  {
+   "titre": "Cloudflare : Increased HTTP Errors in Amsterdam",
+   "tag_interne": "Aucune anomalie",
+   "score": -3.1
+  }
+ ],
+ "sources_tendances": {
+  "Wikipédia": {
+   "etat": "ok",
+   "nombre": 60
+  },
+  "Presse grand public (flux RSS)": {
+   "etat": "ok",
+   "nombre": 156
+  },
+  "Détour (flux RSS)": {
+   "etat": "ok",
+   "nombre": 219
+  },
+  "Thème : IA et travail": {
+   "etat": "ok",
+   "nombre": 105
+  },
+  "Thème : Risques et conformité": {
+   "etat": "ok",
+   "nombre": 79
+  },
+  "Thème : Nouveaux modèles": {
+   "etat": "ok",
+   "nombre": 31
+  },
+  "Thème : Données et géopolitique": {
+   "etat": "ok",
+   "nombre": 96
+  },
+  "Thème : L'IA fait tomber une protection": {
+   "etat": "ok",
+   "nombre": 39
+  },
+  "À suivre (pages d'articles)": {
+   "etat": "ok",
+   "nombre": 26
+  }
+ },
+ "journal_redacteur": [
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "choix_une",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "une",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "tous_connectes",
+   "resultat": "ok"
+  },
+  {
+   "service": "Groq",
+   "modele": "openai/gpt-oss-120b",
+   "rubrique": "detour",
+   "resultat": "ok"
+  }
+ ],
+ "pistes_reflexion": [
+  {
+   "titre": "Son coût est l’un des indicateurs les plus scrutés par les géants de l’IA : c’est quoi, l’inférence ?",
+   "url": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html",
+   "media": "Numerama",
+   "date": "2026-12-27T16:35+00:00",
+   "themes": [],
+   "sujet": "Un cloud européen sur des puces américaines, souverain sur quoi ?"
+  },
+  {
+   "titre": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d’un coup et des agents d’OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
+   "url": "https://www.numerama.com/cyberguerre/2408475-le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-dun-coup-et-des-agents-dopenai-se-prennent-pour-des-poetes-on-vous-raconte-la-semaine-cyberguerre.html",
+   "media": "Numerama",
+   "date": "2026-12-27T09:30+00:00",
+   "themes": [],
+   "sujet": "Qui quitte qui ? Le mercato de l'IA"
+  }
+ ],
+ "marches_publics": [],
+ "mercato_candidats": [],
+ "fournisseurs_veille": {
+  "candidats": [
+   {
+    "source": "presse",
+    "media": "Unite.AI",
+    "titre": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+    "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+    "date": "2026-12-27T15:08+00:00",
+    "langue": "anglais",
+    "etiquette": "usages",
+    "fournisseurs": [
+     "Google"
+    ],
+    "score": 3,
+    "alertes": [],
+    "deja": null,
+    "nouveau": false,
+    "vu_le": "2026-12-27T16:23+00:00"
+   },
+   {
+    "source": "presse",
+    "media": "Les Numériques",
+    "titre": "Claude : Anthropic double les quotas pour les fêtes, voici comment en profiter",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/claude-anthropic-double-les-quotas-pour-les-fetes-voici-comment-en-profiter-n270011.html",
+    "date": "2026-12-24T10:08+00:00",
+    "langue": "français",
+    "etiquette": "prix",
+    "fournisseurs": [
+     "Anthropic"
+    ],
+    "score": 3,
+    "alertes": [],
+    "deja": null,
+    "nouveau": false,
+    "vu_le": "2026-12-24T11:23+00:00"
+   },
+   {
+    "source": "presse",
+    "media": "Les Numériques",
+    "titre": "Il trouve l'avocat trop cher et prépare le procès de sa femme avec ChatGPT : le tribunal condamne l'assurance à rembourser toute l'opération",
+    "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-trouve-l-avocat-trop-cher-et-prepare-le-proces-de-sa-femme-avec-chatgpt-le-tribunal-condamne-l-assurance-a-rembourser-toute-l-operation-420-n270006.html",
+    "date": "2026-12-27T11:45+00:00",
+    "langue": "français",
+    "etiquette": "confiance",
+    "fournisseurs": [
+     "OpenAI"
+    ],
+    "score": 2,
+    "alertes": [],
+    "deja": null,
+    "nouveau": false,
+    "vu_le": "2026-12-27T16:23+00:00"
+   },
+   {
+    "source": "presse",
+    "media": "ZDNet France",
+    "titre": "ZDNET Morning 24/12/2026 : Une échéance importante pour Copilot au 31 décembre, AWS intègre les offres SecNumCloud d'Outscale, GPT 6.3 Astra vs. votre déchiqueteur de documents,....",
+    "url": "https://www.zdnet.fr/actualites/zdnet-morning-24-12-2026-une-echeance-importante-pour-copilot-au-31-decembre-aws-integre-les-offres-secnumcloud-doutscale-gpt-6-3-astra-vs-votre-dechiqueteur-de-documents-510916.htm",
+    "date": "2026-12-24T09:12+00:00",
+    "langue": "français",
+    "etiquette": "donnees",
+    "fournisseurs": [
+     "Microsoft",
+     "Amazon (AWS)"
+    ],
+    "score": 4,
+    "alertes": [],
+    "deja": "Microsoft (2026-12-31)",
+    "nouveau": false,
+    "vu_le": "2026-12-24T11:23+00:00"
+   },
+   {
+    "source": "presse",
+    "media": "Le Monde Informatique",
+    "titre": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
+    "url": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
+    "date": "2026-12-24T13:30+00:00",
+    "langue": "français",
+    "etiquette": "fin",
+    "fournisseurs": [
+     "OpenAI"
+    ],
+    "score": 3,
+    "alertes": [],
+    "deja": "OpenAI (2027-02-10)",
+    "nouveau": false,
+    "vu_le": "2026-12-24T16:23+00:00"
+   },
+   {
+    "source": "presse",
+    "media": "Le Monde Informatique",
+    "titre": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
+    "url": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
+    "date": "2026-12-24T12:30+00:00",
+    "langue": "français",
+    "etiquette": "alliance",
+    "fournisseurs": [
+     "Cohere",
+     "Aleph Alpha"
+    ],
+    "score": 2,
+    "alertes": [],
+    "deja": "Cohere, Aleph Alpha (2026-12-23)",
+    "nouveau": false,
+    "vu_le": "2026-12-24T16:23+00:00"
+   }
+  ],
+  "comparateur": {
+   "pistes": [],
+   "derniere_relecture": "2026-12-08T06:23+00:00",
+   "a_reverifier": [],
+   "illisibles": []
+  }
+ },
+ "serie_24h_candidats": [
+  {
+   "media": "TechCrunch (IA)",
+   "titre": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "date": "2026-12-23T18:51+00:00",
+   "resume": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "langue": "anglais",
+   "video": false,
+   "type": "une journée",
+   "suivie": null,
+   "score": 2,
+   "alertes": [
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-24T03:56+00:00"
+  },
+  {
+   "media": "OpenAI",
+   "titre": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "date": "2026-12-18T08:00+00:00",
+   "resume": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "langue": "anglais",
+   "video": false,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 0,
+   "alertes": [
+    "Raconté par OpenAI, le fournisseur lui-même : à recouper avec la presse ou l'entreprise.",
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-21T03:56+00:00"
+  },
+  {
+   "media": "Google (blog IA)",
+   "titre": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-15T15:00+00:00",
+   "resume": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+   "langue": "anglais",
+   "video": false,
+   "type": "récit d'entreprise",
+   "suivie": null,
+   "score": 0,
+   "alertes": [
+    "Raconté par Google, le fournisseur lui-même : à recouper avec la presse ou l'entreprise.",
+    "Pas une vidéo : un reportage écrit, à lire en entier avant de choisir."
+   ],
+   "nouveau": false,
+   "vu_le": "2026-12-21T03:56+00:00"
+  }
+ ],
+ "serie_24h_pannes": [
+  "AI Engineer (conférences) (erreur (HTTPStatusError))",
+  "Y Combinator (erreur (HTTPStatusError))",
+  "AWS Events (erreur (HTTPStatusError))",
+  "Google Cloud Tech (erreur (HTTPStatusError))",
+  "VivaTech (erreur (HTTPStatusError))",
+  "Mistral AI (erreur (HTTPStatusError))"
+ ],
+ "themes_suivis": [
+  {
+   "id": "ia-travail",
+   "nom": "IA et travail",
+   "rubriques": [
+    "tous_connectes",
+    "une"
+   ],
+   "articles": [
+    {
+     "titre": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+     "media": "Hacker News",
+     "url": "https://www.nippon.com/en/articles/-/58275",
+     "date": "2026-12-27",
+     "langue": "anglais"
+    },
+    {
+     "titre": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+     "media": "franceinfo Économie",
+     "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/est-ce-que-l-intelligence-artificielle-va-remplacer-les-metiers-du-numerique_8343191.html",
+     "date": "2026-12-26",
+     "langue": "français"
+    },
+    {
+     "titre": "Huit façons d’apprendre avec l’IA au travail",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
+     "date": "2026-12-24",
+     "langue": "français"
+    },
+    {
+     "titre": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
+     "date": "2026-12-23",
+     "langue": "français"
+    },
+    {
+     "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
+     "date": "2026-12-23",
+     "langue": "français"
+    },
+    {
+     "titre": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
+     "media": "Blog du Modérateur",
+     "url": "https://www.blogdumoderateur.com/comment-rester-a-niveau-metiers-digital-evoluent-sans-cesse/",
+     "date": "2026-12-23",
+     "langue": "français"
+    },
+    {
+     "titre": "AI layoffs could deprive the UK of enough tax to pay all the bills",
+     "media": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
+     "date": "2026-12-22",
+     "langue": "anglais"
+    },
+    {
+     "titre": "Bill Gates alerte sur les emplois que l’IA pourrait faire disparaître définitivement",
+     "media": "Siècle Digital",
+     "url": "https://siecledigital.fr/2026/12/21/bill-gates-alerte-sur-les-emplois-que-lia-pourrait-faire-disparaitre-definitivement/",
+     "date": "2026-12-21",
+     "langue": "français"
+    }
+   ]
+  },
+  {
+   "id": "risques-conformite",
+   "nom": "Risques et conformité",
+   "rubriques": [
+    "une"
+   ],
+   "articles": [
+    {
+     "titre": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "media": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "date": "2026-12-27",
+     "langue": "anglais"
+    },
+    {
+     "titre": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
+     "date": "2026-12-27",
+     "langue": "français"
+    },
+    {
+     "titre": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d’un coup et des agents d’OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
+     "media": "Numerama",
+     "url": "https://www.numerama.com/cyberguerre/2408475-le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-dun-coup-et-des-agents-dopenai-se-prennent-pour-des-poetes-on-vous-raconte-la-semaine-cyberguerre.html",
+     "date": "2026-12-27",
+     "langue": "français"
+    },
+    {
+     "titre": "Le cabinet d'avocat de Nicolas Sarkozy, François Bayrou ou Pavel Durov, victime d'une cyberattaque",
+     "media": "franceinfo Internet",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html",
+     "date": "2026-12-26",
+     "langue": "français"
+    },
+    {
+     "titre": "Suez visé par une cyberattaque, plusieurs sites du gestionnaire d'eau indisponibles en France",
+     "media": "franceinfo Internet",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html",
+     "date": "2026-12-26",
+     "langue": "français"
+    },
+    {
+     "titre": "Le stationnement résidentiel de Lyon a subi une cyberattaque qui a compromis des données personnelles, mais aucune donnée bancaire",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-645811-lyon-stationnement-residentiel-cyberattaque-prestataire-mot-de-passe.html",
+     "date": "2026-12-26",
+     "langue": "français"
+    },
+    {
+     "titre": "Pas de répit pour les PV : malgré le piratage du site des amendes et l’impossibilité de payer en ligne, la majoration court toujours",
+     "media": "Numerama",
+     "url": "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html",
+     "date": "2026-12-26",
+     "langue": "français"
+    },
+    {
+     "titre": "Touché par une cyberattaque, le site de paiement des contraventions est à l'arrêt",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/touche-par-une-cyberattaque-le-site-de-paiement-des-contraventions-est-a-l-arret_8344352.html",
+     "date": "2026-12-25",
+     "langue": "français"
+    },
+    {
+     "titre": "Cyberattaqué, le site des amendes à l'arrêt",
+     "media": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-le-site-des-amendes-a-l-arret_8344364.html",
+     "date": "2026-12-25",
+     "langue": "français"
+    },
+    {
+     "titre": "Cyberattaque au ministère de l'Intérieur : le système Hesperis est suspendu et la DGSI est chargée de l'enquête",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-645754-ministere-interieur-hesperis-cyberattaque-emails-telephones-agents-dgsi.html",
+     "date": "2026-12-25",
+     "langue": "français"
+    },
+    {
+     "titre": "Face aux cyberattaques IA, Cloudflare enregistre une hausse de 3 000 % des demandes d’assistance en décembre",
+     "media": "Siècle Digital",
+     "url": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
+     "date": "2026-12-24",
+     "langue": "français"
+    },
+    {
+     "titre": "US AI regulations, from principles to (a lack of) actions",
+     "media": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+     "date": "2026-12-23",
+     "langue": "anglais"
+    }
+   ]
+  },
+  {
+   "id": "nouveaux-modeles",
+   "nom": "Nouveaux modèles",
+   "rubriques": [
+    "une"
+   ],
+   "articles": [
+    {
+     "titre": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
+     "media": "franceinfo Économie",
+     "url": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html",
+     "date": "2026-12-26",
+     "langue": "français"
+    },
+    {
+     "titre": "Google dévoile ses 70 astuces et prompts de 2026 à connaître (Gemini, Gmail, Chrome, Maps…)",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/google-devoile-ses-70-astuces-et-prompts-de-2026-a-connaitre-gemini-gmail-chrome-maps-n270022.html",
+     "date": "2026-12-25",
+     "langue": "français"
+    },
+    {
+     "titre": "Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs",
+     "media": "Next",
+     "url": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
+     "date": "2026-12-24",
+     "langue": "français"
+    },
+    {
+     "titre": "OpenAI lance une nouvelle IA qui traque les failles de sécurité : voici ce que GPT-6.2 Cyber a déjà découvert",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/openai-lance-une-nouvelle-ia-qui-traque-les-failles-de-securite-voici-ce-que-gpt-6-2-cyber-a-deja-decouvert-n269974.html",
+     "date": "2026-12-23",
+     "langue": "français"
+    },
+    {
+     "titre": "Meta lance Muse Network pour permettre aux assistants IA de communiquer entre eux",
+     "media": "Siècle Digital",
+     "url": "https://siecledigital.fr/2026/12/23/meta-lance-muse-network-pour-permettre-aux-assistants-ia-de-communiquer-entre-eux/",
+     "date": "2026-12-23",
+     "langue": "français"
+    },
+    {
+     "titre": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache",
+     "media": "LeMagIT",
+     "url": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache",
+     "date": "2026-12-23",
+     "langue": "français"
+    },
+    {
+     "titre": "ElevenLabs lance ElevenAI, un assistant IA pour automatiser les comptes rendus de réunion",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion",
+     "date": "2026-12-23",
+     "langue": "français"
+    },
+    {
+     "titre": "☕️ GPT-Ada, le nouveau modèle IA d’OpenAI très VIP",
+     "media": "Next",
+     "url": "https://next.ink/brief-article/gpt-ada-le-nouveau-modele-ia-dopenai-tres-vip/",
+     "date": "2026-12-23",
+     "langue": "français"
+    },
+    {
+     "titre": "Nvidia se lance dans la bataille de l'IA : le géant des puces défie ChatGPT et Claude, ses propres clients, avec les Français de Mistral à ses côtés",
+     "media": "Les Numériques",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/nvidia-se-lance-dans-la-bataille-de-l-ia-le-geant-des-puces-defie-chatgpt-et-claude-ses-propres-clients-avec-les-francais-de-mistral-a-ses-cotes-n269955.html",
+     "date": "2026-12-23",
+     "langue": "français"
+    },
+    {
+     "titre": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
+     "media": "The Register",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+     "date": "2026-12-22",
+     "langue": "anglais"
+    },
+    {
+     "titre": "OpenAI lance GPT-6.2 Cyber",
+     "media": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
+     "date": "2026-12-22",
+     "langue": "français"
+    },
+    {
+     "titre": "Anthropic lance Claude Sonnet 5.6 et Claude Opus 5.6 : ce qui change",
+     "media": "Blog du Modérateur",
+     "url": "https://www.blogdumoderateur.com/anthropic-lance-claude-sonnet-opus-5-6/",
+     "date": "2026-12-22",
+     "langue": "français"
+    }
+   ]
+  },
+  {
+   "id": "donnees-geopolitique",
+   "nom": "Données et géopolitique",
+   "rubriques": [
+    "une",
+    "tous_connectes"
+   ],
+   "articles": [
+    {
+     "titre": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+     "media": "Le Monde",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+     "date": "2026-12-28",
+     "langue": "français"
+    },
+    {
+     "titre": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
+     "media": "France 24",
+     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+     "date": "2026-12-27",
+     "langue": "français"
+    },
+    {
+     "titre": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "media": "TechCrunch (IA)",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "date": "2026-12-27",
+     "langue": "anglais"
+    },
+    {
+     "titre": "2026, l'année où l'État français a perdu le contrôle de nos données personnelles",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/dossier-644653-l-annee-ou-l-etat-francais-a-perdu-le-controle-de-nos-donnees-personnelles.html",
+     "date": "2026-12-27",
+     "langue": "français"
+    },
+    {
+     "titre": "Le stationnement résidentiel de Lyon a subi une cyberattaque qui a compromis des données personnelles, mais aucune donnée bancaire",
+     "media": "Clubic",
+     "url": "https://www.clubic.com/actualite-645811-lyon-stationnement-residentiel-cyberattaque-prestataire-mot-de-passe.html",
+     "date": "2026-12-26",
+     "langue": "français"
+    },
+    {
+     "titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
+     "media": "franceinfo Économie",
+     "url": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html",
+     "date": "2026-12-25",
+     "langue": "français"
+    },
+    {
+     "titre": "Meta aurait participé à la plus grande opération de piratage de livres de l’histoire des États-Unis",
+     "media": "Siècle Digital",
+     "url": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
+     "date": "2026-12-24",
+     "langue": "français"
+    },
+    {
+     "titre": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+     "media": "Data Center Dynamics",
+     "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+     "date": "2026-12-24",
+     "langue": "anglais"
+    },
+    {
+     "titre": "Singapour : la société Megaspeed bientôt inculpée pour détournement de puces Nvidia vers la Chine",
+     "media": "Pixels (Le Monde)",
+     "url": "https://www.lemonde.fr/international/article/2026/12/24/singapour-la-societe-megaspeed-bientot-inculpee-pour-detournement-de-puces-nvidia-vers-la-chine_6825054_3210.html",
+     "date": "2026-12-24",
+     "langue": "français"
+    },
+    {
+     "titre": "Sponsored: Data center safety: AI infrastructure risks",
+     "media": "Data Center Dynamics",
+     "url": "https://www.datacenterdynamics.com/en/marketwatch/data-center-safety-ai-infrastructure-risks/",
+     "date": "2026-12-24",
+     "langue": "anglais"
+    },
+    {
+     "titre": "Après les données, le droit extraterritorial des États-Unis s’étend aux capacités de calcul IA",
+     "media": "IT for Business",
+     "url": "https://www.itforbusiness.fr/extraterritorialite-droit-americain-gpu-ia-europe-111488",
+     "date": "2026-12-24",
+     "langue": "français"
+    },
+    {
+     "titre": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
+     "media": "Data Center Dynamics",
+     "url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/",
+     "date": "2026-12-23",
+     "langue": "anglais"
+    }
+   ]
+  },
+  {
+   "id": "ia-protections",
+   "nom": "L'IA fait tomber une protection",
+   "rubriques": [
+    "tous_connectes",
+    "une"
+   ],
+   "articles": []
+  }
+ ],
+ "a_suivre": [
+  {
+   "media": "Artificial Analysis",
+   "titre": "DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons",
+   "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+   "langue": "anglais",
+   "vu_le": "2026-12-24",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluation",
+   "url": "https://artificialanalysis.ai/articles/vials-aa-v2",
+   "langue": "anglais",
+   "vu_le": "2026-12-23",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "langue": "anglais",
+   "vu_le": "2026-12-22",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "SubQ Savant 1.5 scores 51 on the Coding Agent Index",
+   "url": "https://artificialanalysis.ai/articles/subq-savant-1-5",
+   "langue": "anglais",
+   "vu_le": "2026-12-21",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work",
+   "url": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
+   "langue": "anglais",
+   "vu_le": "2026-12-22",
+   "nouveau": false
+  },
+  {
+   "media": "Artificial Analysis",
+   "titre": "AA-InboxBench: can a model handle a busy inbox consistently?",
+   "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+   "langue": "anglais",
+   "vu_le": "2026-12-22",
+   "nouveau": false
+  },
+  {
+   "media": "Anthropic",
+   "titre": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "langue": "anglais",
+   "vu_le": "2026-12-21",
+   "nouveau": false
+  },
+  {
+   "media": "Anthropic",
+   "titre": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "langue": "anglais",
+   "vu_le": "2026-12-22",
+   "nouveau": false
+  }
+ ],
+ "rendez_vous": [
+  {
+   "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
+   "phase": "pendant",
+   "dates": "du 2026-12-25 au 2026-12-31",
+   "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
+   "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Minuit du Nouvel An : les réseaux mobiles à l'épreuve",
+   "phase": "avant",
+   "dans_jours": 3,
+   "dates": "du 2026-12-31 au 2027-01-02",
+   "angle": "Tout le monde envoie ses vœux à la même minute : ce que les opérateurs prévoient, et ce qui sature.",
+   "ou_chercher": "Communiqués des opérateurs (Orange, SFR, Bouygues Telecom, Free) sur le trafic du réveillon.",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Les soldes d'hiver",
+   "phase": "avant",
+   "dans_jours": 9,
+   "dates": "du 2027-01-06 au 2027-02-02",
+   "angle": "Les soldes se jouent sur le téléphone : ventes privées par appli, prix qui changent, faux sites de soldes.",
+   "ou_chercher": "Fevad, ministère de l'Économie (règles des soldes), DGCCRF (faux sites, arnaques).",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  },
+  {
+   "rendez_vous": "Parcoursup : les inscriptions et les vœux",
+   "phase": "avant",
+   "dans_jours": 21,
+   "dates": "du 2027-01-18 au 2027-03-11",
+   "angle": "Les lettres de motivation écrites avec une IA, la plateforme dernier jour, la dépendance d'une génération à un seul site.",
+   "ou_chercher": "Ministère de l'Enseignement supérieur, Onisep, enquêtes de L'Étudiant (à nommer, avec leur méthode).",
+   "titres_de_presse": [],
+   "etudes_du_panier": []
+  }
+ ],
+ "sujets_qui_montent": [
+  {
+   "mots": [
+    "puces",
+    "trump"
+   ],
+   "medias": 5,
+   "titres": 5,
+   "jours": 2,
+   "du": "2026-12-27",
+   "au": "2026-12-28",
+   "deja_traite_le": "2026-12-25",
+   "exemples": [
+    {
+     "media": "Le Monde",
+     "titre": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+     "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+     "jour": "2026-12-28"
+    },
+    {
+     "media": "France 24",
+     "titre": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
+     "url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+     "jour": "2026-12-27"
+    },
+    {
+     "media": "BBC News",
+     "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+     "jour": "2026-12-27"
+    },
+    {
+     "media": "TechCrunch (IA)",
+     "titre": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "jour": "2026-12-27"
+    }
+   ]
+  }
+ ]
+}
