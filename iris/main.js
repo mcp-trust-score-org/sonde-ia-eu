@@ -3226,6 +3226,7 @@ if (typeof document !== "undefined") {
     const s = Math.max(0, Math.floor((parisMinuit(h.dataset.cfRebours) - Date.now()) / 1000));
     const v = { j: Math.floor(s / 86400), h: deux(Math.floor(s % 86400 / 3600)), m: deux(Math.floor(s % 3600 / 60)), s: deux(s % 60) };
     h.querySelectorAll("[data-u]").forEach((b) => { b.textContent = v[b.dataset.u]; });
+    h.classList.toggle("cfr-loin", s >= 7 * 86400);   // les secondes : seulement dans la dernière semaine
   }), 1000);
 }
 document.addEventListener("click", (e) => {

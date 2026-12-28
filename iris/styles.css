@@ -2727,7 +2727,8 @@ a.photo-card { position: relative; }
   background: #0A0A0A; color: #F4F1EA; border-radius: 14px; }
 .cfr-sur { margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; color: #FFCC00; }
 .cfr-titre { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-family: var(--f-analyse); font-weight: 700; font-size: 26px; line-height: 1.1; color: #F4F1EA; }
-.cfr-titre .cft-tag { font-size: 12px; }
+.cfr-titre .cft-tag { font-size: 12px; box-shadow: 0 0 0 1.5px #F4F1EA; }   /* lisible sur le fond noir */
+.cfr-loin div:last-child { display: none; }
 .cfr-fait { margin: 10px 0 0; font-size: 15px; line-height: 1.45; color: #D6D1C8; max-width: 60ch; }
 .cfr-droite { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
 .cfr-horloge { display: flex; gap: 8px; }
