@@ -1,6 +1,92 @@
 {
  "une": [
   {
+   "id": "20261229-un-identifiant-d-employe-a-suffi-pour-voler-du-cod",
+   "rubrique": "une",
+   "date": "2026-12-29",
+   "tag": "Cybersécurité, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cyber.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Un identifiant d'employé a suffi pour <mark>voler du code de deux IA</mark> de Google",
+   "chapo": "Google a annoncé mardi qu'un pirate lui avait copié, à Noël, du code de deux de ses modèles d'IA Gemini, dont celui qui répond dans le mode IA de son moteur de recherche. L'attaquant est entré par une faille liée à l'identifiant d'un employé. Même chez Google, un compte de salarié a suffi pour ouvrir la porte.",
+   "fait": [
+    "Les 24 et 25 décembre, un attaquant s'est introduit dans un environnement de test de Google, hébergé dans le cloud et séparé de ses services, selon le billet publié mardi par deux responsables de la sécurité de l'entreprise. Il y a copié du code de deux modèles : Hydrogen, le modèle par défaut du mode IA de Google Search depuis novembre selon Clubic, et Carbon, le plus avancé de sa dernière génération Gemini. Il est passé par une faille liée à l'identifiant d'un employé.",
+    "Google dit avoir coupé l'accès. Selon l'entreprise, aucun modèle n'a été modifié, aucune donnée de client, d'utilisateur ou d'entraînement n'a été consultée, et rien n'indique une complicité interne ni un accès à d'autres modèles, y compris ceux qui ne sont pas encore sortis. Alphabet, sa maison mère, a déclaré l'incident à la SEC, le gendarme de la Bourse américaine. L'auteur n'est pas identifié et Google travaille avec la police."
+   ],
+   "consequence": [
+    "La valeur du butin reste floue. Google parle de « code » et ne dit pas si les poids des modèles, c'est-à-dire l'IA elle-même, prête à fonctionner, en font partie. La déclaration à la SEC ne chiffre pas le coût de l'incident, et Reuters n'avait pas obtenu d'explication de Google mardi, selon Clubic.",
+    "Google rappelle lui-même que ses modèles subissent de nombreuses tentatives de copie, de vol de code ou d'imitation à force de questions. Cette fois, l'attaquant n'a pas eu à tromper l'IA : il est passé par le compte d'un salarié, en pleine fête de Noël."
+   ],
+   "lien": [
+    "Ce n'est pas le service en ligne qui a été touché, mais un espace de test. Il contenait pourtant du code des modèles que Google vend et met dans son moteur de recherche. Une entreprise qui garde des copies de son code ou de ses données dans des environnements de test devrait les protéger comme le reste.",
+    "Pour ceux qui ont bâti des outils sur Gemini, rien ne change dans l'immédiat : Google assure que ses services fonctionnent normalement. Mais la sécurité de leur outil dépend aussi de la façon dont Google surveille les accès de ses propres salariés, ce qu'aucun client ne voit.",
+    "Si l'identifiant d'un de vos salariés ouvrait votre code un soir de Noël, qui s'en rendrait compte, et en combien de temps ?"
+   ],
+   "sources": [
+    {
+     "label": "Google : accès non autorisé à un environnement de test (en anglais), 29 décembre 2026",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "label": "SEC : déclaration d'Alphabet sur l'incident (en anglais), 29 décembre 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "label": "Next : Google piraté, le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré, 29 décembre 2026",
+     "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/"
+    },
+    {
+     "label": "Clubic : Google annonce le vol de code de Gemini 4 Hydrogen et Gemini 4 Carbon, 29 décembre 2026",
+     "url": "https://www.clubic.com/actualite-646108-google-vol-code-gemini-4-hydrogen-carbon-cyberattaque-noel.html"
+    },
+    {
+     "label": "Clubic : Gemini 4 Hydrogen débarque dans Google Search, 13 novembre 2026",
+     "url": "https://www.clubic.com/actualite-639118-gemini-4-hydrogen-debarque-dans-google-search-la-plus-grosse-mise-a-jour-de-modele-de-son-histoire.html"
+    }
+   ],
+   "mini": {
+    "fait": "Google a annoncé mardi le vol, à Noël, de code de deux modèles Gemini, Hydrogen et Carbon, dans un espace de test.",
+    "consequence": "L'attaquant est passé par l'identifiant d'un employé. Google ne dit pas si les poids des modèles ont été volés.",
+    "dependance": "Le mode IA de Google Search repose sur l'un des deux modèles touchés, Hydrogen."
+   },
+   "dessous": {
+    "voit": "Google annonce un piratage pendant Noël.",
+    "dessous": "Le mode IA de Google répond avec Hydrogen. Un seul identifiant d'employé a suffi pour en copier le code.",
+    "source": "Google, déclaration à la SEC",
+    "loupe": "le code de l'IA qui te répond a été volé",
+    "objet": "cles",
+    "img": "assets/dessous/cles.jpg",
+    "fx": 55,
+    "fy": 50,
+    "ia": true
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Notre sonde n'a pas mesuré cet événement"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-29T17:20:36+00:00"
+  },
+  {
    "id": "20261229-cadastre-deja-mis-en-demeure-le-fisc-se-fait-encor",
    "rubrique": "une",
    "date": "2026-12-29",
@@ -5009,5 +5095,5 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-29T13:43:33+00:00"
+ "mis_a_jour": "2026-12-29T17:20:36+00:00"
 }
