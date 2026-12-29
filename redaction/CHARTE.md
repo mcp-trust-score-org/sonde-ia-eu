@@ -88,6 +88,8 @@ Chaque article d'À la une et de Tous connectés a un résumé en trois lignes (
 
 Chaque article a aussi un **dessous** : ce que l'actualité cache. Le rond jaune s'ouvre sur la photo et révèle un objet (une clé de la liste du format, jamais un autre), avec une **phrase-choc** au tutoiement : un contraste, un chiffre ou un nom tiré de l'article. Fort, mais vrai : rien que l'article et ses sources ne prouvent. Exemple : « Tu as payé le jeu. Il ne démarre pas sans la permission de Microsoft. »
 
+L'**étiquette de la loupe** (45 caractères au plus) ne répète pas le titre : elle dit le dessous caché, au lecteur, comme une version courte de la phrase-choc. Le titre dit ce qui s'est passé ; l'étiquette dit ce que ça te cache. Exemple : titre « L'appli Claude pouvait inspecter 136 détails des PC sans prévenir », étiquette « ton assistant pouvait fouiller ton PC ».
+
 ### Les images
 
 Elles viennent de la banque de photos par catégorie (`iris/assets/photos/`) : les mains pour l'IA et le logiciel, la borne d'arcade pour les jeux vidéo, l'antenne pour le réseau, le nuage pour le cloud et le bilan, les bureaux pour le travail, le quantique pour la science, etc. Chaque contenu a un thème (`iris/themes.json`). Jamais de logo, de produit de marque ni de personnage connu.
