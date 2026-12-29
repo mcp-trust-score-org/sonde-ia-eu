@@ -1,5 +1,18 @@
 [
  {
+  "fournisseur": "ovhcloud",
+  "type": "vigilance",
+  "niveau": "orange",
+  "titre": "Vigilance orange sur OVHcloud",
+  "texte": "OVHcloud AI Endpoints : 33 % d'échecs sur les dernières minutes.",
+  "horodatage": "2026-12-29T10:21:01+00:00",
+  "id": "ovhcloud-vigilance-202612291021",
+  "canaux": [
+   "ntfy",
+   "site"
+  ]
+ },
+ {
   "fournisseur": "mistral",
   "type": "vigilance",
   "niveau": "orange",
@@ -1281,19 +1294,6 @@
   "texte": "OVHcloud AI Endpoints : Temps de réponse 2,3 fois plus long que d'habitude.",
   "horodatage": "2026-12-09T08:30:58+00:00",
   "id": "ovhcloud-vigilance-202612090830",
-  "canaux": [
-   "ntfy",
-   "site"
-  ]
- },
- {
-  "fournisseur": "ovhcloud",
-  "type": "vigilance",
-  "niveau": "orange",
-  "titre": "Vigilance orange sur OVHcloud",
-  "texte": "OVHcloud AI Endpoints : 33 % d'échecs sur les dernières minutes.",
-  "horodatage": "2026-12-08T16:20:47+00:00",
-  "id": "ovhcloud-vigilance-202612081620",
   "canaux": [
    "ntfy",
    "site"
