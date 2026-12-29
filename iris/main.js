@@ -170,14 +170,15 @@ function debutGras(r) {
 /* ---------- Temps de lecture : « 2 min » (l'essentiel) ou l'article en entier ----------
    Réglage dans la cloche : « Me laisser choisir » (par défaut), « Toujours 2 min », « Toujours en entier ».
    Il reste sur l'appareil (localStorage) : Iris ne sait rien du lecteur.
-   Une notification ouvre l'article avec ?lecture=2, ?lecture=10 ou ?lecture=notif (= selon le réglage, sinon 2 min). */
+   Une notification ouvre l'article avec ?lecture=2, ?lecture=10 ou ?lecture=notif (= selon le réglage, sinon EN ENTIER :
+   choix d'Emmanuelle du 29/12/2026 ; le lecteur passe à « 2 min » d'un geste s'il le veut). */
 const DUREE_CLE = "iris-duree";
 const lireDuree = () => { try { return localStorage.getItem(DUREE_CLE) || "choisir"; } catch (e) { return "choisir"; } };
 let MODE_DEMANDE = null;
 (function lectureDepuisUrl() {
   const p = new URLSearchParams(location.search).get("lecture");
   if (!p) return;
-  MODE_DEMANDE = p === "10" ? "long" : p === "2" ? "court" : (lireDuree() === "10" ? "long" : "court");
+  MODE_DEMANDE = p === "10" ? "long" : p === "2" ? "court" : (lireDuree() === "2" ? "court" : "long");
   try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) { /* pas grave */ }
 })();
 const MODES = {};   // le mode choisi pour chaque article pendant la visite

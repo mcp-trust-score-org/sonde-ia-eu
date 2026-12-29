@@ -1,6 +1,6 @@
 // Iris : reçoit les notifications (nouvel article, alerte panne) et ouvre la bonne page au clic.
 // Un article peut proposer deux durées (« deux_modes ») : sur Android et ordinateur, deux boutons « 2 min » et
-// « En entier » ; sur iPhone (pas de boutons), toucher ouvre l'essentiel en 2 min, ou l'article entier si le
+// « En entier » ; sur iPhone (pas de boutons), toucher ouvre l'article en entier, ou l'essentiel en 2 min si le
 // lecteur l'a réglé ainsi dans la cloche (main.js, ?lecture=notif).
 self.addEventListener("push", (event) => {
   let d = {};
