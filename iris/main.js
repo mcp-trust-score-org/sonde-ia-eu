@@ -540,8 +540,10 @@ function loupesUne() {
     const img = h.querySelector(".une-hero-img"), lien = h.querySelector("a.read");
     const id = lien && (lien.getAttribute("href") || "").replace(/^#article-/, "");
     const ds = id && (DESSOUS[id] || (ARTICLES[id] && ARTICLES[id].dessous));
-    if (!img || !ds || !ds.loupe || img.classList.contains("ds-zone")) return;
+    if (!img || !ds || !ds.loupe) return;
     img.classList.add("ds-zone", "ouvert");
+    const deja = img.querySelector(":scope > .lp-etiq");   // dessous.json arrive parfois après : on met l'étiquette à jour
+    if (deja) deja.remove();
     img.insertAdjacentHTML("beforeend", `<span class="lp-etiq"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe}</span></span>`);
   });
   // Les cartes d'articles (À la une, Tous connectés) : la même petite étiquette, sur l'image.
@@ -549,7 +551,9 @@ function loupesUne() {
     const id = (c.getAttribute("href") || "").replace(/^#article-/, "");
     const ds = id && (DESSOUS[id] || (ARTICLES[id] && ARTICLES[id].dessous));
     const img = c.querySelector(".pc-img");
-    if (!img || !ds || !ds.loupe || c.querySelector(".pc-dessous")) return;
+    if (!img || !ds || !ds.loupe) return;
+    const deja = c.querySelector(".pc-dessous");
+    if (deja) deja.remove();
     img.insertAdjacentHTML("afterend", `<span class="pc-dessous"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe}</span></span>`);
   });
 }
