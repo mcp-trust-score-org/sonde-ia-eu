@@ -352,12 +352,14 @@ function renderArticle(id) {
   const backTo = a.audience === "public" ? ["#vies", "Tous connectés"] : a.audience === "detour" ? ["#detour", "Le Détour"] : ["#une", "À la une"];
   const ds = DESSOUS[id] || a.dessous || null;   // « Le dessous » : dans l'article publié, ou dans dessous.json (anciens)
   const visual = ds && ds.img ? loupeHtml(a, ds) : `<div class="art-img${a.img.includes("/photos/") ? " art-photo" : ""}" style="background-image:url('${a.img}')"></div>`;
+  // 29/12/2026 : une seule mention, discrète, pour toutes les images de l'article (la photo et celle du dessous).
+  const iaLigne = `<p class="ia-ligne">Illustrations créées avec un outil d'IA</p>`;
   // Article corrigé après publication : la mise à jour est dite, en tête (publies.json, champ « mis_a_jour »).
   const mj = a.mis_a_jour && a.mis_a_jour.texte ? a.mis_a_jour : null;
   const majHtml = mj ? `<p class="art-maj"><b>Mis à jour le ${new Date(String(mj.date || "").slice(0, 10) + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}</b> ${mj.texte}</p>` : "";
   const voit = ds ? `<section class="voit" aria-label="Ce qu'on voit, ce qu'il y a dessous">
         <p><span class="voit-k">Ce qu'on voit</span>${ds.voit}</p>
-        <p class="voit-d"><span class="voit-k"><i aria-hidden="true"></i>Dessous${ds.etage ? " · " + ds.etage : ""}</span>${ds.dessous}${ds.source || ds.ia ? `<small class="voit-src">${ds.source ? "Source : " + ds.source : ""}${ds.source && ds.ia ? " · " : ""}${ds.ia ? "image du dessous créée avec un outil d'IA" : ""}</small>` : ""}</p>
+        <p class="voit-d"><span class="voit-k"><i aria-hidden="true"></i>Dessous${ds.etage ? " · " + ds.etage : ""}</span>${ds.dessous}${ds.source ? `<small class="voit-src">Source : ${ds.source}</small>` : ""}</p>
       </section>` : "";
   const srcList = a.sources || (a.source ? [a.source] : []);
   const srcHtml = srcList.length ? `<div class="art-source"><b>${srcList.length > 1 ? "Sources" : "Source"}</b>${srcList.map((x) => `<a href="${x.url}" target="_blank" rel="noopener">${x.label} ↗</a>`).join("")}</div>` : "";
@@ -431,7 +433,7 @@ function renderArticle(id) {
       <p class="art-meta">${a.time} de lecture${a.audience === "public" ? " · Édition grand public" : ""}${a.demo ? " · Article de démonstration" : ""}</p>
       ${majHtml}
     </header>
-    ${visual}
+    ${visual}${iaLigne}
     ${voit}
     <div class="art-body">
       <section class="step"><span class="step-n">01</span><div><h2>Le fait inattendu</h2>${paras(a.fait)}${blocVideo(a)}</div></section>
@@ -1862,7 +1864,7 @@ function etSiComplet(a) {
     <h1 class="pl-titre plus-titre">${titreSurligne(a)}</h1>
     <p class="pl-chapo">${echap(a.chapo)}</p>
     <p class="pl-temps">${echap(a.temps_lecture)} de lecture</p>
-  </section>
+  </section><p class="ia-ligne">Illustrations créées avec un outil d'IA</p>
   <div class="pl-corps"><div class="pl-int pl-corps-etsi">
     <div class="pl-gauche">
       ${partie(1, "La question", st.et_si, (a.et_si || []).map((p) => `<p>${riche(p)}</p>`).join(""))}
@@ -1958,6 +1960,7 @@ function futurAfficher() {
         </div>
         ${img ? `<div class="fu-une-image" style="background-image:url('${echap(img)}')" aria-hidden="true"></div>` : ""}
       </article>
+      ${img ? `<p class="ia-ligne">Illustrations créées avec un outil d'IA</p>` : ""}
       ${enBref.length ? `<aside class="fu-oeil" aria-label="Le scénario en un coup d'œil">
         <h3 class="fu-oeil-titre">Le scénario en un coup d'œil</h3>
         <ol class="fu-etapes">${enBref.map((x) => `<li><b>${echap((x && x.label) || "")}</b><span>${echap(paCourt((x && x.texte) || x || "", 120))}</span></li>`).join("")}</ol>
