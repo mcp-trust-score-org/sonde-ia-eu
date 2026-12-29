@@ -687,6 +687,8 @@ body:not([data-plan="standard"]) [data-acces="sans-plus"] { display: none !impor
 .pl-hero > * { position: relative; z-index: 1; max-width: 640px; }
 .pl-fil { font-size: 15px; color: var(--cream); margin-bottom: 22px; display: flex; gap: 10px; align-items: center; }
 .pl-fil a { color: var(--cream); } .pl-hero-etsi .pl-fil a { color: var(--yellow); }
+/* 29/12/2026 : sur l'image, le fil d'Ariane se lisait mal. Une pastille sombre derrière le rend lisible partout. */
+.pl-fil { width: fit-content; max-width: calc(100% - 32px); padding: 7px 14px; border-radius: 999px; background: rgba(10, 10, 10, .74); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); position: relative; z-index: 2; margin-left: -14px; }
 .pl-titre { font-family: var(--f-display); font-weight: 800; font-size: 64px; line-height: .98; margin: 14px 0 16px; color: var(--cream); letter-spacing: -.01em; }
 .pl-chapo { font-size: 18px; line-height: 1.45; color: #CFCCC4; }
 .pl-temps { margin-top: 12px; font-size: 14px; color: #CFCCC4; }
@@ -760,7 +762,7 @@ body:not([data-plan="standard"]) [data-acces="sans-plus"] { display: none !impor
   .pc-lignes li { grid-template-columns: 112px minmax(0, 1fr); } .pc-cat { font-size: 16px; }
   .pl-hero { min-height: 0; padding-top: 220px; }
   .pl-hero::after { inset: 0 0 auto 0; height: 240px; -webkit-mask-image: linear-gradient(0deg, transparent 0, #000 40%); mask-image: linear-gradient(0deg, transparent 0, #000 40%); }
-  .pl-fil { position: absolute; top: 12px; }
+  .pl-fil { position: absolute; top: 12px; margin-left: 0; }
   .pl-titre { font-size: 42px; }
   .pl-corps { padding: 20px 16px 26px; }
   .pl-coup { grid-template-columns: minmax(0, 1fr); } .pl-coup > div { border-left: 0; border-top: 1px solid #CFC8BA; padding-top: 12px; }
