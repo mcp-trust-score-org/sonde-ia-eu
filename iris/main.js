@@ -3182,10 +3182,12 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
    « Me le rappeler » : un rendez-vous dans l'agenda (fichier .ics, alerte la veille). La notification la veille viendra
    ensuite (il faut garder les rappels côté serveur et les envoyer la veille au matin). */
 const CLOCHE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>';
-function lireRappels() { try { return JSON.parse(localStorage.getItem("iris-rappels") || "[]"); } catch (e) { return []; } }
+function lireRappels() { try { const l = JSON.parse(localStorage.getItem("iris-rappels") || "[]"); return Array.isArray(l) ? l : []; } catch (e) { return []; } }
 // Le titre du rendez-vous : le fournisseur et le début du fait (« Microsoft : Les utilisateurs de Copilot… »)
-function titreRappel(x) { const f = String(x.fait || "").split(/(?<=[.!?])\s/)[0]; return `${x.qui} : ${f.length > 90 ? f.slice(0, 88).replace(/\s+\S*$/, "") + "…" : f}`; }
-function boutonRappel(x, grand) {
+// Sans « lookbehind » dans l'expression : les anciens Safari (iPhone) ne la lisent pas.
+function titreRappel(x) { const t = String(x.fait || ""), m = t.match(/^.*?[.!?](?=\s|$)/), f = m ? m[0] : t; return `${x.qui} : ${f.length > 90 ? f.slice(0, 88).replace(/\s+\S*$/, "") + "…" : f}`; }
+function boutonRappel(x, grand) { try { return boutonRappel_(x, grand); } catch (e) { console.error("Rappel", e); return ""; } }   // un bouton raté ne cache jamais la liste
+function boutonRappel_(x, grand) {
   const cle = `${x.date}|${x.qui}`, pris = lireRappels().includes(cle);
   return `<span class="rap-place${grand ? " rap-grand" : ""}"><button type="button" class="rap${pris ? " ok" : ""}" data-rappel="${htmlSur(cle)}" data-titre="${htmlSur(titreRappel(x))}" aria-expanded="false">${pris ? "✓ Rappel prévu" : CLOCHE + (grand ? " Me le rappeler" : " Rappel")}</button></span>`;
 }
@@ -3407,9 +3409,12 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
 (function vueFournisseurs() {
   const el = document.getElementById("cf-vue");
   if (!el) return;
-  frais("fournisseurs.json").then((r) => (r.ok ? r.json() : null)).then((f) => {
+  frais("fournisseurs.json").then((r) => (r.ok ? r.json() : Promise.reject(new Error(`données indisponibles (${r.status})`)))).then((f) => {
     el.innerHTML = rendreFournisseurs(f) || '<p class="muted">Aucune annonce pour l\'instant.</p>';
-  }).catch(() => { el.innerHTML = '<p class="muted">Aucune annonce pour l\'instant.</p>'; });
+  }).catch((e) => {   // une erreur n'est pas « aucune annonce » : on le dit, avec la cause, pour pouvoir corriger
+    console.error("Côté fournisseurs", e);
+    el.innerHTML = `<p class="muted">Le tableau n'a pas pu s'afficher. Rechargez la page.</p><p class="muted" style="font-size:12px">Détail : ${htmlSur(String((e && e.message) || e).slice(0, 160))}</p>`;
+  });
 })();
 (function comparateur() {
   if (!COMPARATEUR_ACTIF) {   // retiré : ni lien dans le menu, ni page, ni chargement des données
