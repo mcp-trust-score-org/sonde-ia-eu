@@ -3097,7 +3097,7 @@ function annoncesFournisseurs(f, jour = new Date()) {
   const a = ((f && f.annonces) || []).filter((x) => x && x.qui && x.fait && x.source && x.source.url);
   const avenir = a.filter((x) => x.date > auj).sort((p, q) => p.date.localeCompare(q.date));
   const passees = a.filter((x) => x.date <= auj).sort((p, q) => q.date.localeCompare(p.date));
-  return [...avenir, ...passees].slice(0, 10);
+  return [...avenir, ...passees];   // tout : les échéances à venir, puis toutes les annonces passées (choix du 29/12/2026)
 }
 function dateCf(iso) {
   const [a, m, j] = String(iso).split("-").map(Number);
