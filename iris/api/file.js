@@ -45,7 +45,9 @@ const lire = async () => {
 const garder = (it) => stockage.commande("HSET", FILE, it.id, JSON.stringify(it));
 
 async function partir(it) {
-  const r = await envoyer({ titre: it.titre, texte: it.texte, url: it.url, sujet: it.sujet, fournisseurs: it.fournisseurs },
+  // Côté fournisseurs, sur le modèle d'À la une (29/12/2026) : en gras la rubrique, dessous le fait en une phrase.
+  const notif = it.type === "fournisseur" ? { titre: "Côté fournisseurs", texte: it.titre } : { titre: it.titre, texte: it.texte };
+  const r = await envoyer({ ...notif, url: it.url, sujet: it.sujet, fournisseurs: it.fournisseurs },
     { type: TYPES[it.type] || "Notification" });
   Object.assign(it, { etat: "envoye", envoye_le: new Date().toISOString(), recus: r.envoyes });
   await garder(it);
@@ -134,7 +136,7 @@ module.exports = async (req, res) => {
       await garder(it);
       if (!github) return res.status(200).json({ ok: true, id });   // écrite depuis le pilotage : inutile de la prévenir
       // La rédaction est prévenue sur son téléphone (rappels de pilotage activés).
-      const court = it.titre.replace(/^Le mercato de l'IA · /, "");
+      const court = it.type === "mercato" || it.type === "point" ? it.texte.replace(/\. Source : .*$/, "") : it.titre;
       await envoyer({ titre: `Prête à envoyer · ${TYPES[it.type]}`, texte: `${court}. Maintenant, ou programmée ? À vous de choisir.`,
         url: "/pilotage.html#notifications", sujet: "redaction" }, { journal: false }).catch(() => null);
       return res.status(200).json({ ok: true, id });
