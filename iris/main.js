@@ -2629,9 +2629,10 @@ function remplirFilDirect(place, mercato) {
       if (d.toDateString() === hier) return "Hier";
       return d.toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
     };
-    const ligne = (x, cache) => `<a class="fd-it" href="${echap(x.l)}"${cache ? ' tabindex="-1" aria-hidden="true"' : ""}>${quand(x.q) ? `<time>${quand(x.q)}</time>` : ""}<span>${echap(x.rub)}</span><b>${echap(x.t)}</b></a>`;
+    // 29/12/2026 (piste 1 choisie par Emmanuelle) : une seule ligne partout, l'heure puis le titre ; la rubrique reste pour les lecteurs d'écran.
+    const ligne = (x, cache) => `<a class="fd-it" href="${echap(x.l)}"${cache ? ' tabindex="-1" aria-hidden="true"' : ""}>${quand(x.q) ? `<time>${quand(x.q)}</time>` : ""}<span class="fd-rub">${echap(x.rub)} : </span><b>${echap(x.t)}</b></a>`;
     place.innerHTML = `<section class="fd" aria-label="Le fil en direct">
-      <p class="fd-tete"><span class="fd-pt" aria-hidden="true"></span>Le fil en direct</p>
+      <p class="fd-tete"><span class="fd-pt" aria-hidden="true"></span><span class="fd-mot-l">En direct</span><span class="fd-mot-c" aria-hidden="true">Direct</span></p>
       <div class="fd-rail"><div class="fd-piste" style="--fd-duree:${Math.max(40, items.length * 9)}s">${items.map((x) => ligne(x)).join("")}${items.map((x) => ligne(x, true)).join("")}</div></div>
       <button type="button" class="fd-pause" aria-label="Mettre en pause le défilement" data-fd-pause>❚❚</button>
     </section>`;
