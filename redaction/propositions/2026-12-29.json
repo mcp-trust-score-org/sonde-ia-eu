@@ -8,8 +8,64 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
-   "article": {},
+   "auteur": "Claude (revue du matin)",
+   "article": {
+    "tag": "Cybersécurité, À chaud",
+    "title": "Cadastre : déjà mis en demeure, le fisc <mark>se fait encore voler</mark>",
+    "chapo": "Bercy a annoncé lundi un vol de données sur cadastre.gouv.fr, fermé depuis la veille de Noël. Trois semaines plus tôt, la CNIL avait publiquement sommé l'administration fiscale de mieux protéger ses fichiers. Pour les entreprises, c'est le rappel qu'un service public dont elles se servent peut s'éteindre sans date de retour.",
+    "fait": [
+     "Dans la nuit du 23 au 24 décembre, un « acteur malveillant » s'est introduit dans le service de consultation du plan cadastral, selon le communiqué publié lundi par la Direction générale des Finances publiques (DGFiP). Les premières analyses visent les comptes des utilisateurs du site et les données sur les parcelles, les locaux et leurs propriétaires. Le nombre de personnes concernées n'est pas connu. Les espaces de impots.gouv.fr ne sont pas touchés, assure la DGFiP.",
+     "L'administration dit avoir stoppé le vol, puis coupé le portail le jour même, en début d'après-midi. Lundi soir, il affichait toujours une page de maintenance, sans date de réouverture. La DGFiP a prévenu l'ANSSI, annonce une plainte et promet d'informer les usagers concernés."
+    ],
+    "consequence": [
+     "Ce n'est pas une première. Début décembre, la CNIL a rendu publique sa mise en demeure du ministère, après deux vols de l'été qui ont emporté des données fiscales et cadastrales de plus d'un million de particuliers et de professionnels. Elle y relève de nombreux manquements à l'obligation de sécurité, et laisse six mois pour les corriger.",
+     "Le cadastre n'est pas le seul site public éteint depuis Noël. Le paiement en ligne des amendes est suspendu depuis la veille de Noël, après la revendication d'un vol chez le prestataire qui exploite le site. La DGFiP promet un « délai de tolérance » aux automobilistes, sans en dire la durée."
+    ],
+    "lien": [
+     "Le plan reste consultable ailleurs : en mairie, au centre des impôts fonciers, ou sur cadastre.data.gouv.fr, le site des données ouvertes, qui montre les parcelles mais pas les propriétaires. Une entreprise qui gère des sites, des baux ou des chantiers a donc un plan B, à condition de le connaître avant d'en avoir besoin.",
+     "Les données volées, elles, profitent aux escrocs : Bercy appelle à se méfier des courriels et des appels frauduleux, les pirates détenant des informations personnelles. Un faux message qui cite la bonne parcelle et le bon propriétaire passera plus facilement auprès d'un service comptable ou immobilier.",
+     "Si un service public dont l'entreprise se sert chaque semaine fermait sans date de retour, qui saurait par où passer ?"
+    ],
+    "une_mini": {
+     "fait": "La DGFiP a confirmé lundi un vol de données sur cadastre.gouv.fr, coupé depuis le 24 décembre.",
+     "consequence": "Comptes du site, parcelles, locaux et propriétaires sont visés, trois semaines après une mise en demeure de la CNIL.",
+     "dependance": "Le cadastre en ligne et le paiement des amendes sont éteints depuis Noël, sans date de retour annoncée."
+    },
+    "sources": [
+     {
+      "label": "franceinfo : le site des données cadastrales victime d'une cyberattaque, 28 décembre 2026",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html"
+     },
+     {
+      "label": "Next : nouvelle fuite de données à Bercy, au service de consultation du plan cadastral, 28 décembre 2026",
+      "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/"
+     },
+     {
+      "label": "CNIL : la mise en demeure de la DGFiP, 10 décembre 2026",
+      "url": "https://cnil.fr/fr/mise-en-demeure-dgfip"
+     },
+     {
+      "label": "Next : amendes.gouv.fr toujours suspendu, quatre jours après une suspicion d'attaque, 28 décembre 2026",
+      "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/"
+     },
+     {
+      "label": "franceinfo : un « délai de tolérance » pour le paiement des amendes en ligne, 28 décembre 2026",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/avec-la-suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-un-delai-de-tolerance-sera-mis-en-place-pour-le-paiement-des-amendes-en-ligne_8347574.html"
+     },
+     {
+      "label": "Selectra : où consulter un plan cadastral pendant la coupure, 28 décembre 2026",
+      "url": "https://selectra.info/telecom/actualites/marche/cadastre-cyberattaque-2026-donnees-proprietaires"
+     }
+    ],
+    "a_verifier": [],
+    "dessous": {
+     "voit": "Bercy annonce un vol de données sur le site du cadastre.",
+     "choc": "Le cadastre en ligne est fermé depuis la veille de Noël. Personne ne dit quand il rouvrira.",
+     "source": "DGFiP, via franceinfo et Next",
+     "loupe": "personne ne te dit quand il rouvre",
+     "objet": "sablier"
+    }
+   },
    "fiche": {
     "sujets_repris_par_la_presse": [
      {
@@ -202,61 +258,70 @@
      "En rachetant Pigment, SAP <mark>récupérerait ses clients</mark> sans leur avis"
     ]
    },
-   "alertes_charte": [
-    "Sujet du jour hors panne : aucun sujet retenu (Tous les sujets listés (Megaspeed, Vibe, Bercy, Donald, Time) sont soit liés à des affaires judiciaires, à la vie privée, à la politique ou à des contenus non pertinents pour la dépendance technologique selon la charte.)."
-   ]
+   "alertes_charte": [],
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg"
   },
   {
    "rubrique": "tous_connectes",
    "format": "a_chaud",
-   "auteur": "openai/gpt-oss-120b",
-   "image": "assets/photos/societe.jpg",
+   "auteur": "Claude (revue du matin)",
+   "image": "assets/photos/cyber.jpg",
    "article": {
-    "tag": "Savoir",
-    "title": "Cyberattaque du cadastre : votre accès <mark>en danger</mark> ?",
-    "chapo": "Le site public du cadastre a été la cible d'une cyberattaque, mais les espaces fiscaux restent intacts. Cette intrusion rappelle notre dépendance aux plateformes en ligne pour consulter nos informations immobilières. Les autorités rassurent sur la protection des données fiscales.",
+    "tag": "Cybersécurité · Téléphonie",
+    "title": "Ce n'est pas votre opérateur qui a fui, <mark>c'est son logisticien</mark>",
+    "chapo": "La Poste Mobile a prévenu des clients, le 26 décembre, que leurs coordonnées et le contenu de leurs commandes avaient fui. Pas chez l'opérateur : chez Infflux, l'entreprise dont le logiciel gère la préparation de ses colis. Un nom que ses clients n'avaient sans doute jamais vu, et qui connaissait pourtant leur adresse.",
     "fait": [
-     "Une cyberattaque a visé le site dédié aux données cadastrales, perturbant son fonctionnement.",
-     "Cette intrusion montre que même les services d'information publique ne sont pas à l'abri."
+     "Dans un courriel à ses clients, La Poste Mobile, opérateur qui appartient à Bouygues Telecom, explique qu'un incident a touché le système informatique d'Infflux, un de ses prestataires, chargé de la logistique de ses commandes. Noms, adresses de livraison, e-mails, numéros de téléphone et contenu des commandes sont concernés. Ni mot de passe ni donnée bancaire, selon l'opérateur.",
+     "Infflux est un éditeur français de logiciels pour entrepôts et transport. Avant La Poste Mobile, Linvosges avait déjà prévenu ses clients d'une fuite liée au même prestataire, selon le site Cyberattaque.org. Le nombre de personnes touchées n'est pas connu."
     ],
     "consequence": [
-     "Les usagers qui consultent le cadastre en ligne pour vérifier la surface de leur logement peuvent se retrouver bloqués ou devoir attendre la remise en service.",
-     "Cela incite chacun à diversifier ses sources d'information ou à conserver une copie locale des données essentielles."
+     "Ces données ne suffisent pas à vider un compte. Elles suffisent à écrire un message très crédible : un faux SMS de livraison, ou un faux conseiller qui cite la vraie commande et la vraie adresse. La Poste Mobile demande de ne jamais communiquer ses identifiants, ses codes de validation ou ses coordonnées bancaires.",
+     "L'opérateur dit avoir prévenu la CNIL et porté plainte, et présente l'incident comme contenu."
     ],
     "lien": [
-     "L'incident illustre la fragilité de notre dépendance aux services numériques d'État, où une simple faille peut interrompre l'accès à des informations essentielles.",
-     "Et vous, avez-vous envisagé une solution de secours pour vos données cadastrales ?"
+     "Quand on commande un téléphone ou une carte SIM, on confie son adresse à une marque. On ne voit pas les entreprises qui préparent et expédient le colis derrière elle, et chacune garde une copie de nos données. Ce mois-ci, IKEA a lui aussi prévenu des clients d'une fuite chez un prestataire, celui qui gère ses avis clients.",
+     "Et vous, savez-vous combien d'entreprises ont reçu votre adresse avec votre dernière commande ?"
     ],
     "une_mini": {
-     "fait": "Le site du cadastre a subi une cyberattaque.",
-     "consequence": "Les services fiscaux restent accessibles.",
-     "dependance": "Notre dépendance aux données cadastrales en ligne est exposée."
+     "fait": "La Poste Mobile a prévenu des clients d'une fuite de leurs coordonnées et du contenu de leurs commandes.",
+     "consequence": "La fuite vient d'Infflux, le prestataire qui gère la logistique des commandes de l'opérateur, pas de l'opérateur lui-même.",
+     "dependance": "Une commande en ligne confie l'adresse du client à des entreprises qu'il ne voit jamais."
     },
     "sources": [
      {
-      "label": "FranceInfo : Le site des données cadastrales victime d'une cyberattaque",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html"
+      "label": "Cyberattaque.org : La Poste Mobile, les données de ses clients compromises, 27 décembre 2026",
+      "url": "https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/"
+     },
+     {
+      "label": "FrenchBreaches : La Poste Mobile confirme une fuite de données de ses clients, 26 décembre 2026",
+      "url": "https://frenchbreaches.com/alertes/la-poste-mobile-cyberattaque-fuite-donnees-clients-infflux-my4njlxbqteyw7tk76m"
+     },
+     {
+      "label": "Clubic : La Poste Mobile victime d'une cyberattaque, avec une fuite de données, 28 décembre 2026",
+      "url": "https://www.clubic.com/actualite-645997-la-poste-mobile-victime-d-une-cyberattaque-avec-une-fuite-de-donnees-a-la-cle.html"
+     },
+     {
+      "label": "L'Avenir : une cyberattaque chez un prestataire expose des données de clients d'IKEA, 21 décembre 2026",
+      "url": "https://www.lavenir.net/actu/monde/2026/12/21/une-cyberattaque-expose-les-donnees-personnelles-de-clients-dikea-clone-M7PDLJH335BPDAFQTXBWA5ZYP4/"
      }
     ],
-    "a_verifier": [
-     "Date précise de l'attaque et durée d'indisponibilité du site",
-     "Éventuelles déclarations supplémentaires de la DGFIP"
+    "a_verifier": [],
+    "sujet": "Fuite de données de clients de La Poste Mobile chez son prestataire logistique Infflux",
+    "categorie": "cybersecurite",
+    "reflexes_intro": "Trois gestes pour ne pas se faire piéger par un message qui connaît votre commande.",
+    "reflexes": [
+     "Un SMS ou un appel qui cite votre commande n'est pas une preuve : rappelez vous-même le service client, au numéro de votre contrat ou de l'appli.",
+     "Ne donnez jamais un code reçu par SMS à quelqu'un qui vous appelle, même s'il connaît votre nom et votre adresse.",
+     "Transférez gratuitement un SMS suspect au 33700, le numéro de signalement des opérateurs."
     ],
     "dessous": {
-     "voit": "Le site du cadastre hors ligne",
-     "choc": "Tu cherches la surface de ton logement. Le site te bloque, même si tes impôts sont OK.",
-     "source": "FranceInfo",
-     "loupe": "Cadastre en ligne, accès bloqué",
-     "objet": "manette"
-    },
-    "sujet": "Cyberattaque du site des données cadastrales",
-    "categorie": "societe",
-    "reflexes_intro": "Trois gestes simples pour sécuriser votre accès aux informations cadastrales.",
-    "reflexes": [
-     "Sauvegardez vos documents cadastraux sur un disque dur ou un cloud personnel.",
-     "Conservez une copie papier ou demandez un extrait à votre mairie en cas d'indisponibilité du service en ligne.",
-     "Activez l'authentification à deux facteurs sur vos comptes liés aux services publics."
-    ]
+     "voit": "La Poste Mobile prévient ses clients d'une fuite de données.",
+     "choc": "Tu as commandé chez ton opérateur. Ton adresse a fui chez son logisticien.",
+     "source": "La Poste Mobile, via Cyberattaque.org",
+     "loupe": "tu n'as jamais choisi ce logisticien",
+     "objet": "colis"
+    }
    },
    "fiche": {
     "sujet": "Cyberattaque du site des données cadastrales",
@@ -797,9 +862,8 @@
      ]
     }
    },
-   "alertes_charte": [
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
-   ]
+   "alertes_charte": [],
+   "theme": "cybersecurite"
   },
   {
    "rubrique": "detour",
