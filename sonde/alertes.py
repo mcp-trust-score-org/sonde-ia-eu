@@ -137,7 +137,7 @@ def envoyer(alerte: dict, env: dict | None = None, client: httpx.Client | None =
             site = (env.get("SITE_URL") or "https://www.iris-club-media.com").rstrip("/")
             try:
                 r = client.post(f"{site}/api/notifier", headers={"Authorization": f"Bearer {secret}"},
-                                json={"sujet": "alertes", "titre": f"Iris · {alerte['titre']}",
+                                json={"sujet": "alertes", "titre": f"Alerte · {alerte['titre']}",
                                       "texte": alerte["texte"].replace("`", "")[:240], "url": "/#alertes"})
                 if r.status_code < 300:
                     faits.append("site")

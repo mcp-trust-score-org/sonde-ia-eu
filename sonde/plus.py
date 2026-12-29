@@ -31,12 +31,12 @@ def nouveautes(avant: dict | None, apres: dict | None) -> list[dict]:
     vues = {e.get("id") for e in avant.get("meteo_semaine") or []}
     for e in apres.get("meteo_semaine") or []:
         if e.get("id") and e["id"] not in vues:
-            sortie.append({"sujet": "plus", "titre": "Le Récit de la semaine · La météo",
+            sortie.append({"sujet": "plus", "titre": "La météo de la semaine · 2 min",
                            "texte": e.get("titre") or "La météo de la semaine est en ligne.", "url": "/#plus-meteo"})
     vus = {a.get("id") for a in avant.get("et_si") or []}
     for a in apres.get("et_si") or []:
         if a.get("id") and a["id"] not in vus:
-            sortie.append({"sujet": "plus", "titre": "Le Récit de la semaine · Et si… ?",
+            sortie.append({"sujet": "plus", "titre": f"Un scénario à explorer · {a.get('temps_lecture') or '5 min'}",
                            "texte": a.get("question") or "", "url": f"/#plus-etsi-{a['id']}"})
     return sortie
 

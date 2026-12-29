@@ -195,15 +195,14 @@ def notification_article(res: dict) -> dict:
 
 
 def notification_detour(res: dict) -> dict:
-    """Le Détour (style B) : le titre du lien en gras, coupé au « : » s'il est long ; puis la suite et la source.
-    Plusieurs liens nouveaux : « Le Détour : 3 nouvelles lectures » et le premier titre."""
+    """Le Détour, sur le modèle d'À la une (choix du 29 décembre 2026) : en gras, la rubrique et le média ;
+    dessous, le titre du lien en entier. Plusieurs liens nouveaux : « Le Détour · 3 lectures » et le premier titre."""
     n = res.get("nouveaux") or 0
     premier = re.sub(r"\s+", " ", res.get("premier") or "").strip()
     if n == 1 and premier:
-        tete, _, suite = premier.partition(" : ") if len(premier) > 60 else (premier, "", "")
-        texte = (suite[:1].upper() + suite[1:] + " · " if suite else "") + "Le Détour" + (f" · {res['source']}" if res.get("source") else "")
-        return {"titre": _couper(tete, 70), "texte": _couper(texte), "url": res.get("url") or "/#detour"}
-    return {"titre": f"Le Détour : {n} nouvelles lectures", "texte": _couper(premier or "Une sélection d'IRIS."),
+        tete = "Le Détour" + (f" · {res['source']}" if res.get("source") else "")
+        return {"titre": _couper(tete, 40), "texte": _couper(premier, 170), "url": res.get("url") or "/#detour"}
+    return {"titre": f"Le Détour · {n} lectures", "texte": _couper(premier or "Une sélection d'IRIS.", 170),
             "url": res.get("url") or "/#detour"}
 
 

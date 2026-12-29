@@ -126,14 +126,15 @@ def _notification(ajouts: list[dict]) -> dict | None:
         x = ajouts[0]
         source = x.get("source", {}).get("media")
         if not x.get("quitte"):          # une signature : on ne sait pas ce que l'entreprise utilisait avant
-            return {**base, "titre": f"Le mercato de l'IA · C'est signé · {x['entreprise']} signe avec {court(x.get('pour'))}",
-                    "texte": f"{(x.get('comment') or '').rstrip('.')}. Source : {source}.".lstrip(". ")}
+            return {**base, "titre": "Le Mercato de l'IA · C'est signé",
+                    "texte": f"{x['entreprise']} signe avec {court(x.get('pour'))}. "
+                             + (f"{x['comment'].rstrip('.')}. " if x.get("comment") else "") + f"Source : {source}."}
         quitte = " et ".join(x["quitte"])
         partie = " en partie" if x.get("en_partie") else ""
-        return {**base, "titre": f"Le mercato de l'IA · C'est signé · {x['entreprise']} quitte{partie} {quitte}",
-                "texte": f"Pour {court(x.get('pour'))}. Source : {source}."}
+        return {**base, "titre": "Le Mercato de l'IA · C'est signé",
+                "texte": f"{x['entreprise']} quitte{partie} {quitte} pour {court(x.get('pour'))}. Source : {source}."}
     noms = ", ".join(dict.fromkeys(x["entreprise"] for x in ajouts))
-    return {**base, "titre": f"Le mercato de l'IA · {len(ajouts)} nouveaux mouvements",
+    return {**base, "titre": f"Le Mercato de l'IA · {len(ajouts)} mouvements",
             "texte": f"{noms}. Qui quitte qui, chaque mouvement avec sa source."}
 
 
@@ -153,8 +154,8 @@ def point_du_vendredi(donnees: dict, jour: date) -> dict | None:
     x = semaine[0]
     coup = f"{x['entreprise']} × {x.get('pour', '').split(' (')[0]}"
     autres = f" et {len(semaine) - 1} autre{'s' if len(semaine) > 2 else ''} mouvement{'s' if len(semaine) > 2 else ''}" if len(semaine) > 1 else ""
-    return {"titre": f"Le point mercato · semaine {n}",
-            "texte": f"C'est signé : {coup}{autres}. La semaine en 2 min.",
+    return {"titre": "Le point mercato · 2 min",
+            "texte": f"Semaine {n}. C'est signé : {coup}{autres}.",
             "url": "/?point=1#une", "sujet": "articles", "type": "point", "cle": f"point-{jour.isocalendar()[0]}-{n}"}
 
 
