@@ -687,8 +687,6 @@ body:not([data-plan="standard"]) [data-acces="sans-plus"] { display: none !impor
 .pl-hero > * { position: relative; z-index: 1; max-width: 640px; }
 .pl-fil { font-size: 15px; color: var(--cream); margin-bottom: 22px; display: flex; gap: 10px; align-items: center; }
 .pl-fil a { color: var(--cream); } .pl-hero-etsi .pl-fil a { color: var(--yellow); }
-/* 29/12/2026 : sur l'image, le fil d'Ariane se lisait mal. Une pastille sombre derrière le rend lisible partout. */
-.pl-fil { width: fit-content; max-width: calc(100% - 32px); padding: 7px 14px; border-radius: 999px; background: rgba(10, 10, 10, .74); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); position: relative; z-index: 2; margin-left: -14px; }
 .pl-titre { font-family: var(--f-display); font-weight: 800; font-size: 64px; line-height: .98; margin: 14px 0 16px; color: var(--cream); letter-spacing: -.01em; }
 .pl-chapo { font-size: 18px; line-height: 1.45; color: #CFCCC4; }
 .pl-temps { margin-top: 12px; font-size: 14px; color: #CFCCC4; }
@@ -2768,3 +2766,17 @@ a.photo-card { position: relative; }
 /* 29/12/2026 : la mention IA des images, une seule ligne discrète sous l'image de l'article */
 .ia-ligne { margin: 8px 2px 0; text-align: right; color: #7A746B; font: 500 12px var(--f-body); letter-spacing: .01em; }
 .ia-pied { margin-top: 28px; }
+
+/* 29/12/2026 : un seul style de fil d'Ariane partout (article, scénario, épisode) :
+   une pastille sombre, le lien de retour en jaune, la page actuelle en crème. Lisible sur image comme sur fond clair. */
+.fil-ariane { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; width: fit-content; max-width: calc(100% - 32px);
+  margin: 0 0 20px -14px; padding: 7px 14px; border-radius: 999px; background: rgba(10, 10, 10, .74);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); position: relative; z-index: 2;
+  font: 500 15px var(--f-body); color: var(--cream); }
+.fil-ariane a, .fil-ariane a.back, .pl-hero-etsi .fil-ariane a, .pa-fil.fil-ariane a { color: var(--yellow); font-weight: 600; margin: 0; }
+.fil-ariane a:hover { text-decoration: underline; color: var(--yellow); }
+.fil-ariane > span { color: #8A847B; }
+.art-haut .fil-ariane { margin-bottom: 0; }
+.une-hero-img, .une-hero h1 { cursor: pointer; }
+@media (max-width: 700px) { .fil-ariane { margin-left: 0; font-size: 14px; } }
+@media (max-width: 760px) { .pl-fil.fil-ariane { position: absolute; top: 12px; left: 16px; margin: 0; } }

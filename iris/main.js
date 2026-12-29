@@ -378,7 +378,7 @@ function renderArticle(id) {
     const m = a.mini;
     const dernier = pub ? (m.dependance || (a.lien || []).slice(-1)[0]) : m.dependance;
     el.innerHTML = `
-    <div class="art-haut"><a href="${backTo[0]}" class="back">← ${backTo[1]}</a>${bascule}</div>
+    <div class="art-haut"><nav class="fil-ariane"><a href="${backTo[0]}" class="back">← ${backTo[1]}</a><span>›</span>L'article</nav>${bascule}</div>
     <header class="art-head">
       <span class="flag ${a.tagClass || ""}">${a.tag}</span>
       <h1 class="display art-title">${a.title}</h1>
@@ -427,7 +427,7 @@ function renderArticle(id) {
       ${boutonPartager("a", id, a.title, "l'article")}
       ${iaLigne}`;
   el.innerHTML = `
-    <div class="art-haut"><a href="${backTo[0]}" class="back">← ${backTo[1]}</a>${bascule}</div>
+    <div class="art-haut"><nav class="fil-ariane"><a href="${backTo[0]}" class="back">← ${backTo[1]}</a><span>›</span>L'article</nav>${bascule}</div>
     <header class="art-head">
       <span class="flag ${a.tagClass || ""}">${a.tag}</span>
       <h1 class="display art-title">${a.title}</h1>
@@ -537,6 +537,13 @@ function armerLoupe(racine) {
   } else { placer(...repos()); ouvrir(true); }
 }
 // Le grand titre : si son article a un dessous, la photo devient une loupe (même procédé que dans l'article).
+// 29/12/2026 : sur À la une et Tous connectés, toucher l'image ou le titre du grand titre ouvre l'article.
+if (typeof document !== "undefined") document.addEventListener("click", (e) => {
+  const zone = e.target.closest && e.target.closest(".une-hero-img, .une-hero h1");
+  if (!zone || e.target.closest("a, button")) return;
+  const lien = zone.closest(".une-hero") && zone.closest(".une-hero").querySelector("a.read");
+  if (lien) location.hash = (lien.getAttribute("href") || "").replace(/^#/, "");
+});
 function loupesUne() {
   // Le grand titre (À la une, Tous connectés) : pas de rond sur la photo, seulement la petite étiquette « Dessous ».
   if (typeof document === "undefined") return;
@@ -1861,7 +1868,7 @@ function etSiComplet(a) {
   const source = (s) => { const [nom, ...reste] = String(s.label).split(" : "); return `<li><a href="${echap(s.url)}"${s.url.startsWith("#") ? "" : ' target="_blank" rel="noopener"'}><b>${echap(nom)}</b>${reste.length ? " : " + echap(reste.join(" : ")) : ""}</a></li>`; };
   return `
   <section class="pl-hero pl-hero-etsi" style="--pl-img:url('${echap(a.image_entete || a.image)}')">
-    <nav class="pl-fil"><a href="#plus">← Un scénario à explorer</a><span>›</span>Et si… ?</nav>
+    <nav class="pl-fil fil-ariane"><a href="#plus">← Un scénario à explorer</a><span>›</span>Et si… ?</nav>
     <span class="pl-kicker">Et si… ?${themeCourt(a.theme) ? " · " + echap(themeCourt(a.theme)) : ""} — ${dateLongue(a.publie_le)}</span>
     <h1 class="pl-titre plus-titre">${titreSurligne(a)}</h1>
     <p class="pl-chapo">${echap(a.chapo)}</p>
@@ -1889,7 +1896,7 @@ function plusLecture(id) {
   const boite = document.getElementById("plus-lecture");
   const editions = PLUS.meteo_semaine || [];
   if (id === "analyses") {
-    boite.innerHTML = `<section class="pl-hero pl-hero-liste"><nav class="pl-fil"><a href="#plus">← Un scénario à explorer</a><span>›</span>Tous les scénarios</nav>
+    boite.innerHTML = `<section class="pl-hero pl-hero-liste"><nav class="pl-fil fil-ariane"><a href="#plus">← Un scénario à explorer</a><span>›</span>Tous les scénarios</nav>
       <span class="pl-kicker">Et si… ?</span><h1 class="pl-titre">Tous les « Et si… ? »</h1>
       <p class="pl-chapo">Un fait réel, et ses conséquences à explorer. Un nouveau sujet chaque mois.</p></section>
       <div class="plus-cartes plus-cartes-liste">${[...(PLUS.et_si || []).map((a) => `<a class="plus-mini" href="#plus-etsi-${echap(a.id)}"><div class="pm-img" style="background-image:url('${echap(a.image)}')"></div><div class="pm-corps"><b>${echap(a.question)}</b><span>${dateLongue(a.publie_le)} · ${echap(a.temps_lecture)} de lecture</span></div></a>`),
@@ -2089,7 +2096,7 @@ function paTrier(liste) {
 function paEpisode(ep) {
   const para = (l) => (l || []).map((t) => `<p>${echap(t)}</p>`).join("");
   return `<div class="pa-episode">
-    <nav class="pa-fil"><a href="#passe">← Une histoire à écouter</a><span>›</span>Épisode ${echap(ep.numero)}</nav>
+    <nav class="pa-fil fil-ariane"><a href="#passe">← Une histoire à écouter</a><span>›</span>Épisode ${echap(ep.numero)}</nav>
     <section class="pa-une pa-une-episode">
       <div class="pa-une-img">${paVisuel(ep, "pa-une-visuel")}</div>
       <div class="pa-une-milieu">
