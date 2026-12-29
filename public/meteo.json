@@ -1,6 +1,6 @@
 {
- "genere_le": "2026-12-29T10:41:04+00:00",
- "phrase": "Temps calme sur 3 fournisseurs, nuages sur OVHcloud.",
+ "genere_le": "2026-12-29T10:51:21+00:00",
+ "phrase": "Temps calme sur 2 fournisseurs, nuages sur Mistral et OVHcloud.",
  "point_de_mesure": "GitHub Actions (région non garantie)",
  "fournisseurs": [
   {
@@ -11,15 +11,15 @@
    "categorie": "fournisseur",
    "offre": "porte",
    "source": "veille",
-   "etat": "soleil",
-   "ciel": "Soleil",
-   "libelle": "Tout va bien",
+   "etat": "eclaircie",
+   "ciel": "Éclaircies",
+   "libelle": "Ça marche, un peu lent",
    "taux_erreur": 0.0,
-   "ttft_ms": 308,
+   "ttft_ms": 358,
    "reference_ttft_ms": 255,
-   "lenteur": 1.21,
-   "vigilance": "vert",
-   "raison": null,
+   "lenteur": 1.4,
+   "vigilance": "jaune",
+   "raison": "Temps de réponse 1,4 fois plus long que d'habitude",
    "panne_en_cours": null,
    "disponibilite": {
     "24h": 100.0,
@@ -73,7 +73,7 @@
     {
      "heure": "2026-12-29T10:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 277,
+     "ttft_ms": 308,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -96,7 +96,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-29T10:41:03+00:00",
+   "derniere_mesure": "2026-12-29T10:51:19+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -172,7 +172,7 @@
     {
      "heure": "2026-12-29T10:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 590,
+     "ttft_ms": 564,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -195,7 +195,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-29T10:41:03+00:00",
+   "derniere_mesure": "2026-12-29T10:51:19+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
@@ -344,7 +344,7 @@
    ],
    "derniere_mesure": "2026-12-29T05:54:33+00:00",
    "modele_veille": "mistral-small-3.2",
-   "limites_de_debit_30j": 2656,
+   "limites_de_debit_30j": 2657,
    "acces_impossible": false,
    "derniere_erreur": "délai dépassé"
   },
@@ -418,7 +418,7 @@
     {
      "heure": "2026-12-29T10:00+00:00",
      "etat": "soleil",
-     "ttft_ms": 419,
+     "ttft_ms": 416,
      "taux_erreur": 0.0,
      "nature": "mesure"
     },
@@ -441,7 +441,7 @@
      "certitude": "rien d'annoncé"
     }
    ],
-   "derniere_mesure": "2026-12-29T10:41:03+00:00",
+   "derniere_mesure": "2026-12-29T10:51:19+00:00",
    "modele_veille": null,
    "limites_de_debit_30j": 0,
    "acces_impossible": false,
