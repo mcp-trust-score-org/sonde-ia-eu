@@ -211,8 +211,8 @@ def test_notifications_le_titre_accrocheur_et_c_est_tout():
     assert n["texte"] == "Une loi sur les puces à Washington. Elle vise des machines européennes." and n["titre"] == "Tous connectés · 2 min"
     d = notification_detour({"nouveaux": 1, "url": "/#detour-selection", "source": "Journal du Net",
                              "premier": "D'une semaine à 20 minutes : comment le fabricant du Doliprane automatise son marketing grâce à l'IA"})
-    assert d["titre"] == "D'une semaine à 20 minutes" and d["texte"].startswith("Comment le fabricant du Doliprane")
-    assert d["texte"].endswith("Le Détour · Journal du Net") and d["url"] == "/#detour-selection"
+    assert d["titre"] == "Le Détour · Journal du Net" and d["texte"].startswith("D'une semaine à 20 minutes : comment le fabricant")
+    assert d["url"] == "/#detour-selection"
 
 
 def test_la_video_d_un_article_passe_sur_le_site():

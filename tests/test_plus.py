@@ -28,7 +28,7 @@ def test_envoi(tmp_path):
     client = httpx.Client(transport=httpx.MockTransport(
         lambda r: recus.append((str(r.url), r.headers["authorization"], json.loads(r.content))) or httpx.Response(200)))
     faits = notifier_nouveautes(avant, apres, {"NOTIF_SECRET": "s", "SITE_URL": "https://iris.example"}, client)
-    assert faits == ["Le Récit de la semaine · Et si… ?"]
+    assert faits == ["Un scénario à explorer · 5 min"]
     assert recus[0][0] == "https://iris.example/api/notifier" and recus[0][1] == "Bearer s" and recus[0][2]["sujet"] == "plus"
     assert notifier_nouveautes(avant, apres, {}, client) == []               # sans secret : rien
 
@@ -42,7 +42,7 @@ def test_envoi_suit_la_redirection_et_signale_un_refus(tmp_path, capsys):
             return httpx.Response(308, headers={"location": "https://www.iris.example/api/notifier"})
         return httpx.Response(200, json={"envoyes": 1})
     client = httpx.Client(transport=httpx.MockTransport(rep), follow_redirects=True)
-    assert notifier_nouveautes(avant, apres, {"NOTIF_SECRET": "s", "SITE_URL": "https://iris.example"}, client) == ["Le Récit de la semaine · La météo"]
+    assert notifier_nouveautes(avant, apres, {"NOTIF_SECRET": "s", "SITE_URL": "https://iris.example"}, client) == ["La météo de la semaine · 2 min"]
     refus = httpx.Client(transport=httpx.MockTransport(lambda req: httpx.Response(401, json={"erreur": "Non autorisé."})))
     assert notifier_nouveautes(avant, apres, {"NOTIF_SECRET": "s", "SITE_URL": "https://iris.example"}, refus) == []
     assert "HTTP 401" in capsys.readouterr().out
