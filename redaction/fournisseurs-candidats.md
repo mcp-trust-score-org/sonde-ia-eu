@@ -1,15 +1,21 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-29 à 16:24 UTC.
+Dernier passage : 2026-12-29 à 21:23 UTC.
 
 ## Côté fournisseurs : à valider
 
 _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sans lecture de la source. Jamais un lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Pour en ajouter un, donnez son numéro à Claude. 🆕 = apparu depuis le passage précédent._
 
 1. 2026-12-27 · **confiance** · OpenAI · Les Numériques : [Il trouve l'avocat trop cher et prépare le procès de sa femme avec ChatGPT : le tribunal condamne l'assurance à rembourser toute l'opération](https://www.lesnumeriques.com/intelligence-artificielle/il-trouve-l-avocat-trop-cher-et-prepare-le-proces-de-sa-femme-avec-chatgpt-le-tribunal-condamne-l-assurance-a-rembourser-toute-l-operation-420-n270006.html)
-2. 🆕 2026-12-29 · **confiance** · Google · Numerama : [Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant](https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html)
+2. 🆕 2026-12-29 · **prix** · Amazon (AWS) · The Register : [AWS has a new way to hike prices, and GPUs may just be the beginning](https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535) (en anglais)
+   ⚠ Ressemble à une rumeur ou à un projet : il faut une annonce officielle ou un média reconnu.
+3. 🆕 2026-12-29 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
+   ↳ nouveau sur la page : « How to make your 3D worlds sound better »
+   ↳ nouveau sur la page : « Audio, Codex »
+   ↳ déjà dans Côté fournisseurs : OpenAI (2027-02-10). Vérifier s'il y a du nouveau.
+4. 2026-12-29 · **confiance** · Google · Numerama : [Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant](https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html)
    ↳ déjà dans Côté fournisseurs : Google (2026-12-27). Vérifier s'il y a du nouveau.
-3. 2026-12-28 · **confiance** · Mistral AI · ZDNet France : [Cyberattaque chez Mistral AI : ce que l’on sait de la faille dans les sandbox de Vibe](https://www.zdnet.fr/actualites/mistral-pirate-les-utilisateurs-de-vibe-invites-a-changer-leurs-cles-510998.htm)
+5. 2026-12-28 · **confiance** · Mistral AI · ZDNet France : [Cyberattaque chez Mistral AI : ce que l’on sait de la faille dans les sandbox de Vibe](https://www.zdnet.fr/actualites/mistral-pirate-les-utilisateurs-de-vibe-invites-a-changer-leurs-cles-510998.htm)
    ↳ déjà dans Côté fournisseurs : Mistral AI (2026-12-24). Vérifier s'il y a du nouveau.
 
 _Pages officielles non lues : Google Gemini · journal des modifications (page vide pour un robot (contenu chargé par JavaScript ?))._
