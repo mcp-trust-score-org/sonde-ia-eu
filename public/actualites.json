@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-30T11:22:15+00:00",
+ "genere_le": "2026-12-30T12:22:17+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -87,7 +87,24 @@
    "pourquoi": "mistral passe(nt) par Cloudflare (chemin réseau relevé)"
   }
  ],
- "angles_morts_sonde": [],
+ "angles_morts_sonde": [
+  {
+   "id": "github-2cybvqg9d47d",
+   "titre": "GitHub : Delays in Actions runner group updates",
+   "type": "incident_amont",
+   "debut": "2026-12-30T12:13+00:00",
+   "fin": null,
+   "gravite": "minor",
+   "sources": [
+    {
+     "type": "statut_fournisseur",
+     "url": "https://stspg.io/hzv1n1cjyqfg",
+     "titre": "Delays in Actions runner group updates"
+    }
+   ],
+   "source_auto": "github"
+  }
+ ],
  "ecartes_pages_de_statut": [
   {
    "titre": "Cloudflare : Network Interconnect issues in Phoenix",
