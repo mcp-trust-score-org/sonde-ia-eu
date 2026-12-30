@@ -98,11 +98,5 @@ jobs:
           python -m sonde site || true   # données des onglets Premium du site (iris/donnees/)
           git add data public iris/donnees preuves dossiers rapports redaction
           git diff --cached --quiet || git commit -m "Relevés quotidiens $(date -u +%Y-%m-%d)"
-          # Plusieurs workflows peuvent publier en même temps : on réessaie,
-          # et en cas de conflit sur un fichier régénéré, notre version (la plus récente) l'emporte.
-          for essai in 1 2 3 4 5; do
-            git pull --rebase -X theirs --quiet && git push && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep $((essai * 7))
-          done
-          exit 1
+          # Enregistrer sans jamais écraser un dépôt d'Emmanuelle (voir scripts/enregistrer.sh)
+          bash scripts/enregistrer.sh

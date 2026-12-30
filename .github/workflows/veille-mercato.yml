@@ -72,9 +72,5 @@ jobs:
           git add redaction/propositions redaction/deja-proposes.json 2>/dev/null || true   # l'annonce du jour
           git diff --cached --quiet && exit 0
           git commit -m "Veille du mercato $(date -u +%Y-%m-%dT%H:%MZ)"
-          for essai in 1 2 3 4 5; do
-            git pull --rebase -X theirs --quiet && git push && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep $((essai * 7))
-          done
-          exit 1
+          # Enregistrer sans jamais écraser un dépôt d'Emmanuelle (voir scripts/enregistrer.sh)
+          bash scripts/enregistrer.sh
