@@ -1,6 +1,80 @@
 {
  "une": [
   {
+   "id": "20261230-cachee-26-ans-au-cur-de-linux-une-faille-debusquee",
+   "rubrique": "une",
+   "date": "2026-12-30",
+   "tag": "Cybersécurité, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cyber.jpg",
+   "theme": "cybersecurite",
+   "time": "4 min",
+   "title": "Cachée 26 ans au cœur de Linux, une faille <mark>débusquée par l'IA</mark>",
+   "chapo": "La start-up de sécurité Wakefield raconte comment ses agents d'IA ont trouvé, dans une brique logicielle présente sur presque tous les systèmes Linux, un oubli vieux de 26 ans. Il permettait à un simple utilisateur de devenir administrateur de la machine avant même que le mot de passe soit demandé. La faille est corrigée, mais la méthode est désormais publique.",
+   "fait": [
+    "La brique en cause s'appelle la glibc : une bibliothèque de base dont se servent la plupart des programmes sous Linux. Selon Wakefield, ses agents d'IA testaient la façon dont la commande « su », celle qui sert à changer d'utilisateur, affiche ses messages d'erreur. En choisissant un encodage de caractères inhabituel, ils ont obtenu les pleins pouvoirs sur la machine, sans mot de passe. L'oubli remonte à 1999, selon les chercheurs.",
+    "Wakefield affirme que ses agents ont obtenu un accès administrateur sur une Debian en deux heures environ, pour quelques centimes de calcul. Ce sont ses propres chiffres. Selon BleepingComputer, l'attaque a fonctionné sur les installations par défaut de Debian, Ubuntu, Red Hat, Fedora, Amazon Linux, openSUSE et Arch Linux."
+   ],
+   "consequence": [
+    "La faille n'est pas exploitable à distance : il faut déjà avoir un compte sur la machine, même sans droits. Le correctif de la glibc est sorti le 8 décembre, et Ubuntu, Debian et Red Hat ont publié leurs mises à jour. Selon The Hacker News, aucune attaque réelle n'a été signalée, et Wakefield n'a pas publié son code d'attaque.",
+    "Mais ce qui était connu de quelques spécialistes est désormais expliqué en détail. Les serveurs partagés entre plusieurs utilisateurs, les machines de test et les comptes confiés à des prestataires ou à des agents d'IA sont les plus exposés tant que la mise à jour n'est pas faite, suivie d'un redémarrage. Certaines anciennes versions d'Ubuntu attendaient encore leur correctif, selon The Hacker News."
+   ],
+   "lien": [
+    "Pendant des années, le mot de passe demandé par « su » a servi de porte d'entrée, et tout le monde le croyait fermé. Il a suffi d'agents d'IA qui essaient sans se lasser des réglages que personne ne teste pour trouver le passage. Les défenseurs disposent désormais du même outil que les attaquants : la différence se joue sur la vitesse de mise à jour. Pour les organismes soumis à NIS2, la gestion des correctifs fait partie des mesures à prouver.",
+    "Dans une entreprise, qui sait aujourd'hui combien de ses serveurs Linux attendent encore la mise à jour ?"
+   ],
+   "sources": [
+    {
+     "label": "BleepingComputer : 26-year-old Linux glibc flaw gives hackers root on most distros (en anglais), 30 décembre 2026",
+     "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    },
+    {
+     "label": "Developpez.com : Une faille vieille de 26 ans dans la bibliothèque glibc permet d'obtenir les privilèges root, 30 décembre 2026",
+     "url": "https://linux.developpez.com/actu/390654/Une-faille-vieille-de-26-ans-dans-la-bibliotheque-glibc-permet-aux-utilisateurs-locaux-d-obtenir-les-privileges-root-sur-la-plupart-des-distributions-Linux-via-des-programmes-setuid-comme-su-et-sudo/"
+    },
+    {
+     "label": "The Hacker News : 26-year-old glibc flaw could let local users gain root (en anglais), 9 décembre 2026",
+     "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+    },
+    {
+     "label": "Ubuntu : avis de sécurité USN-9730-1 sur la bibliothèque GNU C (en anglais), 8 décembre 2026",
+     "url": "https://ubuntu.com/security/notices/USN-9730-1"
+    }
+   ],
+   "mini": {
+    "fait": "La start-up Wakefield dit que ses agents d'IA ont trouvé dans Linux une faille vieille de 26 ans, cachée dans la glibc.",
+    "consequence": "La faille permettait à un simple utilisateur de devenir administrateur sans mot de passe ; elle est corrigée, la méthode est publique.",
+    "dependance": "Presque tous les systèmes Linux reposent sur la même brique : un seul oubli les rendait tous vulnérables."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Événement",
+      "du 2026-12-08 au 2026-12-30"
+     ],
+     [
+      "Ce que la sonde a vu",
+      "Non mesuré : sujet sans panne."
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-30T18:45:37+00:00"
+  },
+  {
    "id": "20261230-un-pirate-a-passe-noel-dans-les-outils-google-d-un",
    "rubrique": "une",
    "date": "2026-12-30",
@@ -41,17 +115,6 @@
     "fait": "Le gouvernement de la Nouvelle-Calédonie annonce qu'un pirate a accédé à ses outils en ligne, dont ceux de Google, pendant les fêtes.",
     "consequence": "Des documents avec des données personnelles, dont des fichiers liés à la santé, ont été consultés ou copiés.",
     "dependance": "Une administration range documents et messages dans des outils en ligne : une seule intrusion les expose d'un coup."
-   },
-   "dessous": {
-    "voit": "Le gouvernement calédonien annonce une cyberattaque pendant les fêtes.",
-    "dessous": "Tu confies tes papiers à l'administration. Elle les range en ligne, où un pirate est entré à Noël.",
-    "source": "Gouvernement de la Nouvelle-Calédonie",
-    "loupe": "tu ne sais pas encore si tes données ont fui",
-    "objet": "cles",
-    "img": "assets/dessous/cles.jpg",
-    "fx": 55,
-    "fy": 50,
-    "ia": true
    },
    "impact": {
     "status": "Notre sonde n'a pas mesuré cet événement",
@@ -122,17 +185,6 @@
     "fait": "La justice de Singapour poursuit Megaspeed, société de cloud, pour le transfert illégal de serveurs équipés de puces Nvidia.",
     "consequence": "Selon l'accusation, les fabricants ont vendu ces serveurs sur une fausse promesse de l'acheteur, et leur destination reste inconnue.",
     "dependance": "Les puces d'IA se vendent sur la foi d'une déclaration : une fois le serveur livré, le fabricant ne voit pas sa revente."
-   },
-   "dessous": {
-    "voit": "Singapour poursuit une société de cloud pour des serveurs à puces Nvidia.",
-    "dessous": "Tu crois les puces d'IA suivies à la trace. Selon l'accusation, une fausse promesse d'acheteur a suffi.",
-    "source": "Parquet de Singapour, via Clubic et Next",
-    "loupe": "tu crois ces puces suivies à la trace",
-    "objet": "puces",
-    "img": "assets/dessous/puces.jpg",
-    "fx": 50,
-    "fy": 39,
-    "ia": true
    },
    "impact": {
     "status": "Notre sonde n'a pas mesuré cet événement",
@@ -208,17 +260,6 @@
     "fait": "Google a annoncé mardi le vol, à Noël, de code de deux modèles Gemini, Hydrogen et Carbon, dans un espace de test.",
     "consequence": "L'attaquant est passé par l'identifiant d'un employé. Google ne dit pas si les poids des modèles ont été volés.",
     "dependance": "Le mode IA de Google Search repose sur l'un des deux modèles touchés, Hydrogen."
-   },
-   "dessous": {
-    "voit": "Google annonce un piratage pendant Noël.",
-    "dessous": "Le mode IA de Google répond avec Hydrogen. Un seul identifiant d'employé a suffi pour en copier le code.",
-    "source": "Google, déclaration à la SEC",
-    "loupe": "le code de l'IA qui te répond a été volé",
-    "objet": "cles",
-    "img": "assets/dessous/cles.jpg",
-    "fx": 55,
-    "fy": 50,
-    "ia": true
    },
    "impact": {
     "status": "Notre sonde n'a pas mesuré cet événement",
@@ -299,17 +340,6 @@
     "consequence": "Comptes du site, parcelles, locaux et propriétaires sont visés, trois semaines après une mise en demeure de la CNIL.",
     "dependance": "Le cadastre en ligne et le paiement des amendes sont éteints depuis Noël, sans date de retour annoncée."
    },
-   "dessous": {
-    "voit": "Bercy annonce un vol de données sur le site du cadastre.",
-    "dessous": "Le cadastre en ligne est fermé depuis la veille de Noël. Personne ne dit quand il rouvrira.",
-    "source": "DGFiP, via franceinfo et Next",
-    "loupe": "personne ne te dit quand il rouvre",
-    "objet": "sablier",
-    "img": "assets/dessous/sablier.jpg",
-    "fx": 58,
-    "fy": 55,
-    "ia": true
-   },
    "impact": {
     "status": "Notre sonde n'a pas mesuré cet événement",
     "level": "green",
@@ -385,17 +415,6 @@
     "consequence": "Anthropic parle d'un test contre la revente d'accès, dit ne pas avoir lu les conversations et a retiré le module.",
     "dependance": "Un assistant d'IA installé sur un poste peut examiner la machine selon un choix de l'éditeur, sans réglage pour refuser."
    },
-   "dessous": {
-    "voit": "Une application d'IA installée sur son ordinateur.",
-    "dessous": "Tu as installé un assistant. Il pouvait aussi inspecter ton PC, sans case pour refuser.",
-    "source": "LiteLoaderCC, Anthropic sur X",
-    "loupe": "ton assistant pouvait fouiller ton PC",
-    "objet": "oeil",
-    "img": "assets/dessous/oeil.jpg",
-    "fx": 62,
-    "fy": 60,
-    "ia": true
-   },
    "impact": {
     "status": "Notre sonde n'a pas mesuré cet événement",
     "level": "green",
@@ -462,17 +481,6 @@
     "fait": "Google DeepMind bloque l'aide de ses derniers modèles Gemini pour casser le chiffrement largement utilisé, annonce du 27 décembre.",
     "consequence": "Google reconnaît que son filtre refusera parfois des demandes légitimes, sans dire quels produits sont touchés ni à quelle date.",
     "dependance": "Gemini : ce qu'une entreprise peut y faire en sécurité dépend d'une règle que Google change seul."
-   },
-   "dessous": {
-    "voit": "Google bloque certaines demandes sur le chiffrement dans Gemini.",
-    "dessous": "Tu paies Gemini. Google décide seul de ce que tu as le droit d'y chercher.",
-    "source": "Google DeepMind",
-    "loupe": "le chiffrement, sous la règle de Google",
-    "objet": "cles",
-    "img": "assets/dessous/cles.jpg",
-    "fx": 55,
-    "fy": 50,
-    "ia": true
    },
    "impact": {
     "status": "Notre sonde n'a pas mesuré cet événement",
@@ -2922,17 +2930,6 @@
     "consequence": "Les e-mails, pseudos, achats et mots de passe brouillés ont été copiés, et l'éditeur admet que certains pourraient être retrouvés.",
     "dependance": "Un mot de passe réutilisé transforme la fuite d'un jeu en porte d'entrée vers la messagerie."
    },
-   "dessous": {
-    "voit": "Virtual Regatta prévient ses joueurs d'un piratage.",
-    "dessous": "Tu jouais à la voile. Tes messages privés de l'ancien forum étaient encore gardés, et un pirate les a copiés.",
-    "source": "Virtual Regatta, via Cyberattaque.org",
-    "loupe": "tes vieux messages privés étaient gardés",
-    "objet": "bulle",
-    "img": "assets/dessous/bulle.jpg",
-    "fx": 56,
-    "fy": 50,
-    "ia": true
-   },
    "audience": "public",
    "reflexes": [
     "Changez le mot de passe du jeu depuis l'écran de connexion de l'appli, jamais par un lien reçu par e-mail.",
@@ -2988,17 +2985,6 @@
     "consequence": "La fuite vient d'Infflux, le prestataire qui gère la logistique des commandes de l'opérateur, pas de l'opérateur lui-même.",
     "dependance": "Une commande en ligne confie l'adresse du client à des entreprises qu'il ne voit jamais."
    },
-   "dessous": {
-    "voit": "La Poste Mobile prévient ses clients d'une fuite de données.",
-    "dessous": "Tu as commandé chez ton opérateur. Ton adresse a fui chez son logisticien.",
-    "source": "La Poste Mobile, via Cyberattaque.org",
-    "loupe": "tu n'as jamais choisi ce logisticien",
-    "objet": "colis",
-    "img": "assets/dessous/colis.jpg",
-    "fx": 58,
-    "fy": 55,
-    "ia": true
-   },
    "audience": "public",
    "reflexes": [
     "Un SMS ou un appel qui cite votre commande n'est pas une preuve : rappelez vous-même le service client, au numéro de votre contrat ou de l'appli.",
@@ -3053,17 +3039,6 @@
     "fait": "Des banques belges et Bank of Cyprus ont éteint leur site ou leur appli, parfois la nuit, par précaution face aux pirates.",
     "consequence": "Les clients perdent l'accès à leurs comptes quelques heures sans qu'il y ait de panne : c'est la banque qui décide de couper.",
     "dependance": "Payer avec une seule appli d'une seule banque, c'est dépendre d'un bouton que la banque peut éteindre."
-   },
-   "dessous": {
-    "voit": "Des applis bancaires éteintes pour la nuit, sans panne.",
-    "dessous": "Ton argent n'a pas bougé. C'est ton appli que la banque a éteinte cette nuit.",
-    "source": "RTBF, d'après De Tijd",
-    "loupe": "ta banque, rangée dans une seule appli",
-    "objet": "carte",
-    "img": "assets/dessous/carte.jpg",
-    "fx": 46,
-    "fy": 50,
-    "ia": true
    },
    "audience": "public",
    "reflexes": [
@@ -5240,7 +5215,7 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-30T13:49:53+00:00",
+ "mis_a_jour": "2026-12-30T18:45:37+00:00",
  "redirections": {
   "20261228-par-crainte-des-pirates-des-banques-eteignent-elle": "20261228-votre-banque-peut-eteindre-son-appli-sans-etre-en-"
  }
