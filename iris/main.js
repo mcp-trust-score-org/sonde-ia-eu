@@ -647,6 +647,20 @@ function concerneSemaine(mes) {   // les articles des 7 derniers jours qui touch
     .filter((a) => a && a.id && !a.demo && (a.date || "") >= limite && outilsTouches(a, mes).length)
     .sort((x, y) => String(y.date).localeCompare(String(x.date)));
 }
+// Une ligne de la liste « Te concerne » : la vignette du dessous de l'article (sinon sa photo), le titre, les outils et la date.
+function ligneConcerne(mes) {
+  return (a) => {
+    const ds = DESSOUS[a.id] || a.dessous || {};
+    const img = ds.img || a.img || "";
+    const pos = ds.img && ds.fx != null ? `;background-position:${Number(ds.fx) || 50}% ${Number(ds.fy) || 50}%` : "";
+    const titre = propre(a.title).replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "");
+    return `<li><a class="tc-ligne" href="#article-${a.id}">
+        <span class="tc-vign"${img ? ` style="background-image:url('${img}')${pos}"` : ""} aria-hidden="true"></span>
+        <span class="tc-txt"><span class="tc-titre">${titre}</span>
+          <small><b>${outilsTouches(a, mes).map((x) => NOM_OUTIL[x]).join(", ")}</b>${a.date ? ` · ${etiquetteJour(a.date)}` : ""}</small></span>
+        <span class="tc-fleche" aria-hidden="true">→</span></a></li>`;
+  };
+}
 function poserConcerne() {
   if (typeof document === "undefined") return;
   const mes = mesOutils();
@@ -672,7 +686,7 @@ function poserConcerne() {
     else if (!mes.length) return;
     else if (!liste.length) html = `<div class="tc-compteur"><i aria-hidden="true"></i><span>Aucune news ne touche tes outils cette semaine.</span><a href="#profil">Mes outils</a></div>`;
     else html = `<details class="tc-compteur tc-liste"><summary><i aria-hidden="true"></i><span><b>${liste.length} news</b> ${liste.length > 1 ? "te concernent" : "te concerne"} cette semaine</span><b class="tc-voir">Voir</b></summary>
-        <ul>${liste.map((a) => `<li><a href="#article-${a.id}"><span>${propre(a.title).replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</span><small>${outilsTouches(a, mes).map((x) => NOM_OUTIL[x]).join(", ")}</small></a></li>`).join("")}</ul>
+        <ul>${liste.map(ligneConcerne(mes)).join("")}</ul>
         <a class="tc-modifier" href="#profil">Modifier mes outils</a></details>`;
     cap.insertAdjacentHTML("beforeend", html);
   });

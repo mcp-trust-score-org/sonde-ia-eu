@@ -2805,12 +2805,25 @@ details.tc-liste { display: block; }
 .tc-liste summary { display: flex; align-items: center; gap: 10px; cursor: pointer; list-style: none; }
 .tc-liste summary::-webkit-details-marker { display: none; }
 .tc-liste summary .tc-voir { margin-left: auto; }
-.tc-liste summary .tc-voir::after { content: " →"; }
+.tc-liste summary .tc-voir::after { content: " ↓"; }
 .tc-liste[open] summary .tc-voir::after { content: " ↑"; }
 .tc-liste ul { list-style: none; margin: 12px 0 4px; padding: 0; border-top: 1px solid var(--line); }
-.tc-liste li a { display: flex; flex-direction: column; gap: 2px; padding: 10px 0; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; font-weight: 600; }
-.tc-liste li a:hover span { text-decoration: underline; }
-.tc-liste li small { color: var(--yellow); font: 700 13px/1.2 var(--f-display); letter-spacing: .04em; text-transform: uppercase; }
+.tc-liste li a.tc-ligne { display: flex; align-items: center; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.tc-vign { flex: none; width: 170px; aspect-ratio: 16 / 5; border-radius: 10px; background: #1a1a1a center / cover no-repeat; border: 1px solid var(--line); }
+.tc-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.tc-titre { font: 600 19px/1.2 var(--f-display); color: #F4F1EA; }
+.tc-fleche { flex: none; width: 40px; height: 40px; border-radius: 50%; background: #1d1d1d; color: var(--yellow); display: flex; align-items: center; justify-content: center; font: 700 20px/1 var(--f-body); transition: background .15s, color .15s; }
+.tc-ligne:hover .tc-fleche, .tc-ligne:focus-visible .tc-fleche { background: var(--yellow); color: #0A0A0A; }
+.tc-ligne:hover .tc-titre { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+@media (max-width: 640px) {
+  .tc-liste li a.tc-ligne { gap: 12px; padding: 10px 0; }
+  .tc-vign { width: 96px; aspect-ratio: 4 / 3; border-radius: 8px; }
+  .tc-titre { font-size: 16px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .tc-fleche { width: 32px; height: 32px; font-size: 16px; }
+}
+
+.tc-liste li small { color: var(--muted); font: 700 14px/1.2 var(--f-display); letter-spacing: .04em; text-transform: uppercase; }
+.tc-liste li small b { color: var(--yellow); font-weight: 700; }
 .tc-liste .tc-modifier { display: inline-block; margin-top: 8px; font-size: 14px; }
 .pf-lien { background: none; border: 0; padding: 0; color: var(--yellow); font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; }
 
