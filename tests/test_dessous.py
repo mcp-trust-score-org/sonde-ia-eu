@@ -34,7 +34,10 @@ def test_pour_le_site():
     d = pour_le_site(BON, "assets/photos/jeux-video.jpg")
     assert d["img"] == "assets/dessous/manette.jpg" and d["dessous"].startswith("Tu as payé") and d["ia"] is True
     assert pour_le_site({**BON, "objet": "fusee"}, "x.jpg") is None
-    assert pour_le_site({**BON, "objet": "puces"}, "assets/photos/puces.jpg") is None   # même image : pas de loupe
+    assert pour_le_site(BON, "assets/dessous/manette.jpg") is None   # même image : pas de loupe
+    # puces et loi ont leur propre image de dessous (30 décembre 2026) : la loupe s'ouvre aussi sur la photo des puces
+    assert pour_le_site({**BON, "objet": "puces"}, "assets/photos/puces.jpg")["img"] == "assets/dessous/puces.jpg"
+    assert pour_le_site({**BON, "objet": "loi"}, "assets/photos/regulation.jpg")["img"] == "assets/dessous/loi.jpg"
 
 
 def test_publication_range_le_dessous_dans_l_article():
