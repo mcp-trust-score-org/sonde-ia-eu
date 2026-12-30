@@ -29,8 +29,8 @@ OBJETS = {
     "vendu": ("assets/dessous/vendu.jpg", 58, 50, True, "rachat, changement de propriétaire, emploi qui disparaît"),
     "peluche": ("assets/dessous/peluche.jpg", 50, 45, True, "jouet connecté, enfants, faux produits"),
     "maison": ("assets/dessous/maison.jpg", 58, 52, True, "logement, propriétaires, cadastre, immobilier, taxe foncière, objets connectés de la maison"),
-    "puces": ("assets/photos/puces.jpg", 42, 52, False, "puces, cartes graphiques, matériel"),
-    "loi": ("assets/photos/regulation.jpg", 60, 40, False, "loi, juge, régulateur, obligation légale"),
+    "puces": ("assets/dessous/puces.jpg", 50, 39, True, "puces, cartes graphiques, matériel"),
+    "loi": ("assets/dessous/loi.jpg", 57, 60, True, "loi, juge, régulateur, obligation légale, tampon officiel"),
 }
 
 CONSIGNE = ("« dessous » : ce que l'actualité cache, pour la loupe jaune posée sur la photo. « voit » : ce que tout le monde "
