@@ -1235,7 +1235,7 @@ Promise.all([lire("meteo.json"), lire("alertes.json"), lire("contrats.json"), li
   document.getElementById("meteo-ciel").setAttribute("href", "#wx-" + METEO_ICONE[pire]);
   document.getElementById("meteo-mot").textContent = METEO_MOT[pire];
   document.getElementById("meteo-phrase").innerHTML = m.phrase + (pire === "orage" ? ' <a href="#alertes">Voir l\'alerte →</a>' : "");
-  document.getElementById("meteo-nb").textContent = `${F.length} surveillés`;
+  document.getElementById("meteo-nb").textContent = `${F.length} surveillés · OpenAI, Anthropic, Google bientôt`;   // repris du bandeau « la sonde » d'À la une (retiré le 30/12/2026)
   if (m.historique_depuis) document.getElementById("meteo-depuis").textContent = "mesures depuis le " + new Date(m.historique_depuis + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
   if (m.methode) document.getElementById("meteo-methode").textContent = "Méthode : " + m.methode;
 
@@ -1764,7 +1764,8 @@ function daterCartes(rangee) {
   const vus = new Set();
   [...rangee.querySelectorAll(":scope > .photo-card")].forEach((c) => { const h = c.getAttribute("href"); if (vus.has(h)) c.remove(); else vus.add(h); });
 }
-/* ---------- « Ce soir, la sonde » : l'état des fournisseurs mesurés, sous l'article d'À la une ---------- */
+/* ---------- « Ce soir, la sonde » : l'état des fournisseurs mesurés. Retiré d'À la une le 30/12/2026 (Ma Météo montre déjà
+   tout) : sans l'emplacement #sonde-bandeau dans index.html, rien ne s'affiche. Gardé pour pouvoir le remettre ailleurs. ---------- */
 function rendreBandeauSonde(m, maintenant = new Date()) {
   const f = ((m && m.fournisseurs) || []).filter((x) => x.categorie !== "assistant");
   if (!f.length) return "";
