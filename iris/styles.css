@@ -2783,3 +2783,5 @@ a.photo-card { position: relative; }
 .fil-auto { margin: 0 0 18px; }
 @media (max-width: 700px) { .fil-auto { margin: 0 0 14px; } }
 #view-passe.pa-mode-episode > .caption { display: none; }
+#view-passe.pa-mode-episode .caption + .passe-page { padding-top: 34px; }
+@media (max-width: 700px) { #view-passe.pa-mode-episode .caption + .passe-page { padding-top: 22px; } }
