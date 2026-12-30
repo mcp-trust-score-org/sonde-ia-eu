@@ -239,6 +239,7 @@ Chaque brouillon est vérifié avant d'arriver en relecture. Les écarts sont si
 - les articles qui n'ont pas pu être lus sont listés ;
 - titre périmé (« sort ce jeudi » publié un samedi) et sujet déjà en ligne : publication refusée sauf « forcer » ;
 - points « à vérifier » laissés par le rédacteur : publication refusée sauf « forcer » ;
+- une histoire, un seul article : mêmes sources qu'un article des 7 derniers jours (À la une ou Tous connectés), publication refusée sauf « forcer » ;
 - **ligne éditoriale** : les articles de faits divers, de justice et de politique sont retirés de la liste avant le choix du sujet ; le rédacteur doit nommer la technologie en jeu et citer la phrase de l'article qui la montre ; un mot technologique du texte absent des articles lus est signalé. Une alerte « Ligne éditoriale » bloque la publication sauf « forcer ».
 
 ## 6. Et si… ? : et si votre fournisseur lâchait ? (Le Récit de la semaine)
