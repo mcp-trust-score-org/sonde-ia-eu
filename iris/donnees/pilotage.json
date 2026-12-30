@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-30T03:51:45+00:00",
+ "genere_le": "2026-12-30T04:01:01+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
   {
@@ -418,28 +418,31 @@
   {
    "date": "2026-12-30",
    "aujourdhui": true,
-   "redaction_lancee": false,
+   "redaction_lancee": true,
    "lignes": [
     {
      "rubrique": "une",
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "rien (pas d'incident ?)"
+     "etat": "à vérifier",
+     "brouillons": 1
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour",
      "optionnel": false,
-     "etat": "rédaction pas lancée"
+     "etat": "à vérifier",
+     "brouillons": 1
     },
     {
      "rubrique": "detour",
      "nom": "Le Détour",
      "quoi": "Sélection de liens",
      "optionnel": false,
-     "etat": "rédaction pas lancée"
+     "etat": "brouillon prêt",
+     "brouillons": 1
     }
    ]
   },
@@ -691,7 +694,7 @@
   "interruptions": []
  },
  "site": {
-  "donnees_meteo": "2026-12-30T03:51:38+00:00",
+  "donnees_meteo": "2026-12-30T03:54:46+00:00",
   "articles_mis_a_jour": "2026-12-29T17:20:36+00:00",
   "derniers": {
    "une": {
@@ -774,5 +777,134 @@
    ]
   }
  },
- "suites": []
+ "suites": [
+  {
+   "id": "20261227-des-pirates-menacent-de-publier-991-go-d-un-grand-",
+   "titre": "Des pirates menacent de publier 991 Go d'un grand cabinet d'avocats",
+   "publie_le": "2026-12-27",
+   "medias": 8,
+   "du": "2026-12-27",
+   "au": "2026-12-29",
+   "mots": [
+    "victime",
+    "cyberattaque"
+   ],
+   "exemples": [
+    {
+     "media": "Le Monde Informatique",
+     "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+     "jour": "2026-12-29"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html",
+     "jour": "2026-12-29"
+    },
+    {
+     "media": "20 Minutes",
+     "titre": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
+     "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia",
+     "jour": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "20261229-un-identifiant-d-employe-a-suffi-pour-voler-du-cod",
+   "titre": "Un identifiant d'employé a suffi pour voler du code de deux IA de Google",
+   "publie_le": "2026-12-29",
+   "medias": 6,
+   "du": "2026-12-29",
+   "au": "2026-12-30",
+   "mots": [
+    "code",
+    "google"
+   ],
+   "exemples": [
+    {
+     "media": "BBC News",
+     "titre": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+     "jour": "2026-12-30"
+    },
+    {
+     "media": "Clubic",
+     "titre": "Google annonce le vol de code de Gemini 4 Hydrogen et Gemini 4 Carbon après une cyberattaque",
+     "url": "https://www.clubic.com/actualite-646108-google-vol-code-gemini-4-hydrogen-carbon-cyberattaque-noel.html",
+     "jour": "2026-12-29"
+    },
+    {
+     "media": "Numerama",
+     "titre": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
+     "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+     "jour": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "20261228-l-appli-claude-pouvait-inspecter-136-details-des-p",
+   "titre": "L'appli Claude pouvait inspecter 136 détails des PC sans prévenir",
+   "publie_le": "2026-12-28",
+   "medias": 4,
+   "du": "2026-12-28",
+   "au": "2026-12-29",
+   "mots": [
+    "application",
+    "chatgpt"
+   ],
+   "exemples": [
+    {
+     "media": "Les Numériques",
+     "titre": "Créer une application sur iPhone devient un jeu d’enfant : OpenAI déploie les aperçus d’apps iOS dans ChatGPT",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/creer-une-application-sur-iphone-devient-un-jeu-d-enfant-openai-deploie-les-apercus-d-apps-ios-dans-chatgpt-n270125.html",
+     "jour": "2026-12-29"
+    },
+    {
+     "media": "Clubic",
+     "titre": "Spotify, Deezer, Apple Music : cette application fait sauter le dernier obstacle pour changer de plateforme",
+     "url": "https://www.clubic.com/actualite-643666-vous-voulez-transferer-vos-playlists-d-un-service-de-streaming-a-un-autre-sans-repartir-de-zero-c-est-possible.html",
+     "jour": "2026-12-29"
+    },
+    {
+     "media": "Clubic",
+     "titre": "Vous aimez Instagram mais détestez ce qu'il est devenu ? Cette application est faite pour vous",
+     "url": "https://www.clubic.com/actualite-642631-vous-etes-accro-a-instagram-avec-cette-appli-vous-pouvez-ne-garder-que-le-meilleur.html",
+     "jour": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "20261216-des-matchs-pirates-devant-la-justice-un-annuaire-d",
+   "titre": "Un annuaire du web s'éteint en Belgique à cause de matchs piratés",
+   "publie_le": "2026-12-16",
+   "medias": 4,
+   "du": "2026-12-28",
+   "au": "2026-12-29",
+   "mots": [
+    "janvier",
+    "france"
+   ],
+   "exemples": [
+    {
+     "media": "Pixels (Le Monde)",
+     "titre": "Cyberattaque contre le Grand Orient de France : un homme de 22 ans jugé le 8 janvier",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/29/cyberattaque-contre-le-grand-orient-de-france-un-homme-de-22-ans-juge-le-8-janvier_6826236_4408996.html",
+     "jour": "2026-12-29"
+    },
+    {
+     "media": "franceinfo Économie",
+     "titre": "Les prix de certains paquets de cigarettes vont augmenter au 1er janvier, jusqu'à 1,40 euro de hausse à prévoir",
+     "url": "https://www.franceinfo.fr/economie/les-prix-de-certains-paquets-de-cigarettes-vont-augmenter-au-1er-janvier-jusqu-a-1-40-euro-de-hausse-a-prevoir_8348585.html",
+     "jour": "2026-12-29"
+    },
+    {
+     "media": "franceinfo Économie",
+     "titre": "Prix du gaz : une hausse de 4% attendue au 1er janvier, avant un possible répit",
+     "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/prix-du-gaz-une-hausse-de-4-attendue-au-1er-janvier-avant-un-possible-repit_8348318.html",
+     "jour": "2026-12-29"
+    }
+   ]
+  }
+ ]
 }
