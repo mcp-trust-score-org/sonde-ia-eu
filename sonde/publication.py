@@ -256,8 +256,10 @@ def publier(racine: Path, rubrique: str, date: str | None = None, numero: int = 
         ident = f"detour-{date}"
     else:
         article["publie_le"] = maintenant.isoformat(timespec="seconds")
+        dessous = article.pop("dessous", None)          # la loupe ne vit que dans iris/dessous.json
         publies[rub] = [article] + [x for x in publies.get(rub) or [] if x.get("id") != article["id"]]
         ident = article["id"]
+        ranger_dessous(racine, publies, ident, dessous)
     publies["mis_a_jour"] = maintenant.isoformat(timespec="seconds")
     sortie.parent.mkdir(parents=True, exist_ok=True)
     sortie.write_text(json.dumps(publies, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -277,6 +279,29 @@ def publier(racine: Path, rubrique: str, date: str | None = None, numero: int = 
                               if isinstance(q, str) and q.strip().endswith("?")), ""),
             "archive": date < maintenant.astimezone(PARIS).date().isoformat(),
             "titre": re.sub(r"<[^>]+>", " ", article.get("title") or f"{len(article.get('liens', []))} lien(s)")}
+
+
+def ranger_dessous(racine: Path, publies: dict, ident: str | None = None, dessous: dict | None = None) -> None:
+    """Un seul endroit fait foi pour la loupe : iris/dessous.json (décision du 30 décembre 2026).
+    Le dessous de l'article qu'on publie y entre en tête (il remplace l'ancien s'il existait). Au passage, les
+    dessous restés dans iris/publies.json (articles publiés avant ce changement) y sont rangés s'ils n'y sont pas
+    encore, puis retirés de publies.json. Rien n'est perdu : une entrée déjà présente dans dessous.json garde la main."""
+    chemin = racine / "iris" / "dessous.json"
+    base = json.loads(chemin.read_text(encoding="utf-8")) if chemin.exists() else {}
+    articles = dict(base.get("articles") or {})
+    anciens = {}
+    for rub in ("une", "tous_connectes"):
+        for x in publies.get(rub) or []:
+            d = x.pop("dessous", None)
+            if d and x.get("id") and x["id"] not in articles:
+                anciens[x["id"]] = d
+    tete = {ident: dessous} if ident and dessous else {}
+    if not tete and not anciens:
+        return
+    reste = {k: v for k, v in articles.items() if k not in tete}
+    base["articles"] = {**tete, **anciens, **reste}
+    chemin.parent.mkdir(parents=True, exist_ok=True)
+    chemin.write_text(json.dumps(base, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def _publier_meteo(racine: Path, p: dict, props: dict, chemin: Path, date: str, forcer: bool,
