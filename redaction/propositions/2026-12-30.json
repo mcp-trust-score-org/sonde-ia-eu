@@ -8,963 +8,228 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
-   "theme": "ia",
-   "image": "assets/photos/ia.jpg",
+   "auteur": "Claude (revue du matin)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
    "article": {
-    "tag": "Développement, À chaud",
-    "title": "OpenAI <mark>révolutionne</mark> le prototypage iOS sans Mac",
-    "chapo": "OpenAI a ajouté aux aperçus interactifs de Codex Cloud la possibilité de créer et tester des applications iOS directement depuis un iPhone. Cette avancée supprime la contrainte d’un Mac et de Xcode, ouvrant la voie à un nouveau mode de développement mobile.",
+    "tag": "Cybersécurité, À chaud",
+    "title": "Un pirate a passé Noël <mark>dans les outils Google</mark> d'un gouvernement",
+    "chapo": "Le gouvernement de la Nouvelle-Calédonie a annoncé mercredi qu'un attaquant avait accédé, pendant les fêtes, aux outils en ligne de ses services, « notamment les outils Google ». Des documents contenant des données personnelles, dont des fichiers liés à la santé, ont été consultés ou copiés. Personne ne sait encore combien de Calédoniens sont concernés.",
     "fait": [
-     "OpenAI a intégré des aperçus interactifs d’applications iOS dans Codex Cloud, accessibles depuis un iPhone.",
-     "Cette fonctionnalité élimine la nécessité d’utiliser Xcode sur macOS, une étape auparavant incontournable."
+     "Selon la page publiée par le gouvernement calédonien, l'attaquant a eu accès à ces outils de la veille de Noël au dimanche suivant. Des documents, des messages et des données ont été consultés ou copiés, parmi lesquels des données d'identité et des fichiers liés à la santé. Leur contenu exact est encore en cours d'examen. La direction du numérique du territoire a commencé à couper les accès le lendemain, et aucune nouvelle activité de l'attaquant n'a été vue depuis, selon Les Nouvelles calédoniennes.",
+     "Le gouvernement ne dit ni comment l'attaquant est entré, ni la liste complète des outils touchés. Il demande aux usagers de changer leur mot de passe NC Connect, le compte qui sert à se connecter aux services publics en ligne du territoire, et d'activer la double vérification quand c'est possible. Les autorités ont été saisies, une plainte doit être déposée, et les personnes les plus exposées seront prévenues une par une."
     ],
     "consequence": [
-     "Les développeurs peuvent désormais concevoir, tester et ajuster leurs prototypes directement sur l’appareil mobile.",
-     "Le gain de rapidité s’accompagne d’une dépendance accrue au service cloud d’OpenAI."
+     "Ces données ne vident pas un compte en banque. Elles rendent en revanche très crédibles un faux courriel administratif ou un faux SMS. Le gouvernement rappelle de ne jamais donner un mot de passe, un code reçu par SMS ou un numéro de carte, et de rappeler soi-même l'organisme en cas de doute.",
+     "Les services restent ouverts, avec des coupures possibles, et une équipe d'astreinte surveille les systèmes pendant le week-end du Nouvel An. Un nouveau bilan est annoncé pour la semaine prochaine, selon Radio Cocotier."
     ],
     "lien": [
-     "Cette évolution montre comment l’IA redéfinit les pratiques de développement, poussant les équipes à choisir entre autonomie technique et service propriétaire.",
-     "Votre équipe est‑elle prête à confier son flux de travail à OpenAI ?"
+     "Rien n'indique que Google lui-même ait été piraté : c'est l'espace de travail d'une administration qui a été ouvert. Mais une suite bureautique en ligne concentre au même endroit les documents, les messages et parfois des fichiers de santé. Une seule porte forcée, et tout ce qui s'y trouve devient lisible. Pour les organismes soumis à NIS2, savoir vite ce que contenait l'espace touché conditionne la déclaration à faire et les personnes à prévenir.",
+     "Dans une entreprise, qui saurait dire en quelques heures tout ce que contenait un compte piraté ?"
     ],
     "une_mini": {
-     "fait": "OpenAI intègre des aperçus iOS interactifs dans Codex Cloud, éliminant le besoin de Xcode.",
-     "consequence": "Les développeurs testent leurs apps iPhone directement depuis l’appareil, gagnant en rapidité.",
-     "dependance": "Les équipes deviennent dépendantes du cloud d’OpenAI pour chaque prototype iOS."
+     "fait": "Le gouvernement de la Nouvelle-Calédonie annonce qu'un pirate a accédé à ses outils en ligne, dont ceux de Google, pendant les fêtes.",
+     "consequence": "Des documents avec des données personnelles, dont des fichiers liés à la santé, ont été consultés ou copiés.",
+     "dependance": "Une administration range documents et messages dans des outils en ligne : une seule intrusion les expose d'un coup."
     },
     "sources": [
      {
-      "label": "Les Numériques – article sur l’intégration iOS dans Codex Cloud",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/creer-une-application-sur-iphone-devient-un-jeu-d-enfant-openai-deploie-les-apercus-d-apps-ios-dans-chatgpt-n270125.html"
+      "label": "Gouvernement de la Nouvelle-Calédonie : Cyberattaque, ce qu'il faut savoir et comment vous protéger, 30 décembre 2026",
+      "url": "https://gouv.nc/cyberattaque-ce-quil-faut-savoir-et-comment-vous-proteger"
      },
      {
-      "label": "Le Monde Informatique – annonce du 28 décembre 2026",
-      "url": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode"
+      "label": "Les Nouvelles calédoniennes : Le gouvernement visé par une cyberattaque, des données personnelles piratées, 30 décembre 2026",
+      "url": "https://www.lnc.nc/article/le-gouvernement-vise-par-une-cyberattaque-des-donnees-personnelles-piratees"
      },
      {
-      "label": "Next – description de la fonctionnalité Codex Cloud",
-      "url": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/"
+      "label": "Radio Cocotier : Cyberattaque contre le gouvernement, vol de données et risques d'escroquerie, 30 décembre 2026",
+      "url": "https://radiococotier.nc/2026/12/30/cyberattaque-contre-le-gouvernement-vol-de-donnees-et-risques-descroquerie/"
      }
     ],
-    "a_verifier": [
-     "Confirmer la date exacte de l’annonce (28 décembre 2026)"
-    ],
+    "a_verifier": [],
     "dessous": {
-     "voit": "OpenAI propose de coder iOS depuis l’iPhone.",
-     "choc": "Tu n’as plus besoin de Mac, mais tu deviens esclave du cloud d’OpenAI.",
-     "source": "Les Numériques",
-     "loupe": "ton code dépend du serveur d’OpenAI",
-     "objet": "badge"
+     "voit": "Le gouvernement calédonien annonce une cyberattaque pendant les fêtes.",
+     "choc": "Tu confies tes papiers à l'administration. Elle les range en ligne, où un pirate est entré à Noël.",
+     "source": "Gouvernement de la Nouvelle-Calédonie",
+     "loupe": "tu ne sais pas encore si tes données ont fui",
+     "objet": "cles"
     }
    },
    "fiche": {
-    "sujet": "OpenAI",
-    "dependance": "Les développeurs deviennent dépendants d’OpenAI pour prototyper et tester des applications iOS sans Xcode",
+    "sujet": "Cyberattaque contre les outils en ligne (dont Google) du gouvernement de la Nouvelle-Calédonie, du 24 au 27 décembre 2026, annoncée le 30 décembre",
+    "dependance": "Documents et données d'une administration concentrés dans une suite bureautique en ligne",
+    "debut": "2026-12-24",
+    "fin": "2026-12-27",
+    "mesures_de_la_sonde": "Non mesuré : la sonde ne suit pas ces outils.",
     "articles_de_presse": [
      {
-      "media": "Les Numériques",
-      "titre": "Développer et tester une application iOS directement depuis son iPhone : OpenAI prend une longueur d’avance avec ChatGPT",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/creer-une-application-sur-iphone-devient-un-jeu-d-enfant-openai-deploie-les-apercus-d-apps-ios-dans-chatgpt-n270125.html",
-      "etat": "lu",
-      "texte": "Depuis le lancement de l’App Store en 2008, développer une application iOS impose presque toujours de posséder un Mac. Si Apple a ouvert cette voie à l’iPad via Swift Playgrounds en 2021, l’iPhone restait à l’écart. OpenAI bouscule aujourd’hui cet équilibre avec une nouveauté intégrée à Codex Cloud dans ChatGPT. Prototyper et tester une app iOS directement depuis son smartphone devient possible, même si l’ordinateur d’Apple reste indispensable pour la suite.\nRéservée aux abonnés ChatGPT Plus, Pro et Business, cette nouveauté repose exclusivement sur Codex Cloud, la déclinaison en ligne de son outil dédié aux développeurs. OpenAI fournit à distance les serveurs et les ressources de développement nécessaires. Sur iPhone, il suffit de choisir un environnement cloud, de décrire l’application en langage naturel et de demander un aperçu. Celui-ci s’affiche en direct aux côtés du chat pour tester chaque ajustement en temps réel.\nDans sa démonstration, OpenAI prend l’exemple d’un jeu de snowboard nommé Powderline. À la requête “Ajoute des backflips à mon jeu iOS”, l’agent édite le fichier Tricks.swift et ajoute un bouton “Flip” pour cette action. Dans l’aperçu en direct, le joueur élance aussitôt son snowboardeur sur une rampe et réussit un salto arrière en appuyant dessus. Il est ensuite possible de demander à ChatGPT d’effectuer des réajustements, comme déplacer ce bouton s’il est trop loin du pouce, puis de retester la fonction dans la foulée.\nYou can now build and preview iPhone apps from your iPhone 📱On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.No Xcode setup required. pic.twitter.com/DRPYQUuSJ3\nLa documentation d’OpenAI précise néanmoins plusieurs limites. L’aperçu tourne dans un navigateur web via un lien privé, ne télécharge rien sur l’iPhone et ne prend en charge qu’une partie de SwiftUI. Pour compiler, signer et installer une véritable app native, un Mac doté de Xcode, qui intègre Codex depuis février 2026, demeure obligatoire.\nCe détour par le navigateur répond aussi aux règles strictes d’Apple. En début d’année 2026, la firme avait freiné plusieurs apps de vibe coding sur iPhone comme Replit ou Bitrig, retirée de l’App Store pour non-respect de la règle 2.5.2 imposant aux applications d’être entièrement autonomes dans leur fonctionnement. En laissant tourner l’aperçu dans le cloud, OpenAI évite cet obstacle, même si l’intégration sur iPhone reste moins aboutie qu’avec une app exécutée nativement sur l’appareil.\nOpenAI grille la politesse à Apple sur son propre terrain en ouvrant le prototypage d’apps sur iPhone. Une avancée majeure qui démocratise enfin la création iOS pour les utilisateurs sans Mac.\nSuivez toute l'actualité des Numériques sur Google Actualités et sur la chaîne WhatsApp des Numériques\nEnvie de faire encore plus d'économies ? Découvrez nos codes promo sélectionnés pour vous."
+      "media": "Gouvernement de la Nouvelle-Calédonie",
+      "url": "https://gouv.nc/cyberattaque-ce-quil-faut-savoir-et-comment-vous-proteger"
      },
      {
-      "media": "Le Monde Informatique",
-      "titre": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
-      "url": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode",
-      "etat": "lu",
-      "texte": "Développer une interface iOS, essayer ses composants et modifier leur comportement ne nécessite plus systématiquement de disposer d'un environnement Xcode. Le 28 décembre, OpenAI a annoncé l'intégration de prévisualisations interactives d'applications mobiles dans Codex Cloud. Depuis une conversation avec l'agent de codage, les développeurs peuvent générer du code, tester les fonctionnalités obtenues et demander des modifications en langage naturel, sans exécuter les tâches de développement localement.\nLa fonctionnalité est accessible aux abonnés ChatGPT Plus, Pro et Business disposant d'un accès à Codex Cloud. Elle concerne les applications destinées aux iPhone et iPad, à l'exclusion, pour le moment, d'Android et de l'Apple Watch. Les développeurs peuvent poursuivre une même tâche depuis différents terminaux, tandis que son exécution se déroule sur les infrastructures d'OpenAI.\nCodex peut partir d'un dépôt de code existant ou d'un environnement par défaut sans dépôt associé. Chaque tâche dispose de son propre espace de travail isolé, dans lequel l'agent peut modifier des fichiers, exécuter des commandes et lancer des tests. Le traitement se poursuit même lorsque le poste de travail du développeur est en veille.\nLes équipes peuvent également préparer des environnements réutilisables intégrant leurs dépôts GitHub ou, en version bêta, GitLab.com, leurs outils de développement, leurs dépendances et leurs paramètres d'accès réseau. La création et la publication de ces environnements s'effectuent depuis l'application de bureau ou l'interface web, avant leur utilisation sur mobile.\nUn même environnement peut servir à plusieurs tâches dont les états de travail restent indépendants. Les modifications non enregistrées dans le système de gestion de versions restent associées à leur tâche d'origine. OpenAI indique que l'état sauvegardé des machines virtuelles est récupérable, par défaut, jusqu'à sept jours après le début du dernier échange avec l'agent ou la dernière reprise de la tâche.\nLa prévisualisation interactive associe la génération de code à l'essai des interfaces applicatives. Le développeur peut examiner les modifications apportées par l'agent, tester des parcours utilisateurs et ajuster le comportement des composants depuis la même conversation. Sur mobile, les instructions sont transmises à Codex tandis que la prévisualisation est accessible dans le navigateur via un lien privé nécessitant une authentification.\nPour les équipes produit et les développeurs, cette fonctionnalité peut faciliter les itérations sur l'ergonomie, la navigation ou l'organisation des écrans d'une application. Elle permet également d'évaluer certaines modifications fonctionnelles avant de les intégrer au dépôt de code principal.\nLa prévisualisation ne prend en charge qu'une partie de SwiftUI, le framework d'Apple dédié à la conception d'interfaces. L'annonce d'OpenAI ne détaille toutefois ni le périmètre des API natives prises en charge ni les mécanismes de rendu utilisés. La prévisualisation ne saurait donc se substituer aux tests de compatibilité, de performances ou d'intégration avec les fonctionnalités matérielles du terminal.\nPour compiler, signer et installer l'application native, OpenAI précise qu'un Mac équipé de Xcode demeure nécessaire. Les procédures habituelles de distribution via TestFlight et l'App Store restent également applicables. La validation des exécutables, la gestion des certificats de signature et les tests sur des appareils physiques continuent de relever des processus de développement propres à l'écosystème Apple.\nEn entreprise, l'intégration de Codex Cloud aux processus de développement implique de maîtriser les droits d'accès aux dépôts, les identifiants techniques confiés à l'agent et les connexions aux services internes. OpenAI propose notamment des mécanismes de restriction des destinations réseau et de gestion des secrets d'authentification.\nCette annonce intervient près de onze mois après l'intégration native de Codex et des agents d'Anthropic dans Xcode 26.3. Les développeurs disposent désormais de deux modes d'utilisation complémentaires de l'agent d'OpenAI : à distance pour la génération de code et le prototypage interactif, ou directement dans l'environnement d'Apple pour exploiter ses outils de compilation, de débogage et de test."
+      "media": "Les Nouvelles calédoniennes",
+      "url": "https://www.lnc.nc/article/le-gouvernement-vise-par-une-cyberattaque-des-donnees-personnelles-piratees"
      },
      {
-      "media": "Next",
-      "titre": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
-      "url": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/",
-      "etat": "lu",
-      "texte": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode\nLes clients OpenAI qui disposent d’un accès à Codex Cloud peuvent désormais générer en quelques commandes un prototype interactif d’application iPhone ou iPad, et d’en tester ou d’en modifier directement l’aperçu. L’environnement de développement d’Apple reste cependant requis pour compiler une véritable application.\nLes clients OpenAI qui disposent d’un accès à Codex Cloud peuvent désormais générer en quelques commandes un prototype interactif d’application iPhone ou iPad, et d’en tester ou d’en modifier directement l’aperçu. L’environnement de développement d’Apple reste cependant requis pour compiler une véritable application.\nOpenAI a ajouté une fonction de prévisualisation du rendu d’une application iPhone ou iPad au sein de Codex Cloud, l’environnement d’exécution à distance de son agent de programmation Codex. En pratique, elle permet de décrire le comportement ou le fonctionnement attendu d’une application mobile, et de profiter directement d’un aperçu manipulable dans le navigateur ou le client ChatGPT, sans qu’il soit nécessaire d’utiliser un Mac ou d’ouvrir l’environnement de développement Xcode.\nLa démo publiée lundi 28 décembre au soir par OpenAI a fait son petit effet sur les réseaux sociaux : on y voit le développeur d’un jeu de snowboard qui demande à Codex d’ajouter la possibilité de déclencher une figure supplémentaire lors des sauts : en quelques secondes, l’aperçu de l’application se met à jour et lui permet de tester la nouveauté. Le tout parait exécuté à distance, indépendamment de la configuration locale de l’utilisateur. On peut ainsi imaginer prototyper une application directement depuis son iPhone, et donc passer très rapidement de l’idée à sa démonstration concrète.\nYou can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required. https://t.co/DRPYQUuSJ3\nCette prévisualisation est accessible aux abonnés ChatGPT Plus, Pro ou Business qui disposent d’un accès à Codex Cloud.\n« Dans une tâche cloud, décrivez l’application que vous souhaitez créer et demandez à Codex de vous en présenter un aperçu. Testez les commandes dans cet aperçu, puis indiquez à Codex les modifications que vous souhaitez apporter. Pour tester l’application sur votre téléphone, connectez-vous avec le compte associé à l’environnement cloud, puis ouvrez le lien privé fourni dans la discussion », décrit OpenAI sur une page de support.\nL’entreprise indique que la prévisualisation se limite pour l’instant aux applications iPhone ou iPad. Android ou l’Apple Watch ne sont donc pas pris en charge à ce stade. Elle précise par ailleurs que cet aperçu n’est qu’un aperçu : « Pour compiler, signer et installer l’application native, vous aurez besoin d’un Mac équipé de Xcode ».\nÀ la différence de Grok Build qui peut donner accès à un Mac virtuel dans le cloud pour faire tourner une app en cours de développement dans un environnement iOS, l’aperçu proposé par Codex Cloud se contente de transformer le code Swift pour le rendre interprétable chez l’utilisateur. « Nous ne l’exécutons pas dans un simulateur ; nous le compilons directement en WebAssembly et l’exécutons dans votre navigateur ! », confirme l’un des membres de l’équipe Codex chez OpenAI.\nLa quasi instantanéité du dispositif reste donc séduisante, mais ce fonctionnement induit des limites par rapport à un véritable environnement de développement. L’aperçu peut en effet différer du rendu définitif de l’application, et il ne pourra au mieux que simuler les fonctions propres à iOS (persistance locale, notifications, achats in-app, etc.) ou l’appel à des bibliothèques tierces.\nIl constitue quoi qu’il en soit une marche supplémentaire pour qui voudrait s’initier au prototypage d’application iOS sans passer par un Mac et la fastidieuse installation de Xcode. OpenAI positionne ainsi Codex Cloud comme une alternative aux options déjà disponibles en la matière, telles que Claude Code (uniquement sur Mac), Grok Build évoqué plus haut, ou les solutions spécialisées de type Replit."
+      "media": "Radio Cocotier",
+      "url": "https://radiococotier.nc/2026/12/30/cyberattaque-contre-le-gouvernement-vol-de-donnees-et-risques-descroquerie/"
+     }
+    ]
+   },
+   "alertes_charte": []
+  },
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "origine": "hors_panne",
+   "tag_interne": "Non mesuré",
+   "auteur": "Claude (revue du matin)",
+   "theme": "geopolitique",
+   "image": "assets/photos/geopolitique.jpg",
+   "article": {
+    "tag": "Géopolitique, À chaud",
+    "title": "Puces Nvidia : 576 serveurs vendus sur <mark>une fausse promesse</mark>, selon Singapour",
+    "chapo": "La justice de Singapour a inculpé lundi Megaspeed, une société de cloud déjà dans le viseur de Washington, pour avoir aidé à faire passer des serveurs équipés de puces Nvidia vers une autre entreprise. Selon l'accusation, les fabricants avaient vendu ces machines sur la parole d'un acheteur qui disait les destiner à sa propre filiale. Où elles ont fini, personne ne le dit.",
+    "fait": [
+     "Megaspeed International, qui exploite des centres de données à Singapour, est poursuivie pour deux faits de complot : avoir transféré illégalement des serveurs issus d'une infraction, au titre d'une loi singapourienne sur les profits du crime. Selon le parquet, les machines, des serveurs Dell et Asus vendus pour environ 162 millions de dollars, ont été achetées par Aperia International puis cédées à une troisième société, Superphi, entre janvier et mai 2024. Megaspeed nie toute faute, selon Euronews.",
+     "D'après la police citée par Clubic, Aperia avait assuré à Dell, à Asus et à d'autres fabricants que les serveurs serviraient à l'une de ses filiales. L'accusation juge cette promesse mensongère, et Aperia a déjà été poursuivie pour fausses déclarations, comme Superphi pour l'achat. La destination finale des serveurs reste inconnue, et la prochaine audience est fixée en février."
+    ],
+    "consequence": [
+     "Ces serveurs contenaient des puces que Nvidia avait conçues pour le marché chinois, puis que Washington a soumises à ses contrôles à l'exportation fin 2023. Les États-Unis soupçonnent des entreprises chinoises d'IA de s'en être procuré par des sociétés installées hors de Chine, dont Singapour, et ont inscrit Megaspeed en novembre sur leur liste noire commerciale, selon Next.",
+     "Singapour, rappelle Clubic, n'applique que ses propres lois et pas les contrôles d'exportation des autres pays : c'est pour une infraction financière, pas pour avoir violé un embargo américain, que l'entreprise est poursuivie. Le fabricant, lui, vend sur la foi d'une déclaration : une fois la machine livrée, il ne voit pas où elle repart."
+    ],
+    "lien": [
+     "Une entreprise qui loue de la puissance de calcul pour ses IA ne voit ni d'où viennent les puces de son fournisseur, ni par quelles mains elles sont passées. Si ce fournisseur se retrouve sur une liste noire américaine, il ne peut plus acheter de matériel américain sans autorisation, et c'est tout le service qui devient fragile. Pour une direction des risques, la question rejoint l'évaluation des prestataires que DORA impose aux acteurs financiers et NIS2 aux secteurs essentiels.",
+     "Qui, dans une entreprise, sait sur quel matériel tourne le cloud qu'elle loue, et d'où il vient ?"
+    ],
+    "une_mini": {
+     "fait": "La justice de Singapour poursuit Megaspeed, société de cloud, pour le transfert illégal de serveurs équipés de puces Nvidia.",
+     "consequence": "Selon l'accusation, les fabricants ont vendu ces serveurs sur une fausse promesse de l'acheteur, et leur destination reste inconnue.",
+     "dependance": "Les puces d'IA se vendent sur la foi d'une déclaration : une fois le serveur livré, le fabricant ne voit pas sa revente."
+    },
+    "sources": [
+     {
+      "label": "Next : Liaison, espionnage et puces NVIDIA, la justice singapourienne poursuit Megaspeed, 29 décembre 2026",
+      "url": "https://next.ink/275867/liaison-espionnage-et-puces-nvidia-la-justice-singapourienne-poursuit-megaspeed/"
+     },
+     {
+      "label": "Clubic : Megaspeed risque plus de 320 millions de dollars d'amende à Singapour, 28 décembre 2026",
+      "url": "https://www.clubic.com/actualite-645973-megaspeed-inculpee-singapour-amende-576-serveurs-puces-nvidia.html"
+     },
+     {
+      "label": "Euronews : Singapore brings criminal charges against Megaspeed (en anglais), 28 décembre 2026",
+      "url": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid"
      }
     ],
-    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
-    "sujets": {
-     "sujets_repris_par_la_presse": [
-      {
-       "nom": "OpenAI",
-       "medias": [
-        "Le Monde Informatique",
-        "Les Numériques",
-        "Next",
-        "TechCrunch (IA)"
-       ],
-       "articles": [
-        {
-         "media": "Les Numériques",
-         "titre": "Créer une application sur iPhone devient un jeu d’enfant : OpenAI déploie les aperçus d’apps iOS dans ChatGPT",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/creer-une-application-sur-iphone-devient-un-jeu-d-enfant-openai-deploie-les-apercus-d-apps-ios-dans-chatgpt-n270125.html",
-         "date": "2026-12-29T10:26+00:00",
-         "resume": "OpenAI vient de franchir une nouvelle étape en permettant à ses utilisateurs de prototyper et tester des apps iOS directement sur leur iPhone ou leur iPad grâce à ChatGPT."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
-         "url": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode",
-         "date": "2026-12-29T09:18+00:00",
-         "resume": "OpenAI enrichit son agent de codage d'une fonction de prévisualisation interactive des applications pour iPhone et iPad. Les développeurs peuvent tester de nouvelles fonctionnalités sans configurer l'environnement de développement d'Apple, qui reste toutefois nécessaire à la compilation et à l'installation des applications natives."
-        },
-        {
-         "media": "Next",
-         "titre": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
-         "url": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/",
-         "date": "2026-12-29T09:13+00:00",
-         "resume": "Les clients OpenAI qui disposent d&#8217;un accès à Codex Cloud peuvent désormais générer en quelques commandes un prototype interactif d&#8217;application iPhone ou iPad, et d&#8217;en tester ou d&#8217;en modifier directement l&#8217;aperçu. L&#8217;environnement de développement d&#8217;Apple reste cependant requis pour compiler une véritable application. OpenAI a ajouté une fonction de prévisu"
-        },
-        {
-         "media": "TechCrunch (IA)",
-         "titre": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-         "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-         "date": "2026-12-28T20:33+00:00",
-         "resume": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
-        }
-       ]
-      },
-      {
-       "nom": "OS",
-       "medias": [
-        "Le Monde Informatique",
-        "Les Numériques",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "The Register",
-         "titre": "AI-free Haiku OS seeing lots of AI-related activity",
-         "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-         "date": "2026-12-29T19:58+00:00",
-         "resume": "Plus it has a whole new family of LLM-assisted forks"
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
-         "date": "2026-12-29T15:28+00:00",
-         "resume": "Après avoir désactivé un module d'inspection des postes de travail intégré à Claude Desktop, Anthropic reconnaît avoir mené une expérimentation similaire sur ses applications mobiles. Si les comptes Team et Enterprise sont exclus du test sur ordinateur, les utilisateurs de comptes personnels sur des équipements professionnels ont pu être concernés."
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "Créer une application sur iPhone devient un jeu d’enfant : OpenAI déploie les aperçus d’apps iOS dans ChatGPT",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/creer-une-application-sur-iphone-devient-un-jeu-d-enfant-openai-deploie-les-apercus-d-apps-ios-dans-chatgpt-n270125.html",
-         "date": "2026-12-29T10:26+00:00",
-         "resume": "OpenAI vient de franchir une nouvelle étape en permettant à ses utilisateurs de prototyper et tester des apps iOS directement sur leur iPhone ou leur iPad grâce à ChatGPT."
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "Claude : sur Android et iOS aussi Anthropic collectait des données utilisateurs sans prévenir",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/claude-sur-android-et-ios-aussi-anthropic-collectait-des-donnees-utilisateurs-sans-prevenir-n270123.html",
-         "date": "2026-12-29T09:53+00:00",
-         "resume": "Anthropic a pris la parole concernant la collecte de données à laquelle se prêtait Claude Desktop. Entre diverses explications, la société indique que les versions iOS et Android étaient aussi concernées."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
-         "url": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode",
-         "date": "2026-12-29T09:18+00:00",
-         "resume": "OpenAI enrichit son agent de codage d'une fonction de prévisualisation interactive des applications pour iPhone et iPad. Les développeurs peuvent tester de nouvelles fonctionnalités sans configurer l'environnement de développement d'Apple, qui reste toutefois nécessaire à la compilation et à l'installation des applications natives."
-        }
-       ]
-      },
-      {
-       "nom": "Phone",
-       "medias": [
-        "Clubic",
-        "Les Numériques",
-        "Next"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "L'iPhone 18e pourrait enfin profiter de cette fonction de l'iPhone 16 Pro",
-         "url": "https://www.clubic.com/actualite-646093-l-iphone-18e-pourrait-enfin-profiter-de-cette-fonction-de-l-iphone-16-pro.html",
-         "date": "2026-12-29T13:37+00:00",
-         "resume": "L'iPhone 18e se doterait enfin d'une fonctionnalité disponible depuis l'iPhone 16 sur les versions classiques et Pro, bien pratique pour les amateurs de photo sur smartphone."
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "Créer une application sur iPhone devient un jeu d’enfant : OpenAI déploie les aperçus d’apps iOS dans ChatGPT",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/creer-une-application-sur-iphone-devient-un-jeu-d-enfant-openai-deploie-les-apercus-d-apps-ios-dans-chatgpt-n270125.html",
-         "date": "2026-12-29T10:26+00:00",
-         "resume": "OpenAI vient de franchir une nouvelle étape en permettant à ses utilisateurs de prototyper et tester des apps iOS directement sur leur iPhone ou leur iPad grâce à ChatGPT."
-        },
-        {
-         "media": "Next",
-         "titre": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
-         "url": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/",
-         "date": "2026-12-29T09:13+00:00",
-         "resume": "Les clients OpenAI qui disposent d&#8217;un accès à Codex Cloud peuvent désormais générer en quelques commandes un prototype interactif d&#8217;application iPhone ou iPad, et d&#8217;en tester ou d&#8217;en modifier directement l&#8217;aperçu. L&#8217;environnement de développement d&#8217;Apple reste cependant requis pour compiler une véritable application. OpenAI a ajouté une fonction de prévisu"
-        },
-        {
-         "media": "Clubic",
-         "titre": "iPhone Duo 2 : un appareil photo façon iPhone 18 Pro au programme",
-         "url": "https://www.clubic.com/actualite-645994-iphone-duo-2-un-appareil-photo-facon-iphone-18-pro-au-programme.html",
-         "date": "2026-12-28T16:31+00:00",
-         "resume": "Apple prépare déjà la seconde génération de son smartphone pliable, l'iPhone Duo 2. Et pour cette édition, le géant américain devrait programmer un téléphone bénéficiant du meilleur de la photo."
-        }
-       ]
-      },
-      {
-       "nom": "Bercy",
-       "medias": [
-        "Le Monde Informatique",
-        "Next",
-        "Pixels (Le Monde)"
-       ],
-       "articles": [
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
-         "date": "2026-12-29T14:56+00:00",
-         "resume": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage d'une plateforme documentaire externe."
-        },
-        {
-         "media": "Next",
-         "titre": "☕️ Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral",
-         "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/",
-         "date": "2026-12-28T20:28+00:00",
-         "resume": "Arrêtez nous si vous avez déjà lu ou entendu ça quelque part : le ministère de l&#8217;Économie a de nouveau été la cible d&#8217;une intrusion qui a débouché sur un vol de données, rapporte l&#8217;AFP (via Le Monde). Bercy a révélé ce lundi 28 décembre qu&#8217;une attaque avait été perpétrée dans la nuit du 23 [&#8230;]"
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
-         "date": "2026-12-28T20:04+00:00",
-         "resume": "L’accès au site « cadastre.gouv.fr » est interrompu par les services du ministère depuis le 24 décembre. L’ampleur des informations dérobées et le nombre de personnes concernées sont toujours en cours d’analyse."
-        }
-       ]
-      },
-      {
-       "nom": "Carbon",
-       "medias": [
-        "Clubic",
-        "Next",
-        "Numerama"
-       ],
-       "articles": [
-        {
-         "media": "Numerama",
-         "titre": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
-         "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
-         "date": "2026-12-29T15:29+00:00",
-         "resume": "Un attaquant est entré dans un environnement de test de Google en exploitant une faille liée à l'identifiant d'un employé. L'entreprise assure que les données de ses clients n'ont pas été touchées, mais reste vague sur ce qui a été copié."
-        },
-        {
-         "media": "Next",
-         "titre": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
-         "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-         "date": "2026-12-29T15:25+00:00",
-         "resume": "Google a annoncé ce mardi 29 décembre avoir subi une intrusion dans un environnement de test cloud hébergeant des modèles Gemini, les 24 et 25 décembre dernier. Selon l&#8217;entreprise, « l&#8217;attaquant a exploité une faille liée aux identifiants d&#8217;un employé pour se procurer des copies du code de deux modèles d&#8217;IA largement diffusés : Gemini [&#8230;]"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Google annonce le vol de code de Gemini 4 Hydrogen et Gemini 4 Carbon après une cyberattaque",
-         "url": "https://www.clubic.com/actualite-646108-google-vol-code-gemini-4-hydrogen-carbon-cyberattaque-noel.html",
-         "date": "2026-12-29T15:13+00:00",
-         "resume": "Un pirate a copié du code de Gemini 4 Hydrogen et de Gemini 4 Carbon les 24 et 25 décembre, dans un environnement de test de Google. La firme n'a relevé aucun signe d'accès non autorisé aux données de ses utilisateurs, et vous pouvez continuer à vous servir de Gemini."
-        }
-       ]
-      },
-      {
-       "nom": "Grand",
-       "medias": [
-        "Hacker News",
-        "Pixels (Le Monde)",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Hacker News",
-         "titre": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-         "url": "https://github.com/constantterm/gln",
-         "date": "2026-12-29T11:58+00:00",
-         "resume": "https://www.scientificamerican.com/article/was-maths-grand-u... Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 303 # Comments: 207"
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Cyberattaque contre le Grand Orient de France : un homme de 22 ans jugé le 8 janvier",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/29/cyberattaque-contre-le-grand-orient-de-france-un-homme-de-22-ans-juge-le-8-janvier_6826236_4408996.html",
-         "date": "2026-12-29T10:36+00:00",
-         "resume": "Les investigations menées par la DGSI ont par ailleurs montré que le jeune homme était aussi lié à deux attaques informatiques au préjudice du centre hospitalier de Perpignan et du lycée Jeanne-Delanoue de Cholet."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Un homme de 22 ans, soupçonné d'avoir mené une cyberattaque contre le Grand Orient de France, sera jugé le 8 janvier",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/un-homme-de-22-ans-soupconne-d-avoir-mene-une-cyberattaque-contre-le-grand-orient-de-france-sera-juge-le-8-janvier_8347370.html",
-         "date": "2026-12-28T17:09+00:00",
-         "resume": "Le mis en cause se présentait comme le chef d'un \"groupe d'hacktivistes pro-palestinien et pro-iranien\", selon le parquet de Paris. L'obédience maçonnique assure que les données volées ne sont pas sensibles."
-        }
-       ]
-      },
-      {
-       "nom": "PlayStation",
-       "medias": [
-        "Hacker News",
-        "Next",
-        "Numerama"
-       ],
-       "articles": [
-        {
-         "media": "Numerama",
-         "titre": "PlayStation s'autorise à entraîner des IA avec vos données : comment vous y opposer",
-         "url": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html",
-         "date": "2026-12-29T16:00+00:00",
-         "resume": "Sony a attendu la période de Noël pour prévenir les joueurs que sa charte de confidentialité avait changé. Elle l'autorise désormais à utiliser leurs données personnelles pour entraîner des modèles d'intelligence artificielle. Aucun réglage ne permet de refuser, mais le RGPD offre un recours aux joueurs européens."
-        },
-        {
-         "media": "Hacker News",
-         "titre": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-         "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-         "date": "2026-12-29T11:37+00:00",
-         "resume": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 701 # Comments: 403"
-        },
-        {
-         "media": "Next",
-         "titre": "Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony",
-         "url": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
-         "date": "2026-12-29T07:07+00:00",
-         "resume": "Les joueurs PlayStation viennent d’apprendre, avec trois mois de retard, que Sony se réserve désormais le droit d’utiliser leurs données personnelles pour entraîner des modèles d&#8217;IA. Les joueurs PlayStation un peu curieux ont pu se plonger dans la charte de confidentialité de la plateforme, qui vient de les prévenir par courriel des changements apportés au [&#8230;]"
-        }
-       ]
-      }
-     ],
-     "deja_en_ligne": [
-      "Un identifiant d'employé a suffi pour <mark>voler du code de deux IA</mark> de Google",
-      "Cadastre : déjà mis en demeure, le fisc <mark>se fait encore voler</mark>",
-      "L'appli Claude pouvait inspecter <mark>136 détails</mark> des PC sans prévenir",
-      "Google <mark>ferme Gemini</mark> aux attaques contre le chiffrement",
-      "Par crainte des pirates, des banques <mark>éteignent elles-mêmes</mark> leurs services",
-      "Intrusion chez Mistral : des clients prévenus <mark>50 jours après</mark>",
-      "Des pirates menacent de publier <mark>991 Go</mark> d'un grand cabinet d'avocats",
-      "Pour une trentaine de dollars, des pirates <mark>lancent l'IA contre la finance</mark>",
-      "Un sous-traitant de La Poste piraté <mark>fait fuiter l'aéroport de Nice</mark>",
-      "Cyberattaque : Suez éteint d'un coup <mark>24 sites de services d'eau</mark>",
-      "Pas de veto de Trump : la loi sur les puces <mark>rattrape l'Europe</mark>",
-      "Fuite des amendes : l'État pointe <mark>un prestataire</mark> du paiement en ligne",
-      "Alerte de l'Anssi : l'Intérieur <mark>coupe la gestion</mark> de ses mobiles de service",
-      "Chez Anthropic, <mark>des centaines de fausses attaques</mark> ont échappé aux humains",
-      "Fondu dans Cohere, Aleph Alpha <mark>ne dit rien</mark> du sort de ses modèles"
-     ]
+    "a_verifier": [],
+    "dessous": {
+     "voit": "Singapour poursuit une société de cloud pour des serveurs à puces Nvidia.",
+     "choc": "Tu crois les puces d'IA suivies à la trace. Selon l'accusation, une fausse promesse d'acheteur a suffi.",
+     "source": "Parquet de Singapour, via Clubic et Next",
+     "loupe": "tu crois ces puces suivies à la trace",
+     "objet": "puces"
     }
    },
-   "alertes_charte": [
-    "Le rédacteur signale 1 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer »."
-   ]
+   "fiche": {
+    "sujet": "Megaspeed inculpée à Singapour (28 décembre 2026) pour le transfert de serveurs à puces Nvidia H800",
+    "dependance": "Traçabilité du matériel d'IA chez les fournisseurs de cloud ; contrôle à l'exportation fondé sur la déclaration d'utilisateur final",
+    "mesures_de_la_sonde": "Non mesuré : sujet sans panne.",
+    "articles_de_presse": [
+     {
+      "media": "Next",
+      "url": "https://next.ink/275867/liaison-espionnage-et-puces-nvidia-la-justice-singapourienne-poursuit-megaspeed/"
+     },
+     {
+      "media": "Clubic",
+      "url": "https://www.clubic.com/actualite-645973-megaspeed-inculpee-singapour-amende-576-serveurs-puces-nvidia.html"
+     },
+     {
+      "media": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid"
+     }
+    ]
+   },
+   "alertes_charte": []
   },
   {
    "rubrique": "tous_connectes",
    "format": "a_chaud",
-   "auteur": "openai/gpt-oss-120b",
-   "image": "assets/photos/societe.jpg",
+   "auteur": "Claude (revue du matin)",
+   "theme": "jeux-video",
+   "image": "assets/photos/jeux-video.jpg",
    "article": {
-    "tag": "Société",
-    "title": "Noël 2026 : <mark>24 % des Millennials revendent leurs cadeaux</mark> ?",
-    "chapo": "Après le passage du Père Noël, une partie des présents ne restent pas sous le sapin. Environ 19 % des Français les revendent, un chiffre qui grimpe à 24 % chez les Millennials. La revente s’opère sur des plateformes comme Leboncoin et Vinted.",
+    "tag": "Jeux vidéo · Cybersécurité",
+    "title": "Virtual Regatta piraté : le vrai risque est <mark>hors du jeu</mark>",
+    "chapo": "Le jeu de voile en ligne Virtual Regatta, celui qui fait naviguer des internautes sur le parcours du Vendée Globe ou de la Route du Rhum, a prévenu mardi ses joueurs : un pirate a copié des données de leurs comptes. Le vrai risque n'est pas forcément dans le jeu. Il est partout où le même mot de passe sert encore.",
     "fait": [
-     "19 % des Français qui n’aiment pas leur cadeau de Noël le revendent, et ce taux atteint 24 % chez les Millennials.",
-     "Ces chiffres montrent que la revente est devenue un réflexe courant dès le lendemain des fêtes."
+     "Dans un courriel aux joueurs concernés, l'éditeur explique qu'une « personne extérieure » a exploité plusieurs failles de ses services et copié des données le dimanche qui a suivi Noël, puis dans la nuit. Pour tous les comptes touchés : l'adresse e-mail, le pseudo, le pays, l'historique d'achats et le mot de passe sous une forme brouillée. Pour une partie des joueurs, aussi le nom, la date de naissance, le téléphone, l'adresse postale et des messages privés de l'ancien forum.",
+     "Aucun numéro complet de carte bancaire n'a été trouvé dans les données, selon l'éditeur, qui a prévenu la CNIL. Le nombre de joueurs touchés n'est pas connu. Le jeu revendique plus d'un million de joueurs par an."
     ],
     "consequence": [
-     "Chaque revente laisse des traces numériques : comptes, photos, descriptions et coordonnées restent en ligne.",
-     "Ces données peuvent être exploitées par les plateformes ou des tiers, renforçant notre dépendance aux services de revente."
+     "Les mots de passe étaient « hachés », c'est-à-dire transformés pour ne pas être lisibles tels quels. L'éditeur reconnaît pourtant que certains pourraient être retrouvés, et que des mots de passe temporaires créés par ses services étaient, eux, lisibles en clair. Ils ont été annulés, et les comptes concernés réinitialisés.",
+     "L'éditeur demande donc de changer aussi l'ancien mot de passe partout où il servait, en commençant par la messagerie. Avec une adresse e-mail et un historique d'achats, un faux message « de Virtual Regatta » devient très crédible."
     ],
     "lien": [
-     "La facilité de revendre un cadeau masque un échange de données personnelles souvent oublié.",
-     "Et vous, avez‑vous déjà revendu un présent en ligne, en laissant vos informations derrière vous ?"
+     "Un compte créé pour suivre une course garde notre adresse, nos achats, parfois nos vieux messages privés. Et si son mot de passe est le même que celui de la boîte mail, la fuite d'un jeu de voile ouvre la porte de tout le reste : la messagerie sert à réinitialiser presque tous les autres comptes.",
+     "Et vous, le mot de passe de votre vieux compte de jeu, il ouvre quoi d'autre ?"
     ],
     "une_mini": {
-     "fait": "19 % des Français revendent un cadeau qui ne leur plaît pas.",
-     "consequence": "Les plateformes gardent les données liées à chaque revente.",
-     "dependance": "Nos achats de Noël dépendent de services en ligne qui collectent nos infos."
+     "fait": "Virtual Regatta, le jeu de voile en ligne, a prévenu ses joueurs qu'un pirate avait copié des données de leurs comptes.",
+     "consequence": "Les e-mails, pseudos, achats et mots de passe brouillés ont été copiés, et l'éditeur admet que certains pourraient être retrouvés.",
+     "dependance": "Un mot de passe réutilisé transforme la fuite d'un jeu en porte d'entrée vers la messagerie."
     },
     "sources": [
      {
-      "label": "20 Minutes – Consommation",
-      "url": "https://www.20minutes.fr/consommation/4272551-20261229-noel-2026-voici-cadeaux-revendent-plus-leboncoin-vinted-derniers-jours"
+      "label": "Cyberattaque.org : Virtual Regatta, le jeu officiel du Vendée Globe confirme une cyberattaque, 29 décembre 2026",
+      "url": "https://www.cyberattaque.org/virtual-regatta-le-jeu-officiel-du-vendee-globe-confirme-une-cyberattaque/"
+     },
+     {
+      "label": "Ouest-France : Virtual Regatta victime d'une cyberattaque, plusieurs données de joueurs dérobées, 29 décembre 2026",
+      "url": "https://www.ouest-france.fr/sport/voile/virtual-regatta/virtual-regatta-le-jeu-de-simulation-de-courses-au-large-de-voile-victime-dune-cyberattaque-plusieurs-donnees-de-joueurs-derobees-7a227c84-03a7-11f2-a857-f1736a6d7287"
+     },
+     {
+      "label": "Sport Business Club : Virtual Regatta victime d'une cyberattaque, 29 décembre 2026",
+      "url": "https://www.sportbusiness.club/virtual-regatta-victime-dune-cyberattaque/"
      }
     ],
-    "a_verifier": [
-     "Confirmer la date exacte de publication de l’article (29 /12 /2026)."
+    "a_verifier": [],
+    "sujet": "Piratage du jeu Virtual Regatta : données de joueurs copiées les 27 et 28 décembre 2026, annoncé le 29",
+    "categorie": "jeux-video",
+    "reflexes_intro": "Trois gestes pour que la fuite d'un jeu ne devienne pas celle de votre messagerie.",
+    "reflexes": [
+     "Changez le mot de passe du jeu depuis l'écran de connexion de l'appli, jamais par un lien reçu par e-mail.",
+     "Changez l'ancien mot de passe partout où il servait, messagerie d'abord, et gardez-en un différent par service (un gestionnaire de mots de passe aide).",
+     "Activez la double vérification sur votre messagerie, et méfiez-vous d'un message qui cite vos achats dans le jeu."
     ],
     "dessous": {
-     "voit": "19 % des Français revendent leurs cadeaux de Noël.",
-     "choc": "Tu gardes le cadeau, mais tu le vends ; tes données restent en ligne.",
-     "source": "20 Minutes",
-     "loupe": "ton cadeau revendu, tes données restent là",
-     "objet": "données confiées"
-    },
-    "sujet": "Revente des cadeaux de Noël sur les plateformes en ligne",
-    "categorie": "societe",
-    "reflexes": [
-     "Supprimez les photos et descriptions du produit avant de le revendre.",
-     "Utilisez un compte dédié à la revente, sans lien avec vos comptes personnels.",
-     "Vérifiez les paramètres de confidentialité de la plateforme et désactivez le suivi public."
-    ],
-    "reflexes_intro": "Trois gestes simples pour protéger vos données quand vous revendez un cadeau."
-   },
-   "fiche": {
-    "sujet": "La revente des cadeaux de Noël sur les plateformes en ligne",
-    "technologie": "plates-formes de revente (Leboncoin, Vinted) et les comptes associés",
-    "preuve": "Noël 2026 : Voici les cadeaux qui se revendent le plus sur Leboncoin et Vinted ces derniers jours",
-    "et_vous": "Et vous, avez‑vous déjà revendu un cadeau en ligne, laissant vos données derrière vous ?",
-    "articles_de_presse": [
-     {
-      "titre": "Voici les cadeaux qui se revendent le plus sur Leboncoin et Vinted",
-      "media": "20 Minutes",
-      "url": "https://www.20minutes.fr/consommation/4272551-20261229-noel-2026-voici-cadeaux-revendent-plus-leboncoin-vinted-derniers-jours",
-      "etat": "lu",
-      "texte": "Une fois le Père Noël descendu du ciel, certains cadeaux déposés au pied du sapin repartent vers les cieux… de la revente. Ainsi, 19 % des Français qui reçoivent à Noël un présent qui ne leur plaît pas choisissent généralement de le revendre, une proportion qui atteint même 24 % chez les Millennials*. Les plateformes de revente en ligne, comme Vinted, ont observé un pic de revente dimanche dernier **. Mais que (re) trouve-t-on dans la hotte des revendeurs ?\nLeboncoin a publié lundi son top 5 des produits les plus mis en vente après ce Noël - entre le 25 décembre minuit et le 28 décembre -. Au rayon « Jeux et jouets », ce sont les figurines type Playmobil qui arrivent en tête, devançant les jeux de société, puis les jeux de construction type Lego. Les voitures/circuits et les jouets d’éveil complètent ce classement. Chez Vinted, on observe une progression du nombre de reventes de figurines, mais aussi de cartes à collectionner.\nAutre rayon star de la revente, celui des livres, avec en tête les romans, suivis des BD et mangas et de la littérature jeunesse, détaille Leboncoin. Les produits high-tech ne sont pas en reste, avec les appareils photo, audio et vidéo dont les annonces s’affichent par milliers sur les plateformes. Le 25 décembre, la tech et les jeux vidéo figuraient même parmi les plus fortes progressions sur Vinted. Dans un communiqué, la plateforme complète la panoplie de la revente 2026 avec les « produits de beauté, pour le bain et les appareils de coiffure qui ont vu leur part dans les annonces augmenter de plus de 60 % par rapport à début décembre. »\nAu moment où la hotte des cadeaux boudés et revendus s’allège, le portefeuille, lui, se remplit. Une bonne affaire pour les acheteurs comme pour les revendeurs. Pour les figurines, compter 22 euros comme prix médian des annonces. « Si vous revendez un article encore emballé, regardez d’abord les annonces du même modèle dans le même état, explique Boris Mittermüller, directeur du marché biens de consommation chez Leboncoin. Un prix 20 à 30 % inférieur au neuf en magasin peut servir de point de départ, à ajuster selon les offres comparables. »\n« Si vous cherchez une bonne affaire, regardez les annonces qui viennent d’être publiées et comparez le prix total, livraison comprise. »\n« Cette année, j’ai revendu Twister, que nous avions déjà », témoigne Sophie, qui fait partie des « 1 Français sur 10 à avoir déjà mis en vente ou revendu un cadeau reçu à Noël ». « J’ai préféré opter pour la revente de ce jeu afin de ne pas froisser la personne qui me l’avait offert, et ainsi évité de garder un jeu en double », précise-t-elle. Côté porte-monnaie, cette adepte de la seconde main indique avoir revendu l’indémodable d’Hasbro - encore sous blister - au prix de 8 euros. « Il est affiché à 16,99 euros en magasin, assure la jeune femme. Mais il faut tenir compte des frais appliqués par les plateformes et les frais d’envoi, qui fait grimper la note à environ 12 euros pour l’acheteur. En achetant mon jeu, l’acheteur a fait une économie de 30 %. » Cet argent, Sophie va le réinvestir… sur Vinted, là où elle a revendu son offrande. « Mon fils voulait le jeu Momo, qui est sensiblement au même prix. »\nLeboncoin, qui a connu cette année la première grève de son histoire, indique que 50 % des Français ont déjà reçu au moins un cadeau de Noël qui ne lui plaisait pas. Alors pour mettre la (seconde) main sur un présent souhaité, ces derniers peuvent miser sur la période actuelle. Il y a un an, « le dimanche 4 janvier 2026, dernier jour des vacances scolaires, les transactions étaient en hausse de 123 % par rapport au 24 décembre 2025 », rappelle la plateforme. Entre ces deux dates, les prix baissent sensiblement car il faut bien vendre et faire de la place.\nAu rayon « Électronique », le prix médian des annonces publiées le 24 décembre 2025 était de 70 euros, puis à 50 euros le 4 janvier 2026. Soit une baisse de 30 %. « Si vous cherchez une bonne affaire, regardez les annonces qui viennent d’être publiées et comparez le prix total, livraison comprise », indique Boris Mittermüller.\nChez Vinted, on livre cinq conseils pour bien revendre ses cadeaux. Tout d’abord, soigner ses photos. « À la lumière du jour, sans flash, ni filtre. L’article entier sur la première photo, puis les détails et les étiquettes », développe la plateforme. Puis, il est utile de choisir un titre précis. « ''Mini-robe de soirée rose, neuve'' fonctionne mieux que \"Très jolie robe\". Dans la description, indiquez les mesures et les matières », poursuit notre interlocuteur. Être transparent sur l’état et faciliter l’achat sont des plus, tout comme fixer le bon prix. « Demander 60 à 80 % du prix d’origine pour un article neuf ou comme neuf, et 40 à 60 % pour un en très bon état », conclut Vinted. Se transformer en Père Noël, ça ne s’improvise pas.\n*Selon une étude YouGov pour Vinted réalisé en ligne du 5 au 14 octobre 2026 sur un échantillon de 2.026 Français.\n*Dimanche 27 décembre, les mises en ligne d’annonces sur Vinted sont repassées au-dessus du niveau d’un jour normal de décembre."
-     }
-    ],
-    "tendances": {
-     "tendances_wikipedia": [
-      {
-       "sujet": "Joseph Menconi",
-       "langue": "fr",
-       "rang_wikipedia": 1,
-       "page": "https://fr.wikipedia.org/wiki/Joseph_Menconi",
-       "titres_de_presse": [
-        {
-         "titre": "Joseph Menconi, figure du grand banditisme en Corse, a été abattu à Cannes",
-         "media": "Le Monde",
-         "url": "https://www.lemonde.fr/societe/article/2026/12/29/joseph-menconi-figure-du-grand-banditisme-en-corse-a-ete-abattu-a-cannes_6826289_3224.html"
-        },
-        {
-         "titre": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-         "media": "France 24",
-         "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes"
-        }
-       ]
-      },
-      {
-       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
-       "langue": "fr",
-       "rang_wikipedia": 2,
-       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Cuba",
-       "langue": "fr",
-       "rang_wikipedia": 3,
-       "page": "https://fr.wikipedia.org/wiki/Cuba",
-       "titres_de_presse": [
-        {
-         "titre": "Frappes américaines sur Cuba : à l'ONU, les Etats-Unis exhortés à s'abstenir de toute nouvelle attaque",
-         "media": "franceinfo",
-         "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-cuba-a-l-onu-les-etats-unis-sont-exhortes-a-s-abstenir-de-toute-nouvelle-attaque_8348966.html"
-        },
-        {
-         "titre": "De quels moyens militaires dispose réellement Cuba face aux frappes américaines ?",
-         "media": "franceinfo",
-         "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html"
-        }
-       ]
-      },
-      {
-       "sujet": "Fidel Castro",
-       "langue": "fr",
-       "rang_wikipedia": 5,
-       "page": "https://fr.wikipedia.org/wiki/Fidel_Castro",
-       "titres_de_presse": [
-        {
-         "titre": "Attaque contre Cuba : Qui est Alina Fernandez, fille de Fidel Castro et farouche opposante au régime ?",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/monde/etats-unis/4272576-20261229-attaque-contre-cuba-alina-fernandez-fille-fidel-castro-farouche-opposante-regime"
-        }
-       ]
-      },
-      {
-       "sujet": "Harry Potter (série télévisée)",
-       "langue": "fr",
-       "rang_wikipedia": 6,
-       "page": "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
-       "titres_de_presse": [
-        {
-         "titre": "La série \"Harry Potter à l'école des sorciers\" bat tous les records d'audience sur HBO Max",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/culture/series/la-serie-harry-potter-a-l-ecole-des-sorciers-bat-tous-les-records-d-audience-sur-hbo-max_8348552.html"
-        },
-        {
-         "titre": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
-         "media": "BBC News",
-         "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo"
-        }
-       ]
-      },
-      {
-       "sujet": "Les Éternels (film, 2021)",
-       "langue": "fr",
-       "rang_wikipedia": 7,
-       "page": "https://fr.wikipedia.org/wiki/Les_%C3%89ternels_%28film%2C_2021%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Che Guevara",
-       "langue": "fr",
-       "rang_wikipedia": 8,
-       "page": "https://fr.wikipedia.org/wiki/Che_Guevara",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Raúl Castro",
-       "langue": "fr",
-       "rang_wikipedia": 9,
-       "page": "https://fr.wikipedia.org/wiki/Ra%C3%BAl_Castro",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sur la route de Madison",
-       "langue": "fr",
-       "rang_wikipedia": 10,
-       "page": "https://fr.wikipedia.org/wiki/Sur_la_route_de_Madison",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "N'oubliez pas les paroles !",
-       "langue": "fr",
-       "rang_wikipedia": 11,
-       "page": "https://fr.wikipedia.org/wiki/N%27oubliez_pas_les_paroles_%21",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Miguel Díaz-Canel",
-       "langue": "fr",
-       "rang_wikipedia": 12,
-       "page": "https://fr.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-       "titres_de_presse": [
-        {
-         "titre": "Frappes à Cuba : qui est le dirigeant de l'île, Miguel Diaz-Canel ?",
-         "media": "France 24",
-         "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-qui-est-le-dirigeant-de-l-%C3%AEle-miguel-diaz-canel"
-        }
-       ]
-      },
-      {
-       "sujet": "Flow (film, 2024)",
-       "langue": "fr",
-       "rang_wikipedia": 13,
-       "page": "https://fr.wikipedia.org/wiki/Flow_%28film%2C_2024%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Elizabeth Holmes",
-       "langue": "fr",
-       "rang_wikipedia": 14,
-       "page": "https://fr.wikipedia.org/wiki/Elizabeth_Holmes",
-       "titres_de_presse": [
-        {
-         "titre": "\"You Can See Everything\" : le documentaire vertigineux de Nathan Fielder et Lance Oppenheim sur Elizabeth Holmes, ex-icône de la Silicon Valley",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/you-can-see-everything-le-documentaire-vertigineux-de-nathan-fielder-et-lance-oppenheim-sur-elizabeth-holmes-ex-icone-de-la-silicon-valley_8312970.html"
-        },
-        {
-         "titre": "Une série, un documentaire et maintenant un film... A-t-on encore des choses à apprendre sur Elizabeth Holmes ?",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/arts-stars/cinema/oscars/4271119-20261229-serie-documentaire-maintenant-film-encore-choses-apprendre-elizabeth-holmes"
-        }
-       ]
-      },
-      {
-       "sujet": "Meryl Streep",
-       "langue": "fr",
-       "rang_wikipedia": 15,
-       "page": "https://fr.wikipedia.org/wiki/Meryl_Streep",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Virginie Efira",
-       "langue": "fr",
-       "rang_wikipedia": 16,
-       "page": "https://fr.wikipedia.org/wiki/Virginie_Efira",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Le Vent de la plaine",
-       "langue": "fr",
-       "rang_wikipedia": 17,
-       "page": "https://fr.wikipedia.org/wiki/Le_Vent_de_la_plaine",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Les Nouvelles Mésaventures de Cliff Booth",
-       "langue": "fr",
-       "rang_wikipedia": 18,
-       "page": "https://fr.wikipedia.org/wiki/Les_Nouvelles_M%C3%A9saventures_de_Cliff_Booth",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "David Lisnard",
-       "langue": "fr",
-       "rang_wikipedia": 19,
-       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sarah Knafo",
-       "langue": "fr",
-       "rang_wikipedia": 20,
-       "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Filmographie de Clint Eastwood",
-       "langue": "fr",
-       "rang_wikipedia": 21,
-       "page": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Julie Fuchs",
-       "langue": "fr",
-       "rang_wikipedia": 22,
-       "page": "https://fr.wikipedia.org/wiki/Julie_Fuchs",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "XNXX",
-       "langue": "fr",
-       "rang_wikipedia": 23,
-       "page": "https://fr.wikipedia.org/wiki/XNXX",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Lorie Pester",
-       "langue": "fr",
-       "rang_wikipedia": 24,
-       "page": "https://fr.wikipedia.org/wiki/Lorie_Pester",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sylvain Durif",
-       "langue": "fr",
-       "rang_wikipedia": 25,
-       "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "JonBenét Ramsey",
-       "langue": "fr",
-       "rang_wikipedia": 26,
-       "page": "https://fr.wikipedia.org/wiki/JonBen%C3%A9t_Ramsey",
-       "titres_de_presse": []
-      }
-     ],
-     "presse_grand_public": [
-      {
-       "titre": "Frappes américaines sur Cuba : à l'ONU, les Etats-Unis exhortés à s'abstenir de toute nouvelle attaque",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-cuba-a-l-onu-les-etats-unis-sont-exhortes-a-s-abstenir-de-toute-nouvelle-attaque_8348966.html"
-      },
-      {
-       "titre": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html"
-      },
-      {
-       "titre": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/bunker-reservoirs-d-eau-groupes-electrogenes-les-travaux-dans-la-villa-de-sam-altman-alimentent-les-fantasmes-sur-une-apocalypse-liee-a-l-ia_8348612.html"
-      },
-      {
-       "titre": "En Israël, Benyamin Nétanyahou refuse de quitter la résidence officielle du Premier ministre, invoquant des travaux de sécurisation de sa maison privée",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/israel/en-israel-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-invoquant-des-travaux-de-securisation-de-sa-maison-privee_8348333.html"
-      },
-      {
-       "titre": "Les résolutions du Nouvel An marchent plus souvent qu'on ne le croit, selon une étude",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/les-resolutions-du-nouvel-an-marchent-plus-souvent-qu-on-ne-le-croit-selon-une-etude_8348936.html"
-      },
-      {
-       "titre": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html"
-      },
-      {
-       "titre": "Les images spectaculaires de la dernière éruption du volcan Kilauea à Hawaï",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/eruptions-volcaniques/les-images-spectaculaires-de-la-derniere-eruption-du-volcan-kilauea-a-hawai_8349110.html"
-      },
-      {
-       "titre": "L'économiste Paul Jorion, qui avait anticipé la crise de 2008, est mort",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html"
-      },
-      {
-       "titre": "Après la cyberattaque du cadastre, 35 millions de propriétaires potentiellement piratés, selon un site spécialisé",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html"
-      },
-      {
-       "titre": "Le navigateur Kevin Escoffier, condamné pour agressions sexuelles, renonce à faire appel",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-pour-agressions-sexuelles-renonce-a-faire-appel_8349056.html"
-      },
-      {
-       "titre": "\"On commençait à avoir très chaud\" : le témoignage des passagers du TGV Paris-Toulon retardé de 8 heures",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html"
-      },
-      {
-       "titre": "Deux astronautes ont réussi une réparation à l'extérieur de l'ISS après cinq heures d'intervention",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html"
-      },
-      {
-       "titre": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre, dans le cadre de la trêve du Nouvel An entre les deux pays",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html"
-      },
-      {
-       "titre": "Violences conjugales : au Royaume-Uni, un homme condamné à 11 ans de prison grâce à un geste discret d'appel à l'aide",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/violences-conjugales-au-royaume-uni-un-homme-condamne-a-11-ans-grace-a-un-geste-discret-d-appel-a-l-aide_8349023.html"
-      },
-      {
-       "titre": "Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html"
-      },
-      {
-       "titre": "Sébastien Lecornu souhaite que la question du logement soit au cœur de la campagne présidentielle",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html"
-      },
-      {
-       "titre": "Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/geckos-perroquets-felins-le-trafic-d-especes-sauvage-est-en-pleine-expansion_8348993.html"
-      },
-      {
-       "titre": "Deauville vote en faveur d'une taxe sur les résidences secondaires vides",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/immobilier/deauville-vote-en-faveur-d-une-taxe-sur-les-residences-secondaires-vides_8349098.html"
-      },
-      {
-       "titre": "Le décret qui modifie le cadre des conseils de discipline au lycée \"donne tout pouvoir\" aux représentants du ministère, dénonce un syndicat enseignant",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/education/le-decret-qui-modifie-le-cadre-des-conseils-de-discipline-au-lycee-donne-tout-pouvoir-aux-representants-du-ministere-denonce-un-syndicat-enseignant_8348876.html"
-      },
-      {
-       "titre": "La plateforme permettant l'information et le suivi des malades d'un Covid long voit enfin le jour",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/coronavirus/la-plateforme-permettant-l-information-et-le-suivi-des-malades-d-un-covid-long-voit-enfin-le-jour_8348915.html"
-      },
-      {
-       "titre": "Après la fermeture définitive du BHV, son président sera jugé en 2027 pour travail dissimulé",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html"
-      },
-      {
-       "titre": "De quels moyens militaires dispose réellement Cuba face aux frappes américaines ?",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html"
-      },
-      {
-       "titre": "Après les frappes américaines, Cuba tourne au ralenti",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html"
-      },
-      {
-       "titre": "\"Aucune guerre n'a libéré un pays et sa population\" : à New York, ces Américains désapprouvent les frappes à Cuba",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/reportage-aucune-guerre-n-a-libere-un-pays-et-sa-population-a-new-york-ces-americains-desapprouvent-les-frappes-a-cuba_8348222.html"
-      },
-      {
-       "titre": "Ce qu'il faut savoir de la \"doctrine Monroe\", un texte vieux de deux siècles exhumé par Donald Trump pour justifier sa politique étrangère",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/venezuela/attaque-americaine-sur-le-venezuela/la-doctrine-monroe-un-texte-vieux-de-deux-siecles-exhume-par-donald-trump-pour-justifier-sa-politique-etrangere_7719877.html"
-      }
-     ],
-     "ecartes_hors_ligne": 8,
-     "deja_en_ligne": [
-      "Ce n'est pas votre opérateur qui a fui, c'est son logisticien",
-      "Votre banque peut éteindre son appli sans être en panne",
-      "Gemini peut lire vos SMS, et ceux de vos amis",
-      "Sur Netflix, le nouveau Fincher n'est plus celui du cinéma",
-      "Sans bouton pour refuser, les joueurs PlayStation peuvent nourrir l'IA",
-      "Insistez un peu, et l'IA retire son conseil médical",
-      "Votre ancienne mutuelle peut encore exposer votre numéro de Sécu",
-      "Vos anciennes conversations Copilot ne suivront plus après le 31 décembre",
-      "Site des amendes coupé : le SMS qui vous relance est un piège",
-      "Filmer sans être vu : un juge interdit les lunettes de Meta aux Pays-Bas",
-      "Votre virement de Noël attendra lundi , sauf s'il est instantané",
-      "Peluche à IA sous le sapin : marchera-t-elle sans Internet ?",
-      "Une panne Xbox et vos jeux achetés refusent de démarrer",
-      "Face aux cyberattaques, la BCE conseille de garder du liquide chez soi",
-      "La poste belge piratée : des colis prêts mais sans étiquette",
-      "Une IA devine votre code de téléphone en filmant votre pouce",
-      "Carte Leclerc piratée : le vrai prix de vos réductions ?",
-      "Vus des millions de fois, certains jouets n'existent pas",
-      "1Password piégé par un faux recruteur sur LinkedIn",
-      "L'Europe veut couper le défilement infini de TikTok",
-      "Google promet une recherche sans IA aux écoles, et chez vous ?",
-      "Une IA aurait recollé quatre papiers déchiquetés en 20 minutes",
-      "Cdiscount a pu laisser filer votre mot de passe : sert-il ailleurs ?",
-      "Une prise de sang, et votre numéro de Sécu chez un prestataire piraté",
-      "Siri parle français, sauf aux Français",
-      "Des polices d'écriture pour piéger les IA, mais pas sans dégâts",
-      "Ministères du Travail et de la Santé piratés par la même porte",
-      "Obligés de parler à l'IA : près d'un tiers des questions pour rien",
-      "Pas de licenciements massifs, mais des annonces qui ne paraissent plus",
-      "Le doudou de Noël a une IA dans le ventre, et il écoute tout",
-      "On laisse l'IA comparer les prix, pas acheter à notre place",
-      "Tout le monde demande à l'IA, un sur cinq vérifie à chaque fois",
-      "Cyberattaque : le CHU de Guadeloupe passe en plan blanc",
-      "GTA VI sort aujourd'hui, mais sans disque dans la boîte",
-      "1 700 distributeurs disparus en 2025 : votre plan B tient-il ?",
-      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
-      "Une peluche affole la planète. Les robots achètent avant vous."
-     ],
-     "rendez_vous_du_calendrier": [
-      {
-       "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
-       "phase": "pendant",
-       "dates": "du 2026-12-25 au 2026-12-31",
-       "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
-       "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
-       "titres_de_presse": [
-        {
-         "titre": "Noël 2026 : Voici les cadeaux qui se revendent le plus sur Leboncoin et Vinted ces derniers jours",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/consommation/4272551-20261229-noel-2026-voici-cadeaux-revendent-plus-leboncoin-vinted-derniers-jours"
-        }
-       ],
-       "etudes_du_panier": []
-      },
-      {
-       "rendez_vous": "Minuit du Nouvel An : les réseaux mobiles à l'épreuve",
-       "phase": "avant",
-       "dans_jours": 1,
-       "dates": "du 2026-12-31 au 2027-01-02",
-       "angle": "Tout le monde envoie ses vœux à la même minute : ce que les opérateurs prévoient, et ce qui sature.",
-       "ou_chercher": "Communiqués des opérateurs (Orange, SFR, Bouygues Telecom, Free) sur le trafic du réveillon.",
-       "titres_de_presse": [],
-       "etudes_du_panier": []
-      }
-     ],
-     "themes_suivis_par_la_redaction": [
-      {
-       "theme": "IA et travail",
-       "articles": [
-        {
-         "titre": "AI’s gift to workers in 2027 could be more security holes to patch",
-         "media": "TechCrunch (IA)",
-         "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-         "date": "2026-12-28",
-         "langue": "anglais"
-        },
-        {
-         "titre": "Licenciements liés à l'IA en 2026 : les pays les plus touchés révélés",
-         "media": "Clubic",
-         "url": "https://www.clubic.com/actualite-645985-licenciements-lies-a-l-ia-en-2026-les-pays-les-plus-touches-reveles.html",
-         "date": "2026-12-28",
-         "langue": "français"
-        },
-        {
-         "titre": "Huit façons d’apprendre avec l’IA au travail",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
-         "date": "2026-12-23",
-         "langue": "français"
-        },
-        {
-         "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
-         "date": "2026-12-23",
-         "langue": "français"
-        },
-        {
-         "titre": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
-         "media": "Blog du Modérateur",
-         "url": "https://www.blogdumoderateur.com/comment-rester-a-niveau-metiers-digital-evoluent-sans-cesse/",
-         "date": "2026-12-23",
-         "langue": "français"
-        }
-       ]
-      },
-      {
-       "theme": "Données et géopolitique",
-       "articles": [
-        {
-         "titre": "Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
-         "media": "franceinfo",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html",
-         "date": "2026-12-29",
-         "langue": "français"
-        },
-        {
-         "titre": "Mark Zuckerberg, Sam Altman, Elon Musk… Les grands patrons de l'IA auditionnés par le Congrès américain le 9 février",
-         "media": "franceinfo",
-         "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/mark-zuckerberg-sam-altman-elon-musk-les-grands-patrons-de-l-ia-auditionnes-par-le-congres-americain-le-9-fevrier_8348843.html",
-         "date": "2026-12-29",
-         "langue": "français"
-        },
-        {
-         "titre": "La mémoire vive chinoise devient un peu plus fréquentable aux États-Unis",
-         "media": "Next",
-         "url": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/",
-         "date": "2026-12-29",
-         "langue": "français"
-        },
-        {
-         "titre": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300",
-         "date": "2026-12-29",
-         "langue": "français"
-        },
-        {
-         "titre": "Attaque de Cuba par les États-Unis : des soupçons de paris d’initiés sur Polymarket",
-         "media": "Next",
-         "url": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/",
-         "date": "2026-12-29",
-         "langue": "français"
-        },
-        {
-         "titre": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-         "media": "Hacker News",
-         "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-         "date": "2026-12-29",
-         "langue": "anglais"
-        }
-       ]
-      },
-      {
-       "theme": "L'IA fait tomber une protection",
-       "articles": [
-        {
-         "titre": "Can a word-guessing game keep AI under control?",
-         "media": "TechCrunch (IA)",
-         "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-         "date": "2026-12-28",
-         "langue": "anglais"
-        }
-       ]
-      }
-     ]
+     "voit": "Virtual Regatta prévient ses joueurs d'un piratage.",
+     "choc": "Tu jouais à la voile. Tes messages privés de l'ancien forum étaient encore gardés, et un pirate les a copiés.",
+     "source": "Virtual Regatta, via Cyberattaque.org",
+     "loupe": "tes vieux messages privés étaient gardés",
+     "objet": "bulle"
     }
    },
-   "alertes_charte": [
-    "Trop de chiffres dans le texte (4) : en garder 3 au plus, le détail va dans l'encadré Pro.",
-    "Le dessous : objet « données confiées » inconnu (liste : cles, prise, carte, sablier, bulle, interrupteur, badge, colis, manette, usine, oeil, fils, fils-robot, billets, pellicule, cable, vendu, peluche, maison, puces, loi) ; sans objet connu, pas de loupe.",
-    "Le rédacteur signale 1 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « numérique », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
-   ]
+   "fiche": {
+    "sujet": "Piratage de Virtual Regatta",
+    "technologie": "comptes de joueurs d'un jeu en ligne, mots de passe hachés",
+    "preuve": "Virtual Regatta : « une personne extérieure a exploité plusieurs failles dans nos services » (courriel aux joueurs, cité par Sport Business Club)",
+    "et_vous": "Le mot de passe de votre vieux compte de jeu ouvre-t-il aussi votre messagerie ?",
+    "articles_de_presse": [
+     {
+      "media": "Cyberattaque.org",
+      "url": "https://www.cyberattaque.org/virtual-regatta-le-jeu-officiel-du-vendee-globe-confirme-une-cyberattaque/"
+     },
+     {
+      "media": "Ouest-France",
+      "url": "https://www.ouest-france.fr/sport/voile/virtual-regatta/virtual-regatta-le-jeu-de-simulation-de-courses-au-large-de-voile-victime-dune-cyberattaque-plusieurs-donnees-de-joueurs-derobees-7a227c84-03a7-11f2-a857-f1736a6d7287"
+     },
+     {
+      "media": "Sport Business Club",
+      "url": "https://www.sportbusiness.club/virtual-regatta-victime-dune-cyberattaque/"
+     }
+    ]
+   },
+   "alertes_charte": []
   },
   {
    "rubrique": "detour",
@@ -1870,5 +1135,12 @@
     }
    ]
   }
- ]
+ ],
+ "revue_du_matin": {
+  "le": "2026-12-30",
+  "ecartes": [
+   "À la une du rédacteur (OpenAI et les aperçus d'apps iOS dans Codex) : lancement de produit, titre promotionnel (« révolutionne »), sujet déjà traité le 28.",
+   "Tous connectés du rédacteur (revente des cadeaux) : lien technologique non sourcé, chiffres d'un sondage sans méthode, objet de dessous inconnu."
+  ]
+ }
 }
