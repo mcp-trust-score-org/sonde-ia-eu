@@ -31,6 +31,21 @@ const OUTILS_CATS = { messages: "Messages et mails", ia: "Intelligence artificie
 const NOM_OUTIL = Object.fromEntries(OUTILS.map((o) => [o.id, o.nom]));
 let CONCERNE = {};   // iris/concerne.json : étiquettes posées ou corrigées à la main (passent devant publies.json)
 
+// La date de publication, en toutes lettres, sur la page de l'article (30/12/2026 : « je ne vois pas les dates »).
+function dateEnLettres(iso) {
+  const d = new Date(String(iso || "").slice(0, 10) + "T12:00:00");
+  if (isNaN(d)) return "";
+  const j = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"][d.getDay()];
+  const m = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"][d.getMonth()];
+  return `${j} ${d.getDate() === 1 ? "1er" : d.getDate()} ${m} ${d.getFullYear()}`;
+}
+// Article retiré (doublon) → l'article gardé : les anciens liens et notifications restent bons (publies.json, « redirections »).
+var REDIRECTIONS = {};
+function redirigerArticle() {
+  const id = (location.hash.match(/^#article-(.+)$/) || [])[1];
+  if (id && !ARTICLES[id] && REDIRECTIONS[id]) { location.replace("#article-" + REDIRECTIONS[id]); return true; }
+  return false;
+}
 const ARTICLES = {
   maj: {
     date: "2026-11-22",   // mise en ligne sur IRIS
@@ -404,7 +419,7 @@ function renderArticle(id) {
     <header class="art-head">
       <span class="flag ${a.tagClass || ""}">${a.tag}</span>${concerneHtml}
       <h1 class="display art-title">${a.title}</h1>
-      <p class="art-meta">L'essentiel en 2 min${a.audience === "public" ? " · Édition grand public" : ""}</p>
+      <p class="art-meta">${a.date ? `<time datetime="${a.date}">${dateEnLettres(a.date)}</time> · ` : ""}L'essentiel en 2 min${a.audience === "public" ? " · Édition grand public" : ""}</p>
       ${majHtml}
     </header>
     <div class="art-body art-court">
@@ -454,7 +469,7 @@ function renderArticle(id) {
       <span class="flag ${a.tagClass || ""}">${a.tag}</span>${concerneHtml}
       <h1 class="display art-title">${a.title}</h1>
       <p class="art-chapo">${a.chapo}</p>
-      <p class="art-meta">${a.time} de lecture${a.audience === "public" ? " · Édition grand public" : ""}${a.demo ? " · Article de démonstration" : ""}</p>
+      <p class="art-meta">${a.date ? `<time datetime="${a.date}">${dateEnLettres(a.date)}</time> · ` : ""}${a.time} de lecture${a.audience === "public" ? " · Édition grand public" : ""}${a.demo ? " · Article de démonstration" : ""}</p>
       ${majHtml}
     </header>
     ${visual}
@@ -951,6 +966,7 @@ function compterLecture(hash) {
 }
 
 function show(hash) {
+  if (hash.startsWith("article-") && redirigerArticle()) return;
   compterLecture(hash);
   let view = hash, tab = hash;
   if (hash.startsWith("article-") && renderArticle(hash.slice(8))) {
@@ -1597,7 +1613,7 @@ const FALLBACK = "Je réponds avec les mesures de la sonde Iris : pannes, avoirs
     titre.textContent = `${res.length} résultat${res.length > 1 ? "s" : ""}${quoi ? " · " + quoi : ""}`;
     liste.innerHTML = res.length ? res.slice(0, 100).map((x) => `<a class="cherche-res" href="${x.lien}"${x.externe ? ' target="_blank" rel="noopener"' : " data-close-chat"}>
         <span class="cherche-img" style="background-image:url('${x.img}')"></span>
-        <span><span class="cherche-etiquette">${htmlSur(x.etiquette)}</span><span class="cherche-res-titre">${htmlSur(x.titre)}</span></span></a>`).join("")
+        <span><span class="cherche-etiquette">${htmlSur(x.etiquette)}${/^\d{4}-\d{2}-\d{2}/.test(x.date) ? `<span class="cherche-date"> · ${etiquetteJour(x.date.slice(0, 10))}</span>` : ""}</span><span class="cherche-res-titre">${htmlSur(x.titre)}</span></span></a>`).join("")
       : `<p class="cherche-vide">Rien pour l'instant. <button type="button" data-tout-effacer>Tout voir</button></p>`;
     const sujet = (choix && choix.type === "fournisseur" && choix.nom) || (FOURNISSEURS.find((f) => plat(champ.value) && plat(f).startsWith(plat(champ.value))) || "");
     versDemander.innerHTML = sujet ? `Demander à Iris : « Comment va ${htmlSur(sujet)} ? » <span aria-hidden="true">★</span>` : `Demander à Iris avec ses mesures <span aria-hidden="true">★</span>`;
@@ -1682,7 +1698,7 @@ function une(a, grandPublic) {
         ${m.consequence ? `<li><span>La conséquence</span>${propre(m.consequence)}</li>` : ""}
         ${dernier ? `<li><span>${grandPublic ? "Et vous ?" : "La dépendance"}</span>${propre(dernier)}</li>` : ""}
       </ol>
-      <a href="#article-${a.id}" class="read">→ <u>${grandPublic ? "Lire l'histoire" : "Lire l'analyse"} (${a.time})</u></a>
+      <a href="#article-${a.id}" class="read">→ <u>${grandPublic ? "Lire l'histoire" : "Lire l'analyse"} (${a.time})</u></a>${a.date ? `<span class="une-quand">${etiquetteJour(a.date)}</span>` : ""}
     </div>
   </article>`;
 }
@@ -1749,6 +1765,7 @@ frais("publies.json")
   .then((pub) => {
     if (!pub) return;
     PUB = pub;
+    REDIRECTIONS = pub.redirections || {};
     const nettoyer = (x) => (Array.isArray(x) ? x.map(nettoyer) : typeof x === "string" ? propre(x) : x);
     [...(pub.une || []), ...(pub.tous_connectes || [])].forEach((a) => {
       if (!a || !a.id) return;
@@ -1756,6 +1773,7 @@ frais("publies.json")
       ["title", "chapo", "fait", "consequence", "lien", "reflexes"].forEach((k) => { if (n[k]) n[k] = nettoyer(n[k]); });
       ARTICLES[a.id] = n;
     });
+    redirigerArticle();
 
     // À la une : une seule page. Le dernier article publié devient le grand titre ; l'ancien grand
     // titre et les autres articles publiés passent en tête des cartes (comme Tous connectés).

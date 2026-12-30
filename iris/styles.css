@@ -2861,3 +2861,8 @@ html.oc-ouvert, html.oc-ouvert body { overflow: hidden; }
 .oc-go { display: block; width: 100%; border: 0; text-align: center; background: var(--yellow); color: #0A0A0A; border-radius: 999px; padding: 16px; font: 800 22px/1 var(--f-display); text-transform: uppercase; cursor: pointer; }
 .oc-revoir { display: block; margin: 16px auto 0; background: none; border: 0; color: var(--yellow); font: 600 15px var(--f-body); cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .oc-carte, .oc-tampon { transition: none; } }
+
+/* La date de publication (30/12/2026) */
+.art-meta time { color: inherit; }
+.une-quand { display: inline-block; margin-left: 12px; font-size: 14px; color: var(--muted); vertical-align: middle; }
+.cherche-date { color: var(--muted); font-weight: 700; }
