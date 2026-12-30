@@ -768,9 +768,9 @@ const NOMS_PAGES = { vies: "Tous connectés", detour: "Le Détour", plus: "Un sc
   indicateurs: "Indicateurs", rapports: "Rapports", talk: "Talk to my IRIS data", profil: "Mon compte",
   methode: "Comment on travaille", aide: "Aide & contact", mentions: "Mentions légales" };
 function poserFilAuto(view, hash) {
-  document.querySelectorAll(".fil-auto").forEach((f) => f.remove());
+  document.querySelectorAll(".fil-auto").forEach((f) => { if (!(view === "passe" && f.closest("#view-passe"))) f.remove(); });
   const nom = NOMS_PAGES[view];
-  if (!nom || (view === "passe" && hash.startsWith("passe-"))) return;   // un épisode a son propre fil
+  if (!nom || view === "passe") return;   // la page des histoires pose sa pastille elle-même (liste ou épisode)
   const v = document.querySelector(`.view[data-view="${view}"]`);
   if (v) v.insertAdjacentHTML("afterbegin", `<nav class="fil-ariane fil-auto" aria-label="Fil d'Ariane"><a href="#une">← À la une</a><span>›</span>${nom}</nav>`);
 }
@@ -2111,7 +2111,6 @@ function paTrier(liste) {
 function paEpisode(ep) {
   const para = (l) => (l || []).map((t) => `<p>${echap(t)}</p>`).join("");
   return `<div class="pa-episode">
-    <nav class="pa-fil fil-ariane"><a href="#passe">← Une histoire à écouter</a><span>›</span>Épisode ${echap(ep.numero)}</nav>
     <section class="pa-une pa-une-episode">
       <div class="pa-une-img">${paVisuel(ep, "pa-une-visuel")}</div>
       <div class="pa-une-milieu">
@@ -2143,7 +2142,15 @@ function passeAfficher(id) {
   if (!boite) return;
   const eps = PASSE.episodes || [];
   const ep = id && eps.find((x) => x.id === id && x.statut === "publie");
-  if (ep) { boite.innerHTML = paEpisode(ep); poserFil("#passe-" + ep.id, boite); window.scrollTo(0, 0); return; }
+  // 30/12/2026 : comme un article, l'épisode s'ouvre sur la pastille « ← Une histoire à écouter › Épisode N »,
+  // en haut de page, et sans le bandeau de présentation de la rubrique.
+  const vue = document.getElementById("view-passe");
+  if (vue) { vue.classList.toggle("pa-mode-episode", !!ep); vue.querySelectorAll(".fil-auto").forEach((f) => f.remove()); }
+  if (ep) {
+    vue && vue.insertAdjacentHTML("afterbegin", `<nav class="fil-ariane fil-auto" aria-label="Fil d'Ariane"><a href="#passe">← Une histoire à écouter</a><span>›</span>Épisode ${echap(ep.numero)}</nav>`);
+    boite.innerHTML = paEpisode(ep); poserFil("#passe-" + ep.id, boite); window.scrollTo(0, 0); return;
+  }
+  vue && vue.insertAdjacentHTML("afterbegin", `<nav class="fil-ariane fil-auto" aria-label="Fil d'Ariane"><a href="#une">← À la une</a><span>›</span>Une histoire à écouter</nav>`);
   // La une ne dépend pas du tri choisi : c'est toujours le dernier épisode publié.
   const triAvant = PASSE_TRI; PASSE_TRI = "recent";
   const une = paTrier(eps)[0];
