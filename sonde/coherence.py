@@ -13,7 +13,7 @@ from __future__ import annotations
 import json
 import re
 import unicodedata
-from datetime import date
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
@@ -103,6 +103,44 @@ def doublon(titre: str, en_ligne: list[dict], sauf_id: str | None = None) -> str
         if len(communs) >= 2:
             deja = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x["titre"])).strip()
             return f"Doublon : ce sujet est déjà en ligne dans la rubrique (« {deja[:90]} »)."
+    return None
+
+
+def _url_nette(u: str) -> str:
+    u = re.sub(r"^https?://(www\.)?", "", str(u or "").strip().lower())
+    return re.sub(r"[?#].*$", "", u).rstrip("/")
+
+
+NOMS_RUBRIQUES = {"une": "À la une", "tous_connectes": "Tous connectés"}
+
+
+def meme_histoire(article: dict, publies: dict, jours: int = 7) -> str | None:
+    """Une histoire, un seul article (décision d'Emmanuelle du 30 décembre 2026, après les deux articles du 28 décembre
+    sur les banques qui coupent leurs services, l'un À la une, l'autre dans Tous connectés). L'article reprend-il les
+    mêmes sources qu'un article déjà publié, dans l'une ou l'autre rubrique, ces 7 derniers jours ? Même histoire si au
+    moins deux sources sont communes et qu'elles font au moins la moitié de ses sources."""
+    a_moi = {_url_nette(s.get("url")) for s in article.get("sources") or [] if s.get("url")}
+    if len(a_moi) < 2:
+        return None
+    try:
+        jour = datetime.fromisoformat(str(article.get("date"))).date()
+    except ValueError:
+        return None
+    for rub in ("une", "tous_connectes"):
+        for x in publies.get(rub) or []:
+            if x.get("id") == article.get("id"):
+                continue
+            try:
+                d = datetime.fromisoformat(str(x.get("date"))).date()
+            except ValueError:
+                continue
+            if not timedelta(0) <= jour - d <= timedelta(days=jours):
+                continue
+            communes = a_moi & {_url_nette(s.get("url")) for s in x.get("sources") or [] if s.get("url")}
+            if len(communes) >= 2 and 2 * len(communes) >= len(a_moi):
+                titre = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x.get("title") or "")).strip()
+                return (f"Même histoire qu'un article déjà publié dans {NOMS_RUBRIQUES[rub]} le {d.strftime('%d/%m')} "
+                        f"(« {titre[:90]} », {len(communes)} sources en commun) : une histoire, un seul article.")
     return None
 
 

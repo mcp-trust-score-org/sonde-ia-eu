@@ -31,7 +31,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from .themes import etiquette_avec_theme, theme_de
-from .coherence import doublon, titre_perime, titres_en_ligne
+from .coherence import doublon, meme_histoire, titre_perime, titres_en_ligne
 from .flux import ecrire_flux
 from .dessous import pour_le_site as dessous_pour_le_site
 from .concerne import nettoyer as concerne_nettoyer
@@ -246,6 +246,10 @@ def publier(racine: Path, rubrique: str, date: str | None = None, numero: int = 
                         or doublon(article["title"], titres_en_ligne(racine, rub), sauf_id=article["id"]))
             if probleme:
                 raise RefusPublication(probleme + " Corrigez le brouillon, ou cochez « forcer ».")
+            chemin_pub = racine / "iris" / "publies.json"
+            deja = meme_histoire(article, json.loads(chemin_pub.read_text(encoding="utf-8"))) if chemin_pub.exists() else None
+            if deja:
+                raise RefusPublication(deja + " Écartez ce brouillon, ou cochez « forcer » si l'angle est vraiment différent.")
 
     sortie = racine / "iris" / "publies.json"
     publies = json.loads(sortie.read_text(encoding="utf-8")) if sortie.exists() else {"une": [], "tous_connectes": [], "detour": []}
