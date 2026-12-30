@@ -756,9 +756,23 @@ function show(hash) {
   });
   const t = document.querySelector(`.tabs a[data-view="${tab}"]`);
   if (t && window.matchMedia("(max-width: 1099px)").matches) t.scrollIntoView({ block: "nearest", inline: "center" });
+  poserFilAuto(view, hash);
   window.scrollTo(0, 0);
   if (hash.startsWith("detour-")) allerALaSelection();
   if (tab === "fournisseurs") mcOnglet(hash === "ligue" ? "lg" : "cf");
+}
+// 30/12/2026 : la même façon de revenir en arrière sur toutes les pages (choix d'Emmanuelle) : la pastille
+// « ← À la une › <la page> ». Les articles, scénarios, épisodes et le bilan ont déjà la leur (avec leur rubrique).
+const NOMS_PAGES = { vies: "Tous connectés", detour: "Le Détour", plus: "Un scénario à explorer", passe: "Une histoire à écouter",
+  fournisseurs: "Le Mercato de l'IA", comparateur: "Sur qui compter ?", meteo: "Ma Météo", alertes: "Alertes",
+  indicateurs: "Indicateurs", rapports: "Rapports", talk: "Talk to my IRIS data", profil: "Mon compte",
+  methode: "Comment on travaille", aide: "Aide & contact", mentions: "Mentions légales" };
+function poserFilAuto(view, hash) {
+  document.querySelectorAll(".fil-auto").forEach((f) => f.remove());
+  const nom = NOMS_PAGES[view];
+  if (!nom || (view === "passe" && hash.startsWith("passe-"))) return;   // un épisode a son propre fil
+  const v = document.querySelector(`.view[data-view="${view}"]`);
+  if (v) v.insertAdjacentHTML("afterbegin", `<nav class="fil-ariane fil-auto" aria-label="Fil d'Ariane"><a href="#une">← À la une</a><span>›</span>${nom}</nav>`);
 }
 // Le Mercato de l'IA : deux onglets sur la même page crème (#fournisseurs et #ligue).
 function mcOnglet(o) {
@@ -1903,7 +1917,8 @@ function plusLecture(id) {
         ...(PLUS.a_venir || []).map((a) => `<div class="plus-mini pm-bientot"><div class="pm-img" style="background-image:url('${echap(a.image)}')"></div><div class="pm-corps"><b>${echap(a.question)}</b><span>Bientôt</span></div></div>`)].join("")}</div>`;
   } else if (id === "meteo" || id.startsWith("meteo-")) {
     const e = editions.find((x) => "meteo-" + x.id === id) || editions[0];
-    boite.innerHTML = e ? meteoComplete(e) : `<p class="muted">La première météo de la semaine arrive dimanche.</p>`;
+    boite.innerHTML = `<nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="#une">← À la une</a><span>›</span>Bilan de la semaine</nav>`
+      + (e ? meteoComplete(e) : `<p class="muted">La première météo de la semaine arrive dimanche.</p>`);
     if (e) poserFil("#plus-meteo-" + e.id, boite);
   } else {
     const a = (PLUS.et_si || []).find((x) => "etsi-" + x.id === id);
