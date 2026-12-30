@@ -12,6 +12,25 @@
    Chaque histoire suit la ligne éditoriale en trois temps :
    le fait inattendu → la conséquence technologique → la dépendance révélée,
    puis se termine par « Quel impact chez moi ? » qui renvoie vers Ma Météo. */
+// « Et toi, tu dépends de quoi ? » : les outils du lecteur (voir plus bas, après loupesUne).
+const OUTILS = [
+  { id: "whatsapp", nom: "WhatsApp", cat: "messages" },
+  { id: "gmail", nom: "Gmail", cat: "messages" },
+  { id: "outlook", nom: "Outlook", cat: "messages" },
+  { id: "chatgpt", nom: "ChatGPT", cat: "ia" },
+  { id: "gemini", nom: "Gemini", cat: "ia" },
+  { id: "copilot", nom: "Copilot", cat: "ia" },
+  { id: "banque", nom: "Ma banque", cat: "pratique" },
+  { id: "operateur", nom: "Mon opérateur", cat: "pratique" },
+  { id: "mutuelle", nom: "Ma mutuelle", cat: "pratique" },
+  { id: "impots", nom: "Les impôts", cat: "pratique" },
+  { id: "netflix", nom: "Netflix", cat: "loisirs" },
+  { id: "playstation", nom: "PlayStation", cat: "loisirs" },
+];
+const OUTILS_CATS = { messages: "Messages et mails", ia: "Intelligence artificielle", pratique: "Vie pratique", loisirs: "Loisirs" };
+const NOM_OUTIL = Object.fromEntries(OUTILS.map((o) => [o.id, o.nom]));
+let CONCERNE = {};   // iris/concerne.json : étiquettes posées ou corrigées à la main (passent devant publies.json)
+
 const ARTICLES = {
   maj: {
     date: "2026-11-22",   // mise en ligne sur IRIS
@@ -362,6 +381,9 @@ function renderArticle(id) {
         <p><span class="voit-k">Ce qu'on voit</span>${ds.voit}</p>
         <p class="voit-d"><span class="voit-k"><i aria-hidden="true"></i>Dessous${ds.etage ? " · " + ds.etage : ""}</span>${ds.dessous}${ds.source ? `<small class="voit-src">Source : ${ds.source}</small>` : ""}</p>
       </section>` : "";
+  // « Te concerne · … » : l'article touche un des outils choisis par le lecteur (cartes à glisser, plus bas).
+  const touches = outilsTouches(a);
+  const concerneHtml = touches.length ? `${pastilleConcerne(touches)}<p class="tc-pourquoi">Tu as indiqué utiliser ${touches.map((x) => NOM_OUTIL[x]).join(" et ")}. <a href="#profil">Modifier mes outils</a></p>` : "";
   const srcList = a.sources || (a.source ? [a.source] : []);
   const srcHtml = srcList.length ? `<div class="art-source"><b>${srcList.length > 1 ? "Sources" : "Source"}</b>${srcList.map((x) => `<a href="${x.url}" target="_blank" rel="noopener">${x.label} ↗</a>`).join("")}</div>` : "";
   const suivi = suiviFournisseurs(a);
@@ -380,7 +402,7 @@ function renderArticle(id) {
     el.innerHTML = `
     <div class="art-haut"><nav class="fil-ariane"><a href="${backTo[0]}" class="back">← ${backTo[1]}</a><span>›</span>L'article</nav>${bascule}</div>
     <header class="art-head">
-      <span class="flag ${a.tagClass || ""}">${a.tag}</span>
+      <span class="flag ${a.tagClass || ""}">${a.tag}</span>${concerneHtml}
       <h1 class="display art-title">${a.title}</h1>
       <p class="art-meta">L'essentiel en 2 min${a.audience === "public" ? " · Édition grand public" : ""}</p>
       ${majHtml}
@@ -429,7 +451,7 @@ function renderArticle(id) {
   el.innerHTML = `
     <div class="art-haut"><nav class="fil-ariane"><a href="${backTo[0]}" class="back">← ${backTo[1]}</a><span>›</span>L'article</nav>${bascule}</div>
     <header class="art-head">
-      <span class="flag ${a.tagClass || ""}">${a.tag}</span>
+      <span class="flag ${a.tagClass || ""}">${a.tag}</span>${concerneHtml}
       <h1 class="display art-title">${a.title}</h1>
       <p class="art-chapo">${a.chapo}</p>
       <p class="art-meta">${a.time} de lecture${a.audience === "public" ? " · Édition grand public" : ""}${a.demo ? " · Article de démonstration" : ""}</p>
@@ -567,6 +589,7 @@ function loupesUne() {
     if (deja) deja.remove();
     img.insertAdjacentHTML("afterend", `<span class="pc-dessous"><i aria-hidden="true"></i><span><b>Dessous</b> ${ds.loupe}</span></span>`);
   });
+  poserConcerne();   // « Te concerne · … » (plus bas)
 }
 if (typeof document !== "undefined") {
   frais("dessous.json").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
@@ -575,6 +598,202 @@ if (typeof document !== "undefined") {
     if (id && DESSOUS[id] && ARTICLES[id]) renderArticle(id);
     loupesUne();
   });
+}
+
+/* ---------- « Et toi, tu dépends de quoi ? » (30/12/2026) ----------
+   Le lecteur choisit une fois ses outils, carte par carte (à droite : oui, à gauche : non). Ses choix restent dans
+   ce navigateur (« iris-outils »). Les articles dont la liste « concerne » croise ses outils portent l'étiquette
+   « Te concerne · … ». Tout le monde voit toutes les news : rien n'est caché ni trié.
+   Même liste que sonde/concerne.py (SERVICES) : tests/test_concerne.py vérifie qu'elles sont identiques. */
+// OUTILS, OUTILS_CATS, NOM_OUTIL : en haut du fichier (avant ARTICLES), pour être prêts dès le premier affichage.
+function mesOutils() {   // null : jamais répondu ; [] : répondu « aucun »
+  try {
+    const l = JSON.parse(localStorage.getItem("iris-outils") || "null");
+    return Array.isArray(l) ? l.filter((x) => NOM_OUTIL[x]) : null;
+  } catch (e) { return null; }
+}
+function garderOutils(l) {
+  try { localStorage.setItem("iris-outils", JSON.stringify(l.filter((x) => NOM_OUTIL[x]))); } catch (e) { /* navigation privée */ }
+  if (typeof document !== "undefined") document.dispatchEvent(new CustomEvent("iris-outils"));
+}
+function outilsTouches(a, mes) {
+  const m = mes || mesOutils() || [];
+  if (!a) return [];
+  const l = Array.isArray(CONCERNE[a.id]) ? CONCERNE[a.id] : a.concerne;
+  return (l || []).filter((x) => m.includes(x));
+}
+function pastilleConcerne(ids, auto) {
+  if (!ids.length) return "";
+  return `<span class="tc-pill"${auto ? " data-auto" : ""}><i aria-hidden="true"></i>Te concerne · <b>${ids.slice(0, 2).map((x) => NOM_OUTIL[x]).join(", ")}</b></span>`;
+}
+function concerneSemaine(mes) {   // les articles des 7 derniers jours qui touchent ses outils, du plus récent au plus ancien
+  const limite = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  return Object.values(ARTICLES)
+    .filter((a) => a && a.id && !a.demo && (a.date || "") >= limite && outilsTouches(a, mes).length)
+    .sort((x, y) => String(y.date).localeCompare(String(x.date)));
+}
+function poserConcerne() {
+  if (typeof document === "undefined") return;
+  const mes = mesOutils();
+  document.querySelectorAll(".tc-pill[data-auto], .tc-compteur").forEach((n) => n.remove());
+  const idDe = (href) => (href || "").replace(/^#article-/, "");
+  if (mes && mes.length) {
+    document.querySelectorAll("a.photo-card").forEach((c) => {
+      const t = outilsTouches(ARTICLES[idDe(c.getAttribute("href"))], mes);
+      const tag = c.querySelector(".pc-body .pc-tag");
+      if (t.length && tag) tag.insertAdjacentHTML("beforebegin", pastilleConcerne(t, true));
+    });
+    document.querySelectorAll(".une-hero").forEach((h) => {
+      const lien = h.querySelector("a.read"), flag = h.querySelector(".une-hero-text > .flag");
+      const t = lien ? outilsTouches(ARTICLES[idDe(lien.getAttribute("href"))], mes) : [];
+      if (t.length && flag) flag.insertAdjacentHTML("afterend", pastilleConcerne(t, true));
+    });
+  }
+  // Le compteur, sous « L'essentiel en 2 min » (À la une, Tous connectés).
+  const liste = mes && mes.length ? concerneSemaine(mes) : [];
+  document.querySelectorAll("#view-une .caption, #view-vies .caption").forEach((cap) => {
+    let html;
+    if (!mes) html = `<button type="button" class="tc-compteur tc-invite" data-outils-ouvrir><i aria-hidden="true"></i><span>Dis-nous ce que tu utilises : on te signalera les news qui te concernent.</span><b>Choisir →</b></button>`;
+    else if (!mes.length) return;
+    else if (!liste.length) html = `<div class="tc-compteur"><i aria-hidden="true"></i><span>Aucune news ne touche tes outils cette semaine.</span><a href="#profil">Mes outils</a></div>`;
+    else html = `<details class="tc-compteur tc-liste"><summary><i aria-hidden="true"></i><span><b>${liste.length} news</b> ${liste.length > 1 ? "te concernent" : "te concerne"} cette semaine</span><b class="tc-voir">Voir</b></summary>
+        <ul>${liste.map((a) => `<li><a href="#article-${a.id}"><span>${propre(a.title).replace(/<br\s*\/?>/g, " ").replace(/<\/?mark>/g, "")}</span><small>${outilsTouches(a, mes).map((x) => NOM_OUTIL[x]).join(", ")}</small></a></li>`).join("")}</ul>
+        <a class="tc-modifier" href="#profil">Modifier mes outils</a></details>`;
+    cap.insertAdjacentHTML("beforeend", html);
+  });
+}
+if (typeof document !== "undefined") {
+  frais("concerne.json").then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => {
+    CONCERNE = (d && d.articles) || {};
+    document.dispatchEvent(new CustomEvent("iris-outils"));
+  });
+}
+if (typeof document !== "undefined") document.addEventListener("iris-outils", () => {
+  poserConcerne();
+  const id = (location.hash.match(/^#article-(.+)$/) || [])[1];
+  if (id && ARTICLES[id]) renderArticle(id);
+});
+
+// Les cartes à glisser
+function ouvrirCartesOutils() {
+  if (typeof document === "undefined" || document.querySelector(".oc")) return;
+  const avant = mesOutils() || [];
+  const oui = [];
+  let i = 0;
+  const retour = document.activeElement;
+  const d = document.createElement("div");
+  d.className = "oc";
+  d.setAttribute("role", "dialog");
+  d.setAttribute("aria-modal", "true");
+  d.setAttribute("aria-labelledby", "oc-titre");
+  document.body.appendChild(d);
+  document.documentElement.classList.add("oc-ouvert");
+  const fermer = () => {
+    d.remove();
+    document.documentElement.classList.remove("oc-ouvert");
+    document.removeEventListener("keydown", clavier);
+    if (retour && retour.focus) retour.focus();
+  };
+  const carteHtml = (o, rang) => `<div class="oc-carte${rang ? " oc-d" + rang : ""}" data-id="${o.id}"${rang ? ' aria-hidden="true"' : ""}>
+      <span class="oc-soleil" aria-hidden="true"></span>
+      <span class="oc-tampon oc-oui" aria-hidden="true">Oui</span><span class="oc-tampon oc-non" aria-hidden="true">Non</span>
+      <span class="oc-cat oc-cat-${o.cat}">${OUTILS_CATS[o.cat]}</span>
+      <span class="oc-nom">${o.nom}</span><span class="oc-q">Tu l'utilises ?</span></div>`;
+  function rendre() {
+    if (i >= OUTILS.length) return fin();
+    const pile = OUTILS.slice(i, i + 3).map((o, k) => carteHtml(o, k)).reverse().join("");
+    d.innerHTML = `<div class="oc-haut"><span class="oc-logo">IRIS</span><button type="button" class="oc-tard" data-oc-tard>Plus tard</button></div>
+      <h2 class="oc-titre" id="oc-titre">Et toi, tu dépends<br><mark>de quoi&nbsp;?</mark></h2>
+      <p class="oc-aide">Glisse à droite si tu l'utilises, à gauche sinon.</p>
+      <div class="oc-barre" aria-hidden="true">${OUTILS.map((o, k) => `<i class="${k < i ? "ok" : ""}"></i>`).join("")}</div>
+      <p class="sr-only" aria-live="polite">Carte ${i + 1} sur ${OUTILS.length} : ${OUTILS[i].nom}.</p>
+      <div class="oc-pile">${pile}</div>
+      <div class="oc-boutons"><button type="button" class="oc-b oc-b-non" data-oc="non" aria-label="Non, je ne l'utilise pas">✕</button><button type="button" class="oc-b oc-b-oui" data-oc="oui" aria-label="Oui, je l'utilise">✓</button></div>
+      <div class="oc-legende" aria-hidden="true"><span>Non</span><span>Oui</span></div>`;
+    brancherGlisse(d.querySelector(".oc-carte:not([aria-hidden])"));
+  }
+  function decider(choix) {
+    const c = d.querySelector(".oc-carte:not([aria-hidden])");
+    if (!c || c.dataset.parti) return;
+    c.dataset.parti = "1";
+    if (choix === "oui") oui.push(OUTILS[i].id);
+    c.classList.add(choix === "oui" ? "va-oui" : "va-non");
+    c.style.transform = `translateX(${choix === "oui" ? 140 : -140}%) rotate(${choix === "oui" ? 18 : -18}deg)`;
+    setTimeout(() => { i += 1; rendre(); }, 230);
+  }
+  function brancherGlisse(c) {
+    if (!c) return;
+    let x0 = null, dx = 0;
+    c.addEventListener("pointerdown", (e) => { x0 = e.clientX; dx = 0; c.setPointerCapture(e.pointerId); c.classList.add("tient"); });
+    c.addEventListener("pointermove", (e) => {
+      if (x0 === null) return;
+      dx = e.clientX - x0;
+      c.style.transform = `translateX(${dx}px) rotate(${dx / 18}deg)`;
+      c.classList.toggle("va-oui", dx > 30);
+      c.classList.toggle("va-non", dx < -30);
+    });
+    const lacher = () => {
+      if (x0 === null) return;
+      x0 = null; c.classList.remove("tient");
+      if (Math.abs(dx) > 90) return decider(dx > 0 ? "oui" : "non");
+      c.style.transform = ""; c.classList.remove("va-oui", "va-non");
+    };
+    c.addEventListener("pointerup", lacher);
+    c.addEventListener("pointercancel", lacher);
+  }
+  function fin() {
+    garderOutils(oui);
+    d.innerHTML = `<div class="oc-haut"><span class="oc-logo">IRIS</span></div>
+      <div class="oc-fin">
+        <h2 class="oc-titre" id="oc-titre">${oui.length ? `C'est noté,<br><mark>${oui.length} outil${oui.length > 1 ? "s" : ""}</mark>` : "C'est noté"}</h2>
+        <p class="oc-texte">${oui.length ? "On te signalera les news qui les touchent. Tu recevras toujours toutes les news." : "Aucun outil choisi : tu recevras toutes les news, sans étiquette."}</p>
+        ${oui.length ? `<div class="oc-choix">${oui.map((x) => `<span>${NOM_OUTIL[x]}</span>`).join("")}</div>` : ""}
+        <p class="oc-aide">Tes choix restent dans ton téléphone. Tu peux les changer à tout moment dans Compte.</p>
+        <button type="button" class="oc-go" data-oc-fin>Voir mes news</button>
+        <button type="button" class="oc-revoir" data-oc-revoir>Revoir les cartes</button>
+      </div>`;
+    d.querySelector("[data-oc-fin]").focus();
+  }
+  function clavier(e) {
+    if (e.key === "Escape") { e.preventDefault(); plusTard(); }
+    else if (i < OUTILS.length && e.key === "ArrowRight") decider("oui");
+    else if (i < OUTILS.length && e.key === "ArrowLeft") decider("non");
+  }
+  function plusTard() {
+    if (i < OUTILS.length) {
+      try { localStorage.setItem("iris-outils-plus-tard", new Date().toISOString().slice(0, 10)); } catch (e) { /* rien */ }
+    }
+    fermer();
+  }
+  d.addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.oc) decider(b.dataset.oc);
+    else if (b.hasAttribute("data-oc-tard")) plusTard();
+    else if (b.hasAttribute("data-oc-fin")) fermer();
+    else if (b.hasAttribute("data-oc-revoir")) { oui.length = 0; i = 0; rendre(); d.querySelector("[data-oc=oui]").focus(); }
+  });
+  document.addEventListener("keydown", clavier);
+  rendre();
+  if (avant.length) d.querySelector(".oc-aide").textContent = `Tu avais choisi : ${avant.map((x) => NOM_OUTIL[x]).join(", ")}. Glisse à nouveau chaque carte.`;
+  d.querySelector("[data-oc=oui]").focus();
+}
+if (typeof document !== "undefined") {
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-outils-ouvrir]");
+    if (!b) return;
+    e.preventDefault();
+    ouvrirCartesOutils();
+  });
+  // Proposées une seule fois d'elles-mêmes : à la première visite d'À la une ou de Tous connectés,
+  // jamais par-dessus un article (une notification ouvre l'article, pas les cartes).
+  setTimeout(() => {
+    let tard = null;
+    try { tard = localStorage.getItem("iris-outils-plus-tard"); } catch (e) { return; }
+    if (mesOutils() !== null || tard || !/^(#(une|vies)?)?$/.test(location.hash)) return;
+    if (document.querySelector('[role="dialog"]:not([hidden]), dialog[open]')) return;
+    ouvrirCartesOutils();
+  }, 2500);
 }
 
 /* ---------- Même hauteur de une pour toutes les éditions ----------
@@ -3603,6 +3822,7 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
     const sujets = lire("iris-sujets", ["articles"]);
     const suivis = lire("iris-fournisseurs", []);
     const moi = lire("iris-profil", {});
+    const outils = mesOutils() || [];
     const initiales = (moi.nom || "").split(/\s+/).filter(Boolean).slice(0, 2).map((m) => m[0].toUpperCase()).join("") || "?";
     let bienvenue = false;
     try { bienvenue = sessionStorage.getItem("iris-bienvenue") === "1"; } catch (e) { /* rien */ }
@@ -3637,6 +3857,10 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       <p class="pf-note">${notifs ? (mvt ? `Dernier mouvement chez vos fournisseurs : <b>${esc(mvt.entreprise)}</b> ${(mvt.quitte || []).length ? "passe à" : "signe avec"} ${esc(mvt.pour)}.` : "Vous êtes prévenu dès qu'une entreprise les rejoint ou les quitte.") : "Activez les notifications pour suivre vos fournisseurs."}</p>
       ${premium ? `<a class="pf-carte" href="#meteo"><span><b>Ma Météo</b><small>L'état de mes fournisseurs, heure par heure.</small></span><i aria-hidden="true">›</i></a>` : ""}` : ""}
 
+      <div class="pf-h2-ligne"><h2 class="pf-h2">Mes outils</h2><span>${outils.length ? `${outils.length} choisi${outils.length > 1 ? "s" : ""}` : ""}</span></div>
+      <div class="pf-club">${OUTILS.map((o) => `<button type="button" class="pf-chip${outils.includes(o.id) ? " on" : ""}" data-pf-outil="${o.id}" aria-pressed="${outils.includes(o.id)}">${esc(o.nom)}</button>`).join("")}</div>
+      <p class="pf-note">Les news qui touchent ces outils portent l'étiquette « Te concerne ». Tu reçois toujours toutes les news. <button type="button" class="pf-lien" data-outils-ouvrir>Revoir les cartes</button></p>
+
       <h2 class="pf-h2">Mes notifications</h2>
       <div class="pf-bloc">
         ${interrupteur("data-pf-activer", "1", "Les nouveaux articles", "À la une, Tous connectés, le Détour, le mercato.", notifs)}
@@ -3665,6 +3889,9 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
       const moi = lire("iris-profil", {});
       if (!moi.depuis) ecrire("iris-profil", { ...moi, depuis: `${MOIS_PROFIL[new Date().getMonth()]} ${new Date().getFullYear()}` });
       setPlan(b.dataset.pfPlan); confirmer = false;
+    } else if (b.dataset.pfOutil) {
+      const l = mesOutils() || [];
+      garderOutils(l.includes(b.dataset.pfOutil) ? l.filter((x) => x !== b.dataset.pfOutil) : [...l, b.dataset.pfOutil]);
     } else if (b.hasAttribute("data-pf-fermer")) {
       try { sessionStorage.removeItem("iris-bienvenue"); } catch (err) { /* rien */ }
     } else if (b.hasAttribute("data-pf-desabo")) {
@@ -3700,6 +3927,7 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
     setTimeout(() => { location.hash = "profil"; }, 0);
   }, true);
   window.addEventListener("hashchange", () => { if (location.hash === "#profil") plusTard(); });
+  document.addEventListener("iris-outils", rendre);
   rendre();
 })();
 
