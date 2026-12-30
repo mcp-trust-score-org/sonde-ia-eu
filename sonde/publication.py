@@ -34,6 +34,7 @@ from .themes import etiquette_avec_theme, theme_de
 from .coherence import doublon, titre_perime, titres_en_ligne
 from .flux import ecrire_flux
 from .dessous import pour_le_site as dessous_pour_le_site
+from .concerne import nettoyer as concerne_nettoyer
 
 PARIS = ZoneInfo("Europe/Paris")
 RUBRIQUES = {"une": "une", "a la une": "une", "à la une": "une", "tous_connectes": "tous_connectes",
@@ -186,6 +187,9 @@ def vers_le_site(p: dict, date: str, liens_a_garder: str | None = None) -> dict:
     dessous = dessous_pour_le_site(a.get("dessous"), art["img"])   # la loupe sur la photo (iris/main.js)
     if dessous:
         art["dessous"] = dessous
+    concerne = concerne_nettoyer(a.get("concerne"))   # « Te concerne · … » sur le site (iris/main.js, OUTILS)
+    if concerne:
+        art["concerne"] = concerne
     video = a.get("video") or {}
     if video.get("url"):       # lue par iris/main.js (blocVideo), chargée seulement après un clic du lecteur
         if not VIDEO_ACCEPTEE.match(video["url"]):

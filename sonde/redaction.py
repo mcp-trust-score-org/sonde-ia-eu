@@ -46,6 +46,7 @@ CATEGORIE_PAR_TYPE = {"meteo": ("Météo", "meteo"), "energie": ("Énergie", "en
                       "incident_amont": ("Réseau", "reseau"), "logiciel": ("Logiciel", "logiciel")}
 CHAMPS_ARTICLE = ("tag", "title", "chapo", "fait", "consequence", "lien")
 from .dessous import CONSIGNE as DESSOUS_CONSIGNE, FORMAT as DESSOUS_FORMAT, controler as controler_dessous
+from .concerne import CONSIGNE as CONCERNE_CONSIGNE, FORMAT as CONCERNE_FORMAT, controler as controler_concerne, en_clair as concerne_en_clair
 # Le titre (choix du 22 décembre 2026) : une seule phrase accrocheuse, ce qui donne envie de cliquer d'abord.
 TITRE_ACCROCHE = ("UNE seule phrase choc (75 caractères au plus), qui donne envie de cliquer : l'enjeu le plus fort d'abord (ce qui est menacé, qui gagne, qui perd, ce qui va changer pour les gens), avec un verbe fort, souvent une question ou un retournement, jamais un titre généraliste ni descriptif. Modèles : « Une loi à Washington <mark>menace la souveraineté</mark> européenne », « Washington <mark>en guerre</mark> contre la souveraineté européenne », « Panne d'électricité : les data centers <mark>débranchés en premier</mark> ? », « Après l'euro numérique, la BCE conseille de garder du <mark>cash sur soi</mark> ». Un seul <mark>…</mark>, pas de <br/>, pas de point d'exclamation ; fort, mais vrai : rien que l'article ne tienne pas")
 
@@ -398,6 +399,7 @@ def controler(article: dict, rubrique: str, fiche: dict | None = None, contexte:
         alertes.append("Aucune source avec un lien.")
     alertes += controler_essentiel(article.get("une_mini") or {})
     alertes += controler_dessous(article.get("dessous"))
+    alertes += controler_concerne(article.get("concerne"))
     if rubrique == "tous_connectes":
         if len(article.get("reflexes") or []) != 3:
             alertes.append("Tous connectés : il faut exactement 3 bons réflexes.")
@@ -634,9 +636,9 @@ FORMAT_ARTICLE = """Réponds avec ce JSON :
  "lien": ["paragraphe", "question finale au lecteur, terminée par ?"],
  "une_mini": {"fait": "une phrase qui se lit seule, 140 caractères au plus, qui nomme qui ou quoi (jamais « il » ou « cela » en tête)", "consequence": "idem", "dependance": "idem"},
  "sources": [{"label": "Média ou organisme : de quoi il s'agit", "url": "…"}],
- "a_verifier": ["ce que la rédaction doit vérifier avant publication"]""" + DESSOUS_FORMAT + """%s
+ "a_verifier": ["ce que la rédaction doit vérifier avant publication"]""" + DESSOUS_FORMAT + CONCERNE_FORMAT + """%s
 }
-""" + DESSOUS_CONSIGNE.replace("%", "%%") + "."
+""" + DESSOUS_CONSIGNE.replace("%", "%%") + ".\n" + CONCERNE_CONSIGNE.replace("%", "%%") + "."
 
 
 # ---------------------------------------------------------------- À la une
@@ -1470,6 +1472,8 @@ def en_markdown(s: dict) -> str:
             if a.get("dessous"):
                 d = a["dessous"]
                 l += [f"**Le dessous** (objet : {d.get('objet')}) : {d.get('choc')} — *{d.get('source')}* · loupe : « {d.get('loupe')} »", ""]
+            if "concerne" in a:
+                l += [f"**Te concerne** : {concerne_en_clair(a.get('concerne'))}", ""]
             if a.get("sources"):
                 l += ["**Sources**", ""] + [f"- [{x.get('label')}]({x.get('url')})" for x in a["sources"]] + [""]
             if a.get("a_verifier"):
