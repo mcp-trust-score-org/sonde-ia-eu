@@ -57,3 +57,24 @@ def test_les_anciens_articles_ont_leur_dessous():
     for cle, x in d.items():
         assert (RACINE / "iris" / x["img"]).exists(), cle
         assert len(x["loupe"]) <= 45, cle
+
+
+def test_la_loupe_ne_vit_que_dans_dessous_json(tmp_path):
+    """30/12/2026 : un seul endroit fait foi. La publication range le dessous dans iris/dessous.json (en tête),
+    jamais dans publies.json ; les anciens dessous restés dans publies.json y sont déplacés, sans écraser."""
+    from tests.test_publication import UNE, _brouillons
+    from sonde.publication import publier
+    r = _brouillons(tmp_path, [{**UNE, "article": {**UNE["article"], "dessous": BON}}])
+    (r / "iris").mkdir()
+    ancien = {"id": "20261201-ancien", "title": "Ancien", "dessous": {"loupe": "vieille loupe", "objet": "cles"}}
+    deja = {"id": "20261202-deja", "title": "Déjà", "dessous": {"loupe": "copie périmée"}}
+    (r / "iris" / "publies.json").write_text(json.dumps({"une": [ancien, deja], "tous_connectes": [], "detour": []}))
+    (r / "iris" / "dessous.json").write_text(json.dumps({"_lisez_moi": "x", "articles": {"20261202-deja": {"loupe": "la bonne"}}}))
+    res = publier(r, "une", "2026-11-22")
+    publies = json.loads((r / "iris" / "publies.json").read_text())
+    ds = json.loads((r / "iris" / "dessous.json").read_text())
+    assert all("dessous" not in a for a in publies["une"])
+    assert list(ds["articles"])[0] == res["id"] and ds["articles"][res["id"]]["objet"] == "manette"
+    assert ds["articles"]["20261201-ancien"]["loupe"] == "vieille loupe"        # déplacé
+    assert ds["articles"]["20261202-deja"]["loupe"] == "la bonne"               # dessous.json garde la main
+    assert ds["_lisez_moi"] == "x"
