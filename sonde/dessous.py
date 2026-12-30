@@ -24,7 +24,7 @@ OBJETS = {
     "fils": ("assets/dessous/fils.jpg", 57, 45, True, "une entreprise ou un fournisseur (des humains) qui décide à la place des gens"),
     "fils-robot": ("assets/dessous/fils-robot.jpg", 52, 45, True, "une IA ou un algorithme qui décide ou agit seul, à la place des gens"),
     "billets": ("assets/dessous/billets.jpg", 62, 55, True, "argent, paiement, liquide, coût d'une attaque"),
-    "pellicule": ("assets/dessous/pellicule.jpg", 55, 45, True, "film, série, streaming, œuvre modifiée"),
+    "pellicule": ("assets/dessous/bobine.jpg", 54, 56, True, "film, série, streaming, œuvre modifiée"),
     "cable": ("assets/dessous/cable.jpg", 51, 47, True, "réseau, Internet, intermédiaire, service qui s'éteint"),
     "vendu": ("assets/dessous/vendu.jpg", 58, 50, True, "rachat, changement de propriétaire, emploi qui disparaît"),
     "peluche": ("assets/dessous/peluche.jpg", 50, 45, True, "jouet connecté, enfants, faux produits"),
