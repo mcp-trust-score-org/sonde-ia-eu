@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-31T04:01:55+00:00",
+ "genere_le": "2026-12-31T04:02:37+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
   {
@@ -419,28 +419,31 @@
   {
    "date": "2026-12-31",
    "aujourdhui": true,
-   "redaction_lancee": false,
+   "redaction_lancee": true,
    "lignes": [
     {
      "rubrique": "une",
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "rien (pas d'incident ?)"
+     "etat": "à vérifier",
+     "brouillons": 1
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour",
      "optionnel": false,
-     "etat": "rédaction pas lancée"
+     "etat": "à vérifier",
+     "brouillons": 1
     },
     {
      "rubrique": "detour",
      "nom": "Le Détour",
      "quoi": "Sélection de liens",
      "optionnel": false,
-     "etat": "rédaction pas lancée"
+     "etat": "brouillon prêt",
+     "brouillons": 1
     }
    ]
   },
@@ -692,7 +695,7 @@
   "interruptions": []
  },
  "site": {
-  "donnees_meteo": "2026-12-31T04:01:51+00:00",
+  "donnees_meteo": "2026-12-31T03:54:24+00:00",
   "articles_mis_a_jour": "2026-12-30T18:45:37+00:00",
   "derniers": {
    "une": {
@@ -775,5 +778,134 @@
    ]
   }
  },
- "suites": []
+ "suites": [
+  {
+   "id": "20261227-des-pirates-menacent-de-publier-991-go-d-un-grand-",
+   "titre": "Des pirates menacent de publier 991 Go d'un grand cabinet d'avocats",
+   "publie_le": "2026-12-27",
+   "medias": 9,
+   "du": "2026-12-28",
+   "au": "2026-12-30",
+   "mots": [
+    "cyberattaque",
+    "assemblee"
+   ],
+   "exemples": [
+    {
+     "media": "franceinfo",
+     "titre": "\"Une cyberattaque généralement anodine\", mais qui peut en cacher d'autres : qu'est-ce qu'un \"défaçage\", le piratage qui a touché le site de l'Assemblée nationale ?",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-cyberattaque-generalement-anodine-mais-qui-peut-en-cacher-d-autres-qu-est-ce-qu-un-defacage-le-piratage-qui-a-touche-le-site-de-l-assemblee-nationale_8349947.html",
+     "jour": "2026-12-30"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "\"Le coût d'une attaque a drastiquement diminué\" : pourquoi les cyberattaques se multiplient en cette fin d'année",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html",
+     "jour": "2026-12-30"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Le hacker qui revendique les cyberattaques contre l'Assemblée nationale affirme avoir agi \"pour l'argent\" et \"pour le fun\"",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/document-franceinfo-le-hacker-qui-revendique-les-cyberattaques-contre-l-assemblee-nationale-et-le-cadastre-affirme-avoir-agi-pour-l-argent-et-pour-le-fun_8350052.html",
+     "jour": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "20261222-une-loi-sur-les-puces-a-washington-elle-vise-des-m",
+   "titre": "Une loi à Washington menace la souveraineté européenne",
+   "publie_le": "2026-12-22",
+   "medias": 7,
+   "du": "2026-12-28",
+   "au": "2026-12-30",
+   "mots": [
+    "etats-uni",
+    "cuba"
+   ],
+   "exemples": [
+    {
+     "media": "franceinfo Internet",
+     "titre": "Deux Français inculpés aux États-Unis, soupçonnés d’avoir massivement revendu des données dérobées lors de cyberattaques",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/deux-francais-inculpes-aux-etats-unis-soupconnes-d-avoir-massivement-revendu-des-donnees-derobees-lors-de-cyberattaques_8350160.html",
+     "jour": "2026-12-30"
+    },
+    {
+     "media": "franceinfo",
+     "titre": "Aux Etats-Unis : faire payer l'accès à Truth Social est probablement inconstitutionnel, selon un juge fédéral",
+     "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html",
+     "jour": "2026-12-30"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers »",
+     "url": "https://www.lemonde.fr/international/article/2026/12/30/aux-etats-unis-la-sante-de-millions-d-americains-menacee-par-les-nouvelles-reformes-j-ai-du-renoncer-a-des-examens-medicaux-devenus-trop-chers_6826551_3210.html",
+     "jour": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "20261216-des-matchs-pirates-devant-la-justice-un-annuaire-d",
+   "titre": "Un annuaire du web s'éteint en Belgique à cause de matchs piratés",
+   "publie_le": "2026-12-16",
+   "medias": 5,
+   "du": "2026-12-29",
+   "au": "2026-12-30",
+   "mots": [
+    "janvier",
+    "manquer"
+   ],
+   "exemples": [
+    {
+     "media": "Blog du Modérateur",
+     "titre": "8 événements à ne pas manquer en janvier 2027",
+     "url": "https://www.blogdumoderateur.com/evenements-digital-janvier-2027/",
+     "jour": "2026-12-30"
+    },
+    {
+     "media": "Clubic",
+     "titre": "Google déploie d'ici fin janvier 2027 un chiffrement résistant aux ordinateurs quantiques sur les appareils compatibles dès Android 12",
+     "url": "https://www.clubic.com/actualite-646174-google-deploie-d-ici-fin-janvier-2027-un-chiffrement-resistant-aux-ordinateurs-quantiques-sur-les-appareils-compatibles-des-android-12.html",
+     "jour": "2026-12-30"
+    },
+    {
+     "media": "Le Grand Continent",
+     "titre": "Les 20 livres qui sortent en janvier 2027 à ne pas manquer",
+     "url": "https://legrandcontinent.eu/fr/2026/12/30/les-20-livres-qui-sortent-en-janvier-a-ne-pas-manquer/",
+     "jour": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "20261229-un-identifiant-d-employe-a-suffi-pour-voler-du-cod",
+   "titre": "Un identifiant d'employé a suffi pour voler du code de deux IA de Google",
+   "publie_le": "2026-12-29",
+   "medias": 5,
+   "du": "2026-12-29",
+   "au": "2026-12-30",
+   "mots": [
+    "code",
+    "google"
+   ],
+   "exemples": [
+    {
+     "media": "Les Numériques",
+     "titre": "Il a piraté Google à Noël et volé du code de l'IA Gemini : l'entreprise cherche encore qui il est",
+     "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-a-pirate-google-a-noel-et-vole-du-code-de-l-ia-gemini-l-entreprise-cherche-encore-qui-il-est-n270158.html",
+     "jour": "2026-12-30"
+    },
+    {
+     "media": "IT for Business",
+     "titre": "Google s’est fait dérober du code de Gemini 4…",
+     "url": "https://www.itforbusiness.fr/google-vol-code-gemini-4-carbon-hydrogen-111624-111624",
+     "jour": "2026-12-30"
+    },
+    {
+     "media": "The Register",
+     "titre": "Google cries thief as attacker steals code from two AI models",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+     "jour": "2026-12-29"
+    }
+   ]
+  }
+ ]
 }
