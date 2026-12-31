@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-31T08:23:20Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-31T08:11:00Z
+Généré le 2026-12-31T09:22:39Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-31T09:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -12,6 +12,8 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 | **Aucune anomalie** | Scaleway | [Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017 | 2026-12-18T16:28:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative APIs] - Instabilities on GLM 5.3 model | 2026-12-09T11:21:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
+
+_6 événement(s) tombent hors de la période mesurée par la sonde : non croisés._
 
 ## Détail
 
