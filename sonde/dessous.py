@@ -31,6 +31,7 @@ OBJETS = {
     "maison": ("assets/dessous/maison.jpg", 58, 52, True, "logement, propriétaires, cadastre, immobilier, taxe foncière, objets connectés de la maison"),
     "puces": ("assets/dessous/puces.jpg", 50, 39, True, "puces, cartes graphiques, matériel"),
     "loi": ("assets/dessous/loi.jpg", 57, 60, True, "loi, juge, régulateur, obligation légale, tampon officiel"),
+    "guichet": ("assets/dessous/guichet.jpg", 62, 50, True, "service public ou démarche en ligne fermé, administration, papiers d'identité, impôts"),
 }
 
 CONSIGNE = ("« dessous » : ce que l'actualité cache, pour la loupe jaune posée sur la photo. « voit » : ce que tout le monde "
