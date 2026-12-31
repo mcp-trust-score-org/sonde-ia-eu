@@ -1,6 +1,6 @@
 {
  "_regles": "Le mercato de l'IA (CHARTE, « Les sujets qui font réfléchir »). Une ligne = un changement de fournisseur (ou une « signature » : quitte vide, quand on ne sait pas ce que l'entreprise utilisait avant) ANNONCÉ publiquement ou rapporté par un média reconnu, avec sa source. « dit » = ce que l'entreprise affirme, présenté comme tel. « en_partie » = l'entreprise garde une partie de l'ancien fournisseur. Du plus récent au plus ancien. Ce fichier est lu en direct (/d/mercato.json) : le modifier ne redéploie pas le site. « annonce » : « entreprise » (annoncé par l'entreprise elle-même ou son dirigeant, tampon OFFICIEL) ou « presse » (rapporté par un média, tampon PRESSE). « theme » (facultatif, une clé de iris/themes.json ; sans lui : « ia ») : le thème dans la recherche du site. « enjeu » (facultatif) : une phrase, sourcée, affichée dans l'encadré « L'enjeu » de la carte partageable.",
- "mis_a_jour": "2026-12-18",
+ "mis_a_jour": "2026-12-31",
  "transferts": [
   {
    "entreprise": "Kyndryl",
@@ -45,6 +45,60 @@
    "pour_fournisseurs": [
     "Google"
    ]
+  },
+  {
+   "entreprise": "Resah (centrale d'achat des hôpitaux)",
+   "secteur": "Santé (achats hospitaliers publics)",
+   "pays": "France",
+   "date": "2026-11",
+   "quitte": [],
+   "pour": "Praxy (France), Docnote (Suisse) et Tandem Health (Suède)",
+   "pour_origine": "europe",
+   "comment": "Trois IA qui rédigent les comptes rendus médicaux à partir de la consultation, mises au catalogue du Resah pour les établissements de santé. Contrats conclus le 30 novembre, pour deux ans reconductibles jusqu'en 2030, avec un plafond de 15 millions d'euros chacun. Onze offres reçues.",
+   "en_partie": false,
+   "source": {
+    "media": "Avis d'attribution du Resah, Journal officiel de l'UE (TED)",
+    "date": "2026-12-31",
+    "url": "https://ted.europa.eu/fr/notice/-/detail/912758-2026"
+   },
+   "annonce": "entreprise",
+   "enjeu": "La transparence, la supervision humaine et l'explicabilité de l'IA font partie des critères de choix publiés par l'acheteur."
+  },
+  {
+   "entreprise": "Resah (centrale d'achat des hôpitaux)",
+   "secteur": "Santé (achats hospitaliers publics)",
+   "pays": "France",
+   "date": "2026-11",
+   "quitte": [],
+   "pour": "Nabla (France)",
+   "pour_origine": "europe",
+   "comment": "Quatrième IA de comptes rendus médicaux au catalogue du Resah, après un lot resté sans lauréat et relancé. Contrat conclu le 30 novembre, plafond de 15 millions d'euros. Une seule offre reçue.",
+   "en_partie": false,
+   "source": {
+    "media": "Avis d'attribution du Resah, Journal officiel de l'UE (TED)",
+    "date": "2026-12-31",
+    "url": "https://ted.europa.eu/fr/notice/-/detail/910826-2026"
+   },
+   "annonce": "entreprise",
+   "enjeu": "Sur ce lot relancé, Nabla était seul en lice : le choix s'est fait sans concurrent."
+  },
+  {
+   "entreprise": "Resah (centrale d'achat des hôpitaux)",
+   "secteur": "Santé (achats hospitaliers publics)",
+   "pays": "France",
+   "date": "2026-11",
+   "quitte": [],
+   "pour": "DrugOptimal (France)",
+   "pour_origine": "europe",
+   "comment": "Une IA qui repère les médicaments incompatibles entre eux quand on les mélange (incompatibilités physico-chimiques) et aide à leur administration, au catalogue du Resah. Contrat conclu le 25 novembre, plafond de 25 millions d'euros, quatre ans au plus. Une seule offre reçue.",
+   "en_partie": false,
+   "source": {
+    "media": "Avis d'attribution du Resah, Journal officiel de l'UE (TED)",
+    "date": "2026-12-31",
+    "url": "https://ted.europa.eu/fr/notice/-/detail/911094-2026"
+   },
+   "annonce": "entreprise",
+   "enjeu": "L'IA qui vérifie les mélanges de médicaments, proposée aux hôpitaux par leur centrale d'achat, a été choisie sans concurrent."
   },
   {
    "entreprise": "Groupement Mousquetaires",
