@@ -68,6 +68,14 @@ def _premiere_phrase(texte: str, n: int = TITRE_MAX) -> str:
     return phrase
 
 
+def ancre(a: dict) -> str:
+    """L'ancre de l'annonce sur le site (/#fournisseurs-<ancre>) : même calcul que cleAnnonce() dans iris/main.js.
+    La notification mène directement à la ligne qui en parle (demande d'Emmanuelle du 31 décembre 2026)."""
+    brut = f"{a.get('date', '')}-{a.get('qui', '')}"
+    brut = "".join(c for c in unicodedata.normalize("NFKD", brut) if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", brut).strip("-")[:60]
+
+
 def proposition(a: dict) -> dict:
     """L'alerte, au format « proposer » de /api/file (type « fournisseur » : la ligne en gras dit « Côté fournisseurs »)."""
     qui = str(a.get("qui") or "").strip()
@@ -77,7 +85,7 @@ def proposition(a: dict) -> dict:
     cle = f"fournisseur-{a.get('date', '')}-{_plat(qui)[:40]}-{empreinte}".replace("--", "-")
     fournisseurs = [_plat(x) for x in re.split(r"[,/]| et ", qui) if _plat(x)]
     return {"action": "proposer", "item": {"cle": cle, "type": "fournisseur", "titre": titre, "texte": texte,
-                                           "url": "/#fournisseurs", "sujet": "articles", "fournisseurs": fournisseurs}}
+                                           "url": f"/#fournisseurs-{ancre(a)}", "sujet": "articles", "fournisseurs": fournisseurs}}
 
 
 def proposer(f_avant: Path, f_apres: Path, env: dict | None = None, client: httpx.Client | None = None) -> tuple[list[str], int]:

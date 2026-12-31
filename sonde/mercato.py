@@ -119,7 +119,9 @@ def _notification(ajouts: list[dict]) -> dict | None:
     if not ajouts:
         return None
     from .cartes import identifiant
-    base = {"url": "/?mercato=1#une", "sujet": "articles", "type": "mercato",
+    # Un seul mouvement : sa ligne dans l'onglet Transferts (31/12/2026) ; plusieurs : le plus récent (le site s'en charge).
+    url = f"/#ligue-{identifiant(ajouts[0])}" if len(ajouts) == 1 else "/?mercato=1#une"
+    base = {"url": url, "sujet": "articles", "type": "mercato",
             "cle": "mercato-" + "-".join(identifiant(x) for x in ajouts)[:90],
             "fournisseurs": sorted({f for x in ajouts for f in fournisseurs_de(x)})}
     if len(ajouts) == 1:
