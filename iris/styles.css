@@ -2905,3 +2905,7 @@ html.oc-ouvert, html.oc-ouvert body { overflow: hidden; }
 
 /* Depuis une notification ou la barre du mercato : la ligne qui en parle brille un instant (31/12/2026) */
 .iris-eclat { animation: ext-eclat 2.6s ease-out; border-radius: 10px; scroll-margin-top: 130px; }
+
+/* « annoncé le 31 déc. » : un mouvement d'un mois passé, rendu public plus tard (31/12/2026) */
+.mx-top .mx-annonce { font-style: normal; color: #0A0A0A; }
+.mx-top .mx-annonce-neuf { background: var(--yellow); padding: 1px 5px; border-radius: 3px; }

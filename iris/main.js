@@ -2681,11 +2681,21 @@ function cleAnnonce(x) {
 }
 const partagerCarte = (x) => `<button type="button" class="mx-partager" data-partager-carte="${idMercato(x)}" data-nom="${htmlSur(x.entreprise)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg>Partager la carte « C'est signé. »</button>`;
 // Une ligne du mercato. complet : avec « Ce qu'elle dit » et la source (tableau complet).
+// Un mouvement d'un mois passé, annoncé bien plus tard (31/12/2026 : contrats du Resah conclus en novembre, rendus
+// publics le 31 décembre) : on le dit, sinon le « En direct » du bandeau ne se retrouve nulle part dans la liste.
+function annonceTardive(x, jour = new Date()) {
+  const a = String((x.source || {}).date || "").slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(a) || a.slice(0, 7) <= String(x.date || "").slice(0, 7)) return "";
+  const ecart = Math.round((Date.parse(jour.toISOString().slice(0, 10)) - Date.parse(a)) / 864e5);
+  const quand = ecart === 0 ? "aujourd'hui" : ecart === 1 ? "hier"
+    : "le " + new Date(a + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
+  return ` · <em class="mx-annonce${ecart >= 0 && ecart <= 2 ? " mx-annonce-neuf" : ""}">annoncé ${quand}</em>`;
+}
 function ligneMercato(x, complet) {
   const tampon = x.annonce === "entreprise" ? '<span class="mx-tampon mx-officiel" title="Annoncé par l\'entreprise">Officiel</span>'
     : x.annonce === "presse" ? '<span class="mx-tampon mx-presse" title="Rapporté par un média">Presse</span>' : "";
   return `<li class="mx" data-mx="${idMercato(x)}">${tampon}
-      <div class="mx-top"><b>${htmlSur(x.entreprise)}</b><span>${htmlSur(x.secteur)} · ${htmlSur(x.pays)} · ${moisCourt(x.date)}</span></div>
+      <div class="mx-top"><b>${htmlSur(x.entreprise)}</b><span>${htmlSur(x.secteur)} · ${htmlSur(x.pays)} · ${moisCourt(x.date)}${annonceTardive(x)}</span></div>
       <div class="mx-move">${(x.quitte || []).length
         ? `<span class="mx-from">${htmlSur(x.quitte.join(", "))}</span><span class="mx-arrow" aria-label="vers">→</span>`
         : `<span class="mx-signe">Signe avec</span>`}<span class="mx-to">${htmlSur(x.pour)}</span></div>
