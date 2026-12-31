@@ -2722,7 +2722,12 @@ function fournisseursDuPour(x) {
   const trouves = MODELES_FOURNISSEURS
     .map(([re, nom]) => { const m = texte.match(re); return m ? [m.index, nom] : null; })
     .filter(Boolean).sort((a, b) => a[0] - b[0]).map(([, nom]) => nom);
-  return trouves.length ? [...new Set(trouves)] : [fournisseurDuPour(texte)];
+  if (trouves.length) return [...new Set(trouves)];
+  // « Praxy (France), Docnote (Suisse) et Tandem Health (Suède) » : plusieurs fournisseurs, chacun avec son pays
+  // (31/12/2026 : seul Praxy marquait ses points). Même règle que sonde/mercato.py (arrivees_ligue).
+  const morceaux = texte.split(/,\s*|\s+et\s+/).map((m) => m.match(/^\s*([^()]+?)\s*\([^()]*\)\s*$/));
+  if (morceaux.length > 1 && morceaux.every(Boolean)) return [...new Set(morceaux.map((m) => m[1].trim()))];
+  return [fournisseurDuPour(texte)];
 }
 function fournisseurDuPour(p) {
   const s = String(p || "");
@@ -2854,7 +2859,10 @@ function ligueMercato(tous, jour = new Date()) {
   const rangAvant = Object.fromEntries(avant.map((r) => [r.nom, r.rang]));
   lignes.forEach((r) => {
     r.ev = r.nom in rangAvant ? rangAvant[r.nom] - r.rang : null;
-    r.origine = ORIGINE_FOURNISSEUR[r.nom] || null;
+    // Pas dans la liste ? L'origine que donnent ses transferts (« pour_origine »), si elles disent toutes la même chose
+    // (31/12/2026 : Praxy, Nabla, DrugOptimal… arrivés sans badge alors que le mercato les dit européens).
+    const dits = [...new Set(r.matchs.filter((m) => m.r === "V").map((m) => m.x && m.x.pour_origine).filter((o) => ["usa", "europe", "chine"].includes(o)))];
+    r.origine = ORIGINE_FOURNISSEUR[r.nom] || (dits.length === 1 ? dits[0] : null);
     r.forme = r.matchs.slice(-5);
   });
   // Le récit du mois, façon commentateur sportif mais toujours factuel : le leader, la plus forte montée,
