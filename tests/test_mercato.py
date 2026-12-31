@@ -15,7 +15,7 @@ def test_un_ajout():
     n = notification(nouveaux({"transferts": []}, {"transferts": [T]}))
     assert n["titre"] == "Le Mercato de l'IA · C'est signé"
     assert n["texte"] == "Revolut quitte en partie Anthropic et OpenAI pour GLM-5.3 (Z.ai). Source : IT for Business." and n["cle"].startswith("mercato-revolut")
-    assert "IT for Business" in n["texte"] and n["url"] == "/?mercato=1#une"
+    assert "IT for Business" in n["texte"] and n["url"].startswith("/#ligue-revolut-")   # sa ligne dans Transferts (31/12/2026)
 
 
 def test_sans_source_ou_deja_vu():

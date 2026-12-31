@@ -25,7 +25,7 @@ def test_la_proposition_attend_la_redaction():
     p = proposition(A)
     it = p["item"]
     assert p["action"] == "proposer"          # « À valider » dans le pilotage, jamais un envoi direct
-    assert it["type"] == "fournisseur" and it["url"] == "/#fournisseurs"
+    assert it["type"] == "fournisseur" and it["url"] == f"/#fournisseurs-{A['date']}-cohere-aleph-alpha"   # la ligne qui en parle (31/12/2026)
     assert it["titre"] == "Le rapprochement de Cohere et d'Aleph Alpha est finalisé."
     assert len(it["titre"]) <= 120 and len(it["texte"]) <= 240
     assert it["fournisseurs"] == ["cohere", "aleph-alpha"]
