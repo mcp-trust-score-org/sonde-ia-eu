@@ -1,11 +1,275 @@
 {
-  "genere_le": "2026-12-31T22:24:25Z",
+  "genere_le": "2026-12-31T23:24:28Z",
   "regles_version": "1.3.1",
   "periode_mesuree": {
     "debut": "2026-11-16T09:56:00Z",
-    "fin": "2026-12-31T22:11:00Z"
+    "fin": "2026-12-31T23:10:00Z"
   },
   "impacts": [
+    {
+      "impact_id": "imp-meteo-FR-val-de-marne-severe-wind-warning-2026123123-scaleway",
+      "client_id": "sonde-publique",
+      "regles_version": "1.3.1",
+      "evenement": {
+        "id": "meteo-FR-val-de-marne-severe-wind-warning-2026123123",
+        "titre": "Vigilance orange « Severe wind warning » : Val-de-Marne",
+        "type": "meteo",
+        "fournisseur": "Scaleway",
+        "debut": "2026-12-31T23:00:00Z",
+        "fin": "2027-01-01T23:00:00Z",
+        "exemple": false,
+        "sources": [
+          {
+            "type": "alerte_officielle",
+            "url": "https://meteoalarm.org?geocode=EMMA_ID:FR107",
+            "titre": "Meteoalarm · Val-de-Marne"
+          }
+        ],
+        "source_auto": "meteoalarm",
+        "pourquoi": "site de scaleway dans la zone"
+      },
+      "correlation": {
+        "lieu": true,
+        "moment": false,
+        "symptome": false,
+        "officiel": false,
+        "multi_points": false,
+        "niveau": "non_concerne",
+        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
+      },
+      "mesures": {
+        "mesures_dans_la_fenetre": 3,
+        "symptomes": [],
+        "anomalies": [],
+        "incident_officiel": null
+      },
+      "alertes_relecture": [
+        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur."
+      ],
+      "statut_editorial": "a_relire",
+      "valide_par": null,
+      "valide_le": null
+    },
+    {
+      "impact_id": "imp-meteo-FR-hauts-de-seine-severe-wind-warning-2026123123-scaleway",
+      "client_id": "sonde-publique",
+      "regles_version": "1.3.1",
+      "evenement": {
+        "id": "meteo-FR-hauts-de-seine-severe-wind-warning-2026123123",
+        "titre": "Vigilance orange « Severe wind warning » : Hauts-de-Seine",
+        "type": "meteo",
+        "fournisseur": "Scaleway",
+        "debut": "2026-12-31T23:00:00Z",
+        "fin": "2027-01-01T23:00:00Z",
+        "exemple": false,
+        "sources": [
+          {
+            "type": "alerte_officielle",
+            "url": "https://meteoalarm.org?geocode=EMMA_ID:FR105",
+            "titre": "Meteoalarm · Hauts-de-Seine"
+          }
+        ],
+        "source_auto": "meteoalarm",
+        "pourquoi": "site de scaleway dans la zone"
+      },
+      "correlation": {
+        "lieu": true,
+        "moment": false,
+        "symptome": false,
+        "officiel": false,
+        "multi_points": false,
+        "niveau": "non_concerne",
+        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
+      },
+      "mesures": {
+        "mesures_dans_la_fenetre": 3,
+        "symptomes": [],
+        "anomalies": [],
+        "incident_officiel": null
+      },
+      "alertes_relecture": [
+        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur."
+      ],
+      "statut_editorial": "a_relire",
+      "valide_par": null,
+      "valide_le": null
+    },
+    {
+      "impact_id": "imp-meteo-FR-paris-severe-wind-warning-2026123123-scaleway",
+      "client_id": "sonde-publique",
+      "regles_version": "1.3.1",
+      "evenement": {
+        "id": "meteo-FR-paris-severe-wind-warning-2026123123",
+        "titre": "Vigilance orange « Severe wind warning » : Paris",
+        "type": "meteo",
+        "fournisseur": "Scaleway",
+        "debut": "2026-12-31T23:00:00Z",
+        "fin": "2027-01-01T23:00:00Z",
+        "exemple": false,
+        "sources": [
+          {
+            "type": "alerte_officielle",
+            "url": "https://meteoalarm.org?geocode=EMMA_ID:FR101",
+            "titre": "Meteoalarm · Paris"
+          }
+        ],
+        "source_auto": "meteoalarm",
+        "pourquoi": "site de scaleway dans la zone"
+      },
+      "correlation": {
+        "lieu": true,
+        "moment": false,
+        "symptome": false,
+        "officiel": false,
+        "multi_points": false,
+        "niveau": "non_concerne",
+        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
+      },
+      "mesures": {
+        "mesures_dans_la_fenetre": 3,
+        "symptomes": [],
+        "anomalies": [],
+        "incident_officiel": null
+      },
+      "alertes_relecture": [
+        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur."
+      ],
+      "statut_editorial": "a_relire",
+      "valide_par": null,
+      "valide_le": null
+    },
+    {
+      "impact_id": "imp-meteo-FR-val-d-oise-severe-wind-warning-2026123123-scaleway",
+      "client_id": "sonde-publique",
+      "regles_version": "1.3.1",
+      "evenement": {
+        "id": "meteo-FR-val-d-oise-severe-wind-warning-2026123123",
+        "titre": "Vigilance orange « Severe wind warning » : Val-d'Oise",
+        "type": "meteo",
+        "fournisseur": "Scaleway",
+        "debut": "2026-12-31T23:00:00Z",
+        "fin": "2027-01-01T23:00:00Z",
+        "exemple": false,
+        "sources": [
+          {
+            "type": "alerte_officielle",
+            "url": "https://meteoalarm.org?geocode=EMMA_ID:FR065",
+            "titre": "Meteoalarm · Val-d'Oise"
+          }
+        ],
+        "source_auto": "meteoalarm",
+        "pourquoi": "site de scaleway dans la zone"
+      },
+      "correlation": {
+        "lieu": true,
+        "moment": false,
+        "symptome": false,
+        "officiel": false,
+        "multi_points": false,
+        "niveau": "non_concerne",
+        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
+      },
+      "mesures": {
+        "mesures_dans_la_fenetre": 3,
+        "symptomes": [],
+        "anomalies": [],
+        "incident_officiel": null
+      },
+      "alertes_relecture": [
+        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur."
+      ],
+      "statut_editorial": "a_relire",
+      "valide_par": null,
+      "valide_le": null
+    },
+    {
+      "impact_id": "imp-meteo-FR-essonne-severe-wind-warning-2026123123-scaleway",
+      "client_id": "sonde-publique",
+      "regles_version": "1.3.1",
+      "evenement": {
+        "id": "meteo-FR-essonne-severe-wind-warning-2026123123",
+        "titre": "Vigilance orange « Severe wind warning » : Essonne",
+        "type": "meteo",
+        "fournisseur": "Scaleway",
+        "debut": "2026-12-31T23:00:00Z",
+        "fin": "2027-01-01T23:00:00Z",
+        "exemple": false,
+        "sources": [
+          {
+            "type": "alerte_officielle",
+            "url": "https://meteoalarm.org?geocode=EMMA_ID:FR066",
+            "titre": "Meteoalarm · Essonne"
+          }
+        ],
+        "source_auto": "meteoalarm",
+        "pourquoi": "site de scaleway dans la zone"
+      },
+      "correlation": {
+        "lieu": true,
+        "moment": false,
+        "symptome": false,
+        "officiel": false,
+        "multi_points": false,
+        "niveau": "non_concerne",
+        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
+      },
+      "mesures": {
+        "mesures_dans_la_fenetre": 3,
+        "symptomes": [],
+        "anomalies": [],
+        "incident_officiel": null
+      },
+      "alertes_relecture": [
+        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur."
+      ],
+      "statut_editorial": "a_relire",
+      "valide_par": null,
+      "valide_le": null
+    },
+    {
+      "impact_id": "imp-meteo-FR-seine-saint-denis-severe-wind-warning-2026123123-scaleway",
+      "client_id": "sonde-publique",
+      "regles_version": "1.3.1",
+      "evenement": {
+        "id": "meteo-FR-seine-saint-denis-severe-wind-warning-2026123123",
+        "titre": "Vigilance orange « Severe wind warning » : Seine-Saint-Denis",
+        "type": "meteo",
+        "fournisseur": "Scaleway",
+        "debut": "2026-12-31T23:00:00Z",
+        "fin": "2027-01-01T23:00:00Z",
+        "exemple": false,
+        "sources": [
+          {
+            "type": "alerte_officielle",
+            "url": "https://meteoalarm.org?geocode=EMMA_ID:FR106",
+            "titre": "Meteoalarm · Seine-Saint-Denis"
+          }
+        ],
+        "source_auto": "meteoalarm",
+        "pourquoi": "site de scaleway dans la zone"
+      },
+      "correlation": {
+        "lieu": true,
+        "moment": false,
+        "symptome": false,
+        "officiel": false,
+        "multi_points": false,
+        "niveau": "non_concerne",
+        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
+      },
+      "mesures": {
+        "mesures_dans_la_fenetre": 3,
+        "symptomes": [],
+        "anomalies": [],
+        "incident_officiel": null
+      },
+      "alertes_relecture": [
+        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur."
+      ],
+      "statut_editorial": "a_relire",
+      "valide_par": null,
+      "valide_le": null
+    },
     {
       "impact_id": "imp-cloudflare-51k7cxbjprwx-mistral",
       "client_id": "sonde-publique",
@@ -153,42 +417,5 @@
       "valide_le": null
     }
   ],
-  "non_couverts": [
-    {
-      "evenement": "Vigilance orange « Severe wind warning » : Val-de-Marne",
-      "fournisseur": "Scaleway",
-      "debut": "2026-12-31T23:00:00Z",
-      "raison": "aucune mesure de la sonde sur cette période"
-    },
-    {
-      "evenement": "Vigilance orange « Severe wind warning » : Hauts-de-Seine",
-      "fournisseur": "Scaleway",
-      "debut": "2026-12-31T23:00:00Z",
-      "raison": "aucune mesure de la sonde sur cette période"
-    },
-    {
-      "evenement": "Vigilance orange « Severe wind warning » : Paris",
-      "fournisseur": "Scaleway",
-      "debut": "2026-12-31T23:00:00Z",
-      "raison": "aucune mesure de la sonde sur cette période"
-    },
-    {
-      "evenement": "Vigilance orange « Severe wind warning » : Val-d'Oise",
-      "fournisseur": "Scaleway",
-      "debut": "2026-12-31T23:00:00Z",
-      "raison": "aucune mesure de la sonde sur cette période"
-    },
-    {
-      "evenement": "Vigilance orange « Severe wind warning » : Essonne",
-      "fournisseur": "Scaleway",
-      "debut": "2026-12-31T23:00:00Z",
-      "raison": "aucune mesure de la sonde sur cette période"
-    },
-    {
-      "evenement": "Vigilance orange « Severe wind warning » : Seine-Saint-Denis",
-      "fournisseur": "Scaleway",
-      "debut": "2026-12-31T23:00:00Z",
-      "raison": "aucune mesure de la sonde sur cette période"
-    }
-  ]
+  "non_couverts": []
 }

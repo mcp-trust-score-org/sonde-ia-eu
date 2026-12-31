@@ -1,18 +1,52 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-31T22:24:25Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-31T22:11:00Z
+Généré le 2026-12-31T23:24:28Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-31T23:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
 | Tag | Fournisseur | Événement | Début (UTC) | Critères | Texte proposé |
 |---|---|---|---|---|---|
+| **Aucune anomalie** | Scaleway | Vigilance orange « Severe wind warning » : Val-de-Marne | 2026-12-31T23:00:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
+| **Aucune anomalie** | Scaleway | Vigilance orange « Severe wind warning » : Hauts-de-Seine | 2026-12-31T23:00:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
+| **Aucune anomalie** | Scaleway | Vigilance orange « Severe wind warning » : Paris | 2026-12-31T23:00:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
+| **Aucune anomalie** | Scaleway | Vigilance orange « Severe wind warning » : Val-d'Oise | 2026-12-31T23:00:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
+| **Aucune anomalie** | Scaleway | Vigilance orange « Severe wind warning » : Essonne | 2026-12-31T23:00:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
+| **Aucune anomalie** | Scaleway | Vigilance orange « Severe wind warning » : Seine-Saint-Denis | 2026-12-31T23:00:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Dashboard unavailable for some users | 2026-12-26T21:54:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017 | 2026-12-18T16:28:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative APIs] - Instabilities on GLM 5.3 model | 2026-12-09T11:21:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 
-_6 événement(s) tombent hors de la période mesurée par la sonde : non croisés._
-
 ## Détail
+
+### Vigilance orange « Severe wind warning » : Val-de-Marne — Scaleway
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 3
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+
+### Vigilance orange « Severe wind warning » : Hauts-de-Seine — Scaleway
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 3
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+
+### Vigilance orange « Severe wind warning » : Paris — Scaleway
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 3
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+
+### Vigilance orange « Severe wind warning » : Val-d'Oise — Scaleway
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 3
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+
+### Vigilance orange « Severe wind warning » : Essonne — Scaleway
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 3
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+
+### Vigilance orange « Severe wind warning » : Seine-Saint-Denis — Scaleway
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 3
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Cloudflare : Dashboard unavailable for some users — Mistral
 - Tag : **Aucune anomalie**
