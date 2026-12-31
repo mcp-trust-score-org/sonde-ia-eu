@@ -1,6 +1,6 @@
 {
  "_regles": "Côté fournisseurs : ce qui change chez ceux qui vendent l'IA, et ce que ça change pour les entreprises. Jamais un lancement de produit. Cinq étiquettes : prix, fin (fin de service), donnees, alliance, confiance. date = le jour où le changement s'applique (ou de l'annonce, pour une alliance). Source officielle ou média reconnu, vérifiée par la rédaction. Lu en direct par le site : pas de redéploiement.",
- "mis_a_jour": "2026-12-29",
+ "mis_a_jour": "2026-12-31",
  "annonces": [
   {
    "date": "2027-04-14",
@@ -132,6 +132,18 @@
     "media": "Microsoft, page d'aide : les changements de l'application Copilot",
     "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
     "date": "2026-12-02"
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "etiquette": "prix",
+   "qui": "Amazon (AWS)",
+   "fait": "AWS exclut des remises négociées par ses grands clients ses nouvelles offres de réservation de puces pour l'IA (EC2 Capacity Blocks et plans d'entraînement SageMaker) lancées à partir du 1er décembre 2026, dont les machines à puces Nvidia Rubin. Le changement figure dans sa liste des « services non éligibles », mise à jour le 28 décembre.",
+   "pour": "Ces réservations se paient au tarif affiché, sans la remise du contrat. Vérifier la clause du contrat AWS qui renvoie à cette liste, et rechiffrer les projets d'entraînement prévus sur les nouvelles puces.",
+   "source": {
+    "media": "AWS, liste des services non éligibles (Ineligible Services)",
+    "url": "https://ineligibleserviceslist.s3.amazonaws.com/s3.amazonaws.com/Ineligible+Services.pdf",
+    "date": "2026-12-28"
    }
   },
   {
