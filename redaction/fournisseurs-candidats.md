@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-31 à 16:23 UTC.
+Dernier passage : 2026-12-31 à 21:23 UTC.
 
 ## Côté fournisseurs : à valider
 
@@ -9,7 +9,7 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
 1. 2026-12-31 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
    ↳ nouveau sur la page : « OpenAI Researcher API »
    ↳ déjà dans Côté fournisseurs : OpenAI (2027-02-10). Vérifier s'il y a du nouveau.
-2. 🆕 2026-12-31 · **confiance** · Anthropic, Google · Clubic : [Anthropic cible d'une tentative de hack au moment même où Gemini était piraté](https://www.clubic.com/actualite-646342-anthropic-cible-d-une-tentative-de-hack-au-moment-meme-ou-gemini-etait-pirate.html)
+2. 2026-12-31 · **confiance** · Anthropic, Google · Clubic : [Anthropic cible d'une tentative de hack au moment même où Gemini était piraté](https://www.clubic.com/actualite-646342-anthropic-cible-d-une-tentative-de-hack-au-moment-meme-ou-gemini-etait-pirate.html)
    ↳ déjà dans Côté fournisseurs : Google (2026-12-27). Vérifier s'il y a du nouveau.
 3. 2026-12-31 · **confiance** · Anthropic, Google · Le Monde Informatique : [Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic](https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic)
    ↳ déjà dans Côté fournisseurs : Google (2026-12-27). Vérifier s'il y a du nouveau.
