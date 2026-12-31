@@ -1,11 +1,66 @@
 {
-  "genere_le": "2026-12-31T02:24:39Z",
+  "genere_le": "2026-12-31T03:22:44Z",
   "regles_version": "1.3.1",
   "periode_mesuree": {
     "debut": "2026-11-16T09:56:00Z",
-    "fin": "2026-12-31T02:11:00Z"
+    "fin": "2026-12-31T03:11:00Z"
   },
   "impacts": [
+    {
+      "impact_id": "imp-presse-cloudflare-20261229-outage-postmortem-tracker-how-aws-and-cl-mistral",
+      "client_id": "sonde-publique",
+      "regles_version": "1.3.1",
+      "evenement": {
+        "id": "presse-cloudflare-20261229-outage-postmortem-tracker-how-aws-and-cl",
+        "titre": "Presse : Outage Postmortem Tracker : How AWS and Cloudflare Responded",
+        "type": "incident_amont",
+        "fournisseur": "Mistral",
+        "debut": "2026-12-29T09:45:00Z",
+        "fin": "2026-12-29T15:45:00Z",
+        "exemple": false,
+        "sources": [
+          {
+            "type": "presse",
+            "url": "https://everything-pr.com/outage-postmortem-tracker",
+            "titre": "Outage Postmortem Tracker : How AWS and Cloudflare Responded",
+            "date": "2026-12-29T15:45+00:00"
+          }
+        ],
+        "source_auto": "gdelt",
+        "pourquoi": "titre qui cite cloudflare et un mot d'incident ; 1 média(s) ; mistral dépend(ent) de cloudflare",
+        "presse": {
+          "nb_medias": 1,
+          "medias": [
+            "everything-pr.com"
+          ],
+          "premiere_parution": "2026-12-29T15:45+00:00",
+          "derniere_parution": "2026-12-29T15:45+00:00"
+        }
+      },
+      "correlation": {
+        "lieu": true,
+        "moment": false,
+        "symptome": false,
+        "officiel": false,
+        "multi_points": false,
+        "niveau": "non_concerne",
+        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
+      },
+      "mesures": {
+        "mesures_dans_la_fenetre": 47,
+        "symptomes": [],
+        "anomalies": [],
+        "incident_officiel": null
+      },
+      "alertes_relecture": [
+        "Source presse : lire l'article. L'heure retenue est celle de la parution (fenêtre élargie en amont), pas celle de la panne.",
+        "Un seul média en parle : chercher une seconde source avant de publier.",
+        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur."
+      ],
+      "statut_editorial": "a_relire",
+      "valide_par": null,
+      "valide_le": null
+    },
     {
       "impact_id": "imp-cloudflare-51k7cxbjprwx-mistral",
       "client_id": "sonde-publique",
