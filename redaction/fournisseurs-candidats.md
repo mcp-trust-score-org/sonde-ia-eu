@@ -1,18 +1,17 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2026-12-31 à 11:23 UTC.
+Dernier passage : 2026-12-31 à 16:23 UTC.
 
 ## Côté fournisseurs : à valider
 
 _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sans lecture de la source. Jamais un lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Pour en ajouter un, donnez son numéro à Claude. 🆕 = apparu depuis le passage précédent._
 
-1. 2026-12-27 · **confiance** · OpenAI · Les Numériques : [Il trouve l'avocat trop cher et prépare le procès de sa femme avec ChatGPT : le tribunal condamne l'assurance à rembourser toute l'opération](https://www.lesnumeriques.com/intelligence-artificielle/il-trouve-l-avocat-trop-cher-et-prepare-le-proces-de-sa-femme-avec-chatgpt-le-tribunal-condamne-l-assurance-a-rembourser-toute-l-operation-420-n270006.html)
-2. 2026-12-31 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
-   ↳ nouveau sur la page : « For the complete documentation index, see »
-   ↳ nouveau sur la page : « llms.txt . Markdown versions of »
-   ↳ nouveau sur la page : « documentation pages are available by appending .md to the page »
+1. 2026-12-31 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
+   ↳ nouveau sur la page : « OpenAI Researcher API »
    ↳ déjà dans Côté fournisseurs : OpenAI (2027-02-10). Vérifier s'il y a du nouveau.
-3. 🆕 2026-12-31 · **confiance** · Anthropic, Google · Le Monde Informatique : [Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic](https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic)
+2. 🆕 2026-12-31 · **confiance** · Anthropic, Google · Clubic : [Anthropic cible d'une tentative de hack au moment même où Gemini était piraté](https://www.clubic.com/actualite-646342-anthropic-cible-d-une-tentative-de-hack-au-moment-meme-ou-gemini-etait-pirate.html)
+   ↳ déjà dans Côté fournisseurs : Google (2026-12-27). Vérifier s'il y a du nouveau.
+3. 2026-12-31 · **confiance** · Anthropic, Google · Le Monde Informatique : [Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic](https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic)
    ↳ déjà dans Côté fournisseurs : Google (2026-12-27). Vérifier s'il y a du nouveau.
 4. 2026-12-30 · **confiance** · Google · Analytics India Magazine : [Google’s Gemini 4 Breach Was Big Enough for Alphabet’s First Investor Cyber Warning](https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft) (en anglais)
    ↳ déjà dans Côté fournisseurs : Google (2026-12-27). Vérifier s'il y a du nouveau.
