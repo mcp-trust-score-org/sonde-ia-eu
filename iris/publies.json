@@ -1,6 +1,72 @@
 {
  "une": [
   {
+   "id": "20261231-puces-rubin-aws-prive-ses-grands-clients-de-leurs-",
+   "rubrique": "une",
+   "date": "2026-12-31",
+   "tag": "Cloud, À chaud",
+   "tagClass": "flag-red",
+   "img": "assets/photos/cloud.jpg",
+   "theme": "cloud",
+   "time": "4 min",
+   "title": "Puces Rubin : AWS <mark>prive ses grands clients</mark> de leurs remises",
+   "chapo": "Amazon Web Services a modifié juste après Noël, sans annonce, la liste des offres qui échappent aux remises négociées par ses plus gros clients. Les nouvelles réservations de puces pour l'IA, dont les dernières Nvidia Rubin, y figurent désormais. Le changement a été repéré par un spécialiste des coûts du cloud.",
+   "fait": [
+    "Chez AWS, les grandes entreprises signent des contrats qui leur accordent une remise générale sur leurs dépenses. Un document public, la liste des « services non éligibles », dit ce qui échappe à cette remise, et les contrats y renvoient. Mis à jour le 28 décembre, il ajoute deux offres : les « Capacity Blocks », qui réservent des puces pour une durée fixe, et les plans d'entraînement de SageMaker, l'atelier d'IA d'Amazon.",
+    "L'exclusion ne vise que les offres lancées depuis début décembre. C'est justement le moment où AWS a ouvert à la location, par ces réservations, ses nouvelles machines à puces Nvidia Rubin, aux États-Unis. Le changement a été repéré par Corey Quinn, spécialiste de l'économie du cloud, et détaillé par Le Monde Informatique."
+   ],
+   "consequence": [
+    "Pour un client qui réserve ces nouvelles machines, la remise de son contrat ne s'applique plus : il paie le tarif affiché. Selon Le Monde Informatique, la plus grosse configuration se loue des centaines de milliers de dollars la semaine, si bien qu'une remise même modeste pèse lourd. Les réservations déjà proposées avant décembre ne sont pas concernées.",
+    "Les remises négociées ne sont pas publiques et chaque contrat peut différer, rappelle le journal. Mais le principe est posé : la remise couvre ce qui existe déjà, pas forcément ce qui arrive ensuite, alors que les nouvelles puces sont précisément celles que tout le monde veut."
+   ],
+   "lien": [
+    "Une entreprise négocie une remise en pensant à ses besoins futurs, puis découvre qu'une liste mise à jour par le fournisseur suffit à en exclure les produits les plus demandés. Le prix réel dépend d'un document que le fournisseur modifie lui-même. Pour les entités soumises à DORA, la clause qui renvoie à ce type de liste et les conditions de changement de prix font partie de ce qu'il faut suivre chez chaque prestataire de cloud.",
+    "Dans un contrat cloud, qui peut changer la liste de ce qui est remisé, et avec quel préavis ?"
+   ],
+   "sources": [
+    {
+     "label": "Le Monde Informatique : AWS prive les entreprises de remises sur les réservations de GPU Rubin, 30 décembre 2026",
+     "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin"
+    },
+    {
+     "label": "AWS : liste des services non éligibles aux remises (Ineligible Services, en anglais), mise à jour le 28 décembre 2026",
+     "url": "https://ineligibleserviceslist.s3.amazonaws.com/s3.amazonaws.com/Ineligible+Services.pdf"
+    },
+    {
+     "label": "AWS : disponibilité des instances P7-Rubin et des UltraServers P7-VeraRubin (en anglais), 1er décembre 2026",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+    }
+   ],
+   "mini": {
+    "fait": "AWS a exclu le 28 décembre ses nouvelles réservations de puces d'IA des remises négociées par ses grands clients.",
+    "consequence": "Les machines à puces Nvidia Rubin, louées depuis le 1er décembre, se paient au tarif affiché, sans la remise du contrat.",
+    "dependance": "Le prix réel dépend d'une liste publique qu'AWS met à jour lui-même, et à laquelle les contrats renvoient."
+   },
+   "impact": {
+    "status": "Notre sonde n'a pas mesuré cet événement",
+    "level": "green",
+    "rows": [
+     [
+      "Ce que la sonde a vu",
+      "Notre sonde n'a pas mesuré cet événement"
+     ]
+    ],
+    "ctas": [
+     [
+      "#meteo",
+      "Voir ma météo →",
+      "btn-yellow"
+     ],
+     [
+      "#rapports",
+      "Mes rapports",
+      "btn-outline"
+     ]
+    ]
+   },
+   "publie_le": "2026-12-31T09:37:40+00:00"
+  },
+  {
    "id": "20261231-cyberattaques-l-etat-coupera-lui-meme-ses-sites-pa",
    "rubrique": "une",
    "date": "2026-12-31",
@@ -5281,7 +5347,7 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2026-12-31T09:35:06+00:00",
+ "mis_a_jour": "2026-12-31T09:37:40+00:00",
  "redirections": {
   "20261228-par-crainte-des-pirates-des-banques-eteignent-elle": "20261228-votre-banque-peut-eteindre-son-appli-sans-etre-en-"
  }
