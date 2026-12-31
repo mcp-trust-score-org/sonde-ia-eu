@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2026-12-31T01:24:31Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-31T01:11:00Z
+Généré le 2026-12-31T02:24:39Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2026-12-31T02:11:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -8,7 +8,6 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 |---|---|---|---|---|---|
 | **Aucune anomalie** | Mistral | Cloudflare : Dashboard unavailable for some users | 2026-12-26T21:54:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Mistral | Cloudflare : Increased HTTP 522 Errors in Frankfurt, Germany | 2026-12-24T09:28:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
-| **Aucune anomalie** | Mistral | Cloudflare : Elevated errors when creating Workers with static assets | 2026-12-24T02:15:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017 | 2026-12-18T16:28:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [Generative APIs] - Instabilities on GLM 5.3 model | 2026-12-09T11:21:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 | **Aucune anomalie** | Scaleway | [GENERATIVE API] GPT-OSS-120B model downtime | 2026-12-01T12:30:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
@@ -23,11 +22,6 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 ### Cloudflare : Increased HTTP 522 Errors in Frankfurt, Germany — Mistral
 - Tag : **Aucune anomalie**
 - Mesures dans la fenêtre : 10
-- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
-
-### Cloudflare : Elevated errors when creating Workers with static assets — Mistral
-- Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 8
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### [Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017 — Scaleway
