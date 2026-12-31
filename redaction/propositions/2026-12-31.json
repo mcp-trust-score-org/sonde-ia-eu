@@ -8,1030 +8,256 @@
    "format": "a_chaud",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
+   "auteur": "Claude (revue du matin)",
    "theme": "cybersecurite",
    "image": "assets/photos/cyber.jpg",
+   "alertes_charte": [],
+   "fiche": {
+    "sujet": "Le Premier ministre annonce sur X, le 30 décembre 2026, que l'État interrompra préventivement certains services en ligne en cas d'attaque",
+    "technologie": "Sites et services numériques de l'État (*.gouv.fr) mis en maintenance par précaution",
+    "preuve": "Clubic : le gouvernement interrompra préventivement certains services numériques le temps de corriger les failles (message de Sébastien Lecornu sur X) ; Next : des dizaines de sites .gouv.fr en maintenance le 18 décembre"
+   },
    "article": {
-    "tag": "À chaud",
-    "title": "La France <mark>à la merci des pirates</mark> ?",
-    "chapo": "Fin 2026, la France a connu une série de cyberattaques touchant administrations et grandes entreprises. Canal+ et Monoprix ont annoncé des fuites de données clients. Ces incidents relancent le débat sur la fragilité de notre dépendance aux services numériques.",
+    "tag": "Cybersécurité, À chaud",
+    "title": "Cyberattaques : l'État <mark>coupera lui-même ses sites</mark> par précaution",
+    "chapo": "Peu après le piratage du site de l'Assemblée nationale, le Premier ministre a prévenu : quand une attaque sera détectée, l'État n'hésitera pas à interrompre certains services en ligne, le temps de corriger. Il demande aux Français d'accepter ces coupures. Une page « en maintenance » peut donc désormais être un choix de sécurité, et pas une panne.",
     "fait": [
-     "À la fin de l'année 2026, plusieurs entreprises françaises, dont Canal+ et Monoprix, ont signalé des fuites de données suite à des cyberattaques.",
-     "Ces révélations soulignent la montée en fréquence des menaces numériques."
+     "Sur le réseau X, Sébastien Lecornu décrit une vague de cyberattaques « d'une ampleur et d'une intensité sans précédent », selon Next. Il annonce que l'État interrompra préventivement certains services numériques dès qu'une attaque est détectée, le temps de corriger les failles et d'éviter qu'elle se propage. Il présente ces coupures comme temporaires et reconnaît, selon Clubic, qu'il n'existe pas de solution toute faite.",
+     "La pratique n'est pas tout à fait nouvelle. Le 18 décembre, Next comptait déjà des dizaines de sites en .gouv.fr en maintenance, de justice.gouv.fr à logement.gouv.fr, certains après une attaque, d'autres par précaution. Depuis l'été, la doctrine affichée par le gouvernement face aux intrusions tient en deux verbes : détecter et interrompre."
     ],
     "consequence": [
-     "Les données personnelles des clients ont pu être exposées, obligeant les groupes à informer leurs usagers et à renforcer leurs systèmes de sécurité.",
-     "Cette réaction montre la difficulté des organisations à protéger leurs actifs numériques."
+     "Pour l'usager, une page « en maintenance » ne dit plus si le site est en panne, attaqué ou débranché volontairement. Le message du Premier ministre ne donne ni la liste des services qui pourraient être coupés, ni de durée maximale. Côté moyens, le gouvernement met en avant des crédits de France 2030 pour automatiser la détection des attaques et la correction des failles.",
+     "Couper vite est une règle classique de sécurité : un système débranché ne fuit plus. Mais elle a un prix, et ce sont les usagers, particuliers comme entreprises, qui le paient en attente : la protection des données passe avant la disponibilité du service."
     ],
     "lien": [
-     "Face à ces attaques, la dépendance des entreprises aux services numériques devient un point de vulnérabilité stratégique.",
-     "Comment les dirigeants peuvent-ils réduire ce risque avant la prochaine vague ?"
+     "Déclarations, démarches fiscales, marchés publics : beaucoup d'entreprises passent par des sites de l'État, souvent sans autre voie quand ils ferment. Les plans de continuité préparés pour NIS2 ou DORA recensent surtout les fournisseurs privés. Les services publics en ligne méritent la même ligne, avec la même question : que fait-on s'ils ferment par précaution la veille d'une échéance ?",
+     "Dans une entreprise, quelle démarche en ligne serait bloquée si le site de l'administration fermait une semaine ?"
     ],
     "une_mini": {
-     "fait": "Canal+ et Monoprix subissent des fuites de données après des cyberattaques.",
-     "consequence": "Les clients risquent l'exposition de leurs informations personnelles.",
-     "dependance": "Ces incidents montrent que les entreprises françaises dépendent trop des systèmes numériques."
+     "fait": "Sébastien Lecornu annonce que l'État coupera certains services en ligne par précaution dès qu'une attaque sera détectée.",
+     "consequence": "Les usagers devront accepter des sites en maintenance, sans liste des services visés ni durée annoncée.",
+     "dependance": "Une démarche en ligne auprès de l'État peut s'arrêter du jour au lendemain, par décision de sécurité."
     },
     "sources": [
      {
-      "label": "France 24 – Les clés de l'info",
-      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates"
+      "label": "Clubic : Cyberattaques, Sébastien Lecornu prévient qu'il faudra accepter les « interruptions temporaires » de services en ligne, 30 décembre 2026",
+      "url": "https://www.clubic.com/actualite-646222-cyberattaques-sebastien-lecornu-previent-il-faudra-a-l-avenir-accepter-les-interruptions-temporaires-de-services-en-ligne.html"
      },
      {
-      "label": "Le Monde Informatique – Cyberattaques : Canal+ et Monoprix",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees"
+      "label": "Next : Face aux cyberattaques, l'État débranche des sites et prévient que ce n'est pas fini, 30 décembre 2026",
+      "url": "https://next.ink/276188/face-aux-cyberattaques-letat-debranche-des-sites-et-previent-que-ce-nest-pas-fini/"
+     },
+     {
+      "label": "Gouvernement (info.gouv.fr) : Protection des données des Français, l'État poursuit une stratégie accélérée de sécurisation, 17 août 2026",
+      "url": "https://www.info.gouv.fr/communique/protection-des-donnees-des-francais-l-etat-poursuit-une-strategie-acceleree-de-securisation"
      }
     ],
-    "a_verifier": [
-     "Vérifier la date exacte de la communication des fuites par Canal+ et Monoprix",
-     "Confirmer le nombre de dossiers ou de personnes potentiellement affectés"
-    ],
+    "a_verifier": [],
     "dessous": {
-     "voit": "Des fuites de données chez Canal+ et Monoprix",
-     "choc": "Tu pensais que tes achats étaient sûrs. Les pirates ont déjà ouvert la porte.",
-     "source": "Le Monde Informatique",
-     "loupe": "ton panier en ligne a été piraté",
-     "objet": "badge"
+     "voit": "Des sites publics affichent « en maintenance ».",
+     "choc": "Le site affiche « en maintenance ». Parfois, c'est l'État qui l'a débranché lui-même, par prudence.",
+     "source": "Premier ministre, via Clubic et Next",
+     "loupe": "ce n'est pas une panne, on t'a débranché",
+     "objet": "prise"
     },
     "concerne": []
-   },
+   }
+  },
+  {
+   "rubrique": "une",
+   "format": "a_chaud",
+   "origine": "hors_panne",
+   "tag_interne": "Non mesuré",
+   "auteur": "Claude (revue du matin)",
+   "theme": "cloud",
+   "image": "assets/photos/cloud.jpg",
+   "alertes_charte": [],
    "fiche": {
-    "sujet": "Cyberattaques",
-    "dependance": "Les entreprises sont de plus en plus dépendantes des services numériques, et les récentes cyberattaques montrent la fragilité de cette dépendance",
-    "articles_de_presse": [
+    "sujet": "AWS ajoute le 28 décembre 2026 ses nouvelles offres de réservation de puces d'IA (lancées depuis le 1er décembre) à la liste des services exclus des remises négociées",
+    "technologie": "Location de puces Nvidia Rubin dans le cloud d'Amazon (EC2 Capacity Blocks, SageMaker Flexible Training Plans)",
+    "preuve": "Document AWS « Ineligible Services », mis à jour le 28/12/2026 : « Amazon EC2 Capacity Blocks offerings (that become generally available on or after December 1, 2026) »"
+   },
+   "article": {
+    "tag": "Cloud, À chaud",
+    "title": "Puces Rubin : AWS <mark>prive ses grands clients</mark> de leurs remises",
+    "chapo": "Amazon Web Services a modifié juste après Noël, sans annonce, la liste des offres qui échappent aux remises négociées par ses plus gros clients. Les nouvelles réservations de puces pour l'IA, dont les dernières Nvidia Rubin, y figurent désormais. Le changement a été repéré par un spécialiste des coûts du cloud.",
+    "fait": [
+     "Chez AWS, les grandes entreprises signent des contrats qui leur accordent une remise générale sur leurs dépenses. Un document public, la liste des « services non éligibles », dit ce qui échappe à cette remise, et les contrats y renvoient. Mis à jour le 28 décembre, il ajoute deux offres : les « Capacity Blocks », qui réservent des puces pour une durée fixe, et les plans d'entraînement de SageMaker, l'atelier d'IA d'Amazon.",
+     "L'exclusion ne vise que les offres lancées depuis début décembre. C'est justement le moment où AWS a ouvert à la location, par ces réservations, ses nouvelles machines à puces Nvidia Rubin, aux États-Unis. Le changement a été repéré par Corey Quinn, spécialiste de l'économie du cloud, et détaillé par Le Monde Informatique."
+    ],
+    "consequence": [
+     "Pour un client qui réserve ces nouvelles machines, la remise de son contrat ne s'applique plus : il paie le tarif affiché. Selon Le Monde Informatique, la plus grosse configuration se loue des centaines de milliers de dollars la semaine, si bien qu'une remise même modeste pèse lourd. Les réservations déjà proposées avant décembre ne sont pas concernées.",
+     "Les remises négociées ne sont pas publiques et chaque contrat peut différer, rappelle le journal. Mais le principe est posé : la remise couvre ce qui existe déjà, pas forcément ce qui arrive ensuite, alors que les nouvelles puces sont précisément celles que tout le monde veut."
+    ],
+    "lien": [
+     "Une entreprise négocie une remise en pensant à ses besoins futurs, puis découvre qu'une liste mise à jour par le fournisseur suffit à en exclure les produits les plus demandés. Le prix réel dépend d'un document que le fournisseur modifie lui-même. Pour les entités soumises à DORA, la clause qui renvoie à ce type de liste et les conditions de changement de prix font partie de ce qu'il faut suivre chez chaque prestataire de cloud.",
+     "Dans un contrat cloud, qui peut changer la liste de ce qui est remisé, et avec quel préavis ?"
+    ],
+    "une_mini": {
+     "fait": "AWS a exclu le 28 décembre ses nouvelles réservations de puces d'IA des remises négociées par ses grands clients.",
+     "consequence": "Les machines à puces Nvidia Rubin, louées depuis le 1er décembre, se paient au tarif affiché, sans la remise du contrat.",
+     "dependance": "Le prix réel dépend d'une liste publique qu'AWS met à jour lui-même, et à laquelle les contrats renvoient."
+    },
+    "sources": [
      {
-      "media": "France 24",
-      "titre": "Les clés de l'info - Cyberattaques : la France à la merci des pirates ?",
-      "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
-      "etat": "lu",
-      "texte": "Pour afficher ce contenu YouTube, il est nécessaire d'autoriser les cookies de mesure d'audience et de publicité.\nUne extension de votre navigateur semble bloquer le chargement du lecteur vidéo. Pour pouvoir regarder ce contenu, vous devez la désactiver ou la désinstaller.\nAprès le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de cyberattaques d'une ampleur et d'une intensité sans précédent. Comment faire face ? On vous dit tout.\nLe contenu auquel vous tentez d'accéder n'existe pas ou n'est plus disponible."
+      "label": "Le Monde Informatique : AWS prive les entreprises de remises sur les réservations de GPU Rubin, 30 décembre 2026",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin"
      },
      {
-      "media": "Le Monde Informatique",
-      "titre": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
-      "etat": "lu",
-      "texte": "La fin d'année 2026 est marquée par une succession d'incidents de cybersécurité touchant aussi bien les administrations que les grandes entreprises françaises. Derniers acteurs concernés : Canal+ et Monoprix. Les deux groupes ont informé leurs clients de possibles compromissions de données personnelles à la suite de cyberattaques distinctes. Pour Canal+, l'incident trouve son origine chez Isoskèle, un prestataire spécialisé dans le traitement des données clients et filiale de La Poste. Cette société intervient notamment dans la mise à jour des coordonnées des abonnés de la chaîne. L'intrusion, revendiquée par le groupe de cybercriminels Brain Cipher, aurait permis d'accéder à certaines informations concernant les clients de Canal+.\nSelon les informations communiquées aux abonnés, les données potentiellement exposées comprennent les noms, prénoms, adresses postales, adresses électroniques et numéros de téléphone. Le groupe audiovisuel précise toutefois que les coordonnées bancaires, les identifiants et les mots de passe de ses clients ne sont pas concernés par cet incident.\nCette affaire illustre une nouvelle fois les risques associés à la dépendance des entreprises à leurs prestataires IT et métiers. En confiant une partie du traitement des données clients à un tiers, les organisations étendent de fait leur surface d'exposition aux cybermenaces. Une compromission chez un sous-traitant peut ainsi avoir des répercussions sur plusieurs donneurs d'ordre, sans que leurs propres infrastructures aient nécessairement été directement infiltrées.\nDans le cas d'Isoskèle, d'autres organisations pourraient également être concernées. Des données associées notamment à La Poste, Carrefour, EDF, Dior ou Axa auraient été exposées selon les informations rapportées par ZDNet et FrenchBreaches. L'étendue exacte de ces éventuelles compromissions reste cependant à établir. Pour les entreprises, cet incident rappelle l'importance de renforcer les contrôles de sécurité chez les fournisseurs, de limiter les accès aux seules données nécessaires et d'intégrer le risque cyber des prestataires dans les audits de sécurité.\nDe son côté, Monoprix a également averti ses clients d'une cyberattaque. L'enseigne du groupe Plesio (ex-Casino) indique que plusieurs catégories de données personnelles pourraient avoir été compromises : noms, prénoms, adresses postales, adresses e-mail, numéros de téléphone, dates de naissance et informations relatives aux comptes de fidélité. En revanche, les coordonnées bancaires et les mots de passe ne seraient pas concernés. L'enseigne n'a pas été en mesure de préciser le nombre de clients potentiellement touchés au moment de la communication de l'incident. Monoprix affirme que la situation est désormais maîtrisée et indique avoir notifié la Commission nationale de l'informatique et des libertés (Cnil). Cette démarche s'inscrit dans les obligations prévues par le règlement général sur la protection des données (RGPD), qui impose notamment de notifier les violations de données à l'autorité de contrôle dans les meilleurs délais et, si possible, dans les 72 heures après en avoir pris connaissance.\nLa nature des informations potentiellement dérobées expose néanmoins les clients à des risques de phishing et d'usurpation d'identité. Les cybercriminels peuvent exploiter des coordonnées authentiques pour concevoir des messages frauduleux particulièrement crédibles, en se faisant passer pour un service client, un transporteur ou un programme de fidélité.\nCes deux incidents interviennent dans un contexte de forte activité cybercriminelle. Selon le recensement relayé par TF1 Info le 30 décembre, environ 360 cyberattaques ont été enregistrées en France depuis le début du mois. Plusieurs grandes enseignes et services publics figurent parmi les victimes récentes, notamment E. Leclerc, Fnac-Darty, Monoprix et Canal+, mais aussi différentes plateformes administratives. Le cadastre et le portail de paiement des amendes ont également été concernés par des incidents de sécurité.\nCette concentration d'attaques pendant les fêtes de fin d'année n'est pas nécessairement fortuite. Les périodes de congés peuvent réduire les effectifs des équipes informatiques et de cybersécurité, ralentir les opérations de surveillance et allonger les délais de réaction face à une intrusion."
+      "label": "AWS : liste des services non éligibles aux remises (Ineligible Services, en anglais), mise à jour le 28 décembre 2026",
+      "url": "https://ineligibleserviceslist.s3.amazonaws.com/s3.amazonaws.com/Ineligible+Services.pdf"
+     },
+     {
+      "label": "AWS : disponibilité des instances P7-Rubin et des UltraServers P7-VeraRubin (en anglais), 1er décembre 2026",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
      }
     ],
-    "mesures_de_la_sonde": "Sans objet : ce sujet ne vient pas d'une panne. N'invente aucune mesure de la sonde.",
-    "sujets": {
-     "sujets_repris_par_la_presse": [
-      {
-       "nom": "Meta",
-       "medias": [
-        "BBC News",
-        "Le Monde Informatique",
-        "Les Numériques",
-        "Next",
-        "Pixels (Le Monde)",
-        "TechCrunch (IA)",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Next",
-         "titre": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
-         "url": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/",
-         "date": "2026-12-30T16:22+00:00",
-         "resume": "Le directeur du Superintelligence Labs de Meta a également avancé que «&#160;les humains sont tellement stupides », et même « attardés », que « de toute évidence, l’IA sera plus douée que nous pour gagner de l’argent ». Au point de générer tant de richesse que les gouvernements devront se transformer en États-providence afin de [&#8230;]"
-        },
-        {
-         "media": "BBC News",
-         "titre": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
-         "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-         "date": "2026-12-30T15:32+00:00",
-         "resume": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
-         "date": "2026-12-30T13:00+00:00",
-         "resume": "Dans une conversation privée révélée par le New York Times, Alexandr Wang dénigrait les capacités intellectuelles humaines et évoquait le remplacement des travailleurs par l'IA. Il a présenté ses excuses sur X pour le langage employé. Ses déclarations contrastent avec le discours public de Mark Zuckerberg, qui mise sur l'intelligence artificielle pour stimuler la création d'entreprises et d'emploi"
-        },
-        {
-         "media": "Les Numériques",
-         "titre": "Après avoir traité les humains d’“attardés”, le patron de l’IA chez Meta présente ses excuses",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/apres-avoir-traite-les-humains-d-attardes-le-patron-de-l-ia-chez-meta-s-excuse-n270181.html",
-         "date": "2026-12-30T11:45+00:00",
-         "resume": "Enregistré à son insu, le patron de l’IA chez Meta affirme que les machines vont remplacer les humains, qu’il traite d’“attardés”, avant de présenter ses excuses face aux retombées de ses propos."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "\"Les humains sont tellement stupides\" : le directeur de l'intelligence artificielle de Meta s'excuse après avoir qualifié les humains d'\"attardés\"",
-         "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/les-humains-sont-tellement-stupides-le-directeur-de-l-intelligence-artificielle-de-meta-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_8349773.html",
-         "date": "2026-12-30T10:47+00:00",
-         "resume": "Alexandr Wang avait tenu ces propos jugés très offensants lors d'une rencontre privée avec des dirigeants de start-up de la Silicon Valley durant l'été 2026."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Le patron de l’IA de Meta, Alexandr Wang, s’excuse après avoir qualifié les humains d’« attardés »",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/30/le-patron-de-l-ia-de-meta-alexandr-wang-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_6826566_4408996.html",
-         "date": "2026-12-30T08:54+00:00",
-         "resume": "« On est vraiment des attardés. Les humains sont tellement stupides. L’IA sera à coup sûr meilleure que les humains pour monter des entreprises », avait lancé le dirigeant de 29 ans l’été dernier devant des fondateurs de start-up de la Silicon Valley."
-        }
-       ]
-      },
-      {
-       "nom": "Assemblée",
-       "medias": [
-        "Clubic",
-        "Le Monde Informatique",
-        "Next",
-        "Pixels (Le Monde)",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "franceinfo",
-         "titre": "DOCUMENT FRANCEINFO. Le hacker qui revendique les cyberattaques contre l'Assemblée nationale affirme avoir agi \"pour l'argent\" et \"pour le fun\"",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/document-franceinfo-le-hacker-qui-revendique-les-cyberattaques-contre-l-assemblee-nationale-et-le-cadastre-affirme-avoir-agi-pour-l-argent-et-pour-le-fun_8350052.html",
-         "date": "2026-12-30T15:29+00:00",
-         "resume": "Celui qui se fait appeler 0xRuby assure mercredi dans un échange avec franceinfo que les sites étaient \"faciles à pirater\". Ce dernier revendique notamment avoir dérobé 35 millions de lignes de données sur les sites de l'Assemblée nationale et des élections législatives."
-        },
-        {
-         "media": "Clubic",
-         "titre": "Des données de visiteurs de l'Assemblée nationale auraient été volées et mises en vente par le pirate présumé du cadastre",
-         "url": "https://www.clubic.com/actualite-646228-assemblee-nationale-piratage-donnees-visiteurs-pirate-cadastre.html",
-         "date": "2026-12-30T14:25+00:00",
-         "resume": "Votre nom se trouve peut-être dans les fichiers mis en vente par le pirate présumé du cadastre, si vous avez un jour réservé une visite à l'Assemblée nationale. Il affirme détenir 35 millions d'enregistrements et 58 594 comptes, mais l'institution n'a pas confirmé ce vol."
-        },
-        {
-         "media": "Next",
-         "titre": "☕️ [Màj] Le pirate du site de l’Assemblée nationale met en vente 1,69 Go de données",
-         "url": "https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage/",
-         "date": "2026-12-30T14:09+00:00",
-         "resume": "Mise à jour du 30 décembre à 15h00. Le pirate 0xRuby a mis en vente ce qu’il affirme avoir récupéré sur le site de l’Assemblée nationale (via un dump des bases de données). Le total représenterait 35 millions de lignes et près de 60 000 comptes. Il y aurait également les secrets et configurations du [&#8230;]"
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
-         "date": "2026-12-30T09:53+00:00",
-         "resume": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre. Les deux portails institutionnels ont été mis hors ligne après l’affichage d’un message revendiquant l’intrusion sous le pseudonyme 0xRuby."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives toujours inaccessibles ; une enquête ouverte",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
-         "date": "2026-12-30T07:30+00:00",
-         "resume": "Selon le site spécialisé dans les fuites de données FrenchBreaches qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre."
-        },
-        {
-         "media": "franceinfo",
-         "titre": "\"Une cyberattaque généralement anodine\", mais qui peut en cacher d'autres : qu'est-ce qu'un \"défaçage\", le piratage qui a touché le site de l'Assemblée nationale ?",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-cyberattaque-generalement-anodine-mais-qui-peut-en-cacher-d-autres-qu-est-ce-qu-un-defacage-le-piratage-qui-a-touche-le-site-de-l-assemblee-nationale_8349947.html",
-         "date": "2026-12-30T14:53+00:00",
-         "resume": "Ce type de cyberattaque, très visible, n'a généralement pas de conséquences pour les internautes et sert surtout à passer des messages politiques ou à marquer les esprits. Mais il peut cacher une infection plus grave."
-        }
-       ]
-      },
-      {
-       "nom": "Cyberattaques",
-       "medias": [
-        "20 Minutes",
-        "Clubic",
-        "France 24",
-        "Le Monde Informatique"
-       ],
-       "articles": [
-        {
-         "media": "France 24",
-         "titre": "Cyberattaques : la France à la merci des pirates ?",
-         "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
-         "date": "2026-12-30T20:54+00:00",
-         "resume": "Après le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de cyberattaques d'une ampleur et d'une intensité sans précédent. Comment faire face ? On vous dit tout."
-        },
-        {
-         "media": "Clubic",
-         "titre": "Cyberattaques : Sébastien Lecornu prévient, il faudra à l'avenir accepter les \"interruptions temporaires\" de services en ligne",
-         "url": "https://www.clubic.com/actualite-646222-cyberattaques-sebastien-lecornu-previent-il-faudra-a-l-avenir-accepter-les-interruptions-temporaires-de-services-en-ligne.html",
-         "date": "2026-12-30T13:57+00:00",
-         "resume": "La cybersécurité est le grand sujet de fin d'année dans le monde, à cause de l'IA qui facilite grandement les cyberattaques. Et le premier ministre prévient les Français d'un changement de paradigme dans le domaine !"
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
-         "date": "2026-12-30T13:35+00:00",
-         "resume": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients. Pour le groupe audiovisuel, la compromission concerne un prestataire, Isoskèle, tandis que le distributeur indique avoir maîtrisé l'incident."
-        },
-        {
-         "media": "20 Minutes",
-         "titre": "Cyberattaques : Peut-on se faire indemniser pour le vol de nos données personnelles ?",
-         "url": "https://www.20minutes.fr/societe/4272447-20261230-cyberattaques-peut-faire-indemniser-vol-donnees-personnelles",
-         "date": "2026-12-30T05:47+00:00",
-         "resume": "Les fuites de données personnelles se succèdent sans que les principaux intéressés ne puissent faire quoi que ce soit pour les empêcher. Devant le fait accompli, on peut au moins espérer une indemnisation du préjudice"
-        }
-       ]
-      },
-      {
-       "nom": "Etats-Unis",
-       "medias": [
-        "Le Monde",
-        "Pixels (Le Monde)",
-        "franceinfo",
-        "franceinfo Économie"
-       ],
-       "articles": [
-        {
-         "media": "franceinfo",
-         "titre": "Aux Etats-Unis : faire payer l'accès à Truth Social est probablement inconstitutionnel, selon un juge fédéral",
-         "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html",
-         "date": "2026-12-30T22:50+00:00",
-         "resume": "La plateforme de Donald Trump propose aux investisseurs de débourser jusqu'à 100 000 dollars par mois pour obtenir les messages du président américain, avec une légère avance sur le grand public."
-        },
-        {
-         "media": "franceinfo Économie",
-         "titre": "La loi américaine qui libéralise les appellations alimentaires est une \"offensive\" des Etats-Unis sur les marchés tiers, selon la ministre de l'Agriculture",
-         "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-loi-americaine-qui-liberalise-les-appellations-alimentaires-est-une-offensive-des-etats-unis-sur-les-marches-tiers-selon-la-ministre-de-l-agriculture_8350451.html",
-         "date": "2026-12-30T19:53+00:00",
-         "resume": "Le Farm Bill adopté par le Congrès américain contient une clause pour pousser le gouvernement américain à lutter contre les barrières à l'exportation concernant les indications géographiques protégées."
-        },
-        {
-         "media": "Pixels (Le Monde)",
-         "titre": "Snapchat : les adolescents ne pourront pas passer plus de quatre-vingt-dix minutes par jour sur l’application dans une grande partie des Etats-Unis",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/30/snapchat-les-adolescents-ne-pourront-pas-passer-plus-de-quatre-vingt-dix-minutes-par-jour-sur-l-application-dans-une-grande-partie-des-etats-unis_6826629_4408996.html",
-         "date": "2026-12-30T17:54+00:00",
-         "resume": "Les utilisateurs de moins de 18 ans n’auront plus accès aux contenus de minuit à 6 heures, en plus d’une limitation par défaut à une heure et demie chaque jour. La messagerie échappe à ces deux restrictions, que seul un parent pourra assouplir."
-        },
-        {
-         "media": "Le Monde",
-         "titre": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers »",
-         "url": "https://www.lemonde.fr/international/article/2026/12/30/aux-etats-unis-la-sante-de-millions-d-americains-menacee-par-les-nouvelles-reformes-j-ai-du-renoncer-a-des-examens-medicaux-devenus-trop-chers_6826551_3210.html",
-         "date": "2026-12-30T04:30+00:00",
-         "resume": "Une réforme de Medicaid est prévue pour 2027, et la fin des subventions au système de l’Obamacare est, elle, effective depuis 2026. Une situation que les démocrates, forts de leur nouvelle majorité au Congrès, espèrent faire évoluer."
-        }
-       ]
-      },
-      {
-       "nom": "Lecornu",
-       "medias": [
-        "Clubic",
-        "Le Monde Informatique",
-        "Numerama",
-        "franceinfo"
-       ],
-       "articles": [
-        {
-         "media": "Clubic",
-         "titre": "Cyberattaques : Sébastien Lecornu prévient, il faudra à l'avenir accepter les \"interruptions temporaires\" de services en ligne",
-         "url": "https://www.clubic.com/actualite-646222-cyberattaques-sebastien-lecornu-previent-il-faudra-a-l-avenir-accepter-les-interruptions-temporaires-de-services-en-ligne.html",
-         "date": "2026-12-30T13:57+00:00",
-         "resume": "La cybersécurité est le grand sujet de fin d'année dans le monde, à cause de l'IA qui facilite grandement les cyberattaques. Et le premier ministre prévient les Français d'un changement de paradigme dans le domaine !"
-        },
-        {
-         "media": "franceinfo",
-         "titre": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html",
-         "date": "2026-12-30T12:44+00:00",
-         "resume": "Le Premier ministre a reconnu mercredi que \"l'intelligence artificielle permet désormais une industrialisation des attaques qui met à rude épreuve nos capacités de cyberdéfense, comme celles de nos partenaires étrangers\"."
-        },
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
-         "date": "2026-12-30T11:53+00:00",
-         "resume": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes existants et réclame une publication rapide des décrets d'application de la loi qui transpose NIS 2. Le gouvernement travaille également avec Mistral AI sur la cyberdéfense."
-        },
-        {
-         "media": "Numerama",
-         "titre": "« Il faudra encore accepter ces interruptions » : après les piratages en série, Sébastien Lecornu demande aux Français de s’habituer aux sites en maintenance",
-         "url": "https://www.numerama.com/cyberguerre/2410413-il-faudra-encore-accepter-ces-interruptions-apres-les-piratages-en-serie-sebastien-lecornu-demande-aux-francais-de-shabituer-aux-sites-en-maintenance.html",
-         "date": "2026-12-30T11:21+00:00",
-         "resume": "Alors que plusieurs sites publics sont hors ligne après des cyberattaques avérées ou suspectées, le Premier ministre a défendu ces coupures ce 30 décembre. Il promet aussi d'accélérer la sécurisation de l'État et l'application de la loi Résilience."
-        }
-       ]
-      },
-      {
-       "nom": "SpaceX",
-       "medias": [
-        "Clubic",
-        "Hacker News",
-        "Next",
-        "The Register"
-       ],
-       "articles": [
-        {
-         "media": "Hacker News",
-         "titre": "SpaceX used Anthropic AI to train Grok",
-         "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-         "date": "2026-12-30T18:09+00:00",
-         "resume": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 473 # Comments: 393"
-        },
-        {
-         "media": "Next",
-         "titre": "SpaceX veut lancer un réseau de satellites pour les communications lunaires : LunarLink",
-         "url": "https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/",
-         "date": "2026-12-30T15:54+00:00",
-         "resume": "Après Starlink autour de la Terre, l&#8217;entreprise d&#8217;Elon Musk veut mettre en place un réseau satellitaire pour les communications sur la Lune et entre la Terre et son satellite naturel. SpaceX a formellement demandé l&#8217;autorisation à l&#8217;agence américaine de réglementation des télécommunications (FCC). Alors que Starlink domine largement la course aux constellations satellitaire"
-        },
-        {
-         "media": "The Register",
-         "titre": "SpaceX unveils plans to sling satellites at the the Moon",
-         "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
-         "date": "2026-12-30T15:26+00:00",
-         "resume": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon"
-        },
-        {
-         "media": "Clubic",
-         "titre": "L'Europe prévoit 5 satellites pour installer Internet sur la Lune, SpaceX en veut 605 avec \"Lunarlink\"",
-         "url": "https://www.clubic.com/actualite-646153-l-europe-prevoit-5-satellites-pour-installer-internet-sur-la-lune-spacex-en-veut-605-avec-lunarlink.html",
-         "date": "2026-12-29T18:56+00:00",
-         "resume": "SpaceX a demandé mardi l'autorisation de lancer Lunarlink, une constellation de 605 satellites destinée à connecter la Lune à Internet. Le projet doit encore obtenir le feu vert de la FCC, le régulateur américain des télécoms."
-        }
-       ]
-      },
-      {
-       "nom": "Cuba",
-       "medias": [
-        "France 24",
-        "Le Grand Continent",
-        "franceinfo Économie"
-       ],
-       "articles": [
-        {
-         "media": "France 24",
-         "titre": "La crise des déchets à Cuba est-elle réellement la faute du communisme ?",
-         "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-crise-d%C3%A9chets-cuba-est-elle-r%C3%A9ellement-faute-communisme",
-         "date": "2026-12-30T16:54+00:00",
-         "resume": "Depuis les frappes états-uniennes de lundi à Cuba, des montages vidéo montrant des amas de déchets à La Havane circulent sur les réseaux sociaux, où des utilisateurs, proches de la mouvance trumpiste, tiennent entièrement responsable le gouvernement communiste de l’île. Si la crise des déchets relève d’un choix politique de Cuba, elle découle directement du blocus imposé par les États-Unis, estime"
-        },
-        {
-         "media": "franceinfo Économie",
-         "titre": "Des métaux \"essentiels\" : le nickel et le cobalt, les autres motivations de Donald Trump pour cibler Cuba ?",
-         "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/des-metaux-essentiels-le-nickel-et-cobalt-les-autres-motivations-de-donald-trump-pour-cibler-cuba_8348705.html",
-         "date": "2026-12-30T14:43+00:00",
-         "resume": "Deux jours après les frappes américaines sur le port de La Havane, les spéculations vont bon train sur les raisons qui ont poussé les Etats-Unis à attaquer l'île communiste, dont le sous-sol abrite des métaux stratégiques."
-        },
-        {
-         "media": "Le Grand Continent",
-         "titre": "De Maduro à Cuba en passant par l’Iran et le Pape, les pics de l’année géopolitique 2026 en un graphique inédit",
-         "url": "https://legrandcontinent.eu/fr/2026/12/30/2026-retrospective-dune-annee-geopolitique/",
-         "date": "2026-12-30T05:30+00:00",
-         "resume": "Parmi les grandes tendances qui se dégagent de notre analyse des données de Google en 2026&#160;: la guerre en Iran a éclipsé celle en Ukraine dans les recherches internet, sauf dans une grande partie de l’Europe du Nord et de l’Est. L’article De Maduro à Cuba en passant par l’Iran et le Pape, les pics de l’année géopolitique 2026 en un graphique inédit est apparu en premier sur Le Grand Continent"
-        }
-       ]
-      },
-      {
-       "nom": "Microsoft",
-       "medias": [
-        "Clubic",
-        "Le Monde Informatique",
-        "Next"
-       ],
-       "articles": [
-        {
-         "media": "Le Monde Informatique",
-         "titre": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
-         "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
-         "date": "2026-12-30T14:23+00:00",
-         "resume": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonctionnalité permet aux équipes de sécurité d'identifier les défaillances de leurs automatisations et de configurer des alertes en KQL."
-        },
-        {
-         "media": "Next",
-         "titre": "Microsoft raconte comment les agents IA ont réécrit l’interface de Photos",
-         "url": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/",
-         "date": "2026-12-30T07:01+00:00",
-         "resume": "Les agents IA ont écrit l&#8217;essentiel du code de la nouvelle interface de Photos dans Windows 11. Un gain de temps appréciable pour les développeurs de Microsoft, qui ont toutefois dû consacrer une bonne partie de l&#8217;année à mettre au point des outils pour vérifier le travail de leurs nouveaux « assistants ». Si le [&#8230;]"
-        },
-        {
-         "media": "Clubic",
-         "titre": "Un technicien de Microsoft aurait activé avec un script pirate le Windows 11 Pro d'un client qui avait une licence authentique",
-         "url": "https://www.clubic.com/actualite-646165-support-microsoft-script-pirate-massgrave-activation-windows-11-pro.html",
-         "date": "2026-12-30T06:15+00:00",
-         "resume": "Le support de Microsoft aurait débloqué un PC sous Windows 11 Pro avec un outil de piratage, alors que son propriétaire avait une licence en règle. Si vous devez réactiver Windows après un changement de matériel, essayez d'abord les Paramètres avant d'ouvrir votre PC à un technicien."
-        }
-       ]
-      }
-     ],
-     "deja_en_ligne": [
-      "Cachée 26 ans au cœur de Linux, une faille <mark>débusquée par l'IA</mark>",
-      "Un pirate a passé Noël <mark>dans les outils Google</mark> d'un gouvernement",
-      "Puces Nvidia : 576 serveurs vendus sur <mark>une fausse promesse</mark>, selon Singapour",
-      "Un identifiant d'employé a suffi pour <mark>voler du code de deux IA</mark> de Google",
-      "Cadastre : déjà mis en demeure, le fisc <mark>se fait encore voler</mark>",
-      "L'appli Claude pouvait inspecter <mark>136 détails</mark> des PC sans prévenir",
-      "Google <mark>ferme Gemini</mark> aux attaques contre le chiffrement",
-      "Intrusion chez Mistral : des clients prévenus <mark>50 jours après</mark>",
-      "Des pirates menacent de publier <mark>991 Go</mark> d'un grand cabinet d'avocats",
-      "Pour une trentaine de dollars, des pirates <mark>lancent l'IA contre la finance</mark>",
-      "Un sous-traitant de La Poste piraté <mark>fait fuiter l'aéroport de Nice</mark>",
-      "Cyberattaque : Suez éteint d'un coup <mark>24 sites de services d'eau</mark>",
-      "Pas de veto de Trump : la loi sur les puces <mark>rattrape l'Europe</mark>",
-      "Fuite des amendes : l'État pointe <mark>un prestataire</mark> du paiement en ligne",
-      "Alerte de l'Anssi : l'Intérieur <mark>coupe la gestion</mark> de ses mobiles de service"
-     ]
-    }
-   },
-   "alertes_charte": [
-    "L'essentiel en 2 min : « La dépendance » commence par « Ces » : nommez qui ou quoi, la ligne doit se lire seule.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « numérique », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
-   ]
+    "a_verifier": [],
+    "dessous": {
+     "voit": "AWS loue ses nouvelles puces d'IA.",
+     "choc": "Tu as négocié ta remise avec AWS. Sur ses nouvelles puces, elle ne compte plus.",
+     "source": "AWS, liste des services non éligibles",
+     "loupe": "ta remise s'arrête où commence la nouveauté",
+     "objet": "billets"
+    },
+    "concerne": []
+   }
   },
   {
    "rubrique": "tous_connectes",
    "format": "a_chaud",
-   "auteur": "openai/gpt-oss-120b",
-   "image": "assets/photos/savoir.jpg",
+   "auteur": "Claude (revue du matin)",
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg",
+   "alertes_charte": [],
+   "fiche": {
+    "sujet": "ReconX recense le 30 décembre 2026 plus de 2 000 sites piégés contre les iPhone pas à jour ; WhatsApp exige la mise à jour d'iOS",
+    "technologie": "iPhone et système iOS non mis à jour, kits de piratage Coruna et DarkSword, appli WhatsApp",
+    "preuve": "ReconX (rapport du 30/12/2026) : plus de 2 000 sites hébergent ou chargent le code ; Malwarebytes : WhatsApp déconnecte les comptes compromis et rendra la mise à jour obligatoire",
+    "et_vous": "Votre téléphone est-il à jour, ou attendez-vous que WhatsApp vous le rappelle ?"
+   },
    "article": {
-    "tag": "Savoir",
-    "title": "Firefox <mark>gagne 8 millions d’utilisateurs</mark> grâce au DMA, et vous ?",
-    "chapo": "Le Digital Markets Act, nouvelle règle européenne, oblige les grands acteurs du web à offrir plus de visibilité aux alternatives. Firefox a profité de ces obligations et a vu son nombre d’utilisateurs augmenter de plus de 8 millions. Une telle hausse montre que la législation peut réellement influencer nos outils du quotidien.",
+    "tag": "Cybersécurité · Téléphone",
+    "title": "Ouvrir un site suffit à pirater <mark>un iPhone pas à jour</mark>",
+    "chapo": "Une entreprise de sécurité a compté, mercredi, plus de 2 000 sites qui cachent un piège pour les iPhone dont le système n'est pas à jour. Pas besoin de cliquer : ouvrir la page peut suffire. Et WhatsApp a déjà commencé à exiger la mise à jour avant de laisser certains utilisateurs se reconnecter.",
     "fait": [
-     "Firefox a gagné plus de 8 millions d’utilisateurs depuis l’entrée en vigueur du DMA.",
-     "Cette hausse montre que les mesures de concurrence peuvent réellement changer les habitudes numériques."
+     "ReconX, une société de cybersécurité, a passé au crible des millions de sites en se faisant passer pour un iPhone. Son décompte, publié mercredi : plus de deux mille d'entre eux contiennent ou appellent le code de deux « kits » de piratage, Coruna et DarkSword. Parmi eux, des sites d'organismes publics, d'écoles, de banques ou de médias, dont un lycée de Lille selon Clubic. Et le nombre grossissait encore d'heure en heure.",
+     "Ces kits visent des versions anciennes d'iOS, le système de l'iPhone, que leurs propriétaires n'ont pas mises à jour. Sur un site de presse américain, le piège était caché dans une publicité : il suffisait d'afficher la page, raconte Clubic."
     ],
     "consequence": [
-     "Les internautes disposent désormais d’une vraie alternative aux navigateurs dominants.",
-     "Cela rappelle que les cadres législatifs peuvent influer sur la diversité des services en ligne."
+     "Les attaquants ne passent pas par une faille de WhatsApp ou de Telegram, mais par celle du système, qui expose toutes les applis d'un coup : messageries, mots de passe, portefeuilles de cryptomonnaies. Telegram a lui aussi commencé à avertir les utilisateurs d'anciennes versions d'iOS.",
+     "Début décembre, WhatsApp a commencé à déconnecter les comptes qui montraient des signes de piratage, en exigeant la mise à jour d'iOS avant toute reconnexion. Les autres voient un avertissement, et la mise à jour doit devenir obligatoire pour tous les iPhone vulnérables. Selon ReconX, WhatsApp cessera de fonctionner sur ces téléphones à partir de janvier."
     ],
     "lien": [
-     "Et vous, avez‑vous déjà choisi votre navigateur sans même y penser ?",
-     "Quel impact cela aura‑t‑il sur votre navigation future ?"
+     "On repousse la mise à jour parce qu'elle prend du temps, qu'il manque de la place ou qu'on craint de perdre ses réglages. Ce choix qu'on croyait personnel ne l'est plus : c'est une appli de messagerie qui décide si notre téléphone est encore assez sûr pour parler à nos proches. Et un iPhone qui ne reçoit plus du tout de correctifs n'a plus de vraie solution, sinon d'en changer, prévient Malwarebytes.",
+     "Et vous, votre téléphone est-il à jour, ou attendez-vous que WhatsApp vous le rappelle ?"
     ],
     "une_mini": {
-     "fait": "Firefox a attiré plus de 8 millions d’utilisateurs grâce au DMA.",
-     "consequence": "Les utilisateurs disposent d’une vraie alternative aux navigateurs dominants.",
-     "dependance": "Notre navigation dépend des règles qui régulent les plateformes numériques."
+     "fait": "ReconX a repéré plus de 2 000 sites qui piègent les iPhone dont le système iOS n'est pas à jour.",
+     "consequence": "Ouvrir une de ces pages peut suffire à installer un logiciel espion, sans aucun clic.",
+     "dependance": "WhatsApp exige déjà la mise à jour d'iOS pour se reconnecter, et prévient qu'elle deviendra obligatoire."
     },
-    "sources": [],
-    "a_verifier": [
-     "Vérifier la source exacte du chiffre de 8 millions d’utilisateurs",
-     "Obtenir un article de presse confirmant le lien entre le gain d’utilisateurs et le DMA"
+    "sources": [
+     {
+      "label": "ReconX : DarkSword, plus de 2 000 sites infectés (en anglais), 30 décembre 2026",
+      "url": "https://reconx.io/research/darksword-iphone-hack-infected-websites"
+     },
+     {
+      "label": "Clubic : Plus de 2 000 sites web exposent en ce moment les iPhone qui ne sont pas à jour à de redoutables kits de piratage, 30 décembre 2026",
+      "url": "https://www.clubic.com/actualite-646300-plus-de-2000-sites-web-exposent-en-ce-moment-les-iphone-qui-ne-sont-pas-a-jour-a-de-redoutables-kits-de-piratage.html"
+     },
+     {
+      "label": "Malwarebytes : WhatsApp bloquera les iPhone vulnérables si vous ne mettez pas iOS à jour, 2 décembre 2026",
+      "url": "https://www.malwarebytes.com/fr/blog/mobile/2026/12/whatsapp-will-block-vulnerable-iphones-unless-you-update-ios"
+     },
+     {
+      "label": "BleepingComputer : WhatsApp blocks logins on iPhones running older iOS versions (en anglais), 2 décembre 2026",
+      "url": "https://bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+     }
+    ],
+    "a_verifier": [],
+    "sujet": "Plus de 2 000 sites piégés contre les iPhone pas à jour (ReconX, 30 décembre 2026) ; WhatsApp exige la mise à jour d'iOS",
+    "categorie": "cybersecurite",
+    "reflexes_intro": "Trois gestes, à faire aussi sur le téléphone de vos parents.",
+    "reflexes": [
+     "Ouvrez Réglages, puis Général, puis Mise à jour logicielle, et installez la dernière version proposée pour votre modèle.",
+     "Redémarrez ensuite le téléphone : ce type de logiciel espion vit dans la mémoire, d'après Kaspersky cité par Clubic.",
+     "Si la mise à jour est impossible, activez le mode Isolement d'Apple et changez vos mots de passe importants depuis un autre appareil."
     ],
     "dessous": {
-     "voit": "Firefox gagne des millions d’utilisateurs.",
-     "choc": "Tu crois choisir ton navigateur, mais c’est le DMA qui a fait exploser Firefox.",
-     "source": "Fiche interne",
-     "loupe": "le règlement te pousse à changer de navigateur",
-     "objet": "clé"
+     "voit": "Des sites ordinaires piégés contre les iPhone.",
+     "choc": "Tu repousses la mise à jour. WhatsApp, lui, peut te déconnecter jusqu'à ce que tu la fasses.",
+     "source": "WhatsApp, via Malwarebytes",
+     "loupe": "WhatsApp peut te couper si tu tardes",
+     "objet": "sablier"
     },
-    "concerne": [],
-    "sujet": "Firefox gagne des millions d'utilisateurs grâce au DMA",
-    "categorie": "savoir",
-    "reflexes": [
-     "Vérifie régulièrement quel navigateur est installé par défaut sur ton appareil.",
-     "Active la protection anti‑tracking dans les paramètres de ton navigateur.",
-     "Teste une alternative comme Firefox ou Brave avant de rester sur le même."
-    ],
-    "reflexes_intro": "Trois gestes simples pour garder le contrôle sur votre navigation, aujourd’hui et demain."
-   },
+    "concerne": [
+     "whatsapp"
+    ]
+   }
+  },
+  {
+   "rubrique": "tous_connectes",
+   "format": "a_chaud",
+   "auteur": "Claude (revue du matin)",
+   "theme": "regulation",
+   "image": "assets/photos/regulation.jpg",
+   "alertes_charte": [],
    "fiche": {
-    "sujet": "Firefox gagne des millions d'utilisateurs grâce au DMA",
-    "technologie": "navigateur web Firefox, impact du Digital Markets Act",
-    "preuve": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
-    "et_vous": "Et vous, avez‑vous déjà choisi votre navigateur sans même y penser ?",
-    "articles_de_presse": [],
-    "tendances": {
-     "tendances_wikipedia": [
-      {
-       "sujet": "Alain Jérôme",
-       "langue": "fr",
-       "rang_wikipedia": 1,
-       "page": "https://fr.wikipedia.org/wiki/Alain_J%C3%A9r%C3%B4me",
-       "titres_de_presse": [
-        {
-         "titre": "Alain Jérôme, figure emblématique de l'émission \"Les Dossiers de l'écran\", est mort à 90 ans",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/culture/tv/alain-jerome-figure-emblematique-de-l-emission-mythique-les-dossiers-de-l-ecran-est-mort-a-90-ans_8349986.html"
-        }
-       ]
-      },
-      {
-       "sujet": "Élisabeth Ire (reine d'Angleterre)",
-       "langue": "fr",
-       "rang_wikipedia": 2,
-       "page": "https://fr.wikipedia.org/wiki/%C3%89lisabeth_Ire_%28reine_d%27Angleterre%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Elizabeth (film)",
-       "langue": "fr",
-       "rang_wikipedia": 3,
-       "page": "https://fr.wikipedia.org/wiki/Elizabeth_%28film%29",
-       "titres_de_presse": [
-        {
-         "titre": "« You Can See Everything » : Pourquoi vous devez regarder la série « The Dropout » avant le docu sur Elizabeth Holmes",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/arts-stars/serie/4272559-20261230-you-can-see-everything-pourquoi-devez-regarder-serie-the-dropout-avant-docu-elizabeth-holmes"
-        }
-       ]
-      },
-      {
-       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
-       "langue": "fr",
-       "rang_wikipedia": 4,
-       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Joseph Menconi",
-       "langue": "fr",
-       "rang_wikipedia": 5,
-       "page": "https://fr.wikipedia.org/wiki/Joseph_Menconi",
-       "titres_de_presse": [
-        {
-         "titre": "France : Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-         "media": "France 24",
-         "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-france-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes"
-        }
-       ]
-      },
-      {
-       "sujet": "Elizabeth Holmes",
-       "langue": "fr",
-       "rang_wikipedia": 6,
-       "page": "https://fr.wikipedia.org/wiki/Elizabeth_Holmes",
-       "titres_de_presse": [
-        {
-         "titre": "« You Can See Everything » : Pourquoi vous devez regarder la série « The Dropout » avant le docu sur Elizabeth Holmes",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/arts-stars/serie/4272559-20261230-you-can-see-everything-pourquoi-devez-regarder-serie-the-dropout-avant-docu-elizabeth-holmes"
-        }
-       ]
-      },
-      {
-       "sujet": "Harry Potter (série télévisée)",
-       "langue": "fr",
-       "rang_wikipedia": 8,
-       "page": "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Paula Jacques",
-       "langue": "fr",
-       "rang_wikipedia": 9,
-       "page": "https://fr.wikipedia.org/wiki/Paula_Jacques",
-       "titres_de_presse": [
-        {
-         "titre": "L'ancienne animatrice et productrice de France Inter Paula Jacques est morte à l'âge de 77 ans",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/economie/medias/l-ancienne-animatrice-et-productrice-de-france-inter-paula-jacques-est-morte-a-l-age-de-77-ans_8349962.html"
-        },
-        {
-         "titre": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
-         "media": "Le Monde",
-         "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html"
-        }
-       ]
-      },
-      {
-       "sujet": "N'oubliez pas les paroles !",
-       "langue": "fr",
-       "rang_wikipedia": 10,
-       "page": "https://fr.wikipedia.org/wiki/N%27oubliez_pas_les_paroles_%21",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Marie Ire (reine d'Angleterre)",
-       "langue": "fr",
-       "rang_wikipedia": 11,
-       "page": "https://fr.wikipedia.org/wiki/Marie_Ire_%28reine_d%27Angleterre%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Tour Eiffel",
-       "langue": "fr",
-       "rang_wikipedia": 12,
-       "page": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Che Guevara",
-       "langue": "fr",
-       "rang_wikipedia": 13,
-       "page": "https://fr.wikipedia.org/wiki/Che_Guevara",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Cuba",
-       "langue": "fr",
-       "rang_wikipedia": 14,
-       "page": "https://fr.wikipedia.org/wiki/Cuba",
-       "titres_de_presse": [
-        {
-         "titre": "Frappes américaines à Cuba : le président cubain, Miguel Diaz-Canel, assure que son pays n'est pas \"disposé\" à \"s'agenouiller devant l'empire\"",
-         "media": "franceinfo",
-         "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html"
-        },
-        {
-         "titre": "Frappes sur Cuba : « Un prétexte grotesque »… Trump a sans doute menti pour faire la guerre, et il n’est pas le premier",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/monde/etats-unis/4272613-20261230-frappes-cuba-pretexte-grotesque-trump-doute-menti-faire-guerre-premier"
-        }
-       ]
-      },
-      {
-       "sujet": "You Can See Everything",
-       "langue": "fr",
-       "rang_wikipedia": 15,
-       "page": "https://fr.wikipedia.org/wiki/You_Can_See_Everything",
-       "titres_de_presse": [
-        {
-         "titre": "Nathan Fielder, coréalisateur de \"You Can See Everything\", l’art de jouer avec le malaise entre réel et fiction",
-         "media": "franceinfo Culture",
-         "url": "https://www.franceinfo.fr/replay-radio/ils-vont-agiter-2027/nathan-fielder-corealisateur-de-you-can-see-everything-l-art-de-jouer-avec-le-malaise-entre-reel-et-fiction_8346950.html"
-        },
-        {
-         "titre": "« You Can See Everything » : Pourquoi vous devez regarder la série « The Dropout » avant le docu sur Elizabeth Holmes",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/arts-stars/serie/4272559-20261230-you-can-see-everything-pourquoi-devez-regarder-serie-the-dropout-avant-docu-elizabeth-holmes"
-        }
-       ]
-      },
-      {
-       "sujet": "Le Reptile",
-       "langue": "fr",
-       "rang_wikipedia": 16,
-       "page": "https://fr.wikipedia.org/wiki/Le_Reptile",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Fidel Castro",
-       "langue": "fr",
-       "rang_wikipedia": 17,
-       "page": "https://fr.wikipedia.org/wiki/Fidel_Castro",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Andrea Bocelli",
-       "langue": "fr",
-       "rang_wikipedia": 18,
-       "page": "https://fr.wikipedia.org/wiki/Andrea_Bocelli",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Klaus Barbie",
-       "langue": "fr",
-       "rang_wikipedia": 19,
-       "page": "https://fr.wikipedia.org/wiki/Klaus_Barbie",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Robert Dudley",
-       "langue": "fr",
-       "rang_wikipedia": 20,
-       "page": "https://fr.wikipedia.org/wiki/Robert_Dudley",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sylvain Durif",
-       "langue": "fr",
-       "rang_wikipedia": 21,
-       "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "XNXX",
-       "langue": "fr",
-       "rang_wikipedia": 22,
-       "page": "https://fr.wikipedia.org/wiki/XNXX",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "David Lisnard",
-       "langue": "fr",
-       "rang_wikipedia": 23,
-       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "À la croisée des mondes : La Boussole d'or",
-       "langue": "fr",
-       "rang_wikipedia": 24,
-       "page": "https://fr.wikipedia.org/wiki/%C3%80_la_crois%C3%A9e_des_mondes_%3A_La_Boussole_d%27or",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Marie de Guise (1515-1560)",
-       "langue": "fr",
-       "rang_wikipedia": 25,
-       "page": "https://fr.wikipedia.org/wiki/Marie_de_Guise_%281515-1560%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Les Nouvelles Mésaventures de Cliff Booth",
-       "langue": "fr",
-       "rang_wikipedia": 26,
-       "page": "https://fr.wikipedia.org/wiki/Les_Nouvelles_M%C3%A9saventures_de_Cliff_Booth",
-       "titres_de_presse": []
-      }
-     ],
-     "presse_grand_public": [
-      {
-       "titre": "Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html"
-      },
-      {
-       "titre": "\"Une cyberattaque généralement anodine\", mais qui peut en cacher d'autres : qu'est-ce qu'un \"défaçage\", le piratage qui a touché le site de l'Assemblée nationale ?",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-cyberattaque-generalement-anodine-mais-qui-peut-en-cacher-d-autres-qu-est-ce-qu-un-defacage-le-piratage-qui-a-touche-le-site-de-l-assemblee-nationale_8349947.html"
-      },
-      {
-       "titre": "Le Conseil constitutionnel valide l'essentiel du budget de l'Etat et de la Sécu pour 2027, mais censure la taxe sur les rendez-vous médicaux non honorés",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html"
-      },
-      {
-       "titre": "L'IA identifie des données falsifiées dans des centaines de publications scientifiques et jette le doute sur le monde de la recherche",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-identifie-des-donnees-falsifiees-dans-des-centaines-de-publications-scientifiques-et-jette-le-doute-sur-le-monde-de-la-recherche_8349734.html"
-      },
-      {
-       "titre": "La tempête Eric est \"à prendre au sérieux\", prévient Predict Services, la filiale \"risques\" de Météo-France",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-est-a-prendre-au-serieux-previent-predict-services-la-filiale-risques-de-meteo-france_8350514.html"
-      },
-      {
-       "titre": "Aux Etats-Unis : faire payer l'accès à Truth Social est probablement inconstitutionnel, selon un juge fédéral",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html"
-      },
-      {
-       "titre": "Des \"faits incompréhensibles\" : les conclusions de l'Inspection générale de la justice sur la remise en liberté par \"erreur\" d'un narcotrafiquant \"seront rendues publiques\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/drogue/l-inspection-generale-de-la-justice-saisie-apres-la-remise-en-liberte-par-erreur-d-un-narcotrafiquant-annonce-le-garde-des-sceaux-gerald-darmanin_8350268.html"
-      },
-      {
-       "titre": "Au Liban, Israël dit avoir frappé un car transportant des armes du Hezbollah, qui dément",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-israel-dit-avoir-frappe-un-car-transportant-des-armes-du-hezbollah-qui-dement_8350469.html"
-      },
-      {
-       "titre": "La loi anti-fraude concernant les allocations chômage entre en vigueur",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html"
-      },
-      {
-       "titre": "\"Maison nuage\" : à Londres, une demeure rose bonbon mise en vente à 3 millions d'euros",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/maison-nuage-a-londres-une-demeure-rose-bonbon-mise-en-vente-a-3-millions-d-euros_8350535.html"
-      },
-      {
-       "titre": "Pour le retour de vacances, la circulation sera difficile en Auvergne-Rhône-Alpes et dans l'est de la France samedi",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/vacances/pour-le-retour-de-vacances-la-circulation-sera-difficile-en-auvergne-rhone-alpes-et-dans-l-est-de-la-france-samedi_8350532.html"
-      },
-      {
-       "titre": "La loi américaine qui libéralise les appellations alimentaires est une \"offensive\" des Etats-Unis sur les marchés tiers, selon la ministre de l'Agriculture",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/la-loi-americaine-qui-liberalise-les-appellations-alimentaires-est-une-offensive-des-etats-unis-sur-les-marches-tiers-selon-la-ministre-de-l-agriculture_8350451.html"
-      },
-      {
-       "titre": "Teddy Riner fait une chute \"spectaculaire\" dans le classement des personnalités préférées des Français, selon le directeur général de l'Ifop",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/teddy-riner-fait-une-chute-spectaculaire-dans-le-classement-des-personnalites-preferees-des-francais-selon-le-directeur-general-de-l-ifop_8350460.html"
-      },
-      {
-       "titre": "Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html"
-      },
-      {
-       "titre": "Affaire des actions Hermès : LVMH annonce la fin des procédures judiciaires avec l'héritier Nicolas Puech",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html"
-      },
-      {
-       "titre": "Le remboursement du Rasonque, médicament contre le cancer du pancréas, est \"une nouvelle très importante dans notre discipline\", salue l'oncologue Pascal Hammel",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/cancer/le-remboursement-du-rasonque-medicament-contre-le-cancer-du-pancreas-est-une-nouvelle-tres-importante-dans-notre-discipline-salue-l-oncologue-pascal-hammel_8350439.html"
-      },
-      {
-       "titre": "Les tirs qui ont tué un père de famille à Valence visaient à \"intimider la population\" sur fond de narcotrafic",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/drogue/les-tirs-qui-ont-tue-un-pere-de-famille-a-valence-visaient-a-intimider-la-population-sur-fond-de-narcotrafic_8350403.html"
-      },
-      {
-       "titre": "Au Brésil, la ville de Rio à la merci des coupures d'électricité en pleine canicule",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/au-bresil-la-ville-de-rio-a-la-merci-des-coupures-d-electricite-en-pleine-canicule_8350406.html"
-      },
-      {
-       "titre": "Frappes américaines à Cuba : le président cubain, Miguel Diaz-Canel, assure que son pays n'est pas \"disposé\" à \"s'agenouiller devant l'empire\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html"
-      },
-      {
-       "titre": "Guerre en Ukraine : le Kremlin envisage \"un nouveau cycle de négociations\" sous médiation américaine en janvier à Abou Dhabi",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-apres-une-explosion-dans-un-immeuble-a-kiev-des-personnes-possiblement-piegees-sous-les-decombres_8350064.html"
-      },
-      {
-       "titre": "L'épidémie de grippe marque le pas en France et le Covid recule",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/grippe/l-epidemie-de-grippe-marque-le-pas-en-france-et-le-covid-recule_8350358.html"
-      },
-      {
-       "titre": "Après la sécheresse historique de 2026, un fonds d'allègement des charges bancaires ouvre pour les agriculteurs",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/apres-la-secheresse-historique-de-2026-un-fonds-d-allegement-des-charges-ouvre-pour-les-agriculteurs_8349974.html"
-      },
-      {
-       "titre": "La Russie et l'Ukraine s'attaquent mutuellement avant le début de la trêve du Nouvel An",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html"
-      },
-      {
-       "titre": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html"
-      },
-      {
-       "titre": "\"Le coût d'une attaque a drastiquement diminué\" : pourquoi les cyberattaques se multiplient en cette fin d'année",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html"
-      }
-     ],
-     "ecartes_hors_ligne": 9,
-     "deja_en_ligne": [
-      "Virtual Regatta piraté : le vrai risque est hors du jeu",
-      "Ce n'est pas votre opérateur qui a fui, c'est son logisticien",
-      "Votre banque peut éteindre son appli sans être en panne",
-      "Gemini peut lire vos SMS, et ceux de vos amis",
-      "Sur Netflix, le nouveau Fincher n'est plus celui du cinéma",
-      "Sans bouton pour refuser, les joueurs PlayStation peuvent nourrir l'IA",
-      "Insistez un peu, et l'IA retire son conseil médical",
-      "Votre ancienne mutuelle peut encore exposer votre numéro de Sécu",
-      "Vos anciennes conversations Copilot ne suivront plus après le 31 décembre",
-      "Site des amendes coupé : le SMS qui vous relance est un piège",
-      "Filmer sans être vu : un juge interdit les lunettes de Meta aux Pays-Bas",
-      "Votre virement de Noël attendra lundi , sauf s'il est instantané",
-      "Peluche à IA sous le sapin : marchera-t-elle sans Internet ?",
-      "Une panne Xbox et vos jeux achetés refusent de démarrer",
-      "Face aux cyberattaques, la BCE conseille de garder du liquide chez soi",
-      "La poste belge piratée : des colis prêts mais sans étiquette",
-      "Une IA devine votre code de téléphone en filmant votre pouce",
-      "Carte Leclerc piratée : le vrai prix de vos réductions ?",
-      "Vus des millions de fois, certains jouets n'existent pas",
-      "1Password piégé par un faux recruteur sur LinkedIn",
-      "L'Europe veut couper le défilement infini de TikTok",
-      "Google promet une recherche sans IA aux écoles, et chez vous ?",
-      "Une IA aurait recollé quatre papiers déchiquetés en 20 minutes",
-      "Cdiscount a pu laisser filer votre mot de passe : sert-il ailleurs ?",
-      "Une prise de sang, et votre numéro de Sécu chez un prestataire piraté",
-      "Siri parle français, sauf aux Français",
-      "Des polices d'écriture pour piéger les IA, mais pas sans dégâts",
-      "Ministères du Travail et de la Santé piratés par la même porte",
-      "Obligés de parler à l'IA : près d'un tiers des questions pour rien",
-      "Pas de licenciements massifs, mais des annonces qui ne paraissent plus",
-      "Le doudou de Noël a une IA dans le ventre, et il écoute tout",
-      "On laisse l'IA comparer les prix, pas acheter à notre place",
-      "Tout le monde demande à l'IA, un sur cinq vérifie à chaque fois",
-      "Cyberattaque : le CHU de Guadeloupe passe en plan blanc",
-      "GTA VI sort aujourd'hui, mais sans disque dans la boîte",
-      "1 700 distributeurs disparus en 2025 : votre plan B tient-il ?",
-      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
-      "Une peluche affole la planète. Les robots achètent avant vous."
-     ],
-     "rendez_vous_du_calendrier": [
-      {
-       "rendez_vous": "Le lendemain de Noël : la revente des cadeaux",
-       "phase": "pendant",
-       "dates": "du 2026-12-25 au 2026-12-31",
-       "angle": "Les cadeaux remis en vente dès le 25 sur les plateformes, et ce qu'on laisse dedans (comptes, données, appareils pas réinitialisés).",
-       "ou_chercher": "Communiqués annuels de Leboncoin, Vinted ou eBay (nombre d'annonces), à recouper.",
-       "titres_de_presse": [],
-       "etudes_du_panier": []
-      },
-      {
-       "rendez_vous": "Minuit du Nouvel An : les réseaux mobiles à l'épreuve",
-       "phase": "pendant",
-       "dates": "du 2026-12-31 au 2027-01-02",
-       "angle": "Tout le monde envoie ses vœux à la même minute : ce que les opérateurs prévoient, et ce qui sature.",
-       "ou_chercher": "Communiqués des opérateurs (Orange, SFR, Bouygues Telecom, Free) sur le trafic du réveillon.",
-       "titres_de_presse": [],
-       "etudes_du_panier": []
-      }
-     ],
-     "themes_suivis_par_la_redaction": [
-      {
-       "theme": "IA et travail",
-       "articles": [
-        {
-         "titre": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "La reconversion dans le numérique, un parcours d’obstacles",
-         "media": "IT for Business",
-         "url": "https://www.itforbusiness.fr/reconversion-numerique-apec-111579",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "Elle se disait surchargée par ses missions IA, les prud'hommes valident quand même son licenciement",
-         "media": "Clubic",
-         "url": "https://www.clubic.com/actualite-646192-elle-se-disait-surchargee-par-ses-missions-ia-les-prud-hommes-valident-quand-meme-son-licenciement.html",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "AI’s gift to workers in 2027 could be more security holes to patch",
-         "media": "TechCrunch (IA)",
-         "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-         "date": "2026-12-28",
-         "langue": "anglais"
-        },
-        {
-         "titre": "Huit façons d’apprendre avec l’IA au travail",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
-         "date": "2026-12-23",
-         "langue": "français"
-        }
-       ]
-      },
-      {
-       "theme": "Données et géopolitique",
-       "articles": [
-        {
-         "titre": "Aux Etats-Unis : faire payer l'accès à Truth Social est probablement inconstitutionnel, selon un juge fédéral",
-         "media": "franceinfo",
-         "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "Un centre de données fait tellement de bruit que les habitants à moins de 200 mètres prennent des somnifères, posent des matelas aux fenêtres et réclament 4,7 millions d'euros de dédommagement",
-         "media": "Les Numériques",
-         "url": "https://www.lesnumeriques.com/intelligence-artificielle/un-centre-de-donnees-fait-tellement-de-bruit-que-les-habitants-a-moins-de-200-metres-prennent-des-somniferes-posent-des-matelas-aux-fenetres-et-reclament-4-7-millions-d-euros-de-dedommagement-n270195.html",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "Deux Français inculpés aux États-Unis, soupçonnés d’avoir massivement revendu des données dérobées lors de cyberattaques",
-         "media": "franceinfo Internet",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/deux-francais-inculpes-aux-etats-unis-soupconnes-d-avoir-massivement-revendu-des-donnees-derobees-lors-de-cyberattaques_8350160.html",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
-         "media": "Next",
-         "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "En Inde, les banques vont devoir se pirater elles-mêmes pour se préparer aux cyberattaques dopées à l'IA",
-         "media": "Clubic",
-         "url": "https://www.clubic.com/actualite-646225-en-inde-les-banques-vont-devoir-se-pirater-elles-memes-pour-se-preparer-aux-cyberattaques-dopees-a-l-ia.html",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "AWS prive les entreprises de remises sur les réservations de GPU Rubin",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin",
-         "date": "2026-12-30",
-         "langue": "français"
-        }
-       ]
-      },
-      {
-       "theme": "L'IA fait tomber une protection",
-       "articles": [
-        {
-         "titre": "« su » ou « sudo » sans mot de passe : des agents IA dénichent une faille enfouie depuis 26 ans dans la glibc, la bibliothèque au cœur de Linux",
-         "media": "Numerama",
-         "url": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "Can a word-guessing game keep AI under control?",
-         "media": "TechCrunch (IA)",
-         "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-         "date": "2026-12-28",
-         "langue": "anglais"
-        }
-       ]
-      }
-     ]
-    }
+    "sujet": "Mozilla affirme (Fortune, 29 décembre 2026) que Firefox a gagné plus de 8 millions d'utilisateurs grâce au DMA",
+    "technologie": "Navigateur web par défaut, écran de choix du navigateur imposé par le Digital Markets Act",
+    "preuve": "Fortune : le directeur général de Mozilla dit avoir gagné « over 8 million users just from the DMA » ; Next, 30 décembre 2026",
+    "et_vous": "Votre navigateur, vous l'avez choisi, ou il était déjà là ?"
    },
-   "alertes_charte": [
-    "Aucune source avec un lien.",
-    "Le dessous : objet « clé » inconnu (liste : cles, prise, carte, sablier, bulle, interrupteur, badge, colis, manette, usine, oeil, fils, fils-robot, billets, pellicule, cable, vendu, peluche, maison, puces, loi) ; sans objet connu, pas de loupe.",
-    "Le dessous : l'étiquette de la loupe fait 46 caractères, 45 au plus.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Le rédacteur n'a indiqué aucun article de la fiche : sujet sans source vérifiable."
-   ]
+   "article": {
+    "tag": "Régulation · Internet",
+    "title": "Firefox dit devoir <mark>8 millions d'utilisateurs</mark> à une règle européenne",
+    "chapo": "Le patron de Mozilla affirme que Firefox a gagné plus de 8 millions d'utilisateurs grâce au règlement européen sur les marchés numériques, le DMA. La raison tient en un écran : celui qui oblige téléphones et ordinateurs à demander quel navigateur on veut. Comme si, la plupart du temps, on gardait simplement celui qui était déjà là.",
+    "fait": [
+     "Dans un entretien au magazine américain Fortune publié mardi, Anthony Enzor-DeMeo, directeur général de Mozilla, attribue ce gain au DMA, sans préciser la période ni les appareils. C'est le chiffre de l'entreprise, que Next reprend comme tel : il n'a pas été vérifié de façon indépendante.",
+     "Le DMA oblige les géants du numérique à afficher, à la mise en route d'un appareil, un « écran de choix » qui propose plusieurs navigateurs au lieu d'imposer le leur. Selon Fortune, Firefox pèse environ 5 % en Europe, contre 3 % aux États-Unis, où cet écran n'existe pas."
+    ],
+    "consequence": [
+     "Sans cet écran, le navigateur reste celui livré avec la machine : Safari sur iPhone, Chrome sur la plupart des téléphones Android. Il a suffi de poser la question pour que des millions de personnes répondent autrement, selon Mozilla.",
+     "Le navigateur n'est pas un détail : c'est par lui que passent nos recherches, nos mots de passe enregistrés, nos achats. Celui qui l'installe d'office choisit aussi, souvent, le moteur de recherche et les réglages de vie privée."
+    ],
+    "lien": [
+     "Beaucoup de nos outils du quotidien sont ceux qu'on n'a jamais choisis. Le cas de Firefox montre que cette fidélité tient d'abord à l'habitude : quand le choix apparaît enfin, une partie des gens change d'outil.",
+     "Et vous, votre navigateur, vous l'avez choisi, ou il était déjà là ?"
+    ],
+    "une_mini": {
+     "fait": "Mozilla affirme que Firefox a gagné plus de 8 millions d'utilisateurs grâce à l'écran de choix imposé par le DMA.",
+     "consequence": "Quand l'appareil demande quel navigateur utiliser, des millions de personnes quittent celui installé d'office.",
+     "dependance": "Le navigateur livré d'office décide de nos recherches et de nos réglages tant que personne ne pose la question."
+    },
+    "sources": [
+     {
+      "label": "Next : Firefox a gagné plus de 8 millions d'utilisateurs grâce au DMA, 30 décembre 2026",
+      "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/"
+     },
+     {
+      "label": "Fortune : entretien avec Anthony Enzor-DeMeo, directeur général de Mozilla (en anglais), 29 décembre 2026",
+      "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/"
+     }
+    ],
+    "a_verifier": [],
+    "sujet": "Mozilla dit avoir gagné plus de 8 millions d'utilisateurs grâce à l'écran de choix du DMA (Fortune, 29 décembre 2026)",
+    "categorie": "regulation",
+    "reflexes_intro": "Trois gestes pour reprendre la main sur votre navigateur.",
+    "reflexes": [
+     "Regardez quel navigateur s'ouvre par défaut, dans les réglages des applications par défaut de votre téléphone ou de votre ordinateur.",
+     "Vérifiez aussi le moteur de recherche réglé dans ce navigateur : il se change en quelques secondes.",
+     "Avant de changer de navigateur, exportez vos favoris et vos mots de passe enregistrés pour ne rien perdre."
+    ],
+    "dessous": {
+     "voit": "Firefox gagne des utilisateurs en Europe.",
+     "choc": "Tu n'as jamais choisi ton navigateur. Il a fallu une règle européenne pour qu'on te le demande.",
+     "source": "Mozilla, via Fortune",
+     "loupe": "on ne t'avait jamais demandé ton avis",
+     "objet": "loi"
+    },
+    "concerne": []
+   }
   },
   {
    "rubrique": "detour",
