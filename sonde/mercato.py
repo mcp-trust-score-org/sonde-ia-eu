@@ -68,6 +68,10 @@ def arrivees_ligue(x: dict) -> list[str]:
     if x.get("pour_fournisseurs"):
         return _garde(x["pour_fournisseurs"])
     pour = str(x.get("pour") or "")
+    # « Praxy (France), Docnote (Suisse) et Tandem Health (Suède) » : chacun marque ses points (même règle que le site).
+    morceaux = [re.match(r"^\s*([^()]+?)\s*\([^()]*\)\s*$", m) for m in re.split(r",\s*|\s+et\s+", pour)]
+    if len(morceaux) > 1 and all(morceaux):
+        return _garde([m.group(1) for m in morceaux])
     m = re.search(r"\(([^)]*)\)", pour)
     return _garde([m.group(1).split(",")[0] if m and "," in m.group(1) else re.sub(r"\s*\(.*$", "", pour)])
 
