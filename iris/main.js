@@ -1004,7 +1004,8 @@ function show(hash) {
   else if (hash.startsWith("plus-")) { view = "pluslecture"; tab = hash.startsWith("plus-meteo") ? "bilan" : "plus"; plusLecture(hash.slice(5)); }
   else if (hash === "passe" || hash.startsWith("passe-")) { view = tab = "passe"; passeAfficher(hash.slice(6)); }
   else if (hash.startsWith("detour-")) { view = tab = "detour"; }   // #detour-selection : depuis une notification
-  else if (hash === "ligue") { view = tab = "fournisseurs"; }       // Le Mercato de l'IA : une seule page, la Ligue IA en dessous
+  else if (hash === "ligue" || hash.startsWith("ligue-")) { view = tab = "fournisseurs"; }   // Le Mercato de l'IA : une seule page, la Ligue IA en dessous
+  else if (hash.startsWith("fournisseurs-")) { view = tab = "fournisseurs"; }               // une annonce de Côté fournisseurs (notification)
   else if (!VIEWS.includes(hash)) { view = tab = "une"; }
   document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.dataset.view === view));
   document.querySelectorAll(".tabs a").forEach((a) => {
@@ -1021,7 +1022,30 @@ function show(hash) {
   poserFilAuto(view, hash);
   window.scrollTo(0, 0);
   if (hash.startsWith("detour-")) allerALaSelection();
-  if (tab === "fournisseurs") mcOnglet(hash === "ligue" ? "lg" : "cf");
+  if (tab === "fournisseurs") mcOnglet(hash.startsWith("ligue") ? "lg" : "cf");
+  if (hash.startsWith("ligue-")) allerALaLigne("#lg-vue", `li.mx[data-mx="${hash.slice(6)}"]`, "journees");
+  if (hash.startsWith("fournisseurs-")) allerALaLigne("#cf-vue", `[data-cf="${hash.slice(13)}"]`);
+}
+// Depuis une notification ou la barre du mercato : on descend jusqu'à la ligne qui en parle et on la fait briller.
+// Le contenu arrive après coup (mercato.json, fournisseurs.json) : on réessaie pendant 5 secondes.
+function allerALaLigne(zone, cible, onglet, essai = 0) {
+  const z = document.querySelector(zone);
+  if (onglet) {
+    const b = z && z.querySelector(`.lg-onglets [data-onglet="${onglet}"]`);
+    if (b && b.getAttribute("aria-selected") !== "true") {
+      const lg = b.closest(".lg");
+      lg.querySelectorAll(".lg-onglets [data-onglet]").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+      lg.querySelectorAll("[data-panneau]").forEach((p) => { p.hidden = p.dataset.panneau !== onglet; });
+    }
+  }
+  let toutes = [];
+  try { toutes = z ? [...z.querySelectorAll(cible)] : []; } catch (e) { return; }
+  if (!toutes.length) { if (essai < 20) setTimeout(() => allerALaLigne(zone, cible, onglet, essai + 1), 250); return; }
+  // Réservée aux membres et le lecteur ne l'est pas : on s'arrête sur l'encart qui l'explique.
+  const visible = (n) => n && n.offsetParent !== null;
+  const el = toutes.find(visible) || [...z.querySelectorAll('[data-acces="sans-plus"]')].find(visible) || z;
+  el.scrollIntoView({ behavior: "smooth", block: "start" });
+  el.classList.remove("iris-eclat"); void el.offsetWidth; el.classList.add("iris-eclat");
 }
 // 30/12/2026 : la même façon de revenir en arrière sur toutes les pages (choix d'Emmanuelle) : la pastille
 // « ← À la une › <la page> ». Les articles, scénarios, épisodes et le bilan ont déjà la leur (avec leur rubrique).
@@ -2645,16 +2669,22 @@ function moisCourt(aaaaMm) {
   return a && m ? `${MOIS[m - 1]} ${a}` : "";
 }
 // L'identifiant d'un mouvement : le même calcul que sonde/cartes.py (cartes partageables, votes).
-function idMercato(x) {
-  return `${x.entreprise || ""}-${x.date || ""}-${x.pour || ""}`.normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
+function slugIris(t) {
+  return String(t || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+function idMercato(x) {   // même calcul que sonde/cartes.py (identifiant)
+  return slugIris(`${x.entreprise || ""}-${x.date || ""}-${x.pour || ""}`).slice(0, 80);
+}
+// Une annonce de Côté fournisseurs : sa date et qui (même calcul que sonde/alerte_fournisseurs.py, ancre).
+function cleAnnonce(x) {
+  return slugIris(`${x.date || ""}-${x.qui || ""}`).slice(0, 60);
 }
 const partagerCarte = (x) => `<button type="button" class="mx-partager" data-partager-carte="${idMercato(x)}" data-nom="${htmlSur(x.entreprise)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg>Partager la carte « C'est signé. »</button>`;
 // Une ligne du mercato. complet : avec « Ce qu'elle dit » et la source (tableau complet).
 function ligneMercato(x, complet) {
   const tampon = x.annonce === "entreprise" ? '<span class="mx-tampon mx-officiel" title="Annoncé par l\'entreprise">Officiel</span>'
     : x.annonce === "presse" ? '<span class="mx-tampon mx-presse" title="Rapporté par un média">Presse</span>' : "";
-  return `<li class="mx">${tampon}
+  return `<li class="mx" data-mx="${idMercato(x)}">${tampon}
       <div class="mx-top"><b>${htmlSur(x.entreprise)}</b><span>${htmlSur(x.secteur)} · ${htmlSur(x.pays)} · ${moisCourt(x.date)}</span></div>
       <div class="mx-move">${(x.quitte || []).length
         ? `<span class="mx-from">${htmlSur(x.quitte.join(", "))}</span><span class="mx-arrow" aria-label="vers">→</span>`
@@ -3312,7 +3342,7 @@ function rendreBarre(d, jour = new Date()) {
   // Noms longs (« Samsung Electronics (division DX) », « Son propre modèle, bâti sur… ») : version compacte,
   // pour que le tampon reste au-dessus de la bande noire. Le cas habituel garde les tailles de la maquette.
   const long = String(x.entreprise || "").length > 22 || String(x.entreprise || "").length + String(x.pour || "").length > 45;
-  return `<button type="button" class="mxb-cadre mxb-direct${long ? " mxb-long" : ""}" data-ouvrir-mercato>
+  return `<button type="button" class="mxb-cadre mxb-direct${long ? " mxb-long" : ""}" data-ouvrir-mercato="${idMercato(x)}">
       <span class="mxb-soleil" aria-hidden="true"></span><span class="mxb-image" aria-hidden="true"></span><span class="mxb-biseau" aria-hidden="true"></span>
       <span class="mxb-titre">${enDirect ? '<span class="mxb-etiquette"><i aria-hidden="true"></i>En direct</span>'
         : `<span class="mxb-etiquette mxb-date">Annoncé le ${new Date(dateMouvement(x) + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "short" })}</span>`}<span class="mxb-grand"><span>Le mercato</span><span class="mxb-jaune">de l’IA</span></span></span>
@@ -3408,7 +3438,7 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
   const auj = Date.parse(jour.toISOString().slice(0, 10));
   const ligne = (x) => {
     const j = Math.round((Date.parse(x.date) - auj) / 864e5);
-    return `<article class="cf-ligne" data-cf-etiquette="${htmlSur(x.etiquette)}">
+    return `<article class="cf-ligne" data-cf="${cleAnnonce(x)}" data-cf-etiquette="${htmlSur(x.etiquette)}">
       <div class="cf-quand"><p class="cf-date">${dateCf(x.date)}</p><span class="cf-tag">${htmlSur(CF_ETIQUETTES[x.etiquette] || x.etiquette)}</span>${j > 0 && j <= 60 ? `<span class="cf-jours">J−${j}</span>` : ""}</div>
       <div class="cf-corps"><div class="cf-haut"><div><h3 class="cf-qui">${htmlSur(x.qui)}</h3><p class="cf-fait">${htmlSur(x.fait)}</p></div>
         <a class="cf-ouvrir" href="${htmlSur(x.source.url)}" target="_blank" rel="noopener" aria-label="Lire la source : ${htmlSur(x.source.media)}"><svg viewBox="0 0 10 14" aria-hidden="true"><path d="M2.5 2l5 5-5 5"/></svg></a></div>
@@ -3432,7 +3462,7 @@ function rendreFournisseurs(f, jour = new Date(), mode = "") {
   // être copié dans une présentation. Le cavalier du mercato en filigrane, derrière tout.
   const rangee = (x) => {
     const j = Math.round((Date.parse(x.date) - auj) / 864e5);
-    return `<div class="cft-ligne" role="row" data-cf-etiquette="${htmlSur(x.etiquette)}">
+    return `<div class="cft-ligne" role="row" data-cf="${cleAnnonce(x)}" data-cf-etiquette="${htmlSur(x.etiquette)}">
       <div class="cft-date" role="cell">${dateCf(x.date)}${j > 0 && j <= 60 ? `<span class="cft-j">J−${j}</span>` : ""}${j > 0 ? boutonRappel(x) : ""}</div>
       <div class="cft-qui" role="cell">${htmlSur(x.qui)}</div>
       <div class="cft-type" role="cell"><span class="cft-tag cft-${htmlSur(x.etiquette)}">${htmlSur(CF_ETIQUETTES[x.etiquette] || x.etiquette)}</span></div>
@@ -3751,7 +3781,8 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
   let donnees = null;
   // Le tableau complet ne montre que le mercato (Côté fournisseurs a sa propre rubrique dans IRIS raconte).
   // « Voir le tableau complet » mène à la page de La Ligue IA (IRIS raconte) : classement, transferts et stats.
-  const ouvrir = () => { if (location.hash === "#ligue") show("ligue"); else location.hash = "ligue"; };
+  // id : un mouvement précis (la barre, une notification) → l'onglet Transferts, sur sa ligne (31/12/2026, Emmanuelle).
+  const ouvrir = (id) => { const h = id ? "ligue-" + id : "ligue"; if (location.hash === "#" + h) show(h); else location.hash = h; };
   const ecranPoint = document.getElementById("point-mercato");
   const resultats = async (ids) => {
     try { const r = await fetch("/api/vote?ids=" + ids.join(","), { cache: "no-store" }); return r.ok ? await r.json() : {}; } catch (e) { return {}; }
@@ -3802,7 +3833,7 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
     const carte = e.target.closest("[data-partager-carte]");
     if (carte) { e.preventDefault(); partager(carte); return; }
     if (e.target.closest("[data-ouvrir-point]")) { e.preventDefault(); ouvrirPoint(); }
-    else if (e.target.closest("[data-ouvrir-mercato]")) { e.preventDefault(); ouvrir(); }
+    else if (e.target.closest("[data-ouvrir-mercato]")) { e.preventDefault(); ouvrir(e.target.closest("[data-ouvrir-mercato]").dataset.ouvrirMercato); }
     else if (e.target.closest("[data-fermer-point]") || e.target === ecranPoint) fermer();
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && ecranPoint && !ecranPoint.hidden) fermer(); });
@@ -3823,7 +3854,7 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
     // Depuis une notification du mercato : /?mercato=1#une ouvre le tableau complet.
     const q = new URLSearchParams(location.search);
     if (q.get("point") === "1") ouvrirPoint();          // la notification du vendredi
-    else if (q.get("mercato") === "1") ouvrir();
+    else if (q.get("mercato") === "1") ouvrir(idMercato(dernierMouvement(d.transferts || [])));   // anciennes notifications
   }).catch(() => {});
 })();
 

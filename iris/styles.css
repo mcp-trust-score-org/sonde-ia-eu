@@ -2902,3 +2902,6 @@ html.oc-ouvert, html.oc-ouvert body { overflow: hidden; }
 }
 .tc-compteur { min-width: 0; max-width: 100%; box-sizing: border-box; }
 .tc-resume { flex: 1; }
+
+/* Depuis une notification ou la barre du mercato : la ligne qui en parle brille un instant (31/12/2026) */
+.iris-eclat { animation: ext-eclat 2.6s ease-out; border-radius: 10px; scroll-margin-top: 130px; }
