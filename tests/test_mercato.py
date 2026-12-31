@@ -87,3 +87,11 @@ def test_comparateur_valide():
     for f in d["fournisseurs"]:
         assert f["origine"] in {"eu", "us", "cn", "autre"} and f["nom"] and f["donnees_ue"] and f["loi"]
         assert f["sources"] and all(s["url"].startswith("https://") for s in f["sources"])
+
+
+def test_plusieurs_fournisseurs_avec_leur_pays_marquent_chacun():
+    """31/12/2026 : « Praxy (France), Docnote (Suisse) et Tandem Health (Suède) » ne comptait que pour Praxy."""
+    from sonde.mercato import arrivees_ligue
+    assert arrivees_ligue({"pour": "Praxy (France), Docnote (Suisse) et Tandem Health (Suède)"}) == ["Praxy", "Docnote", "Tandem Health"]
+    assert arrivees_ligue({"pour": "Claude (Anthropic, États-Unis)"}) == ["Anthropic"]
+    assert arrivees_ligue({"pour": "Nabla (France)"}) == ["Nabla"]
