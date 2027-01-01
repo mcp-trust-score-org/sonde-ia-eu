@@ -2911,15 +2911,16 @@ html.oc-ouvert, html.oc-ouvert body { overflow: hidden; }
 .mx-top .mx-annonce-neuf { background: var(--yellow); padding: 1px 5px; border-radius: 3px; }
 
 /* Le point du vendredi, sans vote (01/01/2027) : la semaine, puis le bilan de la saison */
-.mxb-semaine { display: block; font: 800 clamp(18px, 2vw, 24px)/1.15 var(--f-display); color: #0A0A0A; margin-top: 10px; }
-.mxb-semaine b { font-weight: 800; }
 .pv-resume { font-size: 17px; line-height: 1.45; margin: 6px 0 18px; }
-.mxb-vendredi .mxb-bouton { font-size: 22px; padding: 0 28px; min-height: 54px; }
-.mxb-vendredi .mxb-milieu { flex: 1 1 360px; }
-.mxb-vendredi .mxb-bilan { font-size: 17px; }
-@media (min-width: 761px) and (max-width: 1200px) {
-  .mxb-vendredi .mxb-actions { flex-direction: column; }
-  .mxb-vendredi .mxb-bouton { font-size: 19px; padding: 0 20px; min-height: 48px; }
-  .mxb-vendredi .mxb-eclats { display: none; }
-  .mxb-vendredi .mxb-semaine { font-size: 19px; }
+/* Le point du vendredi dans le visuel habituel du mercato : la ligne « Saison » sous le bilan de la semaine */
+.mxb-direct .mxb-saison { display: block; margin-top: 1.2cqw; font: 700 1.45cqw/1.3 var(--f-body); color: #2a2a2a; }
+/* Sur grand écran, « Dernier mouvement » est dessiné dans l'image : le point du vendredi a sa version de l'image sans
+   ce mot, et écrit « Bilan de la semaine » exactement à sa place. */
+@container (min-width: 600px) { .mxb-cadre.mxb-direct.mxb-point { background-image: url("assets/photos/mercato-bandeau-fond-point.jpg"); } }
+.mxb-point .mxb-petit { position: absolute !important; left: .4cqw; top: -2.75cqw; width: auto !important; height: auto !important; margin: 0 !important;
+  clip: auto !important; overflow: visible !important; white-space: nowrap !important;
+  font: 800 1.6cqw/1 var(--f-display); letter-spacing: .09em; text-transform: uppercase; color: #0A0A0A; }
+@container (max-width: 599px) {
+  .mxb-direct .mxb-saison { margin-top: 10px; font-size: 14px; }
+  .mxb-point .mxb-petit { position: relative !important; left: auto; top: auto; display: block; font-size: 13px; margin: 0 0 8px !important; }
 }

@@ -1023,7 +1023,8 @@ function show(hash) {
   window.scrollTo(0, 0);
   if (hash.startsWith("detour-")) allerALaSelection();
   if (tab === "fournisseurs") mcOnglet(hash.startsWith("ligue") ? "lg" : "cf");
-  if (hash.startsWith("ligue-")) allerALaLigne("#lg-vue", `li.mx[data-mx="${hash.slice(6)}"]`, "journees");
+  if (hash === "ligue-transferts") allerALaLigne("#lg-vue", ".lg-onglets", "journees");
+  else if (hash.startsWith("ligue-")) allerALaLigne("#lg-vue", `li.mx[data-mx="${hash.slice(6)}"]`, "journees");
   if (hash.startsWith("fournisseurs-")) allerALaLigne("#cf-vue", `[data-cf="${hash.slice(13)}"]`);
 }
 // Depuis une notification ou la barre du mercato : on descend jusqu'à la ligne qui en parle et on la fait briller.
@@ -3329,6 +3330,15 @@ function dernierMouvement(t) {
   return [...t].sort((a, b) => dateMouvement(b).localeCompare(dateMouvement(a)))[0];
 }
 // « Cette semaine : 3 mouvements, 2 vers l'Europe et 1 vers les États-Unis » (le point du vendredi, sans vote : 01/01/2027).
+function destinationsSemaine(sem) {
+  const vers = { europe: "l'Europe", usa: "les États-Unis", chine: "la Chine" };
+  const par = {};
+  sem.forEach((x) => { if (vers[x.pour_origine]) par[x.pour_origine] = (par[x.pour_origine] || 0) + 1; });
+  const cles = Object.keys(par);
+  if (cles.length === 1 && par[cles[0]] === sem.length && sem.length > 1) return `tous vers ${vers[cles[0]]}`;
+  const m = Object.entries(par).sort((a, b) => b[1] - a[1]).map(([o, n]) => `${n} vers ${vers[o]}`);
+  return m.length > 1 ? m.slice(0, -1).join(", ") + " et " + m.slice(-1) : m.join("");
+}
 function resumeSemaine(sem) {
   const vers = { europe: "l'Europe", usa: "les États-Unis", chine: "la Chine" };
   const par = {};
@@ -3352,14 +3362,22 @@ function rendreBarre(d, jour = new Date()) {
   if (!t.length) return "";
   const image = '<span class="mxb-image" aria-hidden="true"></span>';
   const eclats = '<svg class="mxb-eclats" viewBox="0 0 40 36" aria-hidden="true"><path d="M6 22L16 6M18 26L34 14M20 34h14"/></svg>';
-  if ([5, 6].includes(jour.getDay()) && deLaSemaine(d, jour).length) {
-    return `<div class="mxb-cadre mxb-vendredi">${image}
-      <span class="mxb-titre"><span class="mxb-etiquette">Le point</span><span class="mxb-grand">Mercato<br/>du vendredi</span>${eclats}</span>
+  // Le vendredi et le samedi : le point de la semaine, sous forme de bilan, avec le même visuel que d'habitude
+  // (01/01/2027 : plus de vote, plus de fond jaune). Un clic ouvre le tableau complet, onglet Transferts.
+  const sem = deLaSemaine(d, jour);
+  if ([5, 6].includes(jour.getDay()) && sem.length) {
+    const saison = constatTexte(t).replace(/<\/?b>/g, "");
+    return `<button type="button" class="mxb-cadre mxb-direct mxb-point" data-ouvrir-mercato="transferts">
+      <span class="mxb-soleil" aria-hidden="true"></span><span class="mxb-image" aria-hidden="true"></span><span class="mxb-biseau" aria-hidden="true"></span>
+      <span class="mxb-titre"><span class="mxb-etiquette mxb-date">Le point du vendredi</span><span class="mxb-grand"><span>Le mercato</span><span class="mxb-jaune">de l’IA</span></span></span>
       <span class="mxb-trait" aria-hidden="true"></span>
-      <span class="mxb-milieu"><span class="mxb-semaine">${resumeSemaine(deLaSemaine(d, jour))}</span>${constatTexte(t) ? `<span class="mxb-bilan"><span class="mxb-bilan-tag">Bilan</span><span>${constatTexte(t).replace(/<\/?b>/g, "")}</span></span>` : ""}</span>
-      <span class="mxb-actions"><button type="button" class="mxb-bouton" data-ouvrir-point>Le point de la semaine ${FLECHE}</button>
-        <button type="button" class="mxb-lien" data-ouvrir-mercato>Voir le tableau complet</button></span>
-    </div>`;
+      <span class="mxb-milieu">
+        <span class="mxb-petit">Bilan de la semaine</span>
+        <span class="mxb-mouvement"><b>${sem.length} mouvement${sem.length > 1 ? "s" : ""}</b> <small>cette semaine</small> ${destinationsSemaine(sem) ? `<mark>${destinationsSemaine(sem)}</mark>` : ""}</span>
+        ${saison ? `<span class="mxb-saison">Saison : ${saison}</span>` : ""}
+      </span>
+      <span class="mxb-actions"><span class="mxb-bouton">Voir le tableau complet ${FLECHE}</span></span>
+    </button>`;
   }
   const x = dernierMouvement(t);
   const age = (jour - new Date(dateMouvement(x) + "T12:00")) / 864e5;
