@@ -1,14 +1,14 @@
 {
- "genere_le": "2027-01-01T03:51:09+00:00",
+ "genere_le": "2027-01-01T04:01:37+00:00",
  "depot": "https://github.com/mcp-trust-score-org/sonde-ia-eu",
  "dossiers": [
   {
    "fournisseur": "ionos",
    "nom": "IONOS AI Model Hub",
-   "genere_le": "2026-12-31T03:54:23+00:00",
+   "genere_le": "2027-01-01T03:54:17+00:00",
    "periode": {
-    "debut": "2026-12-01T04:36:36+00:00",
-    "fin": "2026-12-31T03:54:23+00:00"
+    "debut": "2026-12-02T04:17:24+00:00",
+    "fin": "2027-01-01T03:54:17+00:00"
    },
    "fichier": "dossiers/ionos.md",
    "verdict_reseau": "ue_observe"
@@ -16,10 +16,10 @@
   {
    "fournisseur": "mistral",
    "nom": "Mistral AI",
-   "genere_le": "2026-12-31T03:54:23+00:00",
+   "genere_le": "2027-01-01T03:54:17+00:00",
    "periode": {
-    "debut": "2026-12-01T04:36:36+00:00",
-    "fin": "2026-12-31T03:54:23+00:00"
+    "debut": "2026-12-02T04:17:24+00:00",
+    "fin": "2027-01-01T03:54:17+00:00"
    },
    "fichier": "dossiers/mistral.md",
    "verdict_reseau": "intermediaire_non_ue"
@@ -27,10 +27,10 @@
   {
    "fournisseur": "ovhcloud",
    "nom": "OVHcloud AI Endpoints",
-   "genere_le": "2026-12-31T03:54:23+00:00",
+   "genere_le": "2027-01-01T03:54:17+00:00",
    "periode": {
-    "debut": "2026-12-01T04:36:36+00:00",
-    "fin": "2026-12-31T03:54:23+00:00"
+    "debut": "2026-12-02T04:17:24+00:00",
+    "fin": "2027-01-01T03:54:17+00:00"
    },
    "fichier": "dossiers/ovhcloud.md",
    "verdict_reseau": "ue_observe"
@@ -38,16 +38,24 @@
   {
    "fournisseur": "scaleway",
    "nom": "Scaleway Generative APIs",
-   "genere_le": "2026-12-31T03:54:23+00:00",
+   "genere_le": "2027-01-01T03:54:17+00:00",
    "periode": {
-    "debut": "2026-12-01T04:36:36+00:00",
-    "fin": "2026-12-31T03:54:23+00:00"
+    "debut": "2026-12-02T04:17:24+00:00",
+    "fin": "2027-01-01T03:54:17+00:00"
    },
    "fichier": "dossiers/scaleway.md",
    "verdict_reseau": "ue_observe"
   }
  ],
  "preuves": [
+  {
+   "jour": "2027-01-01",
+   "genere_le": "2027-01-01T04:01:35+00:00",
+   "fichiers": 51,
+   "methode": "SHA-256 du contenu des N premières lignes de chaque fichier de mesures",
+   "fichier": "preuves/2027-01-01.json",
+   "horodatage": "preuves/2027-01-01.json.ots"
+  },
   {
    "jour": "2026-12-31",
    "genere_le": "2026-12-31T04:02:36+00:00",
