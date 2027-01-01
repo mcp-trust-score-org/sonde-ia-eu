@@ -3299,7 +3299,7 @@ function rendreMercato(d, complet = false) {
     <p class="mx-legende"><span class="mx-tampon mx-officiel">Officiel</span> annoncé par l'entreprise <span class="mx-tampon mx-presse">Presse</span> rapporté par un média</p>
     <ol class="mx-list">${t.slice(0, 4).map((x) => ligneMercato(x, false)).join("")}</ol>
     <button type="button" class="mx-tout" data-ouvrir-mercato>Voir le tableau complet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></button>
-        ${deLaSemaine(d).length ? `<button type="button" class="mx-point" data-ouvrir-point>Le point de la semaine · votez</button>` : ""}
+        ${deLaSemaine(d).length ? `<button type="button" class="mx-point" data-ouvrir-point>Le point de la semaine</button>` : ""}
     </div>`;
   // Le tableau complet : la Ligue IA (classement), les transferts mois par mois et les stats (le bilan en graphiques).
   const L = ligueMercato(t);
@@ -3322,10 +3322,22 @@ function rendreMercato(d, complet = false) {
 /* ---------- La barre du mercato, en haut de l'accueil ----------
    Du dimanche au jeudi (beige) : « en direct », le dernier mouvement (badge « Nouveau » pendant 48 h) ;
    toute la barre ouvre le tableau complet. Vendredi et samedi (jaune), s'il y a eu des mouvements dans la
-   semaine : le point du vendredi, le bilan (« 3 mouvements sur 6 vont vers des modèles chinois ») et le vote. */
+   semaine : le point du vendredi et le bilan (« 3 mouvements sur 6 vont vers des modèles chinois »). Le vote des lecteurs
+   (« Vous auriez fait le même choix ? ») a été retiré le 1er janvier 2027 : le point est un bilan, c'est tout. */
 const dateMouvement = (x) => String((x.source || {}).date || x.date || "").slice(0, 10);
 function dernierMouvement(t) {
   return [...t].sort((a, b) => dateMouvement(b).localeCompare(dateMouvement(a)))[0];
+}
+// « Cette semaine : 3 mouvements, 2 vers l'Europe et 1 vers les États-Unis » (le point du vendredi, sans vote : 01/01/2027).
+function resumeSemaine(sem) {
+  const vers = { europe: "l'Europe", usa: "les États-Unis", chine: "la Chine" };
+  const par = {};
+  sem.forEach((x) => { if (vers[x.pour_origine]) par[x.pour_origine] = (par[x.pour_origine] || 0) + 1; });
+  const morceaux = Object.entries(par).sort((a, b) => b[1] - a[1]).map(([o, n]) => `${n} vers ${vers[o]}`);
+  const seule = Object.keys(par).length === 1 && Object.values(par)[0] === sem.length && sem.length > 1;
+  const liste = seule ? `tous vers ${vers[Object.keys(par)[0]]}`
+    : morceaux.length > 1 ? morceaux.slice(0, -1).join(", ") + " et " + morceaux.slice(-1) : morceaux.join("");
+  return `<b>Cette semaine : ${sem.length} mouvement${sem.length > 1 ? "s" : ""}</b>${liste ? `, ${liste}` : ""}.`;
 }
 function constatTexte(t) {
   const noms = { chine: "chinois", usa: "américains", europe: "européens" };
@@ -3344,8 +3356,8 @@ function rendreBarre(d, jour = new Date()) {
     return `<div class="mxb-cadre mxb-vendredi">${image}
       <span class="mxb-titre"><span class="mxb-etiquette">Le point</span><span class="mxb-grand">Mercato<br/>du vendredi</span>${eclats}</span>
       <span class="mxb-trait" aria-hidden="true"></span>
-      <span class="mxb-milieu">${constatTexte(t) ? `<span class="mxb-bilan"><span class="mxb-bilan-tag">Bilan</span><span>${constatTexte(t).replace(/<\/?b>/g, "")}</span></span>` : '<span class="mxb-petit">Les coups de la semaine.</span>'}<span class="mxb-question">Vous auriez fait le même choix ?</span></span>
-      <span class="mxb-actions"><button type="button" class="mxb-bouton" data-ouvrir-point>Votez ${FLECHE}</button>
+      <span class="mxb-milieu"><span class="mxb-semaine">${resumeSemaine(deLaSemaine(d, jour))}</span>${constatTexte(t) ? `<span class="mxb-bilan"><span class="mxb-bilan-tag">Bilan</span><span>${constatTexte(t).replace(/<\/?b>/g, "")}</span></span>` : ""}</span>
+      <span class="mxb-actions"><button type="button" class="mxb-bouton" data-ouvrir-point>Le point de la semaine ${FLECHE}</button>
         <button type="button" class="mxb-lien" data-ouvrir-mercato>Voir le tableau complet</button></span>
     </div>`;
   }
@@ -3402,36 +3414,18 @@ function barreResultat(r) {
       <div class="pv-legende"><span>Oui</span><span>Non</span></div>`
     : `<p class="pv-attente">Les résultats s'affichent dès qu'assez de lecteurs ont voté.</p>`;
 }
-function rendrePoint(d, resultats) {
-  const semaine = deLaSemaine(d), vus = votesGardes(), auj = new Date();
-  const coups = (d.transferts || []).slice(0, 6);
+function rendrePoint(d) {
+  const semaine = deLaSemaine(d), auj = new Date(), t = d.transferts || [];
   return `<p class="mx-label">Le point mercato · vendredi</p>
     <p class="mx-titre" id="pv-titre">Semaine ${semaineIso(auj)}</p>
-    ${semaine.map((x) => { const id = idMercato(x), choix = vus[id]; return `
+    <p class="pv-resume">${resumeSemaine(semaine)}</p>
+    ${semaine.map((x) => `
       <section class="pv-coup">
         <ol class="mx-list">${ligneMercato(x, false)}</ol>
         ${x.pour_vous ? `<p class="pv-pourvous"><b>Et pour vous ?</b> ${htmlSur(x.pour_vous)}</p>` : ""}
-        <div class="pv-vote" data-vote="${id}">
-          <p class="pv-question">Vous auriez fait le même choix ?</p>
-          <div class="pv-boutons">
-            <button type="button" data-choix="oui" aria-pressed="${choix === "oui"}">Oui</button>
-            <button type="button" data-choix="non" aria-pressed="${choix === "non"}">Non</button>
-          </div>
-          <p class="pv-merci" ${choix ? "" : "hidden"}>Merci, votre vote est compté. Vous pouvez changer d'avis.</p>
-          <p class="pv-note">L'avis des lecteurs, pas celui d'Iris.</p>
-          <div class="pv-resultats" data-acces="plus">${barreResultat(resultats[id])}</div>
-          <div class="pv-verrou" data-acces="sans-plus">
-            <div class="pv-flou" aria-hidden="true"><div class="pv-chiffres"><b>00 %</b><b>00 %</b></div><div class="pv-barre"><i style="width:58%"></i></div></div>
-            <p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Les résultats sont réservés à l'Iris Club (Membre et Pro).</p>
-          </div>
-        </div>
         ${partagerCarte(x)}
-      </section>`; }).join("")}
-    <div data-acces="plus">
-      <p class="pv-sous">Les coups de la saison</p>
-      <ul class="pv-saison">${coups.map((x) => { const r = resultats[idMercato(x)]; return `<li><span><b>${htmlSur(x.entreprise)}</b><i>${(x.quitte || []).length ? "Vers " : "Signe avec "}${htmlSur(String(x.pour || "").split(" (")[0].replace(/^(Son|Sa|Ses|Des|Les) /, (m) => m.toLowerCase()))}</i></span><em aria-hidden="true"><u style="width:${r ? r.oui : 0}%"></u></em><strong>${r ? r.oui + " %" : "–"}</strong></li>`; }).join("")}</ul>
-    </div>
-    <p class="pv-info">Avis des lecteurs d'Iris. Ce n'est pas un sondage représentatif : seuls ceux qui le veulent votent.</p>`;
+      </section>`).join("")}
+    ${constatTexte(t) ? `<p class="pv-sous">Le bilan de la saison</p><p class="pv-resume">${constatTexte(t)}</p>` : ""}`;
 }
 
 /* ---------- Côté fournisseurs (dans le tableau complet du mercato, réservé aux membres) ----------
@@ -3807,8 +3801,7 @@ function cpChiffres(liste, maj) {   // le pied de page, comme Côté fournisseur
   };
   const ouvrirPoint = async () => {
     if (!ecranPoint || !donnees) return;
-    const ids = (donnees.transferts || []).slice(0, 6).map(idMercato);
-    document.getElementById("pv-contenu").innerHTML = rendrePoint(donnees, await resultats(ids));
+    document.getElementById("pv-contenu").innerHTML = rendrePoint(donnees);
     ecranPoint.hidden = false; document.body.style.overflow = "hidden";
     ecranPoint.querySelector("[data-fermer-point]").focus();
   };
@@ -3890,7 +3883,6 @@ const MOIS_PROFIL = ["janvier", "février", "mars", "avril", "mai", "juin", "jui
   const NOMS = Object.fromEntries([...document.querySelectorAll("[data-club]")].map((c) => [c.dataset.club, c.closest("label").textContent.trim()]));
   const INCLUS = [
     ["L'Iris Club : suivre mes fournisseurs", "plus"],
-    ["Les résultats du vote du point mercato", "plus"],
     ["La météo de la semaine, chaque dimanche", "plus"],
     ["Chaque « Et si… ? » du mois", "plus"],
     ["Ma Météo : mes fournisseurs heure par heure", "premium"],
@@ -4166,7 +4158,7 @@ const TALK = (function talk() {
       + tuile("Qui part, vers où", carte(points, fleches, "Jaune : l'entreprise qui change · Flèche : vers le pays du nouveau modèle"), "tk-large")
       + tuile("Mois par mois", `<p class="tk-chiffre"><b>${n}</b><span>${n > 1 ? "mouvements" : "mouvement"}<br/><em>${perTxt}</em></span></p>`
         + barres(parMois.map(([am, c]) => ({ nom: MOIS_C[+am.slice(5) - 1], h: (c / mx) * 100, on: am >= depuis }))) + `<a href="#une" class="tk-plus">Voir le mercato →</a>`)
-      + resume(phrases, vendredi ? `Le point du mercato est en ligne : <a href="#une">votez pour le prochain à changer →</a>` : `Vendredi, le point du mercato : à vous de voter pour le prochain à changer.`,
+      + resume(phrases, vendredi ? `Le point du mercato est en ligne : <a href="#une">le bilan de la semaine →</a>` : `Vendredi, le point du mercato : le bilan de la semaine.`,
         "Résumé calculé automatiquement à partir des seules données ci-dessus (iris/mercato.json)."),
       n ? `<section class="tk-tuile tk-tableau"><h3>Les mouvements, un par un</h3><div class="tk-defile"><table><thead><tr><th>Entreprise</th><th>Quitte</th><th>Pour</th><th>Quand</th><th>Source</th></tr></thead><tbody>${tableau}</tbody></table></div>
         <p class="tk-note">Uniquement des annonces publiques et sourcées. Pas de rumeurs.</p></section>` : "");

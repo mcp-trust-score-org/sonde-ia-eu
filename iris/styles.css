@@ -2909,3 +2909,17 @@ html.oc-ouvert, html.oc-ouvert body { overflow: hidden; }
 /* « annoncé le 31 déc. » : un mouvement d'un mois passé, rendu public plus tard (31/12/2026) */
 .mx-top .mx-annonce { font-style: normal; color: #0A0A0A; }
 .mx-top .mx-annonce-neuf { background: var(--yellow); padding: 1px 5px; border-radius: 3px; }
+
+/* Le point du vendredi, sans vote (01/01/2027) : la semaine, puis le bilan de la saison */
+.mxb-semaine { display: block; font: 800 clamp(18px, 2vw, 24px)/1.15 var(--f-display); color: #0A0A0A; margin-top: 10px; }
+.mxb-semaine b { font-weight: 800; }
+.pv-resume { font-size: 17px; line-height: 1.45; margin: 6px 0 18px; }
+.mxb-vendredi .mxb-bouton { font-size: 22px; padding: 0 28px; min-height: 54px; }
+.mxb-vendredi .mxb-milieu { flex: 1 1 360px; }
+.mxb-vendredi .mxb-bilan { font-size: 17px; }
+@media (min-width: 761px) and (max-width: 1200px) {
+  .mxb-vendredi .mxb-actions { flex-direction: column; }
+  .mxb-vendredi .mxb-bouton { font-size: 19px; padding: 0 20px; min-height: 48px; }
+  .mxb-vendredi .mxb-eclats { display: none; }
+  .mxb-vendredi .mxb-semaine { font-size: 19px; }
+}
