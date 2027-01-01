@@ -30,6 +30,9 @@ the of to and in for on with from by at as is are was were be been has have had 
 that these those an or not but about into over after more most new how why what when who your our their than says
 said just now first all also still out up more amid amid via vs
 intelligence artificielle ia ai ias generative generatif generatives
+janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre
+jamais toujours rien desormais enfin vraiment trop peu beaucoup partout personne chaque
+january february march april june july august september october november december
 """.split())
 
 
@@ -58,6 +61,7 @@ agent agents donnee donnees modele modeles monde france europe europeen europeen
 internet numerique tech technologie technologies entreprise entreprises societe utilisateurs utilisateur
 estime appel appelle ouvert echappe veut annonce devoile lance face selon nouvel outil outils service services
 securite risque risques chiffre chiffres milliard million etude rapport projet plan reseau reseaux
+patron patronne dirigeant humain application appli app ios android site web ligne compte
 francais francaise propre adresse moins choisir critique humain controle premiere derniere grande nouvelle
 presidentielle election elections electoral electorale campagne candidat candidate parti depute deputes senat
 gouvernement ministre president presidente politique politiques
@@ -163,9 +167,9 @@ def sujets_qui_montent(tend: dict, publies: dict | None, aujourd_hui: str, jours
                     voisins[m] += 1
             if voisins and max(voisins.values()) >= 2:
                 mots.append(max(sorted(voisins), key=lambda m: voisins[m]))
-        # Déjà traité : le mot le plus rare (celui qui fait le sujet) figure dans un article publié.
-        rare = min(cle, key=lambda m: freq[m])
-        art = next(((d, i, t) for d, mots_pub, i, t in deja if rare in mots_pub), None)
+        # Déjà traité : TOUS les mots du sujet figurent dans un article publié (1er janvier 2027 : un seul mot,
+        # « janvier », « patron » ou « application », rattachait des sujets sans rapport et créait de fausses suites).
+        art = next(((d, i, t) for d, mots_pub, i, t in deja if all(m in mots_pub for m in cle)), None)
         traite = art[0] if art else None
         sujets.append({
             "mots": mots, "medias": medias, "titres": len(groupe), "jours": nb_jours,
