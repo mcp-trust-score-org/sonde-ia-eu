@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2027-01-01 à 16:23 UTC.
+Dernier passage : 2027-01-01 à 21:24 UTC.
 
 ## Côté fournisseurs : à valider
 
@@ -16,9 +16,6 @@ _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sa
    ↳ déjà dans Côté fournisseurs : Google (2026-12-27). Vérifier s'il y a du nouveau.
 5. 2026-12-30 · **confiance** · Google · Analytics India Magazine : [Google’s Gemini 4 Breach Was Big Enough for Alphabet’s First Investor Cyber Warning](https://analyticsindiamag.com/ai-news/google-files-first-sec-cyber-disclosure-after-gemini-4-code-theft) (en anglais)
    ↳ déjà dans Côté fournisseurs : Google (2026-12-27). Vérifier s'il y a du nouveau.
-6. 2026-12-29 · **prix** · Amazon (AWS) · The Register : [AWS has a new way to hike prices, and GPUs may just be the beginning](https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535) (en anglais)
-   ↳ déjà dans Côté fournisseurs : Amazon (AWS) (2026-12-28). Vérifier s'il y a du nouveau.
-   ⚠ Ressemble à une rumeur ou à un projet : il faut une annonce officielle ou un média reconnu.
 
 _Pages officielles non lues : Google Gemini · journal des modifications (page vide pour un robot (contenu chargé par JavaScript ?))._
 

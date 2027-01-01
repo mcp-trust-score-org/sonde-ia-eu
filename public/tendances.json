@@ -1,5 +1,5 @@
 {
- "genere_le": "2027-01-01T16:23:38+00:00",
+ "genere_le": "2027-01-01T21:24:03+00:00",
  "sources": {
   "Wikipédia": {
    "etat": "ok",
@@ -7,15 +7,15 @@
   },
   "Presse grand public (flux RSS)": {
    "etat": "ok",
-   "nombre": 160
+   "nombre": 153
   },
   "Détour (flux RSS)": {
    "etat": "ok",
-   "nombre": 208
+   "nombre": 175
   },
   "Thème : IA et travail": {
    "etat": "ok",
-   "nombre": 89
+   "nombre": 88
   },
   "Thème : Risques et conformité": {
    "etat": "ok",
@@ -23,7 +23,7 @@
   },
   "Thème : Nouveaux modèles": {
    "etat": "ok",
-   "nombre": 18
+   "nombre": 19
   },
   "Thème : Données et géopolitique": {
    "etat": "ok",
@@ -31,7 +31,7 @@
   },
   "Thème : L'IA fait tomber une protection": {
    "etat": "ok",
-   "nombre": 37
+   "nombre": 36
   },
   "À suivre (pages d'articles)": {
    "etat": "ok",
@@ -40,13 +40,13 @@
  },
  "flux": {
   "Presse grand public (flux RSS)": {
-   "franceinfo": "ok (30)",
-   "franceinfo Culture": "ok (17)",
+   "franceinfo": "ok (31)",
+   "franceinfo Culture": "ok (14)",
    "franceinfo Internet": "ok (17)",
    "20 Minutes": "ok (26)",
-   "Le Monde": "ok (16)",
+   "Le Monde": "ok (15)",
    "France 24": "ok (24)",
-   "BBC News": "ok (30)"
+   "BBC News": "ok (26)"
   },
   "Détour (flux RSS)": {
    "Next": "ok (42)",
@@ -56,15 +56,15 @@
    "Le Grand Continent": "ok (6)",
    "Reporterre": "ok (2)",
    "Rest of World": "ok (2)",
-   "404 Media": "ok (7)",
-   "Ars Technica": "ok (3)",
-   "The Register": "ok (34)",
-   "franceinfo": "ok (4)",
+   "404 Media": "ok (6)",
+   "Ars Technica": "ok (2)",
+   "The Register": "erreur (HTTPStatusError)",
+   "franceinfo": "ok (5)",
    "IT for Business": "ok (10)",
-   "Ouest-France": "ok (3)",
+   "Ouest-France": "ok (4)",
    "Le Monde du Droit": "erreur (ParseError)",
    "CNIL": "ok (0)",
-   "Clubic": "ok (29)",
+   "Clubic": "ok (30)",
    "ActuIA": "ok (1)",
    "Les Numériques": "ok (16)",
    "CNRS Le journal": "ok (0)"
@@ -73,7 +73,7 @@
    "Siècle Digital": "ok (9)",
    "Blog du Modérateur": "ok (8)",
    "franceinfo Économie": "ok (19)",
-   "Le Monde Emploi": "ok (3)",
+   "Le Monde Emploi": "ok (2)",
    "Le Monde Informatique": "ok (50)"
   },
   "Thème : Risques et conformité": {
@@ -86,7 +86,7 @@
    "OpenAI": "ok (0)",
    "Mistral AI": "ok (0)",
    "Hugging Face": "ok (1)",
-   "TechCrunch (IA)": "ok (17)",
+   "TechCrunch (IA)": "ok (18)",
    "VentureBeat": "erreur (HTTPStatusError)"
   },
   "Thème : Données et géopolitique": {
@@ -100,7 +100,7 @@
   "Thème : L'IA fait tomber une protection": {
    "TechEBlog": "ok (10)",
    "Hacker News": "ok (20)",
-   "404 Media": "ok (7)"
+   "404 Media": "ok (6)"
   }
  },
  "wikipedia": [
@@ -648,26 +648,66 @@
  "presse": [
   {
    "media": "franceinfo",
+   "titre": "Tempête Eric : \"Les premiers constats font état de dégâts significatifs sur le réseau ferroviaire\", prévient la SNCF",
+   "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html",
+   "date": "2027-01-01T19:24+00:00",
+   "resume": "\"A ce stade, entre 500 et 700 arbres sont tombés sur les voies\", a annoncé la compagnie, vendredi soir. La Gironde et les Landes sont en vigilance rouge vendredi soir et 40 départements sont concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo",
    "titre": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
    "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html",
-   "date": "2027-01-01T15:46+00:00",
+   "date": "2027-01-01T16:27+00:00",
    "resume": "Les familles endeuillées et les rescapés de l'incendie qui a fait 41 morts et 115 blessés lors du réveillon du Nouvel An 2026 ont livré de poignants témoignages devant les plus hautes autorités suisses, à l'occasion d'une cérémonie d'hommage aux victimes.",
    "langue": "français"
   },
   {
    "media": "franceinfo",
-   "titre": "Tempête Eric : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis",
-   "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html",
-   "date": "2027-01-01T15:29+00:00",
-   "resume": "La Gironde et les Landes seront en vigilance rouge vendredi soir et 57 départements sont concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
+   "titre": "Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
+   "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html",
+   "date": "2027-01-01T18:26+00:00",
+   "resume": "Le nombre de véhicules incendiés est en nette baisse par rapport à l'an dernier (1 173) .En revanche, il est en augmentation pour les interpellations (505) et pour les forces de l'ordre blessées (26).",
    "langue": "français"
   },
   {
    "media": "franceinfo",
-   "titre": "\"On aurait dit une bombe\" : dans l'Oise, les habitants de Montataire choqués après l'explosion durant un traditionnel feu du Nouvel An",
-   "url": "https://www.franceinfo.fr/faits-divers/accident/reportage-on-aurait-dit-une-bombe-dans-l-oise-les-habitants-de-montataire-choques-apres-l-explosion-durant-un-traditionnel-feu-du-nouvel-an_8352413.html",
-   "date": "2027-01-01T13:13+00:00",
-   "resume": "Beaucoup d'interrogations persistent après ce drame survenu dans la nuit du 31 décembre dans cette petite ville de 16 000 habitants près de Creil. Des dizaines de personnes ont été blessées mais le bilan aurait pu être plus lourd au vu des dégâts extrêmement impressionnants.",
+   "titre": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
+   "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html",
+   "date": "2027-01-01T19:41+00:00",
+   "resume": "Près de 150 personnes se sont retrouvées dans ses trois appartements mitoyens à Jouy-en-Josas (Yvelines) le soir du réveillon. Du mobilier a été jeté par les fenêtres, dans cette soirée qui était selon la propriétaire \"un événement commercial organisé\", avec une entrée payante à 20 euros.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo",
+   "titre": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
+   "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html",
+   "date": "2027-01-01T17:15+00:00",
+   "resume": "\"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo",
+   "titre": "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html",
+   "date": "2027-01-01T19:02+00:00",
+   "resume": "Emmanuel Macron a publié mercredi sur les réseaux sociaux sa rétrospective de l'année 2026 avec un extrait de cette chanson.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo",
+   "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+   "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html",
+   "date": "2027-01-01T20:05+00:00",
+   "resume": "Il s'agit d'une mesure de \"précaution\", a fait savoir, vendredi, le ministère des Affaires étrangères britannique.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo",
+   "titre": "Après le doublement de la TVA sur les abonnements aux chaînes payantes à partir du 1er janvier, les tarifs de Ligue 1+ et DAZN révisés à la hausse",
+   "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html",
+   "date": "2027-01-01T17:06+00:00",
+   "resume": "L'adoption du budget 2027, le 18 décembre, a acté le passage de 10 à 20% de la TVA sur les abonnements aux chaînes payantes. Ces dernières commencent à réviser leurs tarifs à partir du 1er janvier.",
    "langue": "français"
   },
   {
@@ -680,10 +720,18 @@
   },
   {
    "media": "franceinfo",
-   "titre": "Face à \"la persistance de débordements et de blocages\", la préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi",
+   "titre": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\"",
    "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html",
-   "date": "2027-01-01T16:08+00:00",
-   "resume": "A l'occasion de la rentrée scolaire, elle craint \"des risques de perturbations des activités scolaires au moyen, notamment, d'actions de blocage des accès des établissements\".",
+   "date": "2027-01-01T16:41+00:00",
+   "resume": "A l'occasion de la rentrée scolaire, la préfecture redoute \"des risques de perturbations des activités scolaires au moyen, notamment, d'actions de blocage des accès des établissements\".",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo",
+   "titre": "Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
+   "url": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html",
+   "date": "2027-01-01T16:31+00:00",
+   "resume": "Désormais majoritaires au Congrès américain, qui entre en fonction dimanche, les démocrates comptent limiter les pouvoirs du président américain.",
    "langue": "français"
   },
   {
@@ -704,10 +752,10 @@
   },
   {
    "media": "franceinfo",
-   "titre": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
-   "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-iran-dement-avoir-fourni-des-armes-a-cuba-apres-des-accusations-americaines_8352536.html",
-   "date": "2027-01-01T14:58+00:00",
-   "resume": "Les Etats-Unis \"ont dit que les Cubains ont reçu des drones et des armes offensives de la part de l'Iran. C'est un mensonge éhonté\", a affirmé le porte-parole du ministère iranien des Affaires étrangères dans une interview télévisée jeudi soir.",
+   "titre": "Le groupe britannique The Who annonce la sortie d'un album en 2027",
+   "url": "https://www.franceinfo.fr/culture/musique/le-groupe-britannique-the-who-annonce-la-sortie-d-un-album-en-2027_8352707.html",
+   "date": "2027-01-01T16:57+00:00",
+   "resume": "Cette annonce intervient plus d'un an après la tournée d'adieu nord-américaine du groupe, baptisée \"The Song Is Over\", qui s'était achevée le 1er octobre 2025 en Californie.",
    "langue": "français"
   },
   {
@@ -728,6 +776,22 @@
   },
   {
    "media": "franceinfo",
+   "titre": "Le suspect interpellé après l'assassinat de Joseph Menconi reste silencieux en garde à vue",
+   "url": "https://www.franceinfo.fr/societe/justice/le-suspect-interpelle-apres-l-assassinat-de-joseph-menconi-reste-silencieux-en-garde-a-vue_8352728.html",
+   "date": "2027-01-01T17:23+00:00",
+   "resume": "Le tireur présumé, âgé de 57 ans, est déjà connu de la justice. Son dossier ne comporte pour autant \"aucun antécédent de violences ou d'armes\". Plusieurs sources évoquent la piste d'un différend commercial, ont appris vendredi franceinfo et ICI RCFM.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo",
+   "titre": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
+   "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-iran-dement-avoir-fourni-des-armes-a-cuba-apres-des-accusations-americaines_8352536.html",
+   "date": "2027-01-01T14:58+00:00",
+   "resume": "Les Etats-Unis \"ont dit que les Cubains ont reçu des drones et des armes offensives de la part de l'Iran. C'est un mensonge éhonté\", a affirmé le porte-parole du ministère iranien des Affaires étrangères dans une interview télévisée jeudi soir.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo",
    "titre": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
    "url": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html",
    "date": "2027-01-01T06:04+00:00",
@@ -740,6 +804,14 @@
    "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html",
    "date": "2027-01-01T14:33+00:00",
    "resume": "Mise en application une première fois en 1954, cette loi a été exhumée par le chef d'Etat américain jeudi dans la foulée de l'attaque qu'il a lui-même ordonnée afin d'identifier tout individu affiler au régime cubain qui \"tenterait de renverser le gouvernement\" des Etats-Unis.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo",
+   "titre": "Rock français : cinq groupes prometteurs à écouter ou à voir en concert en 2027",
+   "url": "https://www.franceinfo.fr/culture/musique/rock-francais-cinq-groupes-prometteurs-a-ecouter-ou-a-voir-en-concert-en-2027_8339717.html",
+   "date": "2027-01-01T15:29+00:00",
+   "resume": "En marge de l'industrie musicale, ils ont sorti un premier album remarquable en 2026. Entre rock vintage, postpunk, britpop ou hybridation inclassable, tour d'horizon des pépites d'une scène rock hexagonale alternative, mais inventive et bien vivante.",
    "langue": "français"
   },
   {
@@ -768,82 +840,26 @@
   },
   {
    "media": "franceinfo",
-   "titre": "Galaxies mystérieuses et planètes naines... L'intelligence artificielle révolutionne l'astronomie",
-   "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/galaxies-mysterieuses-et-planetes-naines-l-intelligence-artificielle-revolutionne-l-astronomie_8314524.html",
-   "date": "2027-01-01T08:26+00:00",
-   "resume": "En passant au crible des millions d'images prises par les télescopes, l'intelligence artificielle permet aux astronomes d'identifier des objets célestes qui leur avaient jusqu'alors échappé. Certains pourraient même remettre en question notre compréhension de l'Univers. Dernier volet de notre série \"le monde et vous\" consacrée aux progrès scientifiques permis par l'IA en 2026.",
+   "titre": "Au moins deux blessés graves, des foyers privés d'électricité, des trains à l'arrêt… Les premiers dégâts et conséquences de la tempête Eric dans l'Hexagone",
+   "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html",
+   "date": "2027-01-01T18:43+00:00",
+   "resume": "Un homme a été grièvement blessé en tombant d'un toit dans la Manche. Une autre personne a également été blessée dans un accident causé par la chute d'un arbre.",
    "langue": "français"
   },
   {
    "media": "franceinfo",
-   "titre": "Sept blessés dont trois enfants, après un incendie d'origine pour l'instant inconnue dans un immeuble",
-   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/hauts-de-seine/sept-blesses-dont-trois-enfants-apres-un-incendie-d-origine-pour-l-instant-inconnue-dans-un-immeuble-3474140.html",
-   "date": "2027-01-01T16:02+00:00",
-   "resume": "Sept blessés sont en urgence relative, à Nanterre, jeudi 31 décembre. Trois enfants en bas âge font partie des victimes prises en charge. Un incendie est survenu dans un immeuble, au cours duquel une personne s'est défenestrée avec ses enfants. Les causes du sinistre sont encore indéterminées à ce stade.",
+   "titre": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter",
+   "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/on-a-rehausse-tout-ce-qu-on-a-pu-d-importantes-inondations-dans-le-sud-ouest-l-eau-continue-de-monter_8352839.html",
+   "date": "2027-01-01T21:05+00:00",
+   "resume": "Alors que des cours d’eau débordent en Gironde et dans les Landes, la situation pourrait empirer dans la soirée du vendredi 1er janvier en raison d’un risque d’inondation. Météo-France évoque un \"épisode pluvieux exceptionnel\".",
    "langue": "français"
   },
   {
    "media": "franceinfo",
-   "titre": "Cris \"Allah akbar\" dans des églises à Strasbourg : les gardes à vue ont été levées, aucun lien entre les deux affaires",
-   "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html",
-   "date": "2027-01-01T12:41+00:00",
-   "resume": "Une équipe de déminage est sur place, après l'interpellation de l'individu jeudi. Ce dernier est connu des services de police.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo",
-   "titre": "En Grande-Bretagne, des rassemblements masculinistes, inspirés des \"battles d'aura\" inquiètent les autorités",
-   "url": "https://www.franceinfo.fr/monde/royaume-uni/en-grande-bretagne-des-rassemblements-masculinistes-inspires-des-battles-d-aura-inquietent-les-autorites_8351429.html",
-   "date": "2027-01-01T11:37+00:00",
-   "resume": "Des centaines d’adolescents se retrouvent dans des centres-villes britanniques pour des duels d’apparence, les \"mog battles\". La police a arrêté deux jeunes, soupçonnés de faire partie de la mouvance masculiniste.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo",
-   "titre": "Plus de vingt personnes blessées, dont six grièvement, dans une explosion lors d'un feu de joie pour le Nouvel An dans l'Oise",
-   "url": "https://www.franceinfo.fr/faits-divers/plus-de-vingt-personnes-blessees-dont-six-grievement-dans-une-explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise_8352194.html",
-   "date": "2027-01-01T09:35+00:00",
-   "resume": "Selon la préfecture, six personnes sont en \"urgence absolue\" et souffrent de \"brûlures ou de traumas\".",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo",
-   "titre": "L'Union européenne met fin progressivement à ses importations de GNL russe",
-   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-union-europeenne-met-fin-progressivement-a-ses-importations-de-gnl-russe_8352461.html",
-   "date": "2027-01-01T14:34+00:00",
-   "resume": "Cette nouvelle étape s'inscrit dans un vaste plan de l'UE visant à se sevrer totalement des hydrocarbures russes, RePowerEU.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo",
-   "titre": "Plusieurs personnes se sont introduites dans une école en Alsace, des locaux techniques incendiés",
-   "url": "https://www.franceinfo.fr/faits-divers/plusieurs-personnes-se-sont-introduites-dans-une-ecole-en-alsace-des-locaux-techniques-incendies_8352317.html",
-   "date": "2027-01-01T10:32+00:00",
-   "resume": "Les salles de classe n'ont pas été touchées par les flammes. Pour autant, la mairie n'est pas en mesure de se prononcer sur \"les conditions de reprise des classes\" pour la rentrée scolaire lundi.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo",
-   "titre": "\"Il est possible que le pire quinquennat de la Ve République soit le prochain\" : depuis la Guyane, Sébastien Lecornu défend le bilan d'Emmanuel Macron",
-   "url": "https://www.franceinfo.fr/elections/il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-depuis-la-guyane-sebastien-lecornu-defend-le-bilan-d-emmanuel-macron_8352197.html",
-   "date": "2027-01-01T07:31+00:00",
-   "resume": "Entre quelques chants et remerciements des troupes françaises opérant en Guyane, le chef du gouvernement s'est exprimé jeudi pour la première fois sur l'élection présidentielle de 2027.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo",
-   "titre": "Au Japon, les machines à pince des salles d’arcade permettent désormais de gagner de la nourriture",
-   "url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-les-machines-a-pince-des-salles-d-arcade-permettent-desormais-de-gagner-de-la-nourriture_8324916.html",
-   "date": "2027-01-01T06:25+00:00",
-   "resume": "Face à la baisse du pouvoir d’achat, les Japonais sont de plus en plus nombreux à fréquenter les salles d’arcade pour tenter de gagner des produits alimentaires pour quelques centimes d’euro.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo",
-   "titre": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
-   "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html",
-   "date": "2027-01-01T10:48+00:00",
-   "resume": "A l'occasion du premier anniversaire du tragique incendie qui a fait 41 morts et 115 blessés en Suisse, une cérémonie officielle de commémoration se tient vendredi à Grône, à une quinzaine de kilomètres de la station endeuillée.",
+   "titre": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret",
+   "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/avec-la-tempete-eric-les-risques-d-inondation-sont-d-autant-plus-importants-que-notre-foret-a-brule-souligne-le-maire-de-lege-cap-ferret_8352494.html",
+   "date": "2027-01-01T13:35+00:00",
+   "resume": "La commune de Lège-Cap-Ferret (Gironde) est déjà \"fragilisée\", depuis le mégafeu du mois de juillet, explique jeudi Philippe de Gonneville, alors que le département va basculer en vigilance rouge \"pluie-inondation\" avec la venue de la tempête Eric.",
    "langue": "français"
   },
   {
@@ -864,34 +880,42 @@
   },
   {
    "media": "franceinfo",
-   "titre": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
-   "url": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html",
-   "date": "2027-01-01T14:35+00:00",
-   "resume": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
+   "titre": "\"C'est magique !\" : le nouvel An sur les Champs-Élysées, étape obligée pour de nombreux touristes et Parisiens",
+   "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/reportage-c-est-magique-le-nouvel-an-sur-les-champs-elysees-etape-obligee-pour-de-nombreux-touristes-et-parisiens_8352134.html",
+   "date": "2027-01-01T15:30+00:00",
+   "resume": "L'incontournable Nouvel An sur les Champs-Élysées, à Paris, a attiré plusieurs centaines de milliers de personnes malgré la longue attente dans le froid et le vent.",
    "langue": "français"
   },
   {
    "media": "franceinfo",
-   "titre": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret",
-   "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/avec-la-tempete-eric-les-risques-d-inondation-sont-d-autant-plus-importants-que-notre-foret-a-brule-souligne-le-maire-de-lege-cap-ferret_8352494.html",
-   "date": "2027-01-01T13:35+00:00",
-   "resume": "La commune de Lège-Cap-Ferret (Gironde) est déjà \"fragilisée\", depuis le mégafeu du mois de juillet, explique jeudi Philippe de Gonneville, alors que le département va basculer en vigilance rouge \"pluie-inondation\" avec la venue de la tempête Eric.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo",
-   "titre": "Explosion lors d'un feu de joie pour le Nouvel An dans l'Oise : \"Aucune piste n'est écartée\" après un \"effet blast\"",
-   "url": "https://www.franceinfo.fr/faits-divers/explosion-lors-d-un-feu-de-joie-pour-le-nouvel-an-dans-l-oise-aucune-piste-n-est-ecartee-apres-un-effet-blast_8352422.html",
-   "date": "2027-01-01T12:48+00:00",
-   "resume": "Selon les premiers éléments de l'enquête, ce \"feu de joie\", au milieu de plusieurs bâtiments, \"a ravagé toutes les fenêtres des trois immeubles autour du City Stade\". Le bilan est d'au moins 36 blessés, dont six grièvement.",
+   "titre": "Visionnez le traditionnel feu d'artifice du Nouvel An sur les Champs-Elysées, à Paris",
+   "url": "https://www.franceinfo.fr/culture/video-visionnez-le-traditionnel-feu-d-artifice-du-nouvel-an-sur-les-champs-elysees-a-paris_8352233.html",
+   "date": "2027-01-01T09:57+00:00",
+   "resume": "Le bouquet final du feu d'artifice a rendu hommage à l'artiste DJ Mehdi, disparu en 2011, en diffusant son titre \"Signatune\", l'un des hymnes de la French Touch.",
    "langue": "français"
   },
   {
    "media": "franceinfo Culture",
-   "titre": "Rock français : cinq groupes prometteurs à écouter ou à voir en concert en 2027",
-   "url": "https://www.franceinfo.fr/culture/musique/rock-francais-cinq-groupes-prometteurs-a-ecouter-ou-a-voir-en-concert-en-2027_8339717.html",
-   "date": "2027-01-01T15:29+00:00",
-   "resume": "En marge de l'industrie musicale, ils ont sorti un premier album remarquable en 2026. Entre rock vintage, postpunk, britpop ou hybridation inclassable, tour d'horizon des pépites d'une scène rock hexagonale alternative, mais inventive et bien vivante.",
+   "titre": "Angélique Kidjo : \"Cette étoile sur Hollywood Boulevard est pour mes parents et pour les femmes du monde entier\"",
+   "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/angelique-kidjo-cette-etoile-sur-hollywood-boulevard-est-pour-mes-parents-et-pour-les-femmes-du-monde-entier_8314497.html",
+   "date": "2027-01-01T16:50+00:00",
+   "resume": "L'autrice, compositrice et interprète béninoise Angélique Kidjo est l'invitée exceptionnelle, toute cette semaine du Monde d'Élodie, à l'occasion de la sortie de son album \"Hope!!\" et de ses concerts en France. Episode 5 : \"Malaïka\" avec Florent Pagny.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo Culture",
+   "titre": "Ambient, muzak, musique d'ameublement... Le rêve d'une musique du quotidien",
+   "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ambient-muzak-musique-d-ameublement-le-reve-d-une-musique-du-quotidien_8314512.html",
+   "date": "2027-01-01T16:30+00:00",
+   "resume": "Pendant ces vacances, nous explorons les révolutions technologiques qui ont transformé les musiques populaires. Aujourd'hui, l'industrialisation de la musique qui apaise.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo Culture",
+   "titre": "La France fête le Nouvel An",
+   "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/la-france-fete-le-nouvel-an_8352674.html",
+   "date": "2027-01-01T16:24+00:00",
+   "resume": "La France a célébré le Nouvel An avec espoir après une année 2026 marquée par les conflits, la flambée des prix de l'énergie, les inquiétudes suscitées par l'intelligence artificielle, et des catastrophes climatiques.",
    "langue": "français"
   },
   {
@@ -983,43 +1007,11 @@
    "langue": "français"
   },
   {
-   "media": "franceinfo Culture",
-   "titre": "Plus de 11 millions de personnes ont visité les monuments nationaux de France en 2026, confirmant \"la solidité de leur réseau\"",
-   "url": "https://www.franceinfo.fr/culture/patrimoine/plus-de-11-millions-de-personnes-ont-visite-les-monuments-nationaux-de-france-en-2026-confirmant-la-solidite-de-leur-reseau_8351630.html",
-   "date": "2026-12-31T16:20+00:00",
-   "resume": "L'Arc de triomphe est en tête des monuments nationaux les plus visités en 2026, suivi de l'abbaye du Mont-Saint-Michel. Pour la quatrième année consécutive, le réseau se maintient au-dessus des 11 millions de visiteurs, dans un contexte économique moins favorable.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo Culture",
-   "titre": "EN IMAGES. Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
-   "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html",
-   "date": "2026-12-31T17:24+00:00",
-   "resume": "Avant l'Afrique, l'Europe et l'Amérique, les continents océanien et asiatique ont déjà commencé à célébrer le passage à la nouvelle année. Tour d'horizon des festivités à travers le monde.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo Culture",
-   "titre": "REPORTAGE. \"Je remplis la piste en une minute\" : à 82 ans, DJ Gloria fait danser les seniors en Suède",
-   "url": "https://www.franceinfo.fr/monde/europe/reportage-je-remplis-la-piste-en-une-minute-a-82-ans-dj-gloria-fait-danser-les-seniors-en-suede_8351354.html",
-   "date": "2026-12-31T16:02+00:00",
-   "resume": "Cette octogénaire fait carton plein pour le plaisir des plus de 50 ans qui ne demandent qu'à s'apprêter et passer un moment festif. Franceinfo s'est rendu à l'une de ses soirées qui a rassemblé plus de 750 personnes.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo Culture",
-   "titre": "TGV littéraire : quatre livres pour s'évader pendant les vacances",
-   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/tgv-litteraire-quatre-livres-pour-s-evader-pendant-les-vacances_8351522.html",
-   "date": "2026-12-31T15:22+00:00",
-   "resume": "L'année se termine, et c'est peut-être le moment de tourner une nouvelle page. Pendant les vacances, vous êtes nombreux à vous plonger dans un bon livre.",
-   "langue": "français"
-  },
-  {
-   "media": "franceinfo Culture",
-   "titre": "Nouvel An 2027 : comment certains Français ont préparé le menu du réveillon sans se ruiner",
-   "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/nouvel-an-2027-comment-certains-francais-ont-prepare-le-menu-du-reveillon-sans-se-ruiner_8351513.html",
-   "date": "2026-12-31T15:41+00:00",
-   "resume": "Pour ceux qui ont encore des courses à faire pour le réveillon, il ne faut pas trop traîner. Beaucoup de magasins ferment plus tôt ce 31 décembre. Mais bonne nouvelle pour les retardataires : c'est un bon moment pour profiter des bons plans, et des promos anti-gaspi.",
+   "media": "franceinfo Internet",
+   "titre": "Cyberattaques contre les sites des services publics : qui est le pirate qui défie les autorités ?",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-contre-les-sites-des-services-publics-qui-est-le-pirate-qui-defie-les-autorites_8352851.html",
+   "date": "2027-01-01T21:10+00:00",
+   "resume": "La France est depuis quelques jours visée par une cyberattaque d’une ampleur sans précédent. Les sites de l’Assemblée nationale, du cadastre, du permis de conduire et de la ville de Bourges ont notamment été touchés. Qui est le jeune hacker qui a revendiqué les attaques, et quelles sont ses motivations ?",
    "langue": "français"
   },
   {
@@ -1151,35 +1143,27 @@
    "langue": "français"
   },
   {
-   "media": "franceinfo Internet",
-   "titre": "Aux Etats-Unis : faire payer l'accès à Truth Social est probablement inconstitutionnel, selon un juge fédéral",
-   "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html",
-   "date": "2026-12-30T22:50+00:00",
-   "resume": "La plateforme de Donald Trump propose aux investisseurs de débourser jusqu'à 100 000 dollars par mois pour obtenir les messages du président américain, avec une légère avance sur le grand public.",
+   "media": "20 Minutes",
+   "titre": "En images : Eclipse, Coupes du monde, Star Wars… Ce qu’on peut attendre de réjouissant en 2027",
+   "url": "https://www.20minutes.fr/diaporama/diaporama-4272738-images-eclipse-coupes-monde-star-wars-peut-attendre-rejouissant-2027",
+   "date": "2027-01-01T05:07+00:00",
+   "resume": "Si les perspectives ne sont pas forcément joyeuses pour l’année à venir, tout ne sera cependant pas si triste, notamment du côté de la culture et du sport",
    "langue": "français"
   },
   {
    "media": "20 Minutes",
-   "titre": "Harry Potter : « C’était exceptionnel »… Comment un phare breton maudit s’est retrouvé dans la série ?",
-   "url": "https://www.20minutes.fr/arts-stars/television/4272966-20270101-harry-potter-exceptionnel-comment-phare-breton-maudit-retrouve-serie",
-   "date": "2027-01-01T09:32+00:00",
-   "resume": "Le phare de Tévennec, situé au large du Finistère, sert de décor à l’une des scènes marquantes des premiers épisodes de la série Harry Potter",
+   "titre": "Vous cherchez l’amour en 2027 ? On vous explique pourquoi vous devriez aller sur les applis de rencontre le 3 janvier",
+   "url": "https://www.20minutes.fr/tempo/4272452-20270101-cherchez-amour-2027-explique-pourquoi-devriez-aller-applis-rencontre-3-janvier",
+   "date": "2027-01-01T10:32+00:00",
+   "resume": "Le premier dimanche de l’année est souvent marqué par un pic de connexions sur les applications de rencontre. Et si 2027 était enfin l’année de l’amour ?",
    "langue": "français"
   },
   {
    "media": "20 Minutes",
-   "titre": "Tempête Eric : Ce 1er janvier annonce-t-il une année 2027 de catastrophes naturelles ?",
-   "url": "https://www.20minutes.fr/planete/canicule/4273013-20270101-tempete-eric-1er-janvier-annonce-annee-2027-catastrophes-naturelles",
-   "date": "2027-01-01T13:53+00:00",
-   "resume": "Une tempête ne prédit pas l’année qui commence. Mais les scientifiques ont d’autres raisons, bien plus solides, de s’inquiéter pour 2027",
-   "langue": "français"
-  },
-  {
-   "media": "20 Minutes",
-   "titre": "Fertilité, maladie, médicaments… Vous envisagez d’avoir un bébé ? Il faut faire une CPC avant, et voici pourquoi",
-   "url": "https://www.20minutes.fr/sante/4272531-20270101-fertilite-maladie-medicaments-envisagez-avoir-bebe-faut-faire-cpc-avant-voici-pourquoi",
-   "date": "2027-01-01T09:07+00:00",
-   "resume": "Depuis le 15 décembre, la Haute Autorité de santé recommande à toute personne ayant un projet de bébé d’effectuer une consultation préconceptuelle, afin notamment de repérer au plus tôt les facteurs de risque pouvant affecter la fertilité",
+   "titre": "EN DIRECT Tempête Eric : Deux blessés dont un grave dans la Manche et un en Gironde",
+   "url": "https://www.20minutes.fr/societe/4273009-20270101-direct-tempete-eric-deja-venst-plus-120-km-h-ouessant-pire-venir",
+   "date": "2027-01-01T08:32+00:00",
+   "resume": "La tempête Eric balaye la France ce vendredi 1er janvier. Vents violents, pluies et inondations sont au programme. Suivez avec nous la situation…",
    "langue": "français"
   },
   {
@@ -1192,10 +1176,26 @@
   },
   {
    "media": "20 Minutes",
-   "titre": "EN DIRECT Tempête Eric : 400.000 foyers privés d'électricité en France...",
-   "url": "https://www.20minutes.fr/societe/4273009-20270101-direct-tempete-eric-deja-venst-plus-120-km-h-ouessant-pire-venir",
-   "date": "2027-01-01T08:32+00:00",
-   "resume": "La tempête Eric balaye la France ce vendredi 1er janvier. Vents violents, pluies et inondations sont au programme. Suivez avec nous la situation…",
+   "titre": "Nouvel An : Le ministère de l’Intérieur recense 821 véhicules incendiés et plus de 550 interpellations",
+   "url": "https://www.20minutes.fr/faits_divers/4273038-20270101-nouvel-an-ministere-interieur-recense-821-vehicules-incendies-plus-550-interpellations",
+   "date": "2027-01-01T19:39+00:00",
+   "resume": "Lors du réveillon du Nouvel An en France, 821 véhicules ont été incendiés et 552 personnes interpellées. Les incendies ont reculé de 30 % en un an, mais les tirs de mortiers d’artifice ont augmenté",
+   "langue": "français"
+  },
+  {
+   "media": "20 Minutes",
+   "titre": "La veuve de Michel Delpech proteste après que l’Elysée a utilisé un classique du chanteur",
+   "url": "https://www.20minutes.fr/societe/4273034-20270101-veuve-michel-delpech-proteste-apres-elysee-utilise-classique-chanteur",
+   "date": "2027-01-01T18:55+00:00",
+   "resume": "La veuve de Michel Delpech a dénoncé, jeudi, l’utilisation de la chanson « Le Chasseur » sans son accord dans une vidéo d’Emmanuel Macron retraçant l’année 2026. L’Elysée a justifié son choix ce vendredi",
+   "langue": "français"
+  },
+  {
+   "media": "20 Minutes",
+   "titre": "Guerre en Ukraine : Fin du GNL russe en Europe, la Finlande pointe son ennemi, Moscou et Kiev s’accusent sur la trêve",
+   "url": "https://www.20minutes.fr/monde/ukraine/4273031-20270101-guerre-ukraine-fin-gnl-russe-europe-finlande-pointe-ennemi-moscou-kiev-accusent-treve",
+   "date": "2027-01-01T18:16+00:00",
+   "resume": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce vendredi, alors que le conflit rentre dans sa cinquième année, les deux pays s’accusent de ne pas respecter la trêve du Nouvel An et l’Europe arrête le GNL russe",
    "langue": "français"
   },
   {
@@ -1208,26 +1208,10 @@
   },
   {
    "media": "20 Minutes",
-   "titre": "Incendie de Crans-Montana : « Vous avez droit à la justice », assure le président suisse aux proches des victimes",
-   "url": "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes",
-   "date": "2027-01-01T10:58+00:00",
-   "resume": "Une cérémonie officielle d’hommage aux 41 morts et 115 blessés s’est tenu à Grône, commune voisine de la station de ski suisse.",
-   "langue": "français"
-  },
-  {
-   "media": "20 Minutes",
-   "titre": "En images : Eclipse, Coupes du monde, Star Wars… Ce qu’on peut attendre de réjouissant en 2027",
-   "url": "https://www.20minutes.fr/diaporama/diaporama-4272738-images-eclipse-coupes-monde-star-wars-peut-attendre-rejouissant-2027",
-   "date": "2027-01-01T05:07+00:00",
-   "resume": "Si les perspectives ne sont pas forcément joyeuses pour l’année à venir, tout ne sera cependant pas si triste, notamment du côté de la culture et du sport",
-   "langue": "français"
-  },
-  {
-   "media": "20 Minutes",
-   "titre": "« Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
-   "url": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu",
-   "date": "2027-01-01T11:19+00:00",
-   "resume": "En visite éclair en Guyane pour le réveillon, le Premier ministre Sébastien Lecornu a défendu le bilan d’Emmanuel Macron, à quatre mois de la présidentielle",
+   "titre": "Harry Potter : « C’était exceptionnel »… Comment un phare breton maudit s’est retrouvé dans la série ?",
+   "url": "https://www.20minutes.fr/arts-stars/television/4272966-20270101-harry-potter-exceptionnel-comment-phare-breton-maudit-retrouve-serie",
+   "date": "2027-01-01T09:32+00:00",
+   "resume": "Le phare de Tévennec, situé au large du Finistère, sert de décor à l’une des scènes marquantes des premiers épisodes de la série Harry Potter",
    "langue": "français"
   },
   {
@@ -1236,6 +1220,54 @@
    "url": "https://www.20minutes.fr/serie/diaporama-4272641-images-kennedy-the-white-lotus-heated-rivalry-series-plus-attendues-2027",
    "date": "2027-01-01T08:32+00:00",
    "resume": "Des patinoires de « Heated Rivalry » à la Côte d’Azur de « The White Lotus », en passant par les secrets de la famille Kennedy, « 20 Minutes » a sélectionné les 20 séries qui nous font déjà de l’œil en 2027",
+   "langue": "français"
+  },
+  {
+   "media": "20 Minutes",
+   "titre": "Attaque contre Cuba : L’île reconnaît la fabrication de drones « défensifs » sur les installations bombardées",
+   "url": "https://www.20minutes.fr/monde/4273025-20270101-attaque-contre-cuba-ile-reconnait-fabrication-drones-defensifs-installations-bombardees",
+   "date": "2027-01-01T16:15+00:00",
+   "resume": "Donald Trump avait évoqué les risques d’une attaque cubaine pour motiver sa frappe contre l’île fin décembre",
+   "langue": "français"
+  },
+  {
+   "media": "20 Minutes",
+   "titre": "Fertilité, maladie, médicaments… Vous envisagez d’avoir un bébé ? Il faut faire une CPC avant, et voici pourquoi",
+   "url": "https://www.20minutes.fr/sante/4272531-20270101-fertilite-maladie-medicaments-envisagez-avoir-bebe-faut-faire-cpc-avant-voici-pourquoi",
+   "date": "2027-01-01T09:07+00:00",
+   "resume": "Depuis le 15 décembre, la Haute Autorité de santé recommande à toute personne ayant un projet de bébé d’effectuer une consultation préconceptuelle, afin notamment de repérer au plus tôt les facteurs de risque pouvant affecter la fertilité",
+   "langue": "français"
+  },
+  {
+   "media": "20 Minutes",
+   "titre": "Tempête Eric : Ce 1er janvier annonce-t-il une année 2027 de catastrophes naturelles ?",
+   "url": "https://www.20minutes.fr/planete/canicule/4273013-20270101-tempete-eric-1er-janvier-annonce-annee-2027-catastrophes-naturelles",
+   "date": "2027-01-01T13:53+00:00",
+   "resume": "Une tempête ne prédit pas l’année qui commence. Mais les scientifiques ont d’autres raisons, bien plus solides, de s’inquiéter pour 2027",
+   "langue": "français"
+  },
+  {
+   "media": "20 Minutes",
+   "titre": "Guerre en Ukraine : Kiev accuse la Russie de rompre la trêve avec plus de 3.000 attaques de drones",
+   "url": "https://www.20minutes.fr/monde/ukraine/4272827-20261231-direct-guerre-ukraine-kiev-bombarde-region-lougansk-debut-treve-nouvel-an",
+   "date": "2026-12-31T06:08+00:00",
+   "resume": "Revivez avec nous les dernières informations concernant le conflit russo-ukrainien en ce jeudi 31 décembre 2026",
+   "langue": "français"
+  },
+  {
+   "media": "20 Minutes",
+   "titre": "Incendie de Crans-Montana : « Vous avez droit à la justice », assure le président suisse aux proches des victimes",
+   "url": "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes",
+   "date": "2027-01-01T10:58+00:00",
+   "resume": "Une cérémonie officielle d’hommage aux 41 morts et 115 blessés s’est tenu à Grône, commune voisine de la station de ski suisse.",
+   "langue": "français"
+  },
+  {
+   "media": "20 Minutes",
+   "titre": "« Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
+   "url": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu",
+   "date": "2027-01-01T11:19+00:00",
+   "resume": "En visite éclair en Guyane pour le réveillon, le Premier ministre Sébastien Lecornu a défendu le bilan d’Emmanuel Macron, à quatre mois de la présidentielle",
    "langue": "français"
   },
   {
@@ -1260,14 +1292,6 @@
    "url": "https://www.20minutes.fr/faits_divers/4273003-20270101-sait-terrible-deflagration-oise-lors-nouvel-an",
    "date": "2027-01-01T06:57+00:00",
    "resume": "Plus de vingt personnes ont été blessées, dont six grièvement, au moment où un feu de joie était allumé pour le Nouvel An à Montataire, près de Creil",
-   "langue": "français"
-  },
-  {
-   "media": "20 Minutes",
-   "titre": "Guerre en Ukraine : Kiev accuse la Russie de rompre la trêve avec plus de 3.000 attaques de drones",
-   "url": "https://www.20minutes.fr/monde/ukraine/4272827-20261231-direct-guerre-ukraine-kiev-bombarde-region-lougansk-debut-treve-nouvel-an",
-   "date": "2026-12-31T06:08+00:00",
-   "resume": "Revivez avec nous les dernières informations concernant le conflit russo-ukrainien en ce jeudi 31 décembre 2026",
    "langue": "français"
   },
   {
@@ -1327,51 +1351,75 @@
    "langue": "français"
   },
   {
-   "media": "20 Minutes",
-   "titre": "Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
-   "url": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez",
-   "date": "2027-01-01T00:50+00:00",
-   "resume": "Le hacker « 0xRuby » a revendiqué jeudi soir une cyberattaque contre le site de la ville de Bourges, où il s’est directement adressé au ministre de l’Intérieur Laurent Nuñez",
-   "langue": "français"
-  },
-  {
-   "media": "20 Minutes",
-   "titre": "Nouvel An : La France bascule en 2027, Macron reconnaît n’avoir « pas tout réussi » en dix ans",
-   "url": "https://www.20minutes.fr/societe/4272842-20261231-direct-nouvel-an-derniers-voeux-macron-important-dispositif-securite-place",
-   "date": "2026-12-31T06:09+00:00",
-   "resume": "Festivités, vœux et dernières informations en France et à l’étranger… Revivez avec nous toute l’actualité de 31 décembre et des premières heures de 2027",
-   "langue": "français"
-  },
-  {
-   "media": "20 Minutes",
-   "titre": "Réveillon : Comment passer une Saint-Sylvestre un peu moins tarte que la moyenne",
-   "url": "https://www.20minutes.fr/tempo/4272917-20261231-reveillon-comment-passer-saint-sylvestre-peu-moins-tarte-moyenne",
-   "date": "2026-12-31T15:19+00:00",
-   "resume": "Vous n’êtes pas condamné aux soirées cringe avec tenues faussement chics, mauvais champagne et décompte gênant à minuit",
-   "langue": "français"
-  },
-  {
-   "media": "20 Minutes",
-   "titre": "Cyberattaques : « Un nouveau-né peut-être »… Reste-t-il un seul Français dont les données n’ont pas été piratées ?",
-   "url": "https://www.20minutes.fr/societe/4272759-20261231-cyberattaques-nouveau-peut-etre-reste-seul-francais-dont-donnees-piratees",
-   "date": "2026-12-31T06:17+00:00",
-   "resume": "La vague de cyberattaques qui frappe la France en cette fin d’année ne semble épargner presque aucun citoyen. Y échapper relève désormais de l’exploit, même si les risques réels restent à relativiser",
-   "langue": "français"
-  },
-  {
-   "media": "20 Minutes",
-   "titre": "Etats-Unis : Le projet de golf haut de gamme de Trump à Washington approuvé",
-   "url": "https://www.20minutes.fr/monde/etats-unis/4272996-20270101-etats-unis-projet-golf-haut-gamme-trump-washington-approuve",
-   "date": "2027-01-01T01:38+00:00",
-   "resume": "Le projet de golf haut de gamme de Donald Trump à Washington a obtenu jeudi le feu vert d’une commission publique, malgré une décision de justice et à trois jours du retour des démocrates à la tête du Congrès",
+   "media": "Le Monde",
+   "titre": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
+   "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
+   "date": "2027-01-01T17:51+00:00",
+   "resume": "Une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque avalancheux.",
    "langue": "français"
   },
   {
    "media": "Le Monde",
-   "titre": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; la tempête quitte la Bretagne et se dirige vers l’Est",
-   "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
-   "date": "2027-01-01T13:40+00:00",
-   "resume": "La tempête touche vendredi plus des deux tiers de la France hexagonale : 60 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. La pluie et le vent fort pourraient provoquer des inondations et des submersions sur les côtes.",
+   "titre": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment »",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html",
+   "date": "2027-01-01T19:00+00:00",
+   "resume": "Au cours des trois derniers jours de l’année 2026, « Le Monde » a sillonné les rues de la capitale ukrainienne, en guerre depuis près de cinq ans. Rencontre avec des habitants d’une ville plongée dans le noir, à la suite des intenses bombardements russes qui ont précédé la trêve du Nouvel An.",
+   "langue": "français"
+  },
+  {
+   "media": "Le Monde",
+   "titre": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
+   "date": "2027-01-01T19:07+00:00",
+   "resume": "Israël siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation controversée pour un Etat dont les opérations militaires ont coûté la vie à plus de 22 050 enfants à Gaza depuis le massacre du 7-Octobre.",
+   "langue": "français"
+  },
+  {
+   "media": "Le Monde",
+   "titre": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+   "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+   "date": "2027-01-01T18:19+00:00",
+   "resume": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-siècle.",
+   "langue": "français"
+  },
+  {
+   "media": "Le Monde",
+   "titre": "Un apéro avec Sabrina Ouazani : « Je me suis toujours battue pour sortir des cases »",
+   "url": "https://www.lemonde.fr/m-perso/article/2027/01/01/un-apero-avec-sabrina-ouazani-je-me-suis-toujours-battue-pour-sortir-des-cases_6827330_4497916.html",
+   "date": "2027-01-01T17:00+00:00",
+   "resume": "Chaque semaine, « L’Epoque » paie son coup. L’actrice originaire de La Courneuve, en Seine-Saint-Denis, revient sur son riche parcours depuis le début de sa carrière, à 13 ans. La prochaine étape : une pièce, « Hier encore », au théâtre dès le 28 janvier.",
+   "langue": "français"
+  },
+  {
+   "media": "Le Monde",
+   "titre": "« Devant les lions de la grotte Chauvet, bouleversé, je tombe accroupi » : le jour où Jamy a pleuré de joie",
+   "url": "https://www.lemonde.fr/intimites/article/2027/01/01/devant-les-lions-de-la-grotte-chauvet-bouleverse-je-tombe-accroupi-le-jour-ou-jamy-a-pleure-de-joie_6827329_6190330.html",
+   "date": "2027-01-01T17:00+00:00",
+   "resume": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Jamy Pruvot, 68 ans, illustrateur à La Ville-aux-Dames, en Indre-et-Loire, se rappelle son « choc émotionnel » face à des peintures préhistoriques.",
+   "langue": "français"
+  },
+  {
+   "media": "Le Monde",
+   "titre": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+   "date": "2027-01-01T16:53+00:00",
+   "resume": "« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a affirmé le capitaine Lazaro Hernandez Gomez, directeur de l’entreprise militaire industrielle Granma.",
+   "langue": "français"
+  },
+  {
+   "media": "Le Monde",
+   "titre": "Entre spas pour chevaux et toboggan de mille mètres, la ville de Kisvarda est devenue l’emblème de la corruption jusqu’à l’absurde des années Orban en Hongrie",
+   "url": "https://www.lemonde.fr/international/article/2027/01/01/entre-spas-pour-chevaux-et-toboggan-de-mille-metres-la-ville-de-kisvarda-est-devenue-l-embleme-de-la-corruption-jusqu-a-l-absurde-des-annees-orban-en-hongrie_6827316_3211.html",
+   "date": "2027-01-01T17:56+00:00",
+   "resume": "Une luxueuse maison de retraite sans retraités, des écuries sans chevaux, une académie de tennis délaissée… Les infrastructures de la ville en disent long sur un régime qui se serait servi de l’argent public et des subventions européennes pour construire des complexes sans usage et démesurés dans le but d’enrichir quelques personnes.",
+   "langue": "français"
+  },
+  {
+   "media": "Le Monde",
+   "titre": "Les 15 photos de science les plus marquantes de l’année 2026",
+   "url": "https://www.lemonde.fr/sciences/article/2027/01/01/les-15-photos-de-science-les-plus-marquantes-de-l-annee-2026_6827331_1650684.html",
+   "date": "2027-01-01T17:00+00:00",
+   "resume": "La rédaction Science & Médecine du « Monde » a retenu pour vous les clichés marquants qui ont jalonné une année riche dans de nombreux domaines scientifiques.",
    "langue": "français"
   },
   {
@@ -1384,34 +1432,26 @@
   },
   {
    "media": "Le Monde",
-   "titre": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
-   "url": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
-   "date": "2027-01-01T13:00+00:00",
-   "resume": "Dans un entretien au « Monde », la spécialiste des questions stratégiques revient sur l’architecture d’un système international en pleine recomposition.",
+   "titre": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
+   "url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+   "date": "2027-01-01T15:58+00:00",
+   "resume": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1ᵉʳ janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, ces derniers, pour la plupart, n’en ont pas encore les moyens. Pour éviter l’impasse, l’Etat zimbabwéen devrait accorder des dérogations et taxer davantage les exportations.",
    "langue": "français"
   },
   {
    "media": "Le Monde",
-   "titre": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
-   "url": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html",
-   "date": "2027-01-01T09:00+00:00",
-   "resume": "« Les Baltes dans le viseur de Moscou » (3/3). Fondée en 1919, l’Union des tireurs de Lituanie compte de plus en plus de membres depuis l’invasion de l’Ukraine par la Russie, en 2022. Un phénomène comparable s’est produit dans les deux autres Etats baltes, où existent des organisations similaires.",
+   "titre": "Quiz : avez-vous bien suivi l’année sportive 2026 ?",
+   "url": "https://www.lemonde.fr/sport/article/2027/01/01/quiz-avez-vous-bien-suivi-l-annee-sportive-2026_6827323_3242.html",
+   "date": "2027-01-01T16:00+00:00",
+   "resume": "Il n’y a pas que la Coupe du monde de football dans la vie. Trail, handball, lutte, badminton ou encore rugby, testez vos connaissances sur l’année sportive écoulée.",
    "langue": "français"
   },
   {
    "media": "Le Monde",
-   "titre": "Quinze événements sportifs à ne pas manquer en 2027",
-   "url": "https://www.lemonde.fr/sport/article/2027/01/01/quinze-evenements-sportifs-a-ne-pas-manquer-en-2027_6827310_3242.html",
-   "date": "2027-01-01T14:00+00:00",
-   "resume": "L’année 2026 a offert son lot de performances, 2027 ne devrait pas être en reste. Tour d’horizon des quinze rendez-vous sportifs phares de l’année.",
-   "langue": "français"
-  },
-  {
-   "media": "Le Monde",
-   "titre": "Les jeux vidéo préférés des lecteurs du « Monde » en 2026",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2027/01/01/les-jeux-video-preferes-des-lecteurs-du-monde-en-2026_6827317_4355770.html",
-   "date": "2027-01-01T15:30+00:00",
-   "resume": "« Grand Theft Auto VI », « The Legend of Zelda : Ocarina of Time », « Cairn »… Voici les jeux vidéo qui vous ont le plus marqués cette année.",
+   "titre": "Choisir sa housse de couette comme on choisit sa tenue… Entre mode et déco d’intérieur, le réveil du linge de lit",
+   "url": "https://www.lemonde.fr/m-styles/article/2027/01/01/choisir-sa-housse-de-couette-comme-on-choisit-sa-tenue-entre-mode-et-deco-d-interieur-le-reveil-du-linge-de-lit_6827332_4497319.html",
+   "date": "2027-01-01T17:00+00:00",
+   "resume": "Portées par l’évolution du marché de la décoration, de nombreuses marques de linge de lit haut de gamme ont émergé en ligne ces dernières années et renouvellent les codes traditionnels du secteur en proposant des collections aux couleurs ou aux imprimés du moment. Un « esprit mode » qui ne sacrifie rien à la qualité des matières et des finitions.",
    "langue": "français"
   },
   {
@@ -1424,74 +1464,50 @@
   },
   {
    "media": "Le Monde",
-   "titre": "A Lyon, l’hôpital de la Croix-Rousse instaure un parcours de soins spécifique pour les interruptions spontanées de grossesse",
-   "url": "https://www.lemonde.fr/sante/article/2027/01/01/a-lyon-l-hopital-de-la-croix-rousse-instaure-un-parcours-de-soins-specifique-pour-les-interruptions-spontanees-de-grossesse_6827311_1651302.html",
-   "date": "2027-01-01T14:00+00:00",
-   "resume": "Depuis juillet 2026, des patientes ayant subi une « fausse couche » sont reçues dans une consultation spécialisée, pour leur éviter un passage aux urgences en maternité. La prise en charge se fait dans un cadre plus adapté, avec un suivi psychologique proposé en milieu hospitalier.",
+   "titre": "Le réalisateur Romolo Guerrieri, artisan majeur du cinéma de genre italien, est mort",
+   "url": "https://www.lemonde.fr/disparitions/article/2027/01/01/le-realisateur-romolo-guerrieri-artisan-majeur-du-cinema-de-genre-italien-est-mort_6827339_3382.html",
+   "date": "2027-01-01T19:41+00:00",
+   "resume": "Entre 1961 et 1984, le cinéaste romain avait signé plus d’une quinzaine de westerns, « giallo » et films policiers. Il s’est éteint le 31 décembre 2026, à l’âge de 95 ans.",
    "langue": "français"
   },
   {
-   "media": "Le Monde",
-   "titre": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
-   "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
-   "date": "2027-01-01T14:46+00:00",
-   "resume": "Accusée par l’armée ukrainienne d’avoir rompu la trêve par des attaques de drones et des bombardements, qui ont fait six morts parmi les civils, l’armée russe accuse l’Ukraine d’avoir violé le cessez-le-feu à « 4 007 reprises ».",
+   "media": "France 24",
+   "titre": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
+   "url": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+   "date": "2027-01-01T20:15+00:00",
+   "resume": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
    "langue": "français"
   },
   {
-   "media": "Le Monde",
-   "titre": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique",
-   "url": "https://www.lemonde.fr/afrique/article/2027/01/01/grand-pere-gel-le-pere-noel-russe-fait-pour-la-premiere-fois-une-tournee-en-afrique_6827313_3212.html",
-   "date": "2027-01-01T14:18+00:00",
-   "resume": "Du Congo à Madagascar, le personnage a sillonné les Maisons russes sur le continent et rencontré les militaires d’Africa Corps. Une opération de séduction à l’égard des soldats, mais aussi des populations de pays africains où Moscou cherche à renforcer son influence.",
+   "media": "France 24",
+   "titre": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
+   "date": "2027-01-01T17:58+00:00",
+   "resume": "🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève l’incertitude sur les finances du pays.",
    "langue": "français"
   },
   {
-   "media": "Le Monde",
-   "titre": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
-   "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
-   "date": "2027-01-01T01:32+00:00",
-   "resume": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».",
+   "media": "France 24",
+   "titre": "Retro 2026 : nos correspondants racontent leur événement marquant de l'année",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-retro-2026-nos-correspondants-racontent-leur-%C3%A9v%C3%A9nement-marquant-de-l-ann%C3%A9e",
+   "date": "2027-01-01T17:45+00:00",
+   "resume": "🌍 Quels événements ont marqué nos correspondants en 2026 ? Pour le dernier Journal de l’Afrique de l’année, ils nous en racontent. Du pape Léon XIV au Cameroun à Ebola en RDC, jusqu’aux premiers JOJ africains à Dakar...",
    "langue": "français"
   },
   {
-   "media": "Le Monde",
-   "titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-   "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
-   "date": "2027-01-01T12:30+00:00",
-   "resume": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
+   "media": "France 24",
+   "titre": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+   "url": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
+   "date": "2027-01-01T16:36+00:00",
+   "resume": "Les recherches continuent pour retrouver d'éventuels survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 72 morts, alors que dix personnes sont toujours portées disparues selon les autorités.",
    "langue": "français"
   },
   {
-   "media": "Le Monde",
-   "titre": "Sécheresse : comment les sols et les cours d’eau de votre région ont-ils traversé la crise de 2026 ?",
-   "url": "https://www.lemonde.fr/planete/article/2027/01/01/secheresse-comment-les-sols-et-les-cours-d-eau-de-votre-region-ont-ils-traverse-la-crise-de-2026_6827285_3244.html",
-   "date": "2027-01-01T07:30+00:00",
-   "resume": "« Le Monde » vous propose de visualiser les extrêmes hydrologiques rencontrés au cours de l’année 2026, caractérisée par le passage de crues d’ampleur à un étiage brutal et sévère.",
-   "langue": "français"
-  },
-  {
-   "media": "Le Monde",
-   "titre": "Les images de l’hommage aux victimes de l’incendie de Crans-Montana",
-   "url": "https://www.lemonde.fr/videos/video/2027/01/01/les-images-de-l-hommage-aux-victimes-de-l-incendie-de-crans-montana_6827312_1669088.html",
-   "date": "2027-01-01T14:06+00:00",
-   "resume": "Un an après l’incendie qui a fait 41 morts et 115 blessés, une cérémonie d’hommage était organisée à Grône, commune voisine de Crans-Montana.",
-   "langue": "français"
-  },
-  {
-   "media": "Le Monde",
-   "titre": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
-   "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
-   "date": "2027-01-01T08:10+00:00",
-   "resume": "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.",
-   "langue": "français"
-  },
-  {
-   "media": "Le Monde",
-   "titre": "« J’adorerais qu’Ameli et Doctolib nous fassent des récaps annuels »",
-   "url": "https://www.lemonde.fr/m-le-mag/article/2027/01/01/j-adorerais-qu-ameli-et-doctolib-nous-fassent-des-recaps-annuels_6827293_4500055.html",
-   "date": "2027-01-01T09:00+00:00",
-   "resume": "Dans sa chronique, Guillemette Faure met en lumière les transformations invisibles de notre époque. Cette semaine, les bilans annuels que dressent les applications des habitudes de leurs utilisateurs, mis en scène comme autant de bonnes notes.",
+   "media": "France 24",
+   "titre": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+   "date": "2027-01-01T16:28+00:00",
+   "resume": "L'Union européenne a cessé depuis vendredi de se fournir en gaz naturel liquéfié (GNL) auprès de la Russie, une mesure visant à priver le Kremlin d'une manne financière majeure dans sa guerre contre l'Ukraine.",
    "langue": "français"
   },
   {
@@ -1552,10 +1568,10 @@
   },
   {
    "media": "France 24",
-   "titre": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
+   "titre": "Gaza : au moins 18 morts dont quatre enfants dans des frappes israéliennes",
    "url": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes",
    "date": "2027-01-01T11:44+00:00",
-   "resume": "Quinze personnes, dont deux enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islamiste palestinien Hamas.",
+   "resume": "Au moins 18 personnes, dont quatre enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé des responsables du territoire palestinien, ravagé par les bombardements malgré la trêve.",
    "langue": "français"
   },
   {
@@ -1647,44 +1663,12 @@
    "langue": "français"
   },
   {
-   "media": "France 24",
-   "titre": "Hommages officiels en Suisse un an après l'incendie de Crans-Montana",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-hommages-officiels-en-suisse-un-an-apr%C3%A8s-l-incendie-de-crans-montana",
-   "date": "2027-01-01T10:37+00:00",
-   "resume": "Dans la foulée d'une nuit chargée d'émotion à Crans-Montana, où familles et victimes de l'incendie meurtrier du bar Le Constellation se sont rassemblées sous la neige un an après le drame, une cérémonie officielle rend hommage aux victimes vendredi dans une commune voisine de la station de ski suisse.",
-   "langue": "français"
-  },
-  {
-   "media": "France 24",
-   "titre": "A Crans-Montana un \"terrible anniversaire\" entre pleurs et recueillement",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-a-crans-montana-un-terrible-anniversaire-entre-pleurs-et-recueillement",
-   "date": "2027-01-01T10:35+00:00",
-   "resume": "Loin des festivités habituelles du Nouvel An, la station de ski suisse de Crans-Montana a vécu le passage à la nouvelle année dans le recueillement et l'émotion, un an après l'incendie du bar Le Constellation qui a fait 41 morts et 115 blessés.",
-   "langue": "français"
-  },
-  {
-   "media": "France 24",
-   "titre": "Congo Brazza : vers un apaisement du climat politique ?",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-congo-brazza-vers-un-apaisement-du-climat-politique",
-   "date": "2027-01-01T10:06+00:00",
-   "resume": "🇨🇬 Au Congo, e général Jean-Marie Michel Mokoko et l'ancien ministre André Okombi Salissa, ont retrouvé la liberté ce mardi, après près de 10 ans de détention. Les deux opposants bénéficient d'une grâce présidentielle.",
-   "langue": "français"
-  },
-  {
-   "media": "France 24",
-   "titre": "Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
-   "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-pluies-inondations-et-glissements-de-terrain-la-m%C3%A9t%C3%A9o-s%C3%A8me-le-chaos-en-californie",
-   "date": "2027-01-01T08:56+00:00",
-   "resume": "Des tempêtes alimentées par El Niño ont déjà déversé jeudi plus d'un mois de précipitations dans certaines régions de Californie, avant une nouvelle dégradation attendue dans la nuit du Nouvel An.",
-   "langue": "français"
-  },
-  {
-   "media": "France 24",
-   "titre": "Cuba : après l'attaque américaine, Raul Castro sort de son silence, Diaz-Canel appelle à l'unité",
-   "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
-   "date": "2027-01-01T08:35+00:00",
-   "resume": "Dans un message de Nouvel An, l'ex-dirigeant cubain Raul Castro a affirmé que l'île communiste pouvait \"surmonter tous les obstacles\" alors que la pression américaine s'est accentuée après une attaque menée lundi sur le port de La Havane. De son côté, le président Miguel Diaz-Canel a de nouveau appelé à l'unité dans son message de Nouvel An.",
-   "langue": "français"
+   "media": "BBC News",
+   "titre": "Storm Eric brings snow and ice for parts of the UK",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+   "date": "2027-01-01T19:31+00:00",
+   "resume": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+   "langue": "anglais"
   },
   {
    "media": "BBC News",
@@ -1696,42 +1680,50 @@
   },
   {
    "media": "BBC News",
-   "titre": "In pictures: World rings in new year with spectacular celebrations",
-   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
-   "date": "2027-01-01T11:47+00:00",
-   "resume": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+   "titre": "Inside the Havana shipyard targeted by US strikes",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+   "date": "2027-01-01T17:12+00:00",
+   "resume": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
    "langue": "anglais"
   },
   {
    "media": "BBC News",
-   "titre": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "titre": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+   "date": "2027-01-01T18:18+00:00",
+   "resume": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "langue": "anglais"
+  },
+  {
+   "media": "BBC News",
+   "titre": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+   "date": "2027-01-01T20:52+00:00",
+   "resume": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "langue": "anglais"
+  },
+  {
+   "media": "BBC News",
+   "titre": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-   "date": "2027-01-01T13:10+00:00",
-   "resume": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "date": "2027-01-01T17:37+00:00",
+   "resume": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
    "langue": "anglais"
   },
   {
    "media": "BBC News",
-   "titre": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-   "date": "2027-01-01T10:41+00:00",
-   "resume": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "titre": "Nigel Farage marries long-term partner Laure Ferrari",
+   "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo",
+   "date": "2027-01-01T19:33+00:00",
+   "resume": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
    "langue": "anglais"
   },
   {
    "media": "BBC News",
-   "titre": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+   "titre": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
    "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o",
-   "date": "2027-01-01T14:22+00:00",
-   "resume": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
-   "langue": "anglais"
-  },
-  {
-   "media": "BBC News",
-   "titre": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
-   "date": "2027-01-01T15:21+00:00",
-   "resume": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "date": "2027-01-01T21:01+00:00",
+   "resume": "Ukraine's military says six civilians were killed in Russian attacks during the 48-hour ceasefire, which ended on Friday.",
    "langue": "anglais"
   },
   {
@@ -1744,10 +1736,10 @@
   },
   {
    "media": "BBC News",
-   "titre": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-   "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo",
-   "date": "2027-01-01T02:07+00:00",
-   "resume": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+   "titre": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "date": "2027-01-01T20:09+00:00",
+   "resume": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "langue": "anglais"
   },
   {
@@ -1760,22 +1752,6 @@
   },
   {
    "media": "BBC News",
-   "titre": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o",
-   "date": "2027-01-01T13:48+00:00",
-   "resume": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
-   "langue": "anglais"
-  },
-  {
-   "media": "BBC News",
-   "titre": "Two arrested after man dies in Slough triple stabbing",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
-   "date": "2027-01-01T06:39+00:00",
-   "resume": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
-   "langue": "anglais"
-  },
-  {
-   "media": "BBC News",
    "titre": "As war drags on, what are Russians' hopes and fears for 2027?",
    "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
    "date": "2027-01-01T14:39+00:00",
@@ -1784,10 +1760,18 @@
   },
   {
    "media": "BBC News",
-   "titre": "Why your hangover might feel especially bad - and food swaps to try today",
-   "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
-   "date": "2027-01-01T01:43+00:00",
-   "resume": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+   "titre": "In pictures: World rings in new year with spectacular celebrations",
+   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
+   "date": "2027-01-01T11:47+00:00",
+   "resume": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+   "langue": "anglais"
+  },
+  {
+   "media": "BBC News",
+   "titre": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+   "date": "2027-01-01T15:21+00:00",
+   "resume": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
    "langue": "anglais"
   },
   {
@@ -1800,23 +1784,7 @@
   },
   {
    "media": "BBC News",
-   "titre": "Energy bills are soaring - here are four things you can do",
-   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-   "date": "2027-01-01T09:15+00:00",
-   "resume": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "langue": "anglais"
-  },
-  {
-   "media": "BBC News",
-   "titre": "Will I get the £100 energy payment and when will I receive it?",
-   "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
-   "date": "2027-01-01T01:36+00:00",
-   "resume": "Here is what you need to know about the payment that millions will receive from January.",
-   "langue": "anglais"
-  },
-  {
-   "media": "BBC News",
-   "titre": "The rising cost of running - are marathons worth it?",
+   "titre": "The rising cost of running a marathon",
    "url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo",
    "date": "2027-01-01T08:45+00:00",
    "resume": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.",
@@ -1824,42 +1792,50 @@
   },
   {
    "media": "BBC News",
-   "titre": "All you need to know about cancelling subscriptions as new rules come into force",
-   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
-   "date": "2027-01-01T08:59+00:00",
-   "resume": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "titre": "Truck explosion in New York City injures eight people",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+   "date": "2027-01-01T20:38+00:00",
+   "resume": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
    "langue": "anglais"
   },
   {
    "media": "BBC News",
-   "titre": "Lana Del Rey reveals release date for two new albums",
-   "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo",
-   "date": "2027-01-01T11:19+00:00",
-   "resume": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
+   "titre": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o",
+   "date": "2027-01-01T13:48+00:00",
+   "resume": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
    "langue": "anglais"
   },
   {
    "media": "BBC News",
-   "titre": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-   "date": "2027-01-01T16:22+00:00",
-   "resume": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "titre": "Man arrested over attempted rape of girl, 14",
+   "url": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo",
+   "date": "2027-01-01T15:33+00:00",
+   "resume": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
    "langue": "anglais"
   },
   {
    "media": "BBC News",
-   "titre": "Stop young people being 'left behind', archbishop says in new year speech",
-   "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo",
-   "date": "2027-01-01T12:40+00:00",
-   "resume": "Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.",
+   "titre": "Brazilian footballer dies after suffering head injury in training",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+   "date": "2027-01-01T19:08+00:00",
+   "resume": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
    "langue": "anglais"
   },
   {
    "media": "BBC News",
-   "titre": "The Who to return with first album in nearly eight years in 2027",
-   "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo",
-   "date": "2027-01-01T09:40+00:00",
-   "resume": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
+   "titre": "Two arrested after man dies in Slough triple stabbing",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
+   "date": "2027-01-01T06:39+00:00",
+   "resume": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
+   "langue": "anglais"
+  },
+  {
+   "media": "BBC News",
+   "titre": "New Year's Day parade brings colour to London",
+   "url": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro",
+   "date": "2027-01-01T15:23+00:00",
+   "resume": "Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.",
    "langue": "anglais"
   },
   {
@@ -1872,22 +1848,6 @@
   },
   {
    "media": "BBC News",
-   "titre": "'They only want change' - One Cuban's hope for the future of the island",
-   "url": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o",
-   "date": "2027-01-01T02:05+00:00",
-   "resume": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
-   "langue": "anglais"
-  },
-  {
-   "media": "BBC News",
-   "titre": "Lee Rigby killer accused of prison officer attack",
-   "url": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo",
-   "date": "2027-01-01T09:57+00:00",
-   "resume": "Michael Adebolajo appears in court charged with attacking an officer at HMP Full Sutton, near York.",
-   "langue": "anglais"
-  },
-  {
-   "media": "BBC News",
    "titre": "Now not the time for Shaw and Maguire contract talks - Pochettino",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
    "date": "2027-01-01T15:44+00:00",
@@ -1896,18 +1856,10 @@
   },
   {
    "media": "BBC News",
-   "titre": "Superb Smith dismantles Anderson to book Joyce semi-final",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
-   "date": "2027-01-01T16:12+00:00",
-   "resume": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-   "langue": "anglais"
-  },
-  {
-   "media": "BBC News",
-   "titre": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o",
-   "date": "2027-01-01T14:19+00:00",
-   "resume": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+   "titre": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+   "date": "2027-01-01T19:08+00:00",
+   "resume": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
    "langue": "anglais"
   },
   {
@@ -1916,14 +1868,6 @@
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro",
    "date": "2027-01-01T12:36+00:00",
    "resume": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
-   "langue": "anglais"
-  },
-  {
-   "media": "BBC News",
-   "titre": "We discussed following legends - Maresca on Moyes chat",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
-   "date": "2027-01-01T12:50+00:00",
-   "resume": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
    "langue": "anglais"
   }
  ],
@@ -2266,6 +2210,14 @@
   },
   {
    "media": "Numerama",
+   "titre": "MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026",
+   "url": "https://www.numerama.com/tech/2409169-macbook-neo-forfait-free-max-agents-ia-voici-nos-7-coups-de-coeur-tech-de-2026.html",
+   "date": "2027-01-01T17:13+00:00",
+   "resume": "2026 n'a pas été qu'une année de crises et de hausses de prix : plusieurs épisodes majeurs ont rythmé l'année. Numerama vous propose une sélection des 7 réussites qui ont marqué l'année des nouvelles technologies. Un autre article est consacré aux ratés de l'année.",
+   "langue": "français"
+  },
+  {
+   "media": "Numerama",
    "titre": "Une étoile à 25 000 km/s, une main de 67 800 ans, l’IA qui affole les maths : les 10 découvertes scientifiques qui ont marqué 2026",
    "url": "https://www.numerama.com/sciences/2410659-une-etoile-a-25-000-km-s-une-main-de-67-800-ans-lia-qui-affole-les-maths-les-10-decouvertes-scientifiques-qui-ont-marque-2026.html",
    "date": "2027-01-01T12:15+00:00",
@@ -2318,14 +2270,6 @@
    "url": "https://www.numerama.com/pop-culture/2411183-le-marche-soriente-vers-une-consommation-reactive-harry-potter-sur-hbo-max-fait-jusqua-423-dinscriptions-en-un-seul-week-end.html",
    "date": "2026-12-31T13:27+00:00",
    "resume": "Le lancement de la série Harry Potter sur HBO Max, le 25 décembre 2026, a fait grimper les abonnements à la plateforme. Selon les données publiées par la plateforme de co-abonnement Spliiit, les souscriptions à HBO Max passées par son service ont bondi de 423 % sur le week-end de Noël. Le jour de la sortie, elles étaient en hausse de 833 % par rapport au vendredi précédent.",
-   "langue": "français"
-  },
-  {
-   "media": "Numerama",
-   "titre": "« Ça n'a jamais été notre objectif » : Withings va débloquer son application sur GrapheneOS",
-   "url": "https://www.numerama.com/tech/2411133-ca-na-jamais-ete-notre-objectif-withings-va-debloquer-son-application-sur-grapheneos.html",
-   "date": "2026-12-31T11:42+00:00",
-   "resume": "Withings va rétablir l'accès à son application Android sur GrapheneOS et les autres systèmes alternatifs. Bloqués par une mise à jour du 21 décembre, leurs utilisateurs pourront de nouveau s'en servir avec une nouvelle version, prévue le 4 janvier. Une bonne nouvelle alors que la marque française a plutôt tendance à se refermer ces derniers mois.",
    "langue": "français"
   },
   {
@@ -2633,14 +2577,6 @@
    "langue": "anglais"
   },
   {
-   "media": "404 Media",
-   "titre": "Christmas Open Thread: What Is Your Family Using AI For?",
-   "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
-   "date": "2026-12-25T17:24+00:00",
-   "resume": "Let us know about your holiday conversations about AI!",
-   "langue": "anglais"
-  },
-  {
    "media": "Ars Technica",
    "titre": "Physical AI’s big year came with warning signs of a possible slowdown",
    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
@@ -2657,284 +2593,12 @@
    "langue": "anglais"
   },
   {
-   "media": "Ars Technica",
-   "titre": "2026 was the year that AI changed security forever",
-   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-   "date": "2026-12-28T13:00+00:00",
-   "resume": "The good, the bad, and the hype of AI's role in today's security regimens.",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "The rise of the alt AI accelerators",
-   "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
-   "date": "2027-01-01T09:14+00:00",
-   "resume": "Nothing like a GPU shortage to focus minds and open pockets",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Linux Mint and Deepin both turn 27 amid distro release flurry",
-   "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
-   "date": "2027-01-01T03:55+00:00",
-   "resume": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "No needle needed! Play your records with an iPhone camera and GPT instead",
-   "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
-   "date": "2026-12-31T19:42+00:00",
-   "resume": "Does vinyl still sound better when the music comes from pixels?",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-   "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-   "date": "2026-12-31T17:17+00:00",
-   "resume": "Sorry, security teams: You've got a lot of work to do",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "ManxOS steps onto the stage to honor the Isle of Man",
-   "url": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
-   "date": "2026-12-31T16:30+00:00",
-   "resume": "Whole new digital sovereignty-focused remix of Kubuntu with added AI",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Ladybird browser flies onto Windows",
-   "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
-   "date": "2026-12-31T14:09+00:00",
-   "resume": "Indie browser hits alpha status and is an alternative to the status quo",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Pushing 50, Voyager 1 returns to science operations",
-   "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
-   "date": "2026-12-31T14:02+00:00",
-   "resume": "Veteran probes get ready for a half century since launch",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Acorn A3000 finds new life in a modern desktop companion",
-   "url": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
-   "date": "2026-12-31T13:44+00:00",
-   "resume": "\"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor.\"",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Ruby 4.1.0 addresses the RAMpocalypse",
-   "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
-   "date": "2026-12-31T12:30+00:00",
-   "resume": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Microsoft Windows woefully behind the times at keeping time",
-   "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
-   "date": "2026-12-31T11:33+00:00",
-   "resume": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
-   "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
-   "date": "2026-12-31T09:15+00:00",
-   "resume": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Phishers created fake video conference to fool CEO into giving up his password",
-   "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
-   "date": "2026-12-31T08:30+00:00",
-   "resume": "Be wary when someone asks you to download an update over Telegram",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Bringing old OSes back to life on modern hardware",
-   "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
-   "date": "2026-12-30T20:01+00:00",
-   "resume": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "SpaceX unveils plans to sling satellites at the Moon",
-   "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627",
-   "date": "2026-12-30T15:26+00:00",
-   "resume": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Airport departure board has lost the GPS plot",
-   "url": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
-   "date": "2026-12-30T14:40+00:00",
-   "resume": "Chrome wants Windows services while passengers just want to get away",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "International Space Station chills out during the holidays",
-   "url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
-   "date": "2026-12-30T14:36+00:00",
-   "resume": "Three spacewalks = one restored cooling loop",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-   "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-   "date": "2026-12-30T13:11+00:00",
-   "resume": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
-   "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
-   "date": "2026-12-30T11:59+00:00",
-   "resume": "Open source database community takes cues from PostgreSQL as it courts developers",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
-   "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
-   "date": "2026-12-30T10:41+00:00",
-   "resume": "The vision has changed in the last 27 years",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Many are queued, few are chosen in the scrap for public supercomputer time",
-   "url": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
-   "date": "2026-12-30T09:26+00:00",
-   "resume": "Take a number and put your name on the list – yes, it'll be a long wait",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Google cries thief as attacker steals code from two AI models",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-   "date": "2026-12-29T23:24+00:00",
-   "resume": "The FBI is reportedly on the case",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "AI-free Haiku OS seeing lots of AI-related activity",
-   "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-   "date": "2026-12-29T19:58+00:00",
-   "resume": "Plus it has a whole new family of LLM-assisted forks",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
-   "date": "2026-12-29T14:47+00:00",
-   "resume": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for it",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
-   "date": "2026-12-29T12:24+00:00",
-   "resume": "Don't think SaaSpocalypse. Think Excel macros, on steroids, for every conceivable workflow",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
-   "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
-   "date": "2026-12-29T09:28+00:00",
-   "resume": "Supply chains and vendors need plentiful standards and flexible access to several technologies",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-   "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-   "date": "2026-12-29T01:28+00:00",
-   "resume": "How many ineligible services fit on the head of a pin?",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Anthropic under fire for hoovering up metadata on Claude users",
-   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-   "date": "2026-12-28T22:03+00:00",
-   "resume": "The Claudefather is watching",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-   "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-   "date": "2026-12-28T20:40+00:00",
-   "resume": "Researchers gained full control of the device without needing physical access",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-   "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-   "date": "2026-12-28T14:01+00:00",
-   "resume": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
-   "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
-   "date": "2026-12-28T11:42+00:00",
-   "resume": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-   "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
-   "date": "2026-12-28T08:24+00:00",
-   "resume": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-   "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-   "date": "2026-12-27T14:28+00:00",
-   "resume": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-   "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-   "date": "2026-12-27T11:41+00:00",
-   "resume": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry",
-   "langue": "anglais"
-  },
-  {
-   "media": "The Register",
-   "titre": "If you must vibe code, here are some projects we'd like to see",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
-   "date": "2026-12-26T08:32+00:00",
-   "resume": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind",
-   "langue": "anglais"
+   "media": "franceinfo",
+   "titre": "Cyberattaques contre les sites des services publics : qui est le pirate qui défie les autorités ?",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-contre-les-sites-des-services-publics-qui-est-le-pirate-qui-defie-les-autorites_8352851.html",
+   "date": "2027-01-01T21:10+00:00",
+   "resume": "La France est depuis quelques jours visée par une cyberattaque d’une ampleur sans précédent. Les sites de l’Assemblée nationale, du cadastre, du permis de conduire et de la ville de Bourges ont notamment été touchés. Qui est le jeune hacker qui a revendiqué les attaques, et quelles sont ses motivations ?",
+   "langue": "français"
   },
   {
    "media": "franceinfo",
@@ -3082,18 +2746,18 @@
   },
   {
    "media": "franceinfo",
-   "titre": "Aux Etats-Unis : faire payer l'accès à Truth Social est probablement inconstitutionnel, selon un juge fédéral",
-   "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/aux-etats-unis-faire-payer-l-acces-a-truth-social-est-probablement-inconstitutionnel-selon-un-juge-federal_8350580.html",
-   "date": "2026-12-30T22:50+00:00",
-   "resume": "La plateforme de Donald Trump propose aux investisseurs de débourser jusqu'à 100 000 dollars par mois pour obtenir les messages du président américain, avec une légère avance sur le grand public.",
+   "titre": "Tempête Eric : \"Les premiers constats font état de dégâts significatifs sur le réseau ferroviaire\", prévient la SNCF",
+   "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html",
+   "date": "2027-01-01T19:24+00:00",
+   "resume": "\"A ce stade, entre 500 et 700 arbres sont tombés sur les voies\", a annoncé la compagnie, vendredi soir. La Gironde et les Landes sont en vigilance rouge vendredi soir et 40 départements sont concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
    "langue": "français"
   },
   {
    "media": "franceinfo",
-   "titre": "Tempête Eric : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis",
-   "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html",
-   "date": "2027-01-01T15:29+00:00",
-   "resume": "La Gironde et les Landes seront en vigilance rouge vendredi soir et 57 départements sont concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric balaye le pays.",
+   "titre": "\"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html",
+   "date": "2027-01-01T19:02+00:00",
+   "resume": "Emmanuel Macron a publié mercredi sur les réseaux sociaux sa rétrospective de l'année 2026 avec un extrait de cette chanson.",
    "langue": "français"
   },
   {
@@ -3106,10 +2770,10 @@
   },
   {
    "media": "franceinfo",
-   "titre": "Galaxies mystérieuses et planètes naines... L'intelligence artificielle révolutionne l'astronomie",
-   "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/galaxies-mysterieuses-et-planetes-naines-l-intelligence-artificielle-revolutionne-l-astronomie_8314524.html",
-   "date": "2027-01-01T08:26+00:00",
-   "resume": "En passant au crible des millions d'images prises par les télescopes, l'intelligence artificielle permet aux astronomes d'identifier des objets célestes qui leur avaient jusqu'alors échappé. Certains pourraient même remettre en question notre compréhension de l'Univers. Dernier volet de notre série \"le monde et vous\" consacrée aux progrès scientifiques permis par l'IA en 2026.",
+   "titre": "Au moins deux blessés graves, des foyers privés d'électricité, des trains à l'arrêt… Les premiers dégâts et conséquences de la tempête Eric dans l'Hexagone",
+   "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html",
+   "date": "2027-01-01T18:43+00:00",
+   "resume": "Un homme a été grièvement blessé en tombant d'un toit dans la Manche. Une autre personne a également été blessée dans un accident causé par la chute d'un arbre.",
    "langue": "français"
   },
   {
@@ -3202,26 +2866,50 @@
   },
   {
    "media": "Ouest-France",
-   "titre": "Cyclisme. Mascotte du Tour de France 2026, le Morbihannais Baptiste Veistroffer a avalé plus de 35 000 kilomètres au cours de l’année",
-   "url": "https://www.ouest-france.fr/sport/cyclisme/cyclisme-mascotte-du-tour-de-france-2026-le-morbihannais-baptiste-veistroffer-a-avale-plus-de-35-000-kilometres-au-cours-de-lannee-303e011c-05f3-11f2-8d15-f9bf5d599aa3",
-   "date": "2027-01-01T15:30+00:00",
-   "resume": "Révélé au cours d’un Tour de France 2026 qu’il aura souvent couru à l’avant, Baptiste Veistroffer a été le coureur ayant avalé le plus de kilomètres au cours de l’année, d’après les données publiées sur Strava.",
+   "titre": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
+   "url": "https://www.ouest-france.fr/necrologie/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort-61fc06a8-061c-11f2-8d15-f9bf5d599aa3",
+   "date": "2027-01-01T20:03+00:00",
+   "resume": "Louie Pérez, célèbre pour son tube « La Bamba », est mort à l’âge de 73 ans jeudi. Le site internet de son groupe, Los Lobos, l’a annoncé ce vendredi 1er janvier.",
    "langue": "français"
   },
   {
    "media": "Ouest-France",
-   "titre": "Tempête Éric. 26 000 foyers privés d’électricité, des chutes d’arbres et une vigilance orange prolongée : le point en Sarthe",
-   "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-plusieurs-milliers-de-foyers-prives-delectricite-des-chutes-darbres-et-une-vigilance-orange-prolongee-le-point-en-sarthe-4f6a4c46-05ec-11f2-8d15-f9bf5d599aa3",
-   "date": "2027-01-01T15:18+00:00",
-   "resume": "La tempête Éric et ses vents violents ont provoqué des chutes d’arbres, en Sarthe, ce vendredi 1er janvier 2027 depuis la mi-journée. La vigilance orange a d’ailleurs été prolongée de quelques heures par Météo France.",
+   "titre": "Tempête Éric. 39 000 foyers privés d’électricité en Sarthe, le bilan ne cesse de s’alourdir, mais « aucun incident majeur ou blessé grave »",
+   "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-39-000-foyers-prives-delectricite-en-sarthe-le-bilan-ne-cesse-de-salourdir-mais-aucun-incident-majeur-ou-blesse-grave-db97cc42-060b-11f2-8d15-f9bf5d599aa3",
+   "date": "2027-01-01T19:04+00:00",
+   "resume": "La tempête Éric et ses vents violents ont provoqué de nombreuses chutes d’arbres, en Sarthe, ce vendredi 1er janvier 2027. Le bilan des coupures d’électricité en début de soirée s’alourdit alors que le département est repassé en vigilance jaune.",
    "langue": "français"
   },
   {
    "media": "Ouest-France",
-   "titre": "« Kennedy », « Baron noir », « Off Campus », « The White Lotus », « Scooby-Doo »… Voici les séries les plus attendues en 2027",
-   "url": "https://programmetv.ouest-france.fr/serie/kennedy-baron-noir-off-campus-the-white-lotus-scooby-doo-voici-les-series-les-plus-attendues-en-2027-1f8f10d2-02d7-11f2-8655-5e6c9321deed",
-   "date": "2027-01-01T15:00+00:00",
-   "resume": "Après une année 2026 riche en fictions en tous genres, 2027 ne sera pas en reste. Voici de quoi seront faits les douze prochains mois sur le petit écran.",
+   "titre": "Tempête Éric : vent fort, pluies diluviennes, neige, transports interrompus… L’entrée dans l’année 2027 sérieusement bousculée",
+   "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-vent-fort-pluies-diluviennes-neige-transports-interrompus-lentree-dans-lannee-2027-serieusement-bousculee-ec005f18-05e3-11f2-8f3f-4b9fb244b22a",
+   "date": "2027-01-01T18:22+00:00",
+   "resume": "Pluie, vent, neige… La tempête hivernale Éric a frappé la France vendredi 1er janvier avec des rafales jusqu’à 140 km/h, perturbant les transports, la circulation routière et le réseau de distribution d’électricité. Treize départements sont maintenus en vigilance rouge et orange samedi 2 janvier.",
+   "langue": "français"
+  },
+  {
+   "media": "Ouest-France",
+   "titre": "« J’ai écrit à 27 915 maires ainsi qu’aux 577 députés » : ce kinésithérapeute normand de 35 ans est candidat à l’élection présidentielle",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/jai-ecrit-a-27-915-maires-ainsi-quaux-577-deputes-ce-kinesitherapeute-normand-de-35-ans-est-candidat-a-lelection-presidentielle-4a81bcec-053c-11f2-afe2-cc6bee96f170",
+   "date": "2027-01-01T18:20+00:00",
+   "resume": "Joël Chevé, masseur-kinésithérapeute est l’un des 38 candidats déclarés fin 2026 à l’élection présidentielle. Ce Granvillais apolitique développe son programme dans un projet intitulé la France adulte.",
+   "langue": "français"
+  },
+  {
+   "media": "Clubic",
+   "titre": "Laisser sa voiture électrique branchée 20 minutes de trop peut coûter jusqu'à 20 euros sur une borne rapide",
+   "url": "https://www.clubic.com/actualite-646444-voiture-electrique-frais-occupation-borne-recharge-rapide-20-euros.html",
+   "date": "2027-01-01T17:52+00:00",
+   "resume": "Sur une borne rapide, vous pouvez payer à la minute en plus de l'électricité, après 45 minutes ou une heure selon le réseau, ou à partir de 80 % de batterie si la station est très fréquentée. Votre moyen de paiement peut aussi changer les règles et le prix.",
+   "langue": "français"
+  },
+  {
+   "media": "Clubic",
+   "titre": "Meta et TikTok vont désactiver les comptes des moins de 15 ans en Grèce, où l'interdiction s'applique depuis le 1ᵉʳ janvier",
+   "url": "https://www.clubic.com/actualite-646441-grece-reseaux-sociaux-interdits-moins-15-ans-meta-tiktok-comptes.html",
+   "date": "2027-01-01T17:05+00:00",
+   "resume": "Meta et TikTok se sont engagés à désactiver d'ici fin février les comptes des moins de 15 ans en Grèce, premier pays de l'Union européenne à appliquer une telle interdiction. Pour contrôler l'âge des inscrits, les plateformes peuvent utiliser l'application de l'État grec ou choisir une autre méthode.",
    "langue": "français"
   },
   {
@@ -3446,14 +3134,6 @@
    "url": "https://www.clubic.com/actualite-646237-claude-code-codex-cursor-ce-logiciel-gratuit-vous-evite-de-surveiller-vos-ia.html",
    "date": "2026-12-30T16:00+00:00",
    "resume": "Les assistants de programmation comme Claude Code, Codex et Cursor permettent de confier des tâches parfois longues à une intelligence artificielle. Mais lorsqu'on jongle entre plusieurs projets, surveiller leur progression impose régulièrement de revenir dans un terminal ou une fenêtre dédiée. WaveMascot propose une solution plutôt élégante : rassembler ces informations dans une petite interface ",
-   "langue": "français"
-  },
-  {
-   "media": "Clubic",
-   "titre": "J'ai testé ce micro Shure à 389 € : en son 3D, il s'approche de modèles trois fois plus chers",
-   "url": "https://www.clubic.com/dossier-643198-on-a-teste-le-mv360-le-microphone-ultime-selon-shure.html",
-   "date": "2026-12-30T15:30+00:00",
-   "resume": "Et si le microphone parfait était celui qui savait (presque) tout faire ? C’est un peu la promesse du nouveau Shure MV360. Ce modèle USB, grâce à son architecture particulière et à un traitement avancé, permet d’enregistrer en mono, en stéréo, en binaural, et même un peu plus. Un produit d’orientation assez haut de gamme (vendu à 389 euros dans sa version classique) qui n’est pas fait pour tout le",
    "langue": "français"
   },
   {
@@ -3732,6 +3412,14 @@
   },
   {
    "media": "franceinfo Économie",
+   "titre": "Pourquoi un vin \"sans alcool\" peut quand même contenir de l’alcool ?",
+   "url": "https://www.franceinfo.fr/economie/pourquoi-un-vin-sans-alcool-peut-quand-meme-contenir-de-l-alcool_8351252.html",
+   "date": "2027-01-01T19:00+00:00",
+   "resume": "Une bouteille de vin peut-elle afficher \"sans alcool\" et en contenir un peu quand même ? La réponse est oui : ce qu’il faut bien regarder, c’est le pourcentage d’alcool en volume sur l’étiquette.",
+   "langue": "français"
+  },
+  {
+   "media": "franceinfo Économie",
    "titre": "Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électrique",
    "url": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html",
    "date": "2027-01-01T16:11+00:00",
@@ -3740,10 +3428,10 @@
   },
   {
    "media": "franceinfo Économie",
-   "titre": "La circulation des trains perturbée dans presque toutes les régions et de nombreux foyers privés d'électricité, en raison de la tempête Eric",
+   "titre": "La circulation des trains perturbée dans quasiment toutes les régions et des foyers privés d'électricité, en raison de la tempête Eric",
    "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html",
-   "date": "2027-01-01T15:11+00:00",
-   "resume": "Seules l'Occitanie et la région Provence-Alpes-Côte d'Azur sont pour l'instant épargnées par les restrictions de circulation sur le réseau ferroviaire. Des coupures d'électricité sont également signalées dans les régions de la moitié nord du pays.",
+   "date": "2027-01-01T18:33+00:00",
+   "resume": "La tempête Eric, qui a touché les côtes françaises vendredi matin, a provoqué le placement de départements en vigilance orange. Parmi eux, la Gironde et les Landes passeront ce soir en vigilance rouge \"pluie-inondation\".",
    "langue": "français"
   },
   {
@@ -3875,27 +3563,11 @@
    "langue": "français"
   },
   {
-   "media": "franceinfo Économie",
-   "titre": "Huawei jette l’éponge en Alsace et met en vente son usine 5G qui n’a jamais rien produit",
-   "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/huawei-jette-l-eponge-en-alsace-et-met-en-vente-son-usine-5g-qui-n-a-jamais-rien-produit_8323233.html",
-   "date": "2026-12-31T08:25+00:00",
-   "resume": "Le géant chinois des télécommunications, Huawei, met en vente son site industriel implanté au nord de Strasbourg. Un projet mort-né.",
-   "langue": "français"
-  },
-  {
    "media": "Le Monde Emploi",
    "titre": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
    "url": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
    "date": "2027-01-01T14:00+00:00",
    "resume": "Le précompte des cotisations Urssaf, désormais obligatoire pour les milliers de microentrepreneurs travaillant pour des plateformes, vise à lutter contre la fraude et à sécuriser leurs droits sociaux. Uber, Malt, Etsy ou Airbnb ont annoncé qu’elles n’appliqueraient pas la mesure avant juillet.",
-   "langue": "français"
-  },
-  {
-   "media": "Le Monde Emploi",
-   "titre": "Ce qui change le 1er janvier pour le budget des ménages",
-   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
-   "date": "2027-01-01T06:16+00:00",
-   "resume": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
    "langue": "français"
   },
   {
@@ -4870,8 +4542,16 @@
    "media": "Hugging Face",
    "titre": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
    "url": "https://huggingface.co/blog/agentic-resource-discovery",
-   "date": "2026-12-30T00:00+00:00",
+   "date": "2026-12-31T00:00+00:00",
    "resume": null,
+   "langue": "anglais"
+  },
+  {
+   "media": "TechCrunch (IA)",
+   "titre": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "date": "2027-01-01T18:00+00:00",
+   "resume": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
    "langue": "anglais"
   },
   {
@@ -5772,6 +5452,22 @@
   },
   {
    "media": "TechEBlog",
+   "titre": "iPhone Air 2 Dummy Units Confirm Dual Rear Cameras for 2027 Spring Launch",
+   "url": "https://www.techeblog.com/iphone-air-2-dummy-unit-leak-specs-release/",
+   "date": "2027-01-01T20:50+00:00",
+   "resume": "Photo credit: Ice Universe Dummy units of the iPhone Air 2 have appeared online, and they show two rear cameras arranged side by side on the raised plateau that runs across the back of the phone. In September 2025, Apple unveiled the first iPhone Air, their thinnest model to date. The phone was 5.64 millimeters [...]",
+   "langue": "anglais"
+  },
+  {
+   "media": "TechEBlog",
+   "titre": "Osmocam Claims Worlds Smallest Open Source Cinema Camera Title for $79",
+   "url": "https://www.techeblog.com/osmocam-smallest-open-source-cinema-camera/",
+   "date": "2027-01-01T19:52+00:00",
+   "resume": "Osmocam, by San Francisco studio Osmo, is a small gadget marketed as the world&#8217;s smallest cinema camera. It measures 60 by 26 by 23 millimeters, is smaller than a bank card, and will cost $79 upon launch. The initiative is led by co-founder Will Hoppin, a filmmaker and technologist who has previously worked for A24 [...]",
+   "langue": "anglais"
+  },
+  {
+   "media": "TechEBlog",
    "titre": "James Bruton Builds a Holonomic Robot That Navigates by Matching Image Context",
    "url": "https://www.techeblog.com/james-bruton-holonomic-robot-navigate-image-context/",
    "date": "2027-01-01T08:34+00:00",
@@ -5835,19 +5531,51 @@
    "langue": "anglais"
   },
   {
-   "media": "TechEBlog",
-   "titre": "Tesla Optimus Gen 3 Humanoid Plays Soccer and Moves Furniture in Autonomous Demo",
-   "url": "https://www.techeblog.com/tesla-optimus-gen-3-humanoid-robot-soccer-demo/",
-   "date": "2026-12-31T19:03+00:00",
-   "resume": "Tesla has just released the first public footage of Optimus Gen 3. Two humanoid robots compete in a soccer match on a small outdoor turf pitch at the company&#8217;s engineering offices in Palo Alto. They run, chase, dribble, defend, and shoot. One even pulls a nutmeg. The robots appear to move smoothly and quickly, remaining [...]",
+   "media": "Hacker News",
+   "titre": "OoOpsie: A new project from Matt Godbolt",
+   "url": "https://ooopsie.dev/",
+   "date": "2027-01-01T18:32+00:00",
+   "resume": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 256 # Comments: 68",
    "langue": "anglais"
   },
   {
-   "media": "TechEBlog",
-   "titre": "Computer Devices Dot Portable Computer From 1983 Featured Widescreen CRT and Proprietary Floppy Drives",
-   "url": "https://www.techeblog.com/computer-devices-dot-portable-computer-1983-unboxing-specs-price/",
-   "date": "2026-12-31T08:45+00:00",
-   "resume": "Photo credit: Tech Tangents Computer Devices Dot arrived in April 1983 from Computer Devices, Inc. of Burlington, Massachusetts. Company engineers built this transportable machine around an Intel 8088 processor and MS-DOS. They aimed it at business users who needed a machine they could carry between office and home. Only around 500 units ever reached customers. [...]",
+   "media": "Hacker News",
+   "titre": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "date": "2027-01-01T17:06+00:00",
+   "resume": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 437 # Comments: 144",
+   "langue": "anglais"
+  },
+  {
+   "media": "Hacker News",
+   "titre": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "date": "2027-01-01T15:43+00:00",
+   "resume": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 283 # Comments: 311",
+   "langue": "anglais"
+  },
+  {
+   "media": "Hacker News",
+   "titre": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "date": "2027-01-01T15:42+00:00",
+   "resume": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 218 # Comments: 139",
+   "langue": "anglais"
+  },
+  {
+   "media": "Hacker News",
+   "titre": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "date": "2027-01-01T15:04+00:00",
+   "resume": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 397 # Comments: 347",
+   "langue": "anglais"
+  },
+  {
+   "media": "Hacker News",
+   "titre": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "date": "2027-01-01T13:04+00:00",
+   "resume": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 268 # Comments: 565",
    "langue": "anglais"
   },
   {
@@ -5855,7 +5583,7 @@
    "titre": "localhost has automatic subdomains",
    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
    "date": "2027-01-01T12:46+00:00",
-   "resume": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 419 # Comments: 83",
+   "resume": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 749 # Comments: 167",
    "langue": "anglais"
   },
   {
@@ -5871,7 +5599,7 @@
    "titre": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
    "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
    "date": "2027-01-01T08:13+00:00",
-   "resume": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 233 # Comments: 75",
+   "resume": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 314 # Comments: 109",
    "langue": "anglais"
   },
   {
@@ -5879,7 +5607,7 @@
    "titre": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
    "url": "https://github.com/openai/codex/issues/71902",
    "date": "2027-01-01T07:21+00:00",
-   "resume": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 866 # Comments: 214",
+   "resume": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 967 # Comments: 2",
    "langue": "anglais"
   },
   {
@@ -5887,7 +5615,15 @@
    "titre": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
    "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
    "date": "2027-01-01T05:54+00:00",
-   "resume": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 416 # Comments: 134",
+   "resume": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 572 # Comments: 203",
+   "langue": "anglais"
+  },
+  {
+   "media": "Hacker News",
+   "titre": "Keeping SSH keys off my laptop",
+   "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+   "date": "2027-01-01T01:13+00:00",
+   "resume": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 222 # Comments: 109",
    "langue": "anglais"
   },
   {
@@ -5895,7 +5631,7 @@
    "titre": "What do people do all day?",
    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
    "date": "2026-12-31T23:45+00:00",
-   "resume": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 347 # Comments: 315",
+   "resume": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 358 # Comments: 324",
    "langue": "anglais"
   },
   {
@@ -5911,7 +5647,7 @@
    "titre": "Open Problems in History",
    "url": "https://historyproblems.com/about",
    "date": "2026-12-31T22:28+00:00",
-   "resume": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 209 # Comments: 55",
+   "resume": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 225 # Comments: 61",
    "langue": "anglais"
   },
   {
@@ -5919,7 +5655,7 @@
    "titre": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
    "date": "2026-12-31T22:05+00:00",
-   "resume": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 204 # Comments: 160",
+   "resume": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 209 # Comments: 173",
    "langue": "anglais"
   },
   {
@@ -5935,7 +5671,7 @@
    "titre": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
    "url": "https://twitter.com/thdxr/status/2138493207973376212",
    "date": "2026-12-31T21:12+00:00",
-   "resume": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 403 # Comments: 161",
+   "resume": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 409 # Comments: 163",
    "langue": "anglais"
   },
   {
@@ -5943,7 +5679,7 @@
    "titre": "Grok 5",
    "url": "https://spacexsi.com/news/grok-5",
    "date": "2026-12-31T20:43+00:00",
-   "resume": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1144 # Comments: 795",
+   "resume": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1196 # Comments: 834",
    "langue": "anglais"
   },
   {
@@ -5951,63 +5687,7 @@
    "titre": "The Last Shelf – A Project to Decentralize Anna's Archive",
    "url": "https://thelastshelf.org/",
    "date": "2026-12-31T19:19+00:00",
-   "resume": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 869 # Comments: 190",
-   "langue": "anglais"
-  },
-  {
-   "media": "Hacker News",
-   "titre": "Every new Democrat in the House has campaign money from people at Anthropic",
-   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-   "date": "2026-12-31T19:00+00:00",
-   "resume": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 330 # Comments: 176",
-   "langue": "anglais"
-  },
-  {
-   "media": "Hacker News",
-   "titre": "Optimus Gen 3 plays soccer [video]",
-   "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-   "date": "2026-12-31T19:00+00:00",
-   "resume": "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 241 # Comments: 339",
-   "langue": "anglais"
-  },
-  {
-   "media": "Hacker News",
-   "titre": "Bliss lies on the other side of boredom",
-   "url": "https://www.henrikkarlsson.xyz/p/boredom",
-   "date": "2026-12-31T18:36+00:00",
-   "resume": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 208 # Comments: 41",
-   "langue": "anglais"
-  },
-  {
-   "media": "Hacker News",
-   "titre": "River-1-Base: 2.66T-parameter open-weight model",
-   "url": "https://river.ai/river-1-base",
-   "date": "2026-12-31T18:35+00:00",
-   "resume": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 982 # Comments: 249",
-   "langue": "anglais"
-  },
-  {
-   "media": "Hacker News",
-   "titre": "Most frontier labs are tracking you, and you cannot stop them",
-   "url": "https://awfulaitools.com/blog",
-   "date": "2026-12-31T17:22+00:00",
-   "resume": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 465 # Comments: 235",
-   "langue": "anglais"
-  },
-  {
-   "media": "Hacker News",
-   "titre": "Claude Sift Beacon Evidence",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "date": "2026-12-31T16:22+00:00",
-   "resume": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombina",
-   "langue": "anglais"
-  },
-  {
-   "media": "Hacker News",
-   "titre": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-   "date": "2026-12-31T15:09+00:00",
-   "resume": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 263 # Comments: 268",
+   "resume": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 1016 # Comments: 218",
    "langue": "anglais"
   },
   {
@@ -6056,14 +5736,6 @@
    "url": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/",
    "date": "2026-12-26T13:00+00:00",
    "resume": "Scientists have spotted a “Giant Ring” of matter in space that stretches across hundreds of millions of light years, a discovery with “profound implications for cosmology,” according to a new study.",
-   "langue": "anglais"
-  },
-  {
-   "media": "404 Media",
-   "titre": "Christmas Open Thread: What Is Your Family Using AI For?",
-   "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
-   "date": "2026-12-25T17:24+00:00",
-   "resume": "Let us know about your holiday conversations about AI!",
    "langue": "anglais"
   }
  ],
