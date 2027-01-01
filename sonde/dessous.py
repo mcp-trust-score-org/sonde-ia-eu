@@ -17,7 +17,7 @@ OBJETS = {
     "bulle": ("assets/dessous/bulle.jpg", 56, 50, True, "SMS, messages, conversations, historique d'un assistant"),
     "interrupteur": ("assets/dessous/interrupteur.jpg", 55, 52, True, "une seule plateforme ou un seul logiciel qui coupe tout d'un coup"),
     "badge": ("assets/dessous/badge.jpg", 55, 60, True, "sous-traitant, prestataire, fournisseur à surveiller"),
-    "boite": ("assets/dessous/boite.jpg", 50, 62, True, "boîte noire : invérifiable, croire sur parole, on ne sait pas"),
+    "boite": ("assets/dessous/boite-noire.jpg", 50, 62, True, "boîte noire : invérifiable, croire sur parole, on ne sait pas"),
     "colis": ("assets/dessous/colis.jpg", 58, 55, True, "livraison, colis, achats en ligne, logistique"),
     "manette": ("assets/dessous/manette.jpg", 52, 55, True, "jeu vidéo ou console bloqués par la plateforme"),
     "usine": ("assets/dessous/usine.jpg", 46, 45, True, "fabrication, usines, chaîne d'approvisionnement"),
