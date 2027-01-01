@@ -1,12 +1,12 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2027-01-01 à 11:23 UTC.
+Dernier passage : 2027-01-01 à 16:23 UTC.
 
 ## Côté fournisseurs : à valider
 
 _Des candidats, pas des annonces : rien n'entre dans `iris/fournisseurs.json` sans lecture de la source. Jamais un lancement de produit : seulement ce qui change un prix, un service, des données ou la confiance. Pour en ajouter un, donnez son numéro à Claude. 🆕 = apparu depuis le passage précédent._
 
-1. 🆕 2027-01-01 · **prix** · xAI · Clubic : [La bêta de Grok 5 est accessible avec l'abonnement Ultra ou sur demande avec un compte Grok](https://www.clubic.com/actualite-646402-grok-5-beta-abonnement-ultra-252-euros-france.html)
+1. 2027-01-01 · **prix** · xAI · Clubic : [La bêta de Grok 5 est accessible avec l'abonnement Ultra ou sur demande avec un compte Grok](https://www.clubic.com/actualite-646402-grok-5-beta-abonnement-ultra-252-euros-france.html)
 2. 2026-12-31 · **fin de service** · OpenAI · OpenAI · arrêts de modèles : [OpenAI · arrêts de modèles : la page a changé](https://developers.openai.com/api/docs/deprecations)
    ↳ nouveau sur la page : « OpenAI Researcher API »
    ↳ déjà dans Côté fournisseurs : OpenAI (2027-02-10). Vérifier s'il y a du nouveau.
