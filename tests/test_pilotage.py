@@ -68,3 +68,21 @@ def test_a_chaud_non_publie_nest_pas_un_rate(tmp_path):
     jours = {j["date"]: {l["rubrique"]: l["etat"] for l in j["lignes"]}
              for j in redaction(tmp_path, date(2026, 11, 26), RYTHME, avant=2, apres=0)}
     assert jours["2026-11-24"]["une"] == "non retenu"
+
+
+def test_une_suite_publiee_fait_taire_l_alerte(tmp_path):
+    """1er janvier 2027 : la suite « site des impôts » citait l'article du 31 décembre, mais l'alerte restait affichée."""
+    import json
+    from sonde.pilotage import suites
+    (tmp_path / "redaction" / "propositions").mkdir(parents=True)
+    (tmp_path / "iris").mkdir()
+    sujet = {"article_traite": {"id": "20261231-etat", "titre": "L'État coupera ses sites", "date": "2026-12-31"},
+             "du": "2026-12-29", "au": "2027-01-01", "medias": 8, "mots": ["cyberattaque", "site"]}
+    (tmp_path / "redaction" / "propositions" / "2027-01-01.json").write_text(json.dumps({"sujets_qui_montent": [sujet]}))
+    pub = {"une": [{"id": "20261231-etat", "date": "2026-12-31", "sources": []}], "tous_connectes": []}
+    (tmp_path / "iris" / "publies.json").write_text(json.dumps(pub))
+    assert [s["id"] for s in suites(tmp_path, "2027-01-01")] == ["20261231-etat"]
+    pub["tous_connectes"].append({"id": "20270101-impots", "date": "2027-01-01",
+                                  "sources": [{"url": "https://www.iris-club-media.com/#article-20261231-etat"}]})
+    (tmp_path / "iris" / "publies.json").write_text(json.dumps(pub))
+    assert suites(tmp_path, "2027-01-01") == []
