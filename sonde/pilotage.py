@@ -234,6 +234,15 @@ def suites(racine: Path, aujourd_hui: str) -> list[dict]:
     publies = _lire(racine / "iris" / "publies.json", {}) or {}
     corrige = {a.get("id"): str((a.get("mis_a_jour") or {}).get("date") or "") for k in ("une", "tous_connectes")
                for a in publies.get(k) or [] if isinstance(a, dict)}
+    # Une suite déjà publiée : un article plus récent cite celui-ci dans ses sources (lien #article-<id>).
+    # 1er janvier 2027 : la suite « site des impôts » publiée, l'alerte sur l'article du 31 décembre restait affichée.
+    cite_par = {}
+    for k in ("une", "tous_connectes"):
+        for a in publies.get(k) or []:
+            for src in (a.get("sources") or []) if isinstance(a, dict) else []:
+                m = re.search(r"#article-([\w-]+)", str((src or {}).get("url") or ""))
+                if m:
+                    cite_par[m.group(1)] = max(cite_par.get(m.group(1), ""), str(a.get("date") or ""))
     sortie, vus = [], set()
     for s in prop.get("sujets_qui_montent") or []:
         art = s.get("article_traite") or {}
@@ -241,6 +250,8 @@ def suites(racine: Path, aujourd_hui: str) -> list[dict]:
             continue   # pas d'article, ou rien de nouveau depuis sa publication
         if corrige.get(art["id"], "") >= s["au"]:
             continue   # déjà mis à jour après les derniers titres
+        if cite_par.get(art["id"], "") >= s["au"]:
+            continue   # une suite a été publiée depuis les derniers titres
         vus.add(art["id"])
         sortie.append({"id": art["id"], "titre": art.get("titre"), "publie_le": art.get("date"), "medias": s.get("medias"),
                        "du": s.get("du"), "au": s.get("au"), "mots": s.get("mots"), "exemples": (s.get("exemples") or [])[:3]})

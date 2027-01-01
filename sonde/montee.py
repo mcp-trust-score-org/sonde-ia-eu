@@ -32,6 +32,8 @@ said just now first all also still out up more amid amid via vs
 intelligence artificielle ia ai ias generative generatif generatives
 janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre
 jamais toujours rien desormais enfin vraiment trop peu beaucoup partout personne chaque
+devient deviennent devenu devenir arrive arrivent lance lancent annonce annoncent veut veulent doit doivent peuvent
+passe passent reste restent prend prennent permet permettent montre montrent explique expliquent revient
 january february march april june july august september october november december
 """.split())
 
