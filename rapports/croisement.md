@@ -1,6 +1,6 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2027-01-01T06:22:36Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2027-01-01T06:11:00Z
+Généré le 2027-01-01T07:23:17Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2027-01-01T07:10:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
@@ -21,32 +21,32 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 
 ### Vigilance orange « Severe wind warning » : Val-de-Marne — Scaleway
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 10
+- Mesures dans la fenêtre : 17
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Vigilance orange « Severe wind warning » : Hauts-de-Seine — Scaleway
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 10
+- Mesures dans la fenêtre : 17
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Vigilance orange « Severe wind warning » : Paris — Scaleway
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 10
+- Mesures dans la fenêtre : 17
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Vigilance orange « Severe wind warning » : Val-d'Oise — Scaleway
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 10
+- Mesures dans la fenêtre : 17
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Vigilance orange « Severe wind warning » : Essonne — Scaleway
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 10
+- Mesures dans la fenêtre : 17
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Vigilance orange « Severe wind warning » : Seine-Saint-Denis — Scaleway
 - Tag : **Aucune anomalie**
-- Mesures dans la fenêtre : 10
+- Mesures dans la fenêtre : 17
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
 
 ### Presse : Outage Postmortem Tracker : How AWS and Cloudflare Responded — Mistral
