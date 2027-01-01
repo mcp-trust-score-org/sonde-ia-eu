@@ -1,0 +1,197 @@
+{
+ "identifiant": "IRIS-20270101-0031-ovhcloud",
+ "version": "2027-01-01T01:21:44+00:00",
+ "statut": "en cours",
+ "fournisseur": "ovhcloud",
+ "nom": "OVHcloud AI Endpoints",
+ "page_statut": "https://public-cloud.status-ovhcloud.com",
+ "service": "AI Endpoints (mode Base)",
+ "debut": "2027-01-01T00:31:16+00:00",
+ "dernier_echec": "2027-01-01T01:21:05+00:00",
+ "retour": null,
+ "retour_duree_ms": null,
+ "duree_min": 50,
+ "plus_longue_min": 10,
+ "echecs": 2,
+ "mesures_pendant": 6,
+ "seuil_min": 120,
+ "seuil_atteint": false,
+ "erreurs": {
+  "HTTP 504:": 1,
+  "délai dépassé": 1
+ },
+ "attaque": false,
+ "modele": "Mistral-Small-3.2-24B-Instruct-2506",
+ "hote": "oai.endpoints.kepler.ai.cloud.ovh.net",
+ "point": "GitHub Actions (région non garantie)",
+ "intervalle_min": 10,
+ "alternatives": [
+  {
+   "fournisseur": "mistral",
+   "mesures": 6,
+   "reussies": 6
+  },
+  {
+   "fournisseur": "scaleway",
+   "mesures": 6,
+   "reussies": 6
+  },
+  {
+   "fournisseur": "ionos",
+   "mesures": 6,
+   "reussies": 6
+  }
+ ],
+ "recurrence": [],
+ "mesures": [
+  {
+   "h": "2026-12-31T23:31:23+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"ea5d59596878c632fb28d178565",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-31T23:41:14+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"9b54ba5771cd500ef362f564a6d",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2026-12-31T23:50:58+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"617515355b15ac51b57c876c875",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2027-01-01T00:01:39+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 263.4,
+   "compte": true
+  },
+  {
+   "h": "2027-01-01T00:11:02+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 625.3,
+   "compte": true
+  },
+  {
+   "h": "2027-01-01T00:21:44+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1573.4,
+   "compte": true
+  },
+  {
+   "h": "2027-01-01T00:24:48+00:00",
+   "succes": false,
+   "statut_http": 429,
+   "erreur": "HTTP 429: { \"message\":\"API rate limit exceeded\", \"request_id\":\"2b1aea666e93d777efaafa19bc4",
+   "duree_ms": null,
+   "compte": false
+  },
+  {
+   "h": "2027-01-01T00:31:16+00:00",
+   "succes": false,
+   "statut_http": 504,
+   "erreur": "HTTP 504:",
+   "duree_ms": null,
+   "compte": true
+  },
+  {
+   "h": "2027-01-01T00:40:59+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 606.5,
+   "compte": true
+  },
+  {
+   "h": "2027-01-01T00:50:56+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 631.6,
+   "compte": true
+  },
+  {
+   "h": "2027-01-01T01:01:30+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 959.6,
+   "compte": true
+  },
+  {
+   "h": "2027-01-01T01:11:08+00:00",
+   "succes": true,
+   "statut_http": 200,
+   "erreur": null,
+   "duree_ms": 1171.3,
+   "compte": true
+  },
+  {
+   "h": "2027-01-01T01:21:05+00:00",
+   "succes": false,
+   "statut_http": null,
+   "erreur": "délai dépassé",
+   "duree_ms": null,
+   "compte": true
+  }
+ ],
+ "preuves": {
+  "immediates": [
+   {
+    "sceau": "preuves/incidents/2027-01-01-0031.json",
+    "echecs": 1,
+    "ots": "preuves/incidents/2027-01-01-0031.json.ots",
+    "bitcoin": false
+   },
+   {
+    "sceau": "preuves/incidents/2027-01-01-0121.json",
+    "echecs": 1,
+    "ots": "preuves/incidents/2027-01-01-0121.json.ots",
+    "bitcoin": false
+   }
+  ],
+  "quotidiennes": [
+   {
+    "fichier": "veille/2027-01-01.jsonl",
+    "manifeste": null
+   }
+  ]
+ },
+ "contrat": {
+  "engagement_pct": 99.5,
+  "periode": "mois",
+  "paliers": [
+   {
+    "sous_pct": 99.5,
+    "avoir_pct": 10
+   },
+   {
+    "sous_pct": 99.0,
+    "avoir_pct": 20
+   },
+   {
+    "sous_pct": 95.0,
+    "avoir_pct": 30
+   }
+  ]
+ },
+ "avertissement": "Ce document ne déclare rien à votre place. Iris apporte les faits mesurés et leurs preuves ; votre entité apporte son impact et sa décision. Il ne qualifie pas juridiquement l'incident et ne remplace ni votre propre surveillance, ni un avis juridique.",
+ "signale": [
+  "cree"
+ ],
+ "cree_le": "2027-01-01T01:21:44+00:00"
+}
