@@ -1,11 +1,66 @@
 {
-  "genere_le": "2027-01-02T08:24:47Z",
+  "genere_le": "2027-01-02T09:22:40Z",
   "regles_version": "1.3.1",
   "periode_mesuree": {
     "debut": "2026-11-16T09:56:00Z",
-    "fin": "2027-01-02T08:10:00Z"
+    "fin": "2027-01-02T09:11:00Z"
   },
   "impacts": [
+    {
+      "impact_id": "imp-presse-cloudflare-20261229-outage-postmortem-tracker-how-aws-and-cl-mistral",
+      "client_id": "sonde-publique",
+      "regles_version": "1.3.1",
+      "evenement": {
+        "id": "presse-cloudflare-20261229-outage-postmortem-tracker-how-aws-and-cl",
+        "titre": "Presse : Outage Postmortem Tracker : How AWS and Cloudflare Responded",
+        "type": "incident_amont",
+        "fournisseur": "Mistral",
+        "debut": "2026-12-29T09:45:00Z",
+        "fin": "2026-12-29T15:45:00Z",
+        "exemple": false,
+        "sources": [
+          {
+            "type": "presse",
+            "url": "https://everything-pr.com/outage-postmortem-tracker",
+            "titre": "Outage Postmortem Tracker : How AWS and Cloudflare Responded",
+            "date": "2026-12-29T15:45+00:00"
+          }
+        ],
+        "source_auto": "gdelt",
+        "pourquoi": "titre qui cite cloudflare et un mot d'incident ; 1 média(s) ; mistral dépend(ent) de cloudflare",
+        "presse": {
+          "nb_medias": 1,
+          "medias": [
+            "everything-pr.com"
+          ],
+          "premiere_parution": "2026-12-29T15:45+00:00",
+          "derniere_parution": "2026-12-29T15:45+00:00"
+        }
+      },
+      "correlation": {
+        "lieu": true,
+        "moment": false,
+        "symptome": false,
+        "officiel": false,
+        "multi_points": false,
+        "niveau": "non_concerne",
+        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
+      },
+      "mesures": {
+        "mesures_dans_la_fenetre": 47,
+        "symptomes": [],
+        "anomalies": [],
+        "incident_officiel": null
+      },
+      "alertes_relecture": [
+        "Source presse : lire l'article. L'heure retenue est celle de la parution (fenêtre élargie en amont), pas celle de la panne.",
+        "Un seul média en parle : chercher une seconde source avant de publier.",
+        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur."
+      ],
+      "statut_editorial": "a_relire",
+      "valide_par": null,
+      "valide_le": null
+    },
     {
       "impact_id": "imp-cloudflare-51k7cxbjprwx-mistral",
       "client_id": "sonde-publique",
@@ -45,108 +100,6 @@
       },
       "alertes_relecture": [
         "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur."
-      ],
-      "statut_editorial": "a_relire",
-      "valide_par": null,
-      "valide_le": null
-    },
-    {
-      "impact_id": "imp-statut-scaleway-2026-12-18T16:28+00:00-scaleway",
-      "client_id": "sonde-publique",
-      "regles_version": "1.3.1",
-      "evenement": {
-        "id": "statut-scaleway-2026-12-18T16:28+00:00",
-        "titre": "[Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017",
-        "type": "incident_fournisseur",
-        "fournisseur": "Scaleway",
-        "debut": "2026-12-18T16:28:00Z",
-        "fin": "2026-12-18T16:28:00Z",
-        "exemple": false,
-        "sources": [
-          {
-            "type": "statut_fournisseur",
-            "url": "https://stspg.io/l4btfm839q8q",
-            "titre": "[Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017"
-          }
-        ],
-        "source_auto": null,
-        "pourquoi": null
-      },
-      "correlation": {
-        "lieu": true,
-        "moment": false,
-        "symptome": false,
-        "officiel": true,
-        "multi_points": false,
-        "niveau": "non_concerne",
-        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
-      },
-      "mesures": {
-        "mesures_dans_la_fenetre": 4,
-        "symptomes": [],
-        "anomalies": [],
-        "incident_officiel": {
-          "titre": "[Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017",
-          "debut": "2026-12-18T16:28+00:00",
-          "fin": "2026-12-18T16:28+00:00",
-          "impact": "none",
-          "lien": "https://stspg.io/l4btfm839q8q"
-        }
-      },
-      "alertes_relecture": [
-        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.",
-        "Le fournisseur a déclaré un incident, mais la sonde n'a rien vu (modèle ou région non mesurés ?)."
-      ],
-      "statut_editorial": "a_relire",
-      "valide_par": null,
-      "valide_le": null
-    },
-    {
-      "impact_id": "imp-statut-scaleway-2026-12-09T11:21+00:00-scaleway",
-      "client_id": "sonde-publique",
-      "regles_version": "1.3.1",
-      "evenement": {
-        "id": "statut-scaleway-2026-12-09T11:21+00:00",
-        "titre": "[Generative APIs] - Instabilities on GLM 5.3 model",
-        "type": "incident_fournisseur",
-        "fournisseur": "Scaleway",
-        "debut": "2026-12-09T11:21:00Z",
-        "fin": "2026-12-09T11:29:00Z",
-        "exemple": false,
-        "sources": [
-          {
-            "type": "statut_fournisseur",
-            "url": "https://stspg.io/nw3r6tgpvwcn",
-            "titre": "[Generative APIs] - Instabilities on GLM 5.3 model"
-          }
-        ],
-        "source_auto": null,
-        "pourquoi": null
-      },
-      "correlation": {
-        "lieu": true,
-        "moment": false,
-        "symptome": false,
-        "officiel": true,
-        "multi_points": false,
-        "niveau": "non_concerne",
-        "texte_propose": "Aucune anomalie mesurée chez vos fournisseurs"
-      },
-      "mesures": {
-        "mesures_dans_la_fenetre": 5,
-        "symptomes": [],
-        "anomalies": [],
-        "incident_officiel": {
-          "titre": "[Generative APIs] - Instabilities on GLM 5.3 model",
-          "debut": "2026-12-09T11:21+00:00",
-          "fin": "2026-12-09T11:29+00:00",
-          "impact": "minor",
-          "lien": "https://stspg.io/nw3r6tgpvwcn"
-        }
-      },
-      "alertes_relecture": [
-        "Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.",
-        "Le fournisseur a déclaré un incident, mais la sonde n'a rien vu (modèle ou région non mesurés ?)."
       ],
       "statut_editorial": "a_relire",
       "valide_par": null,
