@@ -4,18 +4,18 @@
     "nom": "OVHcloud AI Endpoints",
     "pays": "FR"
   },
-  "genere_le": "2027-01-01T03:54:17+00:00",
+  "genere_le": "2027-01-02T03:54:24+00:00",
   "periode": {
-    "debut": "2026-12-02T04:17:24+00:00",
-    "fin": "2027-01-01T03:54:17+00:00"
+    "debut": "2026-12-03T04:17:26+00:00",
+    "fin": "2027-01-02T03:54:23+00:00"
   },
   "performance": [
     {
       "modele": "gpt-oss-120b",
-      "appels": 485,
-      "disponibilite_pct": 89.48,
-      "ttft_median_ms": 759,
-      "ttft_p95_ms": 1243,
+      "appels": 483,
+      "disponibilite_pct": 89.44,
+      "ttft_median_ms": 758,
+      "ttft_p95_ms": 1295,
       "heures_avec_echec": 51,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -36,10 +36,10 @@
     },
     {
       "modele": "mistral-small-3.2",
-      "appels": 500,
+      "appels": 499,
       "disponibilite_pct": 99.4,
-      "ttft_median_ms": 285,
-      "ttft_p95_ms": 20959,
+      "ttft_median_ms": 284,
+      "ttft_p95_ms": 21088,
       "heures_avec_echec": 3,
       "plus_longue_serie_echecs_h": 1,
       "offres": [
@@ -48,7 +48,7 @@
     }
   ],
   "reseau": {
-    "dernier_releve": "2027-01-01T03:41:31+00:00",
+    "dernier_releve": "2027-01-02T03:41:41+00:00",
     "point_de_mesure": "GitHub Actions (runner hébergé, région non garantie)",
     "verdict": "ue_observe",
     "constats": [
@@ -64,36 +64,28 @@
     "verdicts_sur_periode": [
       "ue_observe"
     ],
-    "releves": 48
+    "releves": 47
   },
   "stabilite": [
     {
       "modele": "gpt-oss-120b",
-      "empreintes": 48,
+      "empreintes": 47,
       "derniere_similarite": null,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "llama-3.3-70b",
-      "empreintes": 48,
-      "derniere_similarite": 0.6156,
+      "empreintes": 47,
+      "derniere_similarite": 0.6567,
       "alertes": [],
       "changements_identifiant": []
     },
     {
       "modele": "mistral-small-3.2",
-      "empreintes": 48,
-      "derniere_similarite": 1.0,
+      "empreintes": 47,
+      "derniere_similarite": 0.7273,
       "alertes": [
-        {
-          "horodatage": "2026-12-02T04:40:29+00:00",
-          "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
-        },
-        {
-          "horodatage": "2026-12-03T03:08:01+00:00",
-          "raison": "similarité 0.58 sous la variation normale (médiane 1.00, limite 0.96)"
-        },
         {
           "horodatage": "2026-12-04T04:40:27+00:00",
           "raison": "similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96)"
@@ -210,10 +202,6 @@
     }
   ],
   "preuves": [
-    {
-      "manifeste": "2026-12-07.json",
-      "ancrage_ots": true
-    },
     {
       "manifeste": "2026-12-08.json",
       "ancrage_ots": true
@@ -332,6 +320,10 @@
     },
     {
       "manifeste": "2026-12-31.json",
+      "ancrage_ots": true
+    },
+    {
+      "manifeste": "2027-01-01.json",
       "ancrage_ots": true
     }
   ],

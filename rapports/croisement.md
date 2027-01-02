@@ -1,12 +1,14 @@
 # Croisement événements ↔ mesures — à relire
 
-Généré le 2027-01-02T03:24:36Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2027-01-02T03:10:00Z
+Généré le 2027-01-02T03:56:38Z · règles 1.3.1 · mesures du 2026-11-16T09:56:00Z au 2027-01-02T03:41:00Z
 
 Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans validation.
 
 | Tag | Fournisseur | Événement | Début (UTC) | Critères | Texte proposé |
 |---|---|---|---|---|---|
 | **Aucune anomalie** | Mistral | Cloudflare : Dashboard unavailable for some users | 2026-12-26T21:54:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ○ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
+| **Aucune anomalie** | Scaleway | [Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017 | 2026-12-18T16:28:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
+| **Aucune anomalie** | Scaleway | [Generative APIs] - Instabilities on GLM 5.3 model | 2026-12-09T11:21:00Z | ✓ Lieu · ○ Moment · ○ Symptôme · ✓ Officiel | Aucune anomalie mesurée chez vos fournisseurs |
 
 ## Détail
 
@@ -14,3 +16,17 @@ Le tag n'est jamais publié : il sert à décider. Rien n'est publié sans valid
 - Tag : **Aucune anomalie**
 - Mesures dans la fenêtre : 9
 - ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+
+### [Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017 — Scaleway
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 4
+- Incident officiel : [Generative APIs] - [Global] - Increased error rate for model DeepSeek v4.1 Flash 1017 (2026-12-18T16:28+00:00 → 2026-12-18T16:28+00:00, impact none)
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+- ⚠️ Le fournisseur a déclaré un incident, mais la sonde n'a rien vu (modèle ou région non mesurés ?).
+
+### [Generative APIs] - Instabilities on GLM 5.3 model — Scaleway
+- Tag : **Aucune anomalie**
+- Mesures dans la fenêtre : 5
+- Incident officiel : [Generative APIs] - Instabilities on GLM 5.3 model (2026-12-09T11:21+00:00 → 2026-12-09T11:29+00:00, impact minor)
+- ⚠️ Mesures depuis un seul point : une panne locale de la sonde ressemblerait à une panne du fournisseur.
+- ⚠️ Le fournisseur a déclaré un incident, mais la sonde n'a rien vu (modèle ou région non mesurés ?).

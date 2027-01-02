@@ -1,6 +1,6 @@
 # Dossier de surveillance – OVHcloud AI Endpoints
 
-Période : 2026-12-02 → 2027-01-01 · généré le 2027-01-01 03:54 UTC
+Période : 2026-12-03 → 2027-01-02 · généré le 2027-01-02 03:54 UTC
 
 > Ce dossier rassemble des mesures externes indépendantes. Il aide à documenter la surveillance d'un prestataire TIC ; il ne constitue ni une évaluation des risques de l'entité, ni un audit, ni un avis juridique. Les correspondances réglementaires sont indicatives.
 
@@ -28,22 +28,22 @@ Période : 2026-12-02 → 2027-01-01 · généré le 2027-01-01 03:54 UTC
 
 | Modèle | Appels | Disponibilité | 1er mot médian | 1er mot p95 | Heures avec échec | Plus longue série d'échecs | Offre mesurée |
 |---|---|---|---|---|---|---|---|
-| gpt-oss-120b | 485 | 89.48 % | 759 ms | 1,2 s | 51 | 1 h | anonyme |
+| gpt-oss-120b | 483 | 89.44 % | 758 ms | 1,3 s | 51 | 1 h | anonyme |
 | llama-3.3-70b | 480 | 98.33 % | 735 ms | 1,6 s | 8 | 1 h | anonyme |
-| mistral-small-3.2 | 500 | 99.4 % | 285 ms | 21,0 s | 3 | 1 h | anonyme |
+| mistral-small-3.2 | 499 | 99.4 % | 284 ms | 21,1 s | 3 | 1 h | anonyme |
 
 Les mesures en offre gratuite ou anonyme subissent des limites de débit propres à ces offres : elles ne reflètent pas forcément le service contractuel d'un client payant.
 
 ## 2. Chemin réseau observé
 
-**Constat au 2027-01-01 : Entrées réseau opérées et localisées dans l'UE/EEE**
+**Constat au 2027-01-02 : Entrées réseau opérées et localisées dans l'UE/EEE**
 
 - Toutes les entrées réseau observées sont opérées et localisées dans l'UE/EEE
 
 - Pays des points d'entrée observés : FR
 - Opérateurs réseau : OVHcloud
 - Intermédiaires visibles : aucun
-- Relevés sur la période : 48 · constats distincts : ue_observe
+- Relevés sur la période : 47 · constats distincts : ue_observe
 
 Portée : ce relevé montre l'infrastructure par laquelle les requêtes entrent. Il ne prouve pas à lui seul le lieu de traitement du modèle, à confirmer contractuellement (champ B_02.02.0160).
 
@@ -51,11 +51,9 @@ Portée : ce relevé montre l'infrastructure par laquelle les requêtes entrent.
 
 | Modèle | Empreintes | Similarité avec la référence | Alertes de changement | Changements d'identifiant |
 |---|---|---|---|---|
-| gpt-oss-120b | 48 | référence en cours | 0 | 0 |
-| llama-3.3-70b | 48 | 0.62 | 0 | 0 |
-| mistral-small-3.2 | 48 | 1.00 | 26 | 0 |
-- 2026-12-02 04:40 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
-- 2026-12-03 03:08 · mistral-small-3.2 : changement probable (similarité 0.58 sous la variation normale (médiane 1.00, limite 0.96))
+| gpt-oss-120b | 47 | référence en cours | 0 | 0 |
+| llama-3.3-70b | 47 | 0.66 | 0 | 0 |
+| mistral-small-3.2 | 47 | 0.73 | 24 | 0 |
 - 2026-12-04 04:40 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-12-04 04:58 · mistral-small-3.2 : changement probable (similarité 0.58 sous la variation normale (médiane 1.00, limite 0.96))
 - 2026-12-05 04:40 · mistral-small-3.2 : changement probable (similarité 0.73 sous la variation normale (médiane 1.00, limite 0.96))

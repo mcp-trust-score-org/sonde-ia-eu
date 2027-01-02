@@ -1,5 +1,5 @@
 {
- "genere_le": "2027-01-02T03:51:48+00:00",
+ "genere_le": "2027-01-02T04:00:50+00:00",
  "suivi_depuis": "2026-11-23",
  "redaction": [
   {
@@ -420,28 +420,31 @@
   {
    "date": "2027-01-02",
    "aujourdhui": true,
-   "redaction_lancee": false,
+   "redaction_lancee": true,
    "lignes": [
     {
      "rubrique": "une",
      "nom": "À la une",
      "quoi": "À chaud, s'il y a un incident",
      "optionnel": true,
-     "etat": "rien (pas d'incident ?)"
+     "etat": "à vérifier",
+     "brouillons": 1
     },
     {
      "rubrique": "tous_connectes",
      "nom": "Tous connectés",
      "quoi": "Sujet du jour",
      "optionnel": false,
-     "etat": "rédaction pas lancée"
+     "etat": "à vérifier",
+     "brouillons": 1
     },
     {
      "rubrique": "detour",
      "nom": "Le Détour",
      "quoi": "Sélection de liens",
      "optionnel": false,
-     "etat": "rédaction pas lancée"
+     "etat": "brouillon prêt",
+     "brouillons": 1
     }
    ]
   },
@@ -693,7 +696,7 @@
   "interruptions": []
  },
  "site": {
-  "donnees_meteo": "2027-01-02T03:51:45+00:00",
+  "donnees_meteo": "2027-01-02T03:54:24+00:00",
   "articles_mis_a_jour": "2027-01-01T17:09:46+00:00",
   "derniers": {
    "une": {
