@@ -1,5 +1,5 @@
 {
- "genere_le": "2027-01-02T05:22:10+00:00",
+ "genere_le": "2027-01-02T06:22:15+00:00",
  "fenetre_jours": 7,
  "sources": {
   "pages de statut en amont": {
@@ -16,8 +16,7 @@
    "raison": "pas de jeton (facultatif)"
   },
   "Presse (GDELT)": {
-   "etat": "erreur",
-   "raison": "ValueError: GDELT : HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com après 3 essais"
+   "etat": "ok"
   }
  },
  "dependances": {
@@ -26,6 +25,36 @@
   ]
  },
  "evenements": [
+  {
+   "id": "presse-cloudflare-20261229-outage-postmortem-tracker-how-aws-and-cl",
+   "titre": "Presse : Outage Postmortem Tracker : How AWS and Cloudflare Responded",
+   "type": "incident_amont",
+   "fournisseurs": [
+    "mistral"
+   ],
+   "debut": "2026-12-29T09:45+00:00",
+   "fin": "2026-12-29T15:45+00:00",
+   "gravite": "isolé",
+   "fiabilite": "presse",
+   "presse": {
+    "nb_medias": 1,
+    "medias": [
+     "everything-pr.com"
+    ],
+    "premiere_parution": "2026-12-29T15:45+00:00",
+    "derniere_parution": "2026-12-29T15:45+00:00"
+   },
+   "sources": [
+    {
+     "type": "presse",
+     "url": "https://everything-pr.com/outage-postmortem-tracker",
+     "titre": "Outage Postmortem Tracker : How AWS and Cloudflare Responded",
+     "date": "2026-12-29T15:45+00:00"
+    }
+   ],
+   "source_auto": "gdelt",
+   "pourquoi": "titre qui cite cloudflare et un mot d'incident ; 1 média(s) ; mistral dépend(ent) de cloudflare"
+  },
   {
    "id": "cloudflare-51k7cxbjprwx",
    "titre": "Cloudflare : Dashboard unavailable for some users",
@@ -118,5 +147,14 @@
    "raison": "sans impact déclaré",
    "url": "https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p"
   }
- ]
+ ],
+ "tri_presse": {
+  "articles": 8,
+  "sans_acteur": 7,
+  "sans_incident": 0,
+  "hors_sujet": 0,
+  "doublons": 0,
+  "retenus": 1,
+  "erreurs": []
+ }
 }
