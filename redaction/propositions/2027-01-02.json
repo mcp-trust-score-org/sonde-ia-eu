@@ -5,11 +5,59 @@
  "propositions": [
   {
    "rubrique": "une",
-   "format": "a_chaud",
+   "format": "suite",
    "origine": "hors_panne",
    "tag_interne": "Non mesuré",
-   "auteur": "openai/gpt-oss-120b",
-   "article": {},
+   "auteur": "Claude (revue du matin)",
+   "article": {
+    "tag": "Suite · Cybersécurité",
+    "title": "Machines à voter : l'État <mark>interdit de les remplacer</mark> depuis 2008",
+    "chapo": "Après la vague de cyberattaques contre des sites publics, le Premier ministre a demandé jeudi à l'ANSSI, l'agence nationale de cybersécurité, de revoir son avis sur le vote électronique avant la présidentielle. Dans les communes équipées, on vote sur des modèles homologués il y a une vingtaine d'années. Et une règle interdit depuis 2008 de les remplacer par des plus récents.",
+    "fait": [
+     "En déplacement à Cayenne jeudi, Sébastien Lecornu a demandé à l'ANSSI de réévaluer « dans les meilleurs délais » la sécurité du vote électronique, pour la présidentielle comme pour d'éventuelles législatives, rapporte Clubic. Il présidera lundi une cellule interministérielle de crise sur les attaques qui ont visé ces derniers jours le cadastre, l'Assemblée nationale ou Parcoursup.",
+     "Deux choses sont concernées. Les machines à voter, utilisées dans une soixantaine de communes comme Brest ou Mulhouse, ne sont jamais reliées à Internet : le ministère de l'Intérieur l'interdit. Le vote par Internet des Français de l'étranger, lui, n'est pas ouvert pour la présidentielle : l'avis de l'ANSSI ne compterait qu'en cas de législatives anticipées."
+    ],
+    "consequence": [
+     "Le point faible est ailleurs : le temps. Les communes utilisent des modèles homologués au milieu des années 2000, et un moratoire interdit depuis 2008 d'en homologuer de nouveaux ou d'en installer ailleurs. Interrogé au Sénat en juin 2025, le gouvernement reconnaissait ce risque d'obsolescence ; le sénateur qui l'interrogeait rappelait que l'ANSSI voyait dans ce statu quo « la pire des solutions ».",
+     "L'ANSSI recommande des machines qui impriment un bulletin papier, pour pouvoir recompter à la main. Un groupe de travail devait étudier la levée du moratoire ; selon Clubic, elle restait bloquée au printemps dernier, et une quinzaine de communes ont préféré renoncer à leurs machines."
+    ],
+    "lien": [
+     "Ni panne ni piratage ici : un matériel qu'on ne peut plus ni moderniser ni remplacer, parce que la règle qui devait protéger le vote a figé la technique. Les entreprises connaissent ce piège : un équipement vieillissant qu'on garde faute d'autorisation, de budget ou de remplaçant. La directive européenne NIS2 demande justement de gérer les failles de tous ses systèmes, y compris les plus anciens.",
+     "Quand une règle interdit de remplacer un équipement vieillissant, qui porte le risque de le garder ?"
+    ],
+    "une_mini": {
+     "fait": "Le Premier ministre demande à l'ANSSI de revoir son avis sur le vote électronique après les cyberattaques.",
+     "consequence": "Les machines à voter d'une soixantaine de communes datent des années 2000 et ne peuvent pas être remplacées.",
+     "dependance": "Un moratoire de 2008 fige le matériel : la règle censée protéger le vote empêche de le moderniser."
+    },
+    "sources": [
+     {
+      "label": "IRIS : Cyberattaques : l'État coupera lui-même ses sites par précaution, 31 décembre 2026",
+      "url": "https://www.iris-club-media.com/#article-20261231-cyberattaques-l-etat-coupera-lui-meme-ses-sites-pa"
+     },
+     {
+      "label": "Clubic : L'Anssi doit réévaluer la sécurité du vote électronique avant la présidentielle, 1er janvier 2027",
+      "url": "https://www.clubic.com/actualite-646420-anssi-vote-electronique-machines-a-voter-presidentielle-2027-cyberattaques.html"
+     },
+     {
+      "label": "Sénat : question de Laurent Lafon sur le moratoire des machines à voter et réponse du gouvernement, juin 2025",
+      "url": "https://www.senat.fr/questions/base/2025/qSEQ25060618S.html"
+     },
+     {
+      "label": "Entrevue : Cyberattaques, Sébastien Lecornu convoque une cellule interministérielle de crise lundi, 1er janvier 2027",
+      "url": "https://entrevue.fr/politique/cyberattaques-sebastien-lecornu-convoque-une-cellule-interministerielle/"
+     }
+    ],
+    "a_verifier": [],
+    "dessous": {
+     "voit": "L'État fait réexaminer le vote électronique après les cyberattaques.",
+     "choc": "Tu votes peut-être sur un modèle de 2005. Le changer est interdit depuis 2008.",
+     "source": "Clubic, Sénat",
+     "loupe": "ta machine à voter ne peut plus être changée",
+     "objet": "loi"
+    },
+    "concerne": []
+   },
    "fiche": {
     "sujets_repris_par_la_presse": [
      {
@@ -93,572 +141,70 @@
      "Un sous-traitant de La Poste piraté <mark>fait fuiter l'aéroport de Nice</mark>"
     ]
    },
-   "alertes_charte": [
-    "Sujet du jour hors panne : aucun sujet retenu (Les deux sujets proposés sont soit une panne liée à la tempête Eric (événement extérieur avec coupure d'électricité), soit une mesure législative grecque interdisant les réseaux sociaux aux moins de 15 ans, ce qui relève de la politique. Aucun ne correspond à un événement hors panne révélant une dépendance technologique selon la charte.)."
-   ]
+   "alertes_charte": [],
+   "theme": "cybersecurite",
+   "image": "assets/photos/cyber.jpg"
   },
   {
    "rubrique": "tous_connectes",
    "format": "a_chaud",
-   "auteur": "openai/gpt-oss-120b",
-   "image": "assets/photos/societe.jpg",
+   "auteur": "Claude (revue du matin)",
+   "theme": "regulation",
+   "image": "assets/photos/regulation.jpg",
    "article": {
-    "tag": "Société",
-    "title": "Doublement de la TVA : vos abonnements sport <mark>grimpent</mark> ?",
-    "chapo": "Le budget 2027, adopté le 18 décembre, porte la TVA sur les abonnements aux chaînes payantes de 10 % à 20 %. À compter du 1er janvier, les services de streaming sport comme Ligue 1+ et DAZN révisent leurs tarifs à la hausse. Les fans de sport devront sentir la différence dans leur portefeuille.",
+    "tag": "Régulation · Réseaux sociaux",
+    "title": "En Grèce, ce n'est plus aux parents de <mark>fermer le compte</mark> de l'ado",
+    "chapo": "Depuis le 1er janvier, les moins de 15 ans n'ont plus le droit d'avoir un compte sur Instagram, TikTok ou Facebook en Grèce, premier pays de l'Union européenne à appliquer une telle interdiction. Ce ne sont pas les parents qui doivent faire la police, mais les plateformes. Et pour prouver son âge, l'État propose sa propre appli.",
     "fait": [
-     "Le gouvernement a doublé la TVA applicable aux abonnements aux chaînes payantes, passant de 10 % à 20 % dès le 1er janvier.",
-     "Cette mesure pousse les plateformes de streaming sport à augmenter leurs prix immédiatement."
+     "La loi, votée en octobre, vaut aussi pour les comptes ouverts avant le Nouvel An, et l'accord des parents n'y change rien : seule l'année de naissance compte. Les messageries comme WhatsApp ou Viber restent permises. Selon le gouvernement grec, Meta et TikTok se sont engagés à désactiver les comptes concernés par étapes, d'ici la fin février.",
+     "Pour vérifier l'âge, l'État propose Kids Wallet, une appli publique : l'ado scanne un code affiché par le réseau social, qui reçoit seulement un feu vert, pas la date de naissance. Les plateformes ne sont pas obligées de s'en servir : elles peuvent aussi estimer l'âge d'après l'activité du compte, et demander une preuve en cas de doute, explique Clubic."
     ],
     "consequence": [
-     "Les abonnés verront leurs factures mensuelles grimper, ce qui peut les inciter à chercher des alternatives gratuites ou à réduire leur consommation.",
-     "C’est la preuve que le coût de nos loisirs numériques dépend fortement de décisions fiscales."
+     "Le contrôle change de mains. Une date de naissance tapée à l'inscription ne suffit plus : c'est le réseau social qui doit trier ses utilisateurs, sous peine d'une amende pouvant atteindre une part de son chiffre d'affaires mondial, au titre de la loi européenne sur les services numériques. Avant la fermeture, les familles peuvent demander une copie des photos et vidéos de leur enfant.",
+     "Des années de souvenirs d'un ado dorment donc dans un compte qu'une plateforme va fermer, et une appli d'État devient l'une des clés pour entrer sur un réseau social."
     ],
     "lien": [
-     "Cette hausse montre à quel point notre suivi du sport en ligne repose sur un modèle économique fragile, où une simple modification de la taxe peut bouleverser les prix.",
-     "Et vous, êtes‑vous prêt à payer plus pour regarder vos équipes préférées ?"
+     "En France, un projet de loi remanié arrive devant les députés à partir du 18 janvier, selon Clubic. S'il est voté, il faudrait prouver son âge pour ouvrir un compte dès le printemps, puis pour garder un compte existant à l'été. Ce qui se joue en Grèce pourrait donc bientôt se jouer sur le téléphone de tes enfants.",
+     "Si le compte de ton ado fermait demain, saurais-tu où retrouver ses photos et ses souvenirs ?"
     ],
     "une_mini": {
-     "fait": "Le budget 2027 double la TVA sur les abonnements sport à 20 %.",
-     "consequence": "Les tarifs de Ligue 1+ et DAZN augmentent dès le 1er janvier.",
-     "dependance": "Les fans dépendent désormais d’une fiscalité qui peut changer leurs factures."
+     "fait": "La Grèce interdit depuis le 1er janvier les réseaux sociaux aux moins de 15 ans, une première dans l'Union européenne.",
+     "consequence": "Meta et TikTok doivent désactiver d'ici fin février les comptes concernés, y compris les anciens.",
+     "dependance": "Les souvenirs d'un ado dépendent d'un compte qu'une plateforme peut fermer, et une appli d'État sert de clé."
     },
+    "reflexes_intro": "Trois gestes pour ne pas dépendre d'un seul compte.",
+    "reflexes": [
+     "Télécharge une copie des photos et vidéos d'un compte avant qu'il ne ferme : Instagram et Facebook le proposent dans l'Espace comptes de Meta, TikTok dans les paramètres du compte.",
+     "Garde les souvenirs importants ailleurs que dans l'appli : sur le téléphone, un ordinateur ou un disque, pas seulement dans un compte en ligne.",
+     "Avant de prouver ton âge avec une appli, regarde ce qu'elle transmet : Kids Wallet n'envoie qu'un feu vert, pas la date de naissance. Exige la même discrétion de tout service qui réclame une pièce d'identité."
+    ],
     "sources": [
      {
-      "label": "Franceinfo – hausse des tarifs streaming sport après le doublement de la TVA",
-      "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html"
+      "label": "Clubic : Meta et TikTok vont désactiver les comptes des moins de 15 ans en Grèce, où l'interdiction s'applique depuis le 1er janvier, 1er janvier 2027",
+      "url": "https://www.clubic.com/actualite-646441-grece-reseaux-sociaux-interdits-moins-15-ans-meta-tiktok-comptes.html"
+     },
+     {
+      "label": "Euronews : Greece to enforce social media ban for under-15s from January 2027, 29 décembre 2026 (en anglais)",
+      "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     },
+     {
+      "label": "Al Jazeera : Greece to enforce social media ban for under-15s from January 1, 30 décembre 2026 (en anglais)",
+      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1"
      }
     ],
-    "a_verifier": [
-     "Confirmer la date exacte de mise en œuvre des nouveaux tarifs par Ligue 1+ et DAZN",
-     "Vérifier le pourcentage exact de la TVA avant et après le changement"
-    ],
+    "a_verifier": [],
     "dessous": {
-     "voit": "Les prix des abonnements sport augmentent du jour au lendemain.",
-     "choc": "Tu paies plus pour le même match. La TVA décide du prix de ton loisir.",
-     "source": "Franceinfo",
-     "loupe": "la TVA fixe le prix de ton sport en streaming",
-     "objet": "badge"
+     "voit": "La Grèce interdit les réseaux sociaux aux moins de 15 ans.",
+     "choc": "Pas besoin de papiers : la plateforme peut deviner l'âge de ton ado à sa façon de surfer.",
+     "source": "Clubic",
+     "loupe": "la plateforme devine l'âge de ton ado",
+     "objet": "oeil"
     },
     "concerne": [],
-    "sujet": "Hausse des tarifs des services de streaming sport après le doublement de la TVA",
-    "categorie": "societe",
-    "reflexes": [
-     "Comparez les offres avant de renouveler votre abonnement et choisissez le forfait le plus économique.",
-     "Explorez les retransmissions gratuites à la télévision ou les résumés en ligne pour réduire vos dépenses.",
-     "Fixez un budget mensuel dédié aux services de streaming et respectez‑le."
-    ],
-    "reflexes_intro": "Trois gestes simples pour maîtriser le coût de vos abonnements sport."
+    "sujet": "La Grèce interdit les réseaux sociaux aux moins de 15 ans : les plateformes trient, une appli d'État vérifie l'âge",
+    "categorie": "regulation"
    },
-   "fiche": {
-    "sujet": "Hausse des tarifs des services de streaming sport après le doublement de la TVA",
-    "technologie": "abonnements aux chaînes payantes (streaming sport)",
-    "preuve": "Après le doublement de la TVA sur les abonnements aux chaînes payantes à partir du 1er janvier, les tarifs de Ligue 1+ et DAZN révisés à la hausse",
-    "et_vous": "Vous êtes dépendant du streaming pour suivre le sport, vous sentirez la hausse dans votre portefeuille.",
-    "articles_de_presse": [
-     {
-      "titre": "Après le doublement de la TVA sur les abonnements aux chaînes payantes à partir du 1er janvier, les tarifs de Ligue 1+ et DAZN révisés à la hausse",
-      "media": "franceinfo",
-      "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html",
-      "etat": "lu",
-      "texte": "L'adoption du budget 2027, le 18 décembre, a acté le passage de 10 à 20% de la TVA sur les abonnements aux chaînes payantes. Ces dernières commencent à réviser leurs tarifs à partir du 1er janvier.\nPour sauvegarder cet article, connectez-vous ou créez un compte franceinfo\nUn mail de nouvelle année dont les abonnés se seraient bien passés. Les souscripteurs de Ligue 1+ et DAZN ont eu la mauvaise surprise, jeudi 31 décembre, de recevoir un courriel les informant d'une hausse du tarif de leur abonnement à ces chaînes sportives. Les deux plateformes justifient cette augmentation par le doublement de la TVA – de 10 à 20% – appliquée aux abonnements aux chaînes payantes. La modification de la taxe a été adoptée le 18 décembre lors du vote du budget 2027 par le Parlement.\n\"Calculée sur le prix hors taxes de votre abonnement, la TVA est intégralement collectée pour le compte de l'État, sans que Ligue 1+ n'en tire le moindre bénéfice. Nous sommes donc conduits à répercuter cette augmentation sur le prix TTC de votre abonnement, ce que nous regrettons sincèrement\", écrit ainsi Ligue 1+, la chaîne de la Ligue de football professionnel (LFP), dans un e-mail à ses abonnés. Le Pass Ligue 1, qui compte un engagement de douze mois, passe ainsi par exemple de 19,99 euros TTC par mois (18,17 euros hors taxe) à 21,80 euros. Celui sans engagement grimpe de 24,99 euros par mois à 27,26 euros.\nLa plateforme rappelle à ses abonnés qu'ils ont la possibilité de résilier leur abonnement, selon les modalités prévues. Par ailleurs, Ligue 1+ fait la promotion sur ses réseaux d'une offre \"demi saison\" à 79 euros valable jusqu'au 31 janvier : avec une fin de saison fixée au 29 mai, l'abonnement revient ainsi à... 15,80 euros par mois.\nDu côté de DAZN, la chaîne informe d'une évolution du prix de l'abonnement, \"indépendante de leur volonté\" et un nouveau prix, à partir du 1er février, fixé à 25,08 euros, contre 19,99 euros auparavant. Une hausse qui n'a pas manqué de faire réagir les internautes, qui ont pointé une augmentation supérieure à celle de la TVA. Un tweet de la chaîne a d'ailleurs répondu à ces critiques expliquant qu'il s'agissait d'une erreur et qu'un courriel correctif serait envoyé aux abonnés.\nA partir de la saison prochaine de football, Ligue 1+ ne distribuera plus la Ligue 1, ses droits télé ayant été attribués courant décembre à BeIn Sports.\nVous pouvez désormais privilégier l'affichage des articles de franceinfo dans les résultats de recherche Google. Comment ça marche ?\nWemby bat un nouveau record en NBA et fait briller les Spurs face aux Hornets pour le Nouvel An\n\"Je pense qu'on peut être fier\" : les bonnes résolutions de début d'année sont généralement respectées, selon une étude\nElection présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027\nWemby, Seixas, équipes de France : 2027, une année pour rêver des défis les plus impossibles pour le sport français\nUn nouvel ailier pour le PSG, le cas Lucas Chevalier, quels mouvements pour les candidats à l'Europe... Quatre questions sur le mercato d'hiver en Ligue 1\nWemby, Seixas, équipes de France : 2027, une année pour rêver des défis les plus impossibles pour le sport français\nSeixas, Malonga, Fils, Wembanyama : 2026, année de prise de pouvoir de jeunes Français à la précocité inédite\n\"Il faut bien gérer la pression avec lui\" : Remco Evenepoel admiratif de la saison de Paul Seixas et de son talent\nLa basketteuse française Gabby Williams, icône de la communauté LGBT\nEn Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting\nKim Jong-un et sa fille inaugurent une nouvelle station de ski en Corée du Nord\n\"Si je suis à mon meilleur niveau, il n'y a que lui qui me bat\" : Tadej Pogacar, l'adversaire ultime pour Remco Evenepoel\nDans les coulisses de l'équipe de France après la victoire en finale de l'Euro\nProcès de la mort de Diego Maradona : entre huit et dix ans de prison pour les trois professionnels de santé\n\"Pendant les dix premiers kilomètres, j’étais avec les premiers” : Remco Evenepoel raconte son premier semi-marathon à 16 ans\nDes milliers de Pères Noël sortent en avance pour une course urbaine\nRencontre avec Charlotte Yven, la nouvelle perle de la voile française en route vers le Vendée Globe\nDéserts sportifs : quand le sport se déplace pour irriguer les territoires démunis d'équipements\nArefeh Azimi, cette Iranienne de 13 ans est devenue virale après avoir enlevé son voile au foot\nLyon s’en sort après une fin de match folle en Coupe de France\nL'impressionnante victoire des Françaises en finale de l'Euro, un titre qui les qualifie pour les JO 2028\nAmbiance de feu pour le retour des Girondins de Bordeaux à Chaban-Delmas\nLa judokate française Romane Dicko contrainte de passer un test de féminité\nActivez ou désactivez la lecture automatique des aperçus vidéo lorsque vous consultez franceinfo.\nRecevez à 8h30 notre sélection de l’actualité sportive : articles, résultats, vidéos…\nRecevez à 8h30 notre sélection de l’actualité sportive : articles, résultats, vidéos…\nFrance Télévisions utilise votre adresse e-mail pour vous adresser la newsletter \"La Quotidienne Sport\" et elle est susceptible d'être personnalisée. En vous inscrivant à nos newsletters, vous consentez également à l’utilisation de pixels de suivi et de liens traçants. En savoir plus Ils nous permettent de personnaliser nos communications et de vous proposer des contenus adaptés à vos centres d'intérêt sur d'autres supports. Ces traceurs nous informent notamment de l'ouverture de vos courriels, des liens cliqués et de certaines informations relatives à votre terminal. Ce consentement peut être retiré à tout moment via le lien en bas de chaque newsletter. France Télévisions utilise aussi les pixels de suivi et les liens traçants pour garder la date de dernière ouverture des courriels afin de vous désinscrire automatiquement en cas d'inactivité. Vous pouvez vous désinscrire de ces newsletters à tout moment via le lien en"
-     }
-    ],
-    "tendances": {
-     "tendances_wikipedia": [
-      {
-       "sujet": "Tugan Sokhiev",
-       "langue": "fr",
-       "rang_wikipedia": 1,
-       "page": "https://fr.wikipedia.org/wiki/Tugan_Sokhiev",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Liste de sondages sur l'élection présidentielle française de 2027",
-       "langue": "fr",
-       "rang_wikipedia": 2,
-       "page": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sondra Locke",
-       "langue": "fr",
-       "rang_wikipedia": 4,
-       "page": "https://fr.wikipedia.org/wiki/Sondra_Locke",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Un monde parfait (film)",
-       "langue": "fr",
-       "rang_wikipedia": 5,
-       "page": "https://fr.wikipedia.org/wiki/Un_monde_parfait_%28film%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Boulevard du crépuscule",
-       "langue": "fr",
-       "rang_wikipedia": 6,
-       "page": "https://fr.wikipedia.org/wiki/Boulevard_du_cr%C3%A9puscule",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Bronco Billy",
-       "langue": "fr",
-       "rang_wikipedia": 7,
-       "page": "https://fr.wikipedia.org/wiki/Bronco_Billy",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Harry Potter (série télévisée)",
-       "langue": "fr",
-       "rang_wikipedia": 8,
-       "page": "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
-       "titres_de_presse": [
-        {
-         "titre": "Harry Potter : « C’était exceptionnel »… Comment un phare breton maudit s’est retrouvé dans la série ?",
-         "media": "20 Minutes",
-         "url": "https://www.20minutes.fr/arts-stars/television/4272966-20270101-harry-potter-exceptionnel-comment-phare-breton-maudit-retrouve-serie"
-        }
-       ]
-      },
-      {
-       "sujet": "La Chute de l'Empire romain",
-       "langue": "fr",
-       "rang_wikipedia": 9,
-       "page": "https://fr.wikipedia.org/wiki/La_Chute_de_l%27Empire_romain",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Elizabeth Holmes",
-       "langue": "fr",
-       "rang_wikipedia": 10,
-       "page": "https://fr.wikipedia.org/wiki/Elizabeth_Holmes",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Pendez-les haut et court",
-       "langue": "fr",
-       "rang_wikipedia": 11,
-       "page": "https://fr.wikipedia.org/wiki/Pendez-les_haut_et_court",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Gloria Swanson",
-       "langue": "fr",
-       "rang_wikipedia": 12,
-       "page": "https://fr.wikipedia.org/wiki/Gloria_Swanson",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Gautier Capuçon",
-       "langue": "fr",
-       "rang_wikipedia": 13,
-       "page": "https://fr.wikipedia.org/wiki/Gautier_Capu%C3%A7on",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "David Lisnard",
-       "langue": "fr",
-       "rang_wikipedia": 14,
-       "page": "https://fr.wikipedia.org/wiki/David_Lisnard",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Incendie du bar Le Constellation",
-       "langue": "fr",
-       "rang_wikipedia": 15,
-       "page": "https://fr.wikipedia.org/wiki/Incendie_du_bar_Le_Constellation",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Inger Stevens",
-       "langue": "fr",
-       "rang_wikipedia": 16,
-       "page": "https://fr.wikipedia.org/wiki/Inger_Stevens",
-       "titres_de_presse": [
-        {
-         "titre": "'Elbows up': How Carney's Canada is pushing back against Trump",
-         "media": "BBC News",
-         "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo"
-        },
-        {
-         "titre": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-         "media": "BBC News",
-         "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"
-        }
-       ]
-      },
-      {
-       "sujet": "Filmographie de Clint Eastwood",
-       "langue": "fr",
-       "rang_wikipedia": 17,
-       "page": "https://fr.wikipedia.org/wiki/Filmographie_de_Clint_Eastwood",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Timothée Chalamet",
-       "langue": "fr",
-       "rang_wikipedia": 18,
-       "page": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Les Nouvelles Mésaventures de Cliff Booth",
-       "langue": "fr",
-       "rang_wikipedia": 19,
-       "page": "https://fr.wikipedia.org/wiki/Les_Nouvelles_M%C3%A9saventures_de_Cliff_Booth",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sarah Knafo",
-       "langue": "fr",
-       "rang_wikipedia": 20,
-       "page": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Renaud",
-       "langue": "fr",
-       "rang_wikipedia": 21,
-       "page": "https://fr.wikipedia.org/wiki/Renaud",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Sylvain Durif",
-       "langue": "fr",
-       "rang_wikipedia": 22,
-       "page": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Gene Kelly",
-       "langue": "fr",
-       "rang_wikipedia": 23,
-       "page": "https://fr.wikipedia.org/wiki/Gene_Kelly",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Commode (empereur romain)",
-       "langue": "fr",
-       "rang_wikipedia": 24,
-       "page": "https://fr.wikipedia.org/wiki/Commode_%28empereur_romain%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "Garde à vue (film)",
-       "langue": "fr",
-       "rang_wikipedia": 25,
-       "page": "https://fr.wikipedia.org/wiki/Garde_%C3%A0_vue_%28film%29",
-       "titres_de_presse": []
-      },
-      {
-       "sujet": "You Can See Everything",
-       "langue": "fr",
-       "rang_wikipedia": 26,
-       "page": "https://fr.wikipedia.org/wiki/You_Can_See_Everything",
-       "titres_de_presse": []
-      }
-     ],
-     "presse_grand_public": [
-      {
-       "titre": "Au moins deux blessés graves, des foyers privés d'électricité, des trains à l'arrêt… Les premiers dégâts et conséquences de la tempête Eric dans l'Hexagone",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html"
-      },
-      {
-       "titre": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html"
-      },
-      {
-       "titre": "Cuba reconnaît avoir fabriqué des drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html"
-      },
-      {
-       "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/iran/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_8352869.html"
-      },
-      {
-       "titre": "Après le doublement de la TVA sur les abonnements aux chaînes payantes à partir du 1er janvier, les tarifs de Ligue 1+ et DAZN révisés à la hausse",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/apres-le-doublement-de-la-tva-sur-les-abonnements-aux-chaines-payantes-a-partir-du-1er-janvier-les-tarifs-de-ligue-1-et-dazn-revises-a-la-hausse_8352692.html"
-      },
-      {
-       "titre": "Louie Pérez, cofondateur du groupe Los Lobos et artisan du succès de \"La Bamba\", est mort à 73 ans",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-artisan-du-succes-de-la-bamba-est-mort-a-73-ans_8352629.html"
-      },
-      {
-       "titre": "La préfecture de police de Paris interdit les rassemblements près de lycées et sites universitaires dès lundi face à \"la persistance de débordements et de blocages\"",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/face-a-la-persistance-de-debordements-et-de-blocages-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi_8352614.html"
-      },
-      {
-       "titre": "Blocage des financements, commissions d'enquête… Comment les démocrates comptent entraver l'action de Donald Trump au Congrès",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/usa/blocage-des-financements-commissions-d-enquete-comment-les-democrates-comptent-entraver-l-action-de-donald-trump-au-congres_8352557.html"
-      },
-      {
-       "titre": "\"Nous allons voir si c'est efficace\" : la Grèce devient le premier pays européen à interdire les réseaux sociaux au moins de 15 ans",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/nous-allons-voir-si-c-est-efficace-la-grece-devient-le-premier-pays-europeen-a-interdire-les-reseaux-sociaux-au-moins-de-15-ans_8352503.html"
-      },
-      {
-       "titre": "Le groupe britannique The Who annonce la sortie d'un album en 2027",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/le-groupe-britannique-the-who-annonce-la-sortie-d-un-album-en-2027_8352707.html"
-      },
-      {
-       "titre": "Un chef russe, un ballet dans l'Académie des sciences, les Petites Chanteuses de Vienne… Voici dix instantanés marquants du prestigieux concert du Nouvel An 2027 à Vienne",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/un-chef-russe-un-ballet-dans-l-academie-des-sciences-les-petites-chanteuses-de-vienne-voici-dix-instantanes-marquants-du-prestigieux-concert-du-nouvel-an-2027-a-vienne_8352389.html"
-      },
-      {
-       "titre": "Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électrique",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html"
-      },
-      {
-       "titre": "L'Iran dément avoir fourni des armes à Cuba après des accusations américaines",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-iran-dement-avoir-fourni-des-armes-a-cuba-apres-des-accusations-americaines_8352536.html"
-      },
-      {
-       "titre": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html"
-      },
-      {
-       "titre": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html"
-      },
-      {
-       "titre": "Rock français : cinq groupes prometteurs à écouter ou à voir en concert en 2027",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/rock-francais-cinq-groupes-prometteurs-a-ecouter-ou-a-voir-en-concert-en-2027_8339717.html"
-      },
-      {
-       "titre": "Wemby bat un nouveau record en NBA et fait briller les Spurs face aux Hornets pour le Nouvel An",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/wemby-bat-un-nouveau-record-en-nba-et-fait-briller-les-spurs-face-aux-hornets-pour-le-nouvel-an_8352296.html"
-      },
-      {
-       "titre": "A Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html"
-      },
-      {
-       "titre": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/avec-la-tempete-eric-les-risques-d-inondation-sont-d-autant-plus-importants-que-notre-foret-a-brule-souligne-le-maire-de-lege-cap-ferret_8352494.html"
-      },
-      {
-       "titre": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/on-a-rehausse-tout-ce-qu-on-a-pu-d-importantes-inondations-dans-le-sud-ouest-l-eau-continue-de-monter_8352839.html"
-      },
-      {
-       "titre": "\"C'est magique !\" : le nouvel An sur les Champs-Élysées, étape obligée pour de nombreux touristes et Parisiens",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/reportage-c-est-magique-le-nouvel-an-sur-les-champs-elysees-etape-obligee-pour-de-nombreux-touristes-et-parisiens_8352134.html"
-      },
-      {
-       "titre": "Visionnez le traditionnel feu d'artifice du Nouvel An sur les Champs-Elysées, à Paris",
-       "media": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/video-visionnez-le-traditionnel-feu-d-artifice-du-nouvel-an-sur-les-champs-elysees-a-paris_8352233.html"
-      },
-      {
-       "titre": "\"Des moments merveilleux\" et \"une gastronomie formidable\" : le Grand Buffet de Narbonne enchante les gourmets pour le réveillon du 31",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/des-moments-merveilleux-et-une-gastronomie-formidable-le-grand-buffet-de-narbonne-enchante-les-gourmets-pour-le-reveillon-du-31_8352902.html"
-      },
-      {
-       "titre": "Angélique Kidjo : \"Cette étoile sur Hollywood Boulevard est pour mes parents et pour les femmes du monde entier\"",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/angelique-kidjo-cette-etoile-sur-hollywood-boulevard-est-pour-mes-parents-et-pour-les-femmes-du-monde-entier_8314497.html"
-      },
-      {
-       "titre": "Ambient, muzak, musique d'ameublement... Le rêve d'une musique du quotidien",
-       "media": "franceinfo Culture",
-       "url": "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ambient-muzak-musique-d-ameublement-le-reve-d-une-musique-du-quotidien_8314512.html"
-      }
-     ],
-     "ecartes_hors_ligne": 13,
-     "deja_en_ligne": [
-      "Impôts : l'État a débranché son site jusqu'au 4 janvier",
-      "Sans l'algorithme de Spotify, les chanteurs IA perdent leur public",
-      "Aux États-Unis, Snapchat rationne les ados : 90 minutes par jour",
-      "Permis, passeport : le site est fermé, des données ont pu être volées",
-      "Firefox dit devoir 8 millions d'utilisateurs à une règle européenne",
-      "Ouvrir un site suffit à pirater un iPhone pas à jour",
-      "Virtual Regatta piraté : le vrai risque est hors du jeu",
-      "Ce n'est pas votre opérateur qui a fui, c'est son logisticien",
-      "Votre banque peut éteindre son appli sans être en panne",
-      "Gemini peut lire vos SMS, et ceux de vos amis",
-      "Sur Netflix, le nouveau Fincher n'est plus celui du cinéma",
-      "Sans bouton pour refuser, les joueurs PlayStation peuvent nourrir l'IA",
-      "Insistez un peu, et l'IA retire son conseil médical",
-      "Votre ancienne mutuelle peut encore exposer votre numéro de Sécu",
-      "Vos anciennes conversations Copilot ne suivront plus après le 31 décembre",
-      "Site des amendes coupé : le SMS qui vous relance est un piège",
-      "Filmer sans être vu : un juge interdit les lunettes de Meta aux Pays-Bas",
-      "Votre virement de Noël attendra lundi , sauf s'il est instantané",
-      "Peluche à IA sous le sapin : marchera-t-elle sans Internet ?",
-      "Une panne Xbox et vos jeux achetés refusent de démarrer",
-      "Face aux cyberattaques, la BCE conseille de garder du liquide chez soi",
-      "La poste belge piratée : des colis prêts mais sans étiquette",
-      "Une IA devine votre code de téléphone en filmant votre pouce",
-      "Carte Leclerc piratée : le vrai prix de vos réductions ?",
-      "Vus des millions de fois, certains jouets n'existent pas",
-      "1Password piégé par un faux recruteur sur LinkedIn",
-      "L'Europe veut couper le défilement infini de TikTok",
-      "Google promet une recherche sans IA aux écoles, et chez vous ?",
-      "Une IA aurait recollé quatre papiers déchiquetés en 20 minutes",
-      "Cdiscount a pu laisser filer votre mot de passe : sert-il ailleurs ?",
-      "Une prise de sang, et votre numéro de Sécu chez un prestataire piraté",
-      "Siri parle français, sauf aux Français",
-      "Des polices d'écriture pour piéger les IA, mais pas sans dégâts",
-      "Ministères du Travail et de la Santé piratés par la même porte",
-      "Obligés de parler à l'IA : près d'un tiers des questions pour rien",
-      "Pas de licenciements massifs, mais des annonces qui ne paraissent plus",
-      "Le doudou de Noël a une IA dans le ventre, et il écoute tout",
-      "On laisse l'IA comparer les prix, pas acheter à notre place",
-      "Tout le monde demande à l'IA, un sur cinq vérifie à chaque fois",
-      "Cyberattaque : le CHU de Guadeloupe passe en plan blanc",
-      "GTA VI sort aujourd'hui, mais sans disque dans la boîte",
-      "1 700 distributeurs disparus en 2025 : votre plan B tient-il ?",
-      "L'Espagne s'éteint à 12 h 33. Plus moyen de payer son pain.",
-      "Une peluche affole la planète. Les robots achètent avant vous."
-     ],
-     "rendez_vous_du_calendrier": [
-      {
-       "rendez_vous": "Minuit du Nouvel An : les réseaux mobiles à l'épreuve",
-       "phase": "pendant",
-       "dates": "du 2026-12-31 au 2027-01-02",
-       "angle": "Tout le monde envoie ses vœux à la même minute : ce que les opérateurs prévoient, et ce qui sature.",
-       "ou_chercher": "Communiqués des opérateurs (Orange, SFR, Bouygues Telecom, Free) sur le trafic du réveillon.",
-       "titres_de_presse": [],
-       "etudes_du_panier": []
-      }
-     ],
-     "themes_suivis_par_la_redaction": [
-      {
-       "theme": "IA et travail",
-       "articles": [
-        {
-         "titre": "2026… l’année où l’IA a commencé à rebattre les cartes de l’emploi IT",
-         "media": "IT for Business",
-         "url": "https://www.itforbusiness.fr/emploi-it-2026-ia-juniors-111695",
-         "date": "2027-01-01",
-         "langue": "français"
-        },
-        {
-         "titre": "2026… L’année où les agents IA ont pris leur poste… en mode pagaille",
-         "media": "IT for Business",
-         "url": "https://www.itforbusiness.fr/agents-ia-bilan-2026-111666",
-         "date": "2026-12-31",
-         "langue": "français"
-        },
-        {
-         "titre": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
-         "date": "2026-12-30",
-         "langue": "français"
-        },
-        {
-         "titre": "AI’s gift to workers in 2027 could be more security holes to patch",
-         "media": "TechCrunch (IA)",
-         "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-         "date": "2026-12-28",
-         "langue": "anglais"
-        },
-        {
-         "titre": "Huit façons d’apprendre avec l’IA au travail",
-         "media": "Le Monde Informatique",
-         "url": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
-         "date": "2026-12-24",
-         "langue": "français"
-        },
-        {
-         "titre": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
-         "media": "Blog du Modérateur",
-         "url": "https://www.blogdumoderateur.com/comment-rester-a-niveau-metiers-digital-evoluent-sans-cesse/",
-         "date": "2026-12-23",
-         "langue": "français"
-        }
-       ]
-      },
-      {
-       "theme": "Données et géopolitique",
-       "articles": [
-        {
-         "titre": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-         "media": "Pixels (Le Monde)",
-         "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
-         "date": "2026-12-31",
-         "langue": "français"
-        },
-        {
-         "titre": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
-         "media": "Data Center Dynamics",
-         "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
-         "date": "2026-12-31",
-         "langue": "anglais"
-        },
-        {
-         "titre": "Les États-Unis interdisent les paris sur la guerre et la mort",
-         "media": "Next",
-         "url": "https://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/",
-         "date": "2026-12-31",
-         "langue": "français"
-        },
-        {
-         "titre": "\"On mérite de la reconnaissance\" : les données personnelles des journalistes publiées sur internet par un groupe d'ados qui veut se faire connaître",
-         "media": "franceinfo Internet",
-         "url": "https://www.franceinfo.fr/internet/securite-sur-internet/on-merite-de-la-reconnaissance-les-donnees-personnelles-des-journalistes-publiees-sur-internet-par-un-groupe-qui-veut-se-faire-connaitre_8110703.html",
-         "date": "2026-12-31",
-         "langue": "français"
-        },
-        {
-         "titre": "Loi américaine sur les équipements pour puces IA : Pékin accuse Taïwan de trahir ses propres intérêts",
-         "media": "Clubic",
-         "url": "https://www.clubic.com/actualite-646276-loi-americaine-sur-les-equipements-pour-puces-ia-pekin-accuse-taiwan-de-trahir-ses-propres-interets.html",
-         "date": "2026-12-31",
-         "langue": "français"
-        },
-        {
-         "titre": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
-         "media": "Pixels (Le Monde)",
-         "url": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
-         "date": "2026-12-31",
-         "langue": "français"
-        }
-       ]
-      },
-      {
-       "theme": "L'IA fait tomber une protection",
-       "articles": [
-        {
-         "titre": "Can a word-guessing game keep AI under control?",
-         "media": "TechCrunch (IA)",
-         "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-         "date": "2026-12-28",
-         "langue": "anglais"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   "alertes_charte": [
-    "Trop de chiffres dans le texte (8) : en garder 3 au plus, le détail va dans l'encadré Pro.",
-    "Le rédacteur signale 2 point(s) à vérifier (liste en bas de la fiche) : la publication est bloquée tant qu'ils restent, sauf avec « forcer ».",
-    "Ligne éditoriale : lien technologique non sourcé. Le texte parle de « numérique », « téléchargement », mais aucun article lu n'en parle. Le lien avec la technologie doit venir des articles."
-   ]
+   "alertes_charte": []
   },
   {
    "rubrique": "detour",
