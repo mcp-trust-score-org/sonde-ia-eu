@@ -4,7 +4,7 @@
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 126 | 90.5 % | 776 ms / 1303 ms | 1749 ms | 122.5 | 100 % | – |
+| 1 | ovhcloud (anonyme) | 127 | 90.6 % | 768 ms / 1302 ms | 1744 ms | 124.5 | 100 % | – |
 
 Erreurs : ovhcloud (anonyme) – réponse vide (12)
 
@@ -12,13 +12,13 @@ Erreurs : ovhcloud (anonyme) – réponse vide (12)
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 127 | 100 % | 809 ms / 1286 ms | 988 ms | 48.6 | 89.8 % | – |
+| 1 | ovhcloud (anonyme) | 128 | 100 % | 809 ms / 1281 ms | 996 ms | 48.5 | 89.8 % | – |
 
 ## mistral-small-3.2
 
 | Rang | Fournisseur | Appels | Dispo | 1er mot (médiane / p95) | Durée médiane | Jetons/s | Qualité FR | Coût / 1000 tâches |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ovhcloud (anonyme) | 131 | 100 % | 230 ms / 1082 ms | 427 ms | 73.9 | 83.2 % | – |
+| 1 | ovhcloud (anonyme) | 132 | 100 % | 229 ms / 1029 ms | 425 ms | 73.5 | 83.3 % | – |
 
 ## Modèles absents du catalogue
 
