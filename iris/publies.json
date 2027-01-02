@@ -3243,6 +3243,65 @@
  ],
  "tous_connectes": [
   {
+   "id": "20270102-depuis-2024-claude-envoyait-les-titres-de-vos-conv",
+   "rubrique": "tous_connectes",
+   "date": "2027-01-02",
+   "tag": "Suite · IA",
+   "tagClass": "flag-cream",
+   "img": "assets/photos/ia.jpg",
+   "theme": "ia",
+   "time": "4 min",
+   "title": "Depuis 2024, Claude envoyait <mark>les titres de vos conversations</mark> à un tiers",
+   "chapo": "Quelques jours après le contrôle caché des PC découvert dans son appli, Anthropic reconnaît une autre erreur. Depuis juin 2024, Claude transmettait à Sift, son prestataire antifraude, les titres des conversations de ses utilisateurs. Pas les échanges complets, mais des titres qui peuvent reprendre mot pour mot ce qu'on a demandé.",
+   "fait": [
+    "Le 1er janvier, Anthropic a publié un avis sur son site d'assistance : elle a envoyé « involontairement » à Sift, une société américaine qui repère les faux comptes et la fraude, les titres des conversations, des projets et des documents créés avec Claude. Sur le web et dans l'appli pour ordinateur, tous les forfaits sont concernés, entreprises comprises, de juin 2024 à décembre 2026. Des adresses de pages, qui pouvaient contenir le début d'une demande, sont parties aussi, et dans certains cas la position du téléphone, si l'utilisateur avait autorisé la localisation dans l'appli mobile.",
+    "C'est un chercheur en IA, David Bellamy, qui l'a découvert en fouillant les fichiers laissés par Claude sur son Mac. Dans ce que l'appli avait envoyé à Sift, il a retrouvé le titre d'une de ses conversations, une question de santé, à côté de son identifiant de compte, selon Clubic et ActuIA."
+   ],
+   "consequence": [
+    "Anthropic assure que les conversations complètes et les échanges passés par son API n'ont pas été transmis, et que Sift dit ne pas utiliser ces titres pour entraîner ses modèles. L'entreprise écrit que « Sift n'a pas besoin de toutes ces données ». Elle travaille avec lui à les effacer, mais ne dit ni combien de comptes sont touchés, ni quand l'effacement sera terminé.",
+    "Son directeur technique, Rahul Patil, s'est excusé sur X : il reconnaît que les utilisateurs ont sans doute appris l'affaire par d'autres qu'Anthropic, et promet un audit de tous les prestataires, rapporte Gizmodo. Aux États-Unis, des abonnés ont déjà porté plainte pour le contrôle caché des PC."
+   ],
+   "lien": [
+    "Sift figurait bien dans la liste publique des sous-traitants d'Anthropic. Mais personne ne lit cette liste en posant une question à son assistant. Le titre d'une conversation semble anodin : c'est souvent le résumé exact de ce qui nous inquiète, une maladie, un litige, un projet confidentiel. Et ce résumé partait ailleurs, sans qu'on le voie.",
+    "Si quelqu'un lisait seulement les titres de tes conversations avec une IA, qu'apprendrait-il sur toi ?"
+   ],
+   "sources": [
+    {
+     "label": "IRIS : L'appli Claude pouvait inspecter 136 détails des PC sans prévenir, 28 décembre 2026",
+     "url": "https://www.iris-club-media.com/#article-20261228-l-appli-claude-pouvait-inspecter-136-details-des-p"
+    },
+    {
+     "label": "Anthropic : Titres de conversation et données de localisation partagés par erreur avec notre prestataire de prévention de la fraude, 1er janvier 2027",
+     "url": "https://support.claude.com/fr/articles/19350237-titres-de-conversation-et-donnees-de-localisation-partages-par-erreur-avec-notre-prestataire-de-prevention-de-la-fraude"
+    },
+    {
+     "label": "Clubic : Anthropic a transmis par erreur des titres de conversations Claude à une société antifraude pendant deux ans et demi, 1er janvier 2027",
+     "url": "https://www.clubic.com/actualite-646426-anthropic-a-transmis-par-erreur-des-titres-de-conversations-claude-a-une-societe-antifraude-pendant-deux-ans-et-demi.html"
+    },
+    {
+     "label": "ActuIA : Claude a transmis pendant deux ans et demi des titres de conversations à un prestataire antifraude, 2 janvier 2027",
+     "url": "https://www.actuia.com/actualite/claude-a-transmis-pendant-deux-ans-et-demi-des-titres-de-conversations-a-un-prestataire-antifraude/"
+    },
+    {
+     "label": "Gizmodo : Anthropic apologizes for another privacy mishap, 1er janvier 2027 (en anglais)",
+     "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371"
+    }
+   ],
+   "mini": {
+    "fait": "Anthropic reconnaît avoir envoyé à Sift, son prestataire antifraude, les titres des conversations Claude depuis juin 2024.",
+    "consequence": "Tous les forfaits web et ordinateur sont concernés ; Anthropic ne dit pas combien de comptes sont touchés.",
+    "dependance": "Le titre d'une conversation résume souvent ce qui nous inquiète, et il partait chez un tiers sans qu'on le voie."
+   },
+   "audience": "public",
+   "reflexes": [
+    "Mets l'appli à jour sur ton téléphone (Anthropic demande la version 1.260709 ou plus récente), recharge les onglets ouverts et redémarre Claude sur ton ordinateur.",
+    "Tu peux demander à Anthropic quelles données te concernent et à qui elles sont parties, à l'adresse privacy@anthropic.com : c'est ton droit d'accès, et sans réponse tu peux te plaindre à la CNIL. Ne supprime pas tes conversations avant : elles disparaîtraient de la liste.",
+    "Si ton compte Claude vient de ton employeur, préviens son délégué à la protection des données : c'est à l'entreprise de juger s'il faut avertir la CNIL."
+   ],
+   "reflexes_intro": "Trois gestes si tu utilises Claude.",
+   "publie_le": "2027-01-02T17:41:16+00:00"
+  },
+  {
    "id": "20270102-en-grece-ce-n-est-plus-aux-parents-de-fermer-le-co",
    "rubrique": "tous_connectes",
    "date": "2027-01-02",
@@ -5995,7 +6054,7 @@
    "theme": "culture"
   }
  ],
- "mis_a_jour": "2027-01-02T14:00:32+00:00",
+ "mis_a_jour": "2027-01-02T17:41:16+00:00",
  "redirections": {
   "20261228-par-crainte-des-pirates-des-banques-eteignent-elle": "20261228-votre-banque-peut-eteindre-son-appli-sans-etre-en-"
  }
