@@ -1,6 +1,6 @@
 # Veille de Côté fournisseurs et de Sur qui compter ?
 
-Dernier passage : 2027-01-01 à 21:24 UTC.
+Dernier passage : 2027-01-02 à 06:23 UTC.
 
 ## Côté fournisseurs : à valider
 
